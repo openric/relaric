@@ -7323,6 +7323,8 @@
     "The Workspace has no relation :iri": "Die Workspace het geen verhouding :iri nie",
     "A lens cannot select entities of the type :iri": "'n Lens kan nie entiteite van die tipe :iri kies nie",
     "A lens reads only the catalogue of :name.": "'n Lens lees slegs die katalogus van :name.",
+    "Contextual lenses (CDKR)": "Kontekstuele lense (CDKR)",
+    "A lens shows how records, people, activities and places are connected.": "'n Lens wys hoe rekords, mense, aktiwiteite en plekke met mekaar verbind is.",
     "is or was included in": "is of was ingesluit in",
     "There is no such result.": "Daar is nie so 'n resultaat nie.",
     "The catalogue has changed since this lens was run, so its result is no longer shown. Run the lens again.": "Die katalogus het verander sedert hierdie lens geloop het, en daarom word die resultaat nie meer gewys nie. Laat die lens weer loop.",

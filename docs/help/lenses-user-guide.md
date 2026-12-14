@@ -54,7 +54,7 @@ A result is checked each time you open it. If something in it was withdrawn, emb
 
 Only you see a new lens. On its page you can share it with everyone who has an account, or, if you may publish descriptions, with the public. People you share it with get its title and its rules. They see what they themselves may read, so two people can run the same lens and rightly get different results; no page says that something was left out.
 
-Public lenses are listed under **Ways into the collection**, at `/discover/lenses`, and run over published descriptions only.
+Public lenses are listed at `/discover/lenses`, and run over published descriptions only. Visitors reach them from **Contextual lenses (CDKR)** on the catalogue's home page, which shows once there is a public lens, and from **Ways into the collection**. A catalogue search also shows, above its results, up to five public lenses whose titles hold every word searched for, so give a public lens a title in the words a visitor would use. A regular expression search and a search narrowed to one kind leave lenses out.
 
 Once a lens is shared, anyone who may publish descriptions can revise it, take it back or delete it, so it does not depend on one person's account.
 

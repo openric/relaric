@@ -18,6 +18,7 @@ use App\Description\Elements;
 use App\Description\InstantiationService;
 use App\Description\TreeService;
 use App\Discovery\Graph;
+use App\Discovery\Lens\Lenses;
 use App\Discovery\Links;
 use App\Dois\DataciteEvents;
 use App\Files\FileResponse;
@@ -38,6 +39,7 @@ use App\Rights\Embargoes;
 use App\Search\SearchIndex;
 use App\Search\SearchService;
 use App\Site\LandingPages;
+use App\Support\Modules;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
@@ -82,10 +84,15 @@ class DiscoverController extends Controller
             $search['levels'] = Concept::whereIn('id', array_keys($search['facets']['level']))->with('labels')->get()->keyBy('id');
             $search['repositories'] = Repository::whereIn('id', array_keys($search['facets']['repository']))->with(['names.nameType', 'names.state'])->get()->keyBy('id');
         }
+        // The public's lenses (ADR 0026): a way in on the home page, and those a search names, above its first page of results.
+        $lenses = Modules::on('lenses') ? app(Lenses::class) : null;
+        $words = $query !== '' && $kind === null && $search['page'] === 1 && $request->query('match') !== 'pattern';
+
         // The units at the top and the counts, decided in SQL: the home page never loads every published record (v0.0.146).
         $browse = $query === '';
 
         return view('discover.home', ['institution' => $catalogue->institution, 'query' => $query, 'kind' => $kind, 'search' => $search, 'kinds' => self::FOUND,
+            'hasLenses' => $query === '' && $lenses?->visible($catalogue->institution, null)->exists(), 'lenses' => $lenses && $words ? $lenses->matching($catalogue->institution, null, $query) : collect(),
             'featured' => $browse ? $catalogue->featured() : collect(),
             'view' => $catalogue->view, 'tops' => $browse ? $catalogue->visible('records', '', false, ['level.labels'], fn ($q) => $q->whereNull('e.parent_id')) : collect(),
             'counts' => $browse && $catalogue->institution->catalogue_show_counts ? collect(array_keys(self::FOUND))->mapWithKeys(fn ($k) => [$k => $catalogue->query($k)->count()]) : collect(),

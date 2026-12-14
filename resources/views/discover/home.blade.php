@@ -12,7 +12,7 @@
                 <label for="q">{{ __('Search names, titles and reference codes') }}</label>
                 <div><input id="q" name="q" required>@include('search._mode', ['institutionId' => $institution->id, 'search' => null])@include('search._pattern')<button type="submit">{{ __('Search') }}</button></div>
             </form>
-            <p><a href="{{ route('discover.ways-in') }}">{{ __('Ways into the collection') }}</a>@if(\App\Federation\TripleStore::configured()) · <a href="{{ route('discover.explore') }}">{{ __('Explore the graph') }}</a>@endif</p>
+            <p><a href="{{ route('discover.ways-in') }}">{{ __('Ways into the collection') }}</a>@if(\App\Federation\TripleStore::configured()) · <a href="{{ route('discover.explore') }}">{{ __('Explore the graph') }}</a>@endif @if($hasLenses) · <a href="{{ route('discover.lenses') }}">{{ __('Contextual lenses (CDKR)') }}</a>@endif</p>
         </section>
         @if($featured->isNotEmpty())
             <h2>{{ __('Explore the collections') }}</h2>
@@ -45,6 +45,13 @@
         @if(\App\Support\Modules::on('federation') && \Illuminate\Support\Facades\DB::table('federation_members')->where(['institution_id' => $institution->id, 'is_enabled' => true, 'is_self' => false])->exists())
             {{-- Its union catalogue (phase 16b). --}}
             <p><a href="{{ route('discover.union', ['q' => $query]) }}">{{ __('Search the union catalogue for this') }}</a></p>
+        @endif
+        @if($lenses->isNotEmpty())
+            <section aria-labelledby="lenses-found">
+                <h2 id="lenses-found">{{ __('Lenses') }}</h2>
+                <p>{{ __('A lens shows how records, people, activities and places are connected.') }}</p>
+                <ul>@foreach($lenses as $lens)<li><a href="{{ route('discover.lenses.show', $lens) }}">{{ $lens->title }}</a> <span class="meta">{{ $lens->purpose->label($lang) }}</span></li>@endforeach</ul>
+            </section>
         @endif
         <div class="search-layout">
             <aside class="search-facets" aria-label="{{ __('Narrow the results') }}">

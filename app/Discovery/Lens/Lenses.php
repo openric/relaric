@@ -19,6 +19,7 @@ use App\Models\LensRevision;
 use App\Models\User;
 use App\Support\Vocab;
 use Illuminate\Database\Eloquent\Builder;
+use Illuminate\Support\Collection;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Str;
 use Throwable;
@@ -91,6 +92,12 @@ class Lenses
         return Lens::where('institution_id', $institution->id)->with('purpose.labels', 'sharing.labels', 'user')
             ->where(fn ($q) => $q->whereIn('sharing_id', array_map(fn ($s) => $this->concept('lens-sharing', $s), $shared))->when($user, fn ($q) => $q->orWhere('user_id', $user->id)))
             ->orderBy('title')->orderBy('id');
+    }
+
+    /** @return Collection<int, Lens> the lenses the reader may run whose titles hold every word of a search, read as the catalogue's search reads them */
+    public function matching(Institution $institution, ?User $user, string $query): Collection
+    {
+        return $this->visible($institution, $user)->whereRaw("to_tsvector('simple', unaccent(title)) @@ websearch_to_tsquery('simple', unaccent(?))", [$query])->limit(5)->get();
     }
 
     /** Its maker; and, once it is shared, who may publish descriptions, so a shared lens is never left without a keeper. */

@@ -477,6 +477,24 @@ class ContextualLensTest extends TestCase
         $this->actingAs($this->editor)->get(route('lenses.index'))->assertNotFound();
     }
 
+    public function test_the_catalogue_leads_to_the_public_lenses_and_a_search_finds_them_by_title(): void
+    {
+        $this->lens(['title' => 'Minutes nobody outside may see'], 'institution');
+        $this->get(self::SITE.'/discover')->assertOk()->assertDontSee('Contextual lenses (CDKR)');
+        $lens = $this->lens(['title' => 'Who made the Café minutes'], 'public');
+        $shown = route('discover.lenses.show', $lens);
+        $this->get(self::SITE.'/discover')->assertOk()->assertSee('Contextual lenses (CDKR)')->assertSee(route('discover.lenses'));
+        // Every word, without regard to case or accents, and of the public's lenses alone, whoever is looking.
+        $this->get(self::SITE.'/discover?q=cafe+MINUTES')->assertOk()->assertSee($shown);
+        $this->actingAs($this->editor)->get(self::SITE.'/discover?q=minutes')->assertOk()->assertSee($shown)->assertDontSee('Minutes nobody outside may see');
+        foreach (['q=minutes+harbour', 'q=minutes&kind=records', 'q=minutes&match=pattern', 'q=minutes&page=2'] as $other) {
+            $this->get(self::SITE.'/discover?'.$other)->assertOk()->assertDontSee($shown);
+        }
+        config(['workspace.modules' => '']);
+        $this->get(self::SITE.'/discover?q=minutes')->assertOk()->assertDontSee($shown);
+        $this->get(self::SITE.'/discover')->assertOk()->assertDontSee('Contextual lenses (CDKR)');
+    }
+
     public function test_the_record_and_its_graph_offer_a_lens_to_start_from(): void
     {
         $this->get(self::SITE.'/discover/graph/records/'.$this->e['fonds']->id)->assertOk()->assertDontSee('Make a lens from here');
