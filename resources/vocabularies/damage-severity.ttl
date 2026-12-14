@@ -1,0 +1,44 @@
+# OpenRiC Workspace - OpenRiC Workspace Damage Severities.
+# Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
+# SPDX-License-Identifier: AGPL-3.0-or-later
+#
+# How bad the damage to a record is.
+
+@prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix v:       <https://workspace.openric.org/vocab/damage-severity/> .
+
+v: a skos:ConceptScheme ;
+    dcterms:title "OpenRiC Workspace Damage Severities"@en ;
+    dcterms:description "How bad the damage to a record is."@en ;
+    dcterms:issued "2026-12-14"^^xsd:date ;
+    skos:hasTopConcept v:minor, v:moderate, v:severe, v:critical .
+
+v:minor a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Minor"@en, "Gering"@af ;
+    skos:scopeNote "Not a RiC-O term: how bad damage is, after Heratio's damage_severity dropdown (ADR 0030)."@en ;
+    skos:definition "Does not affect use."@en .
+
+v:moderate a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Moderate"@en, "Matig"@af ;
+    skos:scopeNote "Not a RiC-O term: how bad damage is, after Heratio's damage_severity dropdown (ADR 0030)."@en ;
+    skos:definition "Handle with care."@en .
+
+v:severe a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Severe"@en, "Ernstig"@af ;
+    skos:scopeNote "Not a RiC-O term: how bad damage is, after Heratio's damage_severity dropdown (ADR 0030)."@en ;
+    skos:definition "Content or use is at risk."@en .
+
+v:critical a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Critical"@en, "Kritiek"@af ;
+    skos:scopeNote "Not a RiC-O term: how bad damage is, after Heratio's damage_severity dropdown (ADR 0030)."@en ;
+    skos:definition "Content is being lost now."@en .

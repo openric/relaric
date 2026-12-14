@@ -23,6 +23,7 @@ use App\Description\DeprecationService;
 use App\Description\InstantiationService;
 use App\Files\FileStore;
 use App\Models\Concept;
+use App\Models\ConditionReport;
 use App\Models\DescriptionValue;
 use App\Models\DuplicateDetection;
 use App\Models\DuplicateRule;
@@ -227,6 +228,10 @@ class Duplicates
                     }
                 }
             }
+            // Condition reports go with the unit kept; one on a carrier keeps naming the carrier that was examined.
+            $reports = ConditionReport::where('record_resource_id', $other->id)->get();
+            $reports->each(fn (ConditionReport $r) => $r->update(['record_resource_id' => $kept->id]));
+            $moved['condition reports'] = $reports->count();
             $moved['relations'] = 0;
             foreach (['source', 'target', 'context'] as $side) {
                 foreach (Relation::where([$side.'_table' => 'record_resources', $side.'_id' => $other->id])->get() as $relation) {

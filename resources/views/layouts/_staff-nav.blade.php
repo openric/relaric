@@ -58,6 +58,7 @@
                 'reports.builder.index' => [__('Report builder'), $user->mayAnywhere('read', 'description'), 'reports.builder.*'],
                 'iiif-collections.index' => [__('IIIF collections'), $user->mayAnywhere('publish', 'description'), 'iiif-collections.*'],
                 'iiif-validation.index' => [__('IIIF validation'), $user->mayAnywhere('publish', 'description'), 'iiif-validation.*'],
+                'condition.index' => [__('Condition checks'), $user->mayAnywhere('update', 'description'), 'condition.*'],
                 'embargoes.index' => [__('Embargoes'), $user->mayAnywhere('update', 'description'), 'embargoes.*'],
                 'retention.index' => [__('Records management'), $user->mayAnywhere('delete', 'description'), 'retention.*|disposals.*|records-management.*'],
                 'duplicates.index' => [__('Duplicate descriptions'), $user->mayAnywhere('delete', 'description'), 'duplicates.*'],

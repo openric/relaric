@@ -133,6 +133,7 @@
         @if($custody->isNotEmpty())@include('records._custody', ['steps' => $custody, 'languages' => \App\Support\Vocab::languages()])@else<p>{{ __('No provenance entries yet.') }}</p>@endif
         <p><a href="{{ route('records.provenance', $record) }}">{{ $canUpdate ? __('Manage provenance') : __('Full provenance') }}</a></p>
     </section>
+    @if($canUpdate)@include('condition._summary', ['record' => $record])@endif
     @include('description._rights', ['subject' => $record, 'kind' => 'records', 'canUpdate' => $canUpdate])
     @include('records._embargoes', ['record' => $record, 'canUpdate' => $canUpdate])
     @if(auth()->user()->hasPermission(\App\Support\Vocab::permission('manage-privacy')))@include('records._privacy', ['record' => $record])@endif

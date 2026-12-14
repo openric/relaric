@@ -1,0 +1,44 @@
+# OpenRiC Workspace - OpenRiC Workspace Condition Treatment Priorities.
+# Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
+# SPDX-License-Identifier: AGPL-3.0-or-later
+#
+# How soon a record needs treatment.
+
+@prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix v:       <https://workspace.openric.org/vocab/condition-priority/> .
+
+v: a skos:ConceptScheme ;
+    dcterms:title "OpenRiC Workspace Condition Treatment Priorities"@en ;
+    dcterms:description "How soon a record needs treatment."@en ;
+    dcterms:issued "2026-12-14"^^xsd:date ;
+    skos:hasTopConcept v:low, v:normal, v:high, v:urgent .
+
+v:low a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Low"@en, "Laag"@af ;
+    skos:scopeNote "Not a RiC-O term: how soon treatment is needed, after Heratio's priority dropdown (ADR 0030)."@en ;
+    skos:definition "Can wait."@en .
+
+v:normal a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Normal"@en, "Normaal"@af ;
+    skos:scopeNote "Not a RiC-O term: how soon treatment is needed, after Heratio's priority dropdown (ADR 0030)."@en ;
+    skos:definition "In the ordinary course of work."@en .
+
+v:high a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "High"@en, "Hoog"@af ;
+    skos:scopeNote "Not a RiC-O term: how soon treatment is needed, after Heratio's priority dropdown (ADR 0030)."@en ;
+    skos:definition "Before other work."@en .
+
+v:urgent a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Urgent"@en, "Dringend"@af ;
+    skos:scopeNote "Not a RiC-O term: how soon treatment is needed, after Heratio's priority dropdown (ADR 0030)."@en ;
+    skos:definition "At once, or more will be lost."@en .

@@ -30,6 +30,7 @@ use App\Http\Controllers\ClearanceController;
 use App\Http\Controllers\ClipboardController;
 use App\Http\Controllers\CommunityLabelController;
 use App\Http\Controllers\ConceptController;
+use App\Http\Controllers\ConditionController;
 use App\Http\Controllers\CspReportController;
 use App\Http\Controllers\CustomFieldController;
 use App\Http\Controllers\DateController;
@@ -177,7 +178,7 @@ Route::get('/branding/logo', [SettingsController::class, 'logo'])->name('brandin
 Route::get('/api/iiif/workspace', fn () => response()->json(['data' => []]))->name('iiif.workspaces');
 
 // Persistent IRIs resolve, for anyone: the controller sends a page only to those signed in.
-Route::get('/{segment}/{id}', [IriController::class, 'resolve'])->where(['segment' => 'record|agent|repository|activity|place|concept|instantiation|accession|agreement|provenance|rule|proxy|lens|lens-result', 'id' => '[0-9a-f-]{36}'])->name('iri');
+Route::get('/{segment}/{id}', [IriController::class, 'resolve'])->where(['segment' => 'record|agent|repository|activity|place|concept|instantiation|accession|agreement|provenance|rule|proxy|lens|lens-result|condition-report', 'id' => '[0-9a-f-]{36}'])->name('iri');
 
 // The clipboard (Heratio's): for anyone; it holds only what the reader may see.
 Route::prefix('clipboard')->name('clipboard.')->middleware('throttle:120,1')->group(function () {
@@ -511,6 +512,17 @@ Route::middleware(['auth', 'active'])->group(function () {
         // What each format leaves out of the unit (roadmap phase 23b).
         Route::get('/{record}/export/left-out.json', [ExportController::class, 'loss'])->name('export.loss');
         Route::get('/{record}/export/{format}', [ExportController::class, 'download'])->where('format', 'ead|ead3|csv|dc|mods|mets|premis')->name('export.download');
+        // Condition reports (openric/workspace#20, ADR 0030); the controller asks update for every one.
+        Route::get('/{record}/condition', [ConditionController::class, 'record'])->name('condition');
+        Route::post('/{record}/condition', [ConditionController::class, 'store'])->name('condition.store');
+        Route::get('/{record}/condition/{report}', [ConditionController::class, 'show'])->whereUuid('report')->name('condition.show');
+        Route::post('/{record}/condition/{report}', [ConditionController::class, 'update'])->whereUuid('report')->name('condition.update');
+        Route::post('/{record}/condition/{report}/remove', [ConditionController::class, 'destroy'])->whereUuid('report')->name('condition.destroy');
+        Route::post('/{record}/condition/{report}/damage', [ConditionController::class, 'damage'])->whereUuid('report')->name('condition.damage.store');
+        Route::post('/{record}/condition/{report}/damage/{damage}/remove', [ConditionController::class, 'removeDamage'])->whereUuid(['report', 'damage'])->name('condition.damage.destroy');
+        Route::post('/{record}/condition/{report}/photographs', [ConditionController::class, 'photo'])->whereUuid('report')->name('condition.photographs.store');
+        Route::get('/{record}/condition/{report}/photographs/{photo}', [ConditionController::class, 'showPhoto'])->whereUuid(['report', 'photo'])->name('condition.photographs.show');
+        Route::post('/{record}/condition/{report}/photographs/{photo}/remove', [ConditionController::class, 'removePhoto'])->whereUuid(['report', 'photo'])->name('condition.photographs.destroy');
         // Provenance and custody history (roadmap phase 9e; Heratio's provenance); the controller checks update to change it.
         Route::get('/{record}/publish-readiness', [WorkflowQueueController::class, 'readiness'])->name('publish-readiness');
         Route::get('/{record}/provenance', [ProvenanceController::class, 'index'])->name('provenance');
@@ -1644,6 +1656,8 @@ Route::middleware(['auth', 'active'])->group(function () {
     Route::get('/clearance-requests', [ClearanceController::class, 'requestForm'])->name('clearance.request');
     Route::post('/clearance-requests', [ClearanceController::class, 'submitRequest'])->name('clearance.request.submit');
     // Embargoes on units of description (roadmap phase 13a, ADR 0015).
+    // What is due for a condition check or at risk (openric/workspace#20).
+    Route::get('/condition', [ConditionController::class, 'index'])->name('condition.index');
     Route::get('/embargoes', [EmbargoController::class, 'index'])->name('embargoes.index');
     Route::prefix('records/{record}/embargoes')->name('records.embargoes.')->whereUuid(['record', 'embargo', 'exception'])->group(function () {
         Route::post('/', [EmbargoController::class, 'store'])->name('store');

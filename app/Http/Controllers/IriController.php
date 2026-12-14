@@ -17,6 +17,7 @@ use App\Models\Activity;
 use App\Models\Agent;
 use App\Models\Agreement;
 use App\Models\Concept;
+use App\Models\ConditionReport;
 use App\Models\Instantiation;
 use App\Models\LensDefinition;
 use App\Models\LensEdition;
@@ -46,6 +47,8 @@ class IriController extends Controller
         Agreement::IRI_SEGMENT => [Agreement::class, 'agreements.show', null],
         // A step of a provenance chain: its record's provenance page, at the step.
         ProvenanceEntry::IRI_SEGMENT => [ProvenanceEntry::class, 'records.provenance', null],
+        // A condition report, for staff only: its page checks who asks (ADR 0030).
+        ConditionReport::IRI_SEGMENT => [ConditionReport::class, 'records.condition', null],
         // A unit's proxy in a record set besides its parent: the record set it stands in (roadmap phase 24).
         RecordMembership::IRI_SEGMENT => [RecordMembership::class, 'records.show', 'api.record'],
         // A contextual lens, which is no entity of the catalogue: its page (ADR 0026).
@@ -86,6 +89,10 @@ class IriController extends Controller
 
         if ($entity instanceof ProvenanceEntry) {
             $target = route('records.provenance', $entity->record_resource_id).'#step-'.$entity->id;
+        }
+
+        if ($entity instanceof ConditionReport) {
+            $target = route('records.condition.show', [$entity->record_resource_id, $entity->id]);
         }
 
         return redirect($target, 303)->header('Vary', 'Accept');

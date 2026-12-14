@@ -13,7 +13,7 @@ Turning an experimental module off hides it; it never deletes what was made with
 | Area | What it covers |
 |---|---|
 | Description | Archival descriptions (record sets, records, record parts) with their tree, versions, dates, identifiers, names and relations; authority records; activities and functions; rules and mandates; places; repositories; instantiations and their files, with viewing copies, IIIF manifests and the viewer; taxonomies and the vocabularies |
-| Management | Accessions, donors and agreements; vendors; containers and physical storage; rights; embargoes; records management (file plan, retention and disposal); duplicates; alternative text; the review queue of proposals |
+| Management | Accessions, donors and agreements; vendors; containers and physical storage; condition reports; rights; embargoes; records management (file plan, retention and disposal); duplicates; alternative text; the review queue of proposals |
 | Workflow | Tasks, pools, queues, publish gates |
 | Import and export | EAD 2002, EAD3, EAC-CPF, EAC-F, CSV, Dublin Core, MODS, METS, PREMIS, RiC-O; spreadsheets with column mapping |
 | Reports | Overview, data quality, usage statistics, the report builder |

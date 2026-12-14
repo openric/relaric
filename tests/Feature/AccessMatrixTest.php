@@ -24,6 +24,7 @@ use App\Description\AccessionService;
 use App\Description\ActivityService;
 use App\Description\AgentService;
 use App\Description\AgreementService;
+use App\Description\ConditionReports;
 use App\Description\ContactPointService;
 use App\Description\DateService;
 use App\Description\IdentifierService;
@@ -298,6 +299,8 @@ class AccessMatrixTest extends TestCase
         $make('finding aid reading', fn () => InventoryReading::create(['inventory_edition_id' => InventoryEdition::create(['institution_id' => $institution->id, 'record_resource_id' => $fonds->id,
             'sha256' => str_repeat('a', 64), 'created_at' => now()])->id, 'record_resource_id' => $letter->id, 'element_id' => Concept::where('iri', Vocab::BASE.'description-element/scope-and-content')->value('id'),
             'language' => 'en', 'value' => 'About the bridge', 'locator' => 'c01 Letter', 'created_at' => now()]));
+        $make('condition report', fn () => [$report = app(ConditionReports::class)->save($letter, null, ['examined_on' => '2026-12-01', 'examiner' => 'P. Naidoo', 'grade' => 'good'], $admin),
+            app(ConditionReports::class)->addDamage($report, ['type' => 'tear'], $admin), app(ConditionReports::class)->addPhoto($report, $path, 'letter.png', 'general', 'The letter', $admin)]);
         $make('lens', fn () => [$lens = app(Lenses::class)->save($admin, ['schemaVersion' => '1', 'title' => 'The letter and its author', 'purpose' => '', 'seeds' => [$letter->iri],
             'predicates' => [LensDefinition::iri('rico:hasCreator')], 'direction' => 'both', 'depth' => 1, 'assertionKinds' => ['documented'], 'reviewStatuses' => ['accepted']], 'research'),
             $run = app(Lenses::class)->run($lens, $admin), app(Editions::class)->freeze($admin, $run, 'The letter and its author', 'Beheerder, A', 'private')]);

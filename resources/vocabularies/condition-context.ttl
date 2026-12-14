@@ -1,0 +1,93 @@
+# OpenRiC Workspace - OpenRiC Workspace Condition Report Contexts.
+# Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
+# SPDX-License-Identifier: AGPL-3.0-or-later
+#
+# Why the condition of a record was examined.
+
+@prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix v:       <https://workspace.openric.org/vocab/condition-context/> .
+
+v: a skos:ConceptScheme ;
+    dcterms:title "OpenRiC Workspace Condition Report Contexts"@en ;
+    dcterms:description "Why the condition of a record was examined."@en ;
+    dcterms:issued "2026-12-14"^^xsd:date ;
+    skos:hasTopConcept v:routine, v:acquisition, v:conservation, v:storage, v:transit, v:digitisation, v:reading-room, v:incident, v:insurance, v:audit, v:other .
+
+v:routine a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Routine check"@en, "Roetinekontrole"@af ;
+    skos:scopeNote "Not a RiC-O term: why a condition report was made, after Heratio's condition_report_context dropdown (ADR 0030)."@en ;
+    skos:definition "A check made as part of ordinary care."@en .
+
+v:acquisition a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "On arrival"@en, "By aankoms"@af ;
+    skos:scopeNote "Not a RiC-O term: why a condition report was made, after Heratio's condition_report_context dropdown (ADR 0030)."@en ;
+    skos:definition "Examined when the material came in."@en .
+
+v:conservation a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Before or after treatment"@en, "Voor of na behandeling"@af ;
+    skos:scopeNote "Not a RiC-O term: why a condition report was made, after Heratio's condition_report_context dropdown (ADR 0030)."@en ;
+    skos:definition "Examined because of conservation work."@en .
+
+v:storage a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Storage"@en, "Berging"@af ;
+    skos:scopeNote "Not a RiC-O term: why a condition report was made, after Heratio's condition_report_context dropdown (ADR 0030)."@en ;
+    skos:definition "Examined because of where or how it is kept."@en .
+
+v:transit a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Move or transport"@en, "Verskuiwing of vervoer"@af ;
+    skos:scopeNote "Not a RiC-O term: why a condition report was made, after Heratio's condition_report_context dropdown (ADR 0030)."@en ;
+    skos:definition "Examined before or after it was moved."@en .
+
+v:digitisation a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Before digitisation"@en, "Voor digitalisering"@af ;
+    skos:scopeNote "Not a RiC-O term: why a condition report was made, after Heratio's condition_report_context dropdown (ADR 0030)."@en ;
+    skos:definition "Examined to see whether it can be handled and scanned."@en .
+
+v:reading-room a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "After use in the reading room"@en, "Na gebruik in die leeskamer"@af ;
+    skos:scopeNote "Not a RiC-O term: why a condition report was made, after Heratio's condition_report_context dropdown (ADR 0030)."@en ;
+    skos:definition "Examined when it came back from a reader."@en .
+
+v:incident a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Incident"@en, "Voorval"@af ;
+    skos:scopeNote "Not a RiC-O term: why a condition report was made, after Heratio's condition_report_context dropdown (ADR 0030)."@en ;
+    skos:definition "Examined after a leak, fire, pest or other incident."@en .
+
+v:insurance a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Insurance"@en, "Versekering"@af ;
+    skos:scopeNote "Not a RiC-O term: why a condition report was made, after Heratio's condition_report_context dropdown (ADR 0030)."@en ;
+    skos:definition "Examined for an insurer."@en .
+
+v:audit a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Audit"@en, "Oudit"@af ;
+    skos:scopeNote "Not a RiC-O term: why a condition report was made, after Heratio's condition_report_context dropdown (ADR 0030)."@en ;
+    skos:definition "Examined for an audit of the holdings."@en .
+
+v:other a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Other"@en, "Ander"@af ;
+    skos:scopeNote "Not a RiC-O term: why a condition report was made, after Heratio's condition_report_context dropdown (ADR 0030)."@en ;
+    skos:definition "Any other reason."@en .
