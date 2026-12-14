@@ -97,6 +97,8 @@ The pilot is ready after 28e (lenses that can be defined, run, kept and seen saf
 
 ## Decisions for Dr Johan Pieterse
 
+Answered on 11 December 2026: the freeze is waived for phase 28; public lenses come in the first lens release; the lens terms are raised in openric/spec. The questions as they were asked:
+
 1. **The feature freeze.** The freeze was waived for the openric.org pages only. 28b onwards are features: build them on a branch and hold them until the freeze lifts, or waive it for phase 28.
 2. **Public lenses in the first release, or staff only?** Staff only is smaller and safer; public lenses need the published-store path as well.
 3. **Where the lens terms live.** Proposed: `openricx:Lens`, `openricx:LensExecution`, `openricx:LensResult` in the OpenRiC namespace, raised in openric/spec before 28h.
