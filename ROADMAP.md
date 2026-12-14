@@ -13,17 +13,17 @@ From the OpenRiC Workspace specification and delivery plan of 18 October 2026 (d
 
 ## Delivery gates
 
-Nobody marks a gate passed without named signatories and stored evidence.
+Nobody marks a gate passed without named signatories and stored evidence. No gate has been passed. The status below, brought up to date on 15 December 2026, says what evidence exists and what is missing; the steps to V1.0 are in [the V1.0 plan](docs/plans/2026-12-15-v1.0.md).
 
 | Gate | Pass evidence | Status |
 |---|---|---|
 | G0, programme authorisation | Named leads; the Workspace name; release definitions; scope exclusions; pilot candidate; priorities. | Open: name decided ("OpenRiC Workspace"), release definitions above; leads and pilot candidate not named |
 | S, Standard acceptance | The OpenRiC S-GATE: versioned specification, profile register, independent fixtures, documented deviations, formal acceptance. | Open: baseline set at OpenRiC v0.48.0 (19 October 2026); external review and sign-off pending |
-| G1, legal and architecture baseline | Pinned Heratio commit, inventory and rights ledger, prohibited-copy list, architecture decision records, database choice and spike, logical model. | Not started |
-| G2, end-to-end proof (V0.1) | Independent installation, scripted demonstration, relations with provenance, multilingual values, safe files, review and publish, browse and search, validated export, backup and restore. | Not started |
-| G3, migration feasibility | A difficult Heratio sample reconciled; identifiers, relations, access rules and translations assessed; unsupported mappings explicit. | Not started |
-| G4, controlled pilot (V0.5) | Usability, representative data, accessibility, logging, disaster-recovery rehearsal, access-control negative tests. | Not started |
-| G5, production release (V1.0) | Accepted workflow, security and accessibility review, full restore, supported import, conformance report, SBOM and licences, runbooks. | Not started |
+| G1, legal and architecture baseline | Pinned Heratio commit, inventory and rights ledger, prohibited-copy list, architecture decision records, database choice and spike, logical model. | In progress: source audit at a pinned commit (draft), provenance of copied code, 30 decision records and the logical model exist. Missing: review and sign-off |
+| G2, end-to-end proof (V0.1) | Independent installation, scripted demonstration, relations with provenance, multilingual values, safe files, review and publish, browse and search, validated export, backup and restore. | In progress: the functions are built and tested, the installer runs in CI, and a full restore was done by the developers on 9 November 2026. Missing: an installation by someone else, the demonstration accepted by archivists, sign-off |
+| G3, migration feasibility | A difficult Heratio sample reconciled; identifiers, relations, access rules and translations assessed; unsupported mappings explicit. | On hold (15 December 2026): no full, difficult Heratio export yet |
+| G4, controlled pilot (V0.5) | Usability, representative data, accessibility, logging, disaster-recovery rehearsal, access-control negative tests. | In progress: automated accessibility checks, monitoring and access-control negative tests run. Missing: a pilot with archivists and their data |
+| G5, production release (V1.0) | Accepted workflow, security and accessibility review, full restore, supported import, conformance report, SBOM and licences, runbooks. | In progress: SBOM made in CI, runbooks in `deploy/runbooks`, capacity tested at 100,000 units (v0.0.145). Missing: see the V1.0 plan |
 | G6, expansion (V2.0+) | Demand evidence, domain discovery, compatibility and migration story, module boundaries. | Not started |
 
 ## Implementation and the S-GATE

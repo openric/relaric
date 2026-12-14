@@ -1,6 +1,6 @@
 # Security policy
 
-The Workspace is in development and has no release yet. It does have application code, a public development instance at [workspace.openric.org](https://workspace.openric.org) and a public API, so security problems in it are real and we want to hear about them.
+The Workspace is in development. Its releases (v0.0.x) are development releases, not yet meant for an archive's real records. They do run as a public development instance at [workspace.openric.org](https://workspace.openric.org) with a public API, so security problems in them are real and we want to hear about them.
 
 ## Reporting a vulnerability
 
@@ -21,7 +21,7 @@ The development instance holds demonstration data only. Read-only checks against
 
 ## Supported versions
 
-There is one line of development, from `main`. Fixes go into the next release; older releases do not get backported fixes. Until V0.1 the Workspace is not supported for production data at all (see [ROADMAP.md](ROADMAP.md)).
+There is one line of development, from `main`. Fixes go into the next release; older releases do not get backported fixes. Until V1.0 the Workspace is not supported for production data (see [ROADMAP.md](ROADMAP.md)). Published advisories are under [Security advisories](https://github.com/openric/workspace/security/advisories); each names the release that fixes it.
 
 ## What the Workspace does now
 
@@ -33,4 +33,4 @@ Every HTML page sends a Content-Security-Policy, enforced since v0.0.181: script
 
 An external review on 1 November 2026 found no exploitable problem, but rightly pointed out that the controls above were not proven by tests that try what must be refused. Those tests now run in CI on every release and refuse it when they fail: another institution, unpublished, embargoed and classified records through every public surface (`PublicAccessMatrixTest`, `AccessMatrixTest`), and, since v0.0.179, the adversarial set the audit of 8 November 2026 asked for: every token link and IIIF token across institutions, caches, derived images, background jobs, crafted archives, SVG, PDF, Office and XML files, and requests the server could be made to send into its own network (`AdversarialLinksTest`, `AdversarialFilesTest`, `AdversarialOutboundTest`, `ModulesTest`).
 
-They are our own tests, so they find what we thought of. An independent security tester, an outside installer and a working archivist are the next step; the packs they work from are in `governance/packs/`, and the security tester's says what our tests cover and where we would look next. Backup and a witnessed restore remain a condition of V0.1 sign-off.
+They are our own tests, so they find what we thought of. An independent security tester, an outside installer and a working archivist are the next step; the packs they work from are in `governance/packs/`, and the security tester's says what our tests cover and where we would look next. A backup of the development instance was restored in full on a fresh installation on 9 November 2026 ([runbook](deploy/runbooks/restoring.md)); a restore witnessed by someone outside the project remains a condition of V0.1 sign-off.
