@@ -7598,5 +7598,7 @@
     "Correct or remove this report": "Maak hierdie verslag reg of verwyder dit",
     "Correct a mistake here. When it was examined again, make another report, so that the earlier one is kept.": "Maak 'n fout hier reg. As dit weer ondersoek is, maak nog 'n verslag, sodat die vorige een bewaar bly.",
     "Correct the report": "Maak die verslag reg",
-    "Only for a report made by mistake. The audit log keeps that it was there.": "Net vir 'n verslag wat per ongeluk gemaak is. Die ouditlog hou dat dit daar was."
+    "Only for a report made by mistake. The audit log keeps that it was there.": "Net vir 'n verslag wat per ongeluk gemaak is. Die ouditlog hou dat dit daar was.",
+    "The one to be merged away has an embargo, a classification, a redaction, a community label or permissions of its own, which the unit kept would not have. Keep that one, or settle this first.": "Die een wat sou verdwyn, het 'n embargo, 'n klassifikasie, 'n redigering, 'n gemeenskapsetiket of toestemmings van sy eie, wat die eenheid wat bly nie sou hê nie. Behou daardie een, of handel dit eers af.",
+    "it is classified by a unit above it, which it would leave; classify the unit itself first, or declassify it": "dit is geklassifiseer deur 'n eenheid bo dit, wat dit sou verlaat; klassifiseer eers die eenheid self, of deklassifiseer dit"
 }

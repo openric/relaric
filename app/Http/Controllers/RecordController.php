@@ -38,6 +38,7 @@ use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
 use Illuminate\Support\Collection;
 use Illuminate\Support\Facades\DB;
+use Illuminate\Support\Str;
 use Illuminate\Validation\Rule;
 use Illuminate\View\View;
 use InvalidArgumentException;
@@ -432,6 +433,8 @@ class RecordController extends Controller
         } catch (QueryException $e) {
             // The database refuses a cycle; the form never offers one, so this is a stale page.
             return back()->withErrors(['parent' => 'It cannot move under itself or one of its own descendants.']);
+        } catch (InvalidArgumentException $e) {
+            return back()->withErrors(['parent' => Str::ucfirst($e->getMessage()).'.']);
         }
 
         return redirect()->route('records.show', $record)->with('status', __('Moved; its persistent IRI is unchanged.'));

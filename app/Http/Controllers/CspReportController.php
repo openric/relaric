@@ -21,13 +21,16 @@ class CspReportController extends Controller
         $body = substr((string) $request->getContent(), 0, 8192);
         $report = json_decode($body, true)['csp-report'] ?? null;
         if (is_array($report)) {
-            Log::warning('csp-report', array_map(fn ($v) => Str::limit((string) $v, 300), array_filter([
+            // Anyone may send one: a value that is no text or number is left out.
+            $report = array_filter($report, is_scalar(...));
+            $entry = array_map(fn ($v) => Str::limit((string) $v, 300), array_filter([
                 'page' => $report['document-uri'] ?? null,
                 'directive' => $report['effective-directive'] ?? $report['violated-directive'] ?? null,
                 'blocked' => $report['blocked-uri'] ?? null,
                 'source' => isset($report['source-file']) ? $report['source-file'].':'.($report['line-number'] ?? '') : null,
                 'sample' => $report['script-sample'] ?? null,
-            ], fn ($v) => $v !== null)));
+            ], fn ($v) => $v !== null));
+            $entry === [] || Log::warning('csp-report', $entry);
         }
 
         return response()->noContent();

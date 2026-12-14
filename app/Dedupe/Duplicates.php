@@ -22,14 +22,19 @@ use App\Audit\AuditLog;
 use App\Description\DeprecationService;
 use App\Description\InstantiationService;
 use App\Files\FileStore;
+use App\Models\CommunityLabel;
 use App\Models\Concept;
 use App\Models\ConditionReport;
 use App\Models\DescriptionValue;
 use App\Models\DuplicateDetection;
 use App\Models\DuplicateRule;
+use App\Models\Embargo;
 use App\Models\Identifier;
 use App\Models\Instantiation;
+use App\Models\InventoryEdition;
+use App\Models\InventoryReading;
 use App\Models\Name;
+use App\Models\RecordRedaction;
 use App\Models\RecordResource;
 use App\Models\Relation;
 use App\Models\RicDate;
@@ -37,7 +42,9 @@ use App\Models\User;
 use App\Relations\EntityKinds;
 use App\Relations\RelationService;
 use App\Retention\Declarations;
+use App\Rights\Clearances;
 use App\Support\Vocab;
+use Carbon\CarbonImmutable;
 use Illuminate\Support\Collection;
 use Illuminate\Support\Facades\DB;
 use InvalidArgumentException;
@@ -202,6 +209,9 @@ class Duplicates
         if (Declarations::locked($other)) {
             throw new InvalidArgumentException(__('It is declared a record; only its disposal, once cleared, may remove it.'));
         }
+        if ($this->guarded($other, $kept)) {
+            throw new InvalidArgumentException(__('The one to be merged away has an embargo, a classification, a redaction, a community label or permissions of its own, which the unit kept would not have. Keep that one, or settle this first.'));
+        }
         $moved = DB::transaction(fn () => AuditLog::actingAs($actor, function () use ($actor, $kept, $other) {
             app(DeprecationService::class)->record($other, 'merged into '.$kept->iri, $kept, $actor);
             $moved = [];
@@ -214,14 +224,15 @@ class Duplicates
             // An instantiation stays with the unit it instantiates (the database holds to it), so the kept unit is given
             // its own of each, from the same master file; the store keeps one copy of the bytes. The other's stay with it.
             $moved['instantiations'] = 0;
+            $copies = [];
             foreach (Instantiation::where('record_resource_id', $other->id)->whereNull('deleted_at')->with('files.use', 'availability')->get() as $carrier) {
                 $master = $carrier->files->first(fn ($f) => $f->use->notation === 'master');
                 if ($master && is_file($stored = app(FileStore::class)->path($master->storage_path))) {
                     $copy = tempnam(sys_get_temp_dir(), 'merge');
                     copy($stored, $copy);
                     try {
-                        app(InstantiationService::class)->upload($kept, $copy, $master->original_name, $carrier->names->first()?->language ?? 'en',
-                            (string) EntityKinds::label($carrier), $master->sha256, $carrier->availability?->notation ?? 'online', $actor);
+                        $copies[$carrier->id] = app(InstantiationService::class)->upload($kept, $copy, $master->original_name, $carrier->names->first()?->language ?? 'en',
+                            (string) EntityKinds::label($carrier), $master->sha256, $carrier->availability?->notation ?? 'online', $actor)->id;
                         $moved['instantiations']++;
                     } finally {
                         @unlink($copy);
@@ -232,6 +243,15 @@ class Duplicates
             $reports = ConditionReport::where('record_resource_id', $other->id)->get();
             $reports->each(fn (ConditionReport $r) => $r->update(['record_resource_id' => $kept->id]));
             $moved['condition reports'] = $reports->count();
+            // So does what the kept finding aids say of it; and where it is a finding aid itself, its editions.
+            foreach (InventoryReading::where('record_resource_id', $other->id)->get() as $reading) {
+                InventoryReading::where(['record_resource_id' => $kept->id] + $reading->only(['inventory_edition_id', 'element_id', 'language']))->exists()
+                    || $reading->update(['record_resource_id' => $kept->id]);
+            }
+            foreach (InventoryEdition::where('record_resource_id', $other->id)->get() as $edition) {
+                InventoryEdition::where(['record_resource_id' => $kept->id, 'sha256' => $edition->sha256])->exists()
+                    || $edition->update(['record_resource_id' => $kept->id, 'instantiation_id' => $copies[$edition->instantiation_id] ?? $edition->instantiation_id]);
+            }
             $moved['relations'] = 0;
             foreach (['source', 'target', 'context'] as $side) {
                 foreach (Relation::where([$side.'_table' => 'record_resources', $side.'_id' => $other->id])->get() as $relation) {
@@ -289,6 +309,19 @@ class Duplicates
                 'review_notes' => __('One was merged into :iri', ['iri' => $kept->iri])]);
 
         return $moved;
+    }
+
+    /** Is the unit kept from some readers by something that does not go with its contents when it is merged into the other? */
+    private function guarded(RecordResource $unit, RecordResource $into): bool
+    {
+        $class = app(Clearances::class)->effective($unit);
+
+        return ($class && $class->level->level > 0 && $class->record_resource_id !== app(Clearances::class)->effective($into)?->record_resource_id)
+            || Embargo::where('record_resource_id', $unit->id)->whereNull('lifted_at')
+                ->where(fn ($q) => $q->whereNull('ends_on')->orWhere('ends_on', '>=', CarbonImmutable::now(config('workspace.timezone'))->toDateString()))->exists()
+            || RecordRedaction::where('record_resource_id', $unit->id)->exists()
+            || CommunityLabel::where(['subject_table' => 'record_resources', 'subject_id' => $unit->id])->exists()
+            || DB::table('permissions')->where('subject_id', $unit->id)->exists();
     }
 
     public static function normalise(string $text): string

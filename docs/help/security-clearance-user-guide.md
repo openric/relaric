@@ -39,6 +39,8 @@ On a unit of description, choose its level and its compartments. Where the level
 
 A classified record, its files and its hits in a search reach only an account cleared to its level and into every compartment it is in. The public never sees a classified record, in the catalogue or in any open interface, whatever its publication state.
 
+A unit classified only through a unit above it cannot be moved out from under it, since it would then be open to everyone. Classify the unit itself first, or declassify it.
+
 ## Requests for access
 
 Someone not cleared can **ask** for access to one classified record, naming it by its persistent IRI. Requests wait under **Requests for access**, with their priority, until someone who administers the institution grants access for a number of hours, or denies it. Your own clearance, and your requests, are shown on the same screen.

@@ -18,6 +18,7 @@ use App\Models\RecordWatermark;
 use App\Models\Repository;
 use App\Models\User;
 use App\Relations\EntityKinds;
+use App\Rights\Clearances;
 use App\Rights\Embargoes;
 use App\Support\Vocab;
 use Illuminate\Database\Eloquent\Builder;
@@ -191,6 +192,14 @@ class RecordService
     {
         if ($parent !== null && $parent->institution_id !== $record->institution_id) {
             throw new InvalidArgumentException(__('a unit can only move within its institution'));
+        }
+        // A classification that comes from a unit above would be left behind without a word.
+        $class = app(Clearances::class)->effective($record);
+        if ($class && $class->level->level > 0 && $class->record_resource_id !== $record->id) {
+            $there = $parent ? app(Clearances::class)->effective($parent) : null;
+            if ($there === null || ! $there->inherit_to_children || $there->record_resource_id !== $class->record_resource_id) {
+                throw new InvalidArgumentException(__('it is classified by a unit above it, which it would leave; classify the unit itself first, or declassify it'));
+            }
         }
         DB::transaction(fn () => AuditLog::actingAs($actor, fn () => $record->update([
             'parent_id' => $parent?->id,

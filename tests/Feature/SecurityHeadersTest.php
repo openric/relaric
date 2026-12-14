@@ -65,6 +65,7 @@ class SecurityHeadersTest extends TestCase
         Log::shouldHaveReceived('warning')->once()->withArgs(fn ($message, $context) => $message === 'csp-report'
             && $context['directive'] === 'script-src-attr' && $context['source'] === 'https://riverside.example.org/discover:12' && mb_strlen($context['sample']) <= 303);
         $this->call('POST', '/csp-report', [], [], [], ['CONTENT_TYPE' => 'application/json'], 'not json')->assertNoContent();
+        $this->call('POST', '/csp-report', [], [], [], ['CONTENT_TYPE' => 'application/json'], '{"csp-report":{"document-uri":["a"],"source-file":{"b":1},"line-number":[2]}}')->assertNoContent();
         Log::shouldHaveReceived('warning')->once();
     }
 

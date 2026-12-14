@@ -35,7 +35,7 @@ Give each rule a threshold between 0 and 1 where it uses one, switch it on or of
 
 Open a pair to **Compare** the two side by side: title, identifier, level, repository, dates, extent and scope and content, with what they share picked out. Then decide:
 
-- **Merge the other into it**: choose which one to keep. The units inside the other move under it, it is given its own copy of each of the other's digital copies, and the other's relations move across. The other is deprecated as merged, its IRI pointing to the one kept, so nothing that cited it breaks. Merging needs the right to change the one kept and to delete the other, and a unit declared a record cannot be merged away.
+- **Merge the other into it**: choose which one to keep. The units inside the other move under it, it is given its own copy of each of the other's digital copies, and the other's relations move across. The other is deprecated as merged, its IRI pointing to the one kept, so nothing that cited it breaks. Merging needs the right to change the one kept and to delete the other, and a unit declared a record cannot be merged away. Nor can one with an embargo, a classification, a redaction, a community label or permissions of its own: those do not pass to the other, so its contents would be open to more people. Keep that one, or settle the restriction first. What kept finding aids say of the other, and its condition reports, move too.
 - **Confirm, merge later**: mark them as duplicates without merging yet.
 - **Not duplicates**: say why they are different. The pair is not offered again.
 

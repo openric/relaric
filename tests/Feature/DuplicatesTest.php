@@ -15,12 +15,19 @@ use App\Description\InstantiationService;
 use App\Description\PublicationService;
 use App\Description\RecordService;
 use App\Description\RepositoryService;
+use App\Models\Concept;
 use App\Models\DuplicateDetection;
 use App\Models\Instantiation;
 use App\Models\Institution;
+use App\Models\InventoryEdition;
+use App\Models\InventoryReading;
 use App\Models\Name;
+use App\Models\RecordRedaction;
 use App\Models\RecordResource;
 use App\Models\User;
+use App\Privacy\Redaction;
+use App\Rights\Embargoes;
+use App\Support\Vocab;
 use App\Vocabulary\SkosImporter;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Tests\TestCase;
@@ -75,6 +82,9 @@ class DuplicatesTest extends TestCase
         app(PublicationService::class)->apply($twin, 'publish', null, false, $this->officer);
         $report = app(ConditionReports::class)->save($twin, null, ['examined_on' => '2026-01-05', 'examiner' => 'P. Naidoo', 'grade' => 'poor'], $this->officer);
 
+        $reading = InventoryReading::create(['inventory_edition_id' => InventoryEdition::create(['institution_id' => $this->institution->id, 'record_resource_id' => $fonds->id, 'sha256' => str_repeat('a', 64), 'created_at' => now()])->id,
+            'record_resource_id' => $twin->id, 'element_id' => Concept::where('iri', Vocab::BASE.'description-element/extent')->value('id'), 'language' => 'en', 'value' => '1 volume', 'locator' => 'c01', 'created_at' => now()]);
+
         // The default rules find the pair once: similar titles and similar identifiers both name it.
         $this->actingAs($this->officer)->post(route('duplicates.scan'))->assertSessionHasNoErrors();
         $pair = DuplicateDetection::sole();
@@ -89,6 +99,7 @@ class DuplicatesTest extends TestCase
         $this->assertSame($kept->id, $page->fresh()->parent_id);
         $this->assertSame(1, Instantiation::where('record_resource_id', $kept->id)->count(), 'its scan moved');
         $this->assertSame([$kept->id, $report->iri], [$report->fresh()->record_resource_id, $report->fresh()->iri], 'its condition report moved, under the same IRI');
+        $this->assertSame($kept->id, $reading->fresh()->record_resource_id, 'what a finding aid says of it moved');
         $this->assertSame('Minutes of the council.', $kept->fresh()->described('scope-and-content', ['en']));
         $this->assertTrue(Name::where(['subject_id' => $kept->id, 'value' => 'Minute Book 1902'])->whereHas('nameType', fn ($q) => $q->where('notation', 'other'))->exists());
         $this->assertContains('mb 1902', $kept->fresh()->identifiers->map->value->all());
@@ -98,6 +109,34 @@ class DuplicatesTest extends TestCase
         // The public asks for the merged unit's IRI and is told it is gone, and what took its place.
         $this->get('https://archives.example.org/api/ric/v1/records/'.$twin->id)->assertStatus(410)->assertSee($kept->iri);
         $this->actingAs($this->officer)->post(route('duplicates.step', [$pair, 'merge']), ['kept' => $kept->id])->assertSessionHasErrors('duplicates');
+    }
+
+    public function test_a_unit_kept_from_readers_is_not_merged_into_an_open_one(): void
+    {
+        $records = app(RecordService::class);
+        $holder = app(RepositoryService::class)->create($this->institution, 'Riverside Archives', 'en', 'RA');
+        $fonds = $records->create($this->institution, self::LEVEL.'fonds', 'Council records', 'en', null, $holder, 'C');
+        $open = $records->create($this->institution, self::LEVEL.'file', 'Letters received, 1902', 'en', $fonds, null, 'L-1');
+        $guarded = $records->create($this->institution, self::LEVEL.'file', 'Letters received, 1902', 'en', $fonds, null, 'L-2');
+        $this->actingAs($this->officer)->post(route('duplicates.scan'));
+        $pair = DuplicateDetection::sole();
+        $refused = function (string $why) use ($pair, $open, $guarded) {
+            $this->actingAs($this->officer)->post(route('duplicates.step', [$pair, 'merge']), ['kept' => $open->id])->assertSessionHasErrors('duplicates');
+            $this->assertNull($guarded->fresh()->deleted_at, $why);
+        };
+
+        $embargo = app(Embargoes::class)->impose($guarded, ['type' => 'full', 'starts_on' => now()->toDateString()], false, $this->officer)[0];
+        $refused('embargo');
+        app(Embargoes::class)->lift($embargo, null, $this->officer);
+
+        app(Redaction::class)->set($guarded, ['field' => 'title', 'type' => 'full', 'reason' => 'Names a child'], $this->officer);
+        $refused('redaction');
+        RecordRedaction::where('record_resource_id', $guarded->id)->delete();
+
+        // The one kept from readers may be the one kept; what it holds back it still holds back.
+        app(Embargoes::class)->impose($guarded, ['type' => 'full', 'starts_on' => now()->toDateString()], false, $this->officer);
+        $this->actingAs($this->officer)->post(route('duplicates.step', [$pair, 'merge']), ['kept' => $guarded->id])->assertSessionHasNoErrors();
+        $this->assertSame($guarded->id, $open->fresh()->merged_into_id);
     }
 
     public function test_a_pair_dismissed_stays_dismissed(): void

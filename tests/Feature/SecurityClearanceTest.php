@@ -128,6 +128,9 @@ class SecurityClearanceTest extends TestCase
         $this->actingAs($this->people['deputy'])->post(route('clearance.step', 'grant'), ['user_id' => $editor->id, 'level_id' => $this->level('CONFIDENTIAL')->id, 'expires_on' => '2026-12-31'])->assertSessionHasNoErrors();
         app(Clearances::class)::flush();
         $this->assertTrue(EntityKinds::readable($editor, $this->letter->fresh()));
+        // It does not leave the classified fonds unnoticed: moved out, it would be open to all.
+        $this->actingAs($editor)->post(route('records.move', $this->letter), ['parent' => null])->assertSessionHasErrors('parent');
+        $this->assertSame($this->fonds->id, $this->letter->fresh()->parent_id);
         $this->actingAs($editor)->get(route('records.show', $this->letter))->assertOk()->assertSee('Read in the strongroom only');
         $files = $this->scan->files()->with('use')->get()->keyBy(fn ($f) => $f->use->notation);
         $this->assertFalse(app(InstantiationService::class)->deliverable($editor, $files['master']));
