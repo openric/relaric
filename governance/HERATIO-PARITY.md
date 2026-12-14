@@ -7,7 +7,6 @@ Where each Heratio package stands in the OpenRiC Workspace. The end product has 
 - **Planned**: nothing yet; the phase brings it.
 - **Not carried**: decided against, for the reason given.
 - **Out of scope**: gallery, library, museum and digital asset management. Dr Johan Pieterse, 14 December 2026: the Workspace is to be Heratio without them, for archives only.
-- **Parked**: undecided. Condition reports, loans, heritage assets and their accounting (GRAP 103, IPSAS 45) and the NMMZ register came with those domains but can matter to an archive; his decision was asked for on 14 December 2026.
 
 Scope and size are from the G1 audit (`g1-heratio-packages-74239a1.csv`).
 
@@ -36,7 +35,7 @@ Scope and size are from the G1 audit (`g1-heratio-packages-74239a1.csv`).
 | `ahg-c2pa` | 17272 | V0.1 candidate | Planned | 17 (last) | `ahgC2paPlugin` | Moved to phase 17 with the AI services its manifests describe, on Dr Johan Pieterse's choice 1B of 3 November 2026 (ADR 0020) |
 | `ahg-cart` | 2166 | later: V1.0+ | Covered | 19a | `ahgCartPlugin` | The cart, the shop with PayFast, orders and paid downloads; with the shop closed, requests to publish (ADR 0017). Not Stripe, which Heratio never charges with |
 | `ahg-cdpa` | 2774 | later: jurisdiction | Covered | 18e | `ahgCDPAPlugin` | The Cyber and Data Protection Act as a jurisdiction of the privacy registers, with data controller licences and the Data Protection Officer's certificate and form DP2, from v0.0.101 (ADR 0016); a pack switched on in the settings |
-| `ahg-condition` | 1690 | later: V1.0+ | Parked | 21 | `ahgConditionPlugin` |  |
+| `ahg-condition` | 1690 | later: V1.0+ | Planned | after the freeze | `ahgConditionPlugin` | Condition reports, openric/workspace#20 |
 | `ahg-core` | 60173 | V0.1 candidate | Covered |  | `ahgAccessibilityPlugin`, `ahgCorePlugin` | Framework, not a function: the Workspace has its own (Laravel, PostgreSQL); its alternative text for images, with the worklist, is the instantiation's alternative-text element (v0.0.64) |
 | `ahg-custom-fields` | 1338 | later: V1.0+ | Covered | 22b | `ahgCustomFieldsPlugin` | The institution's own fields on five kinds of entity, from v0.0.107 (ADR 0020) |
 | `ahg-dacs-manage` | 1084 | V0.1 candidate | Covered |  | `ahgDacsManagePlugin`, `arDacsPlugin` | DACS display standard, from v0.0.76 |
@@ -65,7 +64,7 @@ Scope and size are from the G1 audit (`g1-heratio-packages-74239a1.csv`).
 | `ahg-graphql` | 764 | later: V1.0+ | Covered | 22c | `ahgGraphQLPlugin` | Read-only GraphQL over what the public may read, from v0.0.108 (ADR 0020) |
 | `ahg-harris-matrix` | 1343 | out: GLAM sector | Out of scope | 21 | none |  |
 | `ahg-help` | 5771 | later: V1.0+ | Done | 20b | `ahgHelpPlugin` | The Help Center: guides from Markdown with search, categories, sections, links, help in context, the system map and breakdown, from v0.0.124; 73 guides now, each phase adding its own (ADR 0024) |
-| `ahg-heritage-manage` | 12679 | V0.1 candidate | Parked | 21 | `ahgHeritagePlugin`, `ahgHeritageAccountingPlugin` | Heritage asset register and heritage accounting (GRAP 103 / IPSAS 45), with the museum domain; parked on 9 November 2026. Its public heritage portal is covered by the Workspace's own: the public catalogue and its ways in (v0.0.131), Sparnatural (v0.0.122), the landing page builder (phase 20), reviewed community contributions (v0.0.135), access requests and embargoes; not its leaderboard, trending or custodian batch pages. Unpark with `ahg-ipsas` if an institution must report heritage assets under GRAP 103 |
+| `ahg-heritage-manage` | 12679 | V0.1 candidate | Out of scope | 21 | `ahgHeritagePlugin`, `ahgHeritageAccountingPlugin` | Heritage asset register and heritage accounting (GRAP 103 / IPSAS 45), with the museum domain; parked on 9 November 2026. Its public heritage portal is covered by the Workspace's own: the public catalogue and its ways in (v0.0.131), Sparnatural (v0.0.122), the landing page builder (phase 20), reviewed community contributions (v0.0.135), access requests and embargoes; not its leaderboard, trending or custodian batch pages. Unpark with `ahg-ipsas` if an institution must report heritage assets under GRAP 103 |
 | `ahg-icip` | 6793 | later: jurisdiction | Partial | 18 | `ahgICIPPlugin` | Traditional Knowledge and Biocultural labels (v0.0.59); the rest of ICIP in phase 18 |
 | `ahg-iiif-collection` | 8745 | out: GLAM sector | Partial | 14 | `ahgIiifPlugin` | Presentation 3 manifests (PSIS's manifest, Heratio's audio and video canvases), fonds collections, curated collections, Change Discovery, Content State, the Mirador viewer and the IIIF-ready gate from v0.0.87 (14a, ADR 0014); Content Search 2.0, Auth Flow 2.0, saved viewer layouts and validation from v0.0.88 (14b); clearance levels on the probe from v0.0.101 (18c); sound and video lengths read by ffprobe and their viewing copies (Heratio's MediaDerivativeService) from v0.0.102; NER annotations in phase 17, 3D reports in phase 21 |
 | `ahg-image-ar` | 896 | out: GLAM sector | Out of scope | 21 | `ahgImageArPlugin` |  |
@@ -73,13 +72,13 @@ Scope and size are from the G1 audit (`g1-heratio-packages-74239a1.csv`).
 | `ahg-information-object-manage` | 47506 | V0.1 candidate | Covered | 9 | `ahgInformationObjectManagePlugin`, `ahgProvenancePlugin` | Records and record sets: ISAD(G), hierarchy, levels, instantiations, publication; provenance and custody history from v0.0.81 (9e) |
 | `ahg-ingest` | 5338 | later: V1.0+ | Covered | 22a | `ahgIngestPlugin` | The import with PSIS's ingest steps: spreadsheets, column mapping with kept mappings, ZIPs with their files, classification, undo, a BagIt bag, grid entry, from v0.0.106 (ADR 0020); OCR and AI processing in phase 17 |
 | `ahg-integrity` | 3078 | later: V1.0+ | Covered | 12a | `ahgIntegrityPlugin` | Fixity schedules, runs, the ledger and failures from v0.0.110 (ADR 0021); retention, holds and disposition are phase 13b's |
-| `ahg-ipsas` | 2129 | later: jurisdiction | Parked | 21 | `ahgIPSASPlugin` | With heritage accounting |
+| `ahg-ipsas` | 2129 | later: jurisdiction | Out of scope | 21 | `ahgIPSASPlugin` | The valuation of accessions is built (9d) and stays as it is; full heritage accounting is not carried |
 | `ahg-jobs` | 950 | later: V1.0+ | Covered | 5 | none | Background jobs and their screen (v0.0.63) |
 | `ahg-jobs-manage` | 691 | later: V1.0+ | Covered | 12a | `ahgJobsManagePlugin` | The jobs page since phase 5; failed queue jobs on the operations page from v0.0.110 (ADR 0021) |
 | `ahg-label` | 1383 | later: V1.0+ | Covered | 22a | `ahgLabelPlugin` | Templates and sheets for records and containers, Code 128 and QR drawn by the Workspace, from v0.0.106 (ADR 0020) |
 | `ahg-landing-page` | 3557 | later: V1.0+ | Done | 20a | `ahgLandingPagePlugin` | Landing pages of 20 kinds of block from what the public may read, the default one the catalogue's home, and users' dashboards, from v0.0.123 (ADR 0024) |
 | `ahg-library` | 45610 | out: GLAM sector | Out of scope | 21 | `ahgLibraryPlugin` |  |
-| `ahg-loan` | 3798 | out: GLAM sector | Parked | 21 | `ahgLoanPlugin` |  |
+| `ahg-loan` | 3798 | out: GLAM sector | Out of scope | 21 | `ahgLoanPlugin` | Loans between member institutions are built (16d) and stay as they are; the rest is not carried |
 | `ahg-marketing` | 726 | later: V1.0+ | Not carried | 20a | none | AHG's own sales pages for Heratio (a comparison with AtoM and a migration lead form into AHG's Workbench); an institution has no use for them (ADR 0024) |
 | `ahg-marketplace` | 19926 | out: GLAM sector | Not carried | 22 | `ahgMarketplacePlugin` | Selling items is not an archive's work; archives only to V1.0 (choice 1B, ADR 0020) |
 | `ahg-media-processing` | 2733 | V0.1 candidate | Partial | 5 | none | Reference copies and thumbnails in a job, made again on request, the institution's watermark on reference copies (v0.0.64); a watermark per object and by security classification in phase 18, audio and video previews and transcription later |
@@ -92,7 +91,7 @@ Scope and size are from the G1 audit (`g1-heratio-packages-74239a1.csv`).
 | `ahg-museum` | 7661 | out: GLAM sector | Out of scope | 21 | `ahgMuseumPlugin` |  |
 | `ahg-narssa` | 581 | later: jurisdiction | Covered | 18d | `ahgNARSSAPlugin` | Transfers packaged as EAD3, master files, a manifest and METS, from records or approved transfer disposals, from v0.0.101 (ADR 0016); with PSIS's SAHRA export permits; a pack switched on in the settings |
 | `ahg-naz` | 3600 | later: jurisdiction | Covered | 18e | `ahgNAZPlugin` | Closure periods and protected records kept as embargoes, research permits, records schedules and transfers, from v0.0.101 (ADR 0016); a pack switched on in the settings |
-| `ahg-nmmz` | 2666 | later: jurisdiction | Parked | 21 | `ahgNMMZPlugin` | Moved to phase 21 with the heritage objects it registers, by Dr Johan Pieterse on 2 November 2026 |
+| `ahg-nmmz` | 2666 | later: jurisdiction | Out of scope | 21 | `ahgNMMZPlugin` | Moved to phase 21 with the heritage objects it registers, by Dr Johan Pieterse on 2 November 2026 |
 | `ahg-oai` | 1847 | V0.1 candidate | Covered |  | `arOaiPlugin` | OAI-PMH, Export-Only profile |
 | `ahg-observability` | 1903 | later: V1.0+ | Covered | 12a | `ahgObservabilityPlugin` | Health figures as a page and Prometheus text from v0.0.110 (ADR 0021); no tracing or latency histograms |
 | `ahg-ocfl` | 3106 | later: V1.0+ | Done | 15b | `ahgOcflPlugin` | OCFL 1.1 as the one object store from v0.0.115, laid out by extension 0004, each version the whole object, objects purged at destruction (ADR 0022); the mirror to a second root is replication, in 15c |
