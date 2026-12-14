@@ -10,6 +10,7 @@ namespace Tests\Feature;
 
 use App\Access\RoleService;
 use App\Accounts\AccountService;
+use App\Description\ConditionReports;
 use App\Description\InstantiationService;
 use App\Description\PublicationService;
 use App\Description\RecordService;
@@ -72,6 +73,7 @@ class DuplicatesTest extends TestCase
         app(InstantiationService::class)->upload($twin, $path, 'minutes.pdf', 'en', 'Scan of the minute book', null, 'online', $this->officer);
         $records->create($this->institution, self::LEVEL.'file', 'Rates register, 1902', 'en', $fonds, null, 'RR-1902');
         app(PublicationService::class)->apply($twin, 'publish', null, false, $this->officer);
+        $report = app(ConditionReports::class)->save($twin, null, ['examined_on' => '2026-01-05', 'examiner' => 'P. Naidoo', 'grade' => 'poor'], $this->officer);
 
         // The default rules find the pair once: similar titles and similar identifiers both name it.
         $this->actingAs($this->officer)->post(route('duplicates.scan'))->assertSessionHasNoErrors();
@@ -86,6 +88,7 @@ class DuplicatesTest extends TestCase
         $this->actingAs($this->officer)->post(route('duplicates.step', [$pair, 'merge']), ['kept' => $kept->id])->assertRedirect(route('records.show', $kept));
         $this->assertSame($kept->id, $page->fresh()->parent_id);
         $this->assertSame(1, Instantiation::where('record_resource_id', $kept->id)->count(), 'its scan moved');
+        $this->assertSame([$kept->id, $report->iri], [$report->fresh()->record_resource_id, $report->fresh()->iri], 'its condition report moved, under the same IRI');
         $this->assertSame('Minutes of the council.', $kept->fresh()->described('scope-and-content', ['en']));
         $this->assertTrue(Name::where(['subject_id' => $kept->id, 'value' => 'Minute Book 1902'])->whereHas('nameType', fn ($q) => $q->where('notation', 'other'))->exists());
         $this->assertContains('mb 1902', $kept->fresh()->identifiers->map->value->all());
