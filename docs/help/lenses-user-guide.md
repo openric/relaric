@@ -50,6 +50,22 @@ A result is checked each time you open it. If something in it was withdrawn, emb
 
 **About this result** gives its identifier and a checksum, and the manifest can be downloaded. That shows whether the kept result is intact. It is not a copy of the catalogue as it stood.
 
+## Freezing a result to cite it
+
+A result under **Your runs** is yours, and it goes when the lens goes. To cite one, open it and choose **Freeze this result to cite it**. Give it a title, say who made it as it should be cited (*Surname, Given name*), and choose who may see it. It then has an address of its own that stays, even when the lens is revised or deleted or the account is closed.
+
+The page of a frozen result shows the graph and the table as before, and under **Cite this result** its citation. Download it for a reference manager as BibTeX, RIS, CSL-JSON or EndNote.
+
+- **It does not change.** When the catalogue changes, a new run may find something else; the frozen result still holds what was found that day. To cite the newer answer, freeze the newer run.
+- **It gives nobody a right to read.** It keeps identifiers, not descriptions. Each time it is opened it is checked against what that reader may read now. If something in it was embargoed or withdrawn since, its page says so and shows none of it. Its citation still works.
+- **It is not a copy of the catalogue.** You can show that the kept result is intact, by its checksum. You cannot replay the lens over the catalogue as it stood, and the page says so.
+
+**For the public.** On the page of a public lens, **What the public sees now** freezes the result as a visitor gets it. You need the permission to publish descriptions. A run of your own can also be shown to the public, if a visitor may read everything in it. Public ones are listed at `/discover/lenses`.
+
+**Who may see it** can be widened later, never narrowed, because someone may have cited it. To take one back, choose **Withdraw the result** and say why. Its address then says that it was withdrawn, when and why, and shows neither its title nor anything in it. That cannot be undone. One that only you could see can simply be deleted.
+
+**In a research project.** Give the frozen result's persistent IRI as the **Data** of an analysis result. The project's replication pack then holds the manifest, the rules of the lens, the checksum and the citation. One that you may not read, or that was withdrawn, is named as left out.
+
 ## Sharing
 
 Only you see a new lens. On its page you can share it with everyone who has an account, or, if you may publish descriptions, with the public. People you share it with get its title and its rules. They see what they themselves may read, so two people can run the same lens and rightly get different results; no page says that something was left out.

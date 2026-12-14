@@ -25,4 +25,9 @@
     </table>
     {{ $lenses->links() }}
     @endif
+    <h2>{{ __('Frozen results') }}</h2>
+    @if($editions->isEmpty())<p>{{ __('None yet.') }} {{ __('Run a lens, then freeze its result to cite it.') }}</p>@else
+    <ul>@foreach($editions as $e)<li><a href="{{ route('lenses.cited', $e) }}">{{ $e->withdrawn_at ? $e->iri : $e->title }}</a> <span class="meta">{{ $e->withdrawn_at ? __('Withdrawn') : $e->created_at->timezone(config('workspace.timezone'))->format('Y-m-d').', '.$e->sharing->label(\App\Support\Vocab::languages()) }}</span></li>@endforeach</ul>
+    {{ $editions->links() }}
+    @endif
 @endsection

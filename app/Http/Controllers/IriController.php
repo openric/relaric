@@ -19,6 +19,7 @@ use App\Models\Agreement;
 use App\Models\Concept;
 use App\Models\Instantiation;
 use App\Models\LensDefinition;
+use App\Models\LensEdition;
 use App\Models\Place;
 use App\Models\ProvenanceEntry;
 use App\Models\RecordMembership;
@@ -49,6 +50,8 @@ class IriController extends Controller
         RecordMembership::IRI_SEGMENT => [RecordMembership::class, 'records.show', 'api.record'],
         // A contextual lens, which is no entity of the catalogue: its page (ADR 0026).
         LensDefinition::IRI_SEGMENT => [LensDefinition::class, 'lenses.show', null],
+        // A lens's result frozen to be cited (ADR 0027).
+        LensEdition::IRI_SEGMENT => [LensEdition::class, 'lenses.cited', null],
     ];
 
     public function resolve(Request $request, string $segment, string $id): RedirectResponse
@@ -66,6 +69,9 @@ class IriController extends Controller
         }
         if ($entity instanceof LensDefinition) {
             return redirect($request->user() !== null ? route('lenses.show', $entity) : route('discover.lenses.show', $entity), 303);
+        }
+        if ($entity instanceof LensEdition) {
+            return redirect($request->user() !== null ? route('lenses.cited', $entity) : route('discover.lenses.cited', $entity), 303);
         }
         // An activity described as a function is served as one (Digital Object Linkage; roadmap phase 24).
         if ($entity instanceof Activity && $entity->is_function) {

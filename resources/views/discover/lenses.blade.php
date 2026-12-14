@@ -9,4 +9,10 @@
     <ul>@foreach($lenses as $lens)<li><a href="{{ route('discover.lenses.show', $lens) }}">{{ $lens->title }}</a> <span class="meta">{{ $lens->purpose->label(\App\Support\Vocab::languages()) }}</span></li>@endforeach</ul>
     {{ $lenses->links() }}
     @endif
+    @if($editions->isNotEmpty())
+    <h2>{{ __('Frozen results') }}</h2>
+    <p>{{ __('What a lens found on a given day, kept so that it can be cited.') }}</p>
+    <ul>@foreach($editions as $e)<li><a href="{{ route('discover.lenses.cited', $e) }}">{{ $e->title }}</a> <span class="meta">{{ $e->creator }}, {{ $e->created_at->timezone(config('workspace.timezone'))->format('Y-m-d') }}</span></li>@endforeach</ul>
+    {{ $editions->links() }}
+    @endif
 @endsection

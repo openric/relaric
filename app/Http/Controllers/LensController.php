@@ -7,6 +7,7 @@
 namespace App\Http\Controllers;
 
 use App\Audit\Crypto\JcsEncoder;
+use App\Discovery\Lens\Editions;
 use App\Discovery\Lens\LensDefinition;
 use App\Discovery\Lens\LensError;
 use App\Discovery\Lens\Lenses;
@@ -14,10 +15,13 @@ use App\Discovery\Lens\LensReader;
 use App\Discovery\Lens\LensView;
 use App\Models\Concept;
 use App\Models\LensDefinition as Lens;
+use App\Models\LensEdition;
 use App\Models\LensExecution;
 use App\Models\RecordResource;
+use App\Models\User;
 use App\Relations\EntityKinds;
 use App\Relations\RelationService;
+use App\Research\Citations;
 use App\Support\Vocab;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\RedirectResponse;
@@ -40,11 +44,12 @@ class LensController extends Controller
         'arrangement' => ['direction' => 'in', 'depth' => 3, 'predicates' => ['rico:isOrWasIncludedIn']],
     ];
 
-    public function __construct(private Lenses $lenses) {}
+    public function __construct(private Lenses $lenses, private Editions $editions) {}
 
     public function index(Request $request): View
     {
-        return view('lenses.index', ['lenses' => $this->lenses->visible($request->user()->institution, $request->user())->paginate(50), 'purposes' => $this->choices('lens-purpose')]);
+        return view('lenses.index', ['lenses' => $this->lenses->visible($request->user()->institution, $request->user())->paginate(50), 'purposes' => $this->choices('lens-purpose'),
+            'editions' => $this->editions->visible($request->user()->institution, $request->user())->paginate(50, pageName: 'frozen')]);
     }
 
     public function create(Request $request): View
@@ -129,7 +134,7 @@ class LensController extends Controller
         $this->own($request, $execution);
         $this->visible($request, $execution->lens);
 
-        return $this->represent($request, $execution, 'lenses.result');
+        return $this->represent($request, $execution, 'lenses.result', ['sharings' => $this->choices('lens-sharing')->reject(fn ($s) => $s->notation === 'public' && ! $request->user()->mayAnywhere('publish', 'description'))]);
     }
 
     /** The result's manifest, in the canonical form its checksum is made over. */
@@ -137,14 +142,20 @@ class LensController extends Controller
     {
         $this->own($request, $execution);
         $this->visible($request, $execution->lens);
+
+        return $this->download($execution, $request->user(), 'lens-result-'.$execution->id);
+    }
+
+    private function download(LensExecution $execution, ?User $user, string $name): Response
+    {
         try {
-            $view = new LensView($execution, $request->user());
+            $view = new LensView($execution, $user);
         } catch (LensError $e) {
             abort($e->reason === LensError::POLICY_CHANGED ? 409 : 404, $e->getMessage());
         }
 
         return response(JcsEncoder::encode($view->execution->result->manifest), 200, ['Content-Type' => 'application/json', 'Cache-Control' => 'private, no-store',
-            'Content-Disposition' => 'attachment; filename="lens-result-'.$execution->id.'.json"', 'X-Content-Type-Options' => 'nosniff']);
+            'Content-Disposition' => 'attachment; filename="'.$name.'.json"', 'X-Content-Type-Options' => 'nosniff']);
     }
 
     public function cancel(Request $request, LensExecution $execution): RedirectResponse
@@ -161,7 +172,8 @@ class LensController extends Controller
     {
         $institution = $request->attributes->get('institution');
 
-        return view('discover.lenses', ['institution' => $institution, 'lenses' => $this->lenses->visible($institution, null)->paginate(50)]);
+        return view('discover.lenses', ['institution' => $institution, 'lenses' => $this->lenses->visible($institution, null)->paginate(50),
+            'editions' => $this->editions->visible($institution, null)->whereNull('withdrawn_at')->paginate(50, pageName: 'frozen')]);
     }
 
     public function shown(Request $request, string $id): View|Response
@@ -172,18 +184,156 @@ class LensController extends Controller
         return $this->represent($request, $this->lenses->forPublic($lens), 'discover.lens', ['institution' => $institution]);
     }
 
+    // Results frozen to be cited (phase 28h, ADR 0027).
+
+    public function freeze(Request $request, LensExecution $execution): RedirectResponse
+    {
+        $this->own($request, $execution);
+        $this->visible($request, $execution->lens);
+
+        return $this->frozen($request, $execution, null);
+    }
+
+    /** Freeze what the public sees of a public lens now. */
+    public function freezePublic(Request $request, Lens $lens): RedirectResponse
+    {
+        $this->mine($request, $lens);
+        abort_unless($lens->sharing->notation === 'public', 404);
+
+        return $this->frozen($request, $this->lenses->forPublic($lens), 'public');
+    }
+
+    private function frozen(Request $request, LensExecution $execution, ?string $sharing): RedirectResponse
+    {
+        $given = $request->validate(['title' => ['required', 'string', 'max:500'], 'creator' => ['required', 'string', 'max:200'], 'sharing' => [$sharing === null ? 'required' : 'exclude', 'in:private,institution,public']]);
+        try {
+            $edition = $this->editions->freeze($request->user(), $execution, $given['title'], $given['creator'], $sharing ?? $given['sharing']);
+        } catch (LensError $e) {
+            return back()->withInput()->withErrors(['lens' => $e->getMessage()]);
+        }
+
+        return redirect()->route('lenses.cited', $edition)->with('status', __('The result is frozen. It can be cited by its address.'));
+    }
+
+    public function cited(Request $request, LensEdition $edition): View|Response
+    {
+        return $this->edition($request, $this->reachable($request, $edition), $request->user());
+    }
+
+    public function publicCited(Request $request, string $id): View|Response
+    {
+        return $this->edition($request, $this->published($request, $id), null);
+    }
+
+    public function citedManifest(Request $request, LensEdition $edition): Response
+    {
+        return $this->editionManifest($this->reachable($request, $edition), $request->user());
+    }
+
+    public function publicCitedManifest(Request $request, string $id): Response
+    {
+        return $this->editionManifest($this->published($request, $id), null);
+    }
+
+    public function citation(Request $request, LensEdition $edition): Response
+    {
+        return $this->cite($request, $this->reachable($request, $edition));
+    }
+
+    public function publicCitation(Request $request, string $id): Response
+    {
+        return $this->cite($request, $this->published($request, $id));
+    }
+
+    public function shareCited(Request $request, LensEdition $edition): RedirectResponse
+    {
+        return $this->change($request, $edition, fn (User $user) => $this->editions->share($user, $edition, $request->validate(['sharing' => ['required', 'in:private,institution,public']])['sharing']), __('Saved.'));
+    }
+
+    public function withdraw(Request $request, LensEdition $edition): RedirectResponse
+    {
+        return $this->change($request, $edition, fn (User $user) => $this->editions->withdraw($user, $edition, $request->validate(['reason' => ['required', 'string', 'max:1000']])['reason']), __('The result is withdrawn.'));
+    }
+
+    public function destroyCited(Request $request, LensEdition $edition): RedirectResponse
+    {
+        $done = $this->change($request, $edition, fn (User $user) => $this->editions->delete($user, $edition), __('The frozen result is deleted.'));
+
+        return $edition->exists ? $done : redirect()->route('lenses.index')->with('status', __('The frozen result is deleted.'));
+    }
+
+    private function change(Request $request, LensEdition $edition, callable $work, string $said): RedirectResponse
+    {
+        $this->reachable($request, $edition);
+        abort_unless($this->lenses->manages($request->user(), $edition), 403);
+        try {
+            $work($request->user());
+        } catch (LensError $e) {
+            return back()->withErrors(['lens' => $e->getMessage()]);
+        }
+
+        return back()->with('status', $said);
+    }
+
+    private function reachable(Request $request, LensEdition $edition): LensEdition
+    {
+        return $this->editions->visible($request->user()->institution, $request->user())->find($edition->id) ?? abort(404);
+    }
+
+    private function published(Request $request, string $id): LensEdition
+    {
+        return $this->editions->visible($request->attributes->get('institution'), null)->find($id) ?? abort(404);
+    }
+
+    /** A frozen result, under the rights its reader (null: the public) has now; a withdrawn one says only that, when and why. */
+    private function edition(Request $request, LensEdition $edition, ?User $user): View|Response
+    {
+        $at = $user === null ? 'discover.lenses.' : 'lenses.';
+        $more = ['edition' => $edition, 'at' => $at, 'layout' => $user === null ? 'layouts.public' : 'layouts.app', 'institution' => $edition->institution];
+        if ($edition->withdrawn_at !== null) {
+            return response(view('lenses.withdrawn', $more), 410);
+        }
+        $manages = $user !== null && $this->lenses->manages($user, $edition);
+
+        return $this->represented($request, $edition->readBy($user), $user, 'lenses.cited', $more + ['manages' => $manages, 'mayPublish' => (bool) $user?->mayAnywhere('publish', 'description'),
+            'sharings' => $this->choices('lens-sharing'), 'citation' => $this->editions->cite($edition, 'apa')]);
+    }
+
+    private function editionManifest(LensEdition $edition, ?User $user): Response
+    {
+        abort_if($edition->withdrawn_at !== null, 410);
+
+        return $this->download($edition->readBy($user), $user, 'lens-result-'.$edition->id);
+    }
+
+    private function cite(Request $request, LensEdition $edition): Response
+    {
+        abort_if($edition->withdrawn_at !== null, 410);
+        $format = (string) $request->query('format', 'bibtex');
+        abort_unless(in_array($format, Editions::FORMATS, true), 404);
+
+        return response($this->editions->cite($edition, $format), 200, ['Content-Type' => Citations::mime($format), 'Cache-Control' => 'private, no-store', 'X-Content-Type-Options' => 'nosniff',
+            'Content-Disposition' => 'attachment; filename="lens-result-'.$edition->id.'.'.Citations::extension($format).'"']);
+    }
+
     /** One result, whichever way it is shown: both ways come from the same manifest, and neither runs the lens again. */
     private function represent(Request $request, LensExecution $execution, string $page, array $more = []): View|Response
     {
         $execution->load('lens.institution', 'lens.purpose.labels', 'revision', 'result', 'status.labels');
+
+        return $this->represented($request, $execution, $execution->is_public ? null : $request->user(), $page, $more);
+    }
+
+    private function represented(Request $request, LensExecution $execution, ?User $user, string $page, array $more): View|Response
+    {
         $shown = null;
         $problem = null;
         try {
-            $shown = $execution->result ? new LensView($execution, $execution->is_public ? null : $request->user()) : null;
+            $shown = $execution->result ? new LensView($execution, $user) : null;
         } catch (LensError $e) {
-            $problem = $e->getMessage();
+            $problem = isset($more['edition']) ? __('The catalogue has changed since this result was frozen, or you may not read everything in it, so none of it is shown. The result itself is kept as it was frozen.') : $e->getMessage();
         }
-        $view = view($page, $more + $this->described($execution->lens, new LensReader($execution->lens->institution, $execution->is_public ? null : $request->user()), $execution->revision->definition)
+        $view = view($page, $more + $this->described($execution->lens, new LensReader($execution->lens->institution, $user), $execution->revision->definition)
             + ['execution' => $execution, 'shown' => $shown, 'problem' => $problem, 'page' => max(1, (int) $request->query('page', 1)), 'as' => $request->query('as') === 'table' ? 'table' : 'graph', 'representations' => $this->choices('representation-kind')]);
 
         return $problem === null ? $view : response($view, 409);

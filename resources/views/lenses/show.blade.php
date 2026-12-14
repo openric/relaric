@@ -28,12 +28,14 @@
             </fieldset>
             <button type="submit" class="button-secondary">{{ __('Save') }}</button>
         </form>
-        @if($lens->sharing->notation === 'public')<p><a href="{{ route('discover.lenses.show', $lens) }}">{{ __('See it as the public does') }}</a></p>@endif
+        @if($lens->sharing->notation === 'public')<p><a href="{{ route('discover.lenses.show', $lens) }}">{{ __('See it as the public does') }}</a></p>
+        @if($mayPublish)<h3>{{ __('What the public sees now') }}</h3>@include('lenses._freeze', ['action' => route('lenses.freeze-public', $lens), 'sharings' => []])@endif
+        @endif
         <h2>{{ __('Revisions') }}</h2>
         <ol reversed>@foreach($revisions as $r)<li value="{{ $r->number }}">{{ $r->created_at->timezone(config('workspace.timezone'))->format('Y-m-d H:i') }}@if($r->creator), {{ $r->creator->name }}@endif</li>@endforeach</ol>
         <p><a href="{{ route('lenses.definition', $lens) }}">{{ __('Download the definition (JSON)') }}</a></p>
         <details><summary>{{ __('Delete the lens') }}</summary>
-            <p>{{ __('Its revisions and every result of it go too. Nothing in the catalogue changes.') }}</p>
+            <p>{{ __('Its revisions and every result of it go too, except those that were frozen. Nothing in the catalogue changes.') }}</p>
             <form method="post" action="{{ route('lenses.destroy', $lens) }}">@csrf<button type="submit">{{ __('Delete the lens') }}</button></form>
         </details>
     @endif

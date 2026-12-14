@@ -43,7 +43,7 @@ An address of a module that is not offered answers 404, as if it did not exist. 
 | `intake` | Watched folders and FTP drops (phase 22a) | Writes to the server's file system from outside |
 | `dashboards` | Personal dashboards | Convenience, beyond V1.0 |
 | `articles` | Articles, their attachments and comments on the public site (phase 20) | Public comments need moderation |
-| `lenses` | Contextual lenses: chosen relations followed from a starting point, the result kept and shown as a graph and a table (phase 28) | Recent; for a pilot, not yet used by an institution |
+| `lenses` | Contextual lenses: chosen relations followed from a starting point, the result kept, shown as a graph and a table, and frozen to be cited (phase 28) | Recent; for a pilot, not yet used by an institution |
 | `iiif-extras` | IIIF collections, saved viewer layouts and IIIF validation (phase 14) | Beyond the manifest and viewer, which are supported |
 
 ## Own switch

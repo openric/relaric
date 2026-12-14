@@ -61,7 +61,7 @@ The finding aid, inventory and every export built on `RecordService::hierarchy()
 - Date roles (creation, existence, validity of an assertion), overlap or containment, precision, and what to do with undated units, as Document 02 section 3.1 sets out; place by relation role and coordinate source.
 - Timeline (`resources/views/discover/timeline.blade.php`) and map views of a result, each listing what it could not place (A15).
 
-### 28h - freezing, citing and publishing
+### 28h - freezing, citing and publishing (v0.0.190, ADR 0027; its exports wait for openric/spec issue 84)
 
 - Freeze a result: its manifest becomes a citable edition with its own identifier and a citation through `app/Research/Citations.php`; a frozen result is still read under today's rights (A11), and a withdrawn one answers with a tombstone where policy allows (A19).
 - A result into a replication pack (`app/Research/ReplicationPack.php`, RO-Crate 1.1) with its manifest and replay level.
@@ -88,7 +88,7 @@ Federated lenses across union catalogue peers (`app/Federation/FederatedSearch.p
 | 28e | 28d | built |
 | 28f | 28b | medium, can run beside 28c to 28e |
 | 28g | 28e | medium |
-| 28h | 28d, 28e | medium |
+| 28h | 28d, 28e | built, but for the exports |
 | 28i | 28h | small, plus the study |
 
 : Phase 28 sub-phases

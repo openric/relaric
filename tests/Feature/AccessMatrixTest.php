@@ -37,6 +37,7 @@ use App\Description\RepositoryService;
 use App\Description\RuleService;
 use App\Description\WorkflowService;
 use App\Description\WorkflowSlaService;
+use App\Discovery\Lens\Editions;
 use App\Discovery\Lens\LensDefinition;
 use App\Discovery\Lens\Lenses;
 use App\Display\Displays;
@@ -294,7 +295,7 @@ class AccessMatrixTest extends TestCase
         $make('saved search', fn () => app(SavedSearches::class)->save($admin, ['name' => 'Bridges', 'search_query' => 'bridge']));
         $make('lens', fn () => [$lens = app(Lenses::class)->save($admin, ['schemaVersion' => '1', 'title' => 'The letter and its author', 'purpose' => '', 'seeds' => [$letter->iri],
             'predicates' => [LensDefinition::iri('rico:hasCreator')], 'direction' => 'both', 'depth' => 1, 'assertionKinds' => ['documented'], 'reviewStatuses' => ['accepted']], 'research'),
-            app(Lenses::class)->run($lens, $admin)]);
+            $run = app(Lenses::class)->run($lens, $admin), app(Editions::class)->freeze($admin, $run, 'The letter and its author', 'Beheerder, A', 'private')]);
         $make('workspace', fn () => app(ResearchWorkspaces::class)->create($admin, ['name' => 'Bridge team']));
         $post = function (string $route, array $data, $parameters = []) use ($admin) {
             $this->flushSession();

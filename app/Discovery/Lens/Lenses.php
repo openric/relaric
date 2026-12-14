@@ -13,6 +13,7 @@ use App\Jobs\RunLens;
 use App\Models\Concept;
 use App\Models\Institution;
 use App\Models\LensDefinition as Lens;
+use App\Models\LensEdition;
 use App\Models\LensExecution;
 use App\Models\LensResult;
 use App\Models\LensRevision;
@@ -87,11 +88,15 @@ class Lenses
     /** @return Builder<Lens> the lenses the reader may run */
     public function visible(Institution $institution, ?User $user): Builder
     {
+        return $this->shared(Lens::where('institution_id', $institution->id), $user)->with('purpose.labels', 'sharing.labels', 'user')->orderBy('title')->orderBy('id');
+    }
+
+    /** Lenses or frozen results, narrowed to those shared with the reader (null: the public) or their own. */
+    public function shared(Builder $query, ?User $user): Builder
+    {
         $shared = $user === null ? ['public'] : ['public', 'institution'];
 
-        return Lens::where('institution_id', $institution->id)->with('purpose.labels', 'sharing.labels', 'user')
-            ->where(fn ($q) => $q->whereIn('sharing_id', array_map(fn ($s) => $this->concept('lens-sharing', $s), $shared))->when($user, fn ($q) => $q->orWhere('user_id', $user->id)))
-            ->orderBy('title')->orderBy('id');
+        return $query->where(fn ($q) => $q->whereIn('sharing_id', array_map(fn ($s) => $this->concept('lens-sharing', $s), $shared))->when($user, fn ($q) => $q->orWhere('user_id', $user->id)));
     }
 
     /** @return Collection<int, Lens> the lenses the reader may run whose titles hold every word of a search, read as the catalogue's search reads them */
@@ -101,7 +106,7 @@ class Lenses
     }
 
     /** Its maker; and, once it is shared, who may publish descriptions, so a shared lens is never left without a keeper. */
-    public function manages(User $user, Lens $lens): bool
+    public function manages(User $user, Lens|LensEdition $lens): bool
     {
         return $lens->institution_id === $user->institution_id
             && ($lens->user_id === $user->id || ($lens->sharing->notation !== 'private' && $user->mayAnywhere('publish', 'description')));
@@ -247,7 +252,7 @@ class Lenses
         }
     }
 
-    private function concept(string $vocabulary, string $notation): string
+    public function concept(string $vocabulary, string $notation): string
     {
         return Concept::where('iri', Vocab::BASE.$vocabulary.'/'.$notation)->value('id') ?? throw new LensError(LensError::INVALID, __(':value is not in the list', ['value' => $notation]));
     }

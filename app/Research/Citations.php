@@ -63,6 +63,13 @@ class Citations
         foreach ($units as $unit) {
             $facts[] = $this->facts($view, $unit);
         }
+
+        return $this->format($facts, $format);
+    }
+
+    /** @param  list<array<string, mixed>>  $facts  as facts() gives them */
+    public function format(array $facts, string $format): string
+    {
         $keys = [];
 
         return match ($format) {

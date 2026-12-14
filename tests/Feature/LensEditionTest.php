@@ -1,0 +1,251 @@
+<?php
+
+// OpenRiC Workspace - lens results frozen to be cited (roadmap phase 28h, ADR 0027): what a frozen result keeps, what outlives what, who may read it, how it is cited, withdrawn and put in a replication pack. The tests named A.. are the acceptance tests of OpenRiC CDKR Document 02, section 11. Everything here is made up.
+// Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
+namespace Tests\Feature;
+
+use App\Access\RoleService;
+use App\Accounts\AccountService;
+use App\Description\AgentService;
+use App\Description\PublicationService;
+use App\Description\RecordService;
+use App\Description\RepositoryService;
+use App\Discovery\Lens\Editions;
+use App\Discovery\Lens\LensDefinition;
+use App\Discovery\Lens\Lenses;
+use App\Models\Agent;
+use App\Models\Institution;
+use App\Models\LensDefinition as Lens;
+use App\Models\LensEdition;
+use App\Models\RecordResource;
+use App\Models\Repository;
+use App\Models\User;
+use App\Relations\RelationService;
+use App\Research\ProjectReasoning;
+use App\Research\Projects;
+use App\Research\ReplicationPack;
+use App\Rights\Embargoes;
+use App\Support\Vocab;
+use App\Vocabulary\SkosImporter;
+use Illuminate\Database\QueryException;
+use Illuminate\Foundation\Testing\RefreshDatabase;
+use Illuminate\Support\Facades\DB;
+use Tests\TestCase;
+
+class LensEditionTest extends TestCase
+{
+    use RefreshDatabase;
+
+    private const SITE = 'https://archives.example.org';
+
+    private Institution $institution;
+
+    private User $editor;
+
+    private User $reader;
+
+    private Agent $council;
+
+    private Repository $holder;
+
+    private RecordResource $minutes;
+
+    protected function setUp(): void
+    {
+        parent::setUp();
+        $this->loadBundledVocabularies();
+        app(SkosImporter::class)->import(file_get_contents(base_path('tests/Fixtures/role-type.ttl')));
+        $this->institution = Institution::create(['name' => 'Riverside Archives', 'base_iri' => self::SITE]);
+        app(RoleService::class)->seedDefaults($this->institution);
+        $this->editor = $this->account('Editor', 'editor');
+        $this->reader = $this->account('Reader', null);
+        $this->holder = app(RepositoryService::class)->create($this->institution, 'Riverside Archives', 'en', 'RA');
+        $this->minutes = app(RecordService::class)->create($this->institution, Vocab::BASE.'level-of-description/series', 'Council minutes', 'en', null, $this->holder, '1');
+        $this->council = app(AgentService::class)->create($this->institution, 'corporate-body', 'Town Council', 'en');
+        app(RelationService::class)->create($this->minutes, 'creation', $this->council, [], $this->editor);
+        app(PublicationService::class)->apply($this->minutes, 'publish', null, false, $this->editor);
+        app(PublicationService::class)->apply($this->council, 'publish', null, false, $this->editor);
+    }
+
+    private function account(string $name, ?string $role): User
+    {
+        $user = app(AccountService::class)->create($this->institution, $name, strtolower($name).'@archives.example.org', 'correct horse battery staple');
+        if ($role) {
+            app(AccountService::class)->grantTemplateRole($user, $role);
+        }
+
+        return $user;
+    }
+
+    private function lens(string $sharing = 'private'): Lens
+    {
+        $lens = app(Lenses::class)->save($this->editor, ['schemaVersion' => '1', 'title' => 'The council and its records', 'purpose' => '', 'seeds' => [$this->council->iri],
+            'predicates' => [LensDefinition::iri('rico:hasCreator')], 'direction' => 'both', 'depth' => 1, 'assertionKinds' => ['documented'], 'reviewStatuses' => ['accepted']], 'research');
+        app(Lenses::class)->share($this->editor, $lens, $sharing);
+
+        return $lens->refresh();
+    }
+
+    private function frozen(string $sharing = 'private', ?Lens $lens = null): LensEdition
+    {
+        return app(Editions::class)->freeze($this->editor, app(Lenses::class)->run($lens ?? $this->lens(), $this->editor), 'Records of the council', 'Steyn, Anna', $sharing);
+    }
+
+    private function embargo(): void
+    {
+        app(Embargoes::class)->impose($this->minutes, ['type' => 'full', 'reason' => 'copyright', 'starts_on' => now()->subDay()->toDateString()], false, $this->editor);
+    }
+
+    private function unchangeable(callable $work, string $says): void
+    {
+        try {
+            DB::transaction($work);
+            $this->fail('the database lets a frozen result change');
+        } catch (QueryException $e) {
+            $this->assertStringContainsString($says, $e->getMessage());
+        }
+    }
+
+    public function test_a09_a10_a_frozen_result_outlives_its_lens_its_runs_and_its_maker(): void
+    {
+        $lens = $this->lens();
+        $run = app(Lenses::class)->run($lens, $this->editor);
+        $this->actingAs($this->editor)->get(route('lenses.result', $run))->assertOk()->assertSee('Freeze this result to cite it');
+        $this->post(route('lenses.freeze', $run), ['title' => 'Records of the council', 'creator' => 'Steyn, Anna', 'sharing' => 'institution'])->assertRedirect();
+        $edition = LensEdition::firstOrFail();
+        $this->assertSame(self::SITE.'/lens-result/'.$edition->id, $edition->iri);
+        $this->assertSame($run->result->sha256, $edition->sha256);
+        // What it names is not copied: it holds IRIs.
+        $this->assertStringNotContainsString('Council minutes', (string) DB::table('lens_editions')->value('manifest'));
+
+        $letter = app(RecordService::class)->create($this->institution, Vocab::BASE.'level-of-description/series', 'Letters received', 'en', null, $this->holder, '2');
+        app(RelationService::class)->create($letter, 'creation', $this->council, [], $this->editor);
+        $this->assertContains($letter->iri, app(Lenses::class)->run($lens, $this->editor)->result->manifest['selected']);
+        app(Lenses::class)->delete($this->editor, $lens);
+        $edition->refresh();
+        $this->assertNull($edition->lens_definition_id);
+        $page = $this->get(route('lenses.cited', $edition))->assertOk()->assertSee('Council minutes')->assertDontSee('Letters received')->assertSee('It was complete when it was run')->assertSee('matches the result kept')
+            ->assertSee('The catalogue as it stood is not kept')->assertSee('Steyn, A. ('.now()->format('Y').')');
+        $this->assertStringContainsString($edition->iri, $page->getContent());
+        $this->get(route('lenses.cited', [$edition, 'as' => 'table']))->assertOk()->assertSee('Council minutes');
+        $this->assertSame($edition->sha256, hash('sha256', $this->get(route('lenses.cited.manifest', $edition))->assertOk()->getContent()));
+        $this->get(str_replace(self::SITE, '', $edition->iri))->assertRedirect(route('lenses.cited', $edition))->assertStatus(303);
+
+        $this->unchangeable(fn () => DB::table('lens_editions')->update(['title' => 'Another']), 'does not change; freeze another');
+        $this->unchangeable(fn () => DB::table('lens_editions')->update(['sha256' => str_repeat('0', 64)]), 'does not change; freeze another');
+        DB::table('lens_editions')->update(['user_id' => null]);
+        $this->actingAs($this->reader)->get(route('lenses.cited', $edition))->assertOk()->assertSee('Steyn, Anna');
+    }
+
+    public function test_a11_a_frozen_result_gives_nobody_a_right_to_read(): void
+    {
+        $edition = $this->frozen('public');
+        $address = self::SITE.'/discover/lenses/cited/'.$edition->id;
+        $this->get($address)->assertOk()->assertSee('Council minutes')->assertSee($edition->iri)->assertDontSee('Withdraw the result');
+        $this->get(self::SITE.'/discover/lenses')->assertOk()->assertSee('Records of the council');
+        $this->embargo();
+        $this->get($address)->assertStatus(409)->assertDontSee('Council minutes')->assertDontSee($this->minutes->iri)->assertSee('none of it is shown');
+        $this->get($address.'/manifest.json')->assertStatus(409)->assertDontSee($this->minutes->iri);
+        // Its citation names its maker and its address, nothing in it.
+        $this->assertStringNotContainsString($this->minutes->id, $this->get($address.'/citation?format=ris')->assertOk()->getContent());
+        $this->assertSame($edition->sha256, $edition->refresh()->sha256);
+        // And one that names what the public may not read is not offered to the public.
+        $hidden = $this->frozen();
+        $this->actingAs($this->editor)->post(route('lenses.cited.share', $hidden), ['sharing' => 'public'])->assertSessionHasErrors('lens');
+        $this->assertSame('private', $hidden->refresh()->sharing->notation);
+        $run = app(Lenses::class)->run($this->lens(), $this->editor);
+        $this->post(route('lenses.freeze', $run), ['title' => 'T', 'creator' => 'C', 'sharing' => 'public'])->assertSessionHasErrors('lens');
+        $this->assertSame(2, LensEdition::count());
+    }
+
+    public function test_a19_a_withdrawn_result_says_only_that_when_and_why(): void
+    {
+        $edition = $this->frozen('public');
+        $address = self::SITE.'/discover/lenses/cited/'.$edition->id;
+        $this->get($address)->assertOk()->assertHeader('Cache-Control', 'no-cache, private');
+        $this->get($address.'/manifest.json')->assertOk()->assertHeader('Cache-Control', 'no-store, private');
+        $this->actingAs($this->editor);
+        $this->post(route('lenses.cited.destroy', $edition))->assertSessionHasErrors('lens');
+        $this->post(route('lenses.cited.share', $edition), ['sharing' => 'private'])->assertSessionHasErrors('lens');
+        $this->post(route('lenses.cited.withdraw', $edition), ['reason' => ''])->assertSessionHasErrors('reason');
+        $this->post(route('lenses.cited.withdraw', $edition), ['reason' => 'A relation in it was wrong.'])->assertRedirect();
+        foreach ([$address, route('lenses.cited', $edition)] as $page) {
+            $this->get($page)->assertStatus(410)->assertSee('A relation in it was wrong.')->assertSee($edition->iri)->assertDontSee('Records of the council')->assertDontSee('Council minutes');
+            $this->get($page.'/manifest.json')->assertStatus(410);
+            $this->get($page.'/citation')->assertStatus(410);
+        }
+        $this->get(self::SITE.'/discover/lenses')->assertOk()->assertDontSee('Records of the council');
+        $this->get(route('lenses.index'))->assertOk()->assertDontSee('Records of the council');
+        $this->post(route('lenses.cited.withdraw', $edition), ['reason' => 'Again'])->assertSessionHasErrors('lens');
+        $this->unchangeable(fn () => DB::table('lens_editions')->update(['withdrawn_at' => null, 'withdrawn_reason' => null]), 'stays withdrawn');
+    }
+
+    public function test_only_its_keeper_changes_it_and_only_those_it_is_shown_to_see_it(): void
+    {
+        $edition = $this->frozen();
+        $this->get(self::SITE.'/discover/lenses/cited/'.$edition->id)->assertNotFound();
+        $this->actingAs($this->reader)->get(route('lenses.cited', $edition))->assertNotFound();
+        $this->get(route('lenses.cited.citation', $edition))->assertNotFound();
+        $this->get(route('lenses.index'))->assertDontSee('Records of the council');
+        app(Editions::class)->share($this->editor, $edition, 'institution');
+        $this->get(route('lenses.cited', $edition))->assertOk()->assertDontSee('Withdraw the result');
+        foreach (['share' => ['sharing' => 'institution'], 'withdraw' => ['reason' => 'No'], 'destroy' => []] as $do => $with) {
+            $this->post(route("lenses.cited.$do", $edition), $with)->assertForbidden();
+        }
+        // A run is frozen only by who ran it, and for the public only by who may publish.
+        $run = app(Lenses::class)->run($this->lens('institution'), $this->editor);
+        $this->post(route('lenses.freeze', $run), ['title' => 'T', 'creator' => 'C', 'sharing' => 'private'])->assertNotFound();
+        $own = app(Lenses::class)->run($run->lens, $this->reader);
+        $this->post(route('lenses.freeze', $own), ['title' => 'T', 'creator' => 'C', 'sharing' => 'public'])->assertSessionHasErrors('lens');
+        $this->post(route('lenses.freeze', $own), ['title' => 'Mine', 'creator' => 'C', 'sharing' => 'private'])->assertSessionHasNoErrors();
+        $mine = LensEdition::where('title', 'Mine')->firstOrFail();
+        $this->post(route('lenses.cited.destroy', $mine))->assertRedirect(route('lenses.index'));
+        $this->assertNull(LensEdition::find($mine->id));
+    }
+
+    public function test_what_the_public_sees_is_frozen_as_the_public_sees_it(): void
+    {
+        $draft = app(RecordService::class)->create($this->institution, Vocab::BASE.'level-of-description/series', 'A draft series', 'en', null, $this->holder, '3');
+        app(RelationService::class)->create($draft, 'creation', $this->council, [], $this->editor);
+        $lens = $this->lens('public');
+        $this->actingAs($this->editor)->get(route('lenses.show', $lens))->assertOk()->assertSee('What the public sees now');
+        $this->post(route('lenses.freeze-public', $lens), ['title' => 'For everyone', 'creator' => 'Riverside Archives'])->assertSessionHasNoErrors();
+        $edition = LensEdition::firstOrFail();
+        $this->assertSame('public', $edition->sharing->notation);
+        $this->assertNotContains($draft->iri, $edition->manifest['selected']);
+        $this->assertContains($this->minutes->iri, $edition->manifest['selected']);
+        $this->post(route('lenses.freeze-public', $this->lens()), ['title' => 'T', 'creator' => 'C'])->assertNotFound();
+    }
+
+    public function test_it_is_cited_by_its_maker_its_title_and_its_address(): void
+    {
+        $edition = $this->frozen('public');
+        foreach (Editions::FORMATS as $format) {
+            $text = $this->get(self::SITE.'/discover/lenses/cited/'.$edition->id.'/citation?format='.$format)->assertOk()->getContent();
+            foreach (['Steyn', 'Records of the council', $edition->iri] as $said) {
+                $this->assertStringContainsString($said, $text, $format);
+            }
+        }
+        $this->get(self::SITE.'/discover/lenses/cited/'.$edition->id.'/citation?format=word')->assertNotFound();
+    }
+
+    public function test_a_replication_pack_takes_the_frozen_results_its_analysis_names(): void
+    {
+        $edition = $this->frozen('institution');
+        $project = app(Projects::class)->create($this->editor, ['title' => 'The council']);
+        $gone = self::SITE.'/lens-result/00000000-0000-7000-8000-000000000000';
+        app(ProjectReasoning::class)->saveResult($this->editor, $project, ['title' => 'Who wrote what', 'source_data_ref' => "See {$edition->iri}, and $gone."]);
+        $pack = app(ReplicationPack::class)->assemble($this->editor, $project);
+        $this->assertSame($edition->sha256, hash('sha256', $pack['files']["lens-result-{$edition->id}.json"]));
+        $said = json_decode($pack['files']['lens-results.json'], true)[0];
+        $this->assertSame([$edition->iri, 'manifest-only', $edition->sha256], [$said['identifier'], $said['replayLevel'], $said['sha256']]);
+        $this->assertStringContainsString("lens-result-{$edition->id}.json", $pack['files']['ro-crate-metadata.json']);
+        $this->assertCount(1, array_filter($pack['omitted'], fn ($o) => str_contains($o, $gone)));
+        app(Editions::class)->withdraw($this->editor, $edition, 'Wrong');
+        $pack = app(ReplicationPack::class)->assemble($this->editor, $project);
+        $this->assertArrayNotHasKey('lens-results.json', $pack['files']);
+        $this->assertCount(1, array_filter($pack['omitted'], fn ($o) => str_contains($o, $edition->iri)));
+    }
+}

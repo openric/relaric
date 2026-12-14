@@ -177,7 +177,7 @@ Route::get('/branding/logo', [SettingsController::class, 'logo'])->name('brandin
 Route::get('/api/iiif/workspace', fn () => response()->json(['data' => []]))->name('iiif.workspaces');
 
 // Persistent IRIs resolve, for anyone: the controller sends a page only to those signed in.
-Route::get('/{segment}/{id}', [IriController::class, 'resolve'])->where(['segment' => 'record|agent|repository|activity|place|concept|instantiation|accession|agreement|provenance|rule|proxy|lens', 'id' => '[0-9a-f-]{36}'])->name('iri');
+Route::get('/{segment}/{id}', [IriController::class, 'resolve'])->where(['segment' => 'record|agent|repository|activity|place|concept|instantiation|accession|agreement|provenance|rule|proxy|lens|lens-result', 'id' => '[0-9a-f-]{36}'])->name('iri');
 
 // The clipboard (Heratio's): for anyone; it holds only what the reader may see.
 Route::prefix('clipboard')->name('clipboard.')->middleware('throttle:120,1')->group(function () {
@@ -337,6 +337,10 @@ Route::middleware(ServeDiscovery::class)->prefix('discover')->name('discover.')-
     // Contextual lenses offered to the public (roadmap phase 28, ADR 0026).
     Route::get('/lenses', [LensController::class, 'catalogue'])->middleware('throttle:60,1')->name('lenses');
     Route::get('/lenses/{id}', [LensController::class, 'shown'])->whereUuid('id')->middleware('throttle:20,1')->name('lenses.show');
+    // A result frozen to be cited (phase 28h, ADR 0027).
+    Route::get('/lenses/cited/{id}', [LensController::class, 'publicCited'])->whereUuid('id')->middleware('throttle:30,1')->name('lenses.cited');
+    Route::get('/lenses/cited/{id}/manifest.json', [LensController::class, 'publicCitedManifest'])->whereUuid('id')->middleware('throttle:30,1')->name('lenses.cited.manifest');
+    Route::get('/lenses/cited/{id}/citation', [LensController::class, 'publicCitation'])->whereUuid('id')->middleware('throttle:60,1')->name('lenses.cited.citation');
     Route::get('/graph/{kind}/{id}', [DiscoverController::class, 'graph'])->where('kind', 'records|agents|repositories|places|activities|rules')->name('graph');
     Route::get('/files/{file}', [DiscoverController::class, 'file'])->name('file');
     Route::get('/captions/{track}', [DiscoverController::class, 'caption'])->whereUuid('track')->name('caption');
@@ -522,7 +526,7 @@ Route::middleware(['auth', 'active'])->group(function () {
     Route::post('/records/{record}/explorer-settings', [ExplorerController::class, 'save'])->name('explorer.settings');
 
     // Contextual lenses (roadmap phase 28, ADR 0026); App\Discovery\Lens\Lenses decides who may run or change one.
-    Route::prefix('lenses')->name('lenses.')->whereUuid(['lens', 'execution'])->group(function () {
+    Route::prefix('lenses')->name('lenses.')->whereUuid(['lens', 'execution', 'edition'])->group(function () {
         Route::get('/', [LensController::class, 'index'])->name('index');
         Route::get('/new', [LensController::class, 'create'])->name('create');
         Route::post('/', [LensController::class, 'store'])->middleware('throttle:30,1')->name('store');
@@ -536,6 +540,15 @@ Route::middleware(['auth', 'active'])->group(function () {
         Route::get('/results/{execution}', [LensController::class, 'result'])->name('result');
         Route::get('/results/{execution}/manifest.json', [LensController::class, 'manifest'])->name('manifest');
         Route::post('/results/{execution}/cancel', [LensController::class, 'cancel'])->name('cancel');
+        // A result frozen to be cited (phase 28h, ADR 0027); App\Discovery\Lens\Editions decides.
+        Route::post('/results/{execution}/freeze', [LensController::class, 'freeze'])->middleware('throttle:20,1')->name('freeze');
+        Route::post('/{lens}/freeze-public', [LensController::class, 'freezePublic'])->middleware('throttle:20,1')->name('freeze-public');
+        Route::get('/cited/{edition}', [LensController::class, 'cited'])->name('cited');
+        Route::get('/cited/{edition}/manifest.json', [LensController::class, 'citedManifest'])->name('cited.manifest');
+        Route::get('/cited/{edition}/citation', [LensController::class, 'citation'])->name('cited.citation');
+        Route::post('/cited/{edition}/share', [LensController::class, 'shareCited'])->name('cited.share');
+        Route::post('/cited/{edition}/withdraw', [LensController::class, 'withdraw'])->name('cited.withdraw');
+        Route::post('/cited/{edition}/delete', [LensController::class, 'destroyCited'])->name('cited.destroy');
     });
 
     // Instantiations and their files (rico:Instantiation, WS-007); the controller checks the unit's permissions.

@@ -14,13 +14,18 @@
 
 namespace App\Research;
 
+use App\Audit\Crypto\JcsEncoder;
+use App\Discovery\Lens\Editions;
+use App\Discovery\Lens\LensError;
+use App\Discovery\Lens\LensView;
+use App\Models\LensEdition;
 use App\Models\ResearchProject;
 use App\Models\User;
 use Illuminate\Support\Facades\DB;
 
 class ReplicationPack
 {
-    public function __construct(private Projects $projects, private ProjectExport $export) {}
+    public function __construct(private Projects $projects, private ProjectExport $export, private Editions $editions) {}
 
     /** The pack's files [name => contents], what it includes, and what it omits. */
     public function assemble(User $user, ResearchProject $project): array
@@ -57,6 +62,15 @@ class ReplicationPack
             ->concat($project->analysisCodes()->with('kind')->get()->map(fn ($c) => ['code' => $c->label, 'kind' => $label($c->kind)]));
         $part('data-code-references', __('Where the data and code are (the files themselves are not in the pack)'), $refs, fn ($r) => $r);
 
+        $lenses = collect($this->lensResults($user, $project, $omitted));
+        $part('lens-results', __('Frozen lens results the analysis is based on, each with its manifest'), $lenses, fn ($e) => ['file' => "lens-result-{$e->id}.json", 'title' => $e->title, 'creator' => $e->creator, 'identifier' => $e->iri,
+            'frozen' => $e->created_at->toIso8601String(), 'sha256' => $e->sha256, 'completeness' => $e->manifest['completeness'], 'replayLevel' => $e->manifest['replayLevel'], 'definition' => $e->definition, 'citation' => $this->editions->cite($e, 'apa'),
+            'note' => __('The manifest can be checked against its checksum (SHA-256 of this file). The catalogue as it stood is not kept, so running the lens again may find something else.')]);
+        foreach ($lenses as $e) {
+            // In the canonical form its checksum is made over.
+            $files["lens-result-{$e->id}.json"] = JcsEncoder::encode($e->manifest);
+        }
+
         $bundle = $this->export->assemble($user, $project);
         $files['project.json'] = $json(array_diff_key($bundle, ['manifest' => true]));
         $files['sources.bib'] = $this->export->sources($user, $project, 'bibtex');
@@ -67,6 +81,31 @@ class ReplicationPack
         $files = ['ro-crate-metadata.json' => $json($this->crate($project, $files))] + $files;
 
         return ['files' => $files, 'included' => $included, 'omitted' => $omitted];
+    }
+
+    /**
+     * The frozen lens results the analysis names as its data, by address, that the one building the pack may read now.
+     *
+     * @return list<LensEdition>
+     */
+    private function lensResults(User $user, ResearchProject $project, array &$omitted): array
+    {
+        $found = [];
+        foreach ($project->analysisResults()->pluck('source_data_ref')->unique() as $ref) {
+            preg_match_all('#https?://[^\s<>"]+/'.LensEdition::IRI_SEGMENT.'/[0-9a-f-]{36}#', (string) $ref, $iris);
+            foreach ($iris[0] as $iri) {
+                $edition = $this->editions->visible($user->institution, $user)->whereNull('withdrawn_at')->where('iri', $iri)->first();
+                try {
+                    $edition === null ? throw new LensError(LensError::NOT_AVAILABLE, '') : new LensView($edition->readBy($user), $user);
+                    $found[$iri] = $edition;
+                } catch (LensError) {
+                    $omitted[$iri] = __(':what - not available to you, or withdrawn.', ['what' => $iri]);
+                }
+            }
+        }
+        $omitted = array_values($omitted);
+
+        return array_values($found);
     }
 
     /** Build the pack, log it, and give its body. */

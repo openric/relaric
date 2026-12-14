@@ -22,7 +22,7 @@
                 'seconds' => __('The lens ran for as long as it may (:count seconds) before it had followed everything.', ['count' => $execution->limits['seconds']])][$manifest['stoppedBy']] ?? '' }}</p>
     @endif
     <p id="graph-desc">{{ __(':selected entities selected, :context kept as context, and :edges relations.', ['selected' => $selected, 'context' => count($entities) - $selected, 'edges' => count($shown->graph->edges)]) }}
-        @if($status !== 'partial') {{ __('Complete within what you may read.') }}@endif</p>
+        @if($status !== 'partial') {{ isset($edition) ? __('It was complete when it was run, within what could be read then.') : __('Complete within what you may read.') }}@endif</p>
 @endif
 <details><summary>{{ __('What this lens follows') }}</summary>@include('lenses._described')</details>
 @if($shown)

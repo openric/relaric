@@ -52,8 +52,8 @@ They answer over what is published and nothing else, carry no assertion policy (
 
 ## Not decided here
 
-Dates and places as conditions (28g), freezing and citing a result (28h), exchange between installations (28i). The terms `openricx:Lens`, `openricx:LensExecution` and `openricx:LensResult` are raised in openric/spec; until they are agreed, the pages say a lens has no RiC term.
+Dates and places as conditions (28g), freezing and citing a result (28h, since decided in ADR 0027), exchange between installations (28i). The terms `openricx:Lens`, `openricx:LensExecution` and `openricx:LensResult` are raised in openric/spec; until they are agreed, the pages say a lens has no RiC term.
 
 ## Evidence
 
-`tests/Feature/ContextualLensTest.php` covers A01 to A11, A13 and A17 of Document 02 section 11, as far as they concern what is built; A18 is in `tests/browser/`, and A20 is `GraphProfilesTest`, unchanged. A12, A14 to A16 and A19 belong to later sub-phases.
+`tests/Feature/ContextualLensTest.php` covers A01 to A11, A13 and A17 of Document 02 section 11, as far as they concern what is built; A18 is in `tests/browser/`, and A20 is `GraphProfilesTest`, unchanged. A12 and A14 to A16 belong to later sub-phases; A19 is in ADR 0027.
