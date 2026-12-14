@@ -18,6 +18,7 @@ use App\Models\Agent;
 use App\Models\Agreement;
 use App\Models\Concept;
 use App\Models\Instantiation;
+use App\Models\LensDefinition;
 use App\Models\Place;
 use App\Models\ProvenanceEntry;
 use App\Models\RecordMembership;
@@ -46,6 +47,8 @@ class IriController extends Controller
         ProvenanceEntry::IRI_SEGMENT => [ProvenanceEntry::class, 'records.provenance', null],
         // A unit's proxy in a record set besides its parent: the record set it stands in (roadmap phase 24).
         RecordMembership::IRI_SEGMENT => [RecordMembership::class, 'records.show', 'api.record'],
+        // A contextual lens, which is no entity of the catalogue: its page (ADR 0026).
+        LensDefinition::IRI_SEGMENT => [LensDefinition::class, 'lenses.show', null],
     ];
 
     public function resolve(Request $request, string $segment, string $id): RedirectResponse
@@ -60,6 +63,9 @@ class IriController extends Controller
 
             return redirect($browser ? ($request->user() !== null ? route('records.show', $entity->record_set_id) : route('discover.record', $entity->record_set_id))
                 : route('api.record', $entity->record_set_id), 303)->header('Vary', 'Accept');
+        }
+        if ($entity instanceof LensDefinition) {
+            return redirect($request->user() !== null ? route('lenses.show', $entity) : route('discover.lenses.show', $entity), 303);
         }
         // An activity described as a function is served as one (Digital Object Linkage; roadmap phase 24).
         if ($entity instanceof Activity && $entity->is_function) {

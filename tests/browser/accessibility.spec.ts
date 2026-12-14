@@ -132,6 +132,35 @@ test.describe('Accessibility (WCAG 2.2 AA, automated), staff pages', () => {
     expect(await scan(page, 'staff authority record form')).toEqual([]);
   });
 
+  test('a lens, its form and its result as a graph and a table have no new critical or serious violations, and are made by keyboard', async ({ page }) => {
+    await page.goto('/lenses', { waitUntil: 'domcontentloaded' });
+    expect(await scan(page, 'staff lenses')).toEqual([]);
+    await page.goto('/lenses/new?preset=arrangement', { waitUntil: 'domcontentloaded' });
+    // A08 and A18: no mouse from here to the result.
+    await page.locator('#title').focus();
+    await page.keyboard.type('What the council kept (synthetic)');
+    await page.locator('#find').focus();
+    await page.keyboard.type('council');
+    await page.keyboard.press('Tab');
+    await page.keyboard.press('Enter');
+    await page.waitForLoadState('domcontentloaded');
+    await page.locator('#start input[type="checkbox"]').first().focus();
+    await page.keyboard.press('Space');
+    expect(await scan(page, 'staff lens form')).toEqual([]);
+    await page.locator('button[value="run"]').focus();
+    await page.keyboard.press('Enter');
+    await page.waitForURL(/\/lenses\/results\//);
+    if (await page.getByRole('link', { name: 'Look again' }).count()) {
+      await expect(async () => { await page.reload(); expect(await page.getByRole('link', { name: 'Look again' }).count()).toBe(0); }).toPass({ timeout: 60_000 });
+    }
+    await expect(page.locator('#graph-desc')).toBeVisible();
+    const result = page.url();
+    expect(await scan(page, 'staff lens result, graph')).toEqual([]);
+    await page.goto(result + '?as=table', { waitUntil: 'domcontentloaded' });
+    await expect(page.locator('table caption').first()).toBeVisible();
+    expect(await scan(page, 'staff lens result, table')).toEqual([]);
+  });
+
   test('staff 3D model page has no new critical or serious violations', async ({ page }) => {
     await page.goto(await first(page, '/search?q=carved', /\/records\/[0-9a-f-]{36}$/), { waitUntil: 'domcontentloaded' });
     const model = await page.locator('a[href$="/model"]').first().getAttribute('href');

@@ -52,6 +52,15 @@
             @endforeach
         </select>
         <small id="languages-help">{{ __('Hold Ctrl (Cmd on a Mac) to choose more than one.') }}</small>
+        @module('lenses')
+        <h2>{{ __('Lenses') }}</h2>
+        <p><small>{{ __('The most one run of a lens may gather. Empty: the ceiling shown. A visitor always gets less.') }}</small></p>
+        @foreach(['nodes' => __('Entities'), 'edges' => __('Relations'), 'seconds' => __('Seconds')] as $key => $name)
+            @php($most = config("workspace.lenses.ceiling.$key"))
+            <label for="lens_{{ $key }}">{{ $name }} ({{ __('at most :count', ['count' => $most]) }})</label>
+            <input id="lens_{{ $key }}" name="lens_limits[{{ $key }}]" type="number" min="1" max="{{ $most }}" value="{{ old("lens_limits.$key", $institution->lens_limits[$key] ?? '') }}">
+        @endforeach
+        @endmodule
         <h2>{{ __('Jurisdiction packs') }}</h2>
         <p><small>{{ __('The work a national archive or heritage law asks of the institution. A pack switched off leaves the menus; what it holds is kept.') }}</small></p>
         @php($packs = old('jurisdiction_packs', $institution->jurisdictionPacks->pluck('notation')->all()))

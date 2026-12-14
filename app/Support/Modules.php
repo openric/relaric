@@ -31,6 +31,7 @@ final class Modules
         'intake' => ['intake.*', 'api.intake'],
         'dashboards' => ['dashboards*'],
         'articles' => ['site.article*', 'site.comments*', 'site.attachments*', 'site.images*', 'site.links*'],
+        'lenses' => ['lenses.*', 'discover.lenses*'],
         'iiif-extras' => ['iiif-collections.*', 'iiif-workspaces.*', 'iiif-validation.*'],
     ];
 

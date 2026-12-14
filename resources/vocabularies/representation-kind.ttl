@@ -1,0 +1,30 @@
+# OpenRiC Workspace - OpenRiC Workspace Representation Kinds.
+# Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
+# SPDX-License-Identifier: AGPL-3.0-or-later
+#
+# How a lens's result is shown. Every representation shows the same result and selects nothing again.
+
+@prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix v:       <https://workspace.openric.org/vocab/representation-kind/> .
+
+v: a skos:ConceptScheme ;
+    dcterms:title "OpenRiC Workspace Representation Kinds"@en ;
+    dcterms:description "How a lens's result is shown. Every representation shows the same result and selects nothing again."@en ;
+    dcterms:issued "2026-12-14"^^xsd:date ;
+    skos:hasTopConcept v:graph, v:table .
+
+v:graph a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Graph"@en, "Grafiek"@af ;
+    skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of the Workspace (ADR 0026)."@en ;
+    skos:definition "The entities and the relations between them, drawn."@en .
+
+v:table a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Table"@en, "Tabel"@af ;
+    skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of the Workspace (ADR 0026)."@en ;
+    skos:definition "The relations and entities as rows, for a screen reader, a keyboard or print."@en .

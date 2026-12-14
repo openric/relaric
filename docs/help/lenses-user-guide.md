@@ -1,0 +1,67 @@
+---
+title: Lenses
+category: Search and discovery
+order: 26
+routes: lenses.*, discover.lenses, discover.lenses.show
+---
+
+# Lenses
+
+A search finds records by their words. A lens finds what is connected: start from a body, a person or a series, choose which relations to follow, and it shows what they lead to. "Who governed this council, and under which law?" is a lens. So is "everything inside this fonds, as it is arranged".
+
+A lens changes nothing in the catalogue. It shows each reader only what they may read, whoever made it.
+
+Lenses are an experimental module. Where the menu has no **Manage, Lenses**, the installation has not switched it on (`WORKSPACE_MODULES`, the name is `lenses`).
+
+## Making one
+
+Go to **Manage, Lenses** and pick a purpose. Three of them fill in the form for you:
+
+- **Governance**: who led a body, under which mandate, with which parts and offices. Two steps out.
+- **Relations of a person or family**: family, acquaintances, colleagues, and the records they made or are about. One step out.
+- **Arrangement**: what a record set holds, down to three levels.
+
+**Research question** starts empty. You can also start from a record: its relationship graph and its explorer both have **Make a lens from here**.
+
+Then work down the form.
+
+1. **Where it starts.** Type part of a name, press **Find**, and tick what you want. What you filled in stays as it was.
+2. **Which relations it follows.** Each reads from its subject to its object: the minutes *were created by* the council. Follow them as they read (from the minutes to the council), the other way (from the council to its minutes), or either way. Then say how many steps to take from the start, up to three.
+3. **Which relations count.** *Documented* means a person described it or an import brought it. *Inferred* means only a model asserted it, even if a person accepted it later. The review status is separate: a disputed relation is one that some accept and some reject.
+4. **What it selects.** Tick nothing to keep everything it reaches. Tick **People** and only people are selected; whatever lies on the way to them is kept as *context*, and marked so.
+
+**Save and run** shows the result at once, or after a short wait if the lens finds more than 300 entities.
+
+## Reading the result
+
+The same result shows as a **Graph** or a **Table**; changing from one to the other does not run the lens again. The table gives each relation with what it rests on: its source, its evidence, its certainty, and for one a model asserted, the model's name, its confidence and whether a person accepted it. Use the table with a screen reader or a keyboard.
+
+- **Complete within what you may read** means that nothing you may read was cut off. It does not mean the archive has nothing more.
+- **This result is partial** means that a limit was reached, and says which. Take fewer steps, follow fewer relations, or start from something narrower.
+- Entities kept as context are marked "context" in the table, and drawn pale with a dashed edge in the picture.
+
+The graph draws at most the 150 entities nearest the start. The table has them all.
+
+## Running it again
+
+Each run is kept apart under **Your runs**. If the catalogue changed, a later run may find something else, and the earlier result stays as it was.
+
+A result is checked each time you open it. If something in it was withdrawn, embargoed or deleted since, the page says the catalogue has changed and shows none of it. Run the lens again.
+
+**About this result** gives its identifier and a checksum, and the manifest can be downloaded. That shows whether the kept result is intact. It is not a copy of the catalogue as it stood.
+
+## Sharing
+
+Only you see a new lens. On its page you can share it with everyone who has an account, or, if you may publish descriptions, with the public. People you share it with get its title and its rules. They see what they themselves may read, so two people can run the same lens and rightly get different results; no page says that something was left out.
+
+Public lenses are listed under **Ways into the collection**, at `/discover/lenses`, and run over published descriptions only.
+
+Once a lens is shared, anyone who may publish descriptions can revise it, take it back or delete it, so it does not depend on one person's account.
+
+## Revising
+
+Saving a change makes a new revision; earlier ones are kept. If someone else revised the lens while you had it open, yours is refused and you are asked to open it again.
+
+## For administrators
+
+**Admin, Settings, Lenses** lowers how many entities and relations one run may gather and how long it may take. The ceiling is 1,000 entities, 5,000 relations and 30 seconds, and a visitor always gets less: 300, 1,000 and 10.

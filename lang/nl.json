@@ -1644,5 +1644,12 @@
     "(untitled)": "(ongetiteld)",
     "Options": "Opties",
     "Light": "Licht",
-    "Dark": "Donker"
+    "Dark": "Donker",
+    "Follows": "Volgt",
+    "Relation": "Relatie",
+    "selected": "geselecteerd",
+    "Made by": "Gemaakt door",
+    "Agents": "Agenten",
+    "People": "Personen",
+    "Positions": "Posities"
 }

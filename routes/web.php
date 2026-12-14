@@ -70,6 +70,7 @@ use App\Http\Controllers\JobsController;
 use App\Http\Controllers\JournalController;
 use App\Http\Controllers\JurisdictionController;
 use App\Http\Controllers\LabelController;
+use App\Http\Controllers\LensController;
 use App\Http\Controllers\LocalVocabularyController;
 use App\Http\Controllers\Model3dController;
 use App\Http\Controllers\NameController;
@@ -176,7 +177,7 @@ Route::get('/branding/logo', [SettingsController::class, 'logo'])->name('brandin
 Route::get('/api/iiif/workspace', fn () => response()->json(['data' => []]))->name('iiif.workspaces');
 
 // Persistent IRIs resolve, for anyone: the controller sends a page only to those signed in.
-Route::get('/{segment}/{id}', [IriController::class, 'resolve'])->where(['segment' => 'record|agent|repository|activity|place|concept|instantiation|accession|agreement|provenance|rule|proxy', 'id' => '[0-9a-f-]{36}'])->name('iri');
+Route::get('/{segment}/{id}', [IriController::class, 'resolve'])->where(['segment' => 'record|agent|repository|activity|place|concept|instantiation|accession|agreement|provenance|rule|proxy|lens', 'id' => '[0-9a-f-]{36}'])->name('iri');
 
 // The clipboard (Heratio's): for anyone; it holds only what the reader may see.
 Route::prefix('clipboard')->name('clipboard.')->middleware('throttle:120,1')->group(function () {
@@ -333,6 +334,9 @@ Route::middleware(ServeDiscovery::class)->prefix('discover')->name('discover.')-
     // A record set's name-first explorer (roadmap phase 27).
     Route::get('/records/{id}/explorer', [ExplorerController::class, 'show'])->whereUuid('id')->name('explorer');
     Route::get('/records/{id}/explorer/text/{instantiation}', [ExplorerController::class, 'text'])->whereUuid(['id', 'instantiation'])->name('explorer.text');
+    // Contextual lenses offered to the public (roadmap phase 28, ADR 0026).
+    Route::get('/lenses', [LensController::class, 'catalogue'])->middleware('throttle:60,1')->name('lenses');
+    Route::get('/lenses/{id}', [LensController::class, 'shown'])->whereUuid('id')->middleware('throttle:20,1')->name('lenses.show');
     Route::get('/graph/{kind}/{id}', [DiscoverController::class, 'graph'])->where('kind', 'records|agents|repositories|places|activities|rules')->name('graph');
     Route::get('/files/{file}', [DiscoverController::class, 'file'])->name('file');
     Route::get('/captions/{track}', [DiscoverController::class, 'caption'])->whereUuid('track')->name('caption');
@@ -516,6 +520,23 @@ Route::middleware(['auth', 'active'])->group(function () {
 
     // A record set's explorer settings (roadmap phase 27); the controller checks the unit's permissions.
     Route::post('/records/{record}/explorer-settings', [ExplorerController::class, 'save'])->name('explorer.settings');
+
+    // Contextual lenses (roadmap phase 28, ADR 0026); App\Discovery\Lens\Lenses decides who may run or change one.
+    Route::prefix('lenses')->name('lenses.')->whereUuid(['lens', 'execution'])->group(function () {
+        Route::get('/', [LensController::class, 'index'])->name('index');
+        Route::get('/new', [LensController::class, 'create'])->name('create');
+        Route::post('/', [LensController::class, 'store'])->middleware('throttle:30,1')->name('store');
+        Route::get('/{lens}', [LensController::class, 'show'])->name('show');
+        Route::get('/{lens}/edit', [LensController::class, 'edit'])->name('edit');
+        Route::post('/{lens}', [LensController::class, 'update'])->middleware('throttle:30,1')->name('update');
+        Route::post('/{lens}/run', [LensController::class, 'run'])->middleware('throttle:20,1')->name('run');
+        Route::post('/{lens}/share', [LensController::class, 'share'])->name('share');
+        Route::post('/{lens}/delete', [LensController::class, 'destroy'])->name('destroy');
+        Route::get('/{lens}/definition.json', [LensController::class, 'definition'])->name('definition');
+        Route::get('/results/{execution}', [LensController::class, 'result'])->name('result');
+        Route::get('/results/{execution}/manifest.json', [LensController::class, 'manifest'])->name('manifest');
+        Route::post('/results/{execution}/cancel', [LensController::class, 'cancel'])->name('cancel');
+    });
 
     // Instantiations and their files (rico:Instantiation, WS-007); the controller checks the unit's permissions.
     Route::post('/records/{record}/instantiations', [InstantiationController::class, 'store'])->name('instantiations.store');

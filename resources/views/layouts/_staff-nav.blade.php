@@ -26,6 +26,7 @@
                 'storage.places' => [__('Physical storage'), $user->mayAnywhere('read', 'storage'), 'storage.*'],
                 'rights.index' => [__('Rights'), $user->mayAnywhere('read', 'description'), 'rights.*'],
                 'proposals.index' => [__('Proposals to review'), $user->mayAnywhere('review-proposals', 'description'), 'proposals.*'],
+                'lenses.index' => [__('Lenses'), $user->mayAnywhere('read', 'description'), 'lenses.*'],
                 'ask' => [__('Ask the assistant'), $user->mayAnywhere('read', 'description') && app(\App\Ai\Gateway::class)->available($user->institution_id), 'ask*'],
                 'ai.answers' => [__('Flagged answers'), $user->mayAnywhere('review-proposals', 'description') && app(\App\Ai\Gateway::class)->available($user->institution_id), 'ai.answers*'],
                 'ai.attestation' => [__('Reviewing AI output'), $user->mayAnywhere('review-proposals', 'description') && app(\App\Ai\Gateway::class)->available($user->institution_id), 'ai.attest*'],

@@ -66,7 +66,7 @@ form.settings textarea, form.settings input[type=number] { width: 100%; font: in
     <div class="over">{{ $data['site']['scope'] }}</div>
     <h1>{{ $data['site']['title'] }}</h1>
     <div class="sub">{{ __(':records units and :names names, places and events.', ['records' => number_format(count($data['records'])), 'names' => number_format(count($data['entities']))]) }}
-        <a href="{{ route('discover.record', $set->id) }}">{{ __('The description') }}</a> &middot; <a href="{{ route('discover.graph', ['records', $set->id]) }}">{{ __('The RiC graph') }}</a></div>
+        <a href="{{ route('discover.record', $set->id) }}">{{ __('The description') }}</a> &middot; <a href="{{ route('discover.graph', ['records', $set->id]) }}">{{ __('The RiC graph') }}</a>@auth @module('lenses') &middot; <a href="{{ route('lenses.create', ['seed' => [$set->iri]]) }}">{{ __('Make a lens from here') }}</a>@endmodule @endauth</div>
 </header>
 <div class="bar">
     <div class="search"><input id="q" placeholder="{{ __('Search a person, place, event or title') }}" autocomplete="off" aria-label="{{ __('Search a person, place, event or title') }}"><div class="sugg" id="sugg" role="listbox"></div></div>

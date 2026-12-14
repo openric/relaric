@@ -37,6 +37,9 @@ class Graph
 
     public bool $truncated = false;
 
+    /** @var array<string, true> entities shown only because the way to another runs through them (a lens's result, ADR 0026) */
+    public array $context = [];
+
     public function __construct(private ExportView $view, private RelationService $relations) {}
 
     public function build(Model $root, int $depth = 1): self
@@ -126,8 +129,8 @@ class Graph
     {
         $entity = $this->nodes[$iri]['entity'];
 
-        return ['label' => (string) ($this->view->label($entity) ?? $iri), 'class' => $entity instanceof Concept ? 'rico:Concept' : (string) EntityKinds::ricClass($entity),
-            'url' => Links::page($entity), 'kind' => EntityKinds::of($entity)];
+        return ['label' => (string) (($this->view->label($entity) ?? ($this->view->user ? EntityKinds::label($entity) : null)) ?: $iri), 'class' => $entity instanceof Concept ? 'rico:Concept' : (string) EntityKinds::ricClass($entity),
+            'url' => $this->view->user ? EntityKinds::route($entity) : Links::page($entity), 'kind' => EntityKinds::of($entity)];
     }
 
     /**
@@ -140,7 +143,7 @@ class Graph
         $nodes = [];
         foreach (array_keys($this->nodes) as $iri) {
             $d = $this->describe($iri);
-            $nodes[] = ['id' => $iri, 'label' => $d['label'], 'type' => $d['class'], 'atomUrl' => $d['url']];
+            $nodes[] = ['id' => $iri, 'label' => $d['label'].(isset($this->context[$iri]) ? ' ('.__('context').')' : ''), 'type' => $d['class'], 'atomUrl' => $d['url']];
         }
 
         return ['@type' => 'openric:Subgraph', 'openric:nodes' => $nodes, 'openric:edges' => array_map(fn ($e) => ['source' => $e['from'], 'target' => $e['to'],
@@ -161,18 +164,24 @@ class Graph
             $byDepth[$node['depth']][] = $iri;
         }
         $angles = [];
-        foreach ($byDepth[0] ?? [] as $iri) {
-            $positions[$iri] = ['x' => 0.0, 'y' => 0.0];
+        // One entity stands in the middle; a lens's several starting points stand on a small ring around it.
+        $roots = $byDepth[0] ?? [];
+        foreach ($roots as $i => $iri) {
+            $angle = 2 * M_PI * $i / count($roots) - M_PI / 2;
+            $positions[$iri] = count($roots) === 1 ? ['x' => 0.0, 'y' => 0.0] : ['x' => 90 * cos($angle), 'y' => 90 * sin($angle)];
         }
         foreach ($byDepth[1] ?? [] as $i => $iri) {
             $angles[$iri] = 2 * M_PI * $i / max(count($byDepth[1]), 1) - M_PI / 2;
             $positions[$iri] = ['x' => $inner * cos($angles[$iri]), 'y' => $inner * sin($angles[$iri])];
         }
-        $outerNodes = $byDepth[2] ?? [];
-        usort($outerNodes, fn ($a, $b) => ($angles[$this->nodes[$a]['parent']] ?? 0) <=> ($angles[$this->nodes[$b]['parent']] ?? 0));
-        foreach ($outerNodes as $i => $iri) {
-            $angle = 2 * M_PI * $i / max(count($outerNodes), 1) - M_PI / 2;
-            $positions[$iri] = ['x' => $outer * cos($angle), 'y' => $outer * sin($angle)];
+        // The second step on the outer ring, and a lens's third on one just outside it.
+        foreach ([2 => $outer, 3 => $outer + 60] as $depth => $radius) {
+            $outerNodes = $byDepth[$depth] ?? [];
+            usort($outerNodes, fn ($a, $b) => ($angles[$this->nodes[$a]['parent']] ?? 0) <=> ($angles[$this->nodes[$b]['parent']] ?? 0));
+            foreach ($outerNodes as $i => $iri) {
+                $angles[$iri] = 2 * M_PI * $i / max(count($outerNodes), 1) - M_PI / 2;
+                $positions[$iri] = ['x' => $radius * cos($angles[$iri]), 'y' => $radius * sin($angles[$iri])];
+            }
         }
 
         return $positions;

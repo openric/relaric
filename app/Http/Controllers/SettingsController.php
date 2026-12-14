@@ -51,6 +51,10 @@ class SettingsController extends Controller
             'interface_languages.*' => ['string', Rule::in(InterfaceLanguages::available())],
             'jurisdiction_packs' => ['nullable', 'array'],
             'jurisdiction_packs.*' => ['nullable', 'string', 'max:64'],
+            'lens_limits' => ['nullable', 'array:nodes,edges,seconds'],
+            'lens_limits.nodes' => ['nullable', 'integer', 'min:1', 'max:'.config('workspace.lenses.ceiling.nodes')],
+            'lens_limits.edges' => ['nullable', 'integer', 'min:1', 'max:'.config('workspace.lenses.ceiling.edges')],
+            'lens_limits.seconds' => ['nullable', 'integer', 'min:1', 'max:'.config('workspace.lenses.ceiling.seconds')],
         ]);
         $institution = $request->user()->institution;
         $disk = Storage::disk('local');
@@ -62,6 +66,10 @@ class SettingsController extends Controller
             'catalogue_show_counts' => $request->has('catalogue_show_counts') ? $request->boolean('catalogue_show_counts') : $institution->catalogue_show_counts,
             'registration_open' => $request->boolean('registration_open'),
             'interface_languages' => array_values(array_unique(['en', ...($data['interface_languages'] ?? [])]))];
+        // Only where the form asked (the lenses module).
+        if (array_key_exists('lens_limits', $data)) {
+            $changes['lens_limits'] = array_map(intval(...), array_filter($data['lens_limits'] ?? [])) ?: null;
+        }
         if ($request->hasFile('logo')) {
             $file = $request->file('logo');
             // A new name each time, so no cache shows the old logo.

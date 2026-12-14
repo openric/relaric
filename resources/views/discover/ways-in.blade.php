@@ -17,6 +17,7 @@
             <ul class="ways-in">@foreach($timeline['centuries'] as $century => $c)<li>{{ __(':from to :to', ['from' => $century, 'to' => $century + 99]) }} <span class="meta">{{ $c['n'] }}</span></li>@endforeach</ul>
             <p><a href="{{ route('discover.ways-in.timeline') }}">{{ __('The timeline') }}</a></p></section>
     @endif
+    @module('lenses')<section><h2>{{ __('Lenses') }}</h2><p><a href="{{ route('discover.lenses') }}">{{ __('Follow the relations between records, people and activities') }}</a></p></section>@endmodule
     @if($facets->every(fn ($i) => $i->isEmpty()) && ! $timeline['centuries'])<p>{{ __('Nothing is published yet.') }}</p>@endif
     {{-- Phase 17d4: the languages of the collection and the research leads its curators published. --}}
     @module('scholarship')<section><h2>{{ __('More ways in') }}</h2><p><a href="{{ route('discover.languages') }}">{{ __('Languages of the collection') }}</a> · <a href="{{ route('discover.research-leads') }}">{{ __('Research leads') }}</a></p></section>@endmodule

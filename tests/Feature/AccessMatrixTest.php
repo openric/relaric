@@ -37,6 +37,8 @@ use App\Description\RepositoryService;
 use App\Description\RuleService;
 use App\Description\WorkflowService;
 use App\Description\WorkflowSlaService;
+use App\Discovery\Lens\LensDefinition;
+use App\Discovery\Lens\Lenses;
 use App\Display\Displays;
 use App\Dois\RecordDois;
 use App\Fixity\Fixity;
@@ -290,6 +292,9 @@ class AccessMatrixTest extends TestCase
         $make('bibliography', fn () => [$b = app(Bibliographies::class)->save($admin, ['name' => 'Sources']), app(Bibliographies::class)->addRecord($admin, $b, $letter)]);
         $make('diary', fn () => app(Diary::class)->save($admin, ['title' => 'Visit', 'content' => 'Read the letter']));
         $make('saved search', fn () => app(SavedSearches::class)->save($admin, ['name' => 'Bridges', 'search_query' => 'bridge']));
+        $make('lens', fn () => [$lens = app(Lenses::class)->save($admin, ['schemaVersion' => '1', 'title' => 'The letter and its author', 'purpose' => '', 'seeds' => [$letter->iri],
+            'predicates' => [LensDefinition::iri('rico:hasCreator')], 'direction' => 'both', 'depth' => 1, 'assertionKinds' => ['documented'], 'reviewStatuses' => ['accepted']], 'research'),
+            app(Lenses::class)->run($lens, $admin)]);
         $make('workspace', fn () => app(ResearchWorkspaces::class)->create($admin, ['name' => 'Bridge team']));
         $post = function (string $route, array $data, $parameters = []) use ($admin) {
             $this->flushSession();

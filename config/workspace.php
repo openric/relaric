@@ -261,6 +261,10 @@ return [
     'metrics_token' => env('WORKSPACE_METRICS_TOKEN', ''),
     'metrics_ips' => env('WORKSPACE_METRICS_IPS', ''),
 
+    // Contextual lenses (ADR 0026): the most a run may gather, which an institution may lower in Settings; less for a visitor;
+    // and above how many entities a staff run waits for a background worker.
+    'lenses' => ['ceiling' => ['nodes' => 1000, 'edges' => 5000, 'seconds' => 30], 'public' => ['nodes' => 300, 'edges' => 1000, 'seconds' => 10], 'queued_above' => 300],
+
     // The SPARQL endpoint of the published RiC-O (roadmap phase 16e): an Apache Jena Fuseki server and the dataset the
     // Workspace keeps there, fed only with what is published; its user and password may update the dataset. Off while
     // no address is set. The public query endpoint is /sparql, which forwards queries only, never updates.

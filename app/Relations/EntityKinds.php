@@ -82,6 +82,12 @@ final class EntityKinds
         return null;
     }
 
+    /** @return list<string> the table each kind lives in */
+    public static function tables(): array
+    {
+        return array_map(fn (array $definition) => (new $definition['class'])->getTable(), array_values(self::KINDS));
+    }
+
     /** @return string the URL segments of the kinds, for a route pattern such as records|repositories */
     public static function segments(): string
     {

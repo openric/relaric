@@ -14,4 +14,6 @@ Copies of the published XML schemas that the export formats are checked against 
 | OAI-PMH.xsd | OAI-PMH 2.0 protocol responses | https://www.openarchives.org/OAI/2.0/OAI-PMH.xsd |
 | oai-identifier.xsd | OAI-PMH 2.0 oai-identifier description | https://www.openarchives.org/OAI/2.0/oai-identifier.xsd |
 
-Each schema remains under its publisher's terms. They are bundled unchanged except for the import locations.
+`lens-definition.schema.json` is the Workspace's own: the grammar of a contextual lens (ADR 0026), JSON Schema 2020-12, after CDKR Document 02 section 3.
+
+Each of the others remains under its publisher's terms. They are bundled unchanged except for the import locations.

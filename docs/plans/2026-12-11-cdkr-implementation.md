@@ -21,7 +21,7 @@ A researcher or archivist defines a **lens**: the units, agents, places or activ
 
 The finding aid, inventory and every export built on `RecordService::hierarchy()` (EAD, METS, preservation packages, Archivematica transfers) checked units inside the top one only for the read permission, so a unit under a full embargo, a classification or a community protocol showed to staff who may not read it, as long as the unit above it was open. `hierarchy()` now applies the whole read check. Tests in `EmbargoTest`, `SecurityClearanceTest` and `CommunityProtocolTest` failed before the fix and pass after it. The same check now stands where only the read permission was asked: a record's own export, the hierarchy, the units inside a record, recent records, box lists, the SWORD service document, access requests, instantiations, provenance and packages. The finding aid's drafts follow the exports' rule: only when the account may see the drafts of every unit in it.
 
-### 28b - the decision and the grammar
+### 28b - the decision and the grammar (v0.0.187)
 
 - ADR 0026 *Contextual lenses*: lens, execution, result, representation and provenance as application objects, not RiC classes; what is stored and what is computed; why not Sparnatural's saved queries alone (they do not carry the access rules, the assertion policy or a result identity).
 - `resources/schemas/lens-definition.schema.json` (JSON Schema 2020-12), the minimum exchange subset of Document 02 section 3: seeds, predicates, direction, depth 0 to 3, entity types, assertion kinds, review statuses, catalogues, limits. Unknown fields and unknown predicates are refused, never ignored.
@@ -29,20 +29,20 @@ The finding aid, inventory and every export built on `RecordService::hierarchy()
 - The vocabularies: `lens-purpose`, `assertion-kind` (documented, inferred, unknown), `review-status` (accepted, disputed, unreviewed, rejected), `representation-kind`.
 - Tests: the four negative fixtures of Document 02 (depth, empty predicates, bad seed IRI, an arbitrary query field) plus an unknown predicate.
 
-### 28c - running a lens
+### 28c - running a lens (v0.0.187)
 
 - `app/Discovery/Lens/Traversal.php`, taken out of `app/Discovery/Graph.php`: breadth first from several seeds, a predicate allowlist and direction, each node expanded once at its least depth, cycles ending, stable order (seed, predicate, endpoint, assertion id). The read check runs before a node or edge is admitted, so a node the reader may not see is never walked through and is not counted. Authorised nodes walked through but not selected are kept as *context*, marked so.
 - Ceilings: 100 seeds, 100 predicates, 1,000 nodes, 5,000 edges, 30 seconds, lowered by the institution's settings; past a ceiling the result is labelled partial, never cut silently. No count of what was withheld is shown or logged.
 - `Graph.php` keeps its 40-node picture and its contract, calling the traversal with one seed.
 - Tests: Document 02 A02, A03, A04, A07 and A13 against a synthetic fixture with two institutions, a cycle, a restricted middle node and a restricted edge between two open ones.
 
-### 28d - keeping lenses and results
+### 28d - keeping lenses and results (v0.0.187)
 
 - Tables (additive migrations, UUIDs, institution-scoped): `lens_definitions` (owner, title, purpose concept, current revision, sharing), `lens_revisions` (the definition JSON, immutable, numbered; a stale edit is refused), `lens_executions` (status queued/running/succeeded/partial/failed/cancelled, effective limits, who ran it, the audit chain position as the source revision), `lens_results` (the manifest: selected IRIs, context IRIs, assertion ids, completeness, replay level, SHA-256 over RFC 8785 canonical JSON).
 - Reuse: ownership, scheduling and alerts from `app/Research/SavedSearches.php`; share tokens from `app/Research/Collections.php` (opening on their own host only, as v0.0.179 made them); long runs on the existing queue, the read check made again before a result is released.
 - Tests: A09, A10, A17, and a shared lens run by a reader with fewer rights returning fewer nodes and no sign of the rest (A05).
 
-### 28e - the lens in the interface
+### 28e - the lens in the interface (v0.0.187)
 
 - Discover > Lenses on the staff side and, for public lenses, the public catalogue: three presets that show their rules (an institution's governance, a person's relations, an arrangement), then the full form. Every field shows its `openricx:` term under Show RiC terms.
 - One result, several views: the existing graph (`resources/views/discover/graph.blade.php`) and an accessible table, switched without running the lens again; context nodes drawn and listed apart from selected ones; a partial result says so at the top.
@@ -82,10 +82,10 @@ Federated lenses across union catalogue peers (`app/Federation/FederatedSearch.p
 | Sub-phase | Depends on | Rough size |
 | --- | --- | --- |
 | 28a | none | done |
-| 28b | none | small |
-| 28c | 28b | medium |
-| 28d | 28c | medium |
-| 28e | 28d | large |
+| 28b | none | built |
+| 28c | 28b | built |
+| 28d | 28c | built |
+| 28e | 28d | built |
 | 28f | 28b | medium, can run beside 28c to 28e |
 | 28g | 28e | medium |
 | 28h | 28d, 28e | medium |
@@ -94,6 +94,8 @@ Federated lenses across union catalogue peers (`app/Federation/FederatedSearch.p
 : Phase 28 sub-phases
 
 The pilot is ready after 28e (lenses that can be defined, run, kept and seen safely). 28f to 28i follow as evidence of need appears.
+
+Built on 14 December 2026 as one release. Three things differ from the text above, with the reasons in ADR 0026: the existing 40-entity graph keeps its own walk, the public reads the database rather than the triple store, and there are no share links. The lens terms are openric/spec#84.
 
 ## Decisions for Dr Johan Pieterse
 

@@ -1336,5 +1336,12 @@
     "(untitled)": "(Akunasihloko)",
     "Options": "Izinketho",
     "Light": "Ukukhanya",
-    "Dark": "Okumnyama"
+    "Dark": "Okumnyama",
+    "Follows": "Kulandela",
+    "Relation": "Ubudlelwano",
+    "selected": "akhethiwe",
+    "Lens": "Izinhlamvu",
+    "Agents": "Abasebenzi",
+    "People": "Abantu",
+    "Positions": "Imigomo"
 }

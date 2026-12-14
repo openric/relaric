@@ -1664,5 +1664,13 @@
     "(untitled)": "(ohne Titel)",
     "Options": "Optionen",
     "Light": "Hell",
-    "Dark": "Dunkel"
+    "Dark": "Dunkel",
+    "Follows": "Wird gefolgt von",
+    "Relation": "Beziehung",
+    "selected": "ausgewählt",
+    "Lens": "Objektiv",
+    "Made by": "Erstellt von",
+    "Agents": "Agenten",
+    "People": "Menschen",
+    "Positions": "Positionen"
 }
