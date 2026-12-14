@@ -11,6 +11,7 @@
 
 namespace App\Search;
 
+use App\Access\ReadScope;
 use App\Models\Institution;
 use App\Models\User;
 use Illuminate\Database\Query\Builder;
@@ -18,6 +19,7 @@ use Illuminate\Database\QueryException;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\HtmlString;
 use Illuminate\Support\Str;
+use InvalidArgumentException;
 
 final class SearchService
 {
@@ -45,7 +47,10 @@ final class SearchService
      * expression, matched without regard to case (phase 25a).
      *
      * @param  array{kind?: ?string, level?: ?string, repository?: ?string, from?: ?int, to?: ?int}  $filters
-     * @param  array{mode?: string, user?: ?User, match?: string}  $options
+     *                                                                                                         What the reader may not read is left out in the database, before anything is counted, so the total, the facets and the
+     *                                                                                                         pages say nothing of it (v0.0.185). The reader is the account searching, or the public where none is given; the staff
+     *                                                                                                         entries are refused to a search that names no account.
+     * @param  array{mode?: string, user?: ?User, reader?: ?User, match?: string}  $options  reader: whose rights decide, where it is not the account whose searches are remembered (user)
      * @return array{total: int, results: list<array{table: string, id: string, title: string, snippet: HtmlString}>, facets: array{kind: array<string, int>, level: array<string, int>, repository: array<string, int>}, mode: string, expanded: list<string>, match: string, close: bool, error: ?string}
      */
     public function search(Institution $institution, string $query, bool $public, array $filters = [], int $page = 1, int $perPage = 20, array $options = []): array
@@ -60,6 +65,11 @@ final class SearchService
             return $nothing();
         }
         $user = $options['user'] ?? null;
+        $reader = $options['reader'] ?? $user;
+        if (! $public && $reader === null) {
+            throw new InvalidArgumentException('A search of the staff entries needs the account that reads them.');
+        }
+        $scope = new ReadScope($institution->id, $reader);
         $settings = $meaning->settings($institution->id);
         $expanded = $mode === 'meaning' || $match === 'pattern' ? [] : app(Expansion::class)->terms($institution, $query, $settings, $user);
         $config = $this->index->config(app()->getLocale());
@@ -71,7 +81,7 @@ final class SearchService
         foreach ($expanded as $term) {
             array_push($stemmedBindings, $config, $term);
         }
-        $apply = function (Builder $q, array $except = []) use ($filters, $public): Builder {
+        $apply = function (Builder $q, array $except = []) use ($filters, $public, $scope): Builder {
             if (! in_array('kind', $except, true) && ! empty($filters['kind'])) {
                 $q->where('e.subject_table', $this->table($filters['kind']));
             }
@@ -88,11 +98,20 @@ final class SearchService
                 $q->where(fn ($q) => $q->whereNull('e.earliest')->orWhere('e.earliest', '<=', sprintf('%04d-12-31', $filters['to'])));
             }
 
-            return $q->where('e.public', $public);
+            return $q->where('e.public', $public)->where(function (Builder $q) use ($scope) {
+                foreach (SearchIndex::KINDS as $class) {
+                    $q->orWhere(fn (Builder $q) => $scope->narrow($q->where('e.subject_table', (new $class)->getTable()), $class, 'e.subject_id'));
+                }
+            });
         };
         $words = fn (array $except = []) => $apply(DB::table('search_entries as e')->where('e.institution_id', $institution->id)
             ->whereRaw("(e.plain @@ $plain OR e.stemmed @@ $stemmed)", [...$plainBindings, ...$stemmedBindings]), $except);
 
+        // PostgreSQL would compile each of these queries for over a second and then run it in a tenth of one: the read scope
+        // makes them look dear (measured at 221,004 entries, v0.0.185).
+        // ponytail: the read scope also keeps PostgreSQL from sharing a query among workers, so a word that half of 100,000
+        // units hold takes about 4 seconds, not 1.5; the upgrade is the withheld ids worked out once a search.
+        DB::statement('SET jit = off');
         $started = microtime(true);
         $close = false;
         $closeFacets = null;

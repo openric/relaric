@@ -25,6 +25,7 @@ use App\Models\Institution;
 use App\Models\RecordResource;
 use App\Models\User;
 use App\Relations\RelationService;
+use App\Rights\CommunityProtocols;
 use App\Search\Meaning;
 use App\Search\SearchIndex;
 use App\Search\SearchService;
@@ -34,6 +35,7 @@ use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Http\Client\Request as ClientRequest;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Http;
+use Illuminate\Support\Str;
 use Tests\TestCase;
 
 class SearchByMeaningTest extends TestCase
@@ -127,6 +129,11 @@ class SearchByMeaningTest extends TestCase
         $this->assertEqualsCanonicalizing(['Bridges', 'Crossings'], $result['expanded']);
         $this->assertSame([$this->bridge->id], array_column($result['results'], 'id'), 'found by "bridges", which the concept also names');
         $this->get(route('discover.home', ['q' => 'viaducts']))->assertOk()->assertSee('Also searched for: Bridges, Crossings', false);
+        // A term a community protocol withholds widens nothing, so its other names are not shown.
+        DB::table('concept_protocols')->insert(['id' => (string) Str::uuid(), 'institution_id' => $this->institution->id, 'concept_id' => DB::table('concept_labels')->where('pref_label', 'Bridges')->value('concept_id'),
+            'access_condition_id' => Concept::where('iri', CommunityProtocols::CONDITIONS.'sacred-secret')->value('id')]);
+        $this->assertSame([], app(SearchService::class)->search($this->institution, 'viaducts', true, [], 1, 20)['expanded']);
+        DB::table('concept_protocols')->delete();
         DB::table('search_settings')->insert(['institution_id' => $this->institution->id, 'expand_synonyms' => false, 'expansion_limit' => 5, 'created_at' => now(), 'updated_at' => now()]);
         $this->assertSame([], app(SearchService::class)->search($this->institution, 'viaducts', true, [], 1, 20)['results'], 'not widened once switched off');
     }
@@ -135,7 +142,7 @@ class SearchByMeaningTest extends TestCase
     {
         DB::table('search_settings')->insert(['institution_id' => $this->institution->id, 'rerank_history' => true, 'expand_synonyms' => false, 'expansion_limit' => 0, 'created_at' => now(), 'updated_at' => now()]);
         $search = app(SearchService::class);
-        $plain = array_column($search->search($this->institution, 'parish', false, ['kind' => 'records'], 1, 20)['results'], 'id');
+        $plain = array_column($search->search($this->institution, 'parish', false, ['kind' => 'records'], 1, 20, ['reader' => $this->admin])['results'], 'id');
         foreach (['school pupils', 'school register', 'the school'] as $q) {
             $search->search($this->institution, $q, false, [], 1, 20, ['user' => $this->admin]);
         }

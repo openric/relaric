@@ -10,6 +10,7 @@
 
 namespace Tests\Feature;
 
+use App\Access\ReadScope;
 use App\Access\RoleService;
 use App\Accounts\AccountService;
 use App\Api\PublicCatalogue;
@@ -17,6 +18,7 @@ use App\Description\AgentService;
 use App\Description\PublicationService;
 use App\Description\RecordService;
 use App\Description\RepositoryService;
+use App\Models\AccountClearance;
 use App\Models\Agent;
 use App\Models\Concept;
 use App\Models\Embargo;
@@ -27,10 +29,12 @@ use App\Models\RecordResource;
 use App\Models\Repository;
 use App\Models\Role;
 use App\Models\User;
+use App\Relations\EntityKinds;
 use App\Relations\RelationService;
 use App\Rights\Clearances;
 use App\Rights\CommunityProtocols;
 use App\Rights\Embargoes;
+use App\Search\SearchIndex;
 use App\Support\Vocab;
 use App\Vocabulary\ConceptService;
 use Illuminate\Foundation\Testing\RefreshDatabase;
@@ -184,6 +188,112 @@ class PublicCatalogueSqlTest extends TestCase
         // With no read permission for the Public role at all, nothing of the kind is public.
         Permission::where('kind_id', Concept::where('iri', Vocab::kind('authority'))->value('id'))->delete();
         $this->assertSame([], $this->both()['agents']['sql']);
+    }
+
+    /** The labels of the search's entries an account may read, as SQL decides and as EntityKinds::readable() does. */
+    private function bothFor(User $user): array
+    {
+        app()->instance('request', Request::create('/', 'GET', server: ['REMOTE_ADDR' => '10.0.0.7']));
+        app()->forgetScopedInstances();
+        Clearances::flush();
+        $user = User::findOrFail($user->id);
+        $scope = new ReadScope($this->institution->id, $user);
+        $out = [];
+        foreach (SearchIndex::KINDS as $kind => $class) {
+            $sql = $scope->narrow(DB::table('search_entries as e')->where(['e.institution_id' => $this->institution->id, 'e.public' => false, 'e.subject_table' => (new $class)->getTable()]), $class, 'e.subject_id')
+                ->orderBy('e.title')->pluck('e.title')->sort()->values()->all();
+            $php = $class::where('institution_id', $this->institution->id)->whereNull('deleted_at')->get()
+                ->filter(fn ($entity) => EntityKinds::readable($user, $entity))->map(fn ($entity) => EntityKinds::label($entity))->sort()->values()->all();
+            $out[$kind] = ['sql' => $sql, 'php' => $php];
+        }
+
+        return $out;
+    }
+
+    public function test_sql_and_the_check_in_php_agree_for_accounts(): void
+    {
+        $account = function (string $name, string $template) {
+            $user = app(AccountService::class)->create($this->institution, $name, Str::slug($name).'@example.org', 'correct horse battery staple');
+            app(AccountService::class)->grantTemplateRole($user, $template);
+
+            return $user;
+        };
+        $people = collect(['Translator' => 'translator', 'Excepted' => 'translator', 'Cleared' => 'translator', 'Lacks compartment' => 'translator', 'Granted' => 'translator', 'Scoped' => 'translator', 'Changer' => 'editor'])
+            ->map(fn ($template, $name) => $account($name, $template));
+        $open = $this->unit('Open fonds', level: 'fonds');
+        $this->unit('Open item', $open);
+        $this->unit('Draft item', $open, publish: false);
+        $this->embargo($this->unit('Full embargo item', $open), 'full');
+        $this->embargo($this->unit('Metadata embargo item', $open), 'metadata-only');
+        $byAccount = $this->embargo($this->unit('Excepted by account', $open), 'full');
+        $byRole = $this->embargo($this->unit('Excepted by role', $open), 'full');
+        $ended = $this->embargo($this->unit('Exception ended', $open), 'full');
+        $address = $this->embargo($this->unit('Excepted by address', $open), 'full');
+        $translators = app(RoleService::class)->byTemplate($this->institution, 'translator')->id;
+        DB::table('embargo_exceptions')->insert([
+            ['id' => (string) Str::uuid(), 'embargo_id' => $byAccount->id, 'user_id' => $people['Excepted']->id, 'role_id' => null, 'ip_from' => null, 'ip_to' => null, 'valid_until' => null],
+            ['id' => (string) Str::uuid(), 'embargo_id' => $byRole->id, 'user_id' => null, 'role_id' => $translators, 'ip_from' => null, 'ip_to' => null, 'valid_until' => null],
+            ['id' => (string) Str::uuid(), 'embargo_id' => $ended->id, 'user_id' => $people['Excepted']->id, 'role_id' => null, 'ip_from' => null, 'ip_to' => null, 'valid_until' => now()->subDays(2)->toDateString()],
+            ['id' => (string) Str::uuid(), 'embargo_id' => $address->id, 'user_id' => null, 'role_id' => null, 'ip_from' => '10.0.0.1', 'ip_to' => '10.0.0.50', 'valid_until' => null],
+        ]);
+        // Classified, passed down; cleared by level, stopped by a compartment, or opened by a grant of the one record.
+        $secret = $this->unit('Secret series', $open, level: 'series');
+        $letter = $this->unit('Secret letter', $secret);
+        $this->classify($secret, 'SECRET', true);
+        $boxed = $this->unit('Compartment series', $open, level: 'series');
+        $this->unit('Compartment letter', $boxed);
+        $this->classify($boxed, 'CONFIDENTIAL', true);
+        $levels = app(Clearances::class)->levels($this->institution->id);
+        $compartment = (string) Str::uuid();
+        DB::table('security_compartments')->insert(['id' => $compartment, 'institution_id' => $this->institution->id, 'code' => 'HARBOUR', 'name' => 'Harbour', 'min_level_id' => $levels->firstWhere('code', 'CONFIDENTIAL')->id, 'created_at' => now(), 'updated_at' => now()]);
+        DB::table('record_compartments')->insert(['id' => (string) Str::uuid(), 'record_resource_id' => $boxed->id, 'compartment_id' => $compartment, 'created_at' => now()]);
+        foreach (['Cleared', 'Lacks compartment'] as $name) {
+            AccountClearance::create(['user_id' => $people[$name]->id, 'level_id' => $levels->firstWhere('code', 'SECRET')->id, 'granted_at' => now()]);
+        }
+        DB::table('account_compartments')->insert(['id' => (string) Str::uuid(), 'user_id' => $people['Cleared']->id, 'compartment_id' => $compartment, 'granted_at' => now()]);
+        DB::table('clearance_grants')->insert(['id' => (string) Str::uuid(), 'user_id' => $people['Granted']->id, 'record_resource_id' => $letter->id,
+            'request_type_id' => Concept::where('iri', 'like', Vocab::BASE.'clearance-request-type/%')->where('notation', '!=', 'download')->value('id'), 'granted_at' => now()]);
+        DB::table('community_labels')->insert(['id' => (string) Str::uuid(), 'institution_id' => $this->institution->id, 'subject_table' => 'record_resources',
+            'subject_id' => $this->unit('Labelled letter', $open)->id, 'label_id' => Concept::where('notation', 'tk_s')->value('id'),
+            'access_condition_id' => Concept::where('iri', CommunityProtocols::CONDITIONS.'sacred-secret')->value('id'), 'applied_by_id' => Concept::where('iri', 'like', Vocab::BASE.'label-applier/%')->value('id')]);
+        // One account's own rows: denied a repository, granted a series inside it, denied one item in that; and allowed to
+        // change one embargoed record only, though its role may not.
+        $hill = $this->unit('Hill fonds', holder: $this->hill, level: 'fonds');
+        $series = $this->unit('Hill series', $hill, level: 'series');
+        $this->unit('Hill item', $series);
+        $refused = $this->unit('Hill refused item', $series);
+        $own = $this->unit('Own embargoed item', $open);
+        $this->embargo($own, 'full');
+        $row = fn (string $action, bool $grant, ?string $subject, ?string $repository = null) => Permission::create(['institution_id' => $this->institution->id, 'user_id' => $people['Scoped']->id, 'is_grant' => $grant,
+            'subject_id' => $subject, 'subject_table' => $subject ? 'record_resources' : null, 'repository_id' => $repository,
+            'kind_id' => Concept::where('iri', Vocab::kind('description'))->value('id'), 'action_id' => Concept::where('iri', Vocab::permission($action))->value('id')]);
+        $row('read', false, null, $this->hill->id);
+        $row('read', true, $series->id);
+        $row('read', false, $refused->id);
+        $row('update', true, $own->id);
+        $agents = app(AgentService::class);
+        $agents->create($this->institution, 'person', 'Open person', 'en');
+        $agents->create($this->institution, 'person', 'Embargoed person', 'en')->update(['embargo_until' => now()->addMonth()->toDateString()]);
+        app(SearchIndex::class)->flush();
+
+        $records = [];
+        foreach ($people as $name => $user) {
+            foreach ($this->bothFor($user) as $kind => ['sql' => $sql, 'php' => $php]) {
+                $this->assertSame($php, $sql, "$name, $kind: SQL and PHP differ");
+                $records[$name][$kind] = $sql;
+            }
+        }
+        // And the fixtures did what each rule says.
+        $sees = fn (string $name, string $title) => in_array($title, $records[$name]['records'], true);
+        $this->assertFalse($sees('Translator', 'Full embargo item'));
+        $this->assertTrue($sees('Changer', 'Full embargo item'));
+        $this->assertSame([false, true], [$sees('Translator', 'Excepted by account'), $sees('Excepted', 'Excepted by account')]);
+        $this->assertSame([true, true, false], [$sees('Translator', 'Excepted by role'), $sees('Translator', 'Excepted by address'), $sees('Excepted', 'Exception ended')]);
+        $this->assertSame([false, true, true], [$sees('Translator', 'Secret letter'), $sees('Cleared', 'Secret letter'), $sees('Granted', 'Secret letter')]);
+        $this->assertSame([false, true, false], [$sees('Granted', 'Secret series'), $sees('Cleared', 'Compartment letter'), $sees('Lacks compartment', 'Compartment letter')]);
+        $this->assertSame([false, true], [$sees('Translator', 'Labelled letter'), $sees('Changer', 'Labelled letter')]);
+        $this->assertSame([false, true, true, false, true], [$sees('Scoped', 'Hill fonds'), $sees('Scoped', 'Hill series'), $sees('Scoped', 'Hill item'), $sees('Scoped', 'Hill refused item'), $sees('Scoped', 'Own embargoed item')]);
+        $this->assertSame([['Open person'], ['Embargoed person', 'Open person']], [$records['Translator']['agents'], $records['Changer']['agents']]);
     }
 
     public function test_a_long_list_is_counted_and_paged_in_the_database(): void

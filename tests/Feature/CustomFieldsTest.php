@@ -94,7 +94,7 @@ class CustomFieldsTest extends TestCase
         $this->get(route('discover.record', $this->file->id))->assertOk()->assertSee('Box number')->assertSee('12')->assertDontSee('Bay 4, strongroom');
         $search = app(SearchService::class);
         $this->assertSame(0, $search->search($this->institution, 'strongroom', true)['total']);
-        $this->assertSame(1, $search->search($this->institution, 'strongroom', false)['total']);
+        $this->assertSame(1, $search->search($this->institution, 'strongroom', false, options: ['reader' => $this->officer])['total']);
 
         // In the record's versions.
         app(Versions::class)->flush();

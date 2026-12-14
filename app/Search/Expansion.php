@@ -16,6 +16,7 @@ use App\Ai\AiUnavailable;
 use App\Ai\Gateway;
 use App\Models\Institution;
 use App\Models\User;
+use App\Rights\CommunityProtocols;
 use Illuminate\Support\Facades\DB;
 
 class Expansion
@@ -57,6 +58,9 @@ class Expansion
             // Only the vocabularies that describe (subjects, places, genres and the like: those with a kind), never the operational lists.
             ->join('vocabularies as v', 'v.id', '=', 'c.vocabulary_id')->whereNotNull('v.kind_id')->where(fn ($q) => $q->whereNull('v.institution_id')->orWhere('v.institution_id', $institutionId))
             ->whereNull('c.deprecated_at')->where(fn ($q) => $q->whereNull('c.institution_id')->orWhere('c.institution_id', $institutionId))
+            // Never a term a community protocol withholds: its other names would be shown as what was also searched for.
+            ->whereNotExists(fn ($q) => $q->from('concept_protocols as p')->join('concepts as a', 'a.id', '=', 'p.access_condition_id')->join('concepts as g', 'g.id', '=', 'a.broader_id')
+                ->whereColumn('p.concept_id', 'c.id')->where('p.institution_id', $institutionId)->where('g.iri', CommunityProtocols::CONDITIONS.'withheld'))
             ->whereIn(DB::raw('lower(l.label)'), $lower)->distinct()->limit(20)->pluck('l.concept_id');
 
         return $concepts->isEmpty() ? [] : DB::query()->fromSub($labels(), 'l')->whereIn('l.concept_id', $concepts)->whereNotIn(DB::raw('lower(l.label)'), $lower)

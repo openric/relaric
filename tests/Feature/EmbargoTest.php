@@ -25,6 +25,7 @@ use App\Models\RecordResource;
 use App\Models\Role;
 use App\Models\User;
 use App\Rights\Embargoes;
+use App\Search\SearchIndex;
 use App\Vocabulary\SkosImporter;
 use Carbon\CarbonImmutable;
 use Illuminate\Foundation\Testing\RefreshDatabase;
@@ -158,6 +159,30 @@ class EmbargoTest extends TestCase
         foreach ($own as $url) {
             $this->actingAs($this->translator)->get($url)->assertNotFound();
             $this->actingAs($this->editor)->get($url)->assertOk();
+        }
+    }
+
+    public function test_search_counts_nothing_an_embargo_withholds(): void
+    {
+        app(SearchIndex::class)->flush();
+        $searches = ['words' => ['q' => 'letter 1902'], 'a pattern' => ['q' => '^letter of 3 may', 'match' => 'pattern'], 'a close match' => ['q' => 'Lettre']];
+        $staff = fn (User $user, array $q) => $this->actingAs($user)->get(route('search', $q))->assertOk()->viewData('search');
+        $public = function (array $q) {
+            auth()->logout();
+
+            return $this->get(route('discover.home', $q))->assertOk()->viewData('search');
+        };
+        foreach ($searches as $how => $q) {
+            $this->assertSame([1, 1], [$staff($this->translator, $q)['total'], $public($q)['total']], "before, by $how");
+        }
+        // The embargo is not a change to the record's text, so its entries in the index stay as they were.
+        $this->impose(['type' => 'full', 'reason' => 'copyright']);
+        $nothing = ['kind' => [], 'level' => [], 'repository' => []];
+        foreach ($searches as $how => $q) {
+            foreach (['public' => $public($q), 'staff' => $staff($this->translator, $q)] as $who => $found) {
+                $this->assertSame([0, 0, $nothing], [$found['total'], count($found['results']), $found['facets']], "$who, by $how");
+            }
+            $this->assertSame(1, $staff($this->editor, $q)['total'], "the editor, by $how");
         }
     }
 

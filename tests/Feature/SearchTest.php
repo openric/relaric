@@ -26,6 +26,7 @@ use App\Support\Vocab;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Schema;
+use InvalidArgumentException;
 use Tests\TestCase;
 
 class SearchTest extends TestCase
@@ -70,7 +71,7 @@ class SearchTest extends TestCase
 
     private function search(string $query, array $filters = [], bool $public = true, string $match = 'words'): array
     {
-        return app(SearchService::class)->search($this->institution, $query, $public, $filters, 1, 20, ['match' => $match]);
+        return app(SearchService::class)->search($this->institution, $query, $public, $filters, 1, 20, ['match' => $match, 'reader' => $public ? null : $this->editor]);
     }
 
     public function test_a_search_that_finds_nothing_shows_the_closest_titles_said_to_be_close(): void
@@ -184,6 +185,12 @@ class SearchTest extends TestCase
         $second = (string) $this->actingAs($this->editor)->get(self::SITE.'/search?q=ledger&page=2')->assertOk()->getContent();
         $this->assertSame(1, substr_count($second, '>Rates ledger '), 'and the one left on the next');
         $this->assertSame($before + 2, DB::table('search_queries')->count(), 'each page one search in the statistics');
+    }
+
+    public function test_the_staff_entries_are_refused_to_a_search_that_names_no_account(): void
+    {
+        $this->expectException(InvalidArgumentException::class);
+        app(SearchService::class)->search($this->institution, 'courthouse', false);
     }
 
     public function test_search_statistics_count_queries_without_keeping_who_searched(): void

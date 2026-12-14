@@ -167,7 +167,7 @@ class Sources
             }
         }
         // ponytail: kept to the fonds after the index's first 500 records; a fonds filter in SearchService would lift the ceiling.
-        $found = $this->search->search(Institution::find($user->institution_id), $query, ! $user->mayAnywhere('view-draft', 'description'), ['kind' => 'records'], 1, 500);
+        $found = $this->search->search(Institution::find($user->institution_id), $query, ! $user->mayAnywhere('view-draft', 'description'), ['kind' => 'records'], 1, 500, ['reader' => $user]);
         $out = [];
         foreach ($found['results'] as $row) {
             if (! isset($inside[$row['id']])) {

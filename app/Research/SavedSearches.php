@@ -75,7 +75,7 @@ class SavedSearches
     public function results(User $user, SavedSearch $search): array
     {
         $public = ! $user->mayAnywhere('view-draft', 'description');
-        $found = $this->search->search(Institution::find($search->institution_id), $search->search_query, $public, (array) $search->search_filters, 1, self::SNAPSHOT_MAX);
+        $found = $this->search->search(Institution::find($search->institution_id), $search->search_query, $public, (array) $search->search_filters, 1, self::SNAPSHOT_MAX, ['reader' => $user]);
         $kinds = collect(SearchIndex::KINDS)->mapWithKeys(fn ($c) => [(new $c)->getTable() => $c]);
 
         return collect($found['results'])->groupBy('table')->flatMap(fn ($rows, $table) => isset($kinds[$table]) ? $kinds[$table]::whereIn('id', $rows->pluck('id'))->get() : collect())

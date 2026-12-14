@@ -28,6 +28,10 @@ Every published name of an entity finds it, not only its authorised form: a pers
 
 After a search, the facets narrow by kind, level of description, repository and years. A range of years finds units whose dates overlap it, so `1900` to `1910` finds a series of 1895 to 1905.
 
+## What the counts include
+
+The number found, the figures beside the facets and the pages count only what you may read. A record under a full embargo, classified above your clearance or withheld by a community protocol is not counted, so a colleague with other rights may see a higher number for the same search.
+
 ## Regular expressions
 
 Tick **As a regular expression** beside the search box to search with a pattern instead of words. The pattern is matched against the names, identifiers and text of each entry, without regard to case, in PostgreSQL's regular-expression syntax:
@@ -36,7 +40,7 @@ Tick **As a regular expression** beside the search box to search with a pattern 
 - `19[0-4][0-9]` finds any year from 1900 to 1949 written in the text.
 - `water.{0,20}supply` finds *water* followed within twenty characters by *supply*.
 
-A pattern searches only what a word search would: the public catalogue sees only what is published. A pattern that takes longer than five seconds is stopped; anchor it with `^`, or name more letters, to make it quicker. A pattern the search cannot read is explained instead of searched.
+A pattern searches only what a word search would: the public catalogue sees only what is published, and nobody finds or counts a record withheld from them. A pattern that takes longer than five seconds is stopped; anchor it with `^`, or name more letters, to make it quicker. A pattern the search cannot read is explained instead of searched.
 
 ## Browsing instead of searching
 
