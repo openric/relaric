@@ -38,7 +38,7 @@ An OAI-PMH peer can be **harvested**: its records taken in, on an interval, into
 
 ## Vocabularies
 
-An institution can share its own vocabularies with its peers, and take in theirs, through SKOS. For each, choose the direction and what to do when the two differ: keep ours or take theirs. A concept taken in keeps the peer's IRI as an exact match.
+An institution can share its own vocabularies with its peers, and take in theirs, through SKOS. For each, choose the direction and what to do when the two differ: keep ours or take theirs. **Change**, beside a vocabulary already synchronised, alters any of this, or stops it by clearing **Active**. A concept taken in keeps the peer's IRI as an exact match.
 
 ## Discovery and the network
 

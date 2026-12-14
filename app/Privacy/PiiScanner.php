@@ -919,9 +919,9 @@ final class PiiScanner
         $terms = [];
         foreach ($parts as $part) {
             $t = trim($part);
-            // Two characters minimum: a single letter matches most documents and
-            // would bury the real findings under noise.
-            if (mb_strlen($t) < 2) {
+            // Three characters minimum, as collectCustomTerms() has it: a shorter term
+            // matches most documents and would bury the real findings under noise.
+            if (mb_strlen($t) < 3) {
                 continue;
             }
             $key = mb_strtolower($t);

@@ -52,6 +52,18 @@ Every action on a kept file is a PREMIS event (roadmap phase 15a): its ingestion
 
 Admin, File formats lists the institution's formats; a unit's preservation metadata downloads as PREMIS 3.0 from its export page.
 
+## Commands run by hand
+
+These are not scheduled. Run them as `www-data`, as above. Each is safe to run again: it passes over what is already done.
+
+| Command | When | What it does |
+| --- | --- | --- |
+| `workspace:archivematica:ping` | After changing Archivematica's address or key | Asks the Dashboard and the Storage Service whether they answer, one line each. |
+| `workspace:normalise` | After adding normalisation rules | Makes the preservation master and access copy that each master's rules call for and that are still missing; `--institution=` with an institution's identifier limits it to that one. |
+| `workspace:ocfl:migrate` | Once, upgrading from 0.0.115 or earlier | Moves the kept files into OCFL objects, and removes the old layout only once every object verifies; `--keep-old` leaves it. Back up the object store first. |
+| `workspace:read-durations` | Once, if sound or video was uploaded before lengths were read at upload | Reads each file's length, which its IIIF canvas needs. A file that cannot be read stays out of IIIF manifests. |
+| `workspace:versions:capture` | Once, if descriptions were made before versions were kept | Captures a first version of every unit of description and authority record that has none. |
+
 ## Single sign-on and two-factor sign-in
 
 Under Admin, Sign-in settings, an institution adds its identity providers (roadmap phase 12b): Microsoft Entra ID, Google Workspace, Keycloak or any OpenID Connect provider. Register the Workspace at the provider as a web application with the redirect address the settings page shows for the provider (`https://<host>/sign-in/provider/<id>/callback`), and give the provider's issuer, client ID and client secret. The sign-in page then shows a "Sign in with" button for it. A sign-in that matches no account becomes a request for one under Users, Requests; approving it links the account to the provider. The Workspace must reach the provider's discovery, key and token addresses over https.

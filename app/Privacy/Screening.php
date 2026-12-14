@@ -16,6 +16,7 @@ namespace App\Privacy;
 
 use App\Audit\AuditLog;
 use App\Models\Concept;
+use App\Models\Institution;
 use App\Models\PiiScanReport;
 use App\Models\PrivacyJurisdiction;
 use App\Models\RecordResource;
@@ -83,7 +84,7 @@ class Screening
         $law = PrivacyJurisdiction::where('code', $jurisdiction ?: 'popia')->where('is_active', true)->first() ?? throw new InvalidArgumentException(__('Choose a jurisdiction from the list.'));
         $started = now();
         [$texts, $everyFile] = $this->texts($unit);
-        $scanner = new PiiScanner($law->code);
+        $scanner = new PiiScanner($law->code, PiiScanner::parseCustomTerms((string) Institution::whereKey($unit->institution_id)->value('privacy_terms')));
         $findings = [];
         $complete = true;
         foreach ($texts as $field => $text) {

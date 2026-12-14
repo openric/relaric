@@ -696,7 +696,6 @@ Route::middleware(['auth', 'active'])->group(function () {
         Route::post('/assign', [AuthorityResolutionController::class, 'assign'])->name('assign');
         Route::get('/parked', [AuthorityResolutionController::class, 'parked'])->name('parked');
         Route::get('/{mention}', [AuthorityResolutionController::class, 'review'])->name('review');
-        Route::get('/{mention}/lookup', [AuthorityResolutionController::class, 'lookup'])->name('lookup');
         Route::post('/{mention}/link/{candidate}', [AuthorityResolutionController::class, 'link'])->name('link');
         Route::post('/{mention}/link-different', [AuthorityResolutionController::class, 'linkDifferent'])->name('link-different');
         Route::get('/{mention}/new', [AuthorityResolutionController::class, 'createForm'])->name('create-form');
@@ -1507,6 +1506,7 @@ Route::middleware(['auth', 'active'])->group(function () {
         // Privacy in the catalogue (roadmap phase 18b): where files are screened, and the scans waiting for a decision.
         Route::get('/screening', [PrivacyScreeningController::class, 'index'])->name('screening');
         Route::post('/screening/scopes', [PrivacyScreeningController::class, 'requireScope'])->name('screening.require');
+        Route::post('/screening/terms', [PrivacyScreeningController::class, 'saveTerms'])->name('screening.terms');
         Route::post('/screening/scopes/{scope}/remove', [PrivacyScreeningController::class, 'removeScope'])->whereUuid('scope')->name('screening.remove');
         Route::get('/{register}', [PrivacyController::class, 'register'])->where('register', $registers)->name('register');
         Route::get('/{register}/new', [PrivacyController::class, 'create'])->where('register', $registers)->name('create');

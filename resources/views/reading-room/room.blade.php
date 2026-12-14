@@ -60,6 +60,8 @@
         @foreach($room->equipment as $e)
             <details><summary>{{ $e->name }} · {{ $e->equipmentType->label($lang) }} · {{ $e->condition->label($lang) }}@unless($e->is_available) ({{ __('not available') }})@endunless @if($e->next_maintenance_on) · {{ __('maintenance due :date', ['date' => $e->next_maintenance_on->format('Y-m-d')]) }}@endif</summary>
                 <form method="post" action="{{ route('reading-room.equipment.update', [$room, $e]) }}">@csrf @include('reading-room._equipment-fields', ['e' => $e, 'p' => 'eq'.$loop->index])<button type="submit">{{ __('Save') }}</button></form>
+                @php($returns = $e->bookings()->whereNotNull('returned_at')->with('researcher.user', 'returnedBy', 'conditionOnReturn')->orderByDesc('returned_at')->limit(10)->get())
+                @if($returns->isNotEmpty())<h3 style="font-size: 1rem">{{ __('Last returns') }}</h3><ul class="meta">@foreach($returns as $b)<li>{{ $b->researcher?->user?->name }} · @include('reading-room._returned', ['e' => $b])</li>@endforeach</ul>@endif
                 <form method="post" action="{{ route('reading-room.equipment.maintain', $e) }}">@csrf
                     <label for="mt-{{ $e->id }}">{{ __('Maintenance done') }}</label> <input id="mt-{{ $e->id }}" name="description" required size="40">
                     <select name="condition" aria-label="{{ __('Condition after') }}">@foreach($conditions as $c)<option value="{{ $c->notation }}" @selected($e->condition->notation === $c->notation)>{{ $c->label($lang) }}</option>@endforeach</select>

@@ -24,7 +24,6 @@ use App\Models\Concept;
 use App\Models\Proposal;
 use App\Models\User;
 use App\Support\Vocab;
-use Illuminate\Http\JsonResponse;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
 use Illuminate\View\View;
@@ -68,9 +67,11 @@ class AuthorityResolutionController extends Controller
     public function review(Request $request, AuthorityMention $mention): View
     {
         $this->own($request, $mention);
+        $q = trim($request->string('q')->limit(255, ''));
 
-        return view('authority.review', ['mention' => $mention->load('proposal.kind', 'proposal.agentType', 'proposal.inference', 'record', 'state.labels', 'assignedTo',
-            'candidates', 'decisions.decision.labels', 'decisions.user', 'park.parkedBy'), 'archivists' => app(Assignments::class)->archivists($mention->institution_id),
+        return view('authority.review', ['q' => $q, 'found' => $q === '' ? null : app(Candidates::class)->search($mention->institution_id, $q, $mention->label())->take(20),
+            'mention' => $mention->load('proposal.kind', 'proposal.agentType', 'proposal.inference', 'record', 'state.labels', 'assignedTo',
+                'candidates', 'decisions.decision.labels', 'decisions.user', 'park.parkedBy'), 'archivists' => app(Assignments::class)->archivists($mention->institution_id),
             'open' => in_array($mention->state->notation, ['pending', 'parked'], true)]);
     }
 
@@ -87,15 +88,6 @@ class AuthorityResolutionController extends Controller
         $data = $request->validate(['entity' => ['required', 'uuid']]);
 
         return $this->decide(fn () => $this->decisions->linkDifferent($mention, $request->user(), $data['entity']), __('Linked.'), $mention);
-    }
-
-    /** Names of the institution's records or places for "Link to another", as JSON. */
-    public function lookup(Request $request, AuthorityMention $mention): JsonResponse
-    {
-        $this->own($request, $mention);
-        $q = trim((string) $request->query('q'));
-
-        return response()->json($q === '' ? [] : app(Candidates::class)->search($mention->institution_id, $q, $mention->label())->take(20)->values());
     }
 
     public function createForm(Request $request, AuthorityMention $mention): View

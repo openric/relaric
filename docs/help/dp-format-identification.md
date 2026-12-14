@@ -28,7 +28,7 @@ Each file is identified against PRONOM, the UK National Archives' format registr
 
 Normalisation makes, from a master, a **preservation master** in a format chosen for keeping and an **access copy** in a format chosen for use, beside the master, which is never changed.
 
-**Normalisation rules** (under **Preservation**) say, for each format, what to make from it and with which tool: ImageMagick, Ghostscript, LibreOffice or FFmpeg. An institution chooses whether each master is normalised by these rules when it is kept, or later with **Normalise them now**. Each conversion is a PREMIS normalisation event, and its result is listed under **Conversions**.
+**Normalisation rules** (under **Preservation**) say, for each format, what to make from it and with which tool: ImageMagick, Ghostscript, LibreOffice or FFmpeg. An institution chooses whether each master is normalised by these rules when it is kept, or later with **Normalise them now**. An operator can do the same for every institution at once with `php artisan workspace:normalise`, or for one with `--institution=` and its identifier; it prints how many conversions were made and how many failed. Each conversion is a PREMIS normalisation event, and its result is listed under **Conversions**.
 
 ## Migration
 

@@ -26,6 +26,13 @@
             <button type="submit">{{ __('Require screening') }}</button></form>
     </details>
 
+    <h2>{{ __('Your own terms') }}</h2>
+    <form method="post" action="{{ route('privacy.screening.terms') }}">@csrf
+        <p><label for="sc-terms">{{ __('Names or words every scan looks for as well') }}</label> @include('description._ric', ['term' => null])<br>
+            <textarea id="sc-terms" name="terms" rows="6" cols="60" aria-describedby="sc-terms-hint">{{ old('terms', $terms) }}</textarea></p>
+        <p class="meta" id="sc-terms-hint">{{ __('One on each line; a comma or semicolon also separates them. At least three characters each, at most :max terms. Records already scanned are not scanned again.', ['max' => \App\Privacy\PiiScanner::MAX_CUSTOM_TERMS]) }}</p>
+        <button type="submit">{{ __('Save') }}</button></form>
+
     <h2>{{ __('Found personal information, no decision yet') }}</h2>
     @include('privacy._scan-list', ['reports' => $waiting])
     <h2>{{ __('Files withheld') }}</h2>

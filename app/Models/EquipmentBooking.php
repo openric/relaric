@@ -43,4 +43,9 @@ class EquipmentBooking extends Model
     {
         return $this->belongsTo(Concept::class, 'condition_on_return_id');
     }
+
+    public function returnedBy(): BelongsTo
+    {
+        return $this->belongsTo(User::class, 'returned_by_id');
+    }
 }

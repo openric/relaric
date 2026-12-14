@@ -105,6 +105,18 @@ class PrivacyScreeningTest extends TestCase
         $this->assertTrue(collect($found)->contains(fn ($f) => str_starts_with($f, 'credit_card:')), 'a card number that passes Luhn');
     }
 
+    public function test_a_scan_also_looks_for_the_institutions_own_terms(): void
+    {
+        $this->actingAs($this->editor)->post(route('privacy.screening.terms'), ['terms' => 'licence'])->assertForbidden();
+        $this->actingAs($this->officer)->post(route('privacy.screening.terms'), ['terms' => "Trading Licence\nab, Moffat\ntrading licence"])->assertSessionHasNoErrors();
+        $this->assertSame("Trading Licence\nMoffat", $this->officer->institution->fresh()->privacy_terms, 'one a line, no repeats, none under three characters');
+        $this->get(route('privacy.screening'))->assertOk()->assertSee("Trading Licence\nMoffat");
+        $report = app(Screening::class)->scan($this->file, null, $this->officer);
+        $this->assertSame(['trading licence'], collect($report->findings)->where('type', 'custom_term')->pluck('value')->all());
+        $this->post(route('privacy.screening.terms'), ['terms' => ''])->assertSessionHasNoErrors();
+        $this->assertArrayNotHasKey('custom_term', app(Screening::class)->scan($this->file, null, $this->officer)->hits_by_type);
+    }
+
     public function test_a_scan_reads_the_description_the_embedded_metadata_and_the_transcripts(): void
     {
         $this->scan->file('master')->update(['embedded_metadata' => ['XMP:Creator' => 'Jan Botha', 'XMP:CreatorContactInfoCiEmailWork' => 'jan.botha@example.org']]);

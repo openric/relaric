@@ -104,7 +104,8 @@ class ResearcherController extends Controller
         $staff = $this->bookings->manages($request->user(), $booking);
         abort_unless($staff || $booking->researcher->user_id === $request->user()->id, 404);
         $booking->load('room.seats', 'room.equipment.condition', 'status', 'seat', 'researcher.user', 'materials.record', 'materials.status', 'materials.priority',
-            'materials.messages.sender', 'materials.statusChanges.changedBy', 'materials.handoffs.handoffType', 'materials.handoffs.condition', 'equipmentBookings.equipment', 'equipmentBookings.status');
+            'materials.messages.sender', 'materials.statusChanges.changedBy', 'materials.handoffs.handoffType', 'materials.handoffs.condition', 'materials.handoffs.fromHandler', 'materials.handoffs.toHandler',
+            'equipmentBookings.equipment', 'equipmentBookings.status', 'equipmentBookings.conditionOnReturn', 'equipmentBookings.returnedBy');
 
         return view('research.booking', ['booking' => $booking, 'staff' => $staff, 'lang' => Vocab::languages()]);
     }

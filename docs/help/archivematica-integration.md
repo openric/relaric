@@ -30,3 +30,7 @@ A DIP is refused, and nothing of it kept, if it holds a symbolic or hard link, n
 ## Processing configuration
 
 Archivematica's own processing configuration decides what it does with a transfer. The Workspace does not ship one; an operator can supply the institution's.
+
+## Testing the connection
+
+`php artisan workspace:archivematica:ping` asks the Dashboard and the Storage Service whether they answer, and prints one line for each. An operator runs it on the server after changing an address or a key.

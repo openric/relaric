@@ -44,3 +44,7 @@ For each finding, decide:
 ## Screening files
 
 A unit's files can be marked as needing screening before the public receives them. Until someone decides, the files are held back. **Release them** once what was found is redacted, or once the risk is accepted, with a note; or withhold them. **Screening** (`/privacy/screening`) lists the files waiting.
+
+## Your own terms
+
+A scan looks for patterns: identity numbers, e-mail addresses, telephone numbers and the like. It can also look for names or words of your own, such as a family in a closed case or the name of a project. Give them under **Your own terms** on the screening page, one on each line, at least three characters each and at most 200. They are matched as whole words, in capitals or not, and shown in a scan's findings as `custom_term`. A change counts from the next scan: records already scanned are not scanned again.

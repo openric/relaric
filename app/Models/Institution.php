@@ -19,7 +19,7 @@ use Illuminate\Database\Eloquent\Relations\HasMany;
     'watermark_type_id', 'watermark_position_id', 'watermark_opacity', 'watermark_min_size', 'watermark_image_path', 'accession_numbering_mask',
     'agreement_numbering_mask', 'accession_auto_assign', 'accession_requires_agreement', 'accession_default_priority_id', 'accession_checklist_template_id',
     'accession_requires_appraisal', 'accession_container_barcodes', 'accession_rights_inheritance', 'catalogue_heading', 'catalogue_show_counts', 'workflow_required_for_publish',
-    'two_factor_policy_id', 'two_factor_grace_days', 'two_factor_policy_since', 'normalise_on_ingest'])]
+    'two_factor_policy_id', 'two_factor_grace_days', 'two_factor_policy_since', 'normalise_on_ingest', 'privacy_terms'])]
 class Institution extends Model
 {
     protected function casts(): array

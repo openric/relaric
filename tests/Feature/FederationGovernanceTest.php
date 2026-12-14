@@ -114,6 +114,15 @@ class FederationGovernanceTest extends TestCase
             'direction' => 'pull', 'conflict_rule' => 'prefer-remote', 'sync_enabled' => 1])->assertSessionHasNoErrors();
         $sync = DB::table('federation_vocabulary_syncs')->sole();
 
+        // The page offers it to be changed, as it stands, and the change is kept.
+        $this->get(route('federation.admin'))->assertOk()->assertSee(route('federation.syncs.update', $sync->id))->assertSee('value="subjects-uuid"', false);
+        $fields = ['peer_id' => $peer->id, 'vocabulary_id' => $subjects->id, 'remote_vocabulary' => 'subjects-uuid', 'direction' => 'pull', 'conflict_rule' => 'prefer-remote'];
+        $this->post(route('federation.syncs.update', $sync->id), $fields + ['remote_title' => 'Their subjects', 'sync_interval_hours' => 24])->assertSessionHasNoErrors();
+        $changed = DB::table('federation_vocabulary_syncs')->sole();
+        $this->assertSame([$sync->id, 'Their subjects', 24, false], [$changed->id, $changed->remote_title, $changed->sync_interval_hours, $changed->sync_enabled]);
+        $this->post(route('federation.syncs.update', $sync->id), $fields + ['sync_enabled' => 1])->assertSessionHasNoErrors();
+        $sync = DB::table('federation_vocabulary_syncs')->sole();
+
         $log = app(VocabularySync::class)->run($sync, $this->admin);
         $this->assertSame([2, 0, null], [$log->terms_added, $log->conflicts, $log->error_message]);
         $bridges = Concept::find(ConceptMatch::where('target_iri', 'https://far.example.net/vocabulary/s/bridges')->sole()->concept_id);

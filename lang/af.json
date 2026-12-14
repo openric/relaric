@@ -7306,5 +7306,15 @@
     "A job works only on its own institution's objects.": "'n Taak werk slegs op sy eie instelling se objekte.",
     "This endpoint answers from its own data only; a query with SERVICE, which asks another endpoint, is not run.": "Hierdie eindpunt antwoord slegs uit sy eie data; 'n navraag met SERVICE, wat 'n ander eindpunt vra, word nie uitgevoer nie.",
     "ImageMagick converts raster images only.": "ImageMagick skakel slegs rasterbeelde om.",
-    "RiC-O dataset": "RiC-O-datastel"
+    "RiC-O dataset": "RiC-O-datastel",
+    "Find another place by name": "Vind 'n ander plek op naam",
+    "Find another authority record by name": "Vind 'n ander outoriteitsrekord op naam",
+    "Link to :name": "Koppel aan :name",
+    "Your own terms": "U eie terme",
+    "Names or words every scan looks for as well": "Name of woorde waarna elke skandering ook soek",
+    "One on each line; a comma or semicolon also separates them. At least three characters each, at most :max terms. Records already scanned are not scanned again.": "Een op elke reël; 'n komma of kommapunt skei hulle ook. Ten minste drie karakters elk, hoogstens :max terme. Rekords wat reeds geskandeer is, word nie weer geskandeer nie.",
+    "{0} A scan looks for no terms of your own.|{1} A scan looks for :count term of your own.|[2,*] A scan looks for :count terms of your own.": "{0} 'n Skandering soek na geen eie terme nie.|{1} 'n Skandering soek na :count eie term.|[2,*] 'n Skandering soek na :count eie terme.",
+    "handed over by :name": "oorhandig deur :name",
+    "received by :name": "ontvang deur :name",
+    "Last returns": "Laaste terugbesorgings"
 }

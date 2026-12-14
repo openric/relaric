@@ -16,6 +16,7 @@ use App\Models\RecordRedaction;
 use App\Models\RecordResource;
 use App\Models\Repository;
 use App\Models\ScreeningScope;
+use App\Privacy\PiiScanner;
 use App\Privacy\Redaction;
 use App\Privacy\Screening;
 use App\Support\Vocab;
@@ -37,6 +38,7 @@ class PrivacyScreeningController extends Controller
             ->unique('record_resource_id')->values();
 
         return view('privacy.screening', [
+            'terms' => $request->user()->institution->privacy_terms,
             'scopes' => ScreeningScope::where('institution_id', $institution)->with('repository', 'record')->orderBy('created_at')->get(),
             'waiting' => $latest->filter(fn ($r) => $r->status->notation === 'pending' && $r->hits_total > 0),
             'withheld' => $latest->filter(fn ($r) => $r->status->notation === 'withheld'),
@@ -73,6 +75,17 @@ class PrivacyScreeningController extends Controller
         DB::transaction(fn () => AuditLog::actingAs($request->user(), fn () => $scope->delete()));
 
         return back()->with('status', __('Screening is no longer required there.'));
+    }
+
+    /** The institution's own terms, which every scan looks for beside the patterns of its jurisdiction. */
+    public function saveTerms(Request $request): RedirectResponse
+    {
+        $this->authorise($request);
+        $data = $request->validate(['terms' => ['nullable', 'string', 'max:50000']]);
+        $terms = PiiScanner::parseCustomTerms((string) ($data['terms'] ?? ''));
+        DB::transaction(fn () => AuditLog::actingAs($request->user(), fn () => $request->user()->institution->update(['privacy_terms' => implode("\n", $terms) ?: null])));
+
+        return back()->with('status', trans_choice('{0} A scan looks for no terms of your own.|{1} A scan looks for :count term of your own.|[2,*] A scan looks for :count terms of your own.', count($terms), ['count' => count($terms)]));
     }
 
     public function scan(Request $request, RecordResource $record): RedirectResponse

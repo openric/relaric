@@ -46,18 +46,14 @@
     <table><thead><tr><th scope="col">{{ __('Peer') }}</th><th scope="col">{{ __('Its vocabulary') }}</th><th scope="col">{{ __('Into') }}</th><th scope="col">{{ __('Last synced') }}</th></tr></thead>
         <tbody>@forelse($syncs as $y)<tr><td>{{ $y->peer_name }}</td><td>{{ $y->remote_title ?? $y->remote_vocabulary }}</td><td>{{ $y->vocabulary_title }}</td>
             <td>@if($y->last_sync_at){{ $when($y->last_sync_at) }}, {{ \App\Models\Concept::find($y->last_status_id)?->label($lang) }} · {{ __(':added new, :updated updated, :conflicts the institution had', ['added' => $y->last_terms_added, 'updated' => $y->last_terms_updated, 'conflicts' => $y->last_conflicts]) }}@else{{ __('not yet') }}@endif
-                <form method="post" action="{{ route('federation.syncs.run', $y->id) }}">@csrf<button type="submit" style="margin-top: 0; padding: .1rem .5rem">{{ __('Sync it now') }}</button></form></td></tr>
+                <form method="post" action="{{ route('federation.syncs.run', $y->id) }}">@csrf<button type="submit" style="margin-top: 0; padding: .1rem .5rem">{{ __('Sync it now') }}</button></form>
+                <details><summary>{{ __('Change') }}</summary><form method="post" action="{{ route('federation.syncs.update', $y->id) }}">@csrf
+                    @include('federation._sync', ['y' => $y, 'x' => 'vs-'.$y->id])
+                    <button type="submit">{{ __('Save') }}</button></form></details></td></tr>
         @empty<tr><td colspan="4">{{ __('None yet.') }}</td></tr>@endforelse</tbody></table>
     @if($peers->isNotEmpty() && $vocabularies->isNotEmpty())
         <details><summary>{{ __('Sync a vocabulary') }}</summary><form method="post" action="{{ route('federation.syncs.store') }}">@csrf
-            <label for="vs-peer">{{ __('Peer') }}</label><select id="vs-peer" name="peer_id">@foreach($peers->filter(fn ($p) => in_array($p->type->notation, ['workspace', 'heratio'], true)) as $p)<option value="{{ $p->id }}">{{ $p->name }}</option>@endforeach</select>
-            <label for="vs-remote">{{ __('Its vocabulary (the identifier its /federation/vocabularies gives)') }}</label><input id="vs-remote" name="remote_vocabulary" required>
-            <label for="vs-title">{{ __('Its title') }}</label><input id="vs-title" name="remote_title">
-            <label for="vs-into">{{ __('Into the institution\'s vocabulary') }}</label><select id="vs-into" name="vocabulary_id">@foreach($vocabularies as $v)<option value="{{ $v->id }}">{{ $v->title }}</option>@endforeach</select>
-            <label for="vs-dir">{{ __('Direction') }}</label><select id="vs-dir" name="direction">@foreach($directions as $d)<option value="{{ $d->notation }}">{{ $d->label($lang) }}</option>@endforeach</select>
-            <label for="vs-rule">{{ __('Where the institution has the concept already') }}</label><select id="vs-rule" name="conflict_rule">@foreach($conflictRules as $c)<option value="{{ $c->notation }}">{{ $c->label($lang) }}</option>@endforeach</select>
-            <label for="vs-interval">{{ __('Sync every so many hours (empty: only when asked)') }}</label><input id="vs-interval" name="sync_interval_hours" type="number" min="1">
-            <label><input type="checkbox" name="sync_enabled" value="1" checked> {{ __('Active') }}</label>
+            @include('federation._sync', ['y' => null, 'x' => 'vs'])
             <button type="submit">{{ __('Add') }}</button></form></details>
     @endif
 

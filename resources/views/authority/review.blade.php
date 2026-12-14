@@ -44,6 +44,14 @@
 
     @if($open)
         <h2>{{ __('Or') }}</h2>
+        <form method="get" action="{{ route('authority.review', $mention) }}#ar-find" role="search">
+            <label for="ar-find">{{ $mention->isPlace() ? __('Find another place by name') : __('Find another authority record by name') }}</label>
+            <input id="ar-find" name="q" type="search" required maxlength="255" value="{{ $q }}"> <button type="submit">{{ __('Search') }}</button></form>
+        @if($found !== null)
+            @if($found->isEmpty())<p role="status">{{ __('No authority record or place of the institution has this name.') }}</p>
+            @else<ul>@foreach($found as $e)<li><form method="post" action="{{ route('authority.link-different', $mention) }}">@csrf<input type="hidden" name="entity" value="{{ $e['id'] }}">
+                <a href="{{ route($e['table'] === 'agents' ? 'agents.show' : 'places.show', $e['id']) }}">{{ $e['display_name'] }}</a> <button type="submit" aria-label="{{ __('Link to :name', ['name' => $e['display_name']]) }}">{{ __('Link') }}</button></form></li>@endforeach</ul>@endif
+        @endif
         <form method="post" action="{{ route('authority.link-different', $mention) }}">@csrf
             <label for="ar-other">{{ $mention->isPlace() ? __('Link to another place (its address or identifier)') : __('Link to another authority record (its address or identifier)') }}</label>
             <input id="ar-other" name="entity" required pattern="[0-9a-fA-F-]{36}" placeholder="{{ __('Its identifier, as in the address of its page') }}">

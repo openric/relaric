@@ -176,6 +176,8 @@ class ReadingRoomTest extends TestCase
         $this->assertSame('A1', $booking->fresh()->seat->seat_number, 'the first free seat');
         $this->actingAs($this->admin)->post(route('reading-room.requests.step', [$letter, 'handoff']), ['handoff_type' => 'checkout', 'condition' => 'good', 'signature_confirmed' => '1'])->assertSessionHasNoErrors();
         $this->assertSame(['in-use', true], [$letter->fresh()->status->notation, $letter->fresh()->checkout_confirmed_at !== null]);
+        $this->actingAs($this->admin)->get(route('research.bookings.show', $booking))->assertOk()->assertSee('handed over by '.$this->admin->name)->assertSee('received by '.$this->reader->name);
+        $this->actingAs($this->reader)->get(route('research.bookings.show', $booking))->assertOk()->assertDontSee('handed over by');
 
         // Messages: the researcher does not see staff notes.
         $this->actingAs($this->admin)->post(route('research.requests.write', $letter), ['body' => 'Fragile: handle the seal with care.', 'is_internal' => '1'])->assertSessionHasNoErrors();
@@ -212,6 +214,7 @@ class ReadingRoomTest extends TestCase
         $this->actingAs($this->admin)->post(route('reading-room.equipment-bookings.step', [$booking, 'check-out']))->assertSessionHasNoErrors();
         $this->actingAs($this->admin)->post(route('reading-room.equipment-bookings.step', [$booking, 'return']), ['condition' => 'damaged', 'return_notes' => 'Lamp broken'])->assertSessionHasNoErrors();
         $this->assertSame('needs-repair', $reader->fresh()->condition->notation);
+        $this->actingAs($this->admin)->get(route('reading-room.rooms.edit', $this->room))->assertOk()->assertSee('Last returns')->assertSee('Lamp broken')->assertSee('received by '.$this->admin->name);
         $book('11:00', '12:00')->assertSessionHasErrors('research');
         $this->actingAs($this->admin)->post(route('reading-room.equipment.maintain', $reader), ['description' => 'Lamp replaced', 'condition' => 'good'])->assertSessionHasNoErrors();
         $this->assertSame(['good', 'needs-repair'], [$reader->fresh()->condition->notation, $reader->maintenance()->sole()->condition_before]);

@@ -31,7 +31,7 @@ A candidate is found when its names hold every word of the name, so "Botha, Mari
 ## Deciding
 
 - **Link to this one** links the name to a candidate.
-- **Link to another** links it to a record or place the Workspace did not rank, by its identifier.
+- **Link to another** links it to a record or place the Workspace did not rank. Find it by name and press **Link** beside it, or give its identifier.
 - **Make a new authority record** or **Make a new place** opens a form for a new record, filled as far as it can be (see below).
 - **Park it, saying why** sets it aside until there is more to go on.
 - **Reject it** says it is not the name of a person, organisation or place. Say why: the reason helps the model learn.

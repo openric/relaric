@@ -34,4 +34,8 @@ A booking is pending until the staff confirm it; you are told by e-mail. It can 
 
 ## Equipment
 
-Equipment, such as a microfilm reader or a camera stand, can be booked with a visit where the room has it.
+Equipment, such as a microfilm reader or a camera stand, can be booked with a visit where the room has it. When it comes back, staff record its condition and any notes. The booking then shows staff when it was returned, who received it, in what condition, and the notes; the researcher does not see these. The room's page lists the last ten returns of each piece of equipment, with who had it. Equipment returned damaged is marked as needing repair.
+
+## Custody
+
+Under **Custody**, beside each record asked for, staff see every hand-over of the material: when, who handed it over and who received it, its condition, and whether it was signed for.

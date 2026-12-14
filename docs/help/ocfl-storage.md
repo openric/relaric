@@ -23,6 +23,10 @@ Packages, Europeana bundles and the public site's files each have objects of the
 
 `php artisan workspace:ocfl:verify` checks every object against its inventory and checksums. Each release runs it after deploying; see also [Fixity](/help/article/dp-fixity-and-checksums).
 
+## Files kept before OCFL
+
+Versions up to 0.0.115 kept files in another layout. `php artisan workspace:ocfl:migrate`, run once by an operator, moves them into OCFL objects. A file moves only if its checksum is still the one recorded, and the old layout is removed only once every object verifies; `--keep-old` leaves it in place. It is safe to run again.
+
 ## Deleting
 
 A file is never edited in place. A destruction, approved under the records management rules, purges the object, every version of it; anything less leaves the object in the store.

@@ -147,6 +147,19 @@ class AuthorityResolutionTest extends TestCase
         $this->actingAs($this->admin)->post(route('authority.reject', $mention))->assertSessionHasErrors('decision');
     }
 
+    public function test_another_authority_record_is_found_by_name_and_linked(): void
+    {
+        $mention = $this->mention('PERSON', 'Maria Botha');
+        $other = app(AgentService::class)->create($this->institution, 'person', 'Van Wyk, Johanna', 'en');
+        $elsewhere = Institution::create(['name' => 'Hilltop Archives', 'base_iri' => 'https://hilltop.example.org']);
+        $theirs = app(AgentService::class)->create($elsewhere, 'person', 'Van Wyk, Pieter', 'en');
+        $this->actingAs($this->admin)->get(route('authority.review', [$mention, 'q' => 'van wyk']))->assertOk()
+            ->assertSee('Van Wyk, Johanna')->assertSee('value="'.$other->id.'"', false)->assertDontSee($theirs->id);
+        $this->get(route('authority.review', [$mention, 'q' => 'nobody at all']))->assertOk()->assertSee('No authority record or place of the institution has this name.');
+        $this->post(route('authority.link-different', $mention), ['entity' => $other->id])->assertSessionHasNoErrors();
+        $this->assertSame([$other->id, 'link-different'], [AuthorityDecision::sole()->chosen_id, AuthorityDecision::sole()->decision->notation]);
+    }
+
     public function test_a_parked_name_is_flagged_when_a_new_candidate_appears(): void
     {
         $mention = $this->mention('ORG', 'Riverside Parish Council');
