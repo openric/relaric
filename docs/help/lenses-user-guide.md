@@ -2,7 +2,7 @@
 title: Lenses
 category: Search and discovery
 order: 26
-routes: lenses.*, discover.lenses, discover.lenses.show
+routes: lenses.*, discover.lenses, discover.lenses.show, discover.lenses.cited
 ---
 
 # Lenses
@@ -34,13 +34,15 @@ Then work down the form.
 
 ## Reading the result
 
-The same result shows as a **Graph** or a **Table**; changing from one to the other does not run the lens again. The table gives each relation with what it rests on: its source, its evidence, its certainty, and for one a model asserted, the model's name, its confidence and whether a person accepted it. Use the table with a screen reader or a keyboard.
+The same result shows as a **Graph**, a **Table** or an **Inventory**; changing from one to the other does not run the lens again. The table gives each relation with what it rests on: its source, its evidence, its certainty, and for one a model asserted, the model's name, its confidence and whether a person accepted it. Use the table with a screen reader or a keyboard.
 
 - **Complete within what you may read** means that nothing you may read was cut off. It does not mean the archive has nothing more.
 - **This result is partial** means that a limit was reached, and says which. Take fewer steps, follow fewer relations, or start from something narrower.
 - Entities kept as context are marked "context" in the table, and drawn pale with a dashed edge in the picture.
 
 The graph draws at most the 150 entities nearest the start. The table has them all.
+
+The **Inventory** lists only the units of description the lens selected, by reference code, with the record sets each is arranged in, to read or print. It is a selection, not an arrangement, and says so. Printing it keeps nothing in the Workspace: if you issue one and want to keep it, add it as a record.
 
 ## Running it again
 

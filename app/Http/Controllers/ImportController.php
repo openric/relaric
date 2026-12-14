@@ -67,6 +67,7 @@ class ImportController extends Controller
             'agent_type' => ['nullable', Rule::in(Vocab::notations('agent-type'))],
             'create_terms' => ['nullable', 'boolean'],
             'match_identifier' => ['nullable', 'boolean'],
+            'keep_inventory' => ['nullable', 'boolean'],
             'default_level' => ['nullable', Rule::in(Concept::choices(self::LEVELS)->pluck('notation')->all())],
             'classification_level' => ['nullable', 'uuid'],
         ]);
@@ -102,7 +103,7 @@ class ImportController extends Controller
             'source' => trim((string) ($data['source'] ?? '')) ?: $name, 'file_name' => $name, 'file_sha256' => $sha256,
             'content' => $content, 'language' => $data['language'], 'repository_id' => $repository?->id, 'parent_id' => $parent?->id,
             'options' => ['agent_type' => $data['agent_type'] ?? null, 'create_terms' => (bool) ($data['create_terms'] ?? false),
-                'match_identifier' => (bool) ($data['match_identifier'] ?? false), 'default_level' => $describes ? ($data['default_level'] ?? null) : null,
+                'match_identifier' => (bool) ($data['match_identifier'] ?? false), 'keep_inventory' => $data['format'] === 'ead' && ($data['keep_inventory'] ?? false), 'default_level' => $describes ? ($data['default_level'] ?? null) : null,
                 'bundle' => $bundle, 'classification_level_id' => $describes ? ($data['classification_level'] ?? null) : null],
         ]);
         // Headings the format does not read are mapped first (PSIS's map step); the dry run follows.

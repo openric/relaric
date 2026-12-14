@@ -501,6 +501,8 @@ Route::middleware(['auth', 'active'])->group(function () {
         Route::post('/memberships/{membership}/{step}', [RecordMembershipController::class, 'step'])->whereUuid('membership')->whereIn('step', ['up', 'down', 'remove'])->name('memberships.step');
         Route::get('/{record}/tree', [RecordController::class, 'tree'])->name('tree');
         Route::get('/{record}/tree-branch', [RecordController::class, 'treeChildren'])->name('tree-branch');
+        // What a kept finding aid says of it, taken as its own (phase 28f, ADR 0028).
+        Route::post('/{record}/readings/{reading}', [RecordController::class, 'takeReading'])->whereUuid('reading')->name('take-reading');
         Route::get('/{record}/inventory', [RecordController::class, 'inventory'])->name('inventory');
         Route::get('/{record}/finding-aid', [RecordController::class, 'findingAid'])->name('finding-aid');
         Route::get('/{record}/print', [RecordController::class, 'findingAid'])->name('print');

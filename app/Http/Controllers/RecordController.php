@@ -14,11 +14,13 @@ use App\Description\Bcp47;
 use App\Description\DateService;
 use App\Description\Elements;
 use App\Description\InstantiationService;
+use App\Description\Inventories;
 use App\Description\RecordService;
 use App\Description\TreeService;
 use App\Display\Displays;
 use App\Models\Concept;
 use App\Models\DigitalFile;
+use App\Models\InventoryReading;
 use App\Models\Name;
 use App\Models\RecordResource;
 use App\Models\RecordWatermark;
@@ -182,6 +184,15 @@ class RecordController extends Controller
 
         return view('records.inventory', ['record' => $record, 'rows' => RecordService::flatten($this->records->hierarchy($record, $request->user()), $record->id),
             'drafts' => $request->user()->may('view-draft', 'description', $record)]);
+    }
+
+    public function takeReading(Request $request, RecordResource $record, InventoryReading $reading, Inventories $inventories): RedirectResponse
+    {
+        $this->own($request, $record, 'update');
+        abort_unless($reading->record_resource_id === $record->id && $inventories->of($record, $request->user())['inventories']->has($reading->edition->record_resource_id), 404);
+        $inventories->take($reading, $request->user());
+
+        return redirect()->route('records.show', $record)->with('status', __('The description now says what the finding aid says. It is a draft until it is published.'));
     }
 
     /** The description of the unit and, for a finding aid, every unit inside it, ready to print. */

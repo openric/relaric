@@ -13,7 +13,7 @@ v: a skos:ConceptScheme ;
     dcterms:title "OpenRiC Workspace Representation Kinds"@en ;
     dcterms:description "How a lens's result is shown. Every representation shows the same result and selects nothing again."@en ;
     dcterms:issued "2026-12-14"^^xsd:date ;
-    skos:hasTopConcept v:graph, v:table .
+    skos:hasTopConcept v:graph, v:table, v:inventory .
 
 v:graph a skos:Concept ;
     skos:inScheme v: ;
@@ -28,3 +28,10 @@ v:table a skos:Concept ;
     skos:prefLabel "Table"@en, "Tabel"@af ;
     skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of the Workspace (ADR 0026)."@en ;
     skos:definition "The relations and entities as rows, for a screen reader, a keyboard or print."@en .
+
+v:inventory a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Inventory"@en, "Inventaris"@af ;
+    skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of the Workspace (ADR 0026)."@en ;
+    skos:definition "The units of description a lens selected, as a list to read or print, each under the record sets it is arranged in."@en .

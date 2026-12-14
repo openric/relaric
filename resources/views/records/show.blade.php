@@ -114,6 +114,7 @@
     @include('records._creators', ['relations' => $relations, 'drafts' => $drafts])
     @include('records._provenance', ['record' => $record, 'relations' => $relations])
     @include('records._instantiations', ['record' => $record, 'canUpdate' => $canUpdate])
+    @include('records._inventories', ['record' => $record, 'canUpdate' => $canUpdate])
     <h2>{{ __('Description control') }}</h2>
     <p>{{ __('Description identifier') }}: {{ $record->description_identifier ?? __('none') }}.
         {{ __('Status') }}: {{ $record->descriptionStatus?->label(\App\Support\Vocab::languages()) ?? __('not set') }}.

@@ -50,7 +50,7 @@ The finding aid, inventory and every export built on `RecordService::hierarchy()
 - The name-first explorer (phase 27) offers "Make a lens from here" with the chosen name as its seed.
 - Tests: A08, A18 in `AccessibilityTest` and the axe and keyboard checks in `tests/browser/` (WCAG 2.2 AA), extended to the lens pages.
 
-### 28f - historical finding aids as evidence
+### 28f - historical finding aids as evidence (v0.0.191, ADR 0028)
 
 - On EAD import (`app/Exchange/Import/ImportService.php`) the source inventory can be kept as a unit of its own with its file as an instantiation, documentary form *finding aid* (a concept row, not a new class), its EAD header identity and checksum; the units made from it point to it as their source.
 - A second import of the same inventory adds its evidence to relations already there instead of skipping them (`ImportService::relate`), and a second, different inventory's competing value is kept beside the first with its own source (A06, A12).
@@ -86,7 +86,7 @@ Federated lenses across union catalogue peers (`app/Federation/FederatedSearch.p
 | 28c | 28b | built |
 | 28d | 28c | built |
 | 28e | 28d | built |
-| 28f | 28b | medium, can run beside 28c to 28e |
+| 28f | 28b | built |
 | 28g | 28e | medium |
 | 28h | 28d, 28e | built, but for the exports |
 | 28i | 28h | small, plus the study |

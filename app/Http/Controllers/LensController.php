@@ -334,7 +334,7 @@ class LensController extends Controller
             $problem = isset($more['edition']) ? __('The catalogue has changed since this result was frozen, or you may not read everything in it, so none of it is shown. The result itself is kept as it was frozen.') : $e->getMessage();
         }
         $view = view($page, $more + $this->described($execution->lens, new LensReader($execution->lens->institution, $user), $execution->revision->definition)
-            + ['execution' => $execution, 'shown' => $shown, 'problem' => $problem, 'page' => max(1, (int) $request->query('page', 1)), 'as' => $request->query('as') === 'table' ? 'table' : 'graph', 'representations' => $this->choices('representation-kind')]);
+            + ['execution' => $execution, 'shown' => $shown, 'problem' => $problem, 'page' => max(1, (int) $request->query('page', 1)), 'as' => in_array($request->query('as'), ['table', 'inventory'], true) ? $request->query('as') : 'graph', 'representations' => $this->choices('representation-kind')]);
 
         return $problem === null ? $view : response($view, 409);
     }

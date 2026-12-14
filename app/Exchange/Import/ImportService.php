@@ -32,6 +32,7 @@ use App\Description\Edtf;
 use App\Description\Elements;
 use App\Description\IdentifierService;
 use App\Description\InstantiationService;
+use App\Description\Inventories;
 use App\Description\PlaceService;
 use App\Description\RecordMemberships;
 use App\Description\RecordService;
@@ -50,6 +51,7 @@ use App\Models\Identifier;
 use App\Models\Import;
 use App\Models\Instantiation;
 use App\Models\Institution;
+use App\Models\InventoryEdition;
 use App\Models\Name;
 use App\Models\Place;
 use App\Models\RecordResource;
@@ -113,6 +115,13 @@ class ImportService
     /** @var array<string, int> keys of the units the file puts other units inside */
     private array $parents = [];
 
+    /** Is the finding aid read kept as evidence (phase 28f, ADR 0028)? The finding aid, once it is kept; and this edition of it. */
+    private bool $keeps = false;
+
+    private ?RecordResource $inventory = null;
+
+    private ?InventoryEdition $edition = null;
+
     /** Entries imported in one transaction; see run(). */
     private const PART = 20;
 
@@ -127,7 +136,7 @@ class ImportService
     public function __construct(private RecordService $records, private IdentifierService $identifiers, private DateService $dates,
         private RelationService $relations, private AgentService $agents, private PlaceService $places, private ConceptService $concepts,
         private RepositoryService $repositories, private ContactPointService $contacts, private InstantiationService $instantiations,
-        private DescriptionService $descriptions) {}
+        private DescriptionService $descriptions, private Inventories $inventories) {}
 
     /**
      * The XML files of a ZIP, as the JSON list of {name, content} the EAC readers take. Files that are not XML are left
@@ -168,7 +177,7 @@ class ImportService
         $this->commit = $commit;
         try {
             $drafts = match ($import->format) {
-                'ead' => app(EadReader::class)->read($import->content, $import->language, $this->report),
+                'ead' => ($ead = app(EadReader::class))->read($import->content, $import->language, $this->report),
                 'authority-csv' => app(AtomEntityReader::class)->read('authority', $import->content, $import->language, $this->report),
                 'repository-csv' => app(AtomEntityReader::class)->read('repository', $import->content, $import->language, $this->report),
                 'eac-cpf' => app(EacCpfReader::class)->read($import->content, $import->language, $this->report),
@@ -181,6 +190,11 @@ class ImportService
             $import->update(['report' => $this->report->toArray()]);
 
             return $this->report;
+        }
+
+        [$this->keeps, $this->inventory, $this->edition] = [isset($ead) && ($import->options['keep_inventory'] ?? false), null, null];
+        if ($this->keeps) {
+            $this->keepInventory($ead->header, $drafts);
         }
 
         $this->parents = array_flip(array_filter(array_map(fn ($d) => $d->parentKey, $drafts), fn ($k) => $k !== null));
@@ -226,6 +240,9 @@ class ImportService
                 }
                 $this->resolved = [];
             }
+        }
+        if ($this->edition && ($top = $this->byKey[$drafts[0]->key] ?? null)) {
+            DB::transaction(fn () => AuditLog::actingAs($this->user, fn () => $this->relate($drafts[0], $this->edition->record, 'description', $top)));
         }
         if ($commit && $this->deferred !== []) {
             DB::transaction(fn () => AuditLog::actingAs($this->user, fn () => $this->linkDeferred()));
@@ -386,6 +403,7 @@ class ImportService
                 throw new InvalidArgumentException('it matches '.$unit->iri.', which you may not update');
             }
             $unit->wasRecentlyCreated = false;
+            $this->keepIdentity($draft, $unit, $levelIri);
             // RiC-O gives a unit's reference code as its identifier, or its id when it has none: not a new identifier.
             if ($draft->identifier !== null && in_array($draft->identifier, [$unit->referenceCode(), $unit->id, $unit->description_identifier], true)) {
                 $draft->identifier = $unit->identifier;
@@ -406,6 +424,7 @@ class ImportService
                 : 'held by '.EntityKinds::label($holder).', the repository chosen for the import: no one repository here has this name', 'note');
         }
         foreach ($values as $valueLanguage => $byElement) {
+            $byElement = $this->keepReadings($draft, $unit, $byElement, $valueLanguage);
             $this->records->describe($unit, $byElement, $valueLanguage, $this->user);
             $this->report->counts['values'] += count($byElement);
         }
@@ -1085,7 +1104,7 @@ class ImportService
                     : ($d->normalized_value === $date['normalized'] || ($bounds !== null && [$d->earliest?->format('Y-m-d'), $d->latest?->format('Y-m-d')] === $bounds)))
                 // A date with no written form is exported with its EDTF as the text; that text is not a new written form.
                 && ($date['expressed'] === null || $d->expressed === $date['expressed'] || ($d->expressed === null && in_array($date['expressed'], [$d->normalized_value, ...$written], true))));
-            if ($same) {
+            if ($same || $this->competingDate($draft, $unit, $date)) {
                 continue;
             }
             try {
@@ -1329,12 +1348,20 @@ class ImportService
 
     private function relate(UnitDraft|EntityDraft $draft, Model $source, string $type, Model $target, array $fields = []): ?Relation
     {
-        if ($this->related($source, $type, $target)) {
+        // The finding aid it was read from is evidence of it, but for a relation of the finding aid itself.
+        $evidence = $this->edition && $this->edition->record_resource_id !== $source->getKey() ? $this->edition->record : null;
+        if ($found = $this->found($source, $type, $target)) {
+            // Another finding aid that says so is further evidence of the relation, not a second one.
+            if ($evidence && $found->evidence()->where('record_resource_id', $evidence->id)->doesntExist()) {
+                $this->relations->addEvidence($found, $evidence, $this->user);
+            }
+
             return null;
         }
         try {
             $relation = $this->relations->create($source, $type, $target, $fields, null, ['origin' => 'import', 'label' => $this->import->source]);
             $this->report->counts['relations']++;
+            $evidence && $this->relations->addEvidence($relation, $evidence, $this->user);
 
             return $relation;
         } catch (InvalidArgumentException $e) {
@@ -1346,10 +1373,99 @@ class ImportService
 
     private function related(Model $source, string $type, Model $target): bool
     {
-        return Relation::where(['source_table' => $source->getTable(), 'source_id' => $source->getKey(), 'target_table' => $target->getTable(), 'target_id' => $target->getKey()])
-            ->whereHas('relationType', fn ($q) => $q->where('iri', Vocab::BASE.'relation-type/'.$type))->exists()
-            || (RelationTypes::get($type, null)['symmetric'] ?? false) && Relation::where(['source_table' => $target->getTable(), 'source_id' => $target->getKey(),
-                'target_table' => $source->getTable(), 'target_id' => $source->getKey()])->whereHas('relationType', fn ($q) => $q->where('iri', Vocab::BASE.'relation-type/'.$type))->exists();
+        return $this->found($source, $type, $target) !== null;
+    }
+
+    private function found(Model $source, string $type, Model $target): ?Relation
+    {
+        $between = fn (Model $a, Model $b) => Relation::where(['source_table' => $a->getTable(), 'source_id' => $a->getKey(), 'target_table' => $b->getTable(), 'target_id' => $b->getKey()])
+            ->whereHas('relationType', fn ($q) => $q->where('iri', Vocab::BASE.'relation-type/'.$type))->first();
+
+        return $between($source, $target) ?? ((RelationTypes::get($type, null)['symmetric'] ?? false) ? $between($target, $source) : null);
+    }
+
+    /** Keep the finding aid itself as a record, before its units; a dry run only says so. */
+    private function keepInventory(array $header, array $drafts): void
+    {
+        $this->inventory = $this->inventories->known($this->import, $header['id']);
+        $title = $header['title'] ?? __('Finding aid: :title', ['title' => $drafts[0]->title() ?? $this->import->file_name]);
+        $holder = $this->import->repository ?? $this->import->parent?->repository;
+        if ($holder === null || ! $this->user->may($this->inventory ? 'update' : 'create', 'description', $this->inventory ?? $holder)) {
+            $this->report->issue('whole file', 'finding aid', $title, 'you may not keep it as a record there; its units are read as from any file', 'left-out');
+            [$this->keeps, $this->inventory] = [false, null];
+
+            return;
+        }
+        if (! $this->commit) {
+            $this->report->issue('whole file', 'finding aid', $title, $this->inventory ? 'this finding aid is kept already; this file is read as an edition of it' : 'kept as a record of its own, with this file, when imported', 'note');
+
+            return;
+        }
+        $isNew = $this->inventory === null;
+        $this->edition = DB::transaction(fn () => AuditLog::actingAs($this->user, fn () => $this->inventories->keep($this->import, $header, $title, $this->user)));
+        $this->inventory = $this->edition->record;
+        if ($isNew) {
+            $draft = new UnitDraft;
+            $draft->location = 'whole file';
+            DB::transaction(fn () => AuditLog::actingAs($this->user, function () use ($draft) {
+                $form = $this->term($draft, 'documentary-form-type', 'genre', 'Finding aid', 'en');
+                $form && $this->relate($draft, $this->inventory, 'documentary-form', $form);
+            }));
+        }
+    }
+
+    /** A finding aid that gives a unit described from elsewhere a different identifier or level does not change it. */
+    private function keepIdentity(UnitDraft $draft, RecordResource $unit, ?string &$levelIri): void
+    {
+        if (! $this->keeps || $this->inventories->describes($this->inventory, $unit)) {
+            return;
+        }
+        if ($draft->identifier !== null && $unit->identifier !== null && $draft->identifier !== $unit->identifier) {
+            $this->report->issue($draft->location, 'identifier', $draft->identifier, "the unit keeps its identifier, {$unit->identifier}", 'note');
+            $draft->identifier = null;
+        }
+        if ($levelIri !== null && $levelIri !== $unit->level->iri) {
+            $this->report->issue($draft->location, 'level', $draft->level, 'the unit keeps its level, '.$unit->level->label(['en']), 'note');
+            $levelIri = null;
+        }
+    }
+
+    /**
+     * Keep what the finding aid says of the unit, and leave out of its description what would replace a value that did
+     * not come from this finding aid: both stay, each with its source.
+     *
+     * @param  array<string, string>  $values
+     * @return array<string, string>
+     */
+    private function keepReadings(UnitDraft $draft, RecordResource $unit, array $values, string $language): array
+    {
+        if (! $this->keeps) {
+            return $values;
+        }
+        foreach ($values as $notation => $value) {
+            $value = trim($value);
+            $current = $unit->wasRecentlyCreated ? null : $this->inventories->current($unit, $notation, $language);
+            if ($current !== null && $current !== $value && ! $this->inventories->saidBy($this->inventory, $unit, $notation, $language, $current)) {
+                unset($values[$notation]);
+                $this->report->issue($draft->location, $notation, $value, 'the unit says otherwise; kept beside it as what this finding aid says', 'note');
+            }
+            $this->edition && $this->inventories->read($this->edition, $unit, $notation, $language, $value, $draft->location);
+        }
+
+        return $values;
+    }
+
+    /** A date of a kind the unit has already is kept beside it, as what this finding aid says, and not added. */
+    private function competingDate(UnitDraft $draft, RecordResource $unit, array $date): bool
+    {
+        if (! $this->keeps || $unit->wasRecentlyCreated || ! $unit->dates->contains(fn ($d) => $d->property->notation === $date['property'])) {
+            return false;
+        }
+        $written = (string) ($date['expressed'] ?? $date['normalized']);
+        $this->report->issue($draft->location, 'date', $written, 'the unit has another date; kept beside it as what this finding aid says', 'note');
+        $this->edition && $this->inventories->read($this->edition, $unit, 'dates-expressed', $date['language'], $written, $draft->location);
+
+        return true;
     }
 
     /** An agent by the IRI the file gives, else the one agent of that authorised name, else a new one where allowed. */

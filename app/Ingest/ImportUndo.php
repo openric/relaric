@@ -14,6 +14,7 @@
 namespace App\Ingest;
 
 use App\Description\EntityDeletion;
+use App\Description\Inventories;
 use App\Exchange\Import\ImportService;
 use App\Models\Activity;
 use App\Models\Agent;
@@ -93,6 +94,7 @@ class ImportUndo
             }
             $kept[] = ['id' => $entity->id, 'title' => $created[$entity->id] ?? null, 'why' => $why];
         }
+        app(Inventories::class)->undo($import, $actor);
         $import->update(['options' => [...$import->options, 'undone_at' => now()->toIso8601String(), 'undone_by_id' => $actor->id, 'undo' => ['deleted' => $deleted, 'kept' => $kept]]]);
 
         return ['deleted' => $deleted, 'kept' => $kept];

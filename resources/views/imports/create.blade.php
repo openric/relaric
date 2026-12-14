@@ -49,6 +49,8 @@
         @endif
         <p><label><input type="checkbox" name="create_terms" value="1" @checked(old('create_terms', true))> {{ __('Create subjects, places, occupations and documentary form types not yet in the vocabularies') }}</label></p>
         <p><label><input type="checkbox" name="match_identifier" value="1" @checked(old('match_identifier'))> {{ __('Also match what is already here: units by their identifier under the same parent, authority records and repositories by their one authorised name') }}</label></p>
+        <p><label><input type="checkbox" name="keep_inventory" value="1" @checked(old('keep_inventory')) aria-describedby="keep-help"> {{ __('Keep the finding aid itself as a record (EAD only)') }}</label>
+            <br><small id="keep-help">{{ __('The file becomes a record of its own, and every relation read from it names it as evidence. Where it disagrees with what is already described, both stay: the description is not replaced, and what the finding aid says is kept beside it.') }}</small></p>
         <button type="submit">{{ __('Upload and make a dry run') }}</button>
     </form>
 @endsection

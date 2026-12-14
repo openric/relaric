@@ -71,6 +71,8 @@ use App\Models\FixityFailure;
 use App\Models\Import;
 use App\Models\Institution;
 use App\Models\InterfaceStringChange;
+use App\Models\InventoryEdition;
+use App\Models\InventoryReading;
 use App\Models\MigrationPathway;
 use App\Models\ModelBookmark;
 use App\Models\ModelHotspot;
@@ -293,6 +295,9 @@ class AccessMatrixTest extends TestCase
         $make('bibliography', fn () => [$b = app(Bibliographies::class)->save($admin, ['name' => 'Sources']), app(Bibliographies::class)->addRecord($admin, $b, $letter)]);
         $make('diary', fn () => app(Diary::class)->save($admin, ['title' => 'Visit', 'content' => 'Read the letter']));
         $make('saved search', fn () => app(SavedSearches::class)->save($admin, ['name' => 'Bridges', 'search_query' => 'bridge']));
+        $make('finding aid reading', fn () => InventoryReading::create(['inventory_edition_id' => InventoryEdition::create(['institution_id' => $institution->id, 'record_resource_id' => $fonds->id,
+            'sha256' => str_repeat('a', 64), 'created_at' => now()])->id, 'record_resource_id' => $letter->id, 'element_id' => Concept::where('iri', Vocab::BASE.'description-element/scope-and-content')->value('id'),
+            'language' => 'en', 'value' => 'About the bridge', 'locator' => 'c01 Letter', 'created_at' => now()]));
         $make('lens', fn () => [$lens = app(Lenses::class)->save($admin, ['schemaVersion' => '1', 'title' => 'The letter and its author', 'purpose' => '', 'seeds' => [$letter->iri],
             'predicates' => [LensDefinition::iri('rico:hasCreator')], 'direction' => 'both', 'depth' => 1, 'assertionKinds' => ['documented'], 'reviewStatuses' => ['accepted']], 'research'),
             $run = app(Lenses::class)->run($lens, $admin), app(Editions::class)->freeze($admin, $run, 'The letter and its author', 'Beheerder, A', 'private')]);

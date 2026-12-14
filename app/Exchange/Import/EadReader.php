@@ -44,6 +44,9 @@ class EadReader
 
     public ?string $eadid = null;
 
+    /** @var array{id: ?string, title: ?string, published: ?string} the finding aid's own identity, as its header gives it */
+    public array $header = ['id' => null, 'title' => null, 'published' => null];
+
     /** @return list<UnitDraft> each unit before the units inside it */
     public function read(string $content, string $language, Report $report): array
     {
@@ -63,6 +66,12 @@ class EadReader
         $ead3 = $root->namespaceURI === Ead::EAD3 || $this->child($root, 'control') !== null;
         $header = $this->child($root, $ead3 ? 'control' : 'eadheader');
         $this->eadid = $this->text($this->child($header, $ead3 ? 'recordid' : 'eadid'));
+        $filedesc = $this->child($header, 'filedesc');
+        $statement = $this->child($filedesc, 'titlestmt');
+        // Publisher and date are elements side by side, with no text between them.
+        $parts = fn (?DOMElement $of) => $of === null ? null : (implode(', ', array_filter(array_map(fn ($n) => $this->text($n instanceof DOMElement ? $n : null), iterator_to_array($of->childNodes, false)))) ?: $this->text($of));
+        $this->header = ['id' => $this->eadid, 'title' => $this->text($this->child($statement, 'titleproper')),
+            'published' => implode('. ', array_filter([$this->text($this->child($statement, 'author')), $parts($this->child($filedesc, 'editionstmt')), $parts($this->child($filedesc, 'publicationstmt'))])) ?: null];
         $archdesc = $this->child($root, 'archdesc') ?? throw new InvalidArgumentException(__('the finding aid has no archdesc'));
         $top = $this->unit($archdesc, null, 'archdesc', '');
         $rules = $ead3 ? $this->text($this->child($this->child($header, 'conventiondeclaration'), 'citation'))

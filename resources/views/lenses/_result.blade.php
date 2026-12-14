@@ -32,6 +32,8 @@
         @if(count($graph->nodes) < count($entities))<p class="meta">{{ __('The graph draws the :count entities nearest the start. The table has them all.', ['count' => count($graph->nodes)]) }}</p>@endif
         @if($graph->context !== [])<p class="meta">{{ __('Entities kept as context are marked so, and drawn pale with a dashed edge in the picture.') }}</p>@endif
         @include('discover._graph-drawing', ['same' => __('The table gives the same relations for a screen reader or keyboard.')])
+    @elseif($as === 'inventory')
+        @include('lenses._inventory')
     @else
         @php($edges = array_slice($shown->graph->edges, ($page - 1) * \App\Discovery\Lens\LensView::PER_PAGE, \App\Discovery\Lens\LensView::PER_PAGE))
         @php($pages = max(1, (int) ceil(max(count($shown->graph->edges), count($entities)) / \App\Discovery\Lens\LensView::PER_PAGE)))

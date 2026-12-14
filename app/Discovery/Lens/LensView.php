@@ -148,6 +148,32 @@ final class LensView
         return array_map(fn (string $iri) => ['iri' => $iri, 'depth' => $this->graph->nodes[$iri]['depth'], 'context' => isset($this->context[$iri]), 'said' => $this->said($this->graph->nodes[$iri]['entity'])] + $this->graph->describe($iri), array_keys($this->graph->nodes));
     }
 
+    /**
+     * The units of description the lens selected, by reference code, each with the record sets above it that the reader
+     * may read: where it is arranged, which a lens neither makes nor changes. What it selected besides is counted.
+     *
+     * @return array{units: list<array{code: ?string, title: string, level: ?string, dates: ?string, extent: ?string, within: list<string>, url: ?string}>, others: int}
+     */
+    public function inventory(): array
+    {
+        $view = $this->reader->view;
+        $selected = array_filter($this->graph->nodes, fn ($n, $iri) => ! isset($this->context[$iri]), ARRAY_FILTER_USE_BOTH);
+        $units = array_filter($selected, fn ($n) => $n['entity'] instanceof RecordResource);
+        $above = array_map(fn ($n) => $n['entity']->ancestors(), $units);
+        $ids = array_values(array_unique(array_merge([], ...array_values(array_map(fn ($set) => array_map(fn ($a) => $a->id, $set), $above)))));
+        $readable = $ids === [] ? [] : $this->reader->readable('record_resources', $ids);
+        $rows = [];
+        foreach ($units as $iri => $n) {
+            $unit = $n['entity'];
+            $rows[] = ['code' => $unit->referenceCode(), 'title' => (string) $view->label($unit), 'level' => $unit->level?->label(Vocab::languages()),
+                'dates' => $view->value($unit, 'dates-expressed') ?? $unit->dates->first()?->display(), 'extent' => $view->value($unit, 'extent'),
+                'within' => array_values(array_filter(array_map(fn ($a) => isset($readable[$a->id]) ? $view->label($a) : null, $above[$iri]))), 'url' => $this->graph->describe($iri)['url']];
+        }
+        usort($rows, fn ($a, $b) => strnatcasecmp((string) $a['code'], (string) $b['code']) ?: strcmp($a['title'], $b['title']));
+
+        return ['units' => $rows, 'others' => count($selected) - count($rows)];
+    }
+
     /** What kind of thing it is, in the reader's language: a unit by its level of description, an agent by its type. */
     private function said(Model $entity): string
     {
