@@ -10,13 +10,16 @@ use App\Discovery\Graph;
 use App\Models\Agent;
 use App\Models\Concept;
 use App\Models\LensExecution;
+use App\Models\Place;
 use App\Models\RecordResource;
 use App\Models\Relation;
+use App\Models\RicDate;
 use App\Models\User;
 use App\Relations\EntityKinds;
 use App\Relations\RelationService;
 use App\Relations\RelationTypes;
 use App\Support\Vocab;
+use Illuminate\Database\Eloquent\Collection as Models;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Support\Collection;
 
@@ -172,6 +175,100 @@ final class LensView
         usort($rows, fn ($a, $b) => strnatcasecmp((string) $a['code'], (string) $b['code']) ?: strcmp($a['title'], $b['title']));
 
         return ['units' => $rows, 'others' => count($selected) - count($rows)];
+    }
+
+    /** The dates a timeline leaves out: of a description or a name, not of the thing. */
+    private const NOT_ON_A_TIMELINE = ['modification', 'used-from', 'used-to', 'acquisition'];
+
+    /**
+     * Every date of the entities and relations in the result, the earliest first, as it is recorded, with where its bar
+     * lies between the first and last day of them all; and the entities with no date, which no timeline can place.
+     *
+     * @return array{rows: list<array{label: string, url: ?string, context: bool, what: string, when: string, uncertain: bool, left: ?float, width: ?float}>, undated: list<array{label: string, url: ?string}>, relations: int, span: ?array{0: string, 1: string}}
+     */
+    public function timeline(): array
+    {
+        foreach (collect($this->graph->nodes)->pluck('entity')->filter(fn ($e) => method_exists($e, 'dates'))->groupBy(fn ($e) => $e::class) as $some) {
+            (new Models($some->all()))->loadMissing('dates.property.labels', 'dates.qualifier.labels');
+        }
+        [$dates, $undated, $relations] = [[], [], 0];
+        foreach ($this->graph->nodes as $iri => $node) {
+            $of = method_exists($node['entity'], 'dates') ? $this->dated($node['entity']->dates) : collect();
+            $d = $this->graph->describe($iri);
+            foreach ($of as $date) {
+                $dates[] = [$date, ['label' => $d['label'], 'url' => $d['url'], 'context' => isset($this->context[$iri])]];
+            }
+            // A term of a vocabulary has no dates to record.
+            if ($of->isEmpty() && ! $node['entity'] instanceof Concept) {
+                $undated[] = ['label' => $d['label'], 'url' => $d['url']];
+            }
+        }
+        foreach ($this->graph->edges as $edge) {
+            $relation = $this->relations[$edge['assertion']['id']] ?? null;
+            $of = $relation ? $this->dated($relation->dates) : collect();
+            $relations += $relation && $of->isEmpty() ? 1 : 0;
+            foreach ($of as $date) {
+                $dates[] = [$date, ['label' => $this->graph->describe($edge['from'])['label'].' - '.$edge['phrase'].' - '.$this->graph->describe($edge['to'])['label'], 'url' => null, 'context' => false]];
+            }
+        }
+        $days = collect($dates)->flatMap(fn ($r) => [$r[0]->earliest, $r[0]->latest])->filter();
+        [$first, $last] = [$days->min(), $days->max()];
+        $whole = $first ? max(1, $first->diffInDays($last)) : 1;
+        $at = fn ($day) => $first->diffInDays($day) / $whole * 100;
+        usort($dates, fn ($a, $b) => [($a[0]->earliest ?? $a[0]->latest)?->format('Y-m-d') ?? '', $a[1]['label']] <=> [($b[0]->earliest ?? $b[0]->latest)?->format('Y-m-d') ?? '', $b[1]['label']]);
+        $rows = array_map(function (array $r) use ($at) {
+            [$date, $row] = $r;
+            // A bar only where a day is known; an end that is not recorded is not drawn as though it were.
+            [$from, $to] = [$date->earliest ?? $date->latest, $date->latest ?? $date->earliest];
+
+            return $row + ['what' => (string) $date->property->label(Vocab::languages()), 'when' => $date->display(),
+                'uncertain' => $date->qualifier_id !== null || $date->earliest === null || $date->latest === null || preg_match('/[~?%X]/', (string) $date->normalized_value) === 1,
+                'left' => $from ? min(99.0, round($at($from), 2)) : null, 'width' => $from ? max(1.0, round($at($to) - $at($from), 2)) : null];
+        }, $dates);
+
+        return ['rows' => $rows, 'undated' => $undated, 'relations' => $relations, 'span' => $first ? [$first->format('Y'), $last->format('Y')] : null];
+    }
+
+    /** @return Collection<int, RicDate> */
+    private function dated(Collection $dates): Collection
+    {
+        return $dates->reject(fn (RicDate $d) => in_array($d->property->notation, self::NOT_ON_A_TIMELINE, true) || ($d->normalized_value === null && $d->expressed === null))->values();
+    }
+
+    /**
+     * The places in the result that have coordinates of their own in the catalogue, each with what the result relates to
+     * it and how; the places without; and the entities the result relates to no place. No place is guessed from another.
+     *
+     * @return array{points: list<array{label: string, url: ?string, latitude: float, longitude: float, related: list<array{label: string, phrase: string, url: ?string}>}>, bare: list<array{label: string, url: ?string, related: list<array{label: string, phrase: string, url: ?string}>}>, unplaced: list<array{label: string, url: ?string}>}
+     */
+    public function places(): array
+    {
+        $is = fn (string $iri) => $this->graph->nodes[$iri]['entity'] instanceof Place;
+        [$related, $placed] = [[], []];
+        foreach ($this->graph->edges as $edge) {
+            if ($is($edge['from']) === $is($edge['to'])) {
+                continue;
+            }
+            [$place, $other] = $is($edge['from']) ? [$edge['from'], $edge['to']] : [$edge['to'], $edge['from']];
+            $d = $this->graph->describe($other);
+            // The phrase reads from the relation's subject, so both ends are named in its order.
+            $related[$place][] = ['label' => $d['label'], 'url' => $d['url'], 'phrase' => $this->graph->describe($edge['from'])['label'].' - '.$edge['phrase'].' - '.$this->graph->describe($edge['to'])['label']];
+            $placed[$other] = true;
+        }
+        [$points, $bare, $unplaced] = [[], [], []];
+        foreach ($this->graph->nodes as $iri => $node) {
+            $d = $this->graph->describe($iri);
+            $said = ['label' => $d['label'], 'url' => $d['url']];
+            if (! $is($iri)) {
+                isset($placed[$iri]) || $node['entity'] instanceof Concept || $unplaced[] = $said;
+            } elseif ($node['entity']->latitude !== null) {
+                $points[] = $said + ['latitude' => (float) $node['entity']->latitude, 'longitude' => (float) $node['entity']->longitude, 'related' => $related[$iri] ?? []];
+            } else {
+                $bare[] = $said + ['related' => $related[$iri] ?? []];
+            }
+        }
+
+        return ['points' => $points, 'bare' => $bare, 'unplaced' => $unplaced];
     }
 
     /** What kind of thing it is, in the reader's language: a unit by its level of description, an agent by its type. */

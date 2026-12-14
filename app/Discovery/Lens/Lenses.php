@@ -17,6 +17,7 @@ use App\Models\LensEdition;
 use App\Models\LensExecution;
 use App\Models\LensResult;
 use App\Models\LensRevision;
+use App\Models\Place;
 use App\Models\User;
 use App\Support\Vocab;
 use Illuminate\Database\Eloquent\Builder;
@@ -45,6 +46,11 @@ class Lenses
         $parsed = LensDefinition::parse($definition, $institution);
         if (count((new LensReader($institution, $user))->byIri($parsed->data['seeds'])) !== count($parsed->data['seeds'])) {
             throw new LensError(LensError::NOT_AVAILABLE, __('A starting point is not in the catalogue, or you may not read it.'));
+        }
+
+        $places = $parsed->data['spatial']['places'] ?? [];
+        if (count(array_filter((new LensReader($institution, $user))->byIri($places), fn ($e) => $e instanceof Place)) !== count($places)) {
+            throw new LensError(LensError::NOT_AVAILABLE, __('A place the lens names is not in the catalogue, or you may not read it.'));
         }
 
         return DB::transaction(fn () => AuditLog::actingAs($user, function () use ($user, $institution, $parsed, $purpose, $lens, $revision) {
@@ -232,6 +238,8 @@ class Lenses
             'definition' => ['id' => $execution->lens->iri, 'revision' => $execution->revision->number],
             'selected' => $chosen(true), 'contextOnly' => $chosen(false), 'assertions' => array_values($t->edges),
             'completeness' => $t->stopped === null ? 'complete-within-authorised-scope' : 'partial', 'stoppedBy' => $t->stopped,
+            // What its conditions on time and place could not be told of, and what was done with it (ADR 0029).
+            ...($t->unknown === [] ? [] : ['unknown' => $t->unknown]),
             'consistency' => $snapshot ? 'snapshot' : 'non-atomic',
             'sourceVersions' => [['catalogue' => $execution->lens->institution->base_iri, 'revision' => (string) $seq]],
             'ontology' => LensDefinition::ONTOLOGY, 'engine' => 'OpenRiC Workspace '.trim((string) @file_get_contents(base_path('VERSION'))),

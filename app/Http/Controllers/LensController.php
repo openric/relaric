@@ -334,7 +334,7 @@ class LensController extends Controller
             $problem = isset($more['edition']) ? __('The catalogue has changed since this result was frozen, or you may not read everything in it, so none of it is shown. The result itself is kept as it was frozen.') : $e->getMessage();
         }
         $view = view($page, $more + $this->described($execution->lens, new LensReader($execution->lens->institution, $user), $execution->revision->definition)
-            + ['execution' => $execution, 'shown' => $shown, 'problem' => $problem, 'page' => max(1, (int) $request->query('page', 1)), 'as' => in_array($request->query('as'), ['table', 'inventory'], true) ? $request->query('as') : 'graph', 'representations' => $this->choices('representation-kind')]);
+            + ['execution' => $execution, 'shown' => $shown, 'problem' => $problem, 'page' => max(1, (int) $request->query('page', 1)), 'as' => in_array($request->query('as'), Vocab::notations('representation-kind'), true) ? $request->query('as') : 'graph', 'representations' => $this->choices('representation-kind')]);
 
         return $problem === null ? $view : response($view, 409);
     }
@@ -346,7 +346,15 @@ class LensController extends Controller
         $predicates = LensDefinition::predicates($lens->institution_id);
         $words = fn (string $vocabulary, array $notations) => $this->choices($vocabulary)->whereIn('notation', $notations)->map(fn (Concept $c) => mb_strtolower((string) $c->label(Vocab::languages())))->values()->all();
 
+        $time = $definition['temporal'] ?? null;
+        $where = $definition['spatial'] ?? null;
+        $roles = $where ? LensDefinition::placeRoles($lens->institution_id) : [];
+
         return ['lens' => $lens, 'definition' => $definition,
+            'when' => $time ? ['role' => $words('lens-date-role', [$time['role']])[0] ?? '', 'mode' => $words('lens-date-mode', [$time['mode']])[0] ?? '', 'from' => $time['from'] ?? null, 'to' => $time['to'] ?? null,
+                'unknown' => $words('lens-unknown', [$time['unknown']])[0] ?? ''] : null,
+            'where' => $where ? ['places' => array_map(fn ($e) => (string) ($reader->view->label($e) ?? ($reader->user ? EntityKinds::label($e) : '')), $reader->byIri($where['places'])), 'within' => $where['within'],
+                'roles' => array_map(fn ($iri) => $roles[$iri]['phrase'] ?? LensDefinition::prefixed($iri), $where['roles']), 'unknown' => $words('lens-unknown', [$where['unknown']])[0] ?? ''] : null,
             'seeds' => array_map(fn ($e) => (string) ($reader->view->label($e) ?? ($reader->user ? EntityKinds::label($e) : '')), $reader->byIri($definition['seeds'])),
             'follows' => collect($definition['predicates'])->mapWithKeys(fn ($iri) => [LensDefinition::prefixed($iri) => $predicates[$iri]['phrase'] ?? LensDefinition::prefixed($iri)])->sort()->all(),
             'types' => array_map(fn ($iri) => __(LensDefinition::ENTITY_TYPES[LensDefinition::prefixed($iri)]), $definition['entityTypes']),
@@ -363,7 +371,15 @@ class LensController extends Controller
         // Two fonds may carry one title: the reference code tells them apart.
         $name = fn ($entity) => trim(($entity instanceof RecordResource ? $entity->referenceCode() : '').' '.EntityKinds::label($entity)).' ('.__(EntityKinds::noun($entity)).')';
 
-        return view('lenses.form', ['lens' => $lens, 'definition' => $definition, 'purpose' => $purpose, 'purposes' => $this->choices('lens-purpose'), 'directions' => $this->choices('lens-direction'),
+        $place = trim((string) old('find_place', ''));
+        $places = $this->strings(old('places', $definition['spatial']['places'] ?? []));
+        $named = fn (array $iris) => array_map(fn ($e) => EntityKinds::label($e), $reader->byIri($iris));
+
+        return view('lenses.form', ['roles' => $this->choices('lens-date-role'), 'modes' => $this->choices('lens-date-mode'), 'unknowns' => $this->choices('lens-unknown'),
+            'placeRoles' => collect(LensDefinition::placeRoles($user->institution_id))->map(fn ($r) => $r['phrase'])->sort()->all(), 'placeQuery' => $place, 'places' => $named($places),
+            'foundPlaces' => $place === '' ? [] : app(RelationService::class)->candidates($user, ['place'], mb_substr($place, 0, 200))->reject(fn ($e) => in_array($e->getAttribute('iri'), $places, true))
+                ->mapWithKeys(fn ($e) => [$e->getAttribute('iri') => EntityKinds::label($e)])->all(),
+            'lens' => $lens, 'definition' => $definition, 'purpose' => $purpose, 'purposes' => $this->choices('lens-purpose'), 'directions' => $this->choices('lens-direction'),
             'kinds' => $this->choices('assertion-kind'), 'statuses' => $this->choices('review-status'), 'query' => $query,
             'seeds' => array_map($name, $reader->byIri($chosen)), 'found' => $found->reject(fn ($e) => in_array($e->getAttribute('iri'), $chosen, true))->mapWithKeys(fn ($e) => [$e->getAttribute('iri') => $name($e)])->all(),
             'predicates' => collect(LensDefinition::predicates($user->institution_id))->map(fn ($p) => $p['phrase'])->sort()->all(),
@@ -373,19 +389,29 @@ class LensController extends Controller
     private function keep(Request $request, ?Lens $lens): RedirectResponse
     {
         // The form's own button to look for a starting point: the form again, as it was filled in, with what was found.
-        if ($request->input('do') === 'find') {
+        if (in_array($request->input('do'), ['find', 'find-place'], true)) {
             return back()->withInput();
         }
         $data = $request->validate(['title' => ['required', 'string', 'max:500'], 'question' => ['nullable', 'string', 'max:5000'], 'purpose' => ['required', 'string', 'max:40'],
             'seeds' => ['required', 'array', 'max:100'], 'seeds.*' => ['string', 'max:2000'], 'predicates' => ['required', 'array', 'max:100'], 'predicates.*' => ['string', 'max:2000'],
             'direction' => ['required', 'string', 'max:40'], 'depth' => ['required', 'integer', 'between:0,3'], 'types' => ['nullable', 'array', 'max:50'], 'types.*' => ['string', 'max:2000'],
             'kinds' => ['required', 'array'], 'kinds.*' => ['string', 'max:40'], 'statuses' => ['required', 'array'], 'statuses.*' => ['string', 'max:40'],
-            'nodes' => ['nullable', 'integer', 'min:1', 'max:'.config('workspace.lenses.ceiling.nodes')], 'revision' => ['nullable', 'integer']],
+            'nodes' => ['nullable', 'integer', 'min:1', 'max:'.config('workspace.lenses.ceiling.nodes')], 'revision' => ['nullable', 'integer'],
+            'date_role' => ['nullable', 'string', 'max:40'], 'date_from' => ['nullable', 'string', 'max:10'], 'date_to' => ['nullable', 'string', 'max:10'], 'date_mode' => ['nullable', 'string', 'max:40'],
+            'date_unknown' => ['nullable', 'string', 'max:40'], 'places' => ['nullable', 'array', 'max:50'], 'places.*' => ['string', 'max:2000'], 'place_roles' => ['nullable', 'required_with:places', 'array', 'max:50'],
+            'place_roles.*' => ['string', 'max:2000'], 'place_within' => ['nullable', 'boolean'], 'place_unknown' => ['nullable', 'string', 'max:40']],
             ['seeds.required' => __('Choose at least one starting point.'), 'predicates.required' => __('Choose at least one relation to follow.'),
-                'kinds.required' => __('Choose at least one kind of assertion.'), 'statuses.required' => __('Choose at least one review status.')]);
+                'kinds.required' => __('Choose at least one kind of assertion.'), 'statuses.required' => __('Choose at least one review status.'), 'place_roles.required_with' => __('Choose how something must be related to the place.')]);
         $list = fn (string $key) => array_values(array_unique($data[$key] ?? []));
+        // A condition is there once its date role, or a place, is chosen; a lens with neither stays version 1.
+        $scope = array_filter(['temporal' => ($data['date_role'] ?? null) === null ? null : array_filter(['role' => $data['date_role'], 'mode' => $data['date_mode'] ?? '', 'unknown' => $data['date_unknown'] ?? '',
+            'from' => trim($data['date_from'] ?? ''), 'to' => trim($data['date_to'] ?? '')], fn ($v) => $v !== ''),
+            'spatial' => $list('places') === [] ? null : ['places' => $list('places'), 'within' => $request->boolean('place_within'), 'roles' => $list('place_roles'), 'unknown' => $data['place_unknown'] ?? '']]);
+        if (isset($scope['temporal']) && ! isset($scope['temporal']['from']) && ! isset($scope['temporal']['to'])) {
+            return back()->withInput()->withErrors(['date_from' => __('Give the period a start, an end or both.')]);
+        }
         try {
-            $lens = $this->lenses->save($request->user(), ['schemaVersion' => LensDefinition::VERSION, 'title' => $data['title'], 'purpose' => (string) ($data['question'] ?? ''), 'seeds' => $list('seeds'),
+            $lens = $this->lenses->save($request->user(), $scope + ['schemaVersion' => $scope === [] ? LensDefinition::VERSION : LensDefinition::VERSION_SCOPED, 'title' => $data['title'], 'purpose' => (string) ($data['question'] ?? ''), 'seeds' => $list('seeds'),
                 'predicates' => $list('predicates'), 'direction' => $data['direction'], 'depth' => (int) $data['depth'], 'entityTypes' => $list('types'), 'assertionKinds' => $list('kinds'),
                 'reviewStatuses' => $list('statuses')] + (isset($data['nodes']) ? ['limits' => ['nodes' => (int) $data['nodes']]] : []), $data['purpose'], $lens, isset($data['revision']) ? (int) $data['revision'] : null);
         } catch (LensError $e) {

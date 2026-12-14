@@ -1,0 +1,30 @@
+# OpenRiC Workspace - OpenRiC Workspace Lens Date Modes.
+# Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
+# SPDX-License-Identifier: AGPL-3.0-or-later
+#
+# How a date is compared with the period a contextual lens asks about (OpenRiC CDKR Document 02, section 3.1).
+
+@prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix v:       <https://workspace.openric.org/vocab/lens-date-mode/> .
+
+v: a skos:ConceptScheme ;
+    dcterms:title "OpenRiC Workspace Lens Date Modes"@en ;
+    dcterms:description "How a date is compared with the period a contextual lens asks about (OpenRiC CDKR Document 02, section 3.1)."@en ;
+    dcterms:issued "2026-12-14"^^xsd:date ;
+    skos:hasTopConcept v:overlap, v:containment .
+
+v:overlap a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "At least partly in the period"@en, "Ten minste deels in die tydperk"@af ;
+    skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of the Workspace (ADR 0026, ADR 0029)."@en ;
+    skos:definition "The date and the period share at least one day."@en .
+
+v:containment a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Wholly in the period"@en, "Heeltemal in die tydperk"@af ;
+    skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of the Workspace (ADR 0026, ADR 0029)."@en ;
+    skos:definition "No part of the date lies outside the period."@en .

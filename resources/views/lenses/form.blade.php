@@ -62,6 +62,45 @@
                 <div style="break-inside: avoid"><label style="font-weight: normal; margin: 0 0 0.75rem"><input type="checkbox" name="types[]" value="{{ $iri }}" style="width: auto" @checked(in_array($iri, $chosen, true))> {{ __($name) }}</label> @include('description._ric', ['term' => $term])</div>
             @endforeach
             </div>
+        </fieldset>
+
+        <fieldset id="when"><legend>{{ __('When (optional)') }}</legend>
+            @php($time = $definition['temporal'] ?? [])
+            <label for="date_role">{{ __('Which date must lie in the period') }}</label>
+            <select id="date_role" name="date_role" aria-describedby="when-help"><option value="">{{ __('Any time') }}</option>@foreach($roles as $r)<option value="{{ $r->notation }}" @selected(old('date_role', $time['role'] ?? '') === $r->notation)>{{ $r->label($lang) }}</option>@endforeach</select>
+            <small id="when-help">{{ __('Only what has such a date is asked: a lens for when records were created leaves people and bodies as they are.') }}</small>
+            <label for="date_from">{{ __('From (YYYY, YYYY-MM or YYYY-MM-DD)') }}</label>
+            <input id="date_from" name="date_from" maxlength="10" value="{{ old('date_from', $time['from'] ?? '') }}">
+            <label for="date_to">{{ __('To (YYYY, YYYY-MM or YYYY-MM-DD)') }}</label>
+            <input id="date_to" name="date_to" maxlength="10" value="{{ old('date_to', $time['to'] ?? '') }}">
+            <label for="date_mode">{{ __('How much of it') }}</label>
+            <select id="date_mode" name="date_mode">@foreach($modes as $m)<option value="{{ $m->notation }}" @selected(old('date_mode', $time['mode'] ?? 'overlap') === $m->notation)>{{ $m->label($lang) }}</option>@endforeach</select>
+            <label for="date_unknown">{{ __('Those with no date, or one that does not settle it') }}</label>
+            <select id="date_unknown" name="date_unknown">@foreach($unknowns as $u)<option value="{{ $u->notation }}" @selected(old('date_unknown', $time['unknown'] ?? 'keep') === $u->notation)>{{ $u->label($lang) }}</option>@endforeach</select>
+        </fieldset>
+
+        <fieldset id="where"><legend>{{ __('Where (optional)') }}</legend>
+            @php($space = $definition['spatial'] ?? [])
+            @foreach($places as $iri => $name)
+                <label style="font-weight: normal; display: block"><input type="checkbox" name="places[]" value="{{ $iri }}" checked style="width: auto"> {{ $name }}</label>
+            @endforeach
+            @foreach($foundPlaces as $iri => $name)
+                <label style="font-weight: normal; display: block"><input type="checkbox" name="places[]" value="{{ $iri }}" style="width: auto"> {{ $name }}</label>
+            @endforeach
+            @if($placeQuery !== '' && $foundPlaces === [])<p role="status">{{ __('Nothing found for ":query".', ['query' => $placeQuery]) }}</p>@endif
+            <label for="find_place">{{ __('Find a place by name') }}</label>
+            <input id="find_place" name="find_place" maxlength="200" value="{{ $placeQuery }}">
+            <button type="submit" name="do" value="find-place" class="button-secondary">{{ __('Find') }}</button>
+            <label style="font-weight: normal; display: block"><input type="checkbox" name="place_within" value="1" style="width: auto" @checked(session()->hasOldInput() ? old('place_within') : ($space['within'] ?? true))> {{ __('Also the places that lie in it') }}</label>
+            @php($chosen = $was('place_roles', $space['roles'] ?? []))
+            <div role="group" aria-labelledby="place-roles-name"><p id="place-roles-name">{{ __('How it must be related to the place') }}</p>
+            @foreach($placeRoles as $iri => $phrase)<div><label style="font-weight: normal; margin: 0 0 0.75rem"><input type="checkbox" name="place_roles[]" value="{{ $iri }}" style="width: auto" @checked(in_array($iri, $chosen, true))> {{ $phrase }}</label> @include('description._ric', ['term' => \App\Discovery\Lens\LensDefinition::prefixed($iri)])</div>@endforeach</div>
+            <p class="meta">{{ __('A place something is associated with is not always where it was made.') }}</p>
+            <label for="place_unknown">{{ __('Those related to no place in that way') }}</label>
+            <select id="place_unknown" name="place_unknown">@foreach($unknowns as $u)<option value="{{ $u->notation }}" @selected(old('place_unknown', $space['unknown'] ?? 'keep') === $u->notation)>{{ $u->label($lang) }}</option>@endforeach</select>
+        </fieldset>
+
+        <fieldset><legend>{{ __('How much it gathers') }}</legend>
             <label for="nodes">{{ __('At most how many entities (optional)') }}</label>
             <input id="nodes" name="nodes" type="number" min="1" max="{{ $ceiling['nodes'] }}" aria-describedby="nodes-help" value="{{ old('nodes', $definition['limits']['nodes'] ?? '') }}">
             <small id="nodes-help">{{ __('Empty: :count, the most your institution allows. A lens that reaches its limit says that its result is partial.', ['count' => $ceiling['nodes']]) }}</small>

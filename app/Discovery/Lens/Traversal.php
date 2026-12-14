@@ -7,8 +7,10 @@
 namespace App\Discovery\Lens;
 
 use App\Models\Concept;
+use App\Models\Place;
 use App\Models\Relation;
 use App\Relations\EntityKinds;
+use Illuminate\Database\Eloquent\Collection as Models;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Support\Facades\DB;
 
@@ -28,6 +30,14 @@ class Traversal
     /** The limit that stopped it: nodes, edges or seconds; null when it followed everything it was asked to. */
     public ?string $stopped = null;
 
+    /** What the lens's conditions could not be told of, and what it does with it: temporal and spatial, each with how many. @var array<string, array{policy: string, count: int}> */
+    public array $unknown = [];
+
+    private ?Period $period = null;
+
+    /** @var array<string, array<string, true>> what was counted as unknown */
+    private array $told = [];
+
     private float $until;
 
     /** @param  array{nodes: int, edges: int, seconds: int}  $limits */
@@ -36,6 +46,12 @@ class Traversal
     public function run(LensDefinition $lens): self
     {
         $this->until = microtime(true) + $this->limits['seconds'];
+        $this->period = isset($lens->data['temporal']) ? new Period($lens->data['temporal']) : null;
+        foreach (['temporal', 'spatial'] as $scope) {
+            if (isset($lens->data[$scope])) {
+                $this->unknown[$scope] = ['policy' => $lens->data[$scope]['unknown'], 'count' => 0];
+            }
+        }
         $seeds = $this->reader->byIri($lens->data['seeds']);
         ksort($seeds, SORT_STRING);
         $frontier = [];
@@ -115,13 +131,20 @@ class Traversal
      */
     private function steps(LensDefinition $lens, array $frontier): array
     {
-        $steps = array_fill_keys(array_keys($frontier), []);
         // [table][id] => IRI, for the entities stepped out from.
         $here = [];
         foreach ($frontier as $iri => $node) {
             $here[$node['entity']->getTable()][$node['entity']->getKey()] = $iri;
         }
-        $candidates = [...$this->relations($lens, $here), ...$this->arranged($lens, $here['record_resources'] ?? [], $here['repositories'] ?? [])];
+
+        return $this->taken($lens, $frontier, [...$this->relations($lens->data['predicates'], $lens->data['direction'], $here),
+            ...$this->arranged($lens, $here['record_resources'] ?? [], $here['repositories'] ?? [])]);
+    }
+
+    /** Of these, the steps the reader may take and the lens counts, by the entity each starts from. */
+    private function taken(LensDefinition $lens, array $frontier, array $candidates): array
+    {
+        $steps = array_fill_keys(array_keys($frontier), []);
 
         $ends = [];
         foreach ($candidates as $c) {
@@ -153,17 +176,20 @@ class Traversal
             if ($said === null || ! in_array($said['kind'], $lens->data['assertionKinds'], true) || ! in_array($said['status'], $lens->data['reviewStatuses'], true)) {
                 continue;
             }
+            if ($relation && $this->period?->concerns($relation) && ! $this->admits('temporal', $c['id'], $this->period->holds($relation))) {
+                continue;
+            }
             $steps[$c['from']][] = ['id' => $c['id'], 'predicate' => $c['predicate'], 'to' => $to, 'table' => $c['table'], 'key' => $c['key'], 'outward' => $c['outward']] + $said;
         }
 
         return $steps;
     }
 
-    /** The relations of these entities that the lens follows. */
-    private function relations(LensDefinition $lens, array $here): array
+    /** The relations of these entities with one of these predicates, that way. */
+    private function relations(array $predicates, string $direction, array $here): array
     {
         $follow = [];
-        foreach (array_intersect_key(LensDefinition::predicates($this->reader->institution->id), array_flip($lens->data['predicates'])) as $iri => $predicate) {
+        foreach (array_intersect_key(LensDefinition::predicates($this->reader->institution->id), array_flip($predicates)) as $iri => $predicate) {
             foreach ($predicate['types'] as $type) {
                 $follow[$type] = [$iri, $predicate['symmetric']];
             }
@@ -172,7 +198,6 @@ class Traversal
             return [];
         }
         $symmetric = array_keys(array_filter($follow, fn ($f) => $f[1]));
-        $direction = $lens->data['direction'];
         $at = fn ($q, string $end) => $q->where(function ($q) use ($here, $end) {
             foreach ($here as $table => $ids) {
                 $q->orWhere(fn ($q) => $q->where("{$end}_table", $table)->whereIn("{$end}_id", array_keys($ids)));
@@ -182,7 +207,7 @@ class Traversal
             ->where(fn ($q) => $q
                 ->where(fn ($q) => $at($q, 'source')->when($direction === 'in', fn ($q) => $q->whereIn('relation_type_id', $symmetric)))
                 ->orWhere(fn ($q) => $at($q, 'target')->when($direction === 'out', fn ($q) => $q->whereIn('relation_type_id', $symmetric))))
-            ->with('assertions.origin', 'assertions.status', 'evidence')->orderBy('iri')->limit(self::SCANNED + 1)->get();
+            ->with('assertions.origin', 'assertions.status', 'evidence', ...($this->period ? ['dates.property'] : []))->orderBy('iri')->limit(self::SCANNED + 1)->get();
         $this->scanned($rows->count());
 
         $found = [];
@@ -238,19 +263,97 @@ class Traversal
     /** Mark what the lens selects, and keep the rest only where the way to a selected entity runs through it. */
     private function select(LensDefinition $lens): self
     {
+        $asked = array_filter($this->nodes, fn ($n) => $lens->selects(self::type($n['entity'])));
+        if ($this->period) {
+            foreach (collect($asked)->pluck('entity')->filter(fn ($e) => $this->period->concerns($e))->groupBy(fn ($e) => $e::class) as $some) {
+                (new Models($some->all()))->loadMissing('dates.property');
+            }
+            $asked = array_filter($asked, fn ($n, $iri) => ! $this->period->concerns($n['entity']) || $this->admits('temporal', $iri, $this->period->holds($n['entity'])), ARRAY_FILTER_USE_BOTH);
+        }
+        $where = isset($lens->data['spatial']) ? $this->placed($lens, $asked) : [];
         $keep = [];
-        foreach ($this->nodes as $iri => $node) {
-            $this->nodes[$iri]['selected'] = $lens->selects(self::type($node['entity']));
+        foreach (array_keys($this->nodes) as $iri) {
+            $this->nodes[$iri]['selected'] = isset($asked[$iri]) && ($where[$iri] ?? true) !== false;
             if ($this->nodes[$iri]['selected']) {
                 for ($at = $iri; $at !== null && ! isset($keep[$at]); $at = $this->nodes[$at]['parent']) {
                     $keep[$at] = true;
                 }
+                // The places it was selected for, so that the result says why and every reader's check covers them.
+                $keep += array_fill_keys(is_array($where[$iri] ?? null) ? $where[$iri] : [], true);
             }
         }
         $this->nodes = array_intersect_key($this->nodes, $keep);
         $this->edges = array_filter($this->edges, fn ($e) => isset($this->nodes[$e['subject']], $this->nodes[$e['object']]));
 
         return $this;
+    }
+
+    /** Whether what was asked of it lets it through; what cannot be told is counted once, and goes as the lens says. */
+    private function admits(string $scope, string $what, ?bool $answer): bool
+    {
+        if ($answer === null && ! isset($this->told[$scope][$what])) {
+            $this->told[$scope][$what] = true;
+            $this->unknown[$scope]['count']++;
+        }
+
+        return $answer ?? $this->unknown[$scope]['policy'] === 'keep';
+    }
+
+    /**
+     * Where these entities are, by the relations to a place the lens names: for each the places it asks for that it is
+     * related to, true where the condition asks nothing of it or where that is not known and is kept, or false. The
+     * relation and the place join the result, as its reason.
+     *
+     * @param  array<string, array{entity: Model}>  $asked
+     * @return array<string, bool|list<string>>
+     */
+    private function placed(LensDefinition $lens, array $asked): array
+    {
+        $scope = $lens->data['spatial'];
+        $wanted = $this->reader->byIri($scope['places']);
+        for ($some = $wanted; $scope['within'] && $some !== []; $some = array_diff_key($inside, $wanted), $wanted += $some) {
+            $ids = Place::whereIn('parent_id', array_map(fn ($p) => $p->getKey(), $some))->whereNull('deleted_at')->pluck('id')->all();
+            $inside = $ids === [] ? [] : $this->reader->load('places', array_keys($this->reader->readable('places', $ids)))->keyBy('iri')->all();
+        }
+        $roles = array_intersect_key(LensDefinition::placeRoles($this->reader->institution->id), array_flip($scope['roles']));
+        $kinds = array_values(array_unique(array_merge(...array_values(array_map(fn ($r) => array_merge(...array_map(EntityKinds::expand(...), $r['kinds'])), $roles)))));
+        $found = [];
+        $here = [];
+        foreach ($asked as $iri => $node) {
+            if ($node['entity'] instanceof Place) {
+                $found[$iri] = isset($wanted[$iri]);
+            } elseif (EntityKinds::matchesAny($node['entity'], $kinds)) {
+                $here[$node['entity']->getTable()][$node['entity']->getKey()] = $iri;
+            }
+        }
+        foreach ($here as $table => $ids) {
+            foreach (array_chunk($ids, self::CHUNK, true) as $some) {
+                $from = array_intersect_key($asked, array_flip($some));
+                $places = array_filter($this->relations($scope['roles'], 'both', [$table => $some]), fn ($c) => $c['table'] === 'places');
+                foreach ($this->taken($lens, $from, $places) as $iri => $steps) {
+                    $there = array_values(array_filter($steps, fn ($s) => isset($wanted[$s['to']])));
+                    if ($there === []) {
+                        $found[$iri] = $this->admits('spatial', $iri, $steps === [] ? null : false);
+
+                        continue;
+                    }
+                    foreach ($there as $step) {
+                        if (! isset($this->nodes[$step['to']]) && count($this->nodes) >= $this->limits['nodes'] || ! isset($this->edges[$step['id']]) && count($this->edges) >= $this->limits['edges']) {
+                            $this->stopped ??= count($this->nodes) >= $this->limits['nodes'] ? 'nodes' : 'edges';
+                            $found[$iri] ??= false;
+
+                            continue;
+                        }
+                        $this->nodes[$step['to']] ??= ['entity' => $wanted[$step['to']], 'depth' => $this->nodes[$iri]['depth'] + 1, 'parent' => $iri];
+                        $this->edges[$step['id']] ??= ['id' => $step['id'], 'subject' => $step['outward'] ? $iri : $step['to'], 'predicate' => $step['predicate'],
+                            'object' => $step['outward'] ? $step['to'] : $iri, 'kind' => $step['kind'], 'status' => $step['status']];
+                        $found[$iri] = [...(is_array($found[$iri] ?? null) ? $found[$iri] : []), $step['to']];
+                    }
+                }
+            }
+        }
+
+        return $found;
     }
 
     /** The entity's RiC-O class, as the relationship graph says it. */

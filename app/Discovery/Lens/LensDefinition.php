@@ -6,6 +6,7 @@
 
 namespace App\Discovery\Lens;
 
+use App\Description\Edtf;
 use App\Models\Institution;
 use App\Relations\RelationTypes;
 use App\Support\Vocab;
@@ -15,6 +16,9 @@ use Opis\JsonSchema\Validator;
 final class LensDefinition
 {
     public const VERSION = '1';
+
+    /** One with a condition on time or place (ADR 0029): what reads only version 1 refuses it, and does not drop the condition. */
+    public const VERSION_SCOPED = '2';
 
     /** The ontology the predicates are checked against, and its namespace. */
     public const ONTOLOGY = 'RiC-O 1.1';
@@ -55,10 +59,10 @@ final class LensDefinition
         if (($data['limits'] ?? null) === []) {
             unset($data['limits']);
         }
-        $result = (new Validator)->validate(json_decode((string) json_encode($data)), file_get_contents(resource_path('schemas/lens-definition.schema.json')));
+        $result = (new Validator)->validate(json_decode((string) json_encode($data)), file_get_contents(resource_path('schemas/lens-definition'.(($data['schemaVersion'] ?? null) === self::VERSION_SCOPED ? '-2' : '').'.schema.json')));
         if (! $result->isValid()) {
             $where = array_key_first((new ErrorFormatter)->format($result->error(), false));
-            $unknown = array_diff(array_keys($data), ['schemaVersion', 'id', 'revision', 'creator', 'title', 'purpose', 'seeds', 'predicates', 'direction', 'depth', 'entityTypes', 'assertionKinds', 'reviewStatuses', 'catalogues', 'limits']);
+            $unknown = array_diff(array_keys($data), ['schemaVersion', 'id', 'revision', 'creator', 'title', 'purpose', 'seeds', 'predicates', 'direction', 'depth', 'entityTypes', 'assertionKinds', 'reviewStatuses', 'catalogues', 'limits', ...(($data['schemaVersion'] ?? null) === self::VERSION_SCOPED ? ['temporal', 'spatial'] : [])]);
             throw new LensError(LensError::INVALID, $unknown !== [] ? __('A lens has no field :name.', ['name' => mb_substr((string) reset($unknown), 0, 60)])
                 : __('The lens is not valid at :place.', ['place' => trim((string) $where, '/') ?: '/']));
         }
@@ -78,6 +82,7 @@ final class LensDefinition
                 throw new LensError(LensError::INVALID, __('The lens is not valid at :place.', ['place' => $field]));
             }
         }
+        self::checkScope($data, $institution);
         foreach ($data['entityTypes'] ?? [] as $iri) {
             if (! isset(self::ENTITY_TYPES[self::prefixed($iri)])) {
                 throw new LensError(LensError::INVALID, __('A lens cannot select entities of the type :iri', ['iri' => $iri]));
@@ -126,6 +131,58 @@ final class LensDefinition
             $found[$iri]['kinds'][] = $type['kind'];
             if (! $type['local'] && ! str_contains($found[$iri]['phrase'], $phrase)) {
                 $found[$iri]['phrase'] .= ' / '.$phrase;
+            }
+        }
+
+        return $found;
+    }
+
+    /** The terms, dates and place relations a condition on time or place names are ones the Workspace knows. */
+    private static function checkScope(array $data, Institution $institution): void
+    {
+        $terms = isset($data['temporal']) ? [['temporal/role', 'lens-date-role'], ['temporal/mode', 'lens-date-mode'], ['temporal/unknown', 'lens-unknown']] : [];
+        foreach ([...$terms, ...(isset($data['spatial']) ? [['spatial/unknown', 'lens-unknown']] : [])] as [$place, $vocabulary]) {
+            if (! in_array(data_get($data, str_replace('/', '.', $place)), Vocab::notations($vocabulary), true)) {
+                throw new LensError(LensError::INVALID, __('The lens is not valid at :place.', ['place' => $place]));
+            }
+        }
+        [$from, $to] = [$data['temporal']['from'] ?? null, $data['temporal']['to'] ?? null];
+        foreach (array_filter([$from, $to]) as $date) {
+            if (! Edtf::valid($date)) {
+                throw new LensError(LensError::INVALID, __('There is no such date: :date', ['date' => $date]));
+            }
+        }
+        if ($from !== null && $to !== null && Edtf::bounds($from)[0] > Edtf::bounds($to)[1]) {
+            throw new LensError(LensError::INVALID, __('The period ends before it starts.'));
+        }
+        $roles = self::placeRoles($institution->id);
+        foreach ($data['spatial']['roles'] ?? [] as $iri) {
+            if (! isset($roles[$iri])) {
+                throw new LensError(LensError::INVALID, __('That relation does not relate anything to a place: :iri', ['iri' => $iri]));
+            }
+        }
+    }
+
+    /**
+     * The relations that relate something to a place, each with the kinds at its other end. Where a container is kept
+     * is not one of them, nor is one place lying in another.
+     *
+     * @return array<string, array{phrase: string, kinds: list<string>}>
+     */
+    public static function placeRoles(?string $institutionId): array
+    {
+        $predicates = self::predicates($institutionId);
+        $found = [];
+        foreach (RelationTypes::all($institutionId) as $type) {
+            if ($type['ric_property'] === null || $type['kind'] === 'location') {
+                continue;
+            }
+            foreach ($type['pairs'] as [$source, $target]) {
+                if (($source === 'place') !== ($target === 'place')) {
+                    $iri = self::iri($type['ric_property']);
+                    $found[$iri] ??= ['phrase' => $predicates[$iri]['phrase'], 'kinds' => []];
+                    $found[$iri]['kinds'][] = $source === 'place' ? $target : $source;
+                }
             }
         }
 

@@ -23,6 +23,13 @@
     @endif
     <p id="graph-desc">{{ __(':selected entities selected, :context kept as context, and :edges relations.', ['selected' => $selected, 'context' => count($entities) - $selected, 'edges' => count($shown->graph->edges)]) }}
         @if($status !== 'partial') {{ isset($edition) ? __('It was complete when it was run, within what could be read then.') : __('Complete within what you may read.') }}@endif</p>
+    @foreach($manifest['unknown'] ?? [] as $scope => $told)
+        @if($told['count'])<p>{{ $scope === 'temporal'
+            ? ($told['policy'] === 'keep' ? trans_choice('{1} For :count entity or relation the catalogue does not say whether its date is in the period; it counted.|[2,*] For :count entities or relations the catalogue does not say whether their date is in the period; they counted.', $told['count'])
+                : trans_choice('{1} :count entity or relation was left out, because the catalogue does not say whether its date is in the period.|[2,*] :count entities or relations were left out, because the catalogue does not say whether their date is in the period.', $told['count']))
+            : ($told['policy'] === 'keep' ? trans_choice('{1} :count entity is related to no place in the way the lens asks; it was kept.|[2,*] :count entities are related to no place in the way the lens asks; they were kept.', $told['count'])
+                : trans_choice('{1} :count entity was left out, because it is related to no place in the way the lens asks.|[2,*] :count entities were left out, because they are related to no place in the way the lens asks.', $told['count'])) }}</p>@endif
+    @endforeach
 @endif
 <details><summary>{{ __('What this lens follows') }}</summary>@include('lenses._described')</details>
 @if($shown)
@@ -32,8 +39,8 @@
         @if(count($graph->nodes) < count($entities))<p class="meta">{{ __('The graph draws the :count entities nearest the start. The table has them all.', ['count' => count($graph->nodes)]) }}</p>@endif
         @if($graph->context !== [])<p class="meta">{{ __('Entities kept as context are marked so, and drawn pale with a dashed edge in the picture.') }}</p>@endif
         @include('discover._graph-drawing', ['same' => __('The table gives the same relations for a screen reader or keyboard.')])
-    @elseif($as === 'inventory')
-        @include('lenses._inventory')
+    @elseif(in_array($as, ['inventory', 'timeline', 'map'], true))
+        @include('lenses._'.$as)
     @else
         @php($edges = array_slice($shown->graph->edges, ($page - 1) * \App\Discovery\Lens\LensView::PER_PAGE, \App\Discovery\Lens\LensView::PER_PAGE))
         @php($pages = max(1, (int) ceil(max(count($shown->graph->edges), count($entities)) / \App\Discovery\Lens\LensView::PER_PAGE)))

@@ -32,15 +32,31 @@ Then work down the form.
 
 **Save and run** shows the result at once, or after a short wait if the lens finds more than 300 entities.
 
+## Limiting it to a period or a place
+
+Both are optional, on the form below what the lens selects.
+
+**When** first asks which date you mean: when records were created, when they were accumulated, when a person, body, activity or rule existed, or when a relation held. Only what has such a date is asked. A lens for records created from 1914 to 1918 keeps the people who created them.
+
+Then give a start, an end or both, and choose whether a date must lie **at least partly** or **wholly** in the period.
+
+**Where** takes one or more places from the catalogue, and with **Also the places that lie in it** the farms of a district with the district. Choose how something must be related to the place. *Is associated with* does not say that something was made there.
+
+Many descriptions have no date or no place. You choose whether the lens keeps those or leaves them out, and the result says how many there were.
+
 ## Reading the result
 
-The same result shows as a **Graph**, a **Table** or an **Inventory**; changing from one to the other does not run the lens again. The table gives each relation with what it rests on: its source, its evidence, its certainty, and for one a model asserted, the model's name, its confidence and whether a person accepted it. Use the table with a screen reader or a keyboard.
+The same result shows as a **Graph**, a **Table**, a **Timeline**, a **Map** or an **Inventory**; changing from one to the other does not run the lens again. The table gives each relation with what it rests on: its source, its evidence, its certainty, and for one a model asserted, the model's name, its confidence and whether a person accepted it. Use the table with a screen reader or a keyboard.
 
 - **Complete within what you may read** means that nothing you may read was cut off. It does not mean the archive has nothing more.
 - **This result is partial** means that a limit was reached, and says which. Take fewer steps, follow fewer relations, or start from something narrower.
 - Entities kept as context are marked "context" in the table, and drawn pale with a dashed edge in the picture.
 
 The graph draws at most the 150 entities nearest the start. The table has them all.
+
+The **Timeline** lists every date in the result as it is recorded, the earliest first, and marks those that are not certain. Entities with no date are listed below it.
+
+The **Map** shows the places in the result that have coordinates, with how each thing is related to them. Places without coordinates, and entities related to no place, are listed below it. A result has places when its lens follows a relation to a place, or asks for one. The map's background comes from OpenStreetMap, which then sees the reader's internet address; the table below the map does not need it.
 
 The **Inventory** lists only the units of description the lens selected, by reference code, with the record sets each is arranged in, to read or print. It is a selection, not an arrangement, and says so. Printing it keeps nothing in the Workspace: if you issue one and want to keep it, add it as a record.
 

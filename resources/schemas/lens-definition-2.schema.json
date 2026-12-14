@@ -1,0 +1,206 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://workspace.openric.org/schemas/lens-definition-2.json",
+  "title": "Contextual lens definition, version 2",
+  "description": "Version 1 with a condition on time, on place, or on both (OpenRiC CDKR Document 02, section 3.1). A lens without either is written as version 1. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later. Which predicates, entity types, assertion kinds, review statuses and catalogues exist is data, checked by App\\Discovery\\Lens\\LensDefinition.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "title",
+    "seeds",
+    "predicates",
+    "direction",
+    "depth",
+    "assertionKinds",
+    "reviewStatuses"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "2"
+    },
+    "id": {
+      "type": "string",
+      "format": "iri"
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "creator": {
+      "type": "string",
+      "maxLength": 500
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 500,
+      "pattern": "\\S"
+    },
+    "purpose": {
+      "type": "string",
+      "maxLength": 5000
+    },
+    "seeds": {
+      "$ref": "#/$defs/iris",
+      "minItems": 1,
+      "maxItems": 100
+    },
+    "predicates": {
+      "$ref": "#/$defs/iris",
+      "minItems": 1,
+      "maxItems": 100
+    },
+    "direction": {
+      "$ref": "#/$defs/term"
+    },
+    "depth": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 3
+    },
+    "entityTypes": {
+      "$ref": "#/$defs/iris",
+      "maxItems": 50
+    },
+    "assertionKinds": {
+      "$ref": "#/$defs/terms"
+    },
+    "reviewStatuses": {
+      "$ref": "#/$defs/terms"
+    },
+    "catalogues": {
+      "$ref": "#/$defs/iris",
+      "minItems": 1,
+      "maxItems": 10
+    },
+    "limits": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "nodes": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 1000
+        },
+        "edges": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5000
+        },
+        "seconds": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 30
+        }
+      }
+    },
+    "temporal": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "role",
+        "mode",
+        "unknown"
+      ],
+      "anyOf": [
+        {
+          "required": [
+            "from"
+          ]
+        },
+        {
+          "required": [
+            "to"
+          ]
+        }
+      ],
+      "properties": {
+        "role": {
+          "$ref": "#/$defs/term"
+        },
+        "mode": {
+          "$ref": "#/$defs/term"
+        },
+        "unknown": {
+          "$ref": "#/$defs/term"
+        },
+        "from": {
+          "$ref": "#/$defs/date"
+        },
+        "to": {
+          "$ref": "#/$defs/date"
+        }
+      }
+    },
+    "spatial": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "places",
+        "within",
+        "roles",
+        "unknown"
+      ],
+      "properties": {
+        "places": {
+          "$ref": "#/$defs/iris",
+          "minItems": 1,
+          "maxItems": 50
+        },
+        "within": {
+          "type": "boolean"
+        },
+        "roles": {
+          "$ref": "#/$defs/iris",
+          "minItems": 1,
+          "maxItems": 50
+        },
+        "unknown": {
+          "$ref": "#/$defs/term"
+        }
+      }
+    }
+  },
+  "$defs": {
+    "iris": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "format": "iri",
+        "maxLength": 2000,
+        "pattern": "^https?://"
+      }
+    },
+    "term": {
+      "type": "string",
+      "pattern": "^[a-z][a-z-]{0,40}$"
+    },
+    "terms": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 10,
+      "uniqueItems": true,
+      "items": {
+        "$ref": "#/$defs/term"
+      }
+    },
+    "date": {
+      "type": "string",
+      "pattern": "^[0-9]{4}(-(0[1-9]|1[0-2])(-(0[1-9]|[12][0-9]|3[01]))?)?$"
+    }
+  },
+  "anyOf": [
+    {
+      "required": [
+        "temporal"
+      ]
+    },
+    {
+      "required": [
+        "spatial"
+      ]
+    }
+  ]
+}

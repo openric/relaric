@@ -56,7 +56,7 @@ The finding aid, inventory and every export built on `RecordService::hierarchy()
 - A second import of the same inventory adds its evidence to relations already there instead of skipping them (`ImportService::relate`), and a second, different inventory's competing value is kept beside the first with its own source (A06, A12).
 - A lens result can be printed as an inventory; a printed one that is issued and kept is registered as a record by the existing workflow, never on render.
 
-### 28g - time and place
+### 28g - time and place (v0.0.192, ADR 0029)
 
 - Date roles (creation, existence, validity of an assertion), overlap or containment, precision, and what to do with undated units, as Document 02 section 3.1 sets out; place by relation role and coordinate source.
 - Timeline (`resources/views/discover/timeline.blade.php`) and map views of a result, each listing what it could not place (A15).
@@ -87,7 +87,7 @@ Federated lenses across union catalogue peers (`app/Federation/FederatedSearch.p
 | 28d | 28c | built |
 | 28e | 28d | built |
 | 28f | 28b | built |
-| 28g | 28e | medium |
+| 28g | 28e | built |
 | 28h | 28d, 28e | built, but for the exports |
 | 28i | 28h | small, plus the study |
 

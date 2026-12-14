@@ -3,20 +3,20 @@
 @section('title', $edition->title)
 @section('content')
     @php($lang = \App\Support\Vocab::languages())
-    @php($when = fn ($date) => $date->timezone(config('workspace.timezone'))->format('Y-m-d H:i'))
+    @php($moment = fn ($date) => $date->timezone(config('workspace.timezone'))->format('Y-m-d H:i'))
     <p><a href="{{ route($at === 'lenses.' ? 'lenses.index' : 'discover.lenses') }}">{{ __('Lenses') }}</a></p>
     @if($manages && session('status'))<p role="status">{{ session('status') }}</p>@endif
     @error('lens')<p class="error" role="alert">{{ $message }}</p>@enderror
     @error('reason')<p class="error" role="alert">{{ $message }}</p>@enderror
     @include('lenses._result', ['url' => fn (array $q) => route($at.'cited', [$edition->id] + $q)])
-    <p><strong>{{ __('A frozen result') }}</strong>: {{ __('it keeps what the lens found on :run, and does not change when the catalogue does.', ['run' => $when($execution->finished_at)]) }}</p>
+    <p><strong>{{ __('A frozen result') }}</strong>: {{ __('it keeps what the lens found on :run, and does not change when the catalogue does.', ['run' => $moment($execution->finished_at)]) }}</p>
     <h2>{{ __('Cite this result') }}</h2>
     <p style="overflow-wrap: anywhere">{{ $citation }}</p>
     <p>@foreach(\App\Discovery\Lens\Editions::FORMATS as $format)<a href="{{ route($at.'cited.citation', [$edition->id, 'format' => $format]) }}">{{ \App\Research\Citations::FORMATS[$format] }}</a>@if(! $loop->last) · @endif @endforeach</p>
     <dl>
         <dt>{{ __('Persistent IRI') }}</dt><dd><code style="overflow-wrap: anywhere">{{ $edition->iri }}</code></dd>
         <dt>{{ __('Made by') }}</dt><dd>{{ $edition->creator }}</dd>
-        <dt>{{ __('Frozen') }}</dt><dd>{{ $when($edition->created_at) }}</dd>
+        <dt>{{ __('Frozen') }}</dt><dd>{{ $moment($edition->created_at) }}</dd>
         @if($at === 'lenses.')<dt>{{ __('Who may see it') }}</dt><dd>{{ $edition->sharing->label($lang) }}</dd>@endif
     </dl>
     @if($shown)<p><a href="{{ route($at.'cited.manifest', $edition->id) }}">{{ __('Download the manifest (JSON)') }}</a></p>@endif
