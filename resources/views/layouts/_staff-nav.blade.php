@@ -8,7 +8,9 @@
         // group => [route name => [label, shown, the routes it is current for, "!" before one it is not]]; a group with nothing shown is left out.
         // As AtoM: what is described, then the working tools (its Manage), import and export (its Import), reports (Heratio's), then administration (its Admin);
         // the account's own pages (profile, jobs, access requests) are under its name in the header.
-        $nav = array_filter(array_map(fn ($items) => array_filter($items, fn ($item, $route) => $item[1] && \App\Support\Modules::routeOn($route), ARRAY_FILTER_USE_BOTH), [
+        // A group's items may come in sections (section => items); each group becomes section => items, '' for one without.
+        $keep = fn ($items) => array_filter($items, fn ($item, $route) => $item[1] && \App\Support\Modules::routeOn($route), ARRAY_FILTER_USE_BOTH);
+        $nav = array_filter(array_map(fn ($entries) => array_filter(array_map($keep, collect($entries)->every(fn ($entry) => is_array(reset($entry))) ? $entries : ['' => $entries])), [
             'Describe' => [
                 'records.index' => [__('Archival descriptions'), $user->mayAnywhere('read', 'description'), 'records.*|!records.export-all'],
                 'agents.index' => [__('Authority records'), $user->mayAnywhere('read', 'authority'), 'agents.*|!agents.duplicates'],
@@ -71,29 +73,38 @@
                     \App\Reports\ReportService::mayRead($user, $list), 'reports.'.$list]])->all(),
             ],
             // Research services (roadmap phase 19).
+            // In sections, as the list outgrew one column (v1.0.1).
             'Research' => [
-                'reading-room.desk' => [__('Reading room desk'), $may('manage-reading-room'), 'reading-room.desk|research.bookings.*'],
-                'reading-room.researchers' => [__('Researchers'), $may('manage-reading-room'), 'reading-room.researchers*'],
-                'reading-room.queues' => [__('Retrieval queues'), $may('manage-reading-room'), 'reading-room.queues*|reading-room.slips'],
-                'research.reproductions.index' => [__('Reproductions'), $may('manage-reading-room'), 'research.reproductions.*'],
-                'reading-room.rooms' => [__('Reading rooms'), $may('manage-reading-room'), 'reading-room.rooms*'],
-                'reading-room.types' => [__('Kinds of researcher'), $may('manage-reading-room'), 'reading-room.types*'],
-                'research.submissions.pending' => [__('Submissions to review'), $may('review-submissions'), 'research.submissions.pending'],
-                'research.analytics' => [__('Research analytics'), $may('manage-reading-room'), 'research.analytics'],
-                'research.services.settings' => [__('ORCID and DataCite'), $may('manage-reading-room'), 'research.services.settings*'],
-                'clearance.index' => [__('Security clearance'), $may('manage-institution'), 'clearance.*'],
-                'research.quotas' => [__('Research quotas'), $may('manage-reading-room'), 'research.quotas*'],
-                'research.print-templates' => [__('Print templates'), $may('manage-reading-room'), 'research.print-templates*'],
-                'feedback.index' => [__('Feedback received'), $user->mayAnywhere('update', 'description'), 'feedback.*'],
-                'share-links.index' => [__('Share links'), $user->mayAnywhere('update', 'description'), 'share-links.*'],
-                'repatriation.index' => [__('Repatriation claims'), $may('manage-repatriation'), 'repatriation.*'],
-                'heritage.displaced' => [__('Displaced heritage'), $may('manage-repatriation'), 'heritage.displaced'],
-                'scholarship.index' => [__('Discoveries'), $user->mayAnywhere('publish', 'description'), 'scholarship.index|scholarship.show'],
-                'scholarship.leads' => [__('Research leads'), $user->mayAnywhere('publish', 'description'), 'scholarship.leads'],
-                'languages.review' => [__('Language contributions to review'), $user->mayAnywhere('update', 'description'), 'languages.review'],
-                'heritage.at-risk' => [__('Heritage at risk'), $user->mayAnywhere('update', 'description'), 'heritage.at-risk|heritage.flag|heritage.inbound'],
-                'shop.orders' => [__('Orders'), $may('manage-shop'), 'shop.orders*'],
-                'shop.settings' => [__('Shop settings'), $may('manage-shop'), 'shop.settings*'],
+                'Reading room' => [
+                    'reading-room.desk' => [__('Reading room desk'), $may('manage-reading-room'), 'reading-room.desk|research.bookings.*'],
+                    'reading-room.researchers' => [__('Researchers'), $may('manage-reading-room'), 'reading-room.researchers*'],
+                    'reading-room.queues' => [__('Retrieval queues'), $may('manage-reading-room'), 'reading-room.queues*|reading-room.slips'],
+                    'research.reproductions.index' => [__('Reproductions'), $may('manage-reading-room'), 'research.reproductions.*'],
+                    'reading-room.rooms' => [__('Reading rooms'), $may('manage-reading-room'), 'reading-room.rooms*'],
+                    'reading-room.types' => [__('Kinds of researcher'), $may('manage-reading-room'), 'reading-room.types*'],
+                    'research.quotas' => [__('Research quotas'), $may('manage-reading-room'), 'research.quotas*'],
+                    'research.print-templates' => [__('Print templates'), $may('manage-reading-room'), 'research.print-templates*'],
+                ],
+                "Researchers' work" => [
+                    'research.submissions.pending' => [__('Submissions to review'), $may('review-submissions'), 'research.submissions.pending'],
+                    'research.analytics' => [__('Research analytics'), $may('manage-reading-room'), 'research.analytics'],
+                    'research.services.settings' => [__('ORCID and DataCite'), $may('manage-reading-room'), 'research.services.settings*'],
+                    'scholarship.index' => [__('Discoveries'), $user->mayAnywhere('publish', 'description'), 'scholarship.index|scholarship.show'],
+                    'scholarship.leads' => [__('Research leads'), $user->mayAnywhere('publish', 'description'), 'scholarship.leads'],
+                    'languages.review' => [__('Language contributions to review'), $user->mayAnywhere('update', 'description'), 'languages.review'],
+                ],
+                'Access and heritage' => [
+                    'clearance.index' => [__('Security clearance'), $may('manage-institution'), 'clearance.*'],
+                    'feedback.index' => [__('Feedback received'), $user->mayAnywhere('update', 'description'), 'feedback.*'],
+                    'share-links.index' => [__('Share links'), $user->mayAnywhere('update', 'description'), 'share-links.*'],
+                    'repatriation.index' => [__('Repatriation claims'), $may('manage-repatriation'), 'repatriation.*'],
+                    'heritage.displaced' => [__('Displaced heritage'), $may('manage-repatriation'), 'heritage.displaced'],
+                    'heritage.at-risk' => [__('Heritage at risk'), $user->mayAnywhere('update', 'description'), 'heritage.at-risk|heritage.flag|heritage.inbound'],
+                ],
+                'Shop' => [
+                    'shop.orders' => [__('Orders'), $may('manage-shop'), 'shop.orders*'],
+                    'shop.settings' => [__('Shop settings'), $may('manage-shop'), 'shop.settings*'],
+                ],
             ],
             // The institution's own pages on its public site, and each user's dashboards (roadmap phase 20a).
             'Public site' => [
@@ -142,21 +153,40 @@
     {{-- In the header's one row (phase 26): the logo is the way home, so no Home item; the groups without icons, to fit. --}}
     <nav aria-label="Main" class="main-nav">
         <ul>
-            @foreach($nav as $group => $items)
-                @php($open = collect($items)->contains($current))
+            @foreach($nav as $group => $sections)
+                @php($open = collect($sections)->flatten(1)->contains($current))
+                {{-- A long menu is laid out in columns (wide), so it never runs past the foot of the window. --}}
                 <li><details name="main-nav">
                     <summary @class(['here' => $open])>{{ __($group) }}</summary>
-                    <ul>
-                        @foreach($items as $name => $item)
-                            <li><a href="{{ route($name) }}" @if($current($item)) aria-current="page" @endif>{{ $item[0] }}</a></li>
+                    <div @class(['menu-panel', 'wide' => collect($sections)->sum(fn ($items) => count($items)) > 12])>
+                        @foreach($sections as $section => $items)
+                            <div class="menu-section">
+                                @if($section !== '')
+                                    <p class="menu-heading" id="menu-{{ \Illuminate\Support\Str::slug($group.' '.$section) }}">{{ __($section) }}</p>
+                                @endif
+                                <ul @if($section !== '') aria-labelledby="menu-{{ \Illuminate\Support\Str::slug($group.' '.$section) }}" @endif>
+                                    @foreach($items as $name => $item)
+                                        <li><a href="{{ route($name) }}" @if($current($item)) aria-current="page" @endif>{{ $item[0] }}</a></li>
+                                    @endforeach
+                                </ul>
+                            </div>
                         @endforeach
-                    </ul>
+                    </div>
                 </details></li>
             @endforeach
         </ul>
     </nav>
     <script nonce="{{ \Illuminate\Support\Facades\Vite::cspNonce() }}">
         // Close an open menu on Escape or a click outside it; the menus work without this.
+        // An open menu that would reach past either side of the window is moved back inside it (v1.0.1).
+        document.querySelectorAll('.main-nav details').forEach(d => d.addEventListener('toggle', () => {
+            const panel = d.querySelector('.menu-panel');
+            if (!d.open || !panel) return;
+            panel.style.translate = '';
+            const box = panel.getBoundingClientRect(), room = document.documentElement.clientWidth - 8;
+            const shift = box.right > room ? room - box.right : (box.left < 8 ? 8 - box.left : 0);
+            if (shift) panel.style.translate = Math.max(shift, 8 - box.left) + 'px 0';
+        }));
         document.addEventListener('click', e => document.querySelectorAll('.main-nav details[open]').forEach(d => d.contains(e.target) || d.removeAttribute('open')));
         document.addEventListener('keydown', e => {
             if (e.key !== 'Escape') return;

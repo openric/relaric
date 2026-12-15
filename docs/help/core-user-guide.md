@@ -37,11 +37,11 @@ Once signed in, the menu at the top groups the work:
 - **Workflow**: tasks, reviews, proposals and the file plan.
 - **Import and export**: imports, watched folders, exports, labels.
 - **Reports**: the report builder and the standard reports.
-- **Research**: the reading room, researchers, reproductions and the shop.
+- **Research**: in four sections: **Reading room** (the desk, researchers, retrieval, reproductions, rooms, quotas and print templates), **Researchers' work** (submissions, analytics, ORCID and DataCite, discoveries and leads), **Access and heritage** (security clearance, feedback, share links, repatriation and heritage at risk) and **Shop**.
 - **Public site**: static pages, articles and landing pages.
 - **Admin**: users, roles, settings, preservation, federation and the audit log.
 
-What you see depends on your role. A contributor describes; an editor also publishes; an administrator runs the institution. The **Help** link opens the guide for the screen you are on, in a new tab.
+A long menu opens in columns, so it always ends inside the window. What you see depends on your role. A contributor describes; an editor also publishes; an administrator runs the institution. The **Help** link opens the guide for the screen you are on, in a new tab.
 
 ## Draft, then published
 

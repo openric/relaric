@@ -79,6 +79,18 @@ class ModulesTest extends TestCase
         $this->get(route('discover.record', $this->record))->assertSee(route('discover.transcribe', $this->record));
     }
 
+    public function test_the_research_menu_comes_in_sections_and_a_section_with_nothing_offered_is_left_out(): void
+    {
+        config(['workspace.modules' => 'all']);
+        $this->actingAs($this->admin)->get(route('records.index'))->assertOk()
+            ->assertSeeInOrder(['id="menu-research-reading-room"', route('reading-room.desk'), 'id="menu-research-shop"', route('shop.orders')], false)
+            ->assertSee('class="menu-panel wide"', false);
+
+        config(['workspace.modules' => 'dois']);
+        $this->actingAs($this->admin)->get(route('records.index'))->assertOk()
+            ->assertSee('id="menu-research-researchers-work"', false)->assertDontSee('id="menu-research-shop"', false);
+    }
+
     public function test_every_module_names_real_routes_and_no_supported_one(): void
     {
         $names = collect(Route::getRoutes()->getRoutes())->map->getName()->filter()->values();

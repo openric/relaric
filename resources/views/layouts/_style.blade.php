@@ -157,12 +157,17 @@
         .main-nav > ul > li > a:hover, .main-nav summary:hover, .main-nav details[open] > summary { color: var(--accent); background: var(--surface-2); text-decoration: none; }
         .main-nav summary.here, .main-nav > ul > li > a[aria-current="page"] { color: var(--accent); font-weight: 600; }
         [data-theme="dark"] :is(.main-nav summary.here, .main-nav > ul > li > a[aria-current="page"], .main-nav summary:hover, .main-nav details[open] > summary, .main-nav > ul > li > a:hover) { color: #fff; }
-        .main-nav details ul { position: absolute; z-index: 60; top: calc(100% + .3rem); left: 0; min-width: 14rem; padding: .35rem; background: var(--bg); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow-lg); }
-        .main-nav > ul > li:nth-last-child(-n+2) details ul { left: auto; right: 0; }
+        .main-nav .menu-panel { position: absolute; z-index: 60; top: calc(100% + .3rem); left: 0; min-width: 14rem; max-height: calc(100vh - 7rem); overflow-y: auto; padding: .35rem; background: var(--bg); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow-lg); }
+        /* A long menu in columns, so it ends above the foot of the window (v1.0.1); a section is kept whole in its column. */
+        .main-nav .menu-panel.wide { width: min(44rem, calc(100vw - 2rem)); columns: 13rem 3; column-gap: .6rem; }
+        .main-nav .menu-panel.wide .menu-section:not(:only-child), .main-nav .menu-panel li { break-inside: avoid; }
+        .main-nav .menu-section + .menu-section { margin-top: .35rem; }
+        .main-nav .menu-heading { margin: 0 .7rem .2rem; padding-top: .45rem; font-size: .72rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+        .main-nav > ul > li:nth-child(n+4) .menu-panel { left: auto; right: 0; }
         .main-nav details a { display: block; padding: .45rem .7rem; border-radius: 5px; color: var(--ink); }
         .main-nav details a:hover { background: var(--surface-2); color: var(--accent); text-decoration: none; }
         .main-nav details a[aria-current="page"] { background: var(--surface-2); font-weight: 600; color: var(--accent); }
-        .main-nav details:not([open]) > ul { display: none; }
+        .main-nav details:not([open]) > .menu-panel { display: none; }
         .main-nav .icon { width: 1.05em; height: 1.05em; margin-right: .4rem; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; flex: none; }
 
         /* Description areas as an accordion: each a card with a bar that opens and closes; all open to start. */
@@ -218,7 +223,7 @@
             table { display: block; overflow-x: auto; }
             .main-nav > ul { padding: .3rem .6rem; }
             .main-nav > ul > li:has(details[open]) { flex-basis: 100%; }
-            .main-nav details ul { position: static; box-shadow: none; border: 0; border-left: 2px solid var(--line); border-radius: 0; margin: .25rem 0 .25rem .6rem; }
+            .main-nav .menu-panel, .main-nav .menu-panel.wide { position: static; width: auto; max-height: none; columns: auto; box-shadow: none; border: 0; border-left: 2px solid var(--line); border-radius: 0; margin: .25rem 0 .25rem .6rem; }
             .main-nav > ul > li > a, .main-nav summary { padding: .55rem .6rem; }
             .main-nav details a { padding: .55rem .7rem; }
             /* "More" and "Translate" open below their button, full width: dropped down to the left, the list ran off the screen. */
