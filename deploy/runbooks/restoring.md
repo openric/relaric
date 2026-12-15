@@ -62,6 +62,7 @@ At least each quarter, and after any change to these scripts: restore the newest
 |---|---|---|---|
 | 9 Nov 2026 | A Docker install with the demonstration dataset (v0.0.146: 39 records, 8 files, 387 audit rows) | A fresh Docker install with other passwords and another institution | Passed: digests, database, files, keys and application key restored; the audit chain intact (387 rows), 3 OCFL objects without problems, 8 files' digests good, counts as in the manifest |
 | 9 Nov 2026 | The same, as the demonstration's baseline, after a visitor's change | The same install (`bin/demo-reset`) | Passed: the change undone, everything verified as above, the public account put back, in about 30 seconds |
+| 15 Dec 2026 | The demonstration's baseline of 14 Dec 2026 (v0.0.187: 1,038 records, 267 files, 128,973 audit rows) | A fresh Docker install of v0.0.194 with other passwords and another institution | Passed in 95 seconds: digests, database, files, keys and application key restored; migrated from v0.0.187 to v0.0.194; the audit chain intact (128,968 chained rows), 121 OCFL objects without problems, 266 files' digests good, counts as in the manifest; the catalogue answers and the administrator signs in |
 
 ## The demonstration's nightly reset
 
