@@ -1,6 +1,6 @@
 # Security policy
 
-The Workspace is in development. Its releases (v0.0.x) are development releases, not yet meant for an archive's real records. They do run as a public development instance at [workspace.openric.org](https://workspace.openric.org) with a public API, so security problems in them are real and we want to hear about them.
+Version 1.0.0 was released on 15 December 2026 without outside checks: no independent security tester has yet reviewed it (see the [V1.0 plan](docs/plans/2026-12-15-v1.0.md)). The releases before it (v0.0.x) were development releases. Every release runs as a public demonstration instance at [workspace.openric.org](https://workspace.openric.org) with a public API, so security problems in them are real and we want to hear about them.
 
 ## Reporting a vulnerability
 
@@ -21,7 +21,7 @@ The development instance holds demonstration data only. Read-only checks against
 
 ## Supported versions
 
-There is one line of development, from `main`. Fixes go into the next release; older releases do not get backported fixes. Until V1.0 the Workspace is not supported for production data (see [ROADMAP.md](ROADMAP.md)). Published advisories are under [Security advisories](https://github.com/openric/workspace/security/advisories); each names the release that fixes it.
+There is one line of development, from `main`. Fixes go into the next release, which is the supported one; older releases do not get backported fixes, so an installation keeps up with the releases. From 1.0.0 the version's last number counts fixes, and a change an installation must act on is named in the release notes. Published advisories are under [Security advisories](https://github.com/openric/workspace/security/advisories); each names the release that fixes it.
 
 ## What the Workspace does now
 
@@ -33,4 +33,4 @@ Every HTML page sends a Content-Security-Policy, enforced since v0.0.181: script
 
 An external review on 1 November 2026 found no exploitable problem, but rightly pointed out that the controls above were not proven by tests that try what must be refused. Those tests now run in CI on every release and refuse it when they fail: another institution, unpublished, embargoed and classified records through every public surface (`PublicAccessMatrixTest`, `AccessMatrixTest`), and, since v0.0.179, the adversarial set the audit of 8 November 2026 asked for: every token link and IIIF token across institutions, caches, derived images, background jobs, crafted archives, SVG, PDF, Office and XML files, and requests the server could be made to send into its own network (`AdversarialLinksTest`, `AdversarialFilesTest`, `AdversarialOutboundTest`, `ModulesTest`).
 
-They are our own tests, so they find what we thought of. An independent security tester, an outside installer and a working archivist are the next step; the packs they work from are in `governance/packs/`, and the security tester's says what our tests cover and where we would look next. A backup of the development instance was restored in full on a fresh installation on 9 November 2026 ([runbook](deploy/runbooks/restoring.md)); a restore witnessed by someone outside the project remains a condition of V0.1 sign-off.
+They are our own tests, so they find what we thought of. An independent security tester, an outside installer and a working archivist are the next step; the packs they work from are in `governance/packs/`, and the security tester's says what our tests cover and where we would look next. A backup of the development instance was restored in full on a fresh installation on 9 November 2026, and the demonstration's backup on a separate fresh installation of v0.0.194 on 15 December 2026, in 95 seconds ([runbook](deploy/runbooks/restoring.md)); a restore witnessed by someone outside the project is still to come.

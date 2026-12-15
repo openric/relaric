@@ -2,7 +2,7 @@
 
 An archival management application built on the International Council on Archives' Records in Contexts (RiC-CM 1.0.1, RiC-O 1.1), for an archive starting a digital environment of its own. Laravel 13 on PHP 8.3, with PostgreSQL 16 ([ADR 0002](architecture/adr/0002-laravel-and-postgresql.md)).
 
-**Status: in development, not yet released for use.** Each release is tagged, tested and deployed to the demonstration at **[workspace.openric.org](https://workspace.openric.org)**, which holds a seeded test dataset and no real records. Two outside assessments in November 2026 found it ready for demonstrations and pilot preparation, not yet for an institution's authoritative records. Install it to try it, not to hold an archive's only copy of anything.
+**Status: version 1.0.0, released 15 December 2026, without outside checks.** Dr Johan Pieterse decided to release it before an outside installer, a working archivist, an independent security tester or a person using a screen reader has reviewed it; what was checked instead, and what was not, is in the [V1.0 plan](docs/plans/2026-12-15-v1.0.md). Two outside assessments in November 2026 found it ready for demonstrations and pilot preparation. Each release is tagged, tested and deployed to the demonstration at **[workspace.openric.org](https://workspace.openric.org)**, which holds a seeded test dataset, is put back every night and takes no real records. An archive that uses it for its own records installs its own copy (`bin/install`) and keeps tested backups of it, apart from the server.
 
 ## What it does
 
