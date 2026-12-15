@@ -33,7 +33,11 @@ use XMLWriter;
 
 class OaiController extends Controller
 {
-    private const PAGE = 100;
+    // Records a page, by format. A RiC-O record costs about ten times a Dublin Core one to write, so its pages are
+    // smaller: 100 of them took 21 seconds on the demonstration (v0.0.194), past a harvester's usual timeout.
+    // ponytail: smaller pages, not fewer queries; JsonLd still loads each record's parts one by one. If harvests of
+    // rico_ld must get faster, load those parts for the whole page at once.
+    private const PAGE = ['oai_dc' => 100, 'rico_ld' => 25];
 
     public const FORMATS = [
         'oai_dc' => ['http://www.openarchives.org/OAI/2.0/oai_dc.xsd', 'http://www.openarchives.org/OAI/2.0/oai_dc/'],
@@ -211,7 +215,7 @@ class OaiController extends Controller
         if ($state['o'] >= $total) {
             return $this->error('badResumptionToken', 'The resumption token is past the end of the list.');
         }
-        $page = (clone $selected)->offset($state['o'])->limit(self::PAGE)->get();
+        $page = (clone $selected)->offset($state['o'])->limit(self::PAGE[$state['p']])->get();
         $units = RecordResource::whereIn('id', $page->pluck('id'))->with(PublicCatalogue::WITH)->get()->keyBy('id');
         $this->open(true);
         $this->x->startElement($withMetadata ? 'ListRecords' : 'ListIdentifiers');
@@ -220,7 +224,7 @@ class OaiController extends Controller
                 $this->record($unit, CarbonImmutable::parse($row->changed)->utc(), $row->top, $state['p'], $withMetadata);
             }
         }
-        $next = $state['o'] + self::PAGE;
+        $next = $state['o'] + self::PAGE[$state['p']];
         if ($next < $total || $state['o'] > 0) {
             $this->x->startElement('resumptionToken');
             $this->x->writeAttribute('completeListSize', (string) $total);

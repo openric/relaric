@@ -22,7 +22,7 @@ The OAI-PMH 2.0 provider (`/api/ric/v1/oai`) is the common harvesting protocol o
 | `oai_dc` | Simple Dublin Core |
 | `rico_ld` | The unit's full RiC-O, as JSON-LD |
 
-**Sets** follow the hierarchy: `records` holds every unit, and `records:{id}` a fonds and every unit inside it, so a harvester can take one collection. **Incremental harvesting** with `from` and `until` takes only what changed, a unit's datestamp being the last change to it or to any of its values, names, identifiers and dates. Lists come 100 at a time with a resumption token.
+**Sets** follow the hierarchy: `records` holds every unit, and `records:{id}` a fonds and every unit inside it, so a harvester can take one collection. **Incremental harvesting** with `from` and `until` takes only what changed, a unit's datestamp being the last change to it or to any of its values, names, identifiers and dates. Lists come with a resumption token: 100 at a time in `oai_dc`, and 25 at a time in `rico_ld`, whose records take longer to write.
 
 Some useful requests:
 

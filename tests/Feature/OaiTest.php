@@ -177,6 +177,19 @@ class OaiTest extends TestCase
         $this->assertSame(103, $all->unique()->count());
     }
 
+    public function test_rico_ld_lists_come_in_smaller_pages(): void
+    {
+        $records = app(RecordService::class);
+        for ($i = 0; $i < 30; $i++) {
+            $records->create($this->institution, self::LEVEL.'file', "File $i", 'en', $this->series, null, (string) $i);
+        }
+        app(PublicationService::class)->apply($this->series, 'publish', null, true, $this->editor);
+        $first = $this->oai('verb=ListRecords&metadataPrefix=rico_ld');
+        $this->assertSame([25, '32', '0'], [$first->query('//o:record')->length, $this->text($first, '//o:resumptionToken/@completeListSize'), $this->text($first, '//o:resumptionToken/@cursor')]);
+        $second = $this->oai('verb=ListRecords&resumptionToken='.$this->text($first, '//o:resumptionToken'));
+        $this->assertSame([7, '25', ''], [$second->query('//o:record')->length, $this->text($second, '//o:resumptionToken/@cursor'), $this->text($second, '//o:resumptionToken')]);
+    }
+
     private function export(string $query = '', array $headers = []): TestResponse
     {
         return $this->get("/api/ric/v1/records/{$this->fonds->id}/export$query", $headers);
