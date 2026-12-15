@@ -137,6 +137,46 @@ Every regular expression stayed well inside its five-second limit.
 
 Every one finished and none ran short of memory. Two stand out. The Turtle export takes four times as long as the same graph as JSON-LD; measured stage by stage, the Turtle writer takes 0.7 seconds, while turning the JSON-LD into RDF (`ml/json-ld`, through EasyRdf) takes 123 seconds for its 37,628 triples, which Turtle and RDF/XML pay and JSON-LD does not, and gathering the record and its 10,000 parts takes 43 seconds and 57,817 queries, which every format pays; a fonds somewhat larger would pass PHP's 300-second limit for a request ([openric/workspace#7](https://github.com/openric/workspace/issues/7)). And an import commits about 21 rows a second, so an institution's first migration of 100,000 rows is an overnight job, run as one. The import's one issue was its standing note that imported values are drafts until someone publishes them.
 
+## Again on 15 December 2026 (v0.0.195), for V1.0
+
+The same dataset, migrated to v0.0.195 (103,104 units, with the imports of earlier runs), the same host at a load average of about 5 to 6, at 06:00 to 06:40 local time. The accounts were given a new password; nothing else was changed. Median / 95th percentile in milliseconds:
+
+| Page | 1 user | 10 users | 25 users | 25 users, November |
+| --- | --- | --- | --- | --- |
+| Catalogue home | 2,485 / 3,552 | 2,298 / 2,650 | 2,038 / 2,249 | 5,321 / 8,828 |
+| Public record | 1,717 / 2,158 | 1,555 / 1,713 | 1,485 / 1,609 | 3,986 / 6,705 |
+| Deepest public record | 1,873 / 1,965 | 1,857 / 1,966 | 1,824 / 1,932 | 4,587 / 7,325 |
+| Public search | 621 / 1,457 | 556 / 790 | 518 / 653 | 955 / 1,796 |
+| Public tree of the widest fonds | 319 / 388 | 303 / 373 | 262 / 341 | 550 / 1,023 |
+| Public authority record | 267 / 377 | 187 / 376 | 162 / 255 | 262 / 451 |
+| OAI-PMH list | 2,929 / 3,164 | 2,848 / 3,029 | 2,796 / 2,962 | 7,709 / 11,319 |
+| Dashboard | 461 / 589 | 374 / 494 | 301 / 418 | 198 / 308 |
+| Record form | 404 / 465 | 309 / 451 | 226 / 333 | 351 / 543 |
+| Saving a record | 323 / 412 | 273 / 397 | 210 / 333 | 267 / 496 |
+| Staff search | 782 / 1,457 | 718 / 867 | 621 / 819 | 1,074 / 1,888 |
+| Staff authority record | 500 / 670 | 403 / 724 | 307 / 467 | 433 / 755 |
+| Staff tree of the widest fonds | 895 / 1,010 | 810 / 954 | 759 / 900 | 4,134 (11 Nov) |
+| Staff record | 1,456 / 2,061 | 1,111 / 1,482 | 930 / 1,271 | 963 (11 Nov) |
+
+: Pages at 100,000 units, 15 December 2026
+
+No request failed (0 of 1,851 at 25 users). The runs go 1, 10 and 25 users in turn, so the first runs on cold caches; that is why some pages are slower with one user than with 25. The 32 PHP workers were never all busy: k6's users pause between pages.
+
+| Job | 15 Dec | November | Peak memory |
+| --- | --- | --- | --- |
+| EAD 2002 of the fonds of 10,000 items | 68 s | 43 s | |
+| EAD3 of the same | 62 s | 41 s | |
+| RiC-O JSON-LD of the same | 12 s | 12 s (11 Nov) | |
+| RiC-O Turtle of the same | 28 s | 28 s (11 Nov) | |
+| Import of 1,000 rows: dry run, then commit | 113 s and 80 s | 48 s and 47 s | 30 MB |
+| Rebuilding the search index (115,504 entities) | 1,025 s | 660 s | 108 MB |
+| Verifying the audit chain (571,210 rows) | 272 s | 232 s | 86 MB |
+| Verifying the object store (300 objects) | 6 s | 0.7 s | 83 MB |
+
+: Background work at 100,000 units, 15 December 2026
+
+Every job finished and none ran short of memory. The pages are faster than in November; the exports to EAD, the import and the search rebuild are slower, by 1.5 to 2.4 times. Their code paths were not found to have changed in ways that explain it: a 100-row import, profiled, spends its time as it did, about 100 queries a row through the services the screens use. On 11 November the same jobs were already 40 to 70 per cent slower than on 9 November on a busier host, so part of the difference is the host. A 1,000-row import still finishes in about three minutes, and the search rebuild in 17 minutes; neither runs in a web request. To be looked at after V1.0 if an institution's first migration is larger than an overnight job allows.
+
 ## Not measured
 
 - The Fuseki rebuild for SPARQL, which is off in the capacity Workspace.
