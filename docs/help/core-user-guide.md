@@ -41,7 +41,7 @@ Once signed in, the menu at the top groups the work:
 - **Public site**: static pages, articles and landing pages.
 - **Admin**: users, roles, settings, preservation, federation and the audit log.
 
-A long menu opens in columns, so it always ends inside the window. What you see depends on your role. A contributor describes; an editor also publishes; an administrator runs the institution. The **Help** link opens the guide for the screen you are on, in a new tab.
+A long menu opens in columns, so it always ends inside the window. Your own pages are under the round button with your initial, at the top right: **My account** (profile, jobs, favourites, access requests, orders), and, where research services are on, **My research**, **Research tools** and **Messages**, with **Log out** at the foot. What you see depends on your role. A contributor describes; an editor also publishes; an administrator runs the institution. The **Help** link opens the guide for the screen you are on, in a new tab.
 
 ## Draft, then published
 

@@ -76,7 +76,8 @@
         .user-menu summary::-webkit-details-marker { display: none; }
         .user-menu summary::after { content: ""; display: inline-block; width: .35rem; height: .35rem; margin-left: .45rem; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: rotate(45deg) translateY(-2px); opacity: .7; }
         .user-menu summary.here { font-weight: 600; }
-        .user-menu ul { position: absolute; z-index: 60; top: calc(100% + .3rem); right: 0; min-width: 14rem; margin: 0; padding: .35rem; list-style: none; background: var(--bg); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow-lg); }
+        .user-menu ul { margin: 0; padding: 0; list-style: none; }
+        .user-menu > ul { max-height: calc(100vh - 6rem); overflow-y: auto; position: absolute; z-index: 60; top: calc(100% + .3rem); right: 0; min-width: 14rem; margin: 0; padding: .35rem; list-style: none; background: var(--bg); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow-lg); }
         .user-menu li a { display: block; padding: .45rem .7rem; border-radius: 5px; color: var(--ink); text-decoration: none; }
         .user-menu li a:hover, .user-menu li a[aria-current="page"] { background: var(--surface-2); color: var(--accent); }
         header button { margin: 0; padding: .35rem .8rem; font-size: .88rem; background: var(--bg); color: var(--ink); border-color: var(--line); box-shadow: none; }
@@ -161,6 +162,7 @@
         /* A long menu in columns, so it ends above the foot of the window (v1.0.1); a section is kept whole in its column. */
         .main-nav .menu-panel.wide { width: min(44rem, calc(100vw - 2rem)); columns: 13rem 3; column-gap: .6rem; }
         .main-nav .menu-panel.wide .menu-section:not(:only-child), .main-nav .menu-panel li { break-inside: avoid; }
+        .main-nav .menu-panel.wide a { padding: .3rem .7rem; line-height: 1.35; }
         .main-nav .menu-section + .menu-section { margin-top: .35rem; }
         .main-nav .menu-heading { margin: 0 .7rem .2rem; padding-top: .45rem; font-size: .72rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
         .main-nav > ul > li:nth-child(n+4) .menu-panel { left: auto; right: 0; }
@@ -308,6 +310,13 @@
         .account-tools .user-menu summary::after { display: none; }
         .user-menu li.account-name { padding: .45rem .7rem .2rem; font-weight: 600; color: var(--ink); }
         .user-menu li.account-language { padding: .2rem .7rem .5rem; border-bottom: 1px solid var(--line); margin-bottom: .3rem; }
+        /* The account's pages in sections; side by side when there are many (v1.0.1). */
+        .user-menu > ul.wide { width: min(46rem, calc(100vw - 2rem)); }
+        .user-menu > ul.wide .account-sections { columns: 13rem 3; column-gap: .6rem; }
+        .user-menu > ul.wide li a { padding: .3rem .7rem; line-height: 1.35; }
+        .user-menu .account-sections .menu-section { break-inside: avoid; }
+        .user-menu .account-sections .menu-section + .menu-section { margin-top: .35rem; }
+        .user-menu .menu-heading { margin: 0 .7rem .2rem; padding-top: .45rem; font-size: .72rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
         .user-menu li.sign-out { border-top: 1px solid var(--line); margin-top: .3rem; padding-top: .3rem; }
         .user-menu li.sign-out form { margin: 0; }
         .user-menu li.sign-out button { display: block; width: 100%; margin: 0; padding: .45rem .7rem; border: 0; border-radius: 5px; background: none; box-shadow: none; color: var(--ink); font: inherit; text-align: left; }

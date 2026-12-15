@@ -79,16 +79,22 @@ class ModulesTest extends TestCase
         $this->get(route('discover.record', $this->record))->assertSee(route('discover.transcribe', $this->record));
     }
 
-    public function test_the_research_menu_comes_in_sections_and_a_section_with_nothing_offered_is_left_out(): void
+    public function test_the_research_and_account_menus_come_in_sections_and_a_section_with_nothing_offered_is_left_out(): void
     {
         config(['workspace.modules' => 'all']);
         $this->actingAs($this->admin)->get(route('records.index'))->assertOk()
             ->assertSeeInOrder(['id="menu-research-reading-room"', route('reading-room.desk'), 'id="menu-research-shop"', route('shop.orders')], false)
-            ->assertSee('class="menu-panel wide"', false);
+            ->assertSee('class="menu-panel wide"', false)
+            ->assertSeeInOrder(['<ul class="wide">', 'id="account-my-account"', route('account.profile'), 'id="account-my-research"', route('research.profile'), 'id="account-messages"'], false);
 
         config(['workspace.modules' => 'dois']);
         $this->actingAs($this->admin)->get(route('records.index'))->assertOk()
-            ->assertSee('id="menu-research-researchers-work"', false)->assertDontSee('id="menu-research-shop"', false);
+            ->assertSee('id="menu-research-researchers-work"', false)->assertDontSee('id="menu-research-shop"', false)
+            ->assertSee('id="account-my-account"', false)->assertDontSee('id="account-my-research"', false);
+        // The tab's icon, and the list of earlier imports under a name of its own beside Import.
+        $this->actingAs($this->admin)->get(route('records.index'))->assertSee('rel="icon"', false)
+            ->assertSeeInOrder(['>Import<', '>Earlier imports<'], false);
+        $this->assertGreaterThan(0, filesize(public_path('favicon.ico')));
     }
 
     public function test_every_module_names_real_routes_and_no_supported_one(): void
