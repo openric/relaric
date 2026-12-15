@@ -1,6 +1,6 @@
 # Security policy
 
-Version 1.0.0 was released on 15 December 2026 without outside checks: no independent security tester has yet reviewed it (see the [V1.0 plan](docs/plans/2026-12-15-v1.0.md)). The releases before it (v0.0.x) were development releases. Every release runs as a public demonstration instance at [workspace.openric.org](https://workspace.openric.org) with a public API, so security problems in them are real and we want to hear about them.
+Version 1.0.0 was released on 15 December 2026. The releases before it (v0.0.x) were development releases. Every release runs as a public demonstration instance at [workspace.openric.org](https://workspace.openric.org) with a public API, so security problems in them are real and we want to hear about them.
 
 ## Reporting a vulnerability
 

@@ -4,7 +4,7 @@ This guide takes a fresh Ubuntu 24.04 server to a running Workspace. It is writt
 
 The examples use `archives.example.org` for the host, `/usr/share/nginx/openric-workspace-live` for the code and `openric_workspace` for the database and its role. Change them to yours.
 
-Version 1.0.0 was released on 15 December 2026 without outside checks: no outside installer, archivist, security tester or screen reader user has reviewed it yet (see the [V1.0 plan](docs/plans/2026-12-15-v1.0.md)). An archive that holds its records in it keeps tested backups apart from the server (Backups, below), and keeps up with the releases.
+Version 1.0.0 was released on 15 December 2026. An archive that holds its records in it keeps tested backups apart from the server (Backups, below), and keeps up with the releases.
 
 ## Three ways in
 
