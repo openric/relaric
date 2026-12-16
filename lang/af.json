@@ -7220,7 +7220,7 @@
     "The regular expression took too long and was stopped. Make it more specific, for example by anchoring it or naming more letters.": "Die gereelde uitdrukking het te lank geneem en is gestop. Maak dit meer spesifiek, byvoorbeeld deur dit te anker of meer letters te noem.",
     "The demonstration account cannot be changed: it is the same for every visitor, and the demonstration is reset each night.": "Die demonstrasierekening kan nie verander word nie: dit is dieselfde vir elke besoeker, en die demonstrasie word elke nag teruggestel.",
     "Demonstration": "Demonstrasie",
-    "An administrator of the demonstration, whose changes are undone each night.": "'n Administrateur van die demonstrasie, wie se veranderinge elke nag ongedaan gemaak word.",
+    "An administrator of the demonstration, whose changes are undone every second Sunday.": "'n Administrateur van die demonstrasie, wie se veranderinge elke tweede Sondag ongedaan gemaak word.",
     ":count proposal waiting|:count proposals waiting": ":count voorstel wag|:count voorstelle wag",
     "A number puts a link to this page in the footer of every page, the lowest first; leave it empty to keep the page out of the footer.": "'n Nommer plaas 'n skakel na hierdie bladsy in die voetskrif van elke bladsy, die laagste eerste; laat dit leeg om die bladsy uit die voetskrif te hou.",
     "About these records": "Oor hierdie rekords",

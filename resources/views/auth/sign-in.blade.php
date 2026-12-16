@@ -15,8 +15,8 @@
         <button type="submit">{{ __('Log in') }}</button>
     </form>
     @if(config('workspace.demo_account.email') && config('workspace.demo_account.password'))
-        {{-- The demonstration's public account, as Heratio's demo shows its own; it is reset each night. --}}
-        <p class="callout demo-sign-in"><strong>{{ __('Demonstration') }}:</strong> <code>{{ config('workspace.demo_account.email') }}</code> / <code>{{ config('workspace.demo_account.password') }}</code>. {{ __('An administrator of the demonstration, whose changes are undone each night.') }}</p>
+        {{-- The demonstration's public account, as Heratio's demo shows its own; it is reset every second Sunday. --}}
+        <p class="callout demo-sign-in"><strong>{{ __('Demonstration') }}:</strong> <code>{{ config('workspace.demo_account.email') }}</code> / <code>{{ config('workspace.demo_account.password') }}</code>. {{ __('An administrator of the demonstration, whose changes are undone every second Sunday.') }}</p>
     @endif
     @foreach($providers as $provider)
         @if($loop->first)<p>{{ __('Or') }}</p>@endif

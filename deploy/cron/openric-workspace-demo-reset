@@ -1,5 +1,9 @@
-# OpenRiC Workspace - the demonstration's nightly reset (after Heratio's heratio-demo-reset).
-# At 02:00, when few visit, the fixed baseline is put back, undoing whatever visitors changed since it was taken.
+# OpenRiC Workspace - the demonstration's reset, every second Sunday.
+# At 06:00 on alternate Sundays (04:00 UTC: Saturday evening in the Americas, early Sunday in Europe, Sunday afternoon
+# in New Zealand, when fewest learners work), the fixed baseline is put back, undoing whatever visitors changed since.
+# Dr Johan Pieterse, 16 December 2026, replacing the nightly reset at 02:00, so learners' work stays for up to two
+# weeks. Cron has no fortnight: the job runs every Sunday and goes ahead only in even weeks since 1 January 1970
+# (Unix time / 604800), which gives 20 December 2026, 3 January 2027, 17 January 2027 and so on.
 # The baseline is fixed: take a new one by hand only when the demonstration data is deliberately changed (a recording
 # session, new showcase content, a release): sudo -u www-data bin/demo-snapshot. Dr Johan Pieterse, 16 November 2026,
 # replacing the daily 16:00 snapshot of 10 November, which kept every visitor's change made before 16:00, the learners'
@@ -14,4 +18,4 @@ SHELL=/bin/bash
 PATH=/usr/local/sbin:/usr/local/bin:/sbin:/bin:/usr/sbin:/usr/bin
 MAILTO=""
 
-0 2 * * * root /usr/share/nginx/openric-workspace-live/bin/demo-reset >> /usr/share/nginx/openric-workspace-live/storage/logs/demo-reset.log 2>&1
+0 6 * * 0 root [ $(( $(date +\%s) / 604800 \% 2 )) -eq 0 ] && /usr/share/nginx/openric-workspace-live/bin/demo-reset >> /usr/share/nginx/openric-workspace-live/storage/logs/demo-reset.log 2>&1
