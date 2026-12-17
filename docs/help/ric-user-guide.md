@@ -38,6 +38,12 @@ Relations are what make it RiC. See [Relations between entities](/help/article/r
 
 Every published entity in the public catalogue has a **graph** view (`/discover/graph/{kind}/{id}`): the entity in the middle, the entities it is related to around it, each relation labelled, one step out or two. Click any entity to move to it. On a description's page, open it with the button **See it in the relationship graph** under the title.
 
+Each kind of entity has its own shape as well as its own colour, so the kinds can be told apart without colour: descriptions are squares, people and families hexagons, organisations circles, a repository an octagon, places pentagons, dates diamonds and activities triangles. The key under the drawing names the ones shown. The names of the lines from the entity in focus are written on them.
+
+One step out from a description, the graph also shows its dates as entities, and, on dashed lines, up to 20 other published descriptions that share its creator, its repository, a place or a date with it. They are listed under the drawing as **Records that share its context**, each with its thumbnail and what it shares. Two steps out, the graph shows relations only.
+
+The buttons at the top right of the drawing zoom in and out, fit the whole graph in view, and show it on the full screen. Without JavaScript, or with **Picture**, the same graph is drawn as a picture with the same shapes, line names and dashed lines.
+
 For questions across the whole catalogue, such as every record created by someone who worked for a given body, the [graph explorer](/help/article/graph-explorer-user-guide) builds them without writing SPARQL, where an institution has the graph switched on.
 
 ## RiC-O out

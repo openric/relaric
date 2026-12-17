@@ -285,6 +285,45 @@ class DiscoverTest extends TestCase
         }
     }
 
+    public function test_one_step_out_the_graph_draws_the_records_that_share_its_creator_or_date_as_jikn_anri_does(): void
+    {
+        // A second published letter by the same clerk on the same day, and the closed file by him too, which stays out.
+        $records = app(RecordService::class);
+        $other = $records->create(Institution::find($this->fonds->institution_id), self::LEVEL.'item', 'Letter of the same day', 'en', $this->fonds, null, '3');
+        foreach ([$this->item, $other] as $letter) {
+            app(DateService::class)->add($letter, ['property' => 'associated', 'normalized' => '1902-05-03']);
+        }
+        app(RelationService::class)->create($other, 'creation', $this->clerk, [], $this->editor);
+        app(RelationService::class)->create($this->closed, 'creation', $this->clerk, [], $this->editor);
+        app(PublicationService::class)->apply($other, 'publish', null, false, $this->editor);
+
+        $html = $this->get(route('discover.graph', ['records', $this->item->id]))->assertOk()
+            ->assertSee('Records that share its context')->assertSee('Letter of the same day')->assertSee('Shares: Botha, Jan (parish clerk)')
+            ->assertSee('Zoom in')->assertSee('Fit to screen')->assertSee('Full screen')->assertSee('shares a creator, holder, place or date')
+            ->assertDontSee('Closed personnel file')->getContent();
+        $document = new DOMDocument;
+        @$document->loadHTML($html);
+        $xpath = new DOMXPath($document);
+        $data = json_decode($xpath->query('//script[@id="graph-data"]')->item(0)->textContent, true);
+        $nodes = collect($data['openric:nodes'])->keyBy('id');
+        // The date is a node of its own, on a named line from the letter; the other letter is reached through the clerk and the date, dashed.
+        $date = $nodes->firstWhere('type', 'rico:DateRange');
+        $this->assertNotNull($date);
+        $this->assertStringContainsString('1902-05-03', $date['label']);
+        $this->assertTrue(collect($data['openric:edges'])->contains(fn ($e) => $e['source'] === $this->item->iri && $e['target'] === $date['id'] && $e['predicate'] === 'rico:isAssociatedWithDate' && ! isset($e['style'])));
+        $dashed = collect($data['openric:edges'])->where('style', 'dashed');
+        $this->assertTrue($dashed->contains(fn ($e) => in_array($other->iri, [$e['source'], $e['target']], true)));
+        $this->assertCount(1, $nodes->filter(fn ($n) => $n['id'] === $other->iri), 'drawn once, though it shares the clerk and the date');
+        $this->assertTrue($nodes->every(fn ($n) => is_numeric($n['x'] ?? null) && is_numeric($n['y'] ?? null)), 'every node placed');
+        $this->assertSame($this->item->iri, $data['openric:nodes'][0]['id'], 'the letter first, drawn larger');
+        // The picture without JavaScript: shapes, the dashed line and the named line to the date.
+        $this->assertGreaterThan(0, $xpath->query('//svg[@role="group"]//polygon')->length);
+        $this->assertGreaterThan(0, $xpath->query('//svg[@role="group"]//line[@stroke-dasharray]')->length);
+        $this->assertGreaterThan(0, $xpath->query('//svg[@role="group"]//text[.="is associated with date"]')->length);
+        // Two steps out, and the API, keep the plain graph.
+        $this->get(route('discover.graph', ['records', $this->item->id, 'depth' => 2]))->assertOk()->assertDontSee('Records that share its context');
+    }
+
     public function test_persistent_iris_open_the_public_page_in_a_browser_and_the_json_ld_for_data(): void
     {
         $this->get($this->item->iri, ['Accept' => 'text/html'])->assertStatus(303)->assertRedirect(route('discover.record', $this->item->id));

@@ -160,10 +160,21 @@ class DiscoverController extends Controller
         // ponytail: each file's own rules are checked in PHP for the first 500 pictured units; past that the total is the
         // number of pictured units, which may count a few whose files are withheld.
         $candidates = $pictured->take(500);
+        $found = $this->thumbnails($candidates);
+        $shown = array_slice($found, 0, 24, true);
+        $units = $catalogue->query('records')->whereIn('e.id', array_keys($shown))->with(PublicCatalogue::WITH)->get()->keyBy('id');
+        $tiles = collect($shown)->filter(fn ($file, $id) => isset($units[$id]))->map(fn ($file, $id) => ['unit' => $units[$id], 'file' => $file])->values();
+
+        return [$tiles, $pictured->count() > 500 ? $pictured->count() : count($found)];
+    }
+
+    /** @return array<string, DigitalFile> each unit's first thumbnail the public may see, by the unit's id */
+    private function thumbnails($ids): array
+    {
         $service = app(InstantiationService::class);
         $found = [];
         DigitalFile::query()->whereHas('use', fn ($q) => $q->where('notation', 'thumbnail'))
-            ->whereHas('instantiation', fn ($q) => $q->whereIn('record_resource_id', $candidates)->whereNull('deleted_at'))
+            ->whereHas('instantiation', fn ($q) => $q->whereIn('record_resource_id', $ids)->whereNull('deleted_at'))
             ->with('use', 'instantiation.record', 'instantiation.availability')->orderBy('created_at')->get()
             ->tap(fn ($files) => app(Embargoes::class)->prime($files->pluck('instantiation.record')->unique('id')))
             ->each(function (DigitalFile $file) use (&$found, $service) {
@@ -172,11 +183,8 @@ class DiscoverController extends Controller
                     $found[$owner] = $file;
                 }
             });
-        $shown = array_slice($found, 0, 24, true);
-        $units = $catalogue->query('records')->whereIn('e.id', array_keys($shown))->with(PublicCatalogue::WITH)->get()->keyBy('id');
-        $tiles = collect($shown)->filter(fn ($file, $id) => isset($units[$id]))->map(fn ($file, $id) => ['unit' => $units[$id], 'file' => $file])->values();
 
-        return [$tiles, $pictured->count() > 500 ? $pictured->count() : count($found)];
+        return $found;
     }
 
     /** A branch of the hierarchy tree in the public catalogue: published units only. */
@@ -235,8 +243,15 @@ class DiscoverController extends Controller
         $entity = $catalogue->find($kind, $id) ?? abort(404);
         $depth = $request->query('depth') === '2' ? 2 : 1;
         $graph = (new Graph($catalogue->view, app(RelationService::class)))->build($entity, $depth);
+        if ($depth === 1) {
+            $graph->withSharedContext();
+        }
+        // The records that share its context, listed beside the drawing with their thumbnails, as JIKN ANRI does.
+        $shared = collect($graph->shared)->keys()->map(fn ($iri) => $graph->nodes[$iri]['entity']);
+        $thumbnails = $shared->isEmpty() ? [] : $this->thumbnails($shared->pluck('id'));
 
-        return view('discover.graph', ['entity' => $entity, 'graph' => $graph, 'depth' => $depth, 'kind' => $kind, 'view' => $catalogue->view, 'institution' => $catalogue->institution]);
+        return view('discover.graph', ['entity' => $entity, 'graph' => $graph, 'depth' => $depth, 'kind' => $kind, 'view' => $catalogue->view, 'institution' => $catalogue->institution,
+            'shared' => $shared, 'thumbnails' => $thumbnails]);
     }
 
     public function file(Request $request, DigitalFile $file): BinaryFileResponse

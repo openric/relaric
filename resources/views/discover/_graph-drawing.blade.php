@@ -6,19 +6,32 @@
             <button type="button" data-mode="2d" aria-pressed="true">2D</button>
             <button type="button" data-mode="3d" aria-pressed="false">3D</button>
             <button type="button" data-mode="picture" aria-pressed="false">{{ __('Picture') }}</button>
+            <span class="graph-controls" role="group" aria-label="{{ __('Canvas') }}" style="float: right">
+                <button type="button" data-act="in" title="{{ __('Zoom in') }}" aria-label="{{ __('Zoom in') }}">+</button>
+                <button type="button" data-act="out" title="{{ __('Zoom out') }}" aria-label="{{ __('Zoom out') }}">&minus;</button>
+                <button type="button" data-act="fit" title="{{ __('Fit to screen') }}" aria-label="{{ __('Fit to screen') }}">&#x2922;</button>
+                <button type="button" data-act="full" title="{{ __('Full screen') }}" aria-label="{{ __('Full screen') }}">&#x26F6;</button>
+            </span>
         </p>
         <div id="graph-canvas" aria-hidden="true" style="height: min(70vh, 40rem); background: #0f2328; border: 1px solid var(--line)"></div>
         <p class="meta" id="graph-key"></p>
         <p class="meta">{{ isset($same) ? __('Drag to move, scroll or pinch to zoom; select an entity to open it.').' '.$same : __('Drag to move, scroll or pinch to zoom; select an entity to open it. The list below gives the same relationships for a screen reader or keyboard.') }}</p>
     </div>
-    <script type="application/json" id="graph-data">@json($graph->subgraph())</script>
+    <script type="application/json" id="graph-data">@json($graph->subgraph(placed: true))</script>
+    <style nonce="{{ \Illuminate\Support\Facades\Vite::cspNonce() }}">.graph-viewer:fullscreen { background: var(--bg, #fff); padding: 1rem; overflow: auto } .graph-viewer:fullscreen #graph-canvas { height: calc(100vh - 7rem) !important }</style>
     @php($positions = $graph->layout())
-    @php($colours = ['record' => '#10373e', 'agent' => '#8a4b08', 'repository' => '#5b3d8a', 'place' => '#2f6b2f', 'activity' => '#9b1c1c', 'concept' => '#52606d', 'instantiation' => '#52606d'])
+    @php($colours = ['record' => '#10373e', 'agent' => '#8a4b08', 'repository' => '#5b3d8a', 'place' => '#2f6b2f', 'activity' => '#9b1c1c', 'concept' => '#52606d', 'instantiation' => '#52606d', 'date' => '#5c940d'])
     <div id="graph-picture">
     <svg viewBox="-520 -470 1040 940" role="group" aria-labelledby="graph-title graph-desc" style="width: 100%; max-width: 60rem; height: auto; border: 1px solid var(--line)">
         @foreach($graph->edges as $edge)
             @php([$a, $b] = [$positions[$edge['from']], $positions[$edge['to']]])
-            <line x1="{{ round($a['x'], 1) }}" y1="{{ round($a['y'], 1) }}" x2="{{ round($b['x'], 1) }}" y2="{{ round($b['y'], 1) }}" stroke="currentColor" stroke-opacity=".35" stroke-width="1.5"><title>{{ $graph->describe($edge['from'])['label'] }} {{ $edge['phrase'] }} {{ $graph->describe($edge['to'])['label'] }}</title></line>
+            <line x1="{{ round($a['x'], 1) }}" y1="{{ round($a['y'], 1) }}" x2="{{ round($b['x'], 1) }}" y2="{{ round($b['y'], 1) }}" stroke="currentColor" @if(empty($edge['shared'])) stroke-opacity=".35" stroke-width="1.5" @else stroke-opacity=".25" stroke-width="1" stroke-dasharray="5 4" @endif><title>{{ $graph->describe($edge['from'])['label'] }} {{ $edge['phrase'] }} {{ $graph->describe($edge['to'])['label'] }}</title></line>
+        @endforeach
+        {{-- The names of the lines from the entity in focus, as JIKN ANRI shows them; the shared-context lines go unnamed. --}}
+        @foreach($graph->edges as $edge)
+            @continue(! empty($edge['shared']) || ($graph->nodes[$edge['from']]['depth'] ?? 1) + ($graph->nodes[$edge['to']]['depth'] ?? 1) !== 1)
+            @php([$a, $b] = [$positions[$edge['from']], $positions[$edge['to']]])
+            <text x="{{ round(($a['x'] + $b['x']) / 2, 1) }}" y="{{ round(($a['y'] + $b['y']) / 2, 1) }}" text-anchor="middle" font-size="10" fill="currentColor" fill-opacity=".75" paint-order="stroke" stroke="var(--bg, #fff)" stroke-width="3" aria-hidden="true">{{ \Illuminate\Support\Str::limit($edge['phrase'], 28) }}</text>
         @endforeach
         @foreach($graph->nodes as $iri => $node)
             @php($d = $graph->describe($iri))
@@ -27,16 +40,21 @@
             @if($d['url'])<a href="{{ $d['url'] }}">@endif
                 <g>
                     <title>{{ $d['label'] }} ({{ $d['class'] }})</title>
-                    <circle cx="{{ round($p['x'], 1) }}" cy="{{ round($p['y'], 1) }}" r="{{ $r }}" fill="{{ $colours[$d['kind']] ?? '#52606d' }}"@if(isset($graph->context[$iri])) fill-opacity=".25" stroke="currentColor" stroke-dasharray="3 2"@endif></circle>
+                    {!! \App\Discovery\Shapes::svg(\App\Discovery\Shapes::KINDS[\App\Discovery\Shapes::kind($d)], $p['x'], $p['y'], $r, 'fill="'.e($colours[$d['kind']] ?? '#52606d').'"'.(isset($graph->context[$iri]) ? ' fill-opacity=".25" stroke="currentColor" stroke-dasharray="3 2"' : '')) !!}
                     <text x="{{ round($p['x'], 1) }}" y="{{ round($p['y'] + $r + 15, 1) }}" text-anchor="middle" font-size="{{ $node['depth'] === 0 ? 15 : 12 }}" fill="currentColor">{{ \Illuminate\Support\Str::limit($d['label'], 30) }}</text>
                 </g>
             @if($d['url'])</a>@endif
         @endforeach
     </svg>
-    <p class="meta">{{ __('Colours:') }}
-        @foreach(['record' => 'units of description', 'agent' => 'people, families and organisations', 'repository' => 'repositories', 'place' => 'places', 'activity' => 'activities', 'concept' => 'subjects'] as $key => $what)
-            <span style="white-space: nowrap"><svg width="12" height="12" aria-hidden="true" focusable="false" style="vertical-align: middle"><circle cx="6" cy="6" r="5" fill="{{ $colours[$key] }}" stroke="currentColor" stroke-width=".5"></circle></svg> {{ $what }}</span>@if(! $loop->last),@endif
-        @endforeach</p>
+    @php($kindsHere = collect(array_keys($graph->nodes))->map(fn ($iri) => \App\Discovery\Shapes::kind($graph->describe($iri)))->unique())
+    @php($keyNames = ['record' => __('units of description'), 'person' => __('people and families'), 'organisation' => __('organisations'), 'repository' => __('repositories'), 'place' => __('places'), 'date' => __('dates'), 'activity' => __('activities'), 'rule' => __('rules'), 'concept' => __('subjects')])
+    @php($keyColours = ['record' => $colours['record'], 'person' => $colours['agent'], 'organisation' => $colours['agent'], 'repository' => $colours['repository'], 'place' => $colours['place'], 'date' => $colours['date'], 'activity' => $colours['activity'], 'rule' => $colours['concept'], 'concept' => $colours['concept']])
+    <p class="meta">{{ __('Key:') }}
+        @foreach(array_keys(\App\Discovery\Shapes::KINDS) as $key)
+            @continue(! $kindsHere->contains($key))
+            <span style="white-space: nowrap; margin-right: .6rem"><svg width="14" height="14" aria-hidden="true" focusable="false" style="vertical-align: middle">{!! \App\Discovery\Shapes::svg(\App\Discovery\Shapes::KINDS[$key], 7, 7, 6, 'fill="'.e($keyColours[$key]).'" stroke="currentColor" stroke-width=".5"') !!}</svg> {{ $keyNames[$key] }}</span>
+        @endforeach
+        @if($graph->shared)<span style="white-space: nowrap"><svg width="22" height="10" aria-hidden="true" focusable="false" style="vertical-align: middle"><line x1="1" y1="5" x2="21" y2="5" stroke="currentColor" stroke-dasharray="4 3"></line></svg> {{ __('shares a creator, holder, place or date') }}</span>@endif</p>
     </div>
 
     <script src="{{ asset('vendor/graph/cytoscape.min.js') }}"></script>
@@ -60,23 +78,60 @@
             if (handle && handle.destroy) handle.destroy(); else if (handle && handle._destructor) handle._destructor();
             handle = null; canvas.innerHTML = '';
             canvas.hidden = mode === 'picture'; picture.hidden = mode !== 'picture';
-            if (mode === '2d') handle = OpenricViewer.init2D(canvas, data, { onNodeClick: open });
+            if (mode === '2d') {
+                handle = OpenricViewer.init2D(canvas, data, { onNodeClick: open, focus: data['openric:nodes'][0] && data['openric:nodes'][0].id, edgeFontSize: '9px' });
+                if (handle && handle.fit) { handle.resize(); handle.fit(undefined, 30); }
+            }
+            controls.hidden = mode === 'picture';
+            document.getElementById('graph-key').hidden = mode === 'picture';
+            controls.querySelectorAll('[data-act="in"], [data-act="out"]').forEach(function (b) { b.hidden = mode !== '2d'; });
             if (mode === '3d') load3d().then(function () {
                 handle = OpenricViewer.init3D(canvas, data, { onNodeClick: open });
                 if (handle && handle.onEngineStop) handle.onEngineStop(function () { handle.zoomToFit(400, 20); });
             }, function () { show('picture'); });
         };
         box.querySelectorAll('button[data-mode]').forEach(function (b) { b.addEventListener('click', function () { show(b.dataset.mode); }); });
-        // The colour key, from the viewer's own colours for the classes on this graph.
+        // Zoom in and out about the middle, fit the whole graph in view, and full screen (after JIKN ANRI).
+        var controls = box.querySelector('.graph-controls'), full = controls.querySelector('[data-act="full"]');
+        controls.addEventListener('click', function (e) {
+            var act = e.target.closest('button') && e.target.closest('button').dataset.act;
+            if (act === 'full') { if (document.fullscreenElement) document.exitFullscreen(); else if (box.requestFullscreen) box.requestFullscreen(); return; }
+            if (!handle) return;
+            if (handle.zoom && (act === 'in' || act === 'out')) handle.zoom({ level: handle.zoom() * (act === 'in' ? 1.25 : 0.8), renderedPosition: { x: canvas.clientWidth / 2, y: canvas.clientHeight / 2 } });
+            if (act === 'fit') { if (handle.fit) handle.fit(undefined, 24); else if (handle.zoomToFit) handle.zoomToFit(400, 20); }
+        });
+        if (!box.requestFullscreen) full.hidden = true;
+        document.addEventListener('fullscreenchange', function () {
+            if (handle && handle.resize) { handle.resize(); handle.fit(undefined, 24); }
+            if (handle && handle.width && handle.height) { handle.width(canvas.clientWidth).height(canvas.clientHeight); }
+        });
+        // The key's mark for a class: the viewer's own shape and colour, drawn small.
+        var mark = function (shape, colour) {
+            var ns = 'http://www.w3.org/2000/svg', svg = document.createElementNS(ns, 'svg'), el;
+            svg.setAttribute('width', shape === 'dashed' ? '22' : '14'); svg.setAttribute('height', '14'); svg.setAttribute('aria-hidden', 'true');
+            svg.style.cssText = 'vertical-align: middle; margin-right: .3rem';
+            var poly = function (n, turn) { var p = []; for (var i = 0; i < n; i++) { var a = turn + 2 * Math.PI * i / n; p.push((7 + 6 * Math.cos(a)).toFixed(1) + ',' + (7 + 6 * Math.sin(a)).toFixed(1)); } el = document.createElementNS(ns, 'polygon'); el.setAttribute('points', p.join(' ')); };
+            var sides = { hexagon: [6, 0], octagon: [8, Math.PI / 8], pentagon: [5, -Math.PI / 2], diamond: [4, -Math.PI / 2], triangle: [3, -Math.PI / 2] }[shape];
+            if (shape === 'dashed') { el = document.createElementNS(ns, 'line'); el.setAttribute('x1', '1'); el.setAttribute('y1', '7'); el.setAttribute('x2', '21'); el.setAttribute('y2', '7'); el.setAttribute('stroke', 'currentColor'); el.setAttribute('stroke-dasharray', '4 3'); }
+            else if (sides) poly(sides[0], sides[1]);
+            else if (shape === 'round-rectangle' || shape === 'barrel' || shape === 'tag') { el = document.createElementNS(ns, 'rect'); el.setAttribute('x', '2'); el.setAttribute('y', shape === 'round-rectangle' ? '2' : '3'); el.setAttribute('width', '10'); el.setAttribute('height', shape === 'round-rectangle' ? '10' : '8'); el.setAttribute('rx', shape === 'barrel' ? '4' : '2'); }
+            else { el = document.createElementNS(ns, 'circle'); el.setAttribute('cx', '7'); el.setAttribute('cy', '7'); el.setAttribute('r', '6'); }
+            if (shape !== 'dashed') el.setAttribute('fill', colour);
+            svg.appendChild(el); return svg;
+        };
+        // The key, from the viewer's own shapes and colours for the classes on this graph.
         var key = document.getElementById('graph-key'), seen = {};
         data['openric:nodes'].forEach(function (n) {
-            var name = String(n.type || '').replace(/^.*:/, '');
+            var name = String(n.type || '').replace(/^.*:/, '') + (n.shape || '');
             if (seen[name]) return; seen[name] = true;
             var item = document.createElement('span'); item.style.whiteSpace = 'nowrap'; item.style.marginRight = '1rem';
-            var dot = document.createElement('span'); dot.setAttribute('aria-hidden', 'true');
-            dot.style.cssText = 'display: inline-block; width: .8rem; height: .8rem; border-radius: 50%; margin-right: .3rem; vertical-align: middle; background: ' + OpenricViewer.getColour(n);
-            item.appendChild(dot); item.appendChild(document.createTextNode(n.type)); key.appendChild(item);
+            item.appendChild(mark(OpenricViewer.getShape ? OpenricViewer.getShape(n) : 'ellipse', OpenricViewer.getColour(n)));
+            item.appendChild(document.createTextNode(n.shape === 'octagon' ? n.type + ' ' + @json(__('(holder)')) : n.type)); key.appendChild(item);
         });
+        if (data['openric:edges'].some(function (e) { return e.style === 'dashed'; })) {
+            var line = document.createElement('span'); line.style.whiteSpace = 'nowrap';
+            line.appendChild(mark('dashed', 'currentColor')); line.appendChild(document.createTextNode(@json(__('shares a creator, holder, place or date')))); key.appendChild(line);
+        }
         box.hidden = false;
         show('2d');
     })();

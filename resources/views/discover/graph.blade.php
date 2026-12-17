@@ -11,6 +11,22 @@
         @if($graph->truncated) {{ __('Not every relationship is drawn: the list below says which entities are shown.') }}@endif</p>
     @include('discover._graph-drawing')
 
+    @if(! empty($shared) && $shared->isNotEmpty())
+        {{-- The records that share its context, as the side list of JIKN ANRI's archive network (17 Dec 2026). --}}
+        <h2 id="shared-context">{{ __('Records that share its context') }}</h2>
+        <p class="meta">{{ __('Each has the same creator, holder, place or date as :name, and is drawn on a dashed line.', ['name' => $root['label']]) }}</p>
+        <ul class="shared-context" style="list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr)); gap: .5rem 1rem">
+            @foreach($shared as $record)
+                @php($through = $graph->describe($graph->shared[$record->iri]))
+                <li style="display: flex; gap: .6rem; align-items: flex-start">
+                    @if(isset($thumbnails[$record->id]))<img src="{{ route('discover.file', $thumbnails[$record->id]) }}" alt="" width="56" height="56" loading="lazy" style="width: 56px; height: 56px; object-fit: cover; flex: none">@else<span aria-hidden="true" style="width: 56px; height: 56px; flex: none; background: var(--line); display: inline-block"></span>@endif
+                    <span><a href="{{ route('discover.record', $record->id) }}">{{ $view->label($record) ?? $record->iri }}</a><br>
+                        <span class="meta">{{ __('Shares: :what', ['what' => $through['label']]) }}</span></span>
+                </li>
+            @endforeach
+        </ul>
+    @endif
+
     <h2 id="as-a-list">{{ __('The graph as a list') }}</h2>
     <ul>
         @foreach($graph->edges as $edge)

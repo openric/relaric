@@ -7628,5 +7628,22 @@
     "The error was deleted.": "Die fout is geskrap.",
     ":count error changed.|:count errors changed.": ":count fout verander.|:count foute verander.",
     ":count open": ":count oop",
-    "The error log has errors not yet resolved.": "Die foutlogboek het foute wat nog nie opgelos is nie."
+    "The error log has errors not yet resolved.": "Die foutlogboek het foute wat nog nie opgelos is nie.",
+    "Canvas": "Tekenvlak",
+    "Fit to screen": "Pas op skerm",
+    "Full screen": "Volskerm",
+    "(holder)": "(bewaarder)",
+    "shares a creator, holder, place or date": "deel 'n skepper, bewaarder, plek of datum",
+    "Key:": "Sleutel:",
+    "units of description": "beskrywingseenhede",
+    "people and families": "persone en families",
+    "organisations": "organisasies",
+    "places": "plekke",
+    "dates": "datums",
+    "activities": "aktiwiteite",
+    "rules": "reëls",
+    "subjects": "onderwerpe",
+    "Records that share its context": "Rekords wat sy konteks deel",
+    "Each has the same creator, holder, place or date as :name, and is drawn on a dashed line.": "Elkeen het dieselfde skepper, bewaarder, plek of datum as :name, en word met 'n stippellyn getoon.",
+    "Shares: :what": "Deel: :what"
 }
