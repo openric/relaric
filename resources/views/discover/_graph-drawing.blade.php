@@ -13,9 +13,20 @@
                 <button type="button" data-act="full" title="{{ __('Full screen') }}" aria-label="{{ __('Full screen') }}">&#x26F6;</button>
             </span>
         </p>
-        <div id="graph-canvas" aria-hidden="true" style="height: min(70vh, 40rem); background: #0f2328; border: 1px solid var(--line)"></div>
+        <div style="position: relative">
+            <div id="graph-canvas" aria-hidden="true" style="height: min(70vh, 40rem); background: #0f2328; border: 1px solid var(--line)"></div>
+            {{-- A node's menu (17 Dec 2026, after NYPL's node actions): open its page, draw its own relations into this graph, or centre the graph on it. --}}
+            <div class="graph-menu" role="menu" hidden style="position: absolute; z-index: 5; min-width: 12rem; max-width: 18rem; background: var(--bg, #fff); color: var(--fg, #1b1b1b); border: 1px solid var(--line); border-radius: 4px; box-shadow: 0 4px 14px rgba(0,0,0,.3); padding: .4rem">
+                <p class="graph-menu-title" style="margin: 0 0 .3rem; font-weight: 600; font-size: .9rem; overflow-wrap: anywhere"></p>
+                <button type="button" role="menuitem" data-item="open" class="button-tertiary" style="display: block; width: 100%; text-align: left">{{ __('Open') }}</button>
+                <button type="button" role="menuitem" data-item="expand" class="button-tertiary" style="display: block; width: 100%; text-align: left">{{ __('Expand') }}</button>
+                <button type="button" role="menuitem" data-item="centre" class="button-tertiary" style="display: block; width: 100%; text-align: left">{{ __('Centre here') }}</button>
+                <p class="graph-menu-none meta" style="margin: .2rem 0 0" hidden>{{ __('This entity has no page of its own.') }}</p>
+            </div>
+        </div>
+        <p class="visually-hidden" aria-live="polite" id="graph-said"></p>
         <p class="meta" id="graph-key"></p>
-        <p class="meta">{{ isset($same) ? __('Drag to move, scroll or pinch to zoom; select an entity to open it.').' '.$same : __('Drag to move, scroll or pinch to zoom; select an entity to open it. The list below gives the same relationships for a screen reader or keyboard.') }}</p>
+        <p class="meta">{{ isset($same) ? __('Drag to move, scroll or pinch to zoom; select an entity, or right-click or press and hold it, for its menu: open it, expand it or centre the graph on it.').' '.$same : __('Drag to move, scroll or pinch to zoom; select an entity, or right-click or press and hold it, for its menu: open it, expand it or centre the graph on it. The list below gives the same relationships for a screen reader or keyboard.') }}</p>
     </div>
     <script type="application/json" id="graph-data">@json($graph->subgraph(placed: true))</script>
     <style nonce="{{ \Illuminate\Support\Facades\Vite::cspNonce() }}">.graph-viewer:fullscreen { background: var(--bg, #fff); padding: 1rem; overflow: auto } .graph-viewer:fullscreen #graph-canvas { height: calc(100vh - 7rem) !important }</style>
@@ -64,6 +75,71 @@
         var box = document.querySelector('.graph-viewer'), canvas = document.getElementById('graph-canvas'), picture = document.getElementById('graph-picture');
         if (!box || !window.cytoscape || !window.OpenricViewer) return;
         var data = JSON.parse(document.getElementById('graph-data').textContent), handle = null, loaded3d = null;
+        var menu = box.querySelector('.graph-menu'), said = document.getElementById('graph-said'), pointer = { x: 40, y: 40 }, current = null, opener = null;
+        var api = @json(route('api.graph'));
+        // The graph page of an entity, from its public page's address: the kinds the graph is drawn for.
+        var graphOf = function (url) { var m = /\/discover\/(records|agents|repositories|places|activities|rules)\/([0-9a-f-]{36})/.exec(url || ''); return m ? @json(url('/discover/graph')) + '/' + m[1] + '/' + m[2] : null; };
+        canvas.addEventListener('pointerdown', function (e) { var r = canvas.getBoundingClientRect(); pointer = { x: e.clientX - r.left, y: e.clientY - r.top }; });
+        canvas.addEventListener('contextmenu', function (e) { e.preventDefault(); });
+        var closeMenu = function () { if (menu.hidden) return; menu.hidden = true; current = null; if (opener) { opener.focus(); opener = null; } };
+        var menuFor = function (node, at) {
+            current = node; opener = document.activeElement !== document.body ? document.activeElement : null;
+            var url = node.atomUrl || null;
+            menu.querySelector('.graph-menu-title').textContent = node.label || node.name || node.id;
+            menu.querySelector('[data-item="open"]').hidden = !url;
+            menu.querySelector('[data-item="expand"]').hidden = !url;
+            menu.querySelector('[data-item="centre"]').hidden = !graphOf(url);
+            menu.querySelector('.graph-menu-none').hidden = !!url;
+            menu.hidden = false;
+            var x = Math.min(Math.max((at && at.x) || 0, 0) + 12, canvas.clientWidth - menu.offsetWidth - 4), y = Math.min(Math.max((at && at.y) || 0, 0) + 12, canvas.clientHeight - menu.offsetHeight - 4);
+            menu.style.left = Math.max(x, 4) + 'px'; menu.style.top = Math.max(y, 4) + 'px';
+            var first = menu.querySelector('button:not([hidden])'); if (first) first.focus();
+        };
+        // Expand: the entity's own relations, one step out, from the OpenRiC API, drawn into this graph around it.
+        var expand = function (node) {
+            var said_ = function (t) { said.textContent = t; };
+            fetch(api + '?depth=1&uri=' + encodeURIComponent(node.id), { headers: { Accept: 'application/ld+json' } })
+                .then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); })
+                .then(function (g) {
+                    var nodes = g['openric:nodes'] || [], edges = g['openric:edges'] || [], have = {}, added = 0;
+                    if (handle && handle.add) {
+                        handle.nodes().forEach(function (n) { have[n.id()] = true; });
+                        var centre = handle.getElementById(node.id).position(), fresh = nodes.filter(function (n) { return !have[n.id]; });
+                        var els = fresh.map(function (n, i) {
+                            var a = 2 * Math.PI * i / Math.max(fresh.length, 1);
+                            return { group: 'nodes', data: { id: n.id, label: String(n.label || '').substring(0, 30), type: n.type, colour: OpenricViewer.getColour(n), shape: OpenricViewer.getShape(n), size: 28, atomUrl: n.atomUrl || null },
+                                position: { x: centre.x + 140 * Math.cos(a), y: centre.y + 140 * Math.sin(a) } };
+                        });
+                        var linked = {}; handle.edges().forEach(function (e) { linked[e.data('source') + ' ' + e.data('target')] = true; });
+                        edges.forEach(function (e, i) { if (!linked[e.source + ' ' + e.target]) els.push({ group: 'edges', data: { id: 'x' + Date.now() + '-' + i, source: e.source, target: e.target, label: e.label || e.predicate || '' } }); });
+                        handle.add(els); added = fresh.length;
+                        handle.animate({ fit: { eles: handle.getElementById(node.id).closedNeighborhood(), padding: 40 } }, { duration: 300 });
+                    } else if (handle && handle.graphData) {
+                        var d = handle.graphData(); d.nodes.forEach(function (n) { have[n.id] = true; });
+                        var more = nodes.filter(function (n) { return !have[n.id]; }).map(function (n) { return { id: n.id, name: n.label || '', colour: OpenricViewer.getColour(n), val: 1, type: n.type, atomUrl: n.atomUrl || null }; });
+                        var key = function (l) { return (l.source.id || l.source) + ' ' + (l.target.id || l.target); }, seen = {}; d.links.forEach(function (l) { seen[key(l)] = true; });
+                        handle.graphData({ nodes: d.nodes.concat(more), links: d.links.concat(edges.filter(function (e) { return !seen[e.source + ' ' + e.target]; }).map(function (e) { return { source: e.source, target: e.target, label: e.label || e.predicate || '' }; })) });
+                        added = more.length;
+                    }
+                    said_(added ? @json(__('Added :count entities related to :name.')).replace(':count', added).replace(':name', node.label || node.name || '') : @json(__('Everything related to :name is already drawn.')).replace(':name', node.label || node.name || ''));
+                }, function () { said_(@json(__('Its relations could not be read.'))); });
+        };
+        menu.addEventListener('click', function (e) {
+            var b = e.target.closest('button'); if (!b || !current) return;
+            var node = current, item = b.dataset.item; opener = null; closeMenu();
+            if (item === 'open') open(node);
+            if (item === 'expand') expand(node);
+            if (item === 'centre') window.location.href = graphOf(node.atomUrl);
+        });
+        menu.addEventListener('keydown', function (e) {
+            if (e.key === 'Escape') { e.preventDefault(); closeMenu(); canvas.focus && canvas.focus(); }
+            if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+                e.preventDefault();
+                var items = Array.prototype.filter.call(menu.querySelectorAll('button'), function (b) { return !b.hidden; }), i = items.indexOf(document.activeElement);
+                items[(i + (e.key === 'ArrowDown' ? 1 : items.length - 1)) % items.length].focus();
+            }
+        });
+        document.addEventListener('click', function (e) { if (!menu.hidden && !menu.contains(e.target) && !canvas.contains(e.target)) closeMenu(); });
         var open = function (node) { var url = node && (node.atomUrl || (node.data && node.data.atomUrl)); if (url) window.location.href = url; };
         // The 3D libraries are large, so they load only when 3D is chosen.
         var load3d = function () {
@@ -76,17 +152,23 @@
         var show = function (mode) {
             box.querySelectorAll('button[data-mode]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.mode === mode)); });
             if (handle && handle.destroy) handle.destroy(); else if (handle && handle._destructor) handle._destructor();
-            handle = null; canvas.innerHTML = '';
+            closeMenu(); handle = null; canvas.innerHTML = '';
             canvas.hidden = mode === 'picture'; picture.hidden = mode !== 'picture';
             if (mode === '2d') {
-                handle = OpenricViewer.init2D(canvas, data, { onNodeClick: open, focus: data['openric:nodes'][0] && data['openric:nodes'][0].id, edgeFontSize: '9px' });
-                if (handle && handle.fit) { handle.resize(); handle.fit(undefined, 30); }
+                handle = OpenricViewer.init2D(canvas, data, { focus: data['openric:nodes'][0] && data['openric:nodes'][0].id, edgeFontSize: '9px' });
+                if (handle && handle.fit) {
+                    handle.resize(); handle.fit(undefined, 30);
+                    handle.on('tap cxttap taphold', 'node', function (evt) { menuFor(evt.target.data(), evt.renderedPosition); });
+                    handle.on('tap', function (evt) { if (evt.target === handle) closeMenu(); });
+                    handle.on('pan zoom', closeMenu);
+                }
             }
             controls.hidden = mode === 'picture';
             document.getElementById('graph-key').hidden = mode === 'picture';
             controls.querySelectorAll('[data-act="in"], [data-act="out"]').forEach(function (b) { b.hidden = mode !== '2d'; });
             if (mode === '3d') load3d().then(function () {
-                handle = OpenricViewer.init3D(canvas, data, { onNodeClick: open });
+                handle = OpenricViewer.init3D(canvas, data, { onNodeClick: function (node) { menuFor(node, pointer); } });
+                if (handle && handle.onNodeRightClick) handle.onNodeRightClick(function (node) { menuFor(node, pointer); });
                 if (handle && handle.onEngineStop) handle.onEngineStop(function () { handle.zoomToFit(400, 20); });
             }, function () { show('picture'); });
         };

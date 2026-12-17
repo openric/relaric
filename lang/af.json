@@ -7645,5 +7645,13 @@
     "subjects": "onderwerpe",
     "Records that share its context": "Rekords wat sy konteks deel",
     "Each has the same creator, holder, place or date as :name, and is drawn on a dashed line.": "Elkeen het dieselfde skepper, bewaarder, plek of datum as :name, en word met 'n stippellyn getoon.",
-    "Shares: :what": "Deel: :what"
+    "Shares: :what": "Deel: :what",
+    "Expand": "Brei uit",
+    "Centre here": "Sentreer hier",
+    "This entity has no page of its own.": "Hierdie entiteit het nie 'n eie bladsy nie.",
+    "Added :count entities related to :name.": ":count entiteite verwant aan :name bygevoeg.",
+    "Everything related to :name is already drawn.": "Alles wat verwant is aan :name is reeds geteken.",
+    "Its relations could not be read.": "Sy verhoudings kon nie gelees word nie.",
+    "Drag to move, scroll or pinch to zoom; select an entity, or right-click or press and hold it, for its menu: open it, expand it or centre the graph on it.": "Sleep om te skuif, rol of knyp om te zoem; kies 'n entiteit, of regskliek of hou dit ingedruk, vir sy kieslys: maak dit oop, brei dit uit of sentreer die grafiek daarop.",
+    "Drag to move, scroll or pinch to zoom; select an entity, or right-click or press and hold it, for its menu: open it, expand it or centre the graph on it. The list below gives the same relationships for a screen reader or keyboard.": "Sleep om te skuif, rol of knyp om te zoem; kies 'n entiteit, of regskliek of hou dit ingedruk, vir sy kieslys: maak dit oop, brei dit uit of sentreer die grafiek daarop. Die lys hieronder gee dieselfde verhoudings vir 'n skermleser of sleutelbord."
 }

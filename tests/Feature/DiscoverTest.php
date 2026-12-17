@@ -300,6 +300,7 @@ class DiscoverTest extends TestCase
         $html = $this->get(route('discover.graph', ['records', $this->item->id]))->assertOk()
             ->assertSee('Records that share its context')->assertSee('Letter of the same day')->assertSee('Shares: Botha, Jan (parish clerk)')
             ->assertSee('Zoom in')->assertSee('Fit to screen')->assertSee('Full screen')->assertSee('shares a creator, holder, place or date')
+            ->assertSee('role="menu"', false)->assertSee('Expand')->assertSee('Centre here')->assertSee(json_encode(route('api.graph')), false)
             ->assertDontSee('Closed personnel file')->getContent();
         $document = new DOMDocument;
         @$document->loadHTML($html);
