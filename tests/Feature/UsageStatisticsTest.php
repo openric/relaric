@@ -115,4 +115,17 @@ class UsageStatisticsTest extends TestCase
         auth()->logout();
         $this->get('/reports/usage')->assertRedirect(route('sign-in'));
     }
+
+    public function test_a_busy_day_is_counted_in_chunks_below_the_bound_parameter_limit(): void
+    {
+        // 7,000 subjects viewed in a day make 7,001 daily rows of 11 columns: one insert passed PostgreSQL's 65,535 bound
+        // parameters, and the hourly count failed on the live demonstration from 3 November to 17 December 2026.
+        $institution = Institution::create(['name' => 'Riverside Archives', 'base_iri' => 'https://archives.example.org']);
+        $view = DB::table('concepts')->where('iri', UsageService::EVENTS.'view')->value('id');
+        DB::statement("INSERT INTO usage_events (id, institution_id, event_id, subject_table, subject_id, visitor, occurred_at)
+            SELECT gen_random_uuid(), ?, ?, 'record_resources', gen_random_uuid(), md5(n::text) || md5(n::text), now() FROM generate_series(1, 7000) AS n", [$institution->id, $view]);
+
+        $this->artisan('workspace:usage:aggregate', ['--day' => CarbonImmutable::today()->toDateString()])->assertSuccessful();
+        $this->assertSame(7001, DB::table('usage_daily')->count());
+    }
 }

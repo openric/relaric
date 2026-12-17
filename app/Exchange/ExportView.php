@@ -75,7 +75,7 @@ class ExportView
     {
         $element = Elements::nameType($notation) ? null : Vocab::element($notation);
         $values = $element
-            ? $entity->descriptionValues->filter(fn ($v) => $v->element->iri === $element)
+            ? $entity->descriptionValues->filter(fn ($v) => $v->element_id === $this->conceptId($element))
             : $entity->namesOfKind(Elements::nameType($notation));
         $values = $values->filter(fn ($v) => $this->visible($v));
         $language ??= $this->languageOf($entity);
@@ -145,7 +145,17 @@ class ExportView
 
     public function visible(Model $value): bool
     {
-        return $this->drafts || $value->state?->iri === Vocab::valueState('published');
+        return $this->drafts || $value->getAttribute('state_id') === $this->conceptId(Vocab::valueState('published'));
+    }
+
+    /** @var array<string, ?string> concept ids by IRI, looked up once per export */
+    private array $conceptIds = [];
+
+    // By id, not through the value's relation: that loaded the concept once for every value of every unit, and large
+    // exports passed the slow-request log's limit (php-fpm slow log, 17 December 2026).
+    private function conceptId(string $iri): ?string
+    {
+        return $this->conceptIds[$iri] ??= Concept::where('iri', $iri)->value('id');
     }
 
     /** Relations of the unit that stand (accepted or disputed) and whose other end the account may read, by type notation. */

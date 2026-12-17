@@ -125,6 +125,9 @@ class ProvenanceTest extends TestCase
         // Removed, it is kept, and its IRI still resolves, to the record's provenance page.
         $this->assertNotNull(ProvenanceEntry::find($family->id)->deleted_at);
         $this->actingAs($this->editor)->get(parse_url($family->iri, PHP_URL_PATH))->assertRedirect(route('records.provenance', $record).'#step-'.$family->id);
+        // Signed out, too: a step has no public page, and looking for one gave a 500 (live log, 16 December 2026).
+        $this->app['auth']->forgetGuards();
+        $this->get(parse_url($family->iri, PHP_URL_PATH))->assertRedirect(route('records.provenance', $record).'#step-'.$family->id);
 
         $this->actingAs($this->editor)->get("/records/{$record->id}/provenance")->assertOk()->assertSee('Ownership History')->assertSee('GBP 1,200.00')
             ->assertSee("Christie's, lot 42")->assertSee('Gap in the provenance')->assertSee('Not traced 1945 to 1960');

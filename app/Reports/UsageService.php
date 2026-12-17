@@ -111,7 +111,9 @@ final class UsageService
                 ->selectRaw("institution_id, event_id, subject_table, subject_id, repository_id, $counts")->get()
                 ->concat(DB::table('usage_events')->where('occurred_at', '>=', $range[0])->where('occurred_at', '<', $range[1])
                     ->groupBy('institution_id')->selectRaw("institution_id, null as event_id, null as subject_table, null as subject_id, null as repository_id, $counts")->get());
-            DB::table('usage_daily')->insert($rows->map(fn ($r) => ['id' => (string) Str::uuid7(), 'day' => $day->toDateString()] + (array) $r)->all());
+            // In chunks: one insert of a busy day's rows passed PostgreSQL's 65,535 bound parameters (11 a row).
+            $rows->map(fn ($r) => ['id' => (string) Str::uuid7(), 'day' => $day->toDateString()] + (array) $r)
+                ->chunk(1000)->each(fn ($chunk) => DB::table('usage_daily')->insert($chunk->values()->all()));
 
             return $rows->count();
         });

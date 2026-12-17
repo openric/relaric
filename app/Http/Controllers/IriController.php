@@ -80,20 +80,20 @@ class IriController extends Controller
         if ($entity instanceof Activity && $entity->is_function) {
             $api = 'api.function';
         }
+        // A provenance step and a condition report have no public page of their own (Links::page() does not know them and
+        // threw for a signed-out visitor): they are always sent to their record's staff page.
+        if ($entity instanceof ProvenanceEntry) {
+            return redirect(route('records.provenance', $entity->record_resource_id).'#step-'.$entity->id, 303)->header('Vary', 'Accept');
+        }
+        if ($entity instanceof ConditionReport) {
+            return redirect(route('records.condition.show', [$entity->record_resource_id, $entity->id]), 303)->header('Vary', 'Accept');
+        }
         // A browser: the page for someone signed in, else the public page; a client asking for data: the JSON-LD.
         $target = match (true) {
             $browser && $request->user() !== null, $api === null && ! $browser => route($page, $entity),
             $browser => Links::page($entity) ?? route($page, $entity),
             default => route($api, $entity->getKey()),
         };
-
-        if ($entity instanceof ProvenanceEntry) {
-            $target = route('records.provenance', $entity->record_resource_id).'#step-'.$entity->id;
-        }
-
-        if ($entity instanceof ConditionReport) {
-            $target = route('records.condition.show', [$entity->record_resource_id, $entity->id]);
-        }
 
         return redirect($target, 303)->header('Vary', 'Accept');
     }
