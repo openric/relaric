@@ -202,6 +202,43 @@ class OperationsTest extends TestCase
         $this->actingAs($editor)->get(route('operations.index'))->assertForbidden();
     }
 
+    public function test_reported_faults_go_to_the_error_log_counted_resolved_and_pruned(): void
+    {
+        // As Heratio's ahg_error_log (openric/workspace#21): a fault that recurs while open is one row with a count.
+        $fault = fn () => new \RuntimeException('The gazetteer did not answer');
+        report($fault());
+        report($fault());
+        $row = DB::table('error_log')->sole();
+        $this->assertSame([2, 'RuntimeException', 'The gazetteer did not answer', false], [$row->occurrences, $row->exception_class, $row->message, $row->is_read]);
+        $this->assertStringStartsWith('console ', $row->origin);
+        $health = app(Health::class);
+        $this->assertSame(1, $health->figures()['errors_open'][0]);
+        $this->assertArrayHasKey('errors_open', $health->problems($health->figures()));
+
+        $editor = app(AccountService::class)->create($this->institution, 'Editor', 'editor@example.org', 'correct horse battery staple');
+        app(AccountService::class)->grantTemplateRole($editor, 'editor');
+        $this->actingAs($editor)->get(route('operations.errors'))->assertForbidden();
+        $this->actingAs($editor)->post(route('operations.errors.act', [$row->id, 'resolve']))->assertForbidden();
+        $this->actingAs($this->admin)->get(route('operations.index'))->assertOk()->assertSee('Error log');
+        $this->actingAs($this->admin)->get(route('operations.errors'))->assertOk()->assertSee('The gazetteer did not answer')->assertSee('RuntimeException');
+        $this->actingAs($this->admin)->get(route('operations.errors', ['search' => 'nothing like it']))->assertOk()->assertDontSee('The gazetteer did not answer');
+
+        // Resolved, it leaves the open list; met again, it opens a new row.
+        $this->actingAs($this->admin)->post(route('operations.errors.act', [$row->id, 'resolve']))->assertRedirect();
+        $this->assertNotNull(DB::table('error_log')->find($row->id)->resolved_at);
+        $this->assertSame(0, $health->figures()['errors_open'][0]);
+        report($fault());
+        $this->assertSame(2, DB::table('error_log')->count());
+        $this->actingAs($this->admin)->post(route('operations.errors.all', 'resolve'))->assertRedirect(route('operations.errors'));
+        $this->assertSame(0, DB::table('error_log')->whereNull('resolved_at')->count());
+
+        // Pruned once not seen for the retention period.
+        DB::table('error_log')->where('id', $row->id)->update(['last_seen_at' => now()->subDays(91)]);
+        $this->artisan('workspace:errors:prune')->assertSuccessful();
+        $this->assertNull(DB::table('error_log')->find($row->id));
+        $this->assertSame(1, DB::table('error_log')->count());
+    }
+
     public function test_failed_jobs_are_tried_again_or_forgotten_and_the_pages_answer(): void
     {
         $uuid = (string) Str::uuid();

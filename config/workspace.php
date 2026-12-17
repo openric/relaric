@@ -259,6 +259,8 @@ return [
     'modules' => env('WORKSPACE_MODULES', ''),
     'operators' => env('WORKSPACE_OPERATORS', ''),
     'metrics_token' => env('WORKSPACE_METRICS_TOKEN', ''),
+    // The error log (openric/workspace#21): errors not seen for this many days are removed each night.
+    'error_log_retention_days' => (int) env('WORKSPACE_ERROR_LOG_DAYS', 90),
     'metrics_ips' => env('WORKSPACE_METRICS_IPS', ''),
 
     // Contextual lenses (ADR 0026): the most a run may gather, which an institution may lower in Settings; less for a visitor;

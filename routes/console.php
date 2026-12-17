@@ -36,6 +36,7 @@ use App\Models\Institution;
 use App\Models\Proposal;
 use App\Models\RecordResource;
 use App\Models\ScholarshipDiscovery;
+use App\Operations\ErrorLog;
 use App\Preservation\Archivematica\Transfers;
 use App\Preservation\Conversions;
 use App\Preservation\FormatIdentification;
@@ -92,6 +93,12 @@ Artisan::command('workspace:usage:aggregate {--day= : count this day (YYYY-MM-DD
     $this->line($usage->prune((int) config('workspace.usage_retention_days')).' events past the retention period removed.');
 })->purpose('Count the usage events of today and yesterday into daily counts, and remove old events');
 Schedule::command('workspace:usage:aggregate')->hourly()->withoutOverlapping();
+
+// The error log (openric/workspace#21): each night, the errors not seen for the retention period are removed.
+Artisan::command('workspace:errors:prune', function () {
+    $this->line(ErrorLog::prune((int) config('workspace.error_log_retention_days')).' errors removed from the error log.');
+})->purpose('Remove the errors not seen for the retention period from the error log');
+Schedule::command('workspace:errors:prune')->dailyAt('03:50')->timezone(config('workspace.timezone'))->withoutOverlapping();
 
 // Scheduled reports (roadmap phase 8): every five minutes, each report whose schedule is due is made, kept in its
 // archive and sent to the schedule's accounts through the Outbox, as PSIS's ReportScheduler::runDueReports.

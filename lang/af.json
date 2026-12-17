@@ -7611,5 +7611,22 @@
     "RiC-O (JSON-LD, Turtle and RDF/XML) is downloaded from the public page of a published description, not here.": "RiC-O (JSON-LD, Turtle en RDF/XML) word van die openbare bladsy van 'n gepubliseerde beskrywing afgelaai, nie hier nie.",
     "Its public page": "Die openbare bladsy",
     "Download as RiC-O (Turtle)": "Laai af as RiC-O (Turtle)",
-    "This description is not published.": "Hierdie beskrywing is nie gepubliseer nie."
+    "This description is not published.": "Hierdie beskrywing is nie gepubliseer nie.",
+    "Error log": "Foutlogboek",
+    "Faults met by people, background jobs and scheduled commands. A fault that recurs while open is counted on its row; once resolved, a recurrence opens a new row. The log file on the server keeps everything as well.": "Foute wat mense, agtergrondtake en geskeduleerde opdragte teëgekom het. 'n Fout wat terugkeer terwyl dit oop is, word op sy ry getel; ná dit opgelos is, open 'n herhaling 'n nuwe ry. Die logboeklêer op die bediener hou ook alles.",
+    "Errors not seen for :days days are removed each night.": "Foute wat :days dae lank nie gesien is nie, word elke nag verwyder.",
+    "Resolve all open": "Los alle oop foute op",
+    "Clear those not seen for": "Verwyder dié wat nie gesien is nie vir",
+    "days": "dae",
+    "Last seen": "Laas gesien",
+    "Times": "Kere",
+    "first": "eerste",
+    "at": "by",
+    "Reopen": "Heropen",
+    "The error is resolved.": "Die fout is opgelos.",
+    "The error is open again.": "Die fout is weer oop.",
+    "The error was deleted.": "Die fout is geskrap.",
+    ":count error changed.|:count errors changed.": ":count fout verander.|:count foute verander.",
+    ":count open": ":count oop",
+    "The error log has errors not yet resolved.": "Die foutlogboek het foute wat nog nie opgelos is nie."
 }

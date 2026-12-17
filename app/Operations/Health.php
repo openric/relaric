@@ -62,6 +62,7 @@ class Health
             'audit_rows' => [DB::table('audit_log')->count(), 'Rows in the audit log.'],
             'audit_signing_key_present' => [(int) is_readable(storage_path('keys/audit-signing.sk')), 'The audit signing key can be read; without it every change is refused.'],
             'institutions' => [DB::table('institutions')->count(), 'Institutions on this installation.'],
+            'errors_open' => [DB::table('error_log')->whereNull('resolved_at')->count(), 'Errors in the error log not yet resolved.'],
         ];
     }
 
@@ -80,6 +81,7 @@ class Health
             'object_store_free_bytes' => $v('object_store_total_bytes') === 0 || $v('object_store_free_bytes') / $v('object_store_total_bytes') >= 0.1 ? null : __('Less than a tenth of the disk where files are kept is free.'),
             'fixity_open_failures' => $v('fixity_open_failures') === 0 ? null : __('Files have failed fixity: restore them from a backup.'),
             'webhooks_stopped' => $v('webhooks_stopped') === 0 ? null : __('A webhook has stopped after five failures.'),
+            'errors_open' => $v('errors_open') === 0 ? null : __('The error log has errors not yet resolved.'),
             'audit_signing_key_present' => $v('audit_signing_key_present') ? null : __('The audit signing key cannot be read: every change is refused.'),
         ]);
     }

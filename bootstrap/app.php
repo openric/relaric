@@ -8,6 +8,7 @@ use App\Http\Middleware\NoStoreWhenSignedIn;
 use App\Http\Middleware\RequireAccess;
 use App\Http\Middleware\RequireModule;
 use App\Http\Middleware\SetLocale;
+use App\Operations\ErrorLog;
 use Illuminate\Contracts\Auth\Middleware\AuthenticatesRequests;
 use Illuminate\Foundation\Application;
 use Illuminate\Foundation\Configuration\Exceptions;
@@ -46,6 +47,8 @@ return Application::configure(basePath: dirname(__DIR__))
         $middleware->validateCsrfTokens(except: ['shop/payfast/notify', 'sword/*', 'sparql', 'api/ric/v1/sparql']);
     })
     ->withExceptions(function (Exceptions $exceptions): void {
+        // Every reported fault also goes to the error log the operators read (openric/workspace#21); the log file keeps it too.
+        $exceptions->report(fn (Throwable $e) => ErrorLog::record($e));
         // A refusal of the account rules (the demonstration account among them) goes back to the form with its reason.
         $exceptions->render(fn (AccountException $e, Request $request) => $request->is('api/*') || $request->expectsJson()
             ? null : back()->withInput($request->except('password', 'password_confirmation', 'current_password'))->withErrors(['account' => $e->getMessage()]));

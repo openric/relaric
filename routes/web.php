@@ -43,6 +43,7 @@ use App\Http\Controllers\DuplicateController;
 use App\Http\Controllers\EmailBounceController;
 use App\Http\Controllers\EmailController;
 use App\Http\Controllers\EmbargoController;
+use App\Http\Controllers\ErrorLogController;
 use App\Http\Controllers\EuropeanaLoanController;
 use App\Http\Controllers\ExploreController;
 use App\Http\Controllers\ExplorerController;
@@ -969,6 +970,10 @@ Route::middleware(['auth', 'active'])->group(function () {
         // Operations and fixity on a schedule (roadmap phase 12a).
         Route::get('/operations', [OperationsController::class, 'index'])->name('operations.index');
         Route::post('/operations/failed-jobs/{uuid}/{action}', [OperationsController::class, 'failedJob'])->whereUuid('uuid')->whereIn('action', ['retry', 'forget'])->name('operations.failed-job');
+        // The error log, for the installation's operators (openric/workspace#21).
+        Route::get('/operations/errors', [ErrorLogController::class, 'index'])->name('operations.errors');
+        Route::post('/operations/errors/all/{action}', [ErrorLogController::class, 'all'])->whereIn('action', ['read', 'resolve', 'clear'])->name('operations.errors.all');
+        Route::post('/operations/errors/{error}/{action}', [ErrorLogController::class, 'act'])->whereUuid('error')->whereIn('action', ['resolve', 'reopen', 'delete'])->name('operations.errors.act');
         // File formats as PRONOM identifies them (roadmap phase 15a).
         Route::get('/formats', [FormatController::class, 'index'])->name('formats.index');
         Route::post('/formats/identify', [FormatController::class, 'identify'])->name('formats.identify');
