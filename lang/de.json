@@ -1676,5 +1676,9 @@
     "Persistent identifier": "Persistenter Identifier",
     "Treatment": "Behandlung",
     "Research tools": "Forschungstools",
-    "Messages": "Nachrichten"
+    "Messages": "Nachrichten",
+    "days": "Tage",
+    "Last seen": "Letzter Besuch",
+    "at": "bei",
+    "Reopen": "Wieder öffnen"
 }

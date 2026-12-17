@@ -2213,5 +2213,9 @@
     "Persistent identifier": "Identifiant persistant",
     "No damage recorded.": "Aucun dommage enregistré.",
     "Treatment": "Traitement",
-    "Research tools": "Outils de recherche"
+    "Research tools": "Outils de recherche",
+    "days": "jours",
+    "Last seen": "Dernière vue",
+    "at": "à",
+    "Reopen": "Reouvrir"
 }

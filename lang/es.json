@@ -1377,5 +1377,9 @@
     "No damage recorded.": "No se registró daño.",
     "Treatment": "Tratamiento",
     "Research tools": "Herramientas de investigación",
-    "Messages": "Mensajes"
+    "Messages": "Mensajes",
+    "days": "días",
+    "Last seen": "Último visto",
+    "at": "en",
+    "Reopen": "Reabrir"
 }
