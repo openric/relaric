@@ -9,6 +9,8 @@
     @if(auth()->user()->hasPermission(\App\Support\Vocab::permission('make-offline-catalogues')))
         <p>@module('offline-catalogues')<a href="{{ route('offline-catalogues.index', ['record' => $record->id]) }}">{{ __('Offline catalogue of this unit and everything inside it') }}</a>@endmodule</p>
     @endif
+    <p class="callout">{{ __('RiC-O (JSON-LD, Turtle and RDF/XML) is downloaded from the public page of a published description, not here.') }}
+        @if($public)<a href="{{ route('discover.record', $record->id) }}">{{ __('Its public page') }}</a> · <a href="{{ route('api.export', [$record->id, 'format' => 'ttl']) }}">{{ __('Download as RiC-O (Turtle)') }}</a>@else{{ __('This description is not published.') }}@endif</p>
     @foreach($formats as $format => [$name, $holds])
         <form method="get" action="{{ route('records.export.download', [$record, $format]) }}">
             <fieldset>

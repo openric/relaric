@@ -11,6 +11,7 @@
 namespace App\Http\Controllers;
 
 use App\Api\JsonLd;
+use App\Api\PublicCatalogue;
 use App\Description\Bcp47;
 use App\Description\EacCpf;
 use App\Description\RecordService;
@@ -26,6 +27,7 @@ use App\Exchange\Premis;
 use App\Http\Controllers\Api\DiscoveryController;
 use App\Models\Activity;
 use App\Models\Agent;
+use App\Models\Institution;
 use App\Models\RecordResource;
 use App\Models\Repository;
 use App\Relations\EntityKinds;
@@ -59,7 +61,9 @@ class ExportController extends Controller
         $losses = collect(self::FORMATS)->map(fn ($f, $format) => app(ExportLoss::class)->of($this->content($request, $record, $format, $view), $record, $view))->all();
 
         return view('records.export', ['record' => $record, 'formats' => self::FORMATS, 'losses' => $losses, 'languages' => $record->languages(),
-            'original' => $record->originalLanguage('title'), 'mayDrafts' => $request->user()->may('view-draft', 'description', $record)]);
+            'original' => $record->originalLanguage('title'), 'mayDrafts' => $request->user()->may('view-draft', 'description', $record),
+            // RiC-O is served from the public page, of what is published; a learner looked for Turtle here (17 Dec 2026).
+            'public' => (new PublicCatalogue(Institution::findOrFail($record->institution_id)))->view->readable($record)]);
     }
 
     public function download(Request $request, RecordResource $record, string $format): Response

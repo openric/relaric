@@ -19,6 +19,8 @@
     @if($display->allows($profile, 'favourites'))@include('favourites._button', ['entity' => $unit])@endif
     @if($display->allows($profile, 'order') && \App\Support\Modules::on('shop'))@include('shop._add', ['unit' => $unit])@endif
     @if($display->allows($profile, 'cite'))<a href="{{ route('cite', $unit->id) }}" class="button-tertiary">{{ __('Cite') }}</a>@endif
+    {{-- Learners missed the RiC-O line at the foot of the page (17 Dec 2026); it stays there too, with JSON-LD and RDF/XML. --}}
+    <a href="{{ route('api.export', [$unit->id, 'format' => 'ttl']) }}" class="button-tertiary" download>{{ __('Download as RiC-O (Turtle)') }}</a>
     {{-- Its DOI, once findable (phase 20c). --}}
     @php($unitDoi = \App\Models\RecordDoi::where('record_resource_id', $unit->id)->whereHas('state', fn ($q) => $q->where('notation', 'findable'))->first())
     @if($unitDoi)<span style="font-size: .85rem"> · DOI <a href="{{ $unitDoi->url() }}">{{ $unitDoi->doi }}</a></span>@endif

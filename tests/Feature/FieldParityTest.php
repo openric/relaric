@@ -79,7 +79,9 @@ class FieldParityTest extends TestCase
             app(PublicationService::class)->apply($entity, 'publish', null, false, $this->editor);
         }
         auth()->logout();
-        $this->get("/discover/records/{$letter->id}")->assertOk()->assertSee('Brief van 3 Mei 1902')->assertSee('Afrikaans, English');
+        $this->get("/discover/records/{$letter->id}")->assertOk()->assertSee('Brief van 3 Mei 1902')->assertSee('Afrikaans, English')
+            // The Turtle download near the top, where learners look for it (17 Dec 2026), as well as in Cite and reuse.
+            ->assertSeeInOrder(['Download as RiC-O (Turtle)', 'Cite and reuse'])->assertSee(route('api.export', [$letter->id, 'format' => 'ttl']), false);
 
         // AtoM's CSV: language and script codes separated by |, the institution identifier as written, the sources.
         $csv = $this->actingAs($this->editor)->get("/records/{$letter->id}/export/csv")->assertOk()->getContent();

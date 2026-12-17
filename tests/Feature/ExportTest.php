@@ -232,7 +232,8 @@ class ExportTest extends TestCase
         $csv = $this->actingAs($this->editor)->get("/records/export?download=1&drafts=1&repository={$other->id}")->getContent();
         $this->assertStringContainsString('Town Hall records', $csv);
         $this->assertStringNotContainsString('Riverside Parish Council records', $csv);
-        $this->actingAs($this->editor)->get("/records/{$this->fonds->id}/export")->assertOk()->assertSee('Download EAD3')->assertSee('Include draft records');
+        $this->actingAs($this->editor)->get("/records/{$this->fonds->id}/export")->assertOk()->assertSee('Download EAD3')->assertSee('Include draft records')
+            ->assertSee('RiC-O (JSON-LD, Turtle and RDF/XML) is downloaded from the public page');
     }
 
     public function test_each_format_says_what_of_the_unit_it_does_not_carry(): void

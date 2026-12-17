@@ -7607,5 +7607,9 @@
     "My account": "My rekening",
     "My research": "My navorsing",
     "Research tools": "Navorsingshulpmiddels",
-    "Messages": "Boodskappe"
+    "Messages": "Boodskappe",
+    "RiC-O (JSON-LD, Turtle and RDF/XML) is downloaded from the public page of a published description, not here.": "RiC-O (JSON-LD, Turtle en RDF/XML) word van die openbare bladsy van 'n gepubliseerde beskrywing afgelaai, nie hier nie.",
+    "Its public page": "Die openbare bladsy",
+    "Download as RiC-O (Turtle)": "Laai af as RiC-O (Turtle)",
+    "This description is not published.": "Hierdie beskrywing is nie gepubliseer nie."
 }
