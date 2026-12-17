@@ -53,3 +53,7 @@ An export holds what you may read and no more: only the units inside it that you
 ## Exporting for the public
 
 The same formats are open to anyone, for what is published, through the OpenRiC API and OAI-PMH. See [Open data and harvesting](/help/article/oai-user-guide).
+
+## RiC-O: JSON-LD, Turtle and RDF/XML
+
+RiC-O is not among the formats on the export page. It comes from the public page of a published description: **Download as RiC-O (Turtle)** at the top of the page, beside **Cite**, and all three serialisations under **Cite and reuse** at its foot. The export page says so, and links to the public page and the Turtle file once the description is published. Like every public export, it holds what is published only: a draft, and anything under a draft, is left out.
