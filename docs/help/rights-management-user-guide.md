@@ -54,6 +54,14 @@ Each list downloads as CSV.
 
 Labels from Local Contexts let a community say how material about it should be treated: who it belongs to, whether it is secret or sacred, whether it is open to all. Apply one on a unit with **Apply a Label**. A Label is shown with the record and goes out with its exports. Where access must actually be closed, use a community protocol on the concept or an embargo; see [Working with concepts](/help/article/term-taxonomy-user-guide) and [Embargoes](/help/article/embargo-user-guide).
 
+## Community consent
+
+Where a community's cultural or intellectual property is in a record, record the community's consent under **Community consent** on the record's page: the community, as one of your authority records; whether consent is granted, refused or withdrawn; the day it was given and the day it ends. Only staff who may change the record see this section.
+
+The consent recorded last decides. While it stands, nothing changes for the public. From the day after it ends, or at once if it is refused or withdrawn, the record is withheld from the public by an embargo that withholds it in full, with the reason "Community consent ended". Recording a consent that stands again lifts that embargo. The embargo shows in [Embargoes](/help/article/embargo-user-guide) like any other.
+
+Each morning the Workspace warns whoever recorded a consent 90 days before it ends, and tells them once it has ended, so it can be renewed in time. An administrator can run the same check by hand with `php artisan workspace:icip-consents --days=30`.
+
 ## Watermarks
 
 An institution can watermark the reference copies the public sees, by its own settings; the master is never watermarked, and neither is a thumbnail.

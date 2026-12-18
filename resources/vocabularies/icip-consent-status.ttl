@@ -1,0 +1,38 @@
+# OpenRiC Workspace - OpenRiC Workspace Community Consent Statuses.
+# Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
+# SPDX-License-Identifier: AGPL-3.0-or-later
+#
+# Where a community's consent to a record stands, for Indigenous cultural and intellectual property (Heratio's
+# icip_consent consent_status). Whether it has ended is its end date, not a status.
+
+@prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix v:       <https://workspace.openric.org/vocab/icip-consent-status/> .
+
+v: a skos:ConceptScheme ;
+    dcterms:title "OpenRiC Workspace Community Consent Statuses"@en ;
+    dcterms:description "Where a community's consent to a record stands, for Indigenous cultural and intellectual property (Heratio's icip_consent consent_status)."@en ;
+    dcterms:issued "2026-12-18"^^xsd:date ;
+    skos:hasTopConcept v:granted, v:refused, v:withdrawn .
+
+v:granted a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Granted"@en ;
+    skos:scopeNote "Not a RiC-O term: kept with the record and not exported, as community protocols are (ADR 0008)."@en ;
+    skos:definition "The community consents to the record being made available, until the end date if one is given."@en .
+
+v:refused a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Refused"@en ;
+    skos:scopeNote "Not a RiC-O term: kept with the record and not exported, as community protocols are (ADR 0008)."@en ;
+    skos:definition "The community does not consent; the record is withheld from the public."@en .
+
+v:withdrawn a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Withdrawn"@en ;
+    skos:scopeNote "Not a RiC-O term: kept with the record and not exported, as community protocols are (ADR 0008)."@en ;
+    skos:definition "The community has withdrawn the consent it gave; the record is withheld from the public."@en .

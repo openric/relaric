@@ -138,6 +138,7 @@
     @if($canUpdate)@include('condition._summary', ['record' => $record])@endif
     @include('description._rights', ['subject' => $record, 'kind' => 'records', 'canUpdate' => $canUpdate])
     @include('records._embargoes', ['record' => $record, 'canUpdate' => $canUpdate])
+    @if($canUpdate)@include('records._icip-consents', ['record' => $record, 'canUpdate' => $canUpdate])@endif
     @if(auth()->user()->hasPermission(\App\Support\Vocab::permission('manage-privacy')))@include('records._privacy', ['record' => $record])@endif
     @if(app(\App\Research\ShareLinks::class)->mayIssue(auth()->user(), $record))@include('records._share-links', ['record' => $record])@endif
     @module('heritage')@if($canUpdate)@include('records._at-risk', ['record' => $record])@endif @endmodule

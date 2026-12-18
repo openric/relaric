@@ -53,6 +53,7 @@ use App\Research\SavedSearches;
 use App\Research\ShareLinks;
 use App\Rights\Clearances;
 use App\Rights\Embargoes;
+use App\Rights\IcipConsents;
 use App\Scholarship\ResearchLeads;
 use App\Scholarship\Scholarship;
 use App\Search\Meaning;
@@ -130,6 +131,14 @@ Artisan::command('workspace:embargoes', function (Embargoes $embargoes) {
     $this->info("Warned of {$counts['warned']} embargoes ending; told of {$counts['ended']} ended.");
 })->purpose('Warn before an embargo ends, and give notice once one has ended');
 Schedule::command('workspace:embargoes')->dailyAt('06:40')->timezone(config('workspace.timezone'))->withoutOverlapping();
+
+// A community's consent to a record (openric/workspace#19; Heratio's ahg:icip-check-expiry): warn before one ends and
+// give notice once one has; the record is withheld by the embargo set up when the consent was recorded.
+Artisan::command('workspace:icip-consents {--days=90 : Warn of consents ending within this many days}', function (IcipConsents $consents) {
+    $counts = $consents->process(max(1, (int) $this->option('days')));
+    $this->info("Warned of {$counts['warned']} community consents ending; told of {$counts['ended']} ended.");
+})->purpose('Warn before a community\'s consent to a record ends, and give notice once it has');
+Schedule::command('workspace:icip-consents')->dailyAt('06:45')->timezone(config('workspace.timezone'))->withoutOverlapping();
 
 // Share links (roadmap phase 19a, ADR 0017; Heratio's share-link prune): note the links that have expired, and delete
 // links ended a year ago and log rows older than 180 days.

@@ -13,7 +13,7 @@ v: a skos:ConceptScheme ;
     dcterms:title "OpenRiC Workspace Embargo Reasons"@en ;
     dcterms:description "Why a unit of description is under embargo (Heratio's embargo reasons)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
-    skos:hasTopConcept v:donor-restriction, v:copyright, v:privacy, v:legal, v:commercial, v:research, v:cultural, v:security, v:other .
+    skos:hasTopConcept v:donor-restriction, v:copyright, v:privacy, v:legal, v:commercial, v:research, v:cultural, v:security, v:community-consent, v:other .
 
 v:donor-restriction a skos:Concept ;
     skos:inScheme v: ;
@@ -77,3 +77,10 @@ v:other a skos:Concept ;
     skos:prefLabel "Other"@en, "Ander"@af ;
     skos:scopeNote "Not a RiC-O term: kept with the embargo, as Heratio's ahg-extended-rights maps it (mapReasonToEnum)."@en ;
     skos:definition "Another reason, given in the note."@en .
+
+v:community-consent a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Community consent ended"@en ;
+    skos:scopeNote "Not a RiC-O term: kept with the embargo the Workspace puts on a record when a community's consent to it ends or is withdrawn, as Heratio's ahg:icip-check-expiry restricts it (openric/workspace#19)."@en ;
+    skos:definition "The consent of the community it concerns has ended, been withdrawn or been refused; the record is withheld until the consent is renewed."@en .

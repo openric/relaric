@@ -57,6 +57,7 @@ use App\Http\Controllers\HelpController;
 use App\Http\Controllers\HeritageController;
 use App\Http\Controllers\HistoryController;
 use App\Http\Controllers\HomeController;
+use App\Http\Controllers\IcipConsentController;
 use App\Http\Controllers\IdentifierController;
 use App\Http\Controllers\IiifAuthController;
 use App\Http\Controllers\IiifCollectionController;
@@ -1670,6 +1671,12 @@ Route::middleware(['auth', 'active'])->group(function () {
         Route::post('/{embargo}/lift', [EmbargoController::class, 'lift'])->name('lift');
         Route::post('/{embargo}/exceptions', [EmbargoController::class, 'except'])->name('exceptions.add');
         Route::post('/{embargo}/exceptions/{exception}/remove', [EmbargoController::class, 'removeException'])->name('exceptions.remove');
+    });
+    // A community's consent to a record, for Indigenous cultural and intellectual property (openric/workspace#19).
+    Route::prefix('records/{record}/icip-consents')->name('records.icip-consents.')->whereUuid(['record', 'consent'])->group(function () {
+        Route::post('/', [IcipConsentController::class, 'store'])->name('store');
+        Route::post('/{consent}', [IcipConsentController::class, 'update'])->name('update');
+        Route::post('/{consent}/remove', [IcipConsentController::class, 'destroy'])->name('destroy');
     });
     // An entity's own fields, and describing it through a form template (roadmap phase 22b).
     Route::prefix('{kind}/{id}')->where(['kind' => 'records|agents|repositories|accessions|activities', 'id' => '[0-9a-f-]{36}'])->group(function () {
