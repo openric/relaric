@@ -25,6 +25,8 @@
         @if($canUpdate || auth()->user()->may('translate', 'description', $record))
             @include('description._actions', ['subject' => $record, 'editRoute' => 'records.edit', 'required' => 'title'])
         @endif
+        {{-- The relationship graph is drawn from the published catalogue, so it is offered once the description is published (18 Dec 2026). --}}
+        @if($states->contains('published'))<a href="{{ route('discover.graph', ['records', $record->id]) }}" class="button-secondary">{{ __('See it in the relationship graph') }}</a>@endif
         <details class="more">
             <summary class="button-tertiary">{{ __('More') }}</summary>
             <ul>

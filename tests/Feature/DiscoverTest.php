@@ -316,6 +316,10 @@ class DiscoverTest extends TestCase
         $this->assertTrue($dashed->contains(fn ($e) => in_array($other->iri, [$e['source'], $e['target']], true)));
         $this->assertCount(1, $nodes->filter(fn ($n) => $n['id'] === $other->iri), 'drawn once, though it shares the clerk and the date');
         $this->assertTrue($nodes->every(fn ($n) => is_numeric($n['x'] ?? null) && is_numeric($n['y'] ?? null)), 'every node placed');
+        // Staff reach the same graph from the record's own page, once it is published; a closed draft offers none.
+        $graph = route('discover.graph', ['records', $this->item->id]);
+        $this->actingAs($this->editor)->get(route('records.show', $this->item))->assertSee('See it in the relationship graph')->assertSee($graph, false);
+        $this->actingAs($this->editor)->get(route('records.show', $this->closed))->assertDontSee('See it in the relationship graph');
         $this->assertSame($this->item->iri, $data['openric:nodes'][0]['id'], 'the letter first, drawn larger');
         // The picture without JavaScript: shapes, the dashed line and the named line to the date.
         $this->assertGreaterThan(0, $xpath->query('//svg[@role="group"]//polygon')->length);
