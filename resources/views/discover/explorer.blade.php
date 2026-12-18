@@ -113,7 +113,7 @@ form.settings textarea, form.settings input[type=number] { width: 100%; font: in
     'showHidden' => __('Show the names hidden from the view'), 'png' => __('Save this view as a picture'), 'linked' => __('Linked with'), 'loading' => __('Reading the transcript...'),
     'noText' => __('The transcript cannot be read here.'), 'untitled' => __('(untitled)'), 'trail' => __('You came by: '),
 ])
-<script src="{{ asset('vendor/graph/cytoscape.min.js') }}"></script>
+<script src="{{ asset('vendor/graph/cytoscape.min.js').'?v='.@filemtime(public_path('vendor/graph/cytoscape.min.js')) }}"></script>
 <script type="application/json" id="explorer-data">@json($data)</script>
 <script nonce="{{ \Illuminate\Support\Facades\Vite::cspNonce() }}">
 (function () {

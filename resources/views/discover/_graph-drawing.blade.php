@@ -68,8 +68,9 @@
         @if($graph->shared)<span style="white-space: nowrap"><svg width="22" height="10" aria-hidden="true" focusable="false" style="vertical-align: middle"><line x1="1" y1="5" x2="21" y2="5" stroke="currentColor" stroke-dasharray="4 3"></line></svg> {{ __('shares a creator, holder, place or date') }}</span>@endif</p>
     </div>
 
-    <script src="{{ asset('vendor/graph/cytoscape.min.js') }}"></script>
-    <script src="{{ asset('vendor/graph/openric-viewer.umd.js') }}"></script>
+    {{-- Each graph file's address carries its date, so a browser fetches a new viewer as soon as a release brings one (18 Dec 2026). --}}
+    <script src="{{ asset('vendor/graph/cytoscape.min.js').'?v='.@filemtime(public_path('vendor/graph/cytoscape.min.js')) }}"></script>
+    <script src="{{ asset('vendor/graph/openric-viewer.umd.js').'?v='.@filemtime(public_path('vendor/graph/openric-viewer.umd.js')) }}"></script>
     <script nonce="{{ \Illuminate\Support\Facades\Vite::cspNonce() }}">
     (function () {
         var box = document.querySelector('.graph-viewer'), canvas = document.getElementById('graph-canvas'), picture = document.getElementById('graph-picture');
@@ -144,7 +145,7 @@
         // The 3D libraries are large, so they load only when 3D is chosen.
         var load3d = function () {
             if (loaded3d) return loaded3d;
-            var urls = [@json(asset('vendor/graph/three.min.js')), @json(asset('vendor/graph/three-spritetext.min.js')), @json(asset('vendor/graph/3d-force-graph.min.js'))];
+            var urls = [@json(asset('vendor/graph/three.min.js').'?v='.@filemtime(public_path('vendor/graph/three.min.js'))), @json(asset('vendor/graph/three-spritetext.min.js').'?v='.@filemtime(public_path('vendor/graph/three-spritetext.min.js'))), @json(asset('vendor/graph/3d-force-graph.min.js').'?v='.@filemtime(public_path('vendor/graph/3d-force-graph.min.js')))];
             loaded3d = urls.reduce(function (p, url) { return p.then(function () { return new Promise(function (ok, fail) {
                 var s = document.createElement('script'); s.src = url; s.onload = ok; s.onerror = fail; document.head.appendChild(s); }); }); }, Promise.resolve());
             return loaded3d;
