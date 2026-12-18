@@ -35,3 +35,15 @@ An own field appears on the edit page of each description of its kind, under **M
 A form template lists the fields a form shows, in order; a field left out is not on the form. Use one to give a photograph collection a short form, or a series of council minutes the fields it always needs.
 
 Each template applies where its assignments say: to a level of description, a repository, or a collection by its persistent IRI and, if you choose, everything inside it. Where more than one could apply, the one with the lowest priority number wins. One template can be the default for a kind of description, used where no other applies.
+
+## Moving fields and templates to another Workspace
+
+An administrator can copy your own fields and form templates to another Workspace, or keep a copy, from the server's command line:
+
+    php artisan workspace:forms:export forms.json
+    php artisan workspace:forms:import forms.json --as=admin@example.org --dry-run
+    php artisan workspace:forms:import forms.json --as=admin@example.org
+
+`--dry-run` lists what would be created and what clashes, and changes nothing. Nothing already there is overwritten: a field whose key is taken, or a template whose name is taken, is left out and named in the list. Add `--rename` to bring in a template whose name is taken as "name (imported)". A field tied to a vocabulary comes in only where that vocabulary is installed, and a template that shows a field neither installation has is left out.
+
+A template's assignments name records of the Workspace it came from, so they stay behind: assign the template again after importing it. An imported template is never made the default. Where there is more than one institution, name yours with `--institution=` on export.

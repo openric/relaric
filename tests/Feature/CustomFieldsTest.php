@@ -143,4 +143,59 @@ class CustomFieldsTest extends TestCase
         $this->assertSame(['Minute book, 1902', 'Council meetings.', '3'], [$file->described('title', ['en']), $file->described('scope-and-content', ['en']),
             CustomFields::text(app(CustomFields::class)->values($file)['box_number']->first())]);
     }
+
+    public function test_fields_and_templates_move_to_another_institution_by_a_bundle_and_nothing_there_is_overwritten(): void
+    {
+        // openric/workspace#19, after Heratio's ahg:forms-export and ahg:forms-import.
+        $levels = Vocabulary::where('iri', 'https://workspace.openric.org/vocab/level-of-description/')->sole();
+        $this->define(['label' => 'Box number', 'field_type' => 'number', 'is_required' => 1, 'field_group' => 'Location']);
+        $this->define(['label' => 'Level kept', 'field_type' => 'concept', 'vocabulary_id' => $levels->id]);
+        $this->actingAs($this->officer)->post(route('custom-fields.templates.store'), ['entity_table' => 'record_resources', 'name' => 'Minute books', 'is_default' => 1,
+            'fields' => [['target' => 'title'], ['target' => 'custom:box_number', 'label' => 'Box', 'section_name' => 'Where']],
+            'assignments' => [['collection_iri' => $this->fonds->iri, 'priority' => 10]]])->assertRedirect();
+        $file = tempnam(sys_get_temp_dir(), 'forms');
+        $this->artisan('workspace:forms:export', ['file' => $file, '--institution' => $this->institution->id])->assertSuccessful();
+        $bundle = json_decode(file_get_contents($file), true);
+        $this->assertSame('openric-workspace-forms', $bundle['format']);
+        $this->assertSame(['box_number', 'level_kept'], array_column($bundle['fields'], 'field_key'));
+        $this->assertSame($levels->iri, $bundle['fields'][1]['vocabulary'], 'a vocabulary travels by IRI');
+        $this->assertArrayNotHasKey('assignments', $bundle['templates'][0], 'assignments name this installation\'s own records');
+
+        $other = Institution::create(['name' => 'Hillside Archives', 'base_iri' => 'https://hillside.example.org']);
+        app(RoleService::class)->seedDefaults($other);
+        $admin = app(AccountService::class)->create($other, 'Admin', 'admin@hillside.example.org', 'correct horse battery staple');
+        app(AccountService::class)->grantTemplateRole($admin, 'administrator');
+        $this->artisan('workspace:forms:import', ['file' => $file, '--as' => 'admin@hillside.example.org', '--dry-run' => true])
+            ->expectsOutputToContain('Dry run: 3 would be created')->assertSuccessful();
+        $this->assertSame(0, CustomFieldDefinition::where('institution_id', $other->id)->count(), 'a dry run changes nothing');
+        $this->artisan('workspace:forms:import', ['file' => $file, '--as' => 'admin@hillside.example.org'])->expectsOutputToContain('3 created.')->assertSuccessful();
+        $box = CustomFieldDefinition::where(['institution_id' => $other->id, 'field_key' => 'box_number'])->sole();
+        $this->assertTrue($box->is_required);
+        $this->assertSame('Location', $box->field_group);
+        $this->assertSame($levels->id, CustomFieldDefinition::where(['institution_id' => $other->id, 'field_key' => 'level_kept'])->sole()->vocabulary_id);
+        $template = FormTemplate::where('institution_id', $other->id)->sole();
+        $this->assertFalse($template->is_default, 'an imported template never displaces the default');
+        $this->assertSame(0, $template->assignments()->count());
+        $this->assertSame(['title', 'custom:box_number'], $template->fields()->orderBy('sort_order')->pluck('target')->all());
+        $this->assertSame('Box', $template->fields()->where('target', 'custom:box_number')->sole()->label);
+
+        // Again: everything clashes and is kept; with --rename the template is added beside the first.
+        $box->update(['label' => 'Changed here']);
+        $this->artisan('workspace:forms:import', ['file' => $file, '--as' => 'admin@hillside.example.org'])->expectsOutputToContain('0 created.')->assertSuccessful();
+        $this->assertSame('Changed here', $box->fresh()->label, 'nothing there is overwritten');
+        $this->artisan('workspace:forms:import', ['file' => $file, '--as' => 'admin@hillside.example.org', '--rename' => true])->expectsOutputToContain('1 created.')->assertSuccessful();
+        $this->assertTrue(FormTemplate::where(['institution_id' => $other->id, 'name' => 'Minute books (imported)'])->exists());
+
+        // A template that shows a field neither here nor in the bundle is refused; a file that is no bundle is refused.
+        $bundle['fields'] = [];
+        $bundle['templates'][0]['name'] = 'Needs a missing field';
+        $third = Institution::create(['name' => 'Valley Archives', 'base_iri' => 'https://valley.example.org']);
+        app(RoleService::class)->seedDefaults($third);
+        app(AccountService::class)->grantTemplateRole(app(AccountService::class)->create($third, 'Admin', 'admin@valley.example.org', 'correct horse battery staple'), 'administrator');
+        file_put_contents($file, json_encode($bundle));
+        $this->artisan('workspace:forms:import', ['file' => $file, '--as' => 'admin@valley.example.org'])->expectsOutputToContain('refuse')->expectsOutputToContain('0 created.')->assertSuccessful();
+        file_put_contents($file, json_encode(['templates' => []]));
+        $this->artisan('workspace:forms:import', ['file' => $file, '--as' => 'admin@valley.example.org'])->assertFailed();
+        @unlink($file);
+    }
 }
