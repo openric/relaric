@@ -107,7 +107,7 @@
                         var centre = handle.getElementById(node.id).position(), fresh = nodes.filter(function (n) { return !have[n.id]; });
                         var els = fresh.map(function (n, i) {
                             var a = 2 * Math.PI * i / Math.max(fresh.length, 1);
-                            return { group: 'nodes', data: { id: n.id, label: String(n.label || '').substring(0, 30), type: n.type, colour: OpenricViewer.getColour(n), shape: OpenricViewer.getShape(n), size: 28, atomUrl: n.atomUrl || null },
+                            return { group: 'nodes', data: { id: n.id, label: String(n.label || '').substring(0, 30), type: n.type, colour: OpenricViewer.getColour(n), shape: OpenricViewer.getShape(n), icon: OpenricViewer.getIcon ? OpenricViewer.getIcon(n, OpenricViewer.getColour(n)) : null, size: 34, atomUrl: n.atomUrl || null },
                                 position: { x: centre.x + 140 * Math.cos(a), y: centre.y + 140 * Math.sin(a) } };
                         });
                         var linked = {}; handle.edges().forEach(function (e) { linked[e.data('source') + ' ' + e.data('target')] = true; });
@@ -155,7 +155,7 @@
             closeMenu(); handle = null; canvas.innerHTML = '';
             canvas.hidden = mode === 'picture'; picture.hidden = mode !== 'picture';
             if (mode === '2d') {
-                handle = OpenricViewer.init2D(canvas, data, { focus: data['openric:nodes'][0] && data['openric:nodes'][0].id, edgeFontSize: '9px' });
+                handle = OpenricViewer.init2D(canvas, data, { focus: data['openric:nodes'][0] && data['openric:nodes'][0].id, edgeFontSize: '9px', nodeSize: 34 });
                 if (handle && handle.fit) {
                     handle.resize(); handle.fit(undefined, 30);
                     handle.on('tap cxttap taphold', 'node', function (evt) { menuFor(evt.target.data(), evt.renderedPosition); });
