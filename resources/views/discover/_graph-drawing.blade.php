@@ -167,7 +167,7 @@
             document.getElementById('graph-key').hidden = mode === 'picture';
             controls.querySelectorAll('[data-act="in"], [data-act="out"]').forEach(function (b) { b.hidden = mode !== '2d'; });
             if (mode === '3d') load3d().then(function () {
-                handle = OpenricViewer.init3D(canvas, data, { onNodeClick: function (node) { menuFor(node, pointer); } });
+                handle = OpenricViewer.init3D(canvas, data, { focus: data['openric:nodes'][0] && data['openric:nodes'][0].id, onNodeClick: function (node) { menuFor(node, pointer); } });
                 if (handle && handle.onNodeRightClick) handle.onNodeRightClick(function (node) { menuFor(node, pointer); });
                 if (handle && handle.onEngineStop) handle.onEngineStop(function () { handle.zoomToFit(400, 20); });
             }, function () { show('picture'); });
