@@ -16,7 +16,6 @@ use App\Federation\SparnaturalConfig;
 use App\Federation\TripleStore;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Cache;
-use Illuminate\Support\Facades\Http;
 use Illuminate\View\View;
 use Symfony\Component\HttpFoundation\Response;
 use Throwable;
@@ -56,7 +55,7 @@ class SparqlController extends Controller
         $accept = (string) $request->header('Accept', 'application/sparql-results+json');
         $timeout = (int) config('workspace.sparql.timeout_seconds');
         try {
-            $answer = Http::timeout($timeout + 5)->withHeaders(['Accept' => $accept])->asForm()
+            $answer = TripleStore::client($timeout + 5)->withHeaders(['Accept' => $accept])->asForm()
                 ->post(TripleStore::dataset().'/query', ['query' => $query, 'timeout' => $timeout * 1000,
                     // Each entity is a named graph of its own (TripleStore), so a query that names no graph is asked of all of
                     // them together, Jena's union graph; the dataset's own default graph is empty. A query with FROM or GRAPH
@@ -100,7 +99,7 @@ class SparqlController extends Controller
         $endpoint = route('api.sparql');
         $triples = Cache::remember('sparql-info-triples', now()->addMinutes(10), function (): ?int {
             try {
-                $answer = Http::timeout(30)->withHeaders(['Accept' => 'application/sparql-results+json'])->asForm()
+                $answer = TripleStore::client(30)->withHeaders(['Accept' => 'application/sparql-results+json'])->asForm()
                     ->post(TripleStore::dataset().'/query', ['query' => 'SELECT (COUNT(*) AS ?n) WHERE { ?s ?p ?o }', 'default-graph-uri' => TripleStore::UNION_GRAPH]);
 
                 return $answer->successful() ? (int) ($answer->json('results.bindings.0.n.value') ?? 0) : null;

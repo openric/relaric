@@ -210,7 +210,16 @@ class TripleStore
 
     private function http(): PendingRequest
     {
-        $http = Http::timeout(60);
+        return self::client(60);
+    }
+
+    /**
+     * A request to the store with its login, for queries as well as updates: since 16 December 2026 the store refuses an
+     * unsigned query on the Workspace's dataset, so /sparql and Explore the graph answered 401 without it.
+     */
+    public static function client(int $timeout): PendingRequest
+    {
+        $http = Http::timeout($timeout);
 
         return config('workspace.sparql.user') ? $http->withBasicAuth((string) config('workspace.sparql.user'), (string) config('workspace.sparql.password')) : $http;
     }

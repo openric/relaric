@@ -63,6 +63,8 @@ class SparqlAndResourceSyncTest extends TestCase
         config(['workspace.sparql.url' => 'http://fuseki.test:3030', 'workspace.sparql.dataset' => 'openric-workspace', 'workspace.sparql.user' => 'admin', 'workspace.sparql.password' => 'secret']);
         Http::fake(function (ClientRequest $request) {
             parse_str((string) parse_url($request->url(), PHP_URL_QUERY), $query);
+            // Every request carries the store's login, queries included: since 16 December 2026 the store refuses an unsigned query.
+            $this->assertSame('Basic '.base64_encode('admin:secret'), $request->header('Authorization')[0] ?? null);
             if (str_ends_with((string) parse_url($request->url(), PHP_URL_PATH), '/query')) {
                 if (str_contains((string) ($request->data()['query'] ?? ''), '?s ?p ?o . ?s a ?a')) {
                     return Http::response(['results' => ['bindings' => array_map(fn ($l) => array_map(fn ($v) => ['type' => 'uri', 'value' => 'https://www.ica.org/standards/RiC/ontology#'.$v],
@@ -77,7 +79,6 @@ class SparqlAndResourceSyncTest extends TestCase
                 return Http::response(['head' => ['vars' => ['g']], 'results' => ['bindings' => array_map(fn ($g) => ['g' => ['type' => 'uri', 'value' => $g]], $this->held)]], 200,
                     ['Content-Type' => 'application/sparql-results+json']);
             }
-            $this->assertSame('Basic '.base64_encode('admin:secret'), $request->header('Authorization')[0] ?? null);
             if ($request->method() === 'GET') {
                 return isset($this->stored[$query['graph']]) ? Http::response($this->stored[$query['graph']], 200) : Http::response('', 404);
             }
