@@ -18,6 +18,9 @@ use App\Description\DateService;
 use App\Description\PublicationService;
 use App\Description\RecordService;
 use App\Description\RepositoryService;
+use App\Exchange\Import\EntityDraft;
+use App\Exchange\Import\Report;
+use App\Exchange\Import\RicReader;
 use App\Models\Agent;
 use App\Models\Import;
 use App\Models\Institution;
@@ -175,6 +178,23 @@ class PortabilityTest extends TestCase
         $this->actingAs($this->editor)->post('/imports', ['file' => UploadedFile::fake()->createWithContent('bad.ttl', '<not turtle'), 'format' => 'ric-o', 'language' => 'en',
             'repository' => $this->holder->id]);
         $this->assertSame('rejected', collect(Import::where('file_name', 'bad.ttl')->sole()->report['issues'])->first()['kind'] ?? null, 'a file that is not RDF is refused whole');
+    }
+
+    public function test_a_repositorys_access_conditions_come_back_from_its_access_rule(): void
+    {
+        // Spec v0.63.0 removed rico:conditionsOfAccess on a repository: the text travels only in the Rule it is regulated by.
+        $graph = <<<'TTL'
+            @prefix rico: <https://www.ica.org/standards/RiC/ontology#> .
+            <https://elsewhere.example.org/repository/5> a rico:CorporateBody ; rico:name "Hillside Archives"@en ;
+                rico:isOrWasHolderOf <https://elsewhere.example.org/record/5> ;
+                rico:isOrWasRegulatedBy [ a rico:Rule ; rico:title "Conditions of access"@en ;
+                    rico:hasOrHadRuleType <https://openric.org/vocab/rule-type/access-rule> ; rico:generalDescription "By appointment only."@en ] .
+            <https://elsewhere.example.org/record/5> a rico:RecordSet ; rico:title "Hillside papers"@en ; rico:identifier "HP" ;
+                rico:hasOrHadHolder <https://elsewhere.example.org/repository/5> .
+            TTL;
+        $drafts = app(RicReader::class)->read($graph, 'en', new Report);
+        $repository = collect($drafts)->first(fn ($d) => $d instanceof EntityDraft && $d->table === 'repositories');
+        $this->assertSame('By appointment only.', $repository?->values['en']['access-conditions'] ?? null);
     }
 
     public function test_the_dataset_descriptor_and_the_change_feed(): void

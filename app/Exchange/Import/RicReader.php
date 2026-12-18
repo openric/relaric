@@ -255,6 +255,15 @@ class RicReader
         foreach (JsonLd::REPOSITORY_TEXT as $notation => $property) {
             $this->strings($node, $property, fn ($lang, $text) => $draft->value($lang, $notation, $text));
         }
+        // Its conditions of access as a Rule it is regulated by (ISDIAH 5.4.2, mapping 7.4), the only form since spec v0.63.0;
+        // a file written before then may also carry them as rico:conditionsOfAccess, read above.
+        foreach ($this->resources($node, 'rico:isOrWasRegulatedBy') as $rule) {
+            $type = $rule->getResource('<'.self::RICO.'hasOrHadRuleType>')?->getUri() ?? $this->first($rule, 'rico:hasOrHadRuleType', false);
+            if ($rule->isBNode() && $type === 'https://openric.org/vocab/rule-type/access-rule') {
+                $this->nodes[$rule->getUri()] = true;
+                $this->strings($rule, 'rico:generalDescription', fn ($lang, $text) => $draft->values[$lang]['access-conditions'] ?? $draft->value($lang, 'access-conditions', $text));
+            }
+        }
         if ($contact = $this->resource($node, 'openricx:contact')) {
             $this->nodes[$contact->getUri()] = true;
             foreach (self::CONTACT as $property => $field) {
