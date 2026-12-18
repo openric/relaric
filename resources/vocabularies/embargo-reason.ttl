@@ -81,6 +81,6 @@ v:other a skos:Concept ;
 v:community-consent a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Community consent ended"@en ;
+    skos:prefLabel "Community consent ended"@en, "Gemeenskapstoestemming beëindig"@af ;
     skos:scopeNote "Not a RiC-O term: kept with the embargo the Workspace puts on a record when a community's consent to it ends or is withdrawn, as Heratio's ahg:icip-check-expiry restricts it (openric/workspace#19)."@en ;
     skos:definition "The consent of the community it concerns has ended, been withdrawn or been refused; the record is withheld until the consent is renewed."@en .

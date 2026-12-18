@@ -140,6 +140,7 @@ use App\Retention\EmailCaptures;
 use App\Retention\FilePlan;
 use App\Retention\RetentionService;
 use App\Rights\Embargoes;
+use App\Rights\IcipConsents;
 use App\Rights\RightsService;
 use App\Scholarship\ResearchLeads;
 use App\Site\Articles;
@@ -278,6 +279,7 @@ class AccessMatrixTest extends TestCase
         $make('role', fn () => app(RoleService::class)->create($institution, ['en' => ['name' => 'Volunteers']], null, null, $admin));
         $make('api key', fn () => app(ApiKeyService::class)->issue($admin, 'Harvester', ['read'], null, null, $admin)[0]);
         $make('embargo', fn () => app(Embargoes::class)->impose($fonds, ['type' => 'full', 'reason' => 'privacy'], false, $admin));
+        $make('community consent', fn () => app(IcipConsents::class)->record($fonds, ['community_id' => $this->objects['Agent']->id, 'status' => 'granted'], $admin));
         $make('report', fn () => [$report = app(ReportBuilder::class)->create($admin, ['name' => 'Holdings', 'source' => 'record']), app(ReportBuilder::class)->addSection($report, 'text', ['title' => 'Notes'])]);
         $make('workflow', fn () => [$flow = app(WorkflowService::class)->saveWorkflow($institution, null, ['name' => 'Description review'], $admin),
             app(WorkflowService::class)->saveStep($flow, null, ['name' => 'Check'], $admin), app(WorkflowService::class)->start($letter, $admin, $flow)]);

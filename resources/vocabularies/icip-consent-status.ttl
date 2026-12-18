@@ -19,20 +19,20 @@ v: a skos:ConceptScheme ;
 v:granted a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Granted"@en ;
+    skos:prefLabel "Granted"@en, "Toegestaan"@af ;
     skos:scopeNote "Not a RiC-O term: kept with the record and not exported, as community protocols are (ADR 0008)."@en ;
     skos:definition "The community consents to the record being made available, until the end date if one is given."@en .
 
 v:refused a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Refused"@en ;
+    skos:prefLabel "Refused"@en, "Geweier"@af ;
     skos:scopeNote "Not a RiC-O term: kept with the record and not exported, as community protocols are (ADR 0008)."@en ;
     skos:definition "The community does not consent; the record is withheld from the public."@en .
 
 v:withdrawn a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Withdrawn"@en ;
+    skos:prefLabel "Withdrawn"@en, "Teruggetrek"@af ;
     skos:scopeNote "Not a RiC-O term: kept with the record and not exported, as community protocols are (ADR 0008)."@en ;
     skos:definition "The community has withdrawn the consent it gave; the record is withheld from the public."@en .
