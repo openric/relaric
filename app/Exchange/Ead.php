@@ -388,7 +388,8 @@ class Ead
             $x->endElement();
         }
 
-        $points = $this->view->accessPoints($unit);
+        // Only those with a name to write: an element with none of them in it is not valid.
+        $points = array_map(fn ($relations) => $relations->filter(fn ($relation) => $this->view->label($relation->other) !== null), $this->view->accessPoints($unit));
         if ($points['subjects']->isNotEmpty() || $points['places']->isNotEmpty() || $points['names']->isNotEmpty() || $points['genres']->isNotEmpty()) {
             $x->startElement('controlaccess');
             foreach ($points['subjects'] as $relation) {

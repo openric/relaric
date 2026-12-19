@@ -13,11 +13,10 @@ namespace App\Http\Controllers;
 use App\Api\JsonLd;
 use App\Api\PublicCatalogue;
 use App\Description\Bcp47;
-use App\Description\EacCpf;
 use App\Description\RecordService;
+use App\Exchange\ContextPackage;
 use App\Exchange\DescriptionCsv;
 use App\Exchange\DublinCore;
-use App\Exchange\EacF;
 use App\Exchange\Ead;
 use App\Exchange\ExportLoss;
 use App\Exchange\ExportView;
@@ -25,17 +24,21 @@ use App\Exchange\Mets;
 use App\Exchange\Mods;
 use App\Exchange\Premis;
 use App\Http\Controllers\Api\DiscoveryController;
+use App\Jobs\ExportContexts;
+use App\Jobs\JobsService;
 use App\Models\Activity;
-use App\Models\Agent;
 use App\Models\Institution;
 use App\Models\RecordResource;
 use App\Models\Repository;
 use App\Relations\EntityKinds;
 use Illuminate\Http\JsonResponse;
+use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
 use Illuminate\Http\Response;
+use Illuminate\Support\Facades\Storage;
 use Illuminate\View\View;
 use Symfony\Component\HttpFoundation\BinaryFileResponse;
+use Symfony\Component\HttpFoundation\StreamedResponse;
 
 class ExportController extends Controller
 {
@@ -139,36 +142,41 @@ class ExportController extends Controller
     }
 
     /**
-     * Every authority record the account may read as EAC-CPF, or every activity as EAC-F, one file each in a ZIP that
-     * the import takes back (roadmap phase 11a).
+     * Every authority record as EAC-CPF, or every activity as EAC-F, in a ZIP: a small catalogue's at once, a larger
+     * one's in the background, which takes longer than a page may (App\Exchange\ContextPackage).
      */
-    public function contexts(Request $request, string $format): BinaryFileResponse
+    public function contexts(Request $request, string $format): BinaryFileResponse|RedirectResponse
     {
         $user = $request->user();
         abort_unless($user->mayAnywhere('read', 'authority'), 403);
-        [$class, $exporter, $usable] = $format === 'eac-cpf' ? [Agent::class, app(EacCpf::class), fn (Agent $a) => EacCpf::exportable($a)]
-            : [Activity::class, app(EacF::class), fn () => true];
-        $path = tempnam(sys_get_temp_dir(), 'eac');
-        $lost = [];
-        $view = new ExportView($user, true);
-        $zip = new \ZipArchive;
-        $zip->open($path, \ZipArchive::OVERWRITE);
-        $class::where('institution_id', $user->institution_id)->whereNull('deleted_at')
-            ->when($class === Agent::class, fn ($q) => $q->whereNull('merged_into_id'))->orderBy('id')
-            ->chunk(200, function ($entities) use ($zip, $exporter, $usable, $user, $format, $view, &$lost) {
-                foreach ($entities as $entity) {
-                    if ($usable($entity) && $user->may('read', 'authority', $entity)) {
-                        $zip->addFromString($format.'-'.$entity->id.'.xml', $xml = $exporter->export($entity));
-                        $lost = [...$lost, ...$this->loss->ofEach($xml, [$entity], $view)];
-                    }
-                }
-            });
-        // What the files leave out, beside them (roadmap phase 23).
-        $zip->numFiles > 0 ? $zip->addFromString('left-out.csv', ExportLoss::csv($lost)) : $zip->addFromString('README.txt', 'Nothing to export.');
-        $zip->close();
+        $package = app(ContextPackage::class);
+        if ($package->count($user, $format) <= config('workspace.context_export_at_once')) {
+            $package->write($user, $format, $path = tempnam(sys_get_temp_dir(), 'eac'));
 
-        return response()->download($path, ($format === 'eac-cpf' ? 'authority-records' : 'activities').'-'.$format.'-'.now()->format('Y-m-d').'.zip',
-            ['Content-Type' => 'application/zip'])->deleteFileAfterSend();
+            return response()->download($path, ContextPackage::filename($format), ['Content-Type' => 'application/zip'])->deleteFileAfterSend();
+        }
+        // An address opened starts no work: only the button does.
+        if ($request->isMethodSafe()) {
+            return redirect()->route($format === 'eac-cpf' ? 'agents.index' : 'activities.index')
+                ->with('status', __('This export is too large to download at once. Use the export button on this page, and it is made in the background.'));
+        }
+        $job = app(JobsService::class)->create($user->institution_id, 'context-export',
+            $format === 'eac-cpf' ? __('Every authority record as EAC-CPF') : __('Every activity as EAC-F'), $user);
+        ExportContexts::dispatch($job->id, $format);
+
+        return redirect()->route('jobs.show', $job)->with('status', __('The export is being made. Download it here when it is done.'));
+    }
+
+    /** A package a job made: for the account that asked alone, as it holds what that account may read. */
+    public function contextsFile(Request $request, string $job): StreamedResponse
+    {
+        $user = $request->user();
+        $found = app(JobsService::class)->find($user->institution_id, $job);
+        abort_unless($found?->user_id === $user->id && $found->hasStatus('completed') && $user->mayAnywhere('read', 'authority'), 404);
+        $format = (string) ($found->output['format'] ?? '');
+        abort_unless(isset(ContextPackage::FORMATS[$format]) && Storage::disk('local')->exists(ContextPackage::path($found)), 404);
+
+        return Storage::disk('local')->download(ContextPackage::path($found), ContextPackage::filename($format), ['Content-Type' => 'application/zip']);
     }
 
     /** Drafts only when asked for and the account may see the drafts of every unit the export holds. */

@@ -1699,7 +1699,8 @@ Route::middleware(['auth', 'active'])->group(function () {
     });
 
     // Every authority record as EAC-CPF, or every activity as EAC-F, in a ZIP (roadmap phase 11a); the controller checks read.
-    Route::get('/exports/{format}.zip', [ExportController::class, 'contexts'])->where('format', 'eac-cpf|eac-f')->name('exports.contexts');
+    Route::match(['get', 'post'], '/exports/{format}.zip', [ExportController::class, 'contexts'])->where('format', 'eac-cpf|eac-f')->name('exports.contexts');
+    Route::get('/jobs/{job}/package.zip', [ExportController::class, 'contextsFile'])->whereUuid('job')->name('exports.contexts.file');
 
     // The workflow (roadmap phase 10a; Heratio's ahg-workflow, PSIS's ahgWorkflowPlugin): every signed-in account has
     // its tasks; working one needs update on its record; workflows and steps need Manage workflows (the controller checks).

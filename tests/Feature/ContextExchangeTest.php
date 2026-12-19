@@ -20,6 +20,7 @@ use App\Description\RepositoryService;
 use App\Exchange\EacF;
 use App\Models\Activity;
 use App\Models\Agent;
+use App\Models\BackgroundJob;
 use App\Models\Concept;
 use App\Models\Import;
 use App\Models\Institution;
@@ -33,6 +34,7 @@ use DOMDocument;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Http\UploadedFile;
 use Illuminate\Support\Facades\DB;
+use Illuminate\Support\Facades\Storage;
 use Tests\TestCase;
 
 class ContextExchangeTest extends TestCase
@@ -211,6 +213,35 @@ class ContextExchangeTest extends TestCase
         $this->assertTrue($issues->contains(fn ($i) => $i['location'] === 'notes.xml' && $i['kind'] === 'rejected'));
         $this->assertSame(2, Agent::count(), 'a dry run writes nothing');
         $this->actingAs($this->editor)->get('/exports/eac-f.zip')->assertOk();
+    }
+
+    public function test_a_large_export_is_made_in_the_background_for_the_account_that_asked(): void
+    {
+        $this->relations();
+        Storage::fake('local');
+        config(['workspace.context_export_at_once' => 1]);
+        $this->actingAs($this->editor)->get('/exports/eac-cpf.zip')->assertRedirect(route('agents.index'));
+        $this->assertSame(0, BackgroundJob::count(), 'opening the address starts no work');
+        $this->actingAs($this->editor)->post('/exports/eac-cpf.zip');
+        $job = BackgroundJob::sole();
+        $this->assertSame(['completed', 2], [$job->status->notation, $job->output['records'] ?? $job->error_message]);
+        $this->actingAs($this->editor)->get(route('jobs.show', $job))->assertOk()->assertSee('Download the export (ZIP)');
+        $file = $this->actingAs($this->editor)->get(route('exports.contexts.file', $job))->assertOk()->streamedContent();
+        file_put_contents($path = tempnam(sys_get_temp_dir(), 'zip'), $file);
+        $archive = new \ZipArchive;
+        $archive->open($path);
+        $this->assertSame(3, $archive->numFiles, 'two records and what they leave out');
+
+        // Another account of the institution, even one that sees every job, does not receive what this one may read.
+        $admin = app(AccountService::class)->create($this->institution, 'Admin', 'admin@example.org', 'correct horse battery staple');
+        app(AccountService::class)->grantTemplateRole($admin, 'administrator');
+        $this->actingAs($admin)->get(route('jobs.show', $job))->assertOk()->assertDontSee('Download the export (ZIP)');
+        $this->actingAs($admin)->get(route('exports.contexts.file', $job))->assertNotFound();
+
+        $this->travel(8)->days();
+        $this->artisan('workspace:exports:prune')->assertSuccessful();
+        $this->actingAs($this->editor)->get(route('exports.contexts.file', $job))->assertNotFound();
+        $this->actingAs($this->editor)->get(route('jobs.show', $job))->assertOk()->assertSee('The export is no longer kept.');
     }
 
     public function test_an_authority_record_and_an_activity_say_what_eac_leaves_out(): void

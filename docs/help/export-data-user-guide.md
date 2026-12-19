@@ -41,7 +41,7 @@ A short value can be found by chance elsewhere in the file, so a list can miss s
 ## Many at once
 
 - **Every archival description** (`/records/export`): the catalogue, or one repository's part of it, as CSV in AtoM's columns, with a row for each language a unit is described in.
-- **Every authority record as EAC-CPF**, or **every activity as EAC-F**, in a ZIP.
+- **Every authority record as EAC-CPF**, or **every activity as EAC-F**, in a ZIP, from the button at the top of their lists. Up to 100 records download at once. A larger export is made in the background: its page under **Jobs** refreshes itself and offers the download when it is done, to you alone, for seven days.
 - **Every accession as CAAIS**, from the accessions list.
 - A **vocabulary** as SKOS, from its page.
 - An **authority record** alone as EAC-CPF, from its page.

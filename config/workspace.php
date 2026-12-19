@@ -10,6 +10,10 @@ return [
     // conformance/README.md). Raised only together with the conformance matrix.
     'openric_spec_version' => '0.61.13',
 
+    // The most authority records or activities an export of them all writes while the person waits; more are written by
+    // a background job (App\Exchange\ContextPackage).
+    'context_export_at_once' => 100,
+
     // Where the front page sends a visitor who is not signed in, as a full address; empty for the public catalogue.
     'website_url' => env('WORKSPACE_WEBSITE_URL', ''),
 

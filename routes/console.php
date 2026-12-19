@@ -16,6 +16,7 @@ use App\Description\WorkflowSlaService;
 use App\Dois\DataciteEvents;
 use App\Dois\FundingImport;
 use App\Dois\RecordDois;
+use App\Exchange\ContextPackage;
 use App\Federation\Discovery;
 use App\Federation\FederatedSearch;
 use App\Federation\Harvest;
@@ -83,6 +84,12 @@ Artisan::command('workspace:access-requests:expire', function (AccessRequestServ
     $this->line($requests->expire().' access requests expired.');
 })->purpose('Mark approved access requests whose time is over as expired');
 Schedule::command('workspace:access-requests:expire')->hourly();
+
+// Exports of every authority record or activity are kept a week, then removed, each night.
+Artisan::command('workspace:exports:prune', function () {
+    $this->line(ContextPackage::prune().' exports past their week removed.');
+})->purpose('Remove the exports of every authority record or activity made more than a week ago');
+Schedule::command('workspace:exports:prune')->dailyAt('03:55')->timezone(config('workspace.timezone'))->withoutOverlapping();
 
 // Usage statistics (roadmap phase 8): each hour, the events of today and yesterday are counted again into the daily
 // counts the statistics read, as PSIS's aggregateDaily, and events past the retention period are removed; the counts stay.

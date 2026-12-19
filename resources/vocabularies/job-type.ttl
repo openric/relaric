@@ -70,3 +70,10 @@ v:lens-run a skos:Concept ;
     skos:prefLabel "Running a lens"@en, "Laat 'n lens loop"@af ;
     skos:scopeNote "Operational: the work of a background job, not part of any RiC description."@en ;
     skos:definition "Following the relations a contextual lens names, for who asked, and keeping what it found as a result (ADR 0026)."@en .
+
+v:context-export a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Exporting authority records or activities"@en, "Voer gesagsrekords of aktiwiteite uit"@af ;
+    skos:scopeNote "Operational: the work of a background job, not part of any RiC description."@en ;
+    skos:definition "Writing every authority record as EAC-CPF, or every activity as EAC-F, into one ZIP for the account that asked."@en .

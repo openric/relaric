@@ -20,6 +20,11 @@
             @if($job->subject_table === 'instantiations' && ($instantiation = \App\Models\Instantiation::find($job->subject_id)))<tr><th scope="row">{{ __('Instantiation') }}</th><td><a href="{{ \App\Relations\EntityKinds::route($instantiation) }}">{{ \App\Relations\EntityKinds::label($instantiation) }}</a></td></tr>@endif
         </tbody>
     </table>
+    @if($job->type->notation === 'context-export' && $job->hasStatus('completed') && $job->user_id === auth()->id())
+        @if(\Illuminate\Support\Facades\Storage::disk('local')->exists(\App\Exchange\ContextPackage::path($job)))
+            <p><a href="{{ route('exports.contexts.file', $job) }}">{{ __('Download the export (ZIP)') }}</a> <small>{{ trans_choice('Kept for :count day.|Kept for :count days.', \App\Exchange\ContextPackage::KEPT_DAYS) }}</small></p>
+        @else<p>{{ __('The export is no longer kept. Ask for it again from its list.') }}</p>@endif
+    @endif
     @if($job->output)
         <h2>{{ __('Output') }}</h2>
         <table><tbody>@foreach($job->output as $key => $value)<tr><th scope="row">{{ $key }}</th><td>{{ is_scalar($value) ? var_export($value, true) : json_encode($value) }}</td></tr>@endforeach</tbody></table>

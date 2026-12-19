@@ -137,6 +137,19 @@ class ExportTest extends TestCase
         }
     }
 
+    public function test_a_unit_whose_linked_terms_have_no_published_name_is_still_valid(): void
+    {
+        // Found on live data: the only access point had no name this export may give, and left an empty controlaccess.
+        $place = app(PlaceService::class)->create($this->institution, 'Unpublished Town', 'en');
+        app(RelationService::class)->create($place, 'place', $this->series, [], $this->editor);
+        foreach (['ead' => 'ead2002.xsd', 'ead3' => 'ead3.xsd'] as $format => $schema) {
+            $xml = $this->actingAs($this->editor)->get("/records/{$this->series->id}/export/$format")->assertOk()->getContent();
+            $this->assertValid($xml, $schema);
+            $this->assertStringNotContainsString('controlaccess', $xml);
+            $this->assertStringNotContainsString('Unpublished Town', $xml);
+        }
+    }
+
     public function test_a_repository_without_an_isil_gives_no_agency_code(): void
     {
         // Found on live data: a local identifier is not an ISO 15511 code, and EAD 2002 refuses one with a slash.

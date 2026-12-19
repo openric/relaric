@@ -59,13 +59,25 @@ class ExportLoss
     public static function csv(array $rows): string
     {
         $out = fopen('php://temp', 'r+');
-        fputcsv($out, ['entity', 'identifier', 'kind', 'what', 'value'], escape: '');
-        foreach ($rows as $row) {
-            fputcsv($out, [$row['entity']->getAttribute('iri') ?? $row['entity']->getKey(), $row['entity']->getAttribute('description_identifier') ?? '', $row['kind'], $row['what'], $row['value']], escape: '');
-        }
+        self::head($out);
+        self::rows($out, $rows);
         rewind($out);
 
         return (string) stream_get_contents($out);
+    }
+
+    /** @param  resource  $out */
+    public static function head($out): void
+    {
+        fputcsv($out, ['entity', 'identifier', 'kind', 'what', 'value'], escape: '');
+    }
+
+    /** @param  resource  $out */
+    public static function rows($out, array $rows): void
+    {
+        foreach ($rows as $row) {
+            fputcsv($out, [$row['entity']->getAttribute('iri') ?? $row['entity']->getKey(), $row['entity']->getAttribute('description_identifier') ?? '', $row['kind'], $row['what'], $row['value']], escape: '');
+        }
     }
 
     /** @return list<array{kind: string, what: string, value: string}> */
