@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the deprecation register of the Governance profile (section 4): an IRI, once published, is
+// RelaRiC - the deprecation register of the Governance profile (section 4): an IRI, once published, is
 // permanent. A deleted or merged entity keeps its row (persistent_iri_guard forbids DELETE) and gets a row here: its
 // IRI, its class and published name as they were, whether the public could read it, the reason and its successor.
 // After Heratio's ric_deprecated_entity (RicDeprecationService), with the Workspace's UUIDs and tables (roadmap phase

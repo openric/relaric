@@ -1,4 +1,4 @@
-{{-- Relaric - a submission (PSIS's viewSubmission, addItem, editItem and publish; roadmap phase 19e): its items and files, sending it, its review and its publication. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - a submission (PSIS's viewSubmission, addItem, editItem and publish; roadmap phase 19e): its items and files, sending it, its review and its publication. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', $submission->title)
 @section('content')
@@ -71,7 +71,7 @@
                 <label for="pb-repo">{{ __('Repository') }}</label> <select id="pb-repo" name="repository_id"><option value="">{{ __('As the submission says') }}</option>@foreach($repositories as $r)<option value="{{ $r->id }}">{{ \App\Relations\EntityKinds::label($r, $lang) }}</option>@endforeach</select>
                 <label for="pb-lang">{{ __('Language it is written in') }}</label> <input id="pb-lang" name="language" size="6" value="{{ old('language', 'en') }}"><br>
                 <label><input type="checkbox" name="publish" value="1" checked> {{ __('Publish the new descriptions at once') }}</label>
-                <label><input type="checkbox" name="create_terms" value="1" checked> {{ __('Make subjects, places and genres Relaric does not have') }}</label><br>
+                <label><input type="checkbox" name="create_terms" value="1" checked> {{ __('Make subjects, places and genres RelaRiC does not have') }}</label><br>
                 <button type="submit" name="dry_run" value="1">{{ __('Dry run') }}</button> <button type="submit">{{ __('Publish') }}</button></form>
         @endif
         @if($submission->import)

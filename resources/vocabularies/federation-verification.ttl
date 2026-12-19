@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Federation Verification Outcomes.
+# RelaRiC - OpenRiC Workspace Federation Verification Outcomes.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/federation-verification/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Federation Verification Outcomes"@en ;
+    dcterms:title "RelaRiC Federation Verification Outcomes"@en ;
     dcterms:description "Whether a peer's answer was signed by the key pinned for it (Heratio's FederationVerifier)."@en ;
     dcterms:issued "2026-11-04"^^xsd:date ;
     skos:hasTopConcept v:verified, v:pinned, v:unsigned, v:mismatch, v:invalid, v:local .

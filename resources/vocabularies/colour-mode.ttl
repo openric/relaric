@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Colour Modes.
+# RelaRiC - OpenRiC Workspace Colour Modes.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/colour-mode/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Colour Modes"@en ;
+    dcterms:title "RelaRiC Colour Modes"@en ;
     dcterms:description "Colour, greyscale or black and white (Heratio's research_reproduction_item.color_mode)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:colour, v:greyscale, v:black-and-white .

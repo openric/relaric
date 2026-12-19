@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Verification Statuses.
+# RelaRiC - OpenRiC Workspace Verification Statuses.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/verification-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Verification Statuses"@en ;
+    dcterms:title "RelaRiC Verification Statuses"@en ;
     dcterms:description "Where a verification stands (Heratio's research_verification.status)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:pending, v:verified, v:rejected, v:expired .

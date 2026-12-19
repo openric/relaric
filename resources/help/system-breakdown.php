@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the system breakdown of the Help Center (roadmap phase 20b), after Heratio's ahg-help
+// RelaRiC - the system breakdown of the Help Center (roadmap phase 20b), after Heratio's ahg-help
 // system-breakdown.php: what the Workspace does for each kind of entity it describes, four levels deep (the Workspace,
 // the kind of entity, an aspect of it, and what it holds). Each node has a label, a line under it, and the guide that
 // explains it (help), if one does. Edit this list to change the tree; nothing else needs to change.
@@ -8,7 +8,7 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
 return [
-    ['label' => 'Relaric', 'sub' => 'An archival system on Records in Contexts', 'help' => 'core-user-guide', 'children' => [
+    ['label' => 'RelaRiC', 'sub' => 'An archival system on Records in Contexts', 'help' => 'core-user-guide', 'children' => [
         ['label' => 'Units of description', 'sub' => 'rico:Record, rico:RecordSet, rico:RecordPart', 'help' => 'information-object-manage-user-guide', 'children' => [
             ['label' => 'Description', 'sub' => 'ISAD(G) areas on RiC terms', 'children' => [
                 ['label' => 'Identity', 'sub' => 'Reference code, title, dates, level, extent'],

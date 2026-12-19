@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Confidence Levels.
+# RelaRiC - OpenRiC Workspace Confidence Levels.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/confidence-level/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Confidence Levels"@en ;
+    dcterms:title "RelaRiC Confidence Levels"@en ;
     dcterms:description "How sure the researcher is of a claim (Heratio's research_claim_meta.confidence_level)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:high, v:medium, v:low, v:tentative .

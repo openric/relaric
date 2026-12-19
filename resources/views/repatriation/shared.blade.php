@@ -1,4 +1,4 @@
-{{-- Relaric - a repatriation claim's shared record, for the claimant's representative holding its link (roadmap phase 17d2), after Heratio's repatriation/shared (ahg-semantic-search). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - a repatriation claim's shared record, for the claimant's representative holding its link (roadmap phase 17d2), after Heratio's repatriation/shared (ahg-semantic-search). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.public')
 @section('title', __('Shared record'))
 @section('content')

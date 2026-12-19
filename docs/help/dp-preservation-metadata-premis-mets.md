@@ -10,7 +10,7 @@ heratio: dp-preservation-metadata-premis-mets.md
 
 ## PREMIS
 
-PREMIS 3 is the standard for preservation metadata: what a file is, what was done to it, by whom, and with what result. Every action on a file in Relaric is a PREMIS event, typed by the Library of Congress preservation event vocabulary:
+PREMIS 3 is the standard for preservation metadata: what a file is, what was done to it, by whom, and with what result. Every action on a file in RelaRiC is a PREMIS event, typed by the Library of Congress preservation event vocabulary:
 
 | Event | When |
 |---|---|

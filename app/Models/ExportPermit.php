@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - an application for a permit to export heritage objects under the National Heritage Resources Act, 1999, s.32 (roadmap phase 18d, ADR 0016).
+// RelaRiC - an application for a permit to export heritage objects under the National Heritage Resources Act, 1999, s.32 (roadmap phase 18d, ADR 0016).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - what an archivist decided about a mention, with every candidate and its evidence as they saw
+// RelaRiC - what an archivist decided about a mention, with every candidate and its evidence as they saw
 // them; never changed (Heratio's ahg_mention_decision; phase 17b2).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

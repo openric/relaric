@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a unit of description in several record sets at once, as RiC-O 1.1's rico:Proxy (roadmap phase 24).
+// RelaRiC - a unit of description in several record sets at once, as RiC-O 1.1's rico:Proxy (roadmap phase 24).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

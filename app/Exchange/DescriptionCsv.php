@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - units of description as CSV, in AtoM's ISAD(G) column layout.
+// RelaRiC - units of description as CSV, in AtoM's ISAD(G) column layout.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

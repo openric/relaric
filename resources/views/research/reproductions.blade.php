@@ -1,4 +1,4 @@
-{{-- Relaric - reproduction requests (Heratio's reproductions list; roadmap phase 19c): one's own, or for staff every request of the institution. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - reproduction requests (Heratio's reproductions list; roadmap phase 19c): one's own, or for staff every request of the institution. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Reproductions'))
 @section('content')

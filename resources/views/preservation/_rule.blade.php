@@ -1,4 +1,4 @@
-{{-- Relaric - the fields of a normalisation rule (roadmap phase 15c). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - the fields of a normalisation rule (roadmap phase 15c). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 <label for="{{ $x }}-puid">{{ __('PRONOM format (PUID)') }}</label><input id="{{ $x }}-puid" name="source_puid" value="{{ $r?->source_puid }}" placeholder="fmt/11">
 <label for="{{ $x }}-mime">{{ __('or MIME type') }}</label><input id="{{ $x }}-mime" name="source_mime" value="{{ $r?->source_mime }}" placeholder="image/png">
 <label for="{{ $x }}-purpose">{{ __('Purpose') }}</label><select id="{{ $x }}-purpose" name="purpose">@foreach($choices['normalisation-purpose'] as $c)<option value="{{ $c->notation }}" @selected($r?->purpose_id === $c->id)>{{ $c->label($lang) }}</option>@endforeach</select>

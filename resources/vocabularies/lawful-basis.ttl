@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Lawful Bases.
+# RelaRiC - OpenRiC Workspace Lawful Bases.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/lawful-basis/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Lawful Bases"@en ;
+    dcterms:title "RelaRiC Lawful Bases"@en ;
     dcterms:description "Why processing is lawful (POPIA s.11(1); GDPR art. 6; Heratio's lawful_basis)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:consent, v:contract, v:legal-obligation, v:data-subject-interest, v:public-duty, v:legitimate-interest .

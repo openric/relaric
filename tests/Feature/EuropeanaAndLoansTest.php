@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the Europeana EDM export and loans between union members (roadmap phase 16d): a published unit with
+// RelaRiC - the Europeana EDM export and loans between union members (roadmap phase 16d): a published unit with
 // its creator, place and image exported as EDM (its ProvidedCHO, Aggregation, WebResources, Agent and Place, its EDM
 // type from its files and its rights from the right in force, else the default), a draft never, in a bundle with a
 // sitemap kept and downloaded; and a loan moved only along Heratio's transitions, with its figures.

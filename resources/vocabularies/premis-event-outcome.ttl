@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace PREMIS Event Outcomes.
+# RelaRiC - OpenRiC Workspace PREMIS Event Outcomes.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/premis-event-outcome/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric PREMIS Event Outcomes"@en ;
+    dcterms:title "RelaRiC PREMIS Event Outcomes"@en ;
     dcterms:description "How an event ended (Heratio's preservation_event.event_outcome)."@en ;
     dcterms:issued "2026-11-03"^^xsd:date ;
     skos:hasTopConcept v:success, v:failure, v:warning .

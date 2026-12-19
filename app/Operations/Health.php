@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - how the installation is doing (roadmap phase 12a, ADR 0021), after Heratio's ahg-observability:
+// RelaRiC - how the installation is doing (roadmap phase 12a, ADR 0021), after Heratio's ahg-observability:
 // the same figures as a page for the operator and as Prometheus text for a monitor. Changed: no metrics library or
 // shared store; each figure is read from the database, the queue and the disk when asked for, so nothing has to run
 // in between, and HTTP latency histograms, which need a store shared by every PHP worker, are left to nginx.
@@ -44,7 +44,7 @@ class Health
         $oldest = DB::table('jobs')->min('available_at');
 
         return [
-            'up' => [1, 'Relaric answers.'],
+            'up' => [1, 'RelaRiC answers.'],
             'database_up' => [rescue(fn () => (int) (DB::select('SELECT 1 AS ok')[0]->ok === 1), 0, false), 'The database answers.'],
             'queue_pending_jobs' => [DB::table('jobs')->count(), 'Background jobs waiting.'],
             'queue_oldest_pending_seconds' => [$oldest ? max(0, now()->getTimestamp() - (int) $oldest) : 0, 'How long the oldest waiting job has waited.'],

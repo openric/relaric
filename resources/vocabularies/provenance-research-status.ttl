@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Provenance Research Statuses.
+# RelaRiC - OpenRiC Workspace Provenance Research Statuses.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/provenance-research-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Provenance Research Statuses"@en ;
+    dcterms:title "RelaRiC Provenance Research Statuses"@en ;
     dcterms:description "How far provenance research has gone (Heratio's provenance_overview.research_status)."@en ;
     dcterms:issued "2026-10-29"^^xsd:date ;
     skos:hasTopConcept v:not-started, v:in-progress, v:complete, v:blocked .

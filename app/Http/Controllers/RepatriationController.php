@@ -1,7 +1,7 @@
 <?php
 
 /*
- * Relaric - repatriation claims for staff (roadmap phase 17d2), copied from Heratio,
+ * RelaRiC - repatriation claims for staff (roadmap phase 17d2), copied from Heratio,
  * packages/ahg-semantic-search/src/Controllers/RepatriationClaimController.php, RepatriationDialogueController.php
  * and RepatriationKnowledgeController.php (moderate, moderateSet) at commit bca348f16d70f4a7defb2c6d4923248a88c4068f
  * (governance/CODE_PROVENANCE.md): the register of claims filtered by status, registering and amending a claim, its

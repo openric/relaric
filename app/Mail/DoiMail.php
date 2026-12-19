@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a unit's DOI was registered, or DataCite refused it (Heratio's DoiMintedMail and DoiFailedMail;
+// RelaRiC - a unit's DOI was registered, or DataCite refused it (Heratio's DoiMintedMail and DoiFailedMail;
 // roadmap phase 20c), to the person who asked for it.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

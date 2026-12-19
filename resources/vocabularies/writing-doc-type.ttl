@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Writing Document Types.
+# RelaRiC - OpenRiC Workspace Writing Document Types.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/writing-doc-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Writing Document Types"@en ;
+    dcterms:title "RelaRiC Writing Document Types"@en ;
     dcterms:description "What a document of the writing studio is (Heratio's research_writing_doc.doc_type)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:thesis-chapter, v:article, v:review, v:section, v:other .

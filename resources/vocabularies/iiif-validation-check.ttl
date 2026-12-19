@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace IIIF Validation Checks.
+# RelaRiC - OpenRiC Workspace IIIF Validation Checks.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/iiif-validation-check/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric IIIF Validation Checks"@en ;
+    dcterms:title "RelaRiC IIIF Validation Checks"@en ;
     dcterms:description "What is checked of a record before its IIIF manifest is relied on, after PSIS's IiifValidationService."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:label-present, v:has-canvases, v:files-present, v:dimensions, v:durations, v:thumbnail-present, v:rights-present, v:required-statement, v:published .

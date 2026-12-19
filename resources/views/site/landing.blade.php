@@ -1,4 +1,4 @@
-{{-- Relaric - a page built of blocks: a landing page of the institution, or a user's dashboard (Heratio's landing page; roadmap phase 20a). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - a page built of blocks: a landing page of the institution, or a user's dashboard (Heratio's landing page; roadmap phase 20a). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.public')
 @section('title', $page->meta_title ?: $page->name)
 @section('head')

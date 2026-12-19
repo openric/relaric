@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - export an institution's own fields and form templates as JSON (openric/workspace#19), after
+// RelaRiC - export an institution's own fields and form templates as JSON (openric/workspace#19), after
 // Heratio's ahg:forms-export.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

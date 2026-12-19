@@ -1,4 +1,4 @@
-{{-- Relaric - the finding aids kept as evidence that speak of a unit, and what they say that its description does not (ADR 0028). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - the finding aids kept as evidence that speak of a unit, and what they say that its description does not (ADR 0028). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @php($said = app(\App\Description\Inventories::class)->of($record, auth()->user()))
 @if($said['inventories']->isNotEmpty())
     @php($name = fn ($unit) => \App\Relations\EntityKinds::label($unit, [app()->getLocale(), 'en']))

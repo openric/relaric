@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - full-text search (WS-016, roadmap phase 6, ADR 0009): what the public may read only, stemming
+// RelaRiC - full-text search (WS-016, roadmap phase 6, ADR 0009): what the public may read only, stemming
 // and accents, the query syntax, facets, a range of years, highlighting that cannot inject markup, and an index that
 // follows every change; staff search over drafts the account may see, and the search statistics.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

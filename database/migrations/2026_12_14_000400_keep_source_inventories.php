@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the finding aid an import was read from, kept as evidence (roadmap phase 28f, ADR 0028): each
+// RelaRiC - the finding aid an import was read from, kept as evidence (roadmap phase 28f, ADR 0028): each
 // edition of it (the file, by its checksum), and what each edition said of each unit, beside the unit's own description.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

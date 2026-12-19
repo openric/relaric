@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a research project exported (roadmap phase 19f, ADR 0017).
+// RelaRiC - a research project exported (roadmap phase 19f, ADR 0017).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //
@@ -87,7 +87,7 @@ class ProjectExport
             }
         }
         $bundle['sources'] = array_map(fn (RecordResource $r) => ['title' => EntityKinds::label($r, $lang), 'reference' => $r->referenceCode(), 'iri' => $r->iri], $this->records($user, $project));
-        $bundle['manifest'] = ['generator' => 'Relaric', 'exported_at' => now()->toIso8601String(), 'exported_by' => $user->name, 'project' => $project->id,
+        $bundle['manifest'] = ['generator' => 'RelaRiC', 'exported_at' => now()->toIso8601String(), 'exported_by' => $user->name, 'project' => $project->id,
             'sections' => array_keys(array_diff_key($bundle, ['manifest' => true]))];
 
         return $bundle;
@@ -197,7 +197,7 @@ class ProjectExport
         $zip = new \ZipArchive;
         $zip->open($path, \ZipArchive::OVERWRITE);
         $json = fn ($v) => json_encode($v, JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE);
-        $zip->addFromString("$base/README.md", '# '.$project->title."\n\n".__('Exported from Relaric by :name on :date.', ['name' => $user->name, 'date' => now(config('workspace.timezone'))->format('j F Y H:i')])
+        $zip->addFromString("$base/README.md", '# '.$project->title."\n\n".__('Exported from RelaRiC by :name on :date.', ['name' => $user->name, 'date' => now(config('workspace.timezone'))->format('j F Y H:i')])
             ."\n\n- project.md, project.json: ".__('the project')."\n- sources.bib, sources.ris, sources.json: ".__('its sources')."\n- manifest.json: ".__('what the bundle holds')."\n");
         $zip->addFromString("$base/manifest.json", $json($bundle['manifest']));
         $zip->addFromString("$base/project.md", $this->markdown($bundle));

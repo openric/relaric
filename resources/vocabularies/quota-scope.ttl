@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Quota Scopes.
+# RelaRiC - OpenRiC Workspace Quota Scopes.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/quota-scope/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Quota Scopes"@en ;
+    dcterms:title "RelaRiC Quota Scopes"@en ;
     dcterms:description "Whom a research quota applies to (Heratio's quota_scope). A narrower scope wins: researcher, project, kind of researcher, everyone."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:global, v:role, v:user, v:project .

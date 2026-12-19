@@ -1,11 +1,11 @@
-{{-- Relaric - background jobs (roadmap phase 5; after Heratio's ahg-jobs browse). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - background jobs (roadmap phase 5; after Heratio's ahg-jobs browse). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Jobs'))
 @section('content')
     @php($lang = \App\Support\Vocab::languages())
     <h1>{{ __('Jobs') }}</h1>
     @if(session('status'))<p role="status">{{ session('status') }}</p>@endif
-    <p>{{ $all ? __('Work Relaric does in the background for everyone in the institution: imports, and the viewing copies, embedded metadata and text of uploaded files.') : __('Work Relaric does in the background for you: imports, and the viewing copies, embedded metadata and text of files you upload.') }}</p>
+    <p>{{ $all ? __('Work RelaRiC does in the background for everyone in the institution: imports, and the viewing copies, embedded metadata and text of uploaded files.') : __('Work RelaRiC does in the background for you: imports, and the viewing copies, embedded metadata and text of files you upload.') }}</p>
     @if($stats)
         <p>{{ __(':total jobs: :pending waiting, :running running, :completed completed, :failed failed, :cancelled cancelled.', $stats) }}</p>
         <p><a href="{{ route('jobs.csv') }}">{{ __('Export as CSV') }}</a></p>

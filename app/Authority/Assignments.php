@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - giving a mention to an archivist to resolve (roadmap phase 17b2), after Heratio's
+// RelaRiC - giving a mention to an archivist to resolve (roadmap phase 17b2), after Heratio's
 // AssignmentService: one or many at once, to an account of the institution that may review proposals, told by mail;
 // the queue then shows them as theirs.
 // Changed from Heratio: an assignment is kept on the mention and the archivist is told, which is Heratio's path when

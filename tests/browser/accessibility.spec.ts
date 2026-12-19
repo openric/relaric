@@ -1,4 +1,4 @@
-// Relaric - accessibility scans (roadmap R1 hardening), after Heratio's tests/e2e/05-ui-components/
+// RelaRiC - accessibility scans (roadmap R1 hardening), after Heratio's tests/e2e/05-ui-components/
 // accessibility.spec.ts (heratio#1532): axe-core checks the main public and staff pages of a Workspace holding the
 // demonstration dataset (php artisan workspace:demo) against WCAG 2.2 AA (axe tags wcag2a, wcag2aa, wcag21a, wcag21aa,
 // wcag22aa). It fails on a regression: a critical or serious rule that a11y-baseline.json does not list for the page, or

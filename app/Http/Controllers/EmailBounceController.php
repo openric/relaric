@@ -34,7 +34,7 @@
  * Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
  * License: AGPL-3.0-or-later
  *
- * Relaric - ported from Heratio, app/Http/Controllers/EmailBounceController.php at commit
+ * RelaRiC - ported from Heratio, app/Http/Controllers/EmailBounceController.php at commit
  * 77a0cf787 (governance/CODE_PROVENANCE.md; PSIS ahgEmailDeliveryPlugin), unchanged but for its
  * storage: the secret and the forced provider are config workspace.email_bounce_secret and
  * email_bounce_provider (WORKSPACE_EMAIL_BOUNCE_SECRET and _PROVIDER) instead of ahg_settings; a

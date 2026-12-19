@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the intake of accessions: the queue with its statistics and filters, the workflow steps,
+// RelaRiC - the intake of accessions: the queue with its statistics and filters, the workflow steps,
 // assignment and priority, the checklist, attachments, timeline notes, and the accession settings with their
 // checklist templates and numbering (PSIS's ahgAccessionManagePlugin accessionIntake module, Heratio's intake queue,
 // dashboard, finalise, intake configuration and numbering; roadmap phase 9c).

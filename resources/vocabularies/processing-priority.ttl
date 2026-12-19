@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Processing Priorities.
+# RelaRiC - OpenRiC Workspace Processing Priorities.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/processing-priority/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Processing Priorities"@en ;
+    dcterms:title "RelaRiC Processing Priorities"@en ;
     dcterms:description "How soon an accession is to be processed (AtoM's accession processing priority taxonomy)."@en ;
     dcterms:issued "2026-10-29"^^xsd:date ;
     skos:hasTopConcept v:high, v:medium, v:low .

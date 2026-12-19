@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - research services, part 19h (roadmap phase 19, ADR 0017): funding, grant applications and the
+// RelaRiC - research services, part 19h (roadmap phase 19, ADR 0017): funding, grant applications and the
 // calls a researcher watches, data management plans, ethics approvals, signs of impact, replication packs, DOIs at
 // DataCite and ORCID links, after Heratio's ahg-research: research_funding, research_grant_draft,
 // research_grant_section, research_grant_call, research_dmp, research_dmp_section, research_ethics,

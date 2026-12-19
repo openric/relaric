@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - import SKOS vocabularies from URLs or files.
+// RelaRiC - import SKOS vocabularies from URLs or files.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
@@ -17,9 +17,9 @@ class ImportVocabulary extends Command
     protected $signature = 'workspace:vocabulary:import
         {source?* : URL or file path of a SKOS vocabulary in Turtle}
         {--configured : Import every vocabulary listed in config/workspace.php}
-        {--bundled : Import Relaric\'s own vocabularies (resources/vocabularies)}';
+        {--bundled : Import RelaRiC\'s own vocabularies (resources/vocabularies)}';
 
-    protected $description = 'Load SKOS vocabularies into Relaric; safe to run again';
+    protected $description = 'Load SKOS vocabularies into RelaRiC; safe to run again';
 
     public function handle(SkosImporter $importer): int
     {

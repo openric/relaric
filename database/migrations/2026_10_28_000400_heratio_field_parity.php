@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the fields Heratio has that the Workspace lacked (roadmap, field by field, 28 October 2026).
+// RelaRiC - the fields Heratio has that the Workspace lacked (roadmap, field by field, 28 October 2026).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

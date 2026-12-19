@@ -1,4 +1,4 @@
-{{-- Relaric - the workflow dashboard (Heratio's workflow dashboard). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - the workflow dashboard (Heratio's workflow dashboard). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Workflow'))
 @section('content')

@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Report Categories.
+# RelaRiC - OpenRiC Workspace Report Categories.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/report-category/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Report Categories"@en ;
+    dcterms:title "RelaRiC Report Categories"@en ;
     dcterms:description "What a report is filed under in the list of reports (Heratio's custom_report.category, ahg-reports)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:archives, v:collections, v:heritage, v:compliance, v:general .

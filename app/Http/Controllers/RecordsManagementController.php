@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the file plan and its imports, classification rules, captured e-mail, declarations, vital
+// RelaRiC - the file plan and its imports, classification rules, captured e-mail, declarations, vital
 // records and compliance assessments (roadmap phase 13c, ADR 0015), after Heratio's FilePlanController,
 // ClassificationController, EmailCaptureController, ReviewController (declarations and vital records) and
 // ComplianceController. Who takes part in retention and disposal does this, as there.

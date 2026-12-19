@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the privacy registers of POPIA governance, each defined once (roadmap phase 18a, ADR 0016), after
+// RelaRiC - the privacy registers of POPIA governance, each defined once (roadmap phase 18a, ADR 0016), after
 // Heratio's ahg-privacy registers: Information Officers, the processing register, impact assessments, consent, data
 // subject requests, PAIA requests, complaints and security compromises. A register's fields, list and reference are
 // defined here, so its list, form and record are made from one definition, as Heratio's privacy pages repeat for each.

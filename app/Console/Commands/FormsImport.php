@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - import fields and form templates from a bundle made by workspace:forms:export
+// RelaRiC - import fields and form templates from a bundle made by workspace:forms:export
 // (openric/workspace#19), after Heratio's ahg:forms-import. Nothing that is there already is overwritten.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

@@ -1,4 +1,4 @@
-{{-- Relaric - a milestone's fields (Heratio's research_milestone; roadmap phase 19f). Needs $m (or null), $x, $milestoneTypes, $milestoneStatuses. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - a milestone's fields (Heratio's research_milestone; roadmap phase 19f). Needs $m (or null), $x, $milestoneTypes, $milestoneStatuses. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @php($lang = \App\Support\Vocab::languages())
 <label for="{{ $x }}-title">{{ __('Title') }}</label> <input id="{{ $x }}-title" name="title" required size="40" value="{{ $m?->title }}">
 <label for="{{ $x }}-type">{{ __('Kind') }}</label> <select id="{{ $x }}-type" name="milestone_type">@foreach($milestoneTypes as $c)<option value="{{ $c->notation }}" @selected(($m?->milestoneType->notation ?? 'milestone') === $c->notation)>{{ $c->label($lang) }}</option>@endforeach</select>

@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Request Priorities.
+# RelaRiC - OpenRiC Workspace Request Priorities.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/request-priority/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Request Priorities"@en ;
+    dcterms:title "RelaRiC Request Priorities"@en ;
     dcterms:description "How soon a request is to be met (Heratio's research_material_request.priority)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:normal, v:high, v:rush .

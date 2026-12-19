@@ -1,4 +1,4 @@
-{{-- Relaric - the instantiations of a unit: its digital files and other carriers (rico:hasOrHadInstantiation, WS-007). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - the instantiations of a unit: its digital files and other carriers (rico:hasOrHadInstantiation, WS-007). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 {{-- Needs $record (with instantiations.files.use and instantiations.names loaded) and $canUpdate. --}}
 @php($service = app(\App\Description\InstantiationService::class))
 <h2 id="instantiations">{{ __('Instantiations: digital files and other carriers') }} @include('description._ric', ['term' => 'rico:hasOrHadInstantiation'])</h2>

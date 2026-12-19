@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Peer Review Statuses.
+# RelaRiC - OpenRiC Workspace Peer Review Statuses.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/peer-review-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Peer Review Statuses"@en ;
+    dcterms:title "RelaRiC Peer Review Statuses"@en ;
     dcterms:description "Where a peer review of a research report stands (Heratio's research_peer_review.status)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:pending, v:in-progress, v:completed, v:declined .

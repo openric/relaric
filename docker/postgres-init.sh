@@ -1,5 +1,5 @@
 #!/bin/bash
-# Relaric - run once by the PostgreSQL container when its volume is new: the Workspace's own role, its
+# RelaRiC - run once by the PostgreSQL container when its volume is new: the Workspace's own role, its
 # database, and pgvector, which only the superuser may make (pg_trgm and unaccent the migrations make themselves).
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later

@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a version of a unit of description or an authority record (roadmap phase 22b).
+// RelaRiC - a version of a unit of description or an authority record (roadmap phase 22b).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

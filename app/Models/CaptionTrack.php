@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a caption track of a sound or video instantiation, WebVTT, after Heratio's caption_track (roadmap phase 22c).
+// RelaRiC - a caption track of a sound or video instantiation, WebVTT, after Heratio's caption_track (roadmap phase 22c).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

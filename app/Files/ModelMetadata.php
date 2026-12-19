@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - what a 3D model is made of (roadmap phase 21, 3D objects), copied from Heratio's ahg-3d-model
+// RelaRiC - what a 3D model is made of (roadmap phase 21, 3D objects), copied from Heratio's ahg-3d-model
 // ModelMetadataExtractor (#1178): read from the file itself, with no GPU or Node tools, so it runs at upload: the
 // format version, compression, model-space bounding box, vertex and face counts, texture and animation counts, whether
 // it has materials or a rig, and its PBR maps. GLB, glTF, OBJ, PLY and STL; only the keys it could find are returned.

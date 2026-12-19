@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the text of a scanned page, read by a vision model through the AI gateway and proposed as its
+// RelaRiC - the text of a scanned page, read by a vision model through the AI gateway and proposed as its
 // instantiation's transcript (roadmap phase 17a), after Heratio's OCR (heratio#1522): the page is read in strips by
 // the vision model, each checked against Tesseract's words, a strip that disagrees read again by the fallback model,
 // one that still disagrees kept and flagged. Each strip's call is a receipt in the log of inferences; the proposal

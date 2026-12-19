@@ -1,5 +1,5 @@
 # =============================================================================
-# Relaric - Docker install: Relaric and PostgreSQL 16 with pgvector
+# RelaRiC - Docker install: RelaRiC and PostgreSQL 16 with pgvector
 #
 # After Heratio's docker/docker-compose.yml.
 #
@@ -8,7 +8,7 @@
 #   docker compose -f docker/docker-compose.yml --env-file docker/.env.docker logs -f workspace
 #
 # What lasts, in volumes, across rebuilds: the database; storage/ (the object store, the audit signing key, logs);
-# and the state (.env with its application key, and the marker that Relaric is installed), so a rebuilt
+# and the state (.env with its application key, and the marker that RelaRiC is installed), so a rebuilt
 # container never installs over what is there. `down -v` removes them, and with them every record.
 #
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

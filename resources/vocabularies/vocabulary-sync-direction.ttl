@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Vocabulary Sync Directions.
+# RelaRiC - OpenRiC Workspace Vocabulary Sync Directions.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/vocabulary-sync-direction/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Vocabulary Sync Directions"@en ;
+    dcterms:title "RelaRiC Vocabulary Sync Directions"@en ;
     dcterms:description "Which way a vocabulary is synchronised with a peer (Heratio's federation_vocab_sync.sync_direction)."@en ;
     dcterms:issued "2026-11-04"^^xsd:date ;
     skos:hasTopConcept v:pull, v:push, v:both .

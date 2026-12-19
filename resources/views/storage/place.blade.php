@@ -1,4 +1,4 @@
-{{-- Relaric - a storage place: the places in it, its containers, their capacity, and what came and went. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - a storage place: the places in it, its containers, their capacity, and what came and went. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', $place->described('place-name', ['en']))
 @section('content')

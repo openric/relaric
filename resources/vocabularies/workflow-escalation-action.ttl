@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Workflow Escalation Actions.
+# RelaRiC - OpenRiC Workspace Workflow Escalation Actions.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/workflow-escalation-action/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Workflow Escalation Actions"@en ;
+    dcterms:title "RelaRiC Workflow Escalation Actions"@en ;
     dcterms:description "What happens when a task breaches its service level (Heratio's workflow_escalation_action)."@en ;
     dcterms:issued "2026-10-29"^^xsd:date ;
     skos:hasTopConcept v:notify-lead, v:notify-admin, v:auto-reassign .

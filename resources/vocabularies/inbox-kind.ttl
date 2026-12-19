@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Inbox Item Kinds.
+# RelaRiC - OpenRiC Workspace Inbox Item Kinds.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/inbox-kind/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Inbox Item Kinds"@en ;
+    dcterms:title "RelaRiC Inbox Item Kinds"@en ;
     dcterms:description "What a researcher captured in the inbox (Heratio's InboxService::KINDS)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:note, v:voice, v:email, v:clip, v:photo, v:file .

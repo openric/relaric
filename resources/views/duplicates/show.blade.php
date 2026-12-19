@@ -1,4 +1,4 @@
-{{-- Relaric - two archival descriptions that may be the same, side by side, and what to do (Heratio's ahg-dedupe compare and merge; roadmap phase 22b). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - two archival descriptions that may be the same, side by side, and what to do (Heratio's ahg-dedupe compare and merge; roadmap phase 22b). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Compare'))
 @section('content')

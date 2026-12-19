@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the Governance profile 0.45.0, section 4 (roadmap phase 11b, ADR 0013): deprecate, don't
+// RelaRiC - the Governance profile 0.45.0, section 4 (roadmap phase 11b, ADR 0013): deprecate, don't
 // delete. A deleted or merged entity the public could read keeps answering at its IRI, in the API, its export and the
 // public catalogue, as deprecated, with the reason and what replaces it; one the public never saw stays unknown.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

@@ -1,4 +1,4 @@
-{{-- Relaric - favourites to print, or as PDF (Heratio's printHtml; roadmap phase 19a). Needs $items, $folder. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - favourites to print, or as PDF (Heratio's printHtml; roadmap phase 19a). Needs $items, $folder. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 <!DOCTYPE html>
 <html lang="{{ app()->getLocale() }}"><head><meta charset="utf-8"><title>{{ $folder?->name ?? __('Favourites') }}</title>
 <style>body { font-family: Arial, sans-serif; font-size: 11pt } table { border-collapse: collapse; width: 100% } th, td { border: 1px solid #999; padding: 4px; text-align: left; vertical-align: top } th { background: #10373E; color: #fff }</style></head>

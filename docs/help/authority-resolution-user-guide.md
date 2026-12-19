@@ -31,7 +31,7 @@ A candidate is found when its names hold every word of the name, so "Botha, Mari
 ## Deciding
 
 - **Link to this one** links the name to a candidate.
-- **Link to another** links it to a record or place Relaric did not rank. Find it by name and press **Link** beside it, or give its identifier.
+- **Link to another** links it to a record or place RelaRiC did not rank. Find it by name and press **Link** beside it, or give its identifier.
 - **Make a new authority record** or **Make a new place** opens a form for a new record, filled as far as it can be (see below).
 - **Park it, saying why** sets it aside until there is more to go on.
 - **Reject it** says it is not the name of a person, organisation or place. Say why: the reason helps the model learn.
@@ -53,7 +53,7 @@ As ISAAR(CPF) asks, a new authority record needs its authorised form of name, da
 
 ## Parked names
 
-**Parked names** lists them with the reason, who parked them and when. Each night Relaric looks for their candidates again (`php artisan workspace:authority:scan-parked`) and flags a name when a candidate has appeared that was not there before. **Take it up again** returns a name to the queue, with its candidates found afresh.
+**Parked names** lists them with the reason, who parked them and when. Each night RelaRiC looks for their candidates again (`php artisan workspace:authority:scan-parked`) and flags a name when a candidate has appeared that was not there before. **Take it up again** returns a name to the queue, with its candidates found afresh.
 
 ## Giving names to a colleague
 
@@ -78,7 +78,7 @@ GeoNames needs your own registered username. All the outside authorities are off
 
 ## Compared with Heratio
 
-In Heratio a mention is a row of its NER table. In Relaric it is a proposal of the review queue, so a name sent through the API is resolved the same way and the two can never disagree. The other differences:
+In Heratio a mention is a row of its NER table. In RelaRiC it is a proposal of the review queue, so a name sent through the API is resolved the same way and the two can never disagree. The other differences:
 
 - Candidates are found by every word of a name, in any of a record's names, rather than by the whole name in the authorised form.
 - The evidence is read from the RiC description: an agent's dates, its relations to places and other agents, and its history.

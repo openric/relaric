@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the interface in more than one language (WS-005, roadmap phase 1): the language chosen by the
+// RelaRiC - the interface in more than one language (WS-005, roadmap phase 1): the language chosen by the
 // URL, the session, a cookie, the account or the browser; every string the interface translates has its Afrikaans.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

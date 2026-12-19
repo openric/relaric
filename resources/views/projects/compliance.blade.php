@@ -1,4 +1,4 @@
-{{-- Relaric - what a research project still owes its funders, committees and readers, its replication pack and its DOIs (Heratio's compliance dashboard, roCrate, reproducibility pack and mintDoi; roadmap phase 19h). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - what a research project still owes its funders, committees and readers, its replication pack and its DOIs (Heratio's compliance dashboard, roCrate, reproducibility pack and mintDoi; roadmap phase 19h). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Compliance').' - '.$project->title)
 @section('content')

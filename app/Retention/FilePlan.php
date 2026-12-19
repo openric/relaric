@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the institution's file plan, a record's place in it, and file plans imported from a spreadsheet,
+// RelaRiC - the institution's file plan, a record's place in it, and file plans imported from a spreadsheet,
 // a listing of folders or XML (roadmap phase 13c, ADR 0015).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

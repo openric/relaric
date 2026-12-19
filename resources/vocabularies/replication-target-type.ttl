@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Replication Target Types.
+# RelaRiC - OpenRiC Workspace Replication Target Types.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/replication-target-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Replication Target Types"@en ;
+    dcterms:title "RelaRiC Replication Target Types"@en ;
     dcterms:description "Where a copy of the object store is kept (Heratio's preservation_replication_target.target_type)."@en ;
     dcterms:issued "2026-11-04"^^xsd:date ;
     skos:hasTopConcept v:local, v:rsync .

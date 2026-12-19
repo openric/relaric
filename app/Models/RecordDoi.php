@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a unit of description's DOI and its state at DataCite (Heratio's ahg_doi; roadmap phase 20c).
+// RelaRiC - a unit of description's DOI and its state at DataCite (Heratio's ahg_doi; roadmap phase 20c).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

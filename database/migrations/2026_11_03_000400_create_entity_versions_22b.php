@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the versions of units of description and authority records (roadmap phase 22b), after Heratio's
+// RelaRiC - the versions of units of description and authority records (roadmap phase 22b), after Heratio's
 // information_object_version and actor_version, one table for both.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

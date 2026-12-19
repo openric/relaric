@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - 3D models (roadmap phase 21, 3D objects), after Heratio's ahg-3d-model ThreeDThumbnailService and
+// RelaRiC - 3D models (roadmap phase 21, 3D objects), after Heratio's ahg-3d-model ThreeDThumbnailService and
 // its Blender scripts: which files are 3D models (GLB, glTF, OBJ, STL, PLY and USDZ, and a ZIP holding a glTF or an OBJ
 // with what it needs; Gaussian splats as .splat, .ksplat or a PLY of splats), the GLB a browser shows made from any of
 // them by Blender, a thumbnail rendered by Blender, a turntable video rendered by Blender and joined by FFmpeg, and what

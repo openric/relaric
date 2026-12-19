@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - something done to a file, as a PREMIS 3 event (Heratio's preservation_event; roadmap phase 15a).
+// RelaRiC - something done to a file, as a PREMIS 3 event (Heratio's preservation_event; roadmap phase 15a).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

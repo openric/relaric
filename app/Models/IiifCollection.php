@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a curated IIIF collection (Heratio's iiif_collection; roadmap phase 14a, ADR 0014): a named,
+// RelaRiC - a curated IIIF collection (Heratio's iiif_collection; roadmap phase 14a, ADR 0014): a named,
 // ordered list of records, other curated collections and other institutions' IIIF resources, published as a IIIF
 // Presentation 3 Collection when public.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

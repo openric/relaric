@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Valuation Methods.
+# RelaRiC - OpenRiC Workspace Valuation Methods.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/valuation-method/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Valuation Methods"@en ;
+    dcterms:title "RelaRiC Valuation Methods"@en ;
     dcterms:description "How a valuation was arrived at (PSIS's accession_valuation_history.method)."@en ;
     dcterms:issued "2026-10-29"^^xsd:date ;
     skos:hasTopConcept v:cost, v:market, v:income, v:replacement, v:nominal .

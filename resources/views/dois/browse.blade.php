@@ -1,4 +1,4 @@
-{{-- Relaric - every DOI of the institution, by state (Heratio's DOI browse; roadmap phase 20c). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - every DOI of the institution, by state (Heratio's DOI browse; roadmap phase 20c). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Every DOI'))
 @section('content')

@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Reproduction Types.
+# RelaRiC - OpenRiC Workspace Reproduction Types.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/reproduction-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Reproduction Types"@en ;
+    dcterms:title "RelaRiC Reproduction Types"@en ;
     dcterms:description "What kind of copy is made (Heratio's research_reproduction_item.reproduction_type and its prices)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:photocopy, v:scan, v:photograph, v:digital-copy, v:transcription, v:certification .

@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - reports and statistics (roadmap phase 8): the overview, data quality, and the lists with their filters and CSV.
+// RelaRiC - reports and statistics (roadmap phase 8): the overview, data quality, and the lists with their filters and CSV.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
@@ -68,7 +68,7 @@ class ReportTest extends TestCase
         $this->actingAs($this->editor)->get('/reports/authorities')->assertOk()->assertSee('Botha, Maria');
         $this->actingAs($this->editor)->get('/reports/repositories')->assertOk()->assertSeeInOrder(['Riverside Archives', 'RA', '2'], false);
         $this->actingAs($this->editor)->get('/reports/updates')->assertOk()->assertSee('Minutes of 1952')->assertSee('Botha, Maria');
-        $this->actingAs($this->editor)->get('/reports/taxonomies')->assertOk()->assertSee('Relaric Accession Event Types');
+        $this->actingAs($this->editor)->get('/reports/taxonomies')->assertOk()->assertSee('RelaRiC Accession Event Types');
 
         // User activity reads the audit log, so it needs the audit log's permission; the menu shows the lists the account may read.
         $this->actingAs($this->editor)->get('/reports/activity')->assertForbidden();

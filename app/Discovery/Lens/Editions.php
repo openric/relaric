@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - freezing, citing and withdrawing a lens's result (roadmap phase 28h, ADR 0027; OpenRiC CDKR Document 02, sections 5 to 7). A frozen result keeps what was selected. It gives nobody a right to read it: each time, it is read under the rights its reader has now.
+// RelaRiC - freezing, citing and withdrawing a lens's result (roadmap phase 28h, ADR 0027; OpenRiC CDKR Document 02, sections 5 to 7). A frozen result keeps what was selected. It gives nobody a right to read it: each time, it is read under the rights its reader has now.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

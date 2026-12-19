@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - first installation: vocabularies, the institution, its
+// RelaRiC - first installation: vocabularies, the institution, its
 // role grants, its first repository and the first administrator (WS-001).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
@@ -34,12 +34,12 @@ class Install extends Command
         {--language=en : BCP 47 tag of the language the names are written in}
         {--skip-openric-vocabularies : Do not fetch the OpenRiC vocabularies from openric.org (offline installs)}';
 
-    protected $description = 'Install Relaric: vocabularies, the institution and its first administrator';
+    protected $description = 'Install RelaRiC: vocabularies, the institution and its first administrator';
 
     public function handle(SkosImporter $importer, AccountService $accounts, RepositoryService $repositories, RoleService $roles): int
     {
         if (Institution::exists()) {
-            $this->error('Relaric is already installed: an institution exists.');
+            $this->error('RelaRiC is already installed: an institution exists.');
 
             return self::FAILURE;
         }

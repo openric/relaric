@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the privacy registers of POPIA governance (roadmap phase 18a, ADR 0016), after Heratio's
+// RelaRiC - the privacy registers of POPIA governance (roadmap phase 18a, ADR 0016), after Heratio's
 // ahg-privacy: privacy_jurisdiction, privacy_officer, privacy_processing_activity, ahg_dpia, privacy_consent_record,
 // privacy_dsar, privacy_paia_request, privacy_complaint, privacy_breach and privacy_breach_notification, and the
 // compliance control catalogue (ahg_compliance_control, ahg_compliance_mapping). Every status, type, basis and ground

@@ -1,4 +1,4 @@
-{{-- Relaric - the fields of one date. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - the fields of one date. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 <label for="{{ $prefix }}-property">{{ __('What the date is') }}</label> <small>{{ __('(each choice names its RiC-O property)') }}</small>
 <select id="{{ $prefix }}-property" name="property" required style="font: inherit; padding: .5rem">
     @foreach($choices['properties'] as $concept)<option value="{{ $concept->notation }}" @selected($date?->property_id === $concept->id)>{{ $concept->label(\App\Support\Vocab::languages()) }}{{ $concept->ricTerm() ? ' ('.$concept->ricTerm().')' : '' }}</option>@endforeach

@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a member of an institution's union catalogue, the institution itself among them (Heratio's
+// RelaRiC - a member of an institution's union catalogue, the institution itself among them (Heratio's
 // federation_member; roadmap phase 16b).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

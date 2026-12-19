@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a class of records in a retention schedule, with how long they are kept and what then becomes of them, after Heratio's rm_disposal_class (roadmap phase 13b, ADR 0015).
+// RelaRiC - a class of records in a retention schedule, with how long they are kept and what then becomes of them, after Heratio's rm_disposal_class (roadmap phase 13b, ADR 0015).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

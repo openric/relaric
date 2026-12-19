@@ -1,7 +1,7 @@
 <?php
 
 /*
- * Relaric - copied from CallHub, app/Services/WhatsAppNotifier.php (5 November 2026, governance/CODE_PROVENANCE.md):
+ * RelaRiC - copied from CallHub, app/Services/WhatsAppNotifier.php (5 November 2026, governance/CODE_PROVENANCE.md):
  * the notices the Workspace mails its staff, also handed to the estate's WhatsApp sender for those who ask. The
  * Workspace holds no WhatsApp credential: it writes a JSON payload into the spool, under a dot-name and renamed into
  * place so the watcher never reads half a file, and ahg-whatsapp-watcher sends it. Staff only, never a researcher or
@@ -75,7 +75,7 @@ class WhatsApp
 
         return $this->spool(['to' => $number, 'purpose' => 'transactional', 'template' => (string) config('workspace.whatsapp.template'),
             'language' => (string) config('workspace.whatsapp.language', 'en'), 'components' => [['type' => 'body', 'parameters' => array_map(fn ($v) => ['type' => 'text', 'text' => $text($v)],
-                [$to->institution?->name ?? 'Relaric', $subject, $mail->whatsappLink()])]]], $to->id);
+                [$to->institution?->name ?? 'RelaRiC', $subject, $mail->whatsappLink()])]]], $to->id);
     }
 
     /** Write the payload into the spool: a dot-name first, then renamed, so the watcher never sees part of it. */

@@ -1,4 +1,4 @@
-{{-- Relaric - a classification level's fields (Heratio's security_classification; roadmap phase 18c). Needs $l (or null), $x. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - a classification level's fields (Heratio's security_classification; roadmap phase 18c). Needs $l (or null), $x. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 <label for="{{ $x }}-code">{{ __('Code') }}</label> <input id="{{ $x }}-code" name="code" required size="14" value="{{ $l?->code }}">
 <label for="{{ $x }}-level">{{ __('Level') }}</label> <input id="{{ $x }}-level" name="level" type="number" min="0" max="100" required style="width: 5rem" value="{{ $l?->level }}">
 <label for="{{ $x }}-name">{{ __('Name') }}</label> <input id="{{ $x }}-name" name="name" required size="25" value="{{ $l?->name }}">

@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - webhooks and caption tracks (roadmap phase 22c, ADR 0020): webhooks after Heratio's ahg-api
+// RelaRiC - webhooks and caption tracks (roadmap phase 22c, ADR 0020): webhooks after Heratio's ahg-api
 // (ahg_webhook, ahg_webhook_delivery), telling another system that an entity changed without sending what it says;
 // caption tracks after Heratio's ahg-media-streaming (caption_track), WebVTT subtitles, captions, descriptions and
 // chapters on sound and video.

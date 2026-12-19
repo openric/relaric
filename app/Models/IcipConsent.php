@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a community's consent to a record, for Indigenous cultural and intellectual property (Heratio's
+// RelaRiC - a community's consent to a record, for Indigenous cultural and intellectual property (Heratio's
 // icip_consent; openric/workspace#19). Whether it has ended is its end date.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

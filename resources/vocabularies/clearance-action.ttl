@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Clearance Actions.
+# RelaRiC - OpenRiC Workspace Clearance Actions.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/clearance-action/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Clearance Actions"@en ;
+    dcterms:title "RelaRiC Clearance Actions"@en ;
     dcterms:description "What happened to an account's security clearance (Heratio's security_clearance_history.action)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:granted, v:upgraded, v:downgraded, v:renewed, v:revoked, v:expired .

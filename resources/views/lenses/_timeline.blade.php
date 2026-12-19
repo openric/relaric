@@ -1,4 +1,4 @@
-{{-- Relaric - the dates in a lens's result, in order, as rows with a bar beside each (ADR 0029). The rows say it all; the bars are for the eye. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - the dates in a lens's result, in order, as rows with a bar beside each (ADR 0029). The rows say it all; the bars are for the eye. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @php($time = $shown->timeline())
 @if($time['rows'] === [])<p>{{ __('Nothing in this result has a date.') }}</p>@else
 <p>{{ __('Every date as it is recorded, the earliest first. A dashed bar is a date that is not certain, or has only one end recorded.') }}</p>

@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Claim Statuses.
+# RelaRiC - OpenRiC Workspace Claim Statuses.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/claim-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Claim Statuses"@en ;
+    dcterms:title "RelaRiC Claim Statuses"@en ;
     dcterms:description "Where a claim stands (Heratio's claim ledger statuses, with the assertion statuses before it)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:idea, v:working, v:supported, v:contested, v:weak, v:rejected, v:needs-evidence, v:publishable, v:proposed, v:verified, v:disputed, v:retracted .

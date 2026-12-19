@@ -1,4 +1,4 @@
-{{-- Relaric - one's annotations (Heratio's annotations list and its search; roadmap phase 19d). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - one's annotations (Heratio's annotations list and its search; roadmap phase 19d). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('My annotations'))
 @section('content')

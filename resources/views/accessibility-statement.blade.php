@@ -1,4 +1,4 @@
-{{-- Relaric - the accessibility statement (roadmap R1 hardening), after Heratio's /accessibility-statement and the W3C model statement: the commitment, the conformance status, what is accessible, the known limitations, how to report a barrier and how the statement was prepared. Honest by design: it claims only what the Workspace's own checks show. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - the accessibility statement (roadmap R1 hardening), after Heratio's /accessibility-statement and the W3C model statement: the commitment, the conformance status, what is accessible, the known limitations, how to report a barrier and how the statement was prepared. Honest by design: it claims only what the Workspace's own checks show. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.public')
 @section('title', __('Accessibility statement'))
 @section('content')
@@ -9,7 +9,7 @@
     <p>{{ __(':name wants its catalogue to be usable by as many people as possible: by keyboard, with a screen reader, zoomed in, and on a phone.', ['name' => $name]) }}</p>
 
     <h2>{{ __('Conformance status') }}</h2>
-    <p>{{ __('The catalogue runs on Relaric (version :version). It targets WCAG 2.2 at level AA, the international baseline, which harmonised standards such as EN 301 549 also refer to. It is partially conformant: some parts do not yet fully meet the standard, as listed below.', ['version' => trim((string) @file_get_contents(base_path('VERSION')))]) }}</p>
+    <p>{{ __('The catalogue runs on RelaRiC (version :version). It targets WCAG 2.2 at level AA, the international baseline, which harmonised standards such as EN 301 549 also refer to. It is partially conformant: some parts do not yet fully meet the standard, as listed below.', ['version' => trim((string) @file_get_contents(base_path('VERSION')))]) }}</p>
 
     <h2>{{ __('What has been done') }}</h2>
     <ul>
@@ -22,7 +22,7 @@
 
     <h2>{{ __('Known limitations') }}</h2>
     <ul>
-        <li>{{ __('Automated checks find about a third of accessibility failures. Relaric has not yet been reviewed by people using screen readers and other assistive technology; that review is planned before version 0.1.') }}</li>
+        <li>{{ __('Automated checks find about a third of accessibility failures. RelaRiC has not yet been reviewed by people using screen readers and other assistive technology; that review is planned before version 0.1.') }}</li>
         <li>{{ __('Scanned documents without a transcription are images: their text cannot be read aloud until a transcription is added.') }}</li>
         <li>{{ __('The deep-zoom image viewer, the 3D viewer and the graph of relationships are third-party components that are not fully usable by keyboard or screen reader; the same information is on the page as text.') }}</li>
         <li>{{ __('PDF files are shown as they were received; older ones may not be tagged for screen readers.') }}</li>
@@ -33,5 +33,5 @@
     <p>{{ __('If something in the catalogue is hard or impossible for you to use, tell us through the feedback form, saying which page and what happened. Your message reaches the staff of :name.', ['name' => $name]) }} <a href="{{ route('feedback.create') }}">{{ __('Feedback') }}</a></p>
 
     <h2>{{ __('Preparation of this statement') }}</h2>
-    <p>{{ __('This statement describes Relaric software, version :version, from its own automated and keyboard checks. It was not prepared by a review of the records in this catalogue.', ['name' => $name, 'version' => trim((string) @file_get_contents(base_path('VERSION')))]) }}</p>
+    <p>{{ __('This statement describes RelaRiC software, version :version, from its own automated and keyboard checks. It was not prepared by a review of the records in this catalogue.', ['name' => $name, 'version' => trim((string) @file_get_contents(base_path('VERSION')))]) }}</p>
 @endsection

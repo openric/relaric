@@ -1,4 +1,4 @@
-{{-- Relaric - an input for a field of a register (roadmap phase 18a). Needs: $field, $spec, $entry (or null), $lang. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - an input for a field of a register (roadmap phase 18a). Needs: $field, $spec, $entry (or null), $lang. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @php([$type, $label] = $spec)
 @php($required = ($spec[2] ?? null) === 'required')
 @php($raw = $entry?->getAttribute($field))

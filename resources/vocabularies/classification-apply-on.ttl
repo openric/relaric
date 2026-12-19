@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Classification Rule Uses.
+# RelaRiC - OpenRiC Workspace Classification Rule Uses.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/classification-apply-on/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Classification Rule Uses"@en ;
+    dcterms:title "RelaRiC Classification Rule Uses"@en ;
     dcterms:description "When a classification rule is tried (Heratio's rm_classification_rule.apply_on)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:declare, v:capture, v:both .

@@ -1,4 +1,4 @@
-{{-- Relaric - the institution's sign-in settings: identity providers and the two-factor policy (roadmap phase 12b). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - the institution's sign-in settings: identity providers and the two-factor policy (roadmap phase 12b). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Sign-in settings'))
 @section('content')
@@ -14,7 +14,7 @@
         <small>{{ __('Administrators are accounts that may manage the institution, its accounts or its roles. Signing in through an identity provider below uses that provider\'s own second factor.') }}</small>
         <button type="submit">{{ __('Save') }}</button></form>
     <h2>{{ __('Identity providers') }}</h2>
-    <p>{{ __('Signing in with the institution\'s own accounts, by OpenID Connect: Microsoft Entra ID, Google Workspace, Keycloak and others. Register Relaric with the provider, with this redirect address for each provider: :url', ['url' => url('/sign-in/provider/<id>/callback')]) }}</p>
+    <p>{{ __('Signing in with the institution\'s own accounts, by OpenID Connect: Microsoft Entra ID, Google Workspace, Keycloak and others. Register RelaRiC with the provider, with this redirect address for each provider: :url', ['url' => url('/sign-in/provider/<id>/callback')]) }}</p>
     <p>{{ __('A sign-in that matches no account becomes a request for one, which an administrator approves under Users, Requests; its account then signs in with the provider.') }}</p>
     @foreach($providers as $p)
         <details><summary>{{ $p->label }} · <code>{{ $p->issuer_url }}</code>@unless($p->is_active) · <strong>{{ __('off') }}</strong>@endunless</summary>

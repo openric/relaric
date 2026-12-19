@@ -18,7 +18,7 @@
  *
  * This file is part of Heratio, released under the GNU Affero General Public License, version 3 or later.
  *
- * Relaric - copied from Heratio, packages/ahg-semantic-search/src/Services/GraphGroundingService.php at commit
+ * RelaRiC - copied from Heratio, packages/ahg-semantic-search/src/Services/GraphGroundingService.php at commit
  * bca348f16d70f4a7defb2c6d4923248a88c4068f (governance/CODE_PROVENANCE.md, roadmap phase 17d1, the OpenRiC
  * Graph-Grounding profile). Changed: a pack is read from the entity's public RiC-O JSON-LD, the projection Fuseki is fed
  * from, so it holds only what a visitor may see; entities are found by the public search (by words, and by meaning

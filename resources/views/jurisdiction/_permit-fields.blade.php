@@ -1,4 +1,4 @@
-{{-- Relaric - the fields of an export permit application. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - the fields of an export permit application. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 <p><label for="p-purpose">{{ __('Purpose') }}</label> <input id="p-purpose" name="purpose" size="60" required value="{{ old('purpose', $p?->purpose) }}"></p>
 <p><label for="p-authority">{{ __('Issuing authority') }}</label> <input id="p-authority" name="issuing_authority" size="30" value="{{ old('issuing_authority', $p?->issuing_authority ?? 'SAHRA') }}"></p>
 <p><label for="p-dest">{{ __('Destination institution') }}</label> <input id="p-dest" name="destination_institution" size="40" value="{{ old('destination_institution', $p?->destination_institution) }}">

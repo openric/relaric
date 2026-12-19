@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - check a BCP 47 language tag.
+// RelaRiC - check a BCP 47 language tag.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

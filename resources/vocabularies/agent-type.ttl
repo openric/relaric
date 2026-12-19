@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Agent Types.
+# RelaRiC - OpenRiC Workspace Agent Types.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/agent-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Agent Types"@en ;
+    dcterms:title "RelaRiC Agent Types"@en ;
     dcterms:description "Whether an agent is a person, a family, a corporate body, a position or a mechanism."@en ;
     dcterms:issued "2026-10-20"^^xsd:date ;
     skos:hasTopConcept v:person, v:family, v:corporate-body, v:position, v:mechanism .

@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - an institution, the owner of every other record.
+// RelaRiC - an institution, the owner of every other record.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

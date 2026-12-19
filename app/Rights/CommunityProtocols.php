@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - community protocols and the gate that withholds material from the public (Heratio's ahg-core
+// RelaRiC - community protocols and the gate that withholds material from the public (Heratio's ahg-core
 // TermProtocolService and TermProtocolGate, ahg-icip).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a disposal of a record, from its initiation through recommendation, approval and legal clearance to its being carried out, after Heratio's rm_disposal_action (roadmap phase 13b, ADR 0015).
+// RelaRiC - a disposal of a record, from its initiation through recommendation, approval and legal clearance to its being carried out, after Heratio's rm_disposal_action (roadmap phase 13b, ADR 0015).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

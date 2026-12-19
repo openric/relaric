@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a repository: an institution or part of one that holds archives (ISDIAH).
+// RelaRiC - a repository: an institution or part of one that holds archives (ISDIAH).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Review Decisions.
+# RelaRiC - OpenRiC Workspace Review Decisions.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/review-decision/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Review Decisions"@en ;
+    dcterms:title "RelaRiC Review Decisions"@en ;
     dcterms:description "What a retention review decided (Heratio's rm_review_schedule.decision)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:retain, v:retain-permanently, v:dispose, v:transfer .

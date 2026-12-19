@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - condition reports: made, corrected and removed, with the damage found and photographs; and what is due for a check or at risk (after Heratio's ConditionReportService at 72d7fc6d4; openric/workspace#20, ADR 0030).
+// RelaRiC - condition reports: made, corrected and removed, with the damage found and photographs; and what is due for a check or at risk (after Heratio's ConditionReportService at 72d7fc6d4; openric/workspace#20, ADR 0030).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Evidence Relationships.
+# RelaRiC - OpenRiC Workspace Evidence Relationships.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/evidence-relationship/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Evidence Relationships"@en ;
+    dcterms:title "RelaRiC Evidence Relationships"@en ;
     dcterms:description "What a piece of evidence does for a claim (Heratio's research_assertion_evidence.relationship)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:supports, v:refutes .

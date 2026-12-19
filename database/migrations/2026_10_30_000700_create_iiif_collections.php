@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - curated IIIF collections, after Heratio's ahg-iiif-collection iiif_collection and
+// RelaRiC - curated IIIF collections, after Heratio's ahg-iiif-collection iiif_collection and
 // iiif_collection_item (roadmap phase 14a, ADR 0014): a named, ordered list of the institution's records (each its
 // manifest), of its other curated collections, and of other institutions' manifests and collections by their URIs.
 // A collection's behaviour and an outside item's type are vocabulary rows.

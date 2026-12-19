@@ -1,4 +1,4 @@
-{{-- Relaric - a built report laid out for PDF (roadmap phase 8; PSIS's PdfExporter). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - a built report laid out for PDF (roadmap phase 8; PSIS's PdfExporter). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 <!doctype html>
 <html lang="{{ app()->getLocale() }}">
 <head>

@@ -8,7 +8,7 @@ heratio: export-data-user-guide.md
 
 # Exporting
 
-Whatever Relaric holds can leave it, in the formats other systems read. Nothing is locked in.
+Whatever RelaRiC holds can leave it, in the formats other systems read. Nothing is locked in.
 
 ## A unit and what is inside it
 

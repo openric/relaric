@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - read the files kept before uploads did: their embedded metadata, and a PDF's text (roadmap phase 5).
+// RelaRiC - read the files kept before uploads did: their embedded metadata, and a PDF's text (roadmap phase 5).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

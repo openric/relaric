@@ -1,4 +1,4 @@
-{{-- Relaric - complete, snooze, cancel or reactivate a reminder (Heratio's reminder statuses). Needs $reminder; $back = 'reminders' to return to the list. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - complete, snooze, cancel or reactivate a reminder (Heratio's reminder statuses). Needs $reminder; $back = 'reminders' to return to the list. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @php($action = route('agreements.reminders.status', [$reminder->agreement_id, $reminder->id]))
 @php($open = in_array($reminder->status->notation, ['active', 'snoozed'], true))
 <div style="display: flex; gap: .5rem; flex-wrap: wrap; align-items: end; margin: 0 0 .6rem">

@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Carrier Types.
+# RelaRiC - OpenRiC Workspace Carrier Types.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/carrier-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Carrier Types"@en ;
+    dcterms:title "RelaRiC Carrier Types"@en ;
     dcterms:description "The kinds of carrier an instantiation of a unit of description is on."@en ;
     dcterms:issued "2026-10-20"^^xsd:date ;
     skos:hasTopConcept v:digital-file, v:paper, v:parchment, v:photographic-print, v:photographic-negative, v:microform, v:magnetic-tape, v:optical-disc, v:motion-picture-film .

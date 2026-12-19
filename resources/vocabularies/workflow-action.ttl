@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Workflow Step Actions.
+# RelaRiC - OpenRiC Workspace Workflow Step Actions.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/workflow-action/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Workflow Step Actions"@en ;
+    dcterms:title "RelaRiC Workflow Step Actions"@en ;
     dcterms:description "What a step asks of whoever does it (Heratio's workflow_action_required)."@en ;
     dcterms:issued "2026-10-29"^^xsd:date ;
     skos:hasTopConcept v:approve-reject, v:acknowledge, v:review-only .

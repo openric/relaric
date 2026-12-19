@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace DOI States.
+# RelaRiC - OpenRiC Workspace DOI States.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/doi-state/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric DOI States"@en ;
+    dcterms:title "RelaRiC DOI States"@en ;
     dcterms:description "Where a DOI stands at DataCite (DataCite's draft, registered and findable states)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:draft, v:registered, v:findable .

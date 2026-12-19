@@ -1,4 +1,4 @@
-{{-- Relaric - one curated IIIF collection: its items, in order, and its fields (roadmap phase 14a, ADR 0014), after Heratio's iiif-collection view, edit and add-items. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - one curated IIIF collection: its items, in order, and its fields (roadmap phase 14a, ADR 0014), after Heratio's iiif-collection view, edit and add-items. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', $collection->label)
 @section('content')

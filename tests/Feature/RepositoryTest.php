@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - repositories and their language values (WS-001, WS-004, WS-005).
+// RelaRiC - repositories and their language values (WS-001, WS-004, WS-005).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

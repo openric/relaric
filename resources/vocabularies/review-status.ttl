@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Review Statuses.
+# RelaRiC - OpenRiC Workspace Review Statuses.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/review-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Review Statuses"@en ;
+    dcterms:title "RelaRiC Review Statuses"@en ;
     dcterms:description "Where a relation stands in review (OpenRiC CDKR Document 02, section 6), apart from its assertion kind. Accepted does not mean true, nor disputed false."@en ;
     dcterms:issued "2026-12-14"^^xsd:date ;
     skos:hasTopConcept v:accepted, v:disputed, v:unreviewed, v:rejected .
@@ -19,26 +19,26 @@ v:accepted a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:prefLabel "Accepted"@en, "Aanvaar"@af ;
-    skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of Relaric (ADR 0026)."@en ;
+    skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of RelaRiC (ADR 0026)."@en ;
     skos:definition "Asserted or accepted by a person, and disputed by none."@en .
 
 v:disputed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:prefLabel "Disputed"@en, "Betwis"@af ;
-    skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of Relaric (ADR 0026)."@en ;
+    skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of RelaRiC (ADR 0026)."@en ;
     skos:definition "Some accept it and some reject it."@en .
 
 v:unreviewed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:prefLabel "Not yet reviewed"@en, "Nog nie hersien nie"@af ;
-    skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of Relaric (ADR 0026)."@en ;
+    skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of RelaRiC (ADR 0026)."@en ;
     skos:definition "Proposed, and waiting for a person."@en .
 
 v:rejected a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:prefLabel "Rejected"@en, "Verwerp"@af ;
-    skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of Relaric (ADR 0026)."@en ;
+    skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of RelaRiC (ADR 0026)."@en ;
     skos:definition "Rejected, and accepted by none."@en .

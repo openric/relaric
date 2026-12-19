@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - roles and the permission matrix (ADR 0005).
+// RelaRiC - roles and the permission matrix (ADR 0005).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - API keys (ADR 0007; Heratio's ahg_api_key and ahg_api_rate_limit).
+// RelaRiC - API keys (ADR 0007; Heratio's ahg_api_key and ahg_api_rate_limit).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

@@ -13,13 +13,13 @@ The assistant answers questions about the collection in plain words, from the ca
 
 ## Two assistants
 
-**Ask the assistant**, in the staff menu, answers from what the search finds that you may read, drafts included where your roles let you see them, and from Relaric's own help guides, so you may also ask how to do something ("how do I publish a fonds?").
+**Ask the assistant**, in the staff menu, answers from what the search finds that you may read, drafts included where your roles let you see them, and from RelaRiC's own help guides, so you may also ask how to do something ("how do I publish a fonds?").
 
 **Ask the catalogue**, in the public catalogue, answers from published descriptions only. A draft, a closed unit or anything the public may not read is never a source. It appears only where the institution offers it: an administrator ticks **Offer it in the public catalogue** under the assistant in **Admin > AI**. Until then the address does not exist.
 
 ## How an answer is made
 
-1. Personal information in the question is masked before anything leaves Relaric: an email address becomes `[REDACTED:email]`, and any run of nine or more digits (a telephone, identity, account or card number) becomes `[REDACTED:number]`. The question is kept masked too. Names, street addresses and shorter numbers are not masked, so the public page asks readers not to type personal details.
+1. Personal information in the question is masked before anything leaves RelaRiC: an email address becomes `[REDACTED:email]`, and any run of nine or more digits (a telephone, identity, account or card number) becomes `[REDACTED:number]`. The question is kept masked too. Names, street addresses and shorter numbers are not masked, so the public page asks readers not to type personal details.
 2. A question that tries to change the assistant, such as one telling it to ignore or show its instructions, or to pretend to be something else, is refused with a fixed answer and never reaches a model.
 3. The question's words are searched for in the catalogue, and the best few descriptions found are made into short packs of their names, dates, properties and relations, as the Graph-Grounding profile gives them to any agent.
 4. If nothing is found, no model is asked. The assistant says it could not find anything in the catalogue about that, and suggests other words.

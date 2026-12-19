@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - IIIF Change Discovery 1.0 (roadmap phase 14a, ADR 0014): an Activity Streams ordered collection
+// RelaRiC - IIIF Change Discovery 1.0 (roadmap phase 14a, ADR 0014): an Activity Streams ordered collection
 // of the latest change to each manifest, oldest first, at /iiif/discovery/changes, so a harvester can follow it.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

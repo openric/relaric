@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Access Request Scopes.
+# RelaRiC - OpenRiC Workspace Access Request Scopes.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/access-request-scope/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Access Request Scopes"@en ;
+    dcterms:title "RelaRiC Access Request Scopes"@en ;
     dcterms:description "What the request covers."@en ;
     dcterms:issued "2026-10-28"^^xsd:date ;
     skos:hasTopConcept v:all, v:collection, v:item .

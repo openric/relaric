@@ -1,4 +1,4 @@
-{{-- Relaric - role profile fields. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - role profile fields. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 {{-- Needs $parents, $role (or null), $language. --}}
 @php($label = $role?->labels->firstWhere('language', $language))
 <label for="language">{{ __('Language of the name (BCP 47)') }}</label>

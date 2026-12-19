@@ -1,4 +1,4 @@
-# Relaric - a 3D model's viewing copy and thumbnail made with Blender (roadmap phase 21, 3D objects), after
+# RelaRiC - a 3D model's viewing copy and thumbnail made with Blender (roadmap phase 21, 3D objects), after
 # Heratio's ahg-3d-model tools/3d-thumbnail/blender_thumbnail.py: the model imported whatever its format (glTF, OBJ,
 # STL, PLY, USD), then either written as one binary glTF (GLB) that a browser shows, or rendered from above and in
 # front, framed to fit. Changed from Heratio: the importers this Blender has are chosen (they moved between versions),

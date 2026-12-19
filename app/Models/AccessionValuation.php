@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a valuation of an accession, for GRAP 103 and IPSAS 45 (PSIS's accession_valuation_history): its
+// RelaRiC - a valuation of an accession, for GRAP 103 and IPSAS 45 (PSIS's accession_valuation_history): its
 // type, amount, date, valuer, method and reference document.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

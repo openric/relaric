@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a lecture, the institution's or a researcher's own (roadmap phase 19j, ADR 0017).
+// RelaRiC - a lecture, the institution's or a researcher's own (roadmap phase 19j, ADR 0017).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

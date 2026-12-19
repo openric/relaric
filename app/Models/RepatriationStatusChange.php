@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a change of a repatriation claim's status, with who made it and why (Heratio's
+// RelaRiC - a change of a repatriation claim's status, with who made it and why (Heratio's
 // repatriation_claim_status_log; phase 17d2).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

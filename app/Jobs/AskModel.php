@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - asking a model, in the background, to find names in a unit, summarise its pages or assess the
+// RelaRiC - asking a model, in the background, to find names in a unit, summarise its pages or assess the
 // condition of an object from its picture (roadmap phase 17b1), or translate it (phase 17c). What it answers waits for review as proposals.
 // From phase 17d4, discover around a record, refresh the institution's discoveries, or promote them to research leads: what it
 // draws waits for a curator. From phase 17e, suggest a record's subjects with Annif, each waiting for review.

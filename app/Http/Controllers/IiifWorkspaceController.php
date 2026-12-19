@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the IIIF viewer layouts an account saves (roadmap phase 14b, ADR 0014), after Heratio's
+// RelaRiC - the IIIF viewer layouts an account saves (roadmap phase 14b, ADR 0014), after Heratio's
 // WorkspaceController and WorkspaceService: save the open windows from the viewer, open them again, rename, delete,
 // and choose the one the viewer opens with. Each account sees only its own.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
@@ -28,7 +28,7 @@ class IiifWorkspaceController extends Controller
         $data = $request->validate(['name' => ['required', 'string', 'max:255'], 'windows' => ['required', 'json']]);
         $windows = $this->windows(json_decode($data['windows'], true));
         if ($windows === []) {
-            return back()->withErrors(['windows' => __('Open a manifest of this Relaric installation in the viewer first.')]);
+            return back()->withErrors(['windows' => __('Open a manifest of this RelaRiC installation in the viewer first.')]);
         }
         $saved = DB::transaction(fn () => AuditLog::actingAs($request->user(), fn () => IiifViewerWorkspace::create(['user_id' => $request->user()->id,
             'name' => trim($data['name']), 'windows' => $windows])));

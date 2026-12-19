@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Repatriation Claim Statuses.
+# RelaRiC - OpenRiC Workspace Repatriation Claim Statuses.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/repatriation-claim-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Repatriation Claim Statuses"@en ;
+    dcterms:title "RelaRiC Repatriation Claim Statuses"@en ;
     dcterms:description "Where a repatriation claim and the dialogue around it stand (Heratio's displaced_heritage_claim.claim_status). None asserts a legal outcome."@en ;
     dcterms:issued "2026-11-05"^^xsd:date ;
     skos:hasTopConcept v:registered, v:under-review, v:acknowledged, v:virtual-return, v:returned, v:disputed .

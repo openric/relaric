@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - retention and disposal (roadmap phase 13b, ADR 0015), after Heratio's ahg-records-manage
+// RelaRiC - retention and disposal (roadmap phase 13b, ADR 0015), after Heratio's ahg-records-manage
 // RetentionController, DisposalController and ReviewController: the overview (schedules, records due for disposal,
 // reviews due, disposals by status), a schedule and its classes, a record's class and reviews, and a disposal from
 // initiation to its certificate. Who administers the institution keeps the schedules; who may delete a record takes

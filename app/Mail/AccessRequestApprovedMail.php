@@ -7,7 +7,7 @@
  * Plain Sailing Information Systems
  * Email: johan@plainsailingisystems.co.za
  *
- * Relaric - ported from Heratio, packages/ahg-access-request/src/Mail/AccessRequestApprovedMail.php at commit
+ * RelaRiC - ported from Heratio, packages/ahg-access-request/src/Mail/AccessRequestApprovedMail.php at commit
  * 77a0cf787 (governance/CODE_PROVENANCE.md). Sent to the requester when it is approved, with the reviewer's note and until when. Changed: a WorkspaceMail, sent through Outbox
  * behind the suppression gate, in the recipient's language; the request is the model, named by the
  * file asked for rather than its number.

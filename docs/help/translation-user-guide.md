@@ -26,17 +26,17 @@ An element that already has a value in the language translated into is left alon
 
 ## The interface in the institution's own words
 
-**Interface wording**, at `/interface-strings`, lists every string of Relaric's interface in each language it offers. Each shows Relaric's wording and the institution's own, if it has given one. Find strings by what they contain, or show only those not yet translated.
+**Interface wording**, at `/interface-strings`, lists every string of RelaRiC's interface in each language it offers. Each shows RelaRiC's wording and the institution's own, if it has given one. Find strings by what they contain, or show only those not yet translated.
 
 - Anyone who may translate **proposes** a wording. It waits under **Changes waiting** for whoever administers the institution, who accepts or rejects it.
 - Whoever administers the institution may also **save** a wording at once.
-- **Leave a wording empty** to go back to Relaric's.
+- **Leave a wording empty** to go back to RelaRiC's.
 - **History** shows every change to a string: from what, to what, by whom and whether it was accepted.
 - **Machine suggestion**, when AI is on, asks the gateway to translate the English string into the language shown. The suggestion appears on the page, to use or not.
 
-The institution's wording is shown only to its own staff and on its own public catalogue. Another institution on the same installation keeps Relaric's wording, or its own.
+The institution's wording is shown only to its own staff and on its own public catalogue. Another institution on the same installation keeps RelaRiC's wording, or its own.
 
 ## Compared with Heratio
 
-- **Drafts.** Heratio keeps machine translations as drafts in a table of their own, applied or rejected. In Relaric they are proposals, so they are reviewed in the same queue as every other proposal and each names its receipt.
-- **Interface strings.** Heratio's are set for the whole installation. In Relaric each institution sets its own.
+- **Drafts.** Heratio keeps machine translations as drafts in a table of their own, applied or rejected. In RelaRiC they are proposals, so they are reviewed in the same queue as every other proposal and each names its receipt.
+- **Interface strings.** Heratio's are set for the whole installation. In RelaRiC each institution sets its own.

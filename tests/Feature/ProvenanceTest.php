@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the provenance and custody history of a unit of description (roadmap phase 9e): phase 9 end to
+// RelaRiC - the provenance and custody history of a unit of description (roadmap phase 9e): phase 9 end to
 // end, a deposit registered under its agreement, the fonds made from it and the custody history it shows; the chain,
 // its order and its IRIs; the overview, documents and CSV; and what the public sees and the RiC-O export says.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

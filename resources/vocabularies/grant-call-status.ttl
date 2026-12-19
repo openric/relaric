@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Grant Call Statuses.
+# RelaRiC - OpenRiC Workspace Grant Call Statuses.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/grant-call-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Grant Call Statuses"@en ;
+    dcterms:title "RelaRiC Grant Call Statuses"@en ;
     dcterms:description "Where a funding call a researcher watches stands (Heratio's grant_call_status)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:watching, v:preparing, v:submitted, v:awarded, v:declined, v:closed .

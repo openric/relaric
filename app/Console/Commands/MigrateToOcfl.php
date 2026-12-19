@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - move the files kept before OCFL into the OCFL storage root (roadmap phase 15b, ADR 0022).
+// RelaRiC - move the files kept before OCFL into the OCFL storage root (roadmap phase 15b, ADR 0022).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //
@@ -128,7 +128,7 @@ class MigrateToOcfl extends Command
         if ($add === []) {
             return 0;
         }
-        $content = $ocfl->commit($id, $add, [], 'Moved into OCFL by Relaric');
+        $content = $ocfl->commit($id, $add, [], 'Moved into OCFL by RelaRiC');
         DB::transaction(function () use ($rows, $content) {
             // The one change of place the file guard allows (migration 2026_11_04_000300), for this transaction only.
             DB::statement("SET LOCAL workspace.moving_files = 'on'");

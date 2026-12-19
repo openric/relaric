@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - loans between members of an institution's union (roadmap phase 16d), after Heratio's ahg-federation
+// RelaRiC - loans between members of an institution's union (roadmap phase 16d), after Heratio's ahg-federation
 // LoanRequestService and LoanAnalyticsService: a request to borrow an item, from one member of the union to another,
 // for a purpose and a window of dates; moved only along Heratio's transitions (requested to approved, declined or
 // cancelled; approved to in transit or cancelled; in transit to returned), each move recorded with who made it and when;

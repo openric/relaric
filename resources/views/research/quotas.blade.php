@@ -1,4 +1,4 @@
-{{-- Relaric - research quotas and what each researcher has used (Heratio's quota pages; roadmap phase 19j). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - research quotas and what each researcher has used (Heratio's quota pages; roadmap phase 19j). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Research quotas'))
 @section('content')

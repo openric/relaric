@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Assertion Origins.
+# RelaRiC - OpenRiC Workspace Assertion Origins.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/assertion-origin/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Assertion Origins"@en ;
+    dcterms:title "RelaRiC Assertion Origins"@en ;
     dcterms:description "Where an assertion came from."@en ;
     dcterms:issued "2026-10-20"^^xsd:date ;
     skos:hasTopConcept v:account, v:import, v:model .

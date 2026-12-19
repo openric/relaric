@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - an event in an accession's chain of custody (PSIS's and Heratio's accession_timeline): what
+// RelaRiC - an event in an accession's chain of custody (PSIS's and Heratio's accession_timeline): what
 // happened, who did it, when, and what it said.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

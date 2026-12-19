@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - retention schedules and disposal, after Heratio's ahg-records-manage rm_retention_schedule,
+// RelaRiC - retention schedules and disposal, after Heratio's ahg-records-manage rm_retention_schedule,
 // rm_disposal_class, rm_record_disposal_class, rm_disposal_action, rm_review_schedule and destruction_certificate
 // (roadmap phase 13b, ADR 0015). Statuses, triggers, actions and decisions are vocabulary rows. A certificate keeps
 // what was destroyed, by title, reference, IRI and each file's checksum, after the files are gone.

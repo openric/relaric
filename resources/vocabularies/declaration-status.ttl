@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Record Declaration Statuses.
+# RelaRiC - OpenRiC Workspace Record Declaration Statuses.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/declaration-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Record Declaration Statuses"@en ;
+    dcterms:title "RelaRiC Record Declaration Statuses"@en ;
     dcterms:description "Where the declaration of a record stands (Heratio's record_declaration.status)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:pending-approval, v:declared, v:rejected .

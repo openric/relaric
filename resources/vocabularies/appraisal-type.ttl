@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Appraisal Types.
+# RelaRiC - OpenRiC Workspace Appraisal Types.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/appraisal-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Appraisal Types"@en ;
+    dcterms:title "RelaRiC Appraisal Types"@en ;
     dcterms:description "What an appraisal of an accession weighs (PSIS's accession_appraisal.appraisal_type)."@en ;
     dcterms:issued "2026-10-29"^^xsd:date ;
     skos:hasTopConcept v:archival, v:monetary, v:insurance, v:historical, v:research .

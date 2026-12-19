@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - deprecate, don't delete (Governance profile section 4; roadmap phase 11b, ADR 0013).
+// RelaRiC - deprecate, don't delete (Governance profile section 4; roadmap phase 11b, ADR 0013).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

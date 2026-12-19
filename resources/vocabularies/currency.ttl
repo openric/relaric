@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Currencies.
+# RelaRiC - OpenRiC Workspace Currencies.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/currency/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Currencies"@en ;
+    dcterms:title "RelaRiC Currencies"@en ;
     dcterms:description "The currency of an amount, by its ISO 4217 code (Heratio's research_currency)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:ZAR, v:USD, v:EUR, v:GBP, v:AUD, v:CAD, v:JPY, v:CHF, v:CNY, v:INR, v:BRL, v:NZD, v:SEK, v:NOK, v:SGD, v:KES, v:NGN, v:AED, v:BWP, v:NAD, v:ZWG .

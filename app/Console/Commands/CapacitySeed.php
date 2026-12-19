@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a large synthetic archive for the capacity test (roadmap R1 hardening, after the external
+// RelaRiC - a large synthetic archive for the capacity test (roadmap R1 hardening, after the external
 // production-readiness assessment of 7 November 2026), made as the application makes records: through the same services,
 // audited and signed, so what is measured afterwards is what an institution's own data would be. By default 100,000 units
 // of description (a fonds of 10,000 items directly under it, a branch eight levels deep and fonds of series, files and
@@ -91,7 +91,7 @@ class CapacitySeed extends Command
         }
         $institution = Institution::orderBy('created_at')->first();
         if ($institution === null) {
-            $this->error('Install Relaric first: php artisan workspace:install.');
+            $this->error('Install RelaRiC first: php artisan workspace:install.');
 
             return self::FAILURE;
         }
@@ -149,7 +149,7 @@ class CapacitySeed extends Command
             $this->batch(function () use ($f, $bodies) {
                 $body = $this->pick(self::TOWNS).' '.$this->pick(self::BODIES);
                 $fonds = $this->unit('fonds', "Records of the $body (synthetic)", null, "CAP-$f", 0, $bodies);
-                $this->describe($fonds, "Synthetic records of the $body, made for Relaric capacity test. Every name in them is invented.");
+                $this->describe($fonds, "Synthetic records of the $body, made for RelaRiC capacity test. Every name in them is invented.");
                 for ($s = 1; $s <= 5 && $this->made < $this->total; $s++) {
                     $kind = self::KINDS[($f + $s) % count(self::KINDS)];
                     $series = $this->unit('series', "$kind of the $body (synthetic)", $fonds, "CAP-$f/$s", 1);

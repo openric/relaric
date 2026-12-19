@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - contextual lenses on the screen (roadmap phase 28, ADR 0026): an account's and its institution's lenses, made from a preset or from nothing, revised, shared and run, each result as a graph and a table; and the public's, in the public catalogue.
+// RelaRiC - contextual lenses on the screen (roadmap phase 28, ADR 0026): an account's and its institution's lenses, made from a preset or from nothing, revised, shared and run, each result as a graph and a table; and the public's, in the public catalogue.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

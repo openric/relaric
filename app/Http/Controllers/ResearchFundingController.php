@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a research project's funding, grant applications, data management plans, ethics approvals,
+// RelaRiC - a research project's funding, grant applications, data management plans, ethics approvals,
 // impact, compliance, replication packs and DOIs; a researcher's funding calls and ORCID link; the institution's
 // ORCID and DataCite settings; a DOI's landing page (roadmap phase 19h, ADR 0017).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

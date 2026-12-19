@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Hypothesis Evidence Relationships.
+# RelaRiC - OpenRiC Workspace Hypothesis Evidence Relationships.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/hypothesis-evidence-relationship/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Hypothesis Evidence Relationships"@en ;
+    dcterms:title "RelaRiC Hypothesis Evidence Relationships"@en ;
     dcterms:description "What a piece of evidence does for a hypothesis (Heratio's research_hypothesis_evidence.relationship)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:supports, v:refutes, v:neutral .

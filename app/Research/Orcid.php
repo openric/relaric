@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a researcher's ORCID iD, proven by signing in at ORCID, their works read from ORCID, and a
+// RelaRiC - a researcher's ORCID iD, proven by signing in at ORCID, their works read from ORCID, and a
 // project's output added to their ORCID record (roadmap phase 19h, ADR 0017).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - Turtle and RDF/XML carry the JSON-LD's triples (Export-Only 3.3, openric/workspace#7): the Workspace's
+// RelaRiC - Turtle and RDF/XML carry the JSON-LD's triples (Export-Only 3.3, openric/workspace#7): the Workspace's
 // JSON-LD read into the graph directly gives the same graph as the general JSON-LD processor, for every public entity of
 // the demonstration dataset and for a fonds's dump, and a document outside the Workspace's part of JSON-LD still goes to
 // the general processor.

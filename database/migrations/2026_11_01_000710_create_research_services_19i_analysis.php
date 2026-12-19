@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - research services, part 19i (roadmap phase 19, ADR 0017): the analysis of a research project,
+// RelaRiC - research services, part 19i (roadmap phase 19, ADR 0017): the analysis of a research project,
 // after Heratio's ahg-research: research_snapshot and research_snapshot_item, research_timeline_event,
 // research_map_point, research_source_assessment, research_entity_resolution, research_cross_fonds_query,
 // research_field_watch and research_field_alert, research_report with research_report_section,

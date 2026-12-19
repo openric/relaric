@@ -1,4 +1,4 @@
-{{-- Relaric - watched folders and what they and the scan API took in (PSIS's watch folders, Heratio's scan inbox; roadmap phase 22a). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - watched folders and what they and the scan API took in (PSIS's watch folders, Heratio's scan inbox; roadmap phase 22a). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Intake'))
 @section('content')

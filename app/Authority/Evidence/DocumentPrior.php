@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the places a fonds most uses (roadmap phase 17b2), after Heratio's DocumentPriorService: for the
+// RelaRiC - the places a fonds most uses (roadmap phase 17b2), after Heratio's DocumentPriorService: for the
 // unit a mention is in, its fonds (the top of its hierarchy) and every unit inside it, the places related to those
 // units by RiC place relations that are not rejected, counted, most first. A mention accepted as a place makes such a
 // relation, so what archivists have decided counts too. Kept for a day, as Heratio keeps it.

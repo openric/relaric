@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - what an archivist decides about a mention (roadmap phase 17b2), after Heratio's DecisionRecorder,
+// RelaRiC - what an archivist decides about a mention (roadmap phase 17b2), after Heratio's DecisionRecorder,
 // AuthorityCreator and FieldProvenanceWriter: link it to a ranked candidate or another record, make a new authority
 // record or place (perhaps filled from outside authorities, each field with where it came from), park it with a
 // reason, or reject it. Linking and making go through the review queue's accept, so the access point relation is made

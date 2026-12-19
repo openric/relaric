@@ -1,4 +1,4 @@
-{{-- Relaric - ways into the collection: themes, places, people, genres and time (Heratio's Explore the collection; roadmap phase 17d1). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - ways into the collection: themes, places, people, genres and time (Heratio's Explore the collection; roadmap phase 17d1). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.public')
 @section('title', __('Ways into the collection'))
 @section('content')

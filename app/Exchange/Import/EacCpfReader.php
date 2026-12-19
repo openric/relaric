@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - read authority records from EAC-CPF (roadmap phase 11a).
+// RelaRiC - read authority records from EAC-CPF (roadmap phase 11a).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //
@@ -104,7 +104,7 @@ class EacCpfReader
                     }
                     if ($use = $this->child($entry, 'useDates')) {
                         $this->markAll($use);
-                        $this->report->issue($this->location, 'useDates', trim($use->textContent), 'the dates a name was used are kept on its name in Relaric, not read from EAC-CPF', 'left-out');
+                        $this->report->issue($this->location, 'useDates', trim($use->textContent), 'the dates a name was used are kept on its name in RelaRiC, not read from EAC-CPF', 'left-out');
                     }
                 }
             }

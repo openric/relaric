@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a community's consent to a record, and what follows when it ends (openric/workspace#19), after
+// RelaRiC - a community's consent to a record, and what follows when it ends (openric/workspace#19), after
 // Heratio's icip_consent and ahg:icip-check-expiry.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

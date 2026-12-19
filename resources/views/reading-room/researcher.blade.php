@@ -1,4 +1,4 @@
-{{-- Relaric - a researcher, for staff (Heratio's viewResearcher with approve, verify, reject and suspend; roadmap phase 19b). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - a researcher, for staff (Heratio's viewResearcher with approve, verify, reject and suspend; roadmap phase 19b). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', $researcher->first_name.' '.$researcher->last_name)
 @section('content')

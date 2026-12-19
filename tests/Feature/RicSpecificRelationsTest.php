@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - RiC-O 1.1's specific relations beside the broad ones (roadmap step 12c): a record set directly
+// RelaRiC - RiC-O 1.1's specific relations beside the broad ones (roadmap step 12c): a record set directly
 // includes its units and each is directly included in it; the units arranged together follow and precede one another
 // in their order; and a carrier is said to be digital or analogue, both ways, as the Archives nationales de France's
 // RiC-O converter says them. Only what the public may read is named.

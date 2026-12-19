@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - Sparnatural's configuration, made from the OpenRiC SHACL shapes the Workspace's RiC-O conforms to
+// RelaRiC - Sparnatural's configuration, made from the OpenRiC SHACL shapes the Workspace's RiC-O conforms to
 // (roadmap phase 16e, ADR 0023), in the Sparnatural SHACL configuration profile: each RiC-O class a shape targets is an
 // entity to explore; each property a shape constrains to another such class is a link between entities; each literal it
 // constrains is a property searched as text, or as a date where its datatype is one; the name or title of an entity is

@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Accession Event Types.
+# RelaRiC - OpenRiC Workspace Accession Event Types.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/accession-event-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Accession Event Types"@en ;
+    dcterms:title "RelaRiC Accession Event Types"@en ;
     dcterms:description "What happened to an accession and when (AtoM's accession event type taxonomy and the CAAIS 5.1.1 event types Heratio offers)."@en ;
     dcterms:issued "2026-10-29"^^xsd:date ;
     skos:hasTopConcept v:physical-transfer, v:legal-transfer, v:deed-of-gift-signed, v:transfer-agreement-signed, v:ceremonial-protocol, v:reboxing-started, v:reboxing-completed, v:archival-appraisal, v:disk-image-created, v:checksums-created, v:deaccessioned .

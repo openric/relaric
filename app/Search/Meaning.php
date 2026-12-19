@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - search by meaning (roadmap phase 17d1), after Heratio's ahg-semantic-search and the vector search
+// RelaRiC - search by meaning (roadmap phase 17d1), after Heratio's ahg-semantic-search and the vector search
 // its related records read: every entry of the search index turned into a vector by the AI gateway's embedding model,
 // kept beside it and made again when its text changes; a query turned into a vector the same way and matched to the
 // nearest entries, as the institution's audience may see them; and the entries nearest to one entry, its related

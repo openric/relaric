@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Name Types.
+# RelaRiC - OpenRiC Workspace Name Types.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -12,7 +12,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/name-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Name Types"@en ;
+    dcterms:title "RelaRiC Name Types"@en ;
     dcterms:description "Which form of the name of an entity a name is."@en ;
     dcterms:issued "2026-10-20"^^xsd:date ;
     dcterms:modified "2026-11-03"^^xsd:date ;

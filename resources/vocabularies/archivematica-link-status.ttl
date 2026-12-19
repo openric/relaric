@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Archivematica Link Statuses.
+# RelaRiC - OpenRiC Workspace Archivematica Link Statuses.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/archivematica-link-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Archivematica Link Statuses"@en ;
+    dcterms:title "RelaRiC Archivematica Link Statuses"@en ;
     dcterms:description "Whether a package from Archivematica found its unit of description (Heratio's am_link.status)."@en ;
     dcterms:issued "2026-11-04"^^xsd:date ;
     skos:hasTopConcept v:pending, v:linked, v:unmatched, v:failed .

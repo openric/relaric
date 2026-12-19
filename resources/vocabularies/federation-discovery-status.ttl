@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Federation Discovery Statuses.
+# RelaRiC - OpenRiC Workspace Federation Discovery Statuses.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/federation-discovery-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Federation Discovery Statuses"@en ;
+    dcterms:title "RelaRiC Federation Discovery Statuses"@en ;
     dcterms:description "What the last probe of a peer's protocol descriptor found (Heratio's federation_discovery_status)."@en ;
     dcterms:issued "2026-11-04"^^xsd:date ;
     skos:hasTopConcept v:ok, v:unreachable, v:non-compliant, v:unknown .

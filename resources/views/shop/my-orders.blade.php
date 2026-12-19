@@ -1,4 +1,4 @@
-{{-- Relaric - one's orders (Heratio's cart orders; roadmap phase 19a). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - one's orders (Heratio's cart orders; roadmap phase 19a). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('My orders'))
 @section('content')

@@ -1,4 +1,4 @@
-{{-- Relaric - an accession's appraisals with their scored criteria, and its valuations (PSIS's accessionAppraisal appraisal and valuation, Heratio's accession appraisal and valuation). Needs $accession, $care, $canUpdate. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - an accession's appraisals with their scored criteria, and its valuations (PSIS's accessionAppraisal appraisal and valuation, Heratio's accession appraisal and valuation). Needs $accession, $care, $canUpdate. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @php($lang = \App\Support\Vocab::languages())
 @php($label = fn ($c) => $c?->label($lang))
 @php($money = fn ($value, $currency) => $value === null ? null : $currency.' '.number_format((float) $value, 2))

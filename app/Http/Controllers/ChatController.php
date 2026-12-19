@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the catalogue's assistant (roadmap phase 17f), after Heratio's ahg-ai-chatbot ChatbotController:
+// RelaRiC - the catalogue's assistant (roadmap phase 17f), after Heratio's ahg-ai-chatbot ChatbotController:
 // a conversation in the public catalogue, where the institution offers it, and one for staff; a question asked by an
 // ordinary form, so the page works without JavaScript and with a screen reader; an answer flagged as wrong; a new
 // conversation; and the review of flagged answers. A visitor's conversation is theirs by a token in their session.

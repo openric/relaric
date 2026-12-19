@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the intake of accessions, after PSIS's ahgAccessionManagePlugin AccessionIntakeService and
+// RelaRiC - the intake of accessions, after PSIS's ahgAccessionManagePlugin AccessionIntakeService and
 // Heratio's accession_v2, accession_intake_checklist, accession_intake_template, accession_timeline,
 // accession_attachment, accession_numbering_sequence and accession_config (roadmap phase 9c; ADR 0010).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

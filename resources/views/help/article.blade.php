@@ -1,4 +1,4 @@
-{{-- Relaric - one guide of the Help Center: its contents, text, related guides and the guides before and after it (Heratio's help article; roadmap phase 20b). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - one guide of the Help Center: its contents, text, related guides and the guides before and after it (Heratio's help article; roadmap phase 20b). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends($layout)
 @section('title', $article->title)
 @section('content')

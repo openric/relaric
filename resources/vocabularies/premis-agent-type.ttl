@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace PREMIS Agent Types.
+# RelaRiC - OpenRiC Workspace PREMIS Agent Types.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/premis-agent-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric PREMIS Agent Types"@en ;
+    dcterms:title "RelaRiC PREMIS Agent Types"@en ;
     dcterms:description "Who or what carried out an event (Heratio's preservation_event.linking_agent_type; the Library of Congress preservation vocabulary)."@en ;
     dcterms:issued "2026-11-03"^^xsd:date ;
     skos:hasTopConcept v:person, v:organization, v:software .

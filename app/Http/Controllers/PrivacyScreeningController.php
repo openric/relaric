@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - privacy in the catalogue (roadmap phase 18b, ADR 0016), after Heratio's PrivacyController PII
+// RelaRiC - privacy in the catalogue (roadmap phase 18b, ADR 0016), after Heratio's PrivacyController PII
 // scan and file screening actions (ahg-privacy) and its field redaction panel: scan a record for personal
 // information, redact its fields for the public, release or withhold its files where screening is required, and say
 // where screening is required. The Information Officer's work: Manage privacy.

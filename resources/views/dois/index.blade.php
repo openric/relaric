@@ -1,4 +1,4 @@
-{{-- Relaric - the DOIs of the institution's units of description (Heratio's DOI dashboard; roadmap phase 20c). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - the DOIs of the institution's units of description (Heratio's DOI dashboard; roadmap phase 20c). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('DOIs'))
 @section('content')

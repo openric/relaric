@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Condition Report Contexts.
+# RelaRiC - OpenRiC Workspace Condition Report Contexts.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/condition-context/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Condition Report Contexts"@en ;
+    dcterms:title "RelaRiC Condition Report Contexts"@en ;
     dcterms:description "Why the condition of a record was examined."@en ;
     dcterms:issued "2026-12-14"^^xsd:date ;
     skos:hasTopConcept v:routine, v:acquisition, v:conservation, v:storage, v:transit, v:digitisation, v:reading-room, v:incident, v:insurance, v:audit, v:other .

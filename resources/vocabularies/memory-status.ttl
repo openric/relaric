@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Research Memory Statuses.
+# RelaRiC - OpenRiC Workspace Research Memory Statuses.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/memory-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Research Memory Statuses"@en ;
+    dcterms:title "RelaRiC Research Memory Statuses"@en ;
     dcterms:description "Where an item of research memory stands (Heratio's research_memory_item.status)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:open, v:carried-forward, v:done, v:dropped .

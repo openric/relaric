@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace CAAIS Carrier Types.
+# RelaRiC - OpenRiC Workspace CAAIS Carrier Types.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/caais-carrier-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric CAAIS Carrier Types"@en ;
+    dcterms:title "RelaRiC CAAIS Carrier Types"@en ;
     dcterms:description "CAAIS 3.2.4 carrier type, the examples CAAIS 1.0 gives, as Heratio seeds them."@en ;
     dcterms:issued "2026-10-29"^^xsd:date ;
     skos:hasTopConcept v:paper, v:audio-cassette, v:videotape, v:film-reel, v:disc, v:external-drive, v:online-transfer .

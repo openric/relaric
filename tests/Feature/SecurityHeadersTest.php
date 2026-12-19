@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - what the audit of 4 December 2026 asked of every page: a Content-Security-Policy (enforced since
+// RelaRiC - what the audit of 4 December 2026 asked of every page: a Content-Security-Policy (enforced since
 // v0.0.181, with the inline scripts carrying the request's nonce and no inline event handlers), a
 // Permissions-Policy, a place for browsers to report, and a security.txt; and a GraphQL error that says plainly that
 // standard introspection is not offered.

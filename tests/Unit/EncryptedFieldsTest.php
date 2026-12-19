@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - every encrypted field is one key rotation re-encrypts (roadmap phase 12a, runbook rotating-keys):
+// RelaRiC - every encrypted field is one key rotation re-encrypts (roadmap phase 12a, runbook rotating-keys):
 // a field cast as encrypted on a model and missing from ReencryptFields::FIELDS could not be read after a rotation.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Language Contribution Types.
+# RelaRiC - OpenRiC Workspace Language Contribution Types.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/language-contribution-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Language Contribution Types"@en ;
+    dcterms:title "RelaRiC Language Contribution Types"@en ;
     dcterms:description "What someone contributes about a record in a language (Heratio's language_transcription_contribution.contribution_type)."@en ;
     dcterms:issued "2026-11-06"^^xsd:date ;
     skos:hasTopConcept v:transcription, v:correction, v:translation, v:note .

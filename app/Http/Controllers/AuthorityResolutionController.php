@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - resolving names to authority records and places (roadmap phase 17b2), after Heratio's
+// RelaRiC - resolving names to authority records and places (roadmap phase 17b2), after Heratio's
 // AuthorityReviewController, ParkQueueController and AssignmentController: the queue of mentions with their best
 // candidate; one mention for review, with its context, ranked candidates and their evidence; linking it to a candidate
 // or another record, making a new one filled from outside authorities, parking it or rejecting it; the park queue;

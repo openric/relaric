@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - an appraisal of an accession (PSIS's and Heratio's accession_appraisal): its type, appraiser, value,
+// RelaRiC - an appraisal of an accession (PSIS's and Heratio's accession_appraisal): its type, appraiser, value,
 // significance, recommendation, summary and notes, and its scored criteria.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

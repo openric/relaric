@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Rights Restrictions.
+# RelaRiC - OpenRiC Workspace Rights Restrictions.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/rights-restriction/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Rights Restrictions"@en ;
+    dcterms:title "RelaRiC Rights Restrictions"@en ;
     dcterms:description "Whether a right allows, disallows or conditions an act."@en ;
     dcterms:issued "2026-10-27"^^xsd:date ;
     skos:hasTopConcept v:allow, v:disallow, v:conditional .

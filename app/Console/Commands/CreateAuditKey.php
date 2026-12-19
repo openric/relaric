@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - create the Ed25519 key that signs the audit log (ADR 0004).
+// RelaRiC - create the Ed25519 key that signs the audit log (ADR 0004).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
@@ -27,7 +27,7 @@ class CreateAuditKey extends Command
         }
         $kid = AuditChain::createKey();
         $this->info("Audit signing key $kid created at ".AuditChain::keyPath());
-        $this->warn('Back this key up with the database: without it no change can be recorded, and Relaric refuses changes.');
+        $this->warn('Back this key up with the database: without it no change can be recorded, and RelaRiC refuses changes.');
 
         return self::SUCCESS;
     }

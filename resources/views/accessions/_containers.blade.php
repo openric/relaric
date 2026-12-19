@@ -1,4 +1,4 @@
-{{-- Relaric - the containers an accession's material is in, and a new one for it (PSIS's and Heratio's accession containers). Needs $accession, $relations, $care, $canUpdate. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - the containers an accession's material is in, and a new one for it (PSIS's and Heratio's accession containers). Needs $accession, $relations, $care, $canUpdate. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @php($lang = \App\Support\Vocab::languages())
 @php($storage = app(\App\Description\StorageService::class))
 @php($containers = $relations->filter(fn ($r) => $r->kind() === 'storage' && $r->other instanceof \App\Models\Container && auth()->user()->may('read', 'storage', $r->other))->pluck('other'))

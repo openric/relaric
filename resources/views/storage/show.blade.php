@@ -1,4 +1,4 @@
-{{-- Relaric - one container: where it is kept and was kept, what it holds, and its facts. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - one container: where it is kept and was kept, what it holds, and its facts. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', $container->described('container-name', [app()->getLocale(), 'en']))
 @section('content')

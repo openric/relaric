@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a research project's data management plans and ethics approvals, and what the project still
+// RelaRiC - a research project's data management plans and ethics approvals, and what the project still
 // owes them (roadmap phase 19h, ADR 0017).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

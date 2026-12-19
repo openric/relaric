@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a version of a research design brief, never changed once saved (roadmap phase 19g, ADR 0017).
+// RelaRiC - a version of a research design brief, never changed once saved (roadmap phase 19g, ADR 0017).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

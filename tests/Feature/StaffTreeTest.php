@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the staff side of a large fonds (openric/workspace#8): a record's units inside, a hundred to a page,
+// RelaRiC - the staff side of a large fonds (openric/workspace#8): a record's units inside, a hundred to a page,
 // and its tree and hierarchy, show only what the account may read, read until a page is full rather than all at once.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

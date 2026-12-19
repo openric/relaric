@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Claim Provenance Kinds.
+# RelaRiC - OpenRiC Workspace Claim Provenance Kinds.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/claim-provenance/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Claim Provenance Kinds"@en ;
+    dcterms:title "RelaRiC Claim Provenance Kinds"@en ;
     dcterms:description "Where a claim comes from (Heratio's research_claim_meta.provenance_kind)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:original, v:derived, v:speculative .

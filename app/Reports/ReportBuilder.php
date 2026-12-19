@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the report builder (roadmap phase 8), after PSIS's ahgReportBuilderPlugin (DataSourceRegistry,
+// RelaRiC - the report builder (roadmap phase 8), after PSIS's ahgReportBuilderPlugin (DataSourceRegistry,
 // ColumnDiscovery, ReportBuilderService: executeReportDefinition, resolveColumnValues, cloneReport; TemplateService:
 // createFromReport, applyToReport) and Heratio's ReportBuilderController. Its data sources are the kinds of entity, and
 // its columns the elements of each kind's standard (ISAD(G), ISAAR(CPF), ISDIAH and the Workspace's own), with the

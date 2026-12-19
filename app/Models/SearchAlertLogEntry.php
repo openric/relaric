@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a saved search run for its alert (Heratio's research_search_alert_log; roadmap phase 19c).
+// RelaRiC - a saved search run for its alert (Heratio's research_search_alert_log; roadmap phase 19c).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

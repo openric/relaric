@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the certificate of a record's destruction, keeping what was destroyed after it is gone, after Heratio's destruction_certificate (roadmap phase 13b, ADR 0015).
+// RelaRiC - the certificate of a record's destruction, keeping what was destroyed after it is gone, after Heratio's destruction_certificate (roadmap phase 13b, ADR 0015).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a workflow task assigned or decided (roadmap phase 10a), after Heratio's WorkflowTaskApprovedMail
+// RelaRiC - a workflow task assigned or decided (roadmap phase 10a), after Heratio's WorkflowTaskApprovedMail
 // and WorkflowTaskRejectedMail and PSIS's task notifications. A WorkspaceMail, sent through Outbox behind the
 // suppression gate, in the recipient's language, to an account of the institution only.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

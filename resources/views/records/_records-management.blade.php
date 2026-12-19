@@ -1,4 +1,4 @@
-{{-- Relaric - a record's place in the file plan, its declaration and whether it is vital (roadmap phase 13c, ADR 0015). Needs: $record. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - a record's place in the file plan, its declaration and whether it is vital (roadmap phase 13c, ADR 0015). Needs: $record. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @php($lang = \App\Support\Vocab::languages())
 @php($placement = \App\Models\FilePlanPlacement::where('record_resource_id', $record->id)->with('node.activity', 'rule')->first())
 @php($declaration = \App\Models\RecordDeclaration::where('record_resource_id', $record->id)->with('status', 'declaredBy')->first())

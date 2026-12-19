@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - apply and remove the Local Contexts Labels of a unit of description or an instantiation (WS-007, roadmap phase 2).
+// RelaRiC - apply and remove the Local Contexts Labels of a unit of description or an instantiation (WS-007, roadmap phase 2).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - an institution's choices for its register of heritage at risk (phase 17d3): whether the public
+// RelaRiC - an institution's choices for its register of heritage at risk (phase 17d3): whether the public
 // catalogue shows it, whether peers may read it, and whether peers may push flags to it.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

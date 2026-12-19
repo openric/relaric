@@ -8,19 +8,19 @@ heratio: federation-user-guide.md
 
 # Federation
 
-Federation joins catalogues. A researcher searching one institution's catalogue can search its partners' too, in one go; institutions can harvest each other's records and share vocabularies. Relaric federates with other Relaric installations, with other institutions on the same installation, and with Heratio.
+Federation joins catalogues. A researcher searching one institution's catalogue can search its partners' too, in one go; institutions can harvest each other's records and share vocabularies. RelaRiC federates with other RelaRiC installations, with other institutions on the same installation, and with Heratio.
 
 The screens are under **Admin**, **Federation** (`/federation`), for those who administer the institution.
 
 ## Peers
 
-A peer is another catalogue the institution federates with: another institution here, another Relaric installation, a Heratio, a DSpace or Alma catalogue, or any OAI-PMH repository. For each, record its name, address, kind and, where it asks for one, its API key (kept encrypted). Switch a peer off to stop asking it without losing it. A peer's address must be a public one. It is checked each time the peer is asked, the request goes to the address that was checked, and no redirect is followed, so a peer cannot send a request into the server's own network. A DSpace peer's REST address is checked the same way.
+A peer is another catalogue the institution federates with: another institution here, another RelaRiC installation, a Heratio, a DSpace or Alma catalogue, or any OAI-PMH repository. For each, record its name, address, kind and, where it asks for one, its API key (kept encrypted). Switch a peer off to stop asking it without losing it. A peer's address must be a public one. It is checked each time the peer is asked, the request goes to the address that was checked, and no redirect is followed, so a peer cannot send a request into the server's own network. A DSpace peer's REST address is checked the same way.
 
 ## Searching other catalogues
 
 With a peer's search switched on, the public catalogue's results offer **Search other catalogues for this** (`/discover/federated`). The search goes to every such peer at once, within a time limit, and their answers come back together, each marked with where it came from. Answers are kept for fifteen minutes, so the same search a moment later is quick.
 
-An institution here is read as the public sees it. Another Relaric installation or a Heratio is asked through its signed federation API.
+An institution here is read as the public sees it. Another RelaRiC installation or a Heratio is asked through its signed federation API.
 
 ## What the institution shares
 
@@ -42,7 +42,7 @@ An institution can share its own vocabularies with its peers, and take in theirs
 
 ## Discovery and the network
 
-Relaric looks at each peer's protocol description every night, to see what it offers and how well. The **network** (`/open-data/network`) lists the catalogues the institution federates with, for the public. Another institution can ask to join from `/federation/join`; a request approved becomes a peer.
+RelaRiC looks at each peer's protocol description every night, to see what it offers and how well. The **network** (`/open-data/network`) lists the catalogues the institution federates with, for the public. Another institution can ask to join from `/federation/join`; a request approved becomes a peer.
 
 ## See also
 

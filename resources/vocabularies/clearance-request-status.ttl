@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Clearance Request Statuses.
+# RelaRiC - OpenRiC Workspace Clearance Request Statuses.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/clearance-request-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Clearance Request Statuses"@en ;
+    dcterms:title "RelaRiC Clearance Request Statuses"@en ;
     dcterms:description "Where a request for access to a classified record stands (Heratio's security_access_request.status)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:pending, v:approved, v:denied .

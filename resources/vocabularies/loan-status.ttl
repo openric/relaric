@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Loan Statuses.
+# RelaRiC - OpenRiC Workspace Loan Statuses.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/loan-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Loan Statuses"@en ;
+    dcterms:title "RelaRiC Loan Statuses"@en ;
     dcterms:description "Where a request to borrow an item between members of a union stands (Heratio's federation_loan_request.status)."@en ;
     dcterms:issued "2026-11-04"^^xsd:date ;
     skos:hasTopConcept v:requested, v:approved, v:declined, v:in-transit, v:returned, v:cancelled .

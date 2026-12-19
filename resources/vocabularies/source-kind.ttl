@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Source Kinds.
+# RelaRiC - OpenRiC Workspace Source Kinds.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/source-kind/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Source Kinds"@en ;
+    dcterms:title "RelaRiC Source Kinds"@en ;
     dcterms:description "How near a source is to what it tells of (Heratio's research_source_assessment.source_type)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:primary, v:secondary, v:tertiary .

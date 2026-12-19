@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Research Team Roles.
+# RelaRiC - OpenRiC Workspace Research Team Roles.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/team-role/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Research Team Roles"@en ;
+    dcterms:title "RelaRiC Research Team Roles"@en ;
     dcterms:description "What a member of a research project's team does (Heratio's research_team_member.role)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:principal-investigator, v:co-investigator, v:researcher, v:student, v:advisor, v:partner, v:technician, v:other .

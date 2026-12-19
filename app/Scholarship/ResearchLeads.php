@@ -1,7 +1,7 @@
 <?php
 
 /*
- * Relaric - copied from Heratio, packages/ahg-semantic-search/src/Services/ResearchLeadService.php at commit
+ * RelaRiC - copied from Heratio, packages/ahg-semantic-search/src/Services/ResearchLeadService.php at commit
  * bca348f16d70f4a7defb2c6d4923248a88c4068f (governance/CODE_PROVENANCE.md, roadmap phase 17d4): research leads promoted
  * from the strongest discoveries, idempotent a record, a lead never claiming more than the discovery it rests on;
  * buildHeadline, factualWhyItMatters and, on request, aiWhyItMatters (Heratio's prompt), labelled; publicFeed and

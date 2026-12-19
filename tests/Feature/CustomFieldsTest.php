@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the institution's own fields and form templates (roadmap phase 22b): definitions checked, values
+// RelaRiC - the institution's own fields and form templates (roadmap phase 22b): definitions checked, values
 // checked by type, shown to the public only where marked, searched where marked, kept in versions, exported and read
 // back in the CSV, and a form template that applies inside a collection and describes through it.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Reminder Types.
+# RelaRiC - OpenRiC Workspace Reminder Types.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/reminder-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Reminder Types"@en ;
+    dcterms:title "RelaRiC Reminder Types"@en ;
     dcterms:description "What a reminder of a donor agreement is about (Heratio's donor_agreement_reminder.reminder_type)."@en ;
     dcterms:issued "2026-10-29"^^xsd:date ;
     skos:hasTopConcept v:expiry-warning, v:review-due, v:renewal-required, v:restriction-ending, v:payment-due, v:donor-contact, v:anniversary, v:audit, v:preservation-check, v:custom .

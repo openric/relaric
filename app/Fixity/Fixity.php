@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - fixity on a schedule (roadmap phase 12a, ADR 0021).
+// RelaRiC - fixity on a schedule (roadmap phase 12a, ADR 0021).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

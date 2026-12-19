@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - an assertion that holds a relation (ADR 0006, WS-006).
+// RelaRiC - an assertion that holds a relation (ADR 0006, WS-006).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

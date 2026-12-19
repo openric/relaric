@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - find the described entity a URL names, for the controllers of its dates, names, identifiers and relations.
+// RelaRiC - find the described entity a URL names, for the controllers of its dates, names, identifiers and relations.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

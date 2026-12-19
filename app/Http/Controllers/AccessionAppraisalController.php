@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the appraisal and valuation of accessions: appraisals and their criteria, valuations, the
+// RelaRiC - the appraisal and valuation of accessions: appraisals and their criteria, valuations, the
 // valuation report and the appraisal templates (PSIS's ahgAccessionManagePlugin accessionAppraisal module, Heratio's
 // accession appraisal, appraisal templates, valuation and valuation report; roadmap phase 9d).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

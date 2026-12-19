@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - lectures, and training courses with their modules, assessment, enrolments, progress and
+// RelaRiC - lectures, and training courses with their modules, assessment, enrolments, progress and
 // certificates (roadmap phase 19j, ADR 0017).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

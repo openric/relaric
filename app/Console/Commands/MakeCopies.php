@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - make the copies for viewing of masters kept without them (WS-007).
+// RelaRiC - make the copies for viewing of masters kept without them (WS-007).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

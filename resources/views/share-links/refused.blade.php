@@ -1,4 +1,4 @@
-{{-- Relaric - a share link that cannot be used (roadmap phase 19a). Needs $refusal. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - a share link that cannot be used (roadmap phase 19a). Needs $refusal. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.public')
 @section('title', __('Share link'))
 @section('content')

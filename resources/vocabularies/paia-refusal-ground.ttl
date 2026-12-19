@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace PAIA Grounds of Refusal.
+# RelaRiC - OpenRiC Workspace PAIA Grounds of Refusal.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/paia-refusal-ground/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric PAIA Grounds of Refusal"@en ;
+    dcterms:title "RelaRiC PAIA Grounds of Refusal"@en ;
     dcterms:description "Why a PAIA request is refused (PAIA ss.34 to 45; Heratio's refusal_grounds)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:third-party-privacy, v:commercial, v:confidential, v:safety, v:legal-privilege, v:defence-security, v:economic, v:research, v:operations, v:frivolous, v:not-held .

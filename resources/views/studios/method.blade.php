@@ -1,4 +1,4 @@
-{{-- Relaric - a project's method studio (Heratio's method studio; roadmap phase 19g): protocols from method templates. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - a project's method studio (Heratio's method studio; roadmap phase 19g): protocols from method templates. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Method studio').': '.$project->title)
 @section('content')

@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Workflow Triggers.
+# RelaRiC - OpenRiC Workspace Workflow Triggers.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/workflow-trigger/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Workflow Triggers"@en ;
+    dcterms:title "RelaRiC Workflow Triggers"@en ;
     dcterms:description "What starts a workflow (Heratio's ahg_workflow.trigger_event)."@en ;
     dcterms:issued "2026-10-29"^^xsd:date ;
     skos:hasTopConcept v:submit, v:publish, v:update, v:create, v:manual .

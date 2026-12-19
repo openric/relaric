@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - each file's format identified against PRONOM (roadmap phase 15a), after Heratio's ahg-preservation
+// RelaRiC - each file's format identified against PRONOM (roadmap phase 15a), after Heratio's ahg-preservation
 // PronomIdentificationService. Changed: identified by Siegfried, which reads PRONOM's own signature files (DROID and
 // container signatures), where Heratio matched a short list of magic bytes it kept itself; the format and the basis of
 // the match are kept on the file, and the identification is a PREMIS event.

@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a publish gate rule (Heratio's and PSIS's ahg_publish_gate_rule): what a description must have
+// RelaRiC - a publish gate rule (Heratio's and PSIS's ahg_publish_gate_rule): what a description must have
 // before it is published, for which level or repository, and whether failing it blocks or warns.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

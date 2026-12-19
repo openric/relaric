@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - machine translation (roadmap phase 17c), after Heratio's ahg-translation TranslationController
+// RelaRiC - machine translation (roadmap phase 17c), after Heratio's ahg-translation TranslationController
 // (translateText, store, the drafts): the elements of a unit of description chosen, in a language it is described in,
 // each sent to the AI gateway's NLLB-200 route and its translation proposed as the element's value in the target
 // language, naming its receipt, for review in the queue; an element that already has a value in the target language,

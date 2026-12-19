@@ -1,4 +1,4 @@
-{{-- Relaric - flag a description for prioritised capture (roadmap phase 17d3), after Heratio's endangered/flag (ahg-semantic-search). Needs $record, $item, $risks, $urgencies, $statuses. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - flag a description for prioritised capture (roadmap phase 17d3), after Heratio's endangered/flag (ahg-semantic-search). Needs $record, $item, $risks, $urgencies, $statuses. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', $item ? __('Update at-risk flag') : __('Flag a record as at-risk'))
 @section('content')

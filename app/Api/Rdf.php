@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the same triples as Turtle or RDF/XML (Export-Only 3.3).
+// RelaRiC - the same triples as Turtle or RDF/XML (Export-Only 3.3).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

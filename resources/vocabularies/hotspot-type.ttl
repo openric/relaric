@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace 3D Hotspot Types.
+# RelaRiC - OpenRiC Workspace 3D Hotspot Types.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/hotspot-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric 3D Hotspot Types"@en ;
+    dcterms:title "RelaRiC 3D Hotspot Types"@en ;
     dcterms:description "What a labelled point on a 3D model marks (Heratio's object_3d_hotspot.hotspot_type, roadmap phase 21)."@en ;
     dcterms:issued "2026-11-08"^^xsd:date ;
     skos:hasTopConcept v:annotation, v:info, v:link, v:damage, v:detail .

@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - webhooks (roadmap phase 22c): only public addresses, a delivery signed and holding no content,
+// RelaRiC - webhooks (roadmap phase 22c): only public addresses, a delivery signed and holding no content,
 // one per entity and event, a publish told as published and not also as changed, and failures tried again on
 // Heratio's schedule until the webhook is left alone.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace API Scopes.
+# RelaRiC - OpenRiC Workspace API Scopes.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -12,7 +12,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/api-scope/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric API Scopes"@en ;
+    dcterms:title "RelaRiC API Scopes"@en ;
     dcterms:description "What an API key may be used for."@en ;
     dcterms:issued "2026-10-26"^^xsd:date ;
     skos:hasTopConcept v:read, v:write .

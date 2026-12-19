@@ -1,4 +1,4 @@
-{{-- Relaric - knowledge contributed about repatriation claims, to review (roadmap phase 17d2), after Heratio's repatriation-knowledge/moderate (ahg-semantic-search). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - knowledge contributed about repatriation claims, to review (roadmap phase 17d2), after Heratio's repatriation-knowledge/moderate (ahg-semantic-search). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Knowledge to review'))
 @section('content')

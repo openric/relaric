@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - version history (roadmap phase 22b): a version for each change, none when nothing changed, two
+// RelaRiC - version history (roadmap phase 22b): a version for each change, none when nothing changed, two
 // compared field by field, an earlier one restored with its values and names under their own ids, the restore a new
 // version, and the history kept from who may not change the record.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

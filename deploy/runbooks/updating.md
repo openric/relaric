@@ -1,4 +1,4 @@
-# Updating Relaric
+# Updating RelaRiC
 
 This is the routine for taking the live instance at https://workspace.openric.org to a new release. The deploy script does the work; this runbook is what to check before, during and after, and what to do when something goes wrong. `deploy/README.md` describes the script itself.
 

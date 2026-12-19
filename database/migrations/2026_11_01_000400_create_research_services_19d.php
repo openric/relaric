@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - research services, part 19d (roadmap phase 19, ADR 0017): the researcher's own workspace, after
+// RelaRiC - research services, part 19d (roadmap phase 19, ADR 0017): the researcher's own workspace, after
 // Heratio's ahg-research: research_collection and research_collection_item, research_annotation and
 // research_annotation_target, research_notebook and research_notebook_item, research_journal_entry (the research
 // diary), and research_workspace with its members, resources and files. Each belongs to an account, as the 19c

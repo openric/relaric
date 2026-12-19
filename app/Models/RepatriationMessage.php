@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a message in the dialogue on a repatriation claim, shared on the joint record or kept internal
+// RelaRiC - a message in the dialogue on a repatriation claim, shared on the joint record or kept internal
 // (Heratio's repatriation_claim_message; phase 17d2).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

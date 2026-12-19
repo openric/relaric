@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - POPIA governance (roadmap phase 18a, ADR 0016), after Heratio's PrivacyController: the privacy
+// RelaRiC - POPIA governance (roadmap phase 18a, ADR 0016), after Heratio's PrivacyController: the privacy
 // dashboard with the POPIA report, each register's list, an entry made, seen and changed, its status, the special
 // steps (submit and decide a processing entry, sign off an assessment, withdraw consent, verify a requester, notify
 // of a compromise), the jurisdictions and the compliance control catalogue. Who may manage privacy does this work.

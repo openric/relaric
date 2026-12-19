@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Label Appliers.
+# RelaRiC - OpenRiC Workspace Label Appliers.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/label-applier/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Label Appliers"@en ;
+    dcterms:title "RelaRiC Label Appliers"@en ;
     dcterms:description "Who applied a Local Contexts Label to a record."@en ;
     dcterms:issued "2026-10-27"^^xsd:date ;
     skos:hasTopConcept v:community, v:institution .

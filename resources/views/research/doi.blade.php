@@ -1,4 +1,4 @@
-{{-- Relaric - a DOI's landing page: what was registered for it at DataCite (roadmap phase 19h). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - a DOI's landing page: what was registered for it at DataCite (roadmap phase 19h). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', $doi->metadata['titles'][0]['title'] ?? $doi->doi)
 @section('content')

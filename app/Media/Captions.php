@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - caption tracks of a sound or video instantiation (roadmap phase 22c, ADR 0020), after Heratio's
+// RelaRiC - caption tracks of a sound or video instantiation (roadmap phase 22c, ADR 0020), after Heratio's
 // ahg-media-streaming caption_track: WebVTT subtitles, captions, audio descriptions and chapters, one of each kind for
 // each language, one of them shown by default. Changed: a track is checked as WebVTT before it is kept, kept in the
 // instantiation's own OCFL object as captions/<language>-<kind>.vtt (roadmap phase 15b), and reaches a reader only with the sound or video it belongs to.

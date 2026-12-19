@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a conversation with the catalogue's assistant (roadmap phase 17f; Heratio's ahg_ai_chatbot_session).
+// RelaRiC - a conversation with the catalogue's assistant (roadmap phase 17f; Heratio's ahg_ai_chatbot_session).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

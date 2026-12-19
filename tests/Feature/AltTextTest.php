@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - alternative text for images (roadmap phase 5): the worklist of images without it in a language, with
+// RelaRiC - alternative text for images (roadmap phase 5): the worklist of images without it in a language, with
 // its coverage; saving, publishing and clearing one image's text; the text as the image's alt in the catalogue and viewer.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

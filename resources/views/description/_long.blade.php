@@ -1,4 +1,4 @@
-{{-- Relaric - one value as running text; a long one starts shortened to a few lines, with "more" to show all of it. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - one value as running text; a long one starts shortened to a few lines, with "more" to show all of it. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 {{-- Needs $value (a value row). Optional $tag (p by default, dd in a list), $style. The whole text is always in the page, so it is searched and read aloud in full; only its height is limited. --}}
 @php
     $text = (string) $value->value;

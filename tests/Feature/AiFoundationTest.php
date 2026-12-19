@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the AI foundation (roadmap phase 17a), against a gateway that answers as the AHG AI gateway's
+// RelaRiC - the AI foundation (roadmap phase 17a), against a gateway that answers as the AHG AI gateway's
 // Ollama chat route does: nothing is asked without a key, with AI switched off or over the month's limit; every call,
 // answered or not, is a receipt in a chained, signed, append-only log whose tampering is found; a page image is read in
 // strips by the vision model, a strip that disagrees with Tesseract read again by the fallback model, and the text

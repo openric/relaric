@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the import's ingest steps (roadmap phase 22a): a spreadsheet in a ZIP with the files its rows
+// RelaRiC - the import's ingest steps (roadmap phase 22a): a spreadsheet in a ZIP with the files its rows
 // name, its headings mapped and the mapping kept, what it creates classified, the import as a BagIt bag, undoing it
 // without losing later work, and rows entered in a grid.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

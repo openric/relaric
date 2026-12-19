@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Redaction Types.
+# RelaRiC - OpenRiC Workspace Redaction Types.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/redaction-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Redaction Types"@en ;
+    dcterms:title "RelaRiC Redaction Types"@en ;
     dcterms:description "How a field of a description is redacted for the public (Heratio's information_object_privacy_field.redaction_type)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:full, v:partial, v:pseudonymised .

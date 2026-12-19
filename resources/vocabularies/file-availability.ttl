@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace File Availability.
+# RelaRiC - OpenRiC Workspace File Availability.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/file-availability/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric File Availability"@en ;
+    dcterms:title "RelaRiC File Availability"@en ;
     dcterms:description "Whether the files of an instantiation are delivered."@en ;
     dcterms:issued "2026-10-20"^^xsd:date ;
     skos:hasTopConcept v:online, v:on-request, v:withdrawn, v:lost .

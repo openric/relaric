@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - errors of the API as RFC 7807 problem details (Core Discovery 0.6.0, section 4).
+// RelaRiC - errors of the API as RFC 7807 problem details (Core Discovery 0.6.0, section 4).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

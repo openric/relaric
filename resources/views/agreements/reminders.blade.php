@@ -1,4 +1,4 @@
-{{-- Relaric - the reminders of every donor agreement, the next due first (Heratio's agreement reminders). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - the reminders of every donor agreement, the next due first (Heratio's agreement reminders). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Agreement reminders'))
 @section('content')

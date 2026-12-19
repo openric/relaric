@@ -1,4 +1,4 @@
-{{-- Relaric - the fields of a researcher's registration (Heratio's researcher register and profile forms). Needs $r (or null), $types, $affiliations, $idTypes. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - the fields of a researcher's registration (Heratio's researcher register and profile forms). Needs $r (or null), $types, $affiliations, $idTypes. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @php($lang = \App\Support\Vocab::languages())
 <p><label for="r-title">{{ __('Title') }}</label> <input id="r-title" name="title" maxlength="50" size="6" value="{{ old('title', $r?->title) }}">
     <label for="r-first">{{ __('First name') }}</label> <input id="r-first" name="first_name" required maxlength="100" value="{{ old('first_name', $r?->first_name) }}">

@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - screening a unit of description for personal information before the public receives its files
+// RelaRiC - screening a unit of description for personal information before the public receives its files
 // (roadmap phase 18b, ADR 0016).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - read authority records (ISAAR(CPF)) and repositories (ISDIAH) from CSV in AtoM's columns (WS-015).
+// RelaRiC - read authority records (ISAAR(CPF)) and repositories (ISDIAH) from CSV in AtoM's columns (WS-015).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //
@@ -54,7 +54,7 @@ class AtomEntityReader
 
     /** Columns not read, and why. */
     private const NOT_READ = [
-        'subjectAccessPoints' => 'an authority record has no subject access points in RiC-O or Relaric: a subject is what a record is about; not read',
+        'subjectAccessPoints' => 'an authority record has no subject access points in RiC-O or RelaRiC: a subject is what a record is about; not read',
         'digitalObjectURI' => 'a file is kept for a unit of description, not for an authority record; not read',
         'digitalObjectPath' => 'a file is kept for a unit of description, not for an authority record; not read',
         'digitalObjectChecksum' => '',

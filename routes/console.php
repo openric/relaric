@@ -266,7 +266,7 @@ Artisan::command('workspace:federation:discover', function (Discovery $discovery
     foreach ($discovery->probeAll() as $peer => $status) {
         $this->line("$peer: $status");
     }
-})->purpose('Probe every Relaric and Heratio peer\'s protocol descriptor (Heratio\'s PeerDiscoverCommand)');
+})->purpose('Probe every RelaRiC and Heratio peer\'s protocol descriptor (Heratio\'s PeerDiscoverCommand)');
 Schedule::command('workspace:federation:discover')->dailyAt('03:15');
 Artisan::command('workspace:doi:process {--limit=50}', function (RecordDois $dois) {
     $result = $dois->process((int) $this->option('limit'));

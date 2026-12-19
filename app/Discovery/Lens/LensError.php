@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - why a lens could not be kept, run or shown: a stable code (OpenRiC CDKR Document 02, section 10) and a message that names nothing withheld (ADR 0026).
+// RelaRiC - why a lens could not be kept, run or shown: a stable code (OpenRiC CDKR Document 02, section 10) and a message that names nothing withheld (ADR 0026).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

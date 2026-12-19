@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Thumbnail Sizes.
+# RelaRiC - OpenRiC Workspace Thumbnail Sizes.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/thumbnail-size/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Thumbnail Sizes"@en ;
+    dcterms:title "RelaRiC Thumbnail Sizes"@en ;
     dcterms:description "How large a unit's images are shown under a display profile and when browsing (Heratio's display_profile.thumbnail_size)."@en ;
     dcterms:issued "2026-11-04"^^xsd:date ;
     skos:hasTopConcept v:none, v:small, v:medium, v:large .
@@ -19,26 +19,26 @@ v:none a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:prefLabel "None"@en, "Geen"@af ;
-    skos:scopeNote "Not a RiC-O term: how Relaric shows a description to the public under a display profile, as Heratio's ahg-display does; not exported."@en ;
+    skos:scopeNote "Not a RiC-O term: how RelaRiC shows a description to the public under a display profile, as Heratio's ahg-display does; not exported."@en ;
     skos:definition "No image is shown."@en .
 
 v:small a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:prefLabel "Small"@en, "Klein"@af ;
-    skos:scopeNote "Not a RiC-O term: how Relaric shows a description to the public under a display profile, as Heratio's ahg-display does; not exported."@en ;
+    skos:scopeNote "Not a RiC-O term: how RelaRiC shows a description to the public under a display profile, as Heratio's ahg-display does; not exported."@en ;
     skos:definition "About 100 pixels wide."@en .
 
 v:medium a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:prefLabel "Medium"@en, "Medium"@af ;
-    skos:scopeNote "Not a RiC-O term: how Relaric shows a description to the public under a display profile, as Heratio's ahg-display does; not exported."@en ;
+    skos:scopeNote "Not a RiC-O term: how RelaRiC shows a description to the public under a display profile, as Heratio's ahg-display does; not exported."@en ;
     skos:definition "About 200 pixels wide."@en .
 
 v:large a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:prefLabel "Large"@en, "Groot"@af ;
-    skos:scopeNote "Not a RiC-O term: how Relaric shows a description to the public under a display profile, as Heratio's ahg-display does; not exported."@en ;
+    skos:scopeNote "Not a RiC-O term: how RelaRiC shows a description to the public under a display profile, as Heratio's ahg-display does; not exported."@en ;
     skos:definition "About 400 pixels wide."@en .

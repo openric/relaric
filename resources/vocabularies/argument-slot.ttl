@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Argument Steps.
+# RelaRiC - OpenRiC Workspace Argument Steps.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/argument-slot/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Argument Steps"@en ;
+    dcterms:title "RelaRiC Argument Steps"@en ;
     dcterms:description "The nine steps of an argument (Heratio's ArgumentBuilderService::SLOTS)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:problem, v:gap, v:frame, v:method, v:evidence, v:analysis, v:counterargument, v:contribution, v:implication .

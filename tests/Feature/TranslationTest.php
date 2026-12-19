@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - translation (roadmap phase 17c), after Heratio's ahg-translation, against a gateway that answers
+// RelaRiC - translation (roadmap phase 17c), after Heratio's ahg-translation, against a gateway that answers
 // as its NLLB-200 translate route does: a unit's chosen elements are translated one by one, each proposed as the
 // element in the other language with its receipt, an element already in that language left alone, and an accepted
 // translation is the unit's value in that language; nothing is asked while AI is off; an interface string's own
@@ -99,12 +99,12 @@ class TranslationTest extends TestCase
 
         $this->assertSame('Beskrywings van argief', $this->wording($this->admin, 'af', 'Archival descriptions'));
         [, $otherAdmin] = $this->institution('Hillside Archives', 'hillside');
-        $this->assertSame('Argiefbeskrywings', $this->wording($otherAdmin, 'af', 'Archival descriptions'), 'another institution keeps Relaric\'s wording');
+        $this->assertSame('Argiefbeskrywings', $this->wording($otherAdmin, 'af', 'Archival descriptions'), 'another institution keeps RelaRiC\'s wording');
 
         $this->actingAs($this->admin)->get(route('translation.history', ['locale' => 'af', 'key' => 'Archival descriptions']))->assertOk()->assertSee('Beskrywings van argief')->assertSee('accepted');
         $this->actingAs($this->admin)->post(route('translation.save'), ['locale' => 'af', 'key' => 'Archival descriptions', 'value' => ''])->assertRedirect();
-        $this->assertSame('Argiefbeskrywings', $this->wording($this->admin, 'af', 'Archival descriptions'), 'back to Relaric\'s');
-        $this->actingAs($this->admin)->post(route('translation.save'), ['locale' => 'af', 'key' => 'No such string in Relaric', 'value' => 'x'])->assertSessionHasErrors('value');
+        $this->assertSame('Argiefbeskrywings', $this->wording($this->admin, 'af', 'Archival descriptions'), 'back to RelaRiC\'s');
+        $this->actingAs($this->admin)->post(route('translation.save'), ['locale' => 'af', 'key' => 'No such string in RelaRiC', 'value' => 'x'])->assertSessionHasErrors('value');
     }
 
     public function test_a_machine_suggestion_is_offered_for_a_string(): void

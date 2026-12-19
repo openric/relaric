@@ -1,4 +1,4 @@
-{{-- Relaric - privacy: the POPIA report and the registers (roadmap phase 18a, ADR 0016), after Heratio's privacy dashboard and report. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - privacy: the POPIA report and the registers (roadmap phase 18a, ADR 0016), after Heratio's privacy dashboard and report. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Privacy'))
 @section('content')

@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - fields an institution adds to its entities, and form templates (roadmap phase 22b), after
+// RelaRiC - fields an institution adds to its entities, and form templates (roadmap phase 22b), after
 // Heratio's ahg-custom-fields (custom_field_definition, custom_field_value) and ahg-forms (ahg_form_template,
 // ahg_form_field, ahg_form_assignment). A dropdown draws from one of the institution's vocabularies, not from a list
 // of its own.

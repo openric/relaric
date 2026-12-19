@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # =============================================================================
-# bin/install - install Relaric on a fresh Ubuntu 24.04 server, from its git clone
+# bin/install - install RelaRiC on a fresh Ubuntu 24.04 server, from its git clone
 # =============================================================================
 # After Heratio's bin/install: one command, in stages, each skipped when already done, so a stopped run is run again
 # and carries on. It does what INSTALL.md describes step by step, which stays the reference.
@@ -11,7 +11,7 @@
 #       --admin-name="Your Name" --admin-email=you@example.org --https
 #
 # Options:
-#   --domain=HOST            the host name Relaric answers on (required)
+#   --domain=HOST            the host name RelaRiC answers on (required)
 #   --institution=NAME       the first institution (required)
 #   --admin-name=NAME        the first administrator (required)
 #   --admin-email=EMAIL      their sign-in (required)
@@ -101,7 +101,7 @@ env_get() { grep -E "^$1=" "$DIR/.env" 2>/dev/null | tail -1 | cut -d= -f2- | se
 # =============================================================================
 say "1/13 Preflight"
 [ "$(id -u)" -eq 0 ] || die "run it with sudo: sudo bin/install ..."
-[ -d "$DIR/.git" ] || die "$DIR is not a git clone of Relaric (git clone https://github.com/openric/relaric.git)"
+[ -d "$DIR/.git" ] || die "$DIR is not a git clone of RelaRiC (git clone https://github.com/openric/relaric.git)"
 . /etc/os-release 2>/dev/null || true
 [ "${ID:-}" = ubuntu ] && [ "${VERSION_ID:-}" = 24.04 ] && ok "Ubuntu 24.04" || warn "written for Ubuntu 24.04; this is ${PRETTY_NAME:-unknown}, so package names may differ"
 ask DOMAIN "The host name (e.g. archives.example.org)"
@@ -172,7 +172,7 @@ ok "composer install --no-dev"
 # =============================================================================
 say "5/13 Settings"
 SCHEME=http; [ "$HTTPS" -eq 1 ] && SCHEME=https
-env_set APP_NAME '"Relaric"'
+env_set APP_NAME '"RelaRiC"'
 env_set APP_ENV production
 env_set APP_DEBUG false
 env_set APP_URL "$SCHEME://$DOMAIN"
@@ -199,7 +199,7 @@ setfacl -R -m u:www-data:rwx -m u:"$OWNER":rwx "$DIR/storage" "$DIR/bootstrap/ca
 setfacl -R -d -m u:www-data:rwx -m u:"$OWNER":rwx "$DIR/storage" "$DIR/bootstrap/cache"
 mkdir -p /etc/systemd/system/php8.3-fpm.service.d
 cat > /etc/systemd/system/php8.3-fpm.service.d/openric-workspace-storage.conf <<UNIT
-# Written by bin/install: Ubuntu's php8.3-fpm runs with ProtectSystem=full, so Relaric's storage must be allowed.
+# Written by bin/install: Ubuntu's php8.3-fpm runs with ProtectSystem=full, so RelaRiC's storage must be allowed.
 [Service]
 ReadWritePaths=$DIR/storage
 ReadWritePaths=$DIR/bootstrap/cache
@@ -238,7 +238,7 @@ env_set WORKSPACE_PREFLIGHT_WAIVE "$WAIVE"
 [ -z "$WAIVE" ] || warn "preflight waives $WAIVE until they are set (WORKSPACE_PREFLIGHT_WAIVE in .env)"
 artisan config:cache >/dev/null && artisan route:cache >/dev/null && artisan view:cache >/dev/null
 ok "config, routes and views cached"
-artisan workspace:preflight || warn "preflight refused the configuration above; put it right before Relaric holds anything"
+artisan workspace:preflight || warn "preflight refused the configuration above; put it right before RelaRiC holds anything"
 
 # =============================================================================
 say "9/13 nginx"
@@ -254,7 +254,7 @@ else
         HSTS=""
         [ "$HTTPS" -eq 1 ] && HSTS='add_header Strict-Transport-Security "max-age=63072000; includeSubDomains" always;'
         cat > "$SITE" <<NGINX
-# Written by bin/install for Relaric (INSTALL.md, step 7).
+# Written by bin/install for RelaRiC (INSTALL.md, step 7).
 server {
     server_name $DOMAIN;
     root $DIR/public;
@@ -328,7 +328,7 @@ artisan workspace:ocfl:verify && ok "object store"
 # =============================================================================
 say "13/13 Done"
 cat <<REPORT
-    Relaric $(as_owner git -C "$DIR" describe --tags --always) is installed.
+    RelaRiC $(as_owner git -C "$DIR" describe --tags --always) is installed.
 
       Address          $SCHEME://$DOMAIN/sign-in
       Administrator    $ADMIN_EMAIL (password shown at stage 7)

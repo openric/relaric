@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace IIIF Collection Behaviours.
+# RelaRiC - OpenRiC Workspace IIIF Collection Behaviours.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/iiif-behavior/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric IIIF Collection Behaviours"@en ;
+    dcterms:title "RelaRiC IIIF Collection Behaviours"@en ;
     dcterms:description "How a viewer presents a curated IIIF collection: the IIIF Presentation 3 behavior values Heratio's iiif_collection.viewing_hint offers."@en ;
     dcterms:issued "2026-10-30"^^xsd:date ;
     skos:hasTopConcept v:individuals, v:paged, v:continuous, v:multi-part, v:unordered .

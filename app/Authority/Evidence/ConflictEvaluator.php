@@ -9,7 +9,7 @@
  *
  * This file is part of Heratio, released under the GNU Affero General Public License, version 3 or later.
  *
- * Relaric - copied from Heratio, packages/ahg-authority-resolution/src/Services/Evidence/ConflictEvaluator.php
+ * RelaRiC - copied from Heratio, packages/ahg-authority-resolution/src/Services/Evidence/ConflictEvaluator.php
  * at commit bca348f16d70f4a7defb2c6d4923248a88c4068f (governance/CODE_PROVENANCE.md, roadmap phase 17b2). Changed: the candidate's years come from its RiC dates first, else its dates of existence (Facts).
  */
 

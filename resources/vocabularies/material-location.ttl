@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Material Locations.
+# RelaRiC - OpenRiC Workspace Material Locations.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/material-location/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Material Locations"@en ;
+    dcterms:title "RelaRiC Material Locations"@en ;
     dcterms:description "Where a requested item is now (Heratio's research_material_request.location_current)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:storage, v:transit, v:reading-room, v:returned .

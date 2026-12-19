@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - let a request through only if the account holds the action
+// RelaRiC - let a request through only if the account holds the action
 // on the kind of record somewhere (ADR 0005); the controller then checks the record.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Email Statuses.
+# RelaRiC - OpenRiC Workspace Email Statuses.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,8 +10,8 @@
 @prefix v:       <https://workspace.openric.org/vocab/email-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Email Statuses"@en ;
-    dcterms:description "Where a message Relaric sends stands."@en ;
+    dcterms:title "RelaRiC Email Statuses"@en ;
+    dcterms:description "Where a message RelaRiC sends stands."@en ;
     dcterms:issued "2026-10-27"^^xsd:date ;
     skos:hasTopConcept v:queued, v:sent, v:suppressed, v:failed .
 

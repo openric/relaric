@@ -1,4 +1,4 @@
-{{-- Relaric - the institution's landing pages, or a user's own dashboards (Heratio's landing page list and my dashboards; roadmap phase 20a). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - the institution's landing pages, or a user's own dashboards (Heratio's landing page list and my dashboards; roadmap phase 20a). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', $dashboard ? __('My dashboards') : __('Landing pages'))
 @section('content')

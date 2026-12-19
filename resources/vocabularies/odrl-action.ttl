@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace ODRL Actions.
+# RelaRiC - OpenRiC Workspace ODRL Actions.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/odrl-action/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric ODRL Actions"@en ;
+    dcterms:title "RelaRiC ODRL Actions"@en ;
     dcterms:description "What a rights policy is about (ODRL's actions, as Heratio's research rights policies name them)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:use, v:reproduce, v:distribute, v:modify, v:archive, v:display .

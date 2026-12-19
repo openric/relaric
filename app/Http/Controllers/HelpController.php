@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the Help Center (roadmap phase 20b), after Heratio's ahg-help HelpController and its Help Center at
+// RelaRiC - the Help Center (roadmap phase 20b), after Heratio's ahg-help HelpController and its Help Center at
 // heratio.org/help: the categories and the guides in each, a guide with its contents, related guides and the guides
 // before and after it, a search of the guides and their sections, help for the screen in hand, the system map (how a
 // record moves through the Workspace) and the system breakdown (what it does, by kind of entity), and linking guides

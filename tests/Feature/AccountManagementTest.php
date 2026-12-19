@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - administrators manage accounts in the browser.
+// RelaRiC - administrators manage accounts in the browser.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

@@ -14,7 +14,7 @@
  * the Free Software Foundation, either version 3 of the License, or
  * (at your option) any later version.
  *
- * Relaric - ported from Heratio, packages/ahg-api/src/Controllers/V2/ProposalController.php
+ * RelaRiC - ported from Heratio, packages/ahg-api/src/Controllers/V2/ProposalController.php
  * at commit 5100c0f92 (heratio-dev; governance/CODE_PROVENANCE.md, ADR 0007): store, queueFields,
  * queueRelationships, index, sources and isoDate. The same payload and answers, so the AHG Archives
  * MCP serves Heratio, PSIS and the Workspace alike. Changed: proposals are rows of one table,

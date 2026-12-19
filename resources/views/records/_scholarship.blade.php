@@ -1,4 +1,4 @@
-{{-- Relaric - a record's discovery and research lead (roadmap phase 17d4). Needs: $record. Shown to who may publish descriptions. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - a record's discovery and research lead (roadmap phase 17d4). Needs: $record. Shown to who may publish descriptions. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @php($discovery = \App\Models\ScholarshipDiscovery::where('record_resource_id', $record->id)->first())
 <section id="scholarship">
     <h2>{{ __('Discoveries') }} @include('description._ric', ['term' => null])</h2>

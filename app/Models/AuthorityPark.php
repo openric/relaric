@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a mention set aside until there is more to go on, and whether a new candidate has appeared since
+// RelaRiC - a mention set aside until there is more to go on, and whether a new candidate has appeared since
 // (Heratio's ahg_mention_park; phase 17b2).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

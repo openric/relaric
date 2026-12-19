@@ -1,4 +1,4 @@
-{{-- Relaric - the institution's AI register and compliance (roadmap phase 17f), after Heratio's ahg-ai-compliance pages: each AI system with its risk class, oversight and how reviewers dealt with its output, halted or not; open incidents; the models seen; reviewers' attestations. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - the institution's AI register and compliance (roadmap phase 17f), after Heratio's ahg-ai-compliance pages: each AI system with its risk class, oversight and how reviewers dealt with its output, halted or not; open incidents; the models seen; reviewers' attestations. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('AI register and compliance'))
 @section('content')
@@ -7,7 +7,7 @@
     <h1>{{ __('AI register and compliance') }}</h1>
     @if(session('status'))<p role="status">{{ session('status') }}</p>@endif
     @if($errors->any())<p class="error" role="alert">{{ $errors->first() }}</p>@endif
-    <p>{{ __('Every AI system Relaric may use for the institution, with its purpose, risk class and the human oversight it is under, after the EU AI Act (articles 9, 12 and 14, Annex IV). For a South African institution the same register serves the accountability principle of POPIA. Each call a model answers is kept in the chained, signed log of inferences.') }}
+    <p>{{ __('Every AI system RelaRiC may use for the institution, with its purpose, risk class and the human oversight it is under, after the EU AI Act (articles 9, 12 and 14, Annex IV). For a South African institution the same register serves the accountability principle of POPIA. Each call a model answers is kept in the chained, signed log of inferences.') }}
         <a href="{{ route('ai.inferences') }}">{{ __('The log of inferences') }}</a></p>
 
     <h2>{{ __('AI systems') }}</h2>

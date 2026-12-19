@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Report Frequencies.
+# RelaRiC - OpenRiC Workspace Report Frequencies.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/report-frequency/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Report Frequencies"@en ;
+    dcterms:title "RelaRiC Report Frequencies"@en ;
     dcterms:description "How often a scheduled report is made and sent."@en ;
     dcterms:issued "2026-10-28"^^xsd:date ;
     skos:hasTopConcept v:daily, v:weekly, v:monthly, v:quarterly .

@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - how a research project sorts one of its sources, and how far it is read (roadmap phase 19g, ADR 0017).
+// RelaRiC - how a research project sorts one of its sources, and how far it is read (roadmap phase 19g, ADR 0017).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

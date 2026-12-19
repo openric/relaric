@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - IIIF services (roadmap phase 14b, ADR 0014): Content Search 2.0 finds words in a manifest's
+// RelaRiC - IIIF services (roadmap phase 14b, ADR 0014): Content Search 2.0 finds words in a manifest's
 // published transcripts and completes them; Authorization Flow 2.0 shows a file on request to who may have it once
 // signed in, by probe, access and token services; an account saves and reopens its viewer layouts; and validation
 // checks each record's manifest and keeps the results for the dashboard.
@@ -157,7 +157,7 @@ class IiifServicesTest extends TestCase
             ['manifestId' => $manifest, 'canvasId' => $canvas], ['manifestId' => 'https://elsewhere.example.org/manifest'], ['manifestId' => $manifest, 'canvasId' => 'https://evil.example.org/c'],
         ])])->assertRedirect(route('iiif-workspaces.index'));
         $saved = IiifViewerWorkspace::sole();
-        $this->assertEquals([['manifestId' => $manifest, 'canvasId' => $canvas], ['manifestId' => $manifest]], $saved->windows, 'only this Relaric installation\'s manifests and their canvases');
+        $this->assertEquals([['manifestId' => $manifest, 'canvasId' => $canvas], ['manifestId' => $manifest]], $saved->windows, 'only this RelaRiC installation\'s manifests and their canvases');
         $this->actingAs($this->editor)->post(route('iiif-workspaces.update', $saved), ['default' => '1'])->assertRedirect();
         $this->assertTrue($saved->fresh()->is_default);
         $this->actingAs($this->editor)->get(route('iiif-workspaces.open', $saved))->assertRedirect(route('discover.iiif', [$this->letter->id, 'workspace' => $saved->id]));

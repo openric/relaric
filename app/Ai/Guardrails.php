@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the guardrails on the catalogue's assistant (roadmap phase 17f), copied from Heratio's
+// RelaRiC - the guardrails on the catalogue's assistant (roadmap phase 17f), copied from Heratio's
 // ahg-ai-services GuardrailService (#141): personal information masked in what a reader asks before it reaches a model
 // (email addresses, and runs of nine digits or more: telephone, identity and account numbers), and an answer scored for
 // how far its significant words are found in the sources it was given, an answer below the threshold flagged as not

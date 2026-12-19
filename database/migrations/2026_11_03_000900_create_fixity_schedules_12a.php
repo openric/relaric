@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - fixity on a schedule (roadmap phase 12a), after Heratio's ahg-integrity: schedules of what to
+// RelaRiC - fixity on a schedule (roadmap phase 12a), after Heratio's ahg-integrity: schedules of what to
 // check and how often, each run with its counts, a ledger of every check (a PREMIS fixity check event), and the files
 // that failed, kept open until someone resolves them or they pass again.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

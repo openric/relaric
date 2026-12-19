@@ -1,4 +1,4 @@
-{{-- Relaric - register an accession, with Heratio's add form: basic info, the donor and their primary contact, the administration area, the descriptions made from it and the CAAIS elements. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - register an accession, with Heratio's add form: basic info, the donor and their primary contact, the administration area, the descriptions made from it and the CAAIS elements. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Add new accession record'))
 @section('content')

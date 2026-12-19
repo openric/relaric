@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - what an export leaves out of a unit of description, authority record or activity (roadmap phase 23).
+// RelaRiC - what an export leaves out of a unit of description, authority record or activity (roadmap phase 23).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

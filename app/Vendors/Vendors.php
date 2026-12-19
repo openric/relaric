@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - vendors and the work they do on the institution's records (roadmap phase 22d, ADR 0020).
+// RelaRiC - vendors and the work they do on the institution's records (roadmap phase 22d, ADR 0020).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

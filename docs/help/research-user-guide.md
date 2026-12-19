@@ -8,7 +8,7 @@ heratio: research-user-guide.md
 
 # Research projects
 
-Relaric is a place to work as well as a catalogue. A registered researcher has a set of tools under **Research** for gathering sources, thinking about them and writing up, alone or with others, with every source tied to the record it came from.
+RelaRiC is a place to work as well as a catalogue. A registered researcher has a set of tools under **Research** for gathering sources, thinking about them and writing up, alone or with others, with every source tied to the record it came from.
 
 ## Gathering
 

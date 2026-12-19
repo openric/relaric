@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Booking Statuses.
+# RelaRiC - OpenRiC Workspace Booking Statuses.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/booking-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Booking Statuses"@en ;
+    dcterms:title "RelaRiC Booking Statuses"@en ;
     dcterms:description "Where a reading room booking stands (Heratio's research_booking.status)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:pending, v:confirmed, v:cancelled, v:completed, v:no-show .

@@ -1,4 +1,4 @@
-{{-- Relaric - a background job (roadmap phase 5; after Heratio's ahg-jobs show). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - a background job (roadmap phase 5; after Heratio's ahg-jobs show). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', $job->name)
 @section('content')
@@ -11,7 +11,7 @@
         <tbody>
             <tr><th scope="row">{{ __('Type') }}</th><td>{{ $job->type->label($lang) }}</td></tr>
             <tr><th scope="row">{{ __('Status') }}</th><td>{{ $job->status->label($lang) }}@if($job->active()) <small>{{ __('This page refreshes itself until it is done.') }}</small>@endif</td></tr>
-            <tr><th scope="row">{{ __('Asked for by') }}</th><td>{{ $job->user?->name ?? __('Relaric') }}</td></tr>
+            <tr><th scope="row">{{ __('Asked for by') }}</th><td>{{ $job->user?->name ?? __('RelaRiC') }}</td></tr>
             <tr><th scope="row">{{ __('Created') }}</th><td>{{ $job->created_at->timezone(config('workspace.timezone'))->format('Y-m-d H:i:s') }}</td></tr>
             <tr><th scope="row">{{ __('Started') }}</th><td>{{ $job->started_at?->timezone(config('workspace.timezone'))->format('Y-m-d H:i:s') ?? '-' }}</td></tr>
             <tr><th scope="row">{{ __('Completed') }}</th><td>{{ $job->completed_at?->timezone(config('workspace.timezone'))->format('Y-m-d H:i:s') ?? '-' }}</td></tr>

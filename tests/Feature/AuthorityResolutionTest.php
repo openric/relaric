@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - resolving names to authority records and places (roadmap phase 17b2), after Heratio's
+// RelaRiC - resolving names to authority records and places (roadmap phase 17b2), after Heratio's
 // ahg-authority-resolution: a proposed name becomes a mention with the passage it stands in, the dates, places and
 // words of role near it; its candidates are the institution's records of that name, an inverted one included, ranked
 // by name and by evidence, so the Maria Botha of the right century and place comes first and the one who died before

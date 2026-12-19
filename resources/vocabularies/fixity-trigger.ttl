@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Fixity Run Triggers.
+# RelaRiC - OpenRiC Workspace Fixity Run Triggers.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/fixity-trigger/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Fixity Run Triggers"@en ;
+    dcterms:title "RelaRiC Fixity Run Triggers"@en ;
     dcterms:description "What started a fixity run (Heratio's integrity_run.triggered_by)."@en ;
     dcterms:issued "2026-11-03"^^xsd:date ;
     skos:hasTopConcept v:scheduler, v:manual, v:command .

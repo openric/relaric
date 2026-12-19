@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a closure period or protection of a record under the National Archives of Zimbabwe Act, kept as the embargo that enforces it (roadmap phase 18e, ADR 0016).
+// RelaRiC - a closure period or protection of a record under the National Archives of Zimbabwe Act, kept as the embargo that enforces it (roadmap phase 18e, ADR 0016).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

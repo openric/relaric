@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a place can be merged into another, as an authority record can.
+// RelaRiC - a place can be merged into another, as an authority record can.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

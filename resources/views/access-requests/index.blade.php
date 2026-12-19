@@ -1,4 +1,4 @@
-{{-- Relaric - access requests to review (roadmap phase 7; after Heratio's pending and browse). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - access requests to review (roadmap phase 7; after Heratio's pending and browse). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Access requests'))
 @section('content')

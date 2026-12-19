@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - favourites (roadmap phase 19a, ADR 0017), after Heratio's FavoritesController (ahg-favorites):
+// RelaRiC - favourites (roadmap phase 19a, ADR 0017), after Heratio's FavoritesController (ahg-favorites):
 // browse, keep and forget, notes, folders, move, clear, share a folder by a link, export and import. Any signed-in
 // account keeps its own; a shared folder opens to anyone holding its link.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - relation types as rows (governance/HERATIO-PARITY.md, "Term", 29 October 2026).
+// RelaRiC - relation types as rows (governance/HERATIO-PARITY.md, "Term", 29 October 2026).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

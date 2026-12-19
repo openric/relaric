@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - signs that a research project's published outputs are cited, mentioned or reused (roadmap
+// RelaRiC - signs that a research project's published outputs are cited, mentioned or reused (roadmap
 // phase 19h, ADR 0017).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
@@ -177,7 +177,7 @@ class Impact
     private function get(string $url, array $query = []): array
     {
         try {
-            $response = Http::withHeaders(['User-Agent' => 'Relaric/'.trim((string) @file_get_contents(base_path('VERSION'))).' (mailto:'.config('mail.from.address').')'])
+            $response = Http::withHeaders(['User-Agent' => 'RelaRiC/'.trim((string) @file_get_contents(base_path('VERSION'))).' (mailto:'.config('mail.from.address').')'])
                 ->acceptJson()->timeout(self::TIMEOUT)->get($url, $query);
 
             return $response->successful() ? (array) $response->json() : [];

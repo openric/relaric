@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Security Compromise Types.
+# RelaRiC - OpenRiC Workspace Security Compromise Types.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/breach-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Security Compromise Types"@en ;
+    dcterms:title "RelaRiC Security Compromise Types"@en ;
     dcterms:description "What a security compromise affected (POPIA s.22; Heratio's privacy_breach.breach_type)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:confidentiality, v:integrity, v:availability .

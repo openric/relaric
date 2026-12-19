@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - full-text search for staff, and the search statistics (WS-016, roadmap phase 6, ADR 0009).
+// RelaRiC - full-text search for staff, and the search statistics (WS-016, roadmap phase 6, ADR 0009).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

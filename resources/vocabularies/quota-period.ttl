@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Quota Periods.
+# RelaRiC - OpenRiC Workspace Quota Periods.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/quota-period/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Quota Periods"@en ;
+    dcterms:title "RelaRiC Quota Periods"@en ;
     dcterms:description "Over what time a research quota counts (Heratio's quota_period)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:monthly, v:total .

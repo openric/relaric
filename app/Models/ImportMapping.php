@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a column mapping kept by name for imports, after PSIS's ingest_mapping (roadmap phase 22a).
+// RelaRiC - a column mapping kept by name for imports, after PSIS's ingest_mapping (roadmap phase 22a).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

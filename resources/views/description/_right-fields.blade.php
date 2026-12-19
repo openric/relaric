@@ -1,4 +1,4 @@
-{{-- Relaric - the fields of a right (Heratio's rights edit form, ahg-extended-rights). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - the fields of a right (Heratio's rights edit form, ahg-extended-rights). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 {{-- Needs: $right (or null), $prefix (unique id prefix), $choices (vocabulary IRI => concepts); $inherits for an accession's. Every list is a vocabulary. --}}
 @php($lang = \App\Support\Vocab::languages())
 @php($select = function (string $name, string $vocabulary, ?\App\Models\Concept $current, bool $optional) use ($choices, $lang, $prefix) {

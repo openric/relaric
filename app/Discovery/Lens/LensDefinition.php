@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a lens's definition: what it starts from, which relations it follows, how far, and which assertions count (ADR 0026; OpenRiC CDKR Document 02, section 3). Checked against its JSON Schema, then against what the Workspace knows: an unknown field, relation type or kind is refused, never ignored.
+// RelaRiC - a lens's definition: what it starts from, which relations it follows, how far, and which assertions count (ADR 0026; OpenRiC CDKR Document 02, section 3). Checked against its JSON Schema, then against what the Workspace knows: an unknown field, relation type or kind is refused, never ignored.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
@@ -73,9 +73,9 @@ final class LensDefinition
                 continue;
             }
             if (in_array(substr($iri, strlen(self::RICO)), self::RICO_1_2, true) && str_starts_with($iri, self::RICO)) {
-                throw new LensError(LensError::UNSUPPORTED, __('This relation comes with a later version of RiC-O than Relaric follows: :iri', ['iri' => $iri]));
+                throw new LensError(LensError::UNSUPPORTED, __('This relation comes with a later version of RiC-O than RelaRiC follows: :iri', ['iri' => $iri]));
             }
-            throw new LensError(LensError::INVALID, __('Relaric has no relation :iri', ['iri' => $iri]));
+            throw new LensError(LensError::INVALID, __('RelaRiC has no relation :iri', ['iri' => $iri]));
         }
         foreach ([['direction', [$data['direction']], 'lens-direction'], ['assertionKinds', $data['assertionKinds'], 'assertion-kind'], ['reviewStatuses', $data['reviewStatuses'], 'review-status']] as [$field, $values, $vocabulary]) {
             if (array_diff($values, Vocab::notations($vocabulary)) !== []) {

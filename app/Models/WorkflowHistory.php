@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - one thing done in a workflow (Heratio's ahg_workflow_history): the action, the status before and
+// RelaRiC - one thing done in a workflow (Heratio's ahg_workflow_history): the action, the status before and
 // after, who did it and when, a comment, and the bulk operation it was part of.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

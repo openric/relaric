@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - each use of a share link, and each refusal (Heratio's information_object_share_access; roadmap phase 19a).
+// RelaRiC - each use of a share link, and each refusal (Heratio's information_object_share_access; roadmap phase 19a).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - administrators manage the accounts of their institution.
+// RelaRiC - administrators manage the accounts of their institution.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

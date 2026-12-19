@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Web Crawlers.
+# RelaRiC - OpenRiC Workspace Web Crawlers.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -14,7 +14,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/web-crawler/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Web Crawlers"@en ;
+    dcterms:title "RelaRiC Web Crawlers"@en ;
     dcterms:description "Programs that read the public catalogue automatically, by kind."@en ;
     dcterms:issued "2026-10-28"^^xsd:date ;
     skos:hasTopConcept v:search-engine, v:social, v:monitoring, v:crawler .

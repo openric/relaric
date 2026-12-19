@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the Workspace's vocabulary IRIs resolve, publicly.
+// RelaRiC - the Workspace's vocabulary IRIs resolve, publicly.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
@@ -21,7 +21,7 @@ class VocabularyPagesTest extends TestCase
 
     public function test_a_scheme_iri_serves_html_without_signing_in(): void
     {
-        $this->get('/vocab/account-role/')->assertOk()->assertSee('Relaric Account Roles')->assertSee('administrator');
+        $this->get('/vocab/account-role/')->assertOk()->assertSee('RelaRiC Account Roles')->assertSee('administrator');
     }
 
     public function test_a_scheme_iri_serves_turtle_when_asked(): void

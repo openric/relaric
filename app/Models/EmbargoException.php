@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - who an embargo opens to, for a time (Heratio's embargo_exception): an account, a role, or an
+// RelaRiC - who an embargo opens to, for a time (Heratio's embargo_exception): an account, a role, or an
 // IP range, such as a reading room's.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

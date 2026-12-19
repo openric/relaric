@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Processing Statuses.
+# RelaRiC - OpenRiC Workspace Processing Statuses.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/processing-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Processing Statuses"@en ;
+    dcterms:title "RelaRiC Processing Statuses"@en ;
     dcterms:description "How far the processing of an accession has gone (AtoM's accession processing status taxonomy, CAAIS 1.6 status)."@en ;
     dcterms:issued "2026-10-29"^^xsd:date ;
     skos:hasTopConcept v:complete, v:incomplete, v:in-progress .

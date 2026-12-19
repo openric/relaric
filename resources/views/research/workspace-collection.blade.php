@@ -1,4 +1,4 @@
-{{-- Relaric - a collection opened through a research workspace (roadmap phase 19d): what the member may read of it. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - a collection opened through a research workspace (roadmap phase 19d): what the member may read of it. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', $collection->name)
 @section('content')

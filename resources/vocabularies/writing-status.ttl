@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Writing Statuses.
+# RelaRiC - OpenRiC Workspace Writing Statuses.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/writing-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Writing Statuses"@en ;
+    dcterms:title "RelaRiC Writing Statuses"@en ;
     dcterms:description "Where a document of the writing studio stands (Heratio's research_writing_doc.status)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:draft, v:in-review, v:final, v:archived .

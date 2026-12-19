@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the review queue (ADR 0007, step 3): accepting writes through the record's services as a
+// RelaRiC - the review queue (ADR 0007, step 3): accepting writes through the record's services as a
 // draft, as edited; rejecting keeps the proposal with its note; only reviewers who may change the record review.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - one call a model answered through the AI gateway, with its receipt in the chain (Heratio's
+// RelaRiC - one call a model answered through the AI gateway, with its receipt in the chain (Heratio's
 // ahg_ai_inference and its inference receipt; roadmap phase 17a). Written only by App\Ai\Inferences, never changed.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

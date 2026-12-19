@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Intake Priorities.
+# RelaRiC - OpenRiC Workspace Intake Priorities.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/intake-priority/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Intake Priorities"@en ;
+    dcterms:title "RelaRiC Intake Priorities"@en ;
     dcterms:description "How urgent an accession's intake is (PSIS's and Heratio's accession_v2.priority)."@en ;
     dcterms:issued "2026-10-29"^^xsd:date ;
     skos:hasTopConcept v:low, v:normal, v:high, v:urgent .

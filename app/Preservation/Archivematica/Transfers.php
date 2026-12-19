@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - units of description sent to Archivematica and DIPs fetched back (roadmap phase 15d, ADR 0022),
+// RelaRiC - units of description sent to Archivematica and DIPs fetched back (roadmap phase 15d, ADR 0022),
 // after Heratio's ahg-archivematica TransferService, PollArchivematicaJobs and IngestDipsCommand, against Archivematica's
 // documented Dashboard and Storage Service APIs (Dr Johan Pieterse, 4 November 2026: "Build last, against its API").
 // A unit's masters, with what it includes, are staged in the transfer source under objects/, with metadata/metadata.csv

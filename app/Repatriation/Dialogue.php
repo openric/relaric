@@ -1,7 +1,7 @@
 <?php
 
 /*
- * Relaric - copied from Heratio, packages/ahg-semantic-search/src/Services/RepatriationDialogueService.php
+ * RelaRiC - copied from Heratio, packages/ahg-semantic-search/src/Services/RepatriationDialogueService.php
  * at commit bca348f16d70f4a7defb2c6d4923248a88c4068f (governance/CODE_PROVENANCE.md, roadmap phase 17d2): postMessage,
  * messages (shared only, for the shared record), grantAccess, resolveToken (active and not expired), touchGrant and
  * revokeGrant. Changed: the parties and visibilities are vocabulary rows; a link's token is shown once and only its

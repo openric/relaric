@@ -1,7 +1,7 @@
 <?php
 
 /*
- * Relaric - copied from Heratio, packages/ahg-semantic-search/src/Services/LanguageCorpusService.php at
+ * RelaRiC - copied from Heratio, packages/ahg-semantic-search/src/Services/LanguageCorpusService.php at
  * commit bca348f16d70f4a7defb2c6d4923248a88c4068f (governance/CODE_PROVENANCE.md, roadmap phase 17d4): the collection as
  * a resource for a language: every language it is described in, with how much of it and how many terms carry a label in
  * it, the richest first and Afrikaans just before Dutch (afBeforeNl); the published records described in a language;

@@ -1,4 +1,4 @@
-{{-- Relaric - an item of a submission (PSIS's addItem and editItem; roadmap phase 19e). Needs $i (or null), $submission, $levels, $types. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - an item of a submission (PSIS's addItem and editItem; roadmap phase 19e). Needs $i (or null), $submission, $levels, $types. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @php($lang = \App\Support\Vocab::languages())
 @php($p = $i ? 'ie' : 'in')
 @php($type = $i?->itemType->notation)

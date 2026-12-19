@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - federation (roadmap phase 16a), after Heratio's ahg-federation FederationController and ahg-api's
+// RelaRiC - federation (roadmap phase 16a), after Heratio's ahg-federation FederationController and ahg-api's
 // protocol and federation index: the institution's catalogue answering peers (its signed search, its key, its protocol
 // descriptor and the index of the peers it federates with), the public federated search of its peers, and, for who may
 // manage the institution, what it shares, its peers, a test of each and the log of its federated searches. From 16b, the
@@ -61,7 +61,7 @@ class FederationController extends Controller
     {
         $institution = $request->attributes->get('institution');
 
-        return response()->json(['protocol' => 'Federation Query Protocol', 'protocol_version' => '1.0', 'name' => $institution->name.' (Relaric)', 'self' => url('/'),
+        return response()->json(['protocol' => 'Federation Query Protocol', 'protocol_version' => '1.0', 'name' => $institution->name.' (RelaRiC)', 'self' => url('/'),
             'federation' => ['surfaces' => ['search', 'union', 'vocabularies'], 'search_url' => route('federation.answer'), 'public_key_url' => route('federation.key'),
                 'peer_index' => route('federation.index-public'), 'union_url' => route('federation.union-records'), 'vocabularies_url' => route('federation.vocabularies'),
                 'network_url' => route('federation.network'), 'join_url' => route('federation.join'),

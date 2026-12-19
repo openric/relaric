@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - preservation planning (roadmap phase 15c, ADR 0022), after Heratio's ahg-preservation: the
+// RelaRiC - preservation planning (roadmap phase 15c, ADR 0022), after Heratio's ahg-preservation: the
 // normalisation rules (its preservation_normalization_rule, Archivematica's format policy registry), each conversion
 // made (preservation_format_conversion), the migration pathways between formats (preservation_migration_pathway), the
 // migration plans an institution runs (preservation_migration_plan and its objects), and the replication targets the

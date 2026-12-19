@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a model seen in the log of inferences, and what is known of it (roadmap phase 17f; Heratio's ai_model_registry).
+// RelaRiC - a model seen in the log of inferences, and what is known of it (roadmap phase 17f; Heratio's ai_model_registry).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

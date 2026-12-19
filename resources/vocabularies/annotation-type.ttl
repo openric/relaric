@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Annotation Types.
+# RelaRiC - OpenRiC Workspace Annotation Types.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/annotation-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Annotation Types"@en ;
+    dcterms:title "RelaRiC Annotation Types"@en ;
     dcterms:description "What a researcher's annotation is (Heratio's research_annotation.annotation_type)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:note, v:highlight, v:bookmark, v:tag, v:transcription .

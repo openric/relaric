@@ -22,7 +22,7 @@ It is at `/discover/explore`, where the institution has the graph switched on.
 
 **Start again** clears the question. Or press one of the questions above the builder, which is answered at once; only those the published graph can answer are shown.
 
-The kinds of entity and the joins between them come from the OpenRiC shapes and Relaric's relation types, and only those the published graph holds are offered, brought up to date each hour. The kinds have plain names: an organisation is a `rico:CorporateBody`; a collection, series or file is a `rico:RecordSet`.
+The kinds of entity and the joins between them come from the OpenRiC shapes and RelaRiC's relation types, and only those the published graph holds are offered, brought up to date each hour. The kinds have plain names: an organisation is a `rico:CorporateBody`; a collection, series or file is a `rico:RecordSet`.
 
 ## By keyboard
 

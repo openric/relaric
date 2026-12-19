@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Provenance Acquisition Types.
+# RelaRiC - OpenRiC Workspace Provenance Acquisition Types.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/provenance-acquisition-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Provenance Acquisition Types"@en ;
+    dcterms:title "RelaRiC Provenance Acquisition Types"@en ;
     dcterms:description "How the institution acquired the material (Heratio's provenance_overview.acquisition_type)."@en ;
     dcterms:issued "2026-10-29"^^xsd:date ;
     skos:hasTopConcept v:purchase, v:gift, v:bequest, v:exchange, v:transfer, v:field-collection, v:excavation, v:commission, v:loan, v:found, v:unknown .

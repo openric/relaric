@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Community Access Conditions.
+# RelaRiC - OpenRiC Workspace Community Access Conditions.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -13,7 +13,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/community-access-condition/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Community Access Conditions"@en ;
+    dcterms:title "RelaRiC Community Access Conditions"@en ;
     dcterms:description "How a community's protocol lets its material be seen and used."@en ;
     dcterms:issued "2026-10-28"^^xsd:date ;
     skos:hasTopConcept v:shown, v:withheld .

@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - visitors ask for an account and an administrator decides (Heratio's registration, without email verification).
+// RelaRiC - visitors ask for an account and an administrator decides (Heratio's registration, without email verification).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

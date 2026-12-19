@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the code reference (roadmap phase 20d), after Heratio's ahg-functions-docs FunctionsDocsService:
+// RelaRiC - the code reference (roadmap phase 20d), after Heratio's ahg-functions-docs FunctionsDocsService:
 // catalogues of what the Workspace is made of, for who administers it and for developers: its PHP classes with their
 // public methods, its Blade templates, its routes, its console commands and its bundled vocabularies, each entry with
 // what its own comment says and where it is.
@@ -178,6 +178,6 @@ class FunctionsDocs
     {
         $text = preg_replace('/\s*(Copyright \(C\)|SPDX-License-Identifier).*$/s', '', $text);
 
-        return trim(preg_replace('/\s+/', ' ', preg_replace('/^(OpenRiC Workspace|Relaric) - /', '', trim($text))));
+        return trim(preg_replace('/\s+/', ' ', preg_replace('/^(OpenRiC Workspace|Relaric|RelaRiC) - /', '', trim($text))));
     }
 }

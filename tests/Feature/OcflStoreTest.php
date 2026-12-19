@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - OCFL as the one object store (roadmap phase 15b, ADR 0022): an instantiation's files are one OCFL
+// RelaRiC - OCFL as the one object store (roadmap phase 15b, ADR 0022): an instantiation's files are one OCFL
 // 1.1 object named by its IRI, laid out by extension 0004; each change is a new version holding the whole object; every
 // object verifies; a disposal purges the object; and files kept in the old layout are moved into OCFL by a command.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

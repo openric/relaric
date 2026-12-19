@@ -1,4 +1,4 @@
-{{-- Relaric - what is said about one relation. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - what is said about one relation. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 {{-- Needs $prefix, $relation (or null), $withRole and $choices (RelationController::choices); $type, the relation type's notation, for the RiC term of the role. --}}
 @if($withRole)
 <label for="{{ $prefix }}-role">{{ __('Role of the agent (optional)') }}</label> @include('description._ric', ['term' => ($type ?? null) === 'creation' ? 'rico:creationWithRole' : null])

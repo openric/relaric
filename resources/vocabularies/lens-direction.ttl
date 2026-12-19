@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Lens Directions.
+# RelaRiC - OpenRiC Workspace Lens Directions.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/lens-direction/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Lens Directions"@en ;
+    dcterms:title "RelaRiC Lens Directions"@en ;
     dcterms:description "Which way a contextual lens follows a relation (OpenRiC CDKR Document 02, section 3)."@en ;
     dcterms:issued "2026-12-14"^^xsd:date ;
     skos:hasTopConcept v:out, v:in, v:both .
@@ -19,19 +19,19 @@ v:out a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:prefLabel "As it reads: minutes to their creator"@en, "Soos dit lees: notule na hul skepper"@af ;
-    skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of Relaric (ADR 0026)."@en ;
+    skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of RelaRiC (ADR 0026)."@en ;
     skos:definition "Follows a relation from its subject to its object, as it is written."@en .
 
 v:in a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:prefLabel "The other way: a creator to its minutes"@en, "Andersom: 'n skepper na sy notule"@af ;
-    skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of Relaric (ADR 0026)."@en ;
+    skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of RelaRiC (ADR 0026)."@en ;
     skos:definition "Follows a relation back from its object to its subject. It asserts no inverse relation."@en .
 
 v:both a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:prefLabel "Either way"@en, "Albei rigtings"@af ;
-    skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of Relaric (ADR 0026)."@en ;
+    skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of RelaRiC (ADR 0026)."@en ;
     skos:definition "Follows a relation from either end."@en .

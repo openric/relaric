@@ -1,4 +1,4 @@
-{{-- Relaric - one's saved searches (Heratio's saved searches; roadmap phase 19c): run them, take a snapshot, see what is new, and be told of new results. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - one's saved searches (Heratio's saved searches; roadmap phase 19c): run them, take a snapshot, see what is new, and be told of new results. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Saved searches'))
 @section('content')

@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a template for printing labels, after Heratio's label_template (roadmap phase 22a).
+// RelaRiC - a template for printing labels, after Heratio's label_template (roadmap phase 22a).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

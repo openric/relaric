@@ -1,4 +1,4 @@
-{{-- Relaric - what is new in a saved search since its snapshot (Heratio's searchDiff; roadmap phase 19c). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - what is new in a saved search since its snapshot (Heratio's searchDiff; roadmap phase 19c). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', $search->name)
 @section('content')

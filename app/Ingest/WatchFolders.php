@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - watched folders: what is dropped in a folder on the server, by a scanner, a person or an FTP or
+// RelaRiC - watched folders: what is dropped in a folder on the server, by a scanner, a person or an FTP or
 // SFTP account, is taken in unattended (roadmap phase 22a).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
@@ -179,7 +179,7 @@ class WatchFolders
         $work = sys_get_temp_dir().'/bag-'.Str::random(12);
         try {
             $zip = new ZipArchive;
-            $zip->open("$dir/$name", ZipArchive::RDONLY) === true || throw new InvalidArgumentException(__('the file is not a ZIP Relaric can open'));
+            $zip->open("$dir/$name", ZipArchive::RDONLY) === true || throw new InvalidArgumentException(__('the file is not a ZIP RelaRiC can open'));
             Archives::zip($zip);
             for ($i = 0; $i < $zip->numFiles; $i++) {
                 in_array('..', explode('/', (string) $zip->getNameIndex($i)), true) && throw new InvalidArgumentException(__('the ZIP names a file outside itself'));

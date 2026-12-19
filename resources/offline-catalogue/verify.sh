@@ -1,5 +1,5 @@
 #!/bin/sh
-# Relaric - check an offline catalogue against its checksums (roadmap phase 11c), after Heratio's verify.sh.
+# RelaRiC - check an offline catalogue against its checksums (roadmap phase 11c), after Heratio's verify.sh.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 # No network, no Workspace needed. Run it in the package folder:  sh verify.sh

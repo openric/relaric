@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Return Conditions.
+# RelaRiC - OpenRiC Workspace Return Conditions.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/return-condition/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Return Conditions"@en ;
+    dcterms:title "RelaRiC Return Conditions"@en ;
     dcterms:description "The state equipment or an item comes back in (Heratio's condition_on_return)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:excellent, v:good, v:fair, v:damaged .

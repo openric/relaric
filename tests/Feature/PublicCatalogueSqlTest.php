@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - what the public may read, decided in SQL (PublicCatalogue::ids(), v0.0.146), is exactly what
+// RelaRiC - what the public may read, decided in SQL (PublicCatalogue::ids(), v0.0.146), is exactly what
 // ExportView::readable() decides one entity at a time: over every rule it applies (a published name, deletion, full
 // embargoes and their exceptions, inherited and uninherited classifications, community protocols on terms and labels,
 // an embargoed authority record, and the Public role's read permission on a record, the units above it, its

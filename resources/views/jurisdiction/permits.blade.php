@@ -1,4 +1,4 @@
-{{-- Relaric - applications for permits to export heritage objects under NHRA s.32 (PSIS's ahgSAHRAPlugin permit pages; roadmap phase 18d). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - applications for permits to export heritage objects under NHRA s.32 (PSIS's ahgSAHRAPlugin permit pages; roadmap phase 18d). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Export permits'))
 @section('content')

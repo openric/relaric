@@ -9,7 +9,7 @@ heratio: audit-trail-user-guide.md
 
 # The audit log
 
-Every change in Relaric is written to the audit log: what was changed, from what to what, by whom, from where and when. So is every sign-in. The log cannot be edited or deleted, by anyone, through Relaric.
+Every change in RelaRiC is written to the audit log: what was changed, from what to what, by whom, from where and when. So is every sign-in. The log cannot be edited or deleted, by anyone, through RelaRiC.
 
 ## Reading it
 
@@ -25,4 +25,4 @@ The audit key is kept outside the code, readable only by the web server; a resto
 
 ## What it is for
 
-The log answers the questions an archive is asked: who changed this description, when was this file added, who published this, who saw the audit log itself. It is the evidence behind Relaric's claim that its records are authentic.
+The log answers the questions an archive is asked: who changed this description, when was this file added, who published this, who saw the audit log itself. It is the evidence behind RelaRiC's claim that its records are authentic.

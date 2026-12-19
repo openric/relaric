@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Repository Types.
+# RelaRiC - OpenRiC Workspace Repository Types.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/repository-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Repository Types"@en ;
+    dcterms:title "RelaRiC Repository Types"@en ;
     dcterms:description "The type of a repository (ISDIAH 5.1.5), as AtoM lists them."@en ;
     dcterms:issued "2026-10-28"^^xsd:date ;
     skos:hasTopConcept v:international, v:national, v:regional, v:provincial-state, v:community, v:religious, v:university, v:municipal, v:aboriginal, v:educational, v:medical, v:military, v:private .

@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Vocabulary Change Types.
+# RelaRiC - OpenRiC Workspace Vocabulary Change Types.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/vocabulary-change-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Vocabulary Change Types"@en ;
+    dcterms:title "RelaRiC Vocabulary Change Types"@en ;
     dcterms:description "What happened to a concept of a shared vocabulary (Heratio's federation_vocab_change.change_type)."@en ;
     dcterms:issued "2026-11-04"^^xsd:date ;
     skos:hasTopConcept v:created, v:updated, v:deprecated .

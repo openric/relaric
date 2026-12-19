@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a 3D model's turntable video made in the background (roadmap phase 21, after Heratio's
+// RelaRiC - a 3D model's turntable video made in the background (roadmap phase 21, after Heratio's
 // ahg:3d-multiangle), on the files queue.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

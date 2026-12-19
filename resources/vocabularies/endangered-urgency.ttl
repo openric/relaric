@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Heritage Risk Urgencies.
+# RelaRiC - OpenRiC Workspace Heritage Risk Urgencies.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/endangered-urgency/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Heritage Risk Urgencies"@en ;
+    dcterms:title "RelaRiC Heritage Risk Urgencies"@en ;
     dcterms:description "How soon an item at risk should be captured (Heratio's endangered_heritage_item.urgency)."@en ;
     dcterms:issued "2026-11-05"^^xsd:date ;
     skos:hasTopConcept v:critical, v:high, v:medium, v:low .

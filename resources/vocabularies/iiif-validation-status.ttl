@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace IIIF Validation Outcomes.
+# RelaRiC - OpenRiC Workspace IIIF Validation Outcomes.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/iiif-validation-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric IIIF Validation Outcomes"@en ;
+    dcterms:title "RelaRiC IIIF Validation Outcomes"@en ;
     dcterms:description "The outcome of a IIIF validation check, after PSIS's iiif_validation_result.status."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:passed, v:warning, v:failed .

@@ -13,13 +13,13 @@ heratio: ai-compliance-article-9.md
 
 ## The register
 
-Each AI service of Relaric is a system in the register: names, summaries, condition, translation, subjects, search by meaning, the assistant and the rest. Relaric fills in what it knows (its purpose, the gateway as provider, the institution as deployer, every output a proposal a person reviews) and a risk class: the assistant is **limited risk**, since it talks to the public; the rest are **minimal risk**, since nothing they make changes a record before a person accepts it. Change any of it on the system's page, with the accountable person or unit and the dates of the last and next review.
+Each AI service of RelaRiC is a system in the register: names, summaries, condition, translation, subjects, search by meaning, the assistant and the rest. RelaRiC fills in what it knows (its purpose, the gateway as provider, the institution as deployer, every output a proposal a person reviews) and a risk class: the assistant is **limited risk**, since it talks to the public; the rest are **minimal risk**, since nothing they make changes a record before a person accepts it. Change any of it on the system's page, with the accountable person or unit and the dates of the last and next review.
 
 Beside each system the register shows its oversight over the last 30 days: how many of its proposals reviewers accepted and rejected, and for the assistant how many flagged answers were found right or wrong.
 
 ## Halting a system
 
-**Halt** stops a system at once, with a reason. Relaric does not call a halted system: its buttons say it is halted, and the assistant disappears from both the staff menu and the catalogue. **Resume** lets it be called again. Both are in the audit trail.
+**Halt** stops a system at once, with a reason. RelaRiC does not call a halted system: its buttons say it is halted, and the assistant disappears from both the staff menu and the catalogue. **Resume** lets it be called again. Both are in the audit trail.
 
 ## Risks and incidents (article 9)
 

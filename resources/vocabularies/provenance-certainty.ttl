@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Provenance Certainty Levels.
+# RelaRiC - OpenRiC Workspace Provenance Certainty Levels.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/provenance-certainty/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Provenance Certainty Levels"@en ;
+    dcterms:title "RelaRiC Provenance Certainty Levels"@en ;
     dcterms:description "How certain the provenance is (Heratio's certainty and certainty_level)."@en ;
     dcterms:issued "2026-10-29"^^xsd:date ;
     skos:hasTopConcept v:certain, v:probable, v:possible, v:uncertain, v:unknown .

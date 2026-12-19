@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Lecture Media Types.
+# RelaRiC - OpenRiC Workspace Lecture Media Types.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/lecture-media-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Lecture Media Types"@en ;
+    dcterms:title "RelaRiC Lecture Media Types"@en ;
     dcterms:description "What the media of a section of a lecture is (Heratio's ResearchLectureService::MEDIA_TYPES)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:image, v:video, v:audio, v:embed .

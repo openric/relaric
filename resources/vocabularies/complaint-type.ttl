@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Complaint Types.
+# RelaRiC - OpenRiC Workspace Complaint Types.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/complaint-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Complaint Types"@en ;
+    dcterms:title "RelaRiC Complaint Types"@en ;
     dcterms:description "What a privacy complaint is about (Heratio's privacy_complaint.complaint_type)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:processing, v:access, v:correction, v:disclosure, v:marketing, v:other .

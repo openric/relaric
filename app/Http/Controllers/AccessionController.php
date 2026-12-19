@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - accessions: browse, register, view and describe, their CAAIS rows, donors and deaccessions, a
+// RelaRiC - accessions: browse, register, view and describe, their CAAIS rows, donors and deaccessions, a
 // description made from one, and the CSV and CAAIS exports (Heratio's ahg-accession-manage AccessionController;
 // roadmap phase 9a, ADR 0010).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

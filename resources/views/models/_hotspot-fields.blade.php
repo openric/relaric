@@ -1,4 +1,4 @@
-{{-- Relaric - a hotspot's kind, colour and link (roadmap phase 21). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - a hotspot's kind, colour and link (roadmap phase 21). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @php($lang = \App\Support\Vocab::languages())
 @php($types = \App\Models\Concept::choices(\App\Files\ModelViews::HOTSPOT_TYPES)->get())
 <label for="{{ $prefix }}-type">{{ __('Kind') }} @include('description._ric', ['term' => 'oa:Annotation'])</label>

@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Reminder Recurrences.
+# RelaRiC - OpenRiC Workspace Reminder Recurrences.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/reminder-recurrence/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Reminder Recurrences"@en ;
+    dcterms:title "RelaRiC Reminder Recurrences"@en ;
     dcterms:description "How often a reminder comes again (Heratio's donor_agreement_reminder.recurrence_pattern)."@en ;
     dcterms:issued "2026-10-29"^^xsd:date ;
     skos:hasTopConcept v:daily, v:weekly, v:monthly, v:quarterly, v:yearly .

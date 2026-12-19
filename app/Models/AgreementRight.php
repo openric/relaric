@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a right of a donor agreement (Heratio's donor_agreement_right): what the institution may do with the
+// RelaRiC - a right of a donor agreement (Heratio's donor_agreement_right): what the institution may do with the
 // material, to its digital and physical forms and its metadata, when, and on what conditions.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

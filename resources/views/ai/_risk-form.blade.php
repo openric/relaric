@@ -1,4 +1,4 @@
-{{-- Relaric - a risk of an AI system, added or changed (roadmap phase 17f, Heratio's ai_risk_register). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - a risk of an AI system, added or changed (roadmap phase 17f, Heratio's ai_risk_register). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 <form method="post" action="{{ $action }}">@csrf
     <label for="{{ $prefix }}-desc">{{ __('The risk') }}</label><input id="{{ $prefix }}-desc" name="description" required maxlength="512" value="{{ $risk?->description }}">
     <label for="{{ $prefix }}-sev">{{ __('Severity') }}</label><select id="{{ $prefix }}-sev" name="severity">{!! $pick('severity', $levels, $risk?->severity?->notation ?? 'medium') !!}</select>

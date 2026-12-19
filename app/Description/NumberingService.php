@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the next accession or agreement number, after PSIS's AccessionContainerService::generateNextNumber
+// RelaRiC - the next accession or agreement number, after PSIS's AccessionContainerService::generateNextNumber
 // (ahgAccessionManagePlugin) and Heratio's accession_numbering_sequence (roadmap phase 9c).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Equipment Conditions.
+# RelaRiC - OpenRiC Workspace Equipment Conditions.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/equipment-condition/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Equipment Conditions"@en ;
+    dcterms:title "RelaRiC Equipment Conditions"@en ;
     dcterms:description "The state of a piece of equipment (Heratio's research_equipment.condition_status)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:excellent, v:good, v:fair, v:needs-repair, v:out-of-service .

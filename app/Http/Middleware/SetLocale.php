@@ -14,7 +14,7 @@
  * the Free Software Foundation, either version 3 of the License, or
  * (at your option) any later version.
  *
- * Relaric - copied from Heratio, app/Http/Middleware/SetLocale.php at commit 4131171e4
+ * RelaRiC - copied from Heratio, app/Http/Middleware/SetLocale.php at commit 4131171e4
  * (heratio-dev; governance/CODE_PROVENANCE.md, ROADMAP.md phase 1). Kept: the resolution order
  * (URL, session, cookie, the account's choice, Accept-Language, the default), the year-long cookie
  * for an explicit choice only, the Accept-Language parsing with q-values and region fallback, and

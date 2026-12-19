@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a migration plan: the institution's files of one format, carried into another by a pathway,
+// RelaRiC - a migration plan: the institution's files of one format, carried into another by a pathway,
 // once someone other than who drew it up approves it (Heratio's preservation_migration_plan; roadmap phase 15c).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Intake Statuses.
+# RelaRiC - OpenRiC Workspace Intake Statuses.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/intake-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Intake Statuses"@en ;
+    dcterms:title "RelaRiC Intake Statuses"@en ;
     dcterms:description "Where an accession stands in the intake workflow (PSIS's and Heratio's accession_v2.status)."@en ;
     dcterms:issued "2026-10-29"^^xsd:date ;
     skos:hasTopConcept v:draft, v:submitted, v:under-review, v:accepted, v:rejected, v:returned .

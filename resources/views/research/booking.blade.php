@@ -1,4 +1,4 @@
-{{-- Relaric - a reading room booking (roadmap phase 19b, ADR 0017), after Heratio's viewBooking (ahg-research): the visit, the records asked for with where each is and its messages, the equipment booked; for staff, the desk's actions, each request's steps, custody and history. Needs $booking, $staff, $lang. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - a reading room booking (roadmap phase 19b, ADR 0017), after Heratio's viewBooking (ahg-research): the visit, the records asked for with where each is and its messages, the equipment booked; for staff, the desk's actions, each request's steps, custody and history. Needs $booking, $staff, $lang. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Booking for :date', ['date' => $booking->booking_date->format('j F Y')]))
 @section('content')

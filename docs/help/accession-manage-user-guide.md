@@ -8,7 +8,7 @@ heratio: accession-manage-user-guide.md
 
 # Accessions
 
-An accession records a body of material arriving at the institution: what came, from whom, when, on what terms, and what became of it. In Relaric an accession is a RiC activity, a `rico:Activity` of acquisition, whose donor is an authority record and whose agreement is a record of its own. It is described in the terms of CAAIS, the Canadian Archival Accession Information Standard, and can be exported as CAAIS.
+An accession records a body of material arriving at the institution: what came, from whom, when, on what terms, and what became of it. In RelaRiC an accession is a RiC activity, a `rico:Activity` of acquisition, whose donor is an authority record and whose agreement is a record of its own. It is described in the terms of CAAIS, the Canadian Archival Accession Information Standard, and can be exported as CAAIS.
 
 The screens are under **Manage**, **Accessions** (`/accessions`).
 

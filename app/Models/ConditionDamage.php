@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - damage a condition report found: what, where, how bad, and whether it needs treatment (ADR 0030).
+// RelaRiC - damage a condition report found: what, where, how bad, and whether it needs treatment (ADR 0030).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

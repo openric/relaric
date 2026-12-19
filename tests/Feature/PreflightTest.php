@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the deployment check (roadmap phase 23): an unsafe production configuration is refused, a
+// RelaRiC - the deployment check (roadmap phase 23): an unsafe production configuration is refused, a
 // safe one passes, and a waived check is shown but does not stop the release.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

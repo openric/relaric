@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Lens Execution Statuses.
+# RelaRiC - OpenRiC Workspace Lens Execution Statuses.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/lens-execution-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Lens Execution Statuses"@en ;
+    dcterms:title "RelaRiC Lens Execution Statuses"@en ;
     dcterms:description "How far a run of a lens has come (OpenRiC CDKR Document 02, section 10)."@en ;
     dcterms:issued "2026-12-14"^^xsd:date ;
     skos:hasTopConcept v:queued, v:running, v:succeeded, v:partial, v:failed, v:cancelled .
@@ -19,40 +19,40 @@ v:queued a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:prefLabel "Waiting"@en, "Wag"@af ;
-    skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of Relaric (ADR 0026)."@en ;
+    skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of RelaRiC (ADR 0026)."@en ;
     skos:definition "Waiting for a worker."@en .
 
 v:running a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:prefLabel "Running"@en, "Besig"@af ;
-    skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of Relaric (ADR 0026)."@en ;
+    skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of RelaRiC (ADR 0026)."@en ;
     skos:definition "Following the relations."@en .
 
 v:succeeded a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:prefLabel "Complete"@en, "Voltooi"@af ;
-    skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of Relaric (ADR 0026)."@en ;
+    skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of RelaRiC (ADR 0026)."@en ;
     skos:definition "Complete within what the reader may read."@en .
 
 v:partial a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:prefLabel "Partial"@en, "Gedeeltelik"@af ;
-    skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of Relaric (ADR 0026)."@en ;
+    skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of RelaRiC (ADR 0026)."@en ;
     skos:definition "A limit was reached before everything was followed."@en .
 
 v:failed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:prefLabel "Failed"@en, "Misluk"@af ;
-    skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of Relaric (ADR 0026)."@en ;
+    skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of RelaRiC (ADR 0026)."@en ;
     skos:definition "No result could be made."@en .
 
 v:cancelled a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:prefLabel "Cancelled"@en, "Gekanselleer"@af ;
-    skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of Relaric (ADR 0026)."@en ;
+    skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of RelaRiC (ADR 0026)."@en ;
     skos:definition "Stopped before it ran."@en .

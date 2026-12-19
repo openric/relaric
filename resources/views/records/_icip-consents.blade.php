@@ -1,4 +1,4 @@
-{{-- Relaric - a community's consent to a record (openric/workspace#19), after Heratio's ICIP consent panel: which community, where it stands, from when to when. The consent recorded last decides; once it no longer stands the record is under the "community consent ended" embargo. Staff only. Needs: $record, $canUpdate. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - a community's consent to a record (openric/workspace#19), after Heratio's ICIP consent panel: which community, where it stands, from when to when. The consent recorded last decides; once it no longer stands the record is under the "community consent ended" embargo. Staff only. Needs: $record, $canUpdate. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @php($consents = app(\App\Rights\IcipConsents::class)->of($record))
 @php($lang = \App\Support\Vocab::languages())
 @php($statuses = \App\Models\Concept::choices(\App\Rights\IcipConsents::STATUSES)->get())

@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a restriction of a donor agreement (Heratio's donor_agreement_restriction): on all of the material
+// RelaRiC - a restriction of a donor agreement (Heratio's donor_agreement_restriction): on all of the material
 // or some, from and until when, how it is released or overridden, why, and under POPIA which personal information.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

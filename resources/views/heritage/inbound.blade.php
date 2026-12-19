@@ -1,4 +1,4 @@
-{{-- Relaric - at-risk flags federation peers pushed, to accept or decline (roadmap phase 17d3), after Heratio's endangered/inbound (ahg-semantic-search). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - at-risk flags federation peers pushed, to accept or decline (roadmap phase 17d3), after Heratio's endangered/inbound (ahg-semantic-search). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Pushed at-risk flags'))
 @section('content')

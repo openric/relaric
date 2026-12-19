@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Vendor Payment Statuses.
+# RelaRiC - OpenRiC Workspace Vendor Payment Statuses.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/vendor-payment-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Vendor Payment Statuses"@en ;
+    dcterms:title "RelaRiC Vendor Payment Statuses"@en ;
     dcterms:description "Where payment for a vendor's work stands (Heratio's payment_status dropdown)."@en ;
     dcterms:issued "2026-11-03"^^xsd:date ;
     skos:hasTopConcept v:not-invoiced, v:invoiced, v:pending, v:processing, v:completed, v:failed, v:refunded, v:disputed .

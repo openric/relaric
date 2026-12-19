@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - vocabularies synchronised with federation peers (roadmap phase 16c), after Heratio's ahg-federation
+// RelaRiC - vocabularies synchronised with federation peers (roadmap phase 16c), after Heratio's ahg-federation
 // VocabSyncService: an institution offers the vocabularies it chooses to share, as SKOS Turtle at
 // /federation/vocabularies/{id}.ttl with the changes made to each since a time; and it takes a peer's vocabulary into
 // one of its own, on the sync's interval or when asked, through the same SKOS import every local vocabulary has. A

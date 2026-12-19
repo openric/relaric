@@ -24,7 +24,7 @@ A watched folder is a folder under the installation's intake root (`WORKSPACE_IN
 - where the records go: inside a record set, by its persistent IRI;
 - the language of what it describes.
 
-Every minute Relaric looks in each watched folder that is switched on. What it finds there:
+Every minute RelaRiC looks in each watched folder that is switched on. What it finds there:
 
 - **a single file** becomes a unit of description of its own, with the file as its master, named from the file;
 - **a BagIt bag** is checked against its manifests before anything in it is taken in;
@@ -34,7 +34,7 @@ Every minute Relaric looks in each watched folder that is switched on. What it f
 
 ## The scan API
 
-A capture station can send its files straight to Relaric (`POST /api/ric/v1/intake`) with an API key that has the write scope. Each file becomes a record as a watched folder's would, and its answer says what was made.
+A capture station can send its files straight to RelaRiC (`POST /api/ric/v1/intake`) with an API key that has the write scope. Each file becomes a record as a watched folder's would, and its answer says what was made.
 
 ## What happens to each file
 

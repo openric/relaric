@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - what the public may find: the records, agents and repositories the API and OAI-PMH serve.
+// RelaRiC - what the public may find: the records, agents and repositories the API and OAI-PMH serve.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

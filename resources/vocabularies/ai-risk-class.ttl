@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace AI Risk Classes.
+# RelaRiC - OpenRiC Workspace AI Risk Classes.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/ai-risk-class/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric AI Risk Classes"@en ;
+    dcterms:title "RelaRiC AI Risk Classes"@en ;
     dcterms:description "How an AI system is classified for risk, after the EU AI Act's tiers (Heratio's ai_system.risk_classification, roadmap phase 17f)."@en ;
     dcterms:issued "2026-11-08"^^xsd:date ;
     skos:hasTopConcept v:prohibited, v:high, v:limited, v:minimal .

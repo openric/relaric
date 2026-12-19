@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - every field names the RiC term it is kept or exported as, and the term exists.
+// RelaRiC - every field names the RiC term it is kept or exported as, and the term exists.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

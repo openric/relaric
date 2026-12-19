@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Label Page Sizes.
+# RelaRiC - OpenRiC Workspace Label Page Sizes.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/label-page-size/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Label Page Sizes"@en ;
+    dcterms:title "RelaRiC Label Page Sizes"@en ;
     dcterms:description "The sheet labels are printed on (Heratio's label_template.page_size)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:a4, v:letter .
@@ -19,12 +19,12 @@ v:a4 a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:prefLabel "A4 (210 x 297 mm)"@en, "A4 (210 x 297 mm)"@af ;
-    skos:scopeNote "Not a RiC-O term: how Relaric prints labels, as Heratio's ahg-label keeps it."@en ;
+    skos:scopeNote "Not a RiC-O term: how RelaRiC prints labels, as Heratio's ahg-label keeps it."@en ;
     skos:definition "The ISO A4 sheet."@en .
 
 v:letter a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:prefLabel "Letter (216 x 279 mm)"@en, "Letter (216 x 279 mm)"@af ;
-    skos:scopeNote "Not a RiC-O term: how Relaric prints labels, as Heratio's ahg-label keeps it."@en ;
+    skos:scopeNote "Not a RiC-O term: how RelaRiC prints labels, as Heratio's ahg-label keeps it."@en ;
     skos:definition "The US Letter sheet."@en .

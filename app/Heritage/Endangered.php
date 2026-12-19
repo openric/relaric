@@ -1,7 +1,7 @@
 <?php
 
 /*
- * Relaric - copied from Heratio, packages/ahg-semantic-search/src/Services/EndangeredHeritageService.php at
+ * RelaRiC - copied from Heratio, packages/ahg-semantic-search/src/Services/EndangeredHeritageService.php at
  * commit bca348f16d70f4a7defb2c6d4923248a88c4068f (governance/CODE_PROVENANCE.md, roadmap phase 17d3): flag (one flag a
  * description, a second flag updating it), updateCaptureStatus, list, priorityList (flagged and in progress, the most
  * urgent first), priorityScore (the urgency's weight, five more for a digitisation gap, nothing once captured or

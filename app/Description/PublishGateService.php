@@ -14,7 +14,7 @@
  * the Free Software Foundation, either version 3 of the License, or
  * (at your option) any later version.
  *
- * Relaric - ported from PSIS's atom-ahg-plugins/ahgWorkflowPlugin/lib/Services/PublishGateService.php and
+ * RelaRiC - ported from PSIS's atom-ahg-plugins/ahgWorkflowPlugin/lib/Services/PublishGateService.php and
  * database/migrations/004_publish_gates.sql at 15fc8f64, with Heratio's ahg-workflow evaluateGates,
  * isWorkflowRequiredForPublish and isWorkflowApprovedForPublish at 7663253e9 (governance/CODE_PROVENANCE.md, roadmap
  * phase 10b): the rules and their seeds, evaluate, canPublish, getBlockers, the result history and simulatePublish.

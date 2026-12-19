@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Agreement Types.
+# RelaRiC - OpenRiC Workspace Agreement Types.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/agreement-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Agreement Types"@en ;
+    dcterms:title "RelaRiC Agreement Types"@en ;
     dcterms:description "Kinds of donor agreement (Heratio's agreement_type, from AtoM's ahgDonorAgreementPlugin)."@en ;
     dcterms:issued "2026-10-29"^^xsd:date ;
     skos:hasTopConcept v:deed-of-gift, v:deed-of-donation, v:deed-of-deposit, v:loan-agreement, v:purchase-agreement, v:bequest, v:transfer-agreement, v:custody-agreement, v:licence-agreement, v:reproduction-agreement, v:access-agreement, v:mou, v:sla, v:collaboration-agreement .

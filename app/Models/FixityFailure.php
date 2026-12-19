@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a file that failed its fixity check, kept open until someone resolves it or it passes again
+// RelaRiC - a file that failed its fixity check, kept open until someone resolves it or it passes again
 // (Heratio's integrity_dead_letter; roadmap phase 12a).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

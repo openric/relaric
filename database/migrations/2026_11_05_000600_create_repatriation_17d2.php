@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - repatriation claims (roadmap phase 17d2), after Heratio's ahg-semantic-search: a claim that an
+// RelaRiC - repatriation claims (roadmap phase 17d2), after Heratio's ahg-semantic-search: a claim that an
 // object a description holds belongs with a community elsewhere, documented as a request and where the dialogue
 // around it stands, never as a legal determination; who claims it (a community, institution or nation, perhaps an
 // authority record), the place it comes from (perhaps a place), who holds it now, the evidence and how to reach the

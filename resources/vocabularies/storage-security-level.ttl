@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Storage Security Levels.
+# RelaRiC - OpenRiC Workspace Storage Security Levels.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/storage-security-level/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Storage Security Levels"@en ;
+    dcterms:title "RelaRiC Storage Security Levels"@en ;
     dcterms:description "How closely a container is guarded."@en ;
     dcterms:issued "2026-10-20"^^xsd:date ;
     skos:hasTopConcept v:open, v:restricted, v:confidential, v:secure, v:vault .

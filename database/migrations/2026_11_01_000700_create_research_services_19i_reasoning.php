@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - research services, part 19i (roadmap phase 19, ADR 0017): the reasoning of a research project,
+// RelaRiC - research services, part 19i (roadmap phase 19, ADR 0017): the reasoning of a research project,
 // after Heratio's ahg-research: research_assertion with research_claim_meta (the claim ledger) and
 // research_assertion_evidence, research_hypothesis and research_hypothesis_evidence, research_contradiction,
 // research_decision_log, research_memory_item, and research_analysis_result, research_analysis_result_claim and

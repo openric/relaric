@@ -1,4 +1,4 @@
-{{-- Relaric - a record's condition and the work on it, in a vendor transaction (Heratio's ahg-vendor _add-item-modal). Needs $item (or null), $x, $grades. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - a record's condition and the work on it, in a vendor transaction (Heratio's ahg-vendor _add-item-modal). Needs $item (or null), $x, $grades. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @php($lang = \App\Support\Vocab::languages())
 @foreach(['before' => __('Condition before'), 'after' => __('Condition after')] as $when => $label)
     <label for="{{ $x }}-{{ $when }}-grade">{{ $label }}</label>

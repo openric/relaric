@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the provenance and custody history of a unit of description: its overview, the chain of steps,
+// RelaRiC - the provenance and custody history of a unit of description: its overview, the chain of steps,
 // their order, the supporting documents, the timeline and the CSV export (Heratio's ahg-information-object-manage
 // ProvenanceController; PSIS's ahgProvenancePlugin before it; roadmap phase 9e).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

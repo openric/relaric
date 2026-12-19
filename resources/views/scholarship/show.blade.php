@@ -1,4 +1,4 @@
-{{-- Relaric - one record's discovery and its links across federation peers (roadmap phase 17d4), after Heratio's scholarship (ahg-semantic-search). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - one record's discovery and its links across federation peers (roadmap phase 17d4), after Heratio's scholarship (ahg-semantic-search). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Discoveries'))
 @section('content')

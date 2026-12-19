@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Digest Frequencies.
+# RelaRiC - OpenRiC Workspace Digest Frequencies.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/digest-frequency/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Digest Frequencies"@en ;
+    dcterms:title "RelaRiC Digest Frequencies"@en ;
     dcterms:description "How often notices of one kind are sent by e-mail (Heratio's digest_frequency)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:immediate, v:hourly, v:daily, v:weekly, v:never .

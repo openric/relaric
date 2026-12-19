@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - donor agreements, after Heratio's ahg-donor-manage and AtoM's ahgDonorAgreementPlugin
+// RelaRiC - donor agreements, after Heratio's ahg-donor-manage and AtoM's ahgDonorAgreementPlugin
 // (roadmap phase 9b; ADR 0010).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

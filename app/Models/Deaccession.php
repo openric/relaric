@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a deaccession of an accession (AtoM's deaccession): identifier, scope, date, description, extent and reason.
+// RelaRiC - a deaccession of an accession (AtoM's deaccession): identifier, scope, date, description, extent and reason.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - favourites exported (roadmap phase 19a, ADR 0017).
+// RelaRiC - favourites exported (roadmap phase 19a, ADR 0017).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //
@@ -97,7 +97,7 @@ class FavouritesExport
         $x->writeAttribute('value', 'new');
         $x->endElement();
         $x->startElement('maintenanceagency');
-        $x->writeElement('agencyname', $institution?->name ?? 'Relaric');
+        $x->writeElement('agencyname', $institution?->name ?? 'RelaRiC');
         $x->endElement();
         $x->endElement();
         $x->startElement('archdesc');

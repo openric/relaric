@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the log of inferences (roadmap phase 17a), after Heratio's ahg-provenance-ai InferenceService and
+// RelaRiC - the log of inferences (roadmap phase 17a), after Heratio's ahg-provenance-ai InferenceService and
 // ahg-inference-receipts ReceiptChain: every call a model answered through the AI gateway, kept as a chain of receipts
 // that each hold the hash of the one before and are signed with the installation's Ed25519 key, the audit log's key, so
 // that a row changed, removed or put in out of order is found by verify(). The hash covers every column but the

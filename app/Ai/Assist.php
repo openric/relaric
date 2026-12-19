@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - asking a model to help describe (roadmap phase 17b1), after Heratio's ahg-ai-services NerService,
+// RelaRiC - asking a model to help describe (roadmap phase 17b1), after Heratio's ahg-ai-services NerService,
 // LlmService::summarize and its condition assessment: the names of people, organisations, places and dates found in a
 // unit's description and the transcripts of its pages, each proposed as an access point or a date; a summary of its
 // pages, proposed as its scope and content; and the condition of an object read from its picture by a vision model,

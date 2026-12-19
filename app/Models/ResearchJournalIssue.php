@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - an issue of a research journal (roadmap phase 19g, ADR 0017).
+// RelaRiC - an issue of a research journal (roadmap phase 19g, ADR 0017).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

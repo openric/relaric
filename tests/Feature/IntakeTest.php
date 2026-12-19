@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - watched folders and the scan API (roadmap phase 22a): scans grouped by stem with their Heratio
+// RelaRiC - watched folders and the scan API (roadmap phase 22a): scans grouped by stem with their Heratio
 // sidecar, a table imported, a bag checked against its manifest, a tampered bag refused, what was taken in moved
 // aside and logged, a folder outside the intake root refused, and a capture station posting an item's pages.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

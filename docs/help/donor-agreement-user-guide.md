@@ -8,7 +8,7 @@ heratio: donor-agreement-user-guide.md
 
 # Donors and agreements
 
-When material is given, deposited, sold or transferred to the institution, the terms need to be written down and kept. In Relaric the donor is an authority record, like any other agent, and the agreement is a record in its own right, a `rico:Record`, joined to the donor and to the accessions and descriptions it documents.
+When material is given, deposited, sold or transferred to the institution, the terms need to be written down and kept. In RelaRiC the donor is an authority record, like any other agent, and the agreement is a record in its own right, a `rico:Record`, joined to the donor and to the accessions and descriptions it documents.
 
 The screens are under **Manage**: **Donors** (`/accessions/donors`) and **Agreements** (`/agreements`).
 

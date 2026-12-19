@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - DOIs for units of description (roadmap phase 20c), after Heratio's ahg-doi-manage DoiService:
+// RelaRiC - DOIs for units of description (roadmap phase 20c), after Heratio's ahg-doi-manage DoiService:
 // a published unit is given a DOI at DataCite, under the institution's prefix and a suffix made by its pattern, its
 // DataCite 4 metadata made from what the public reads of it (title, creators with their ORCID iDs, ISNIs or ROR IDs, the
 // publisher, the year, its resource type, its descriptions, subjects, dates, language, reference code, the record set it

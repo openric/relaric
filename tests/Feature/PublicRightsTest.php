@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - rights and Local Contexts Labels in the public catalogue, the API and the exports (WS-007, roadmap
+// RelaRiC - rights and Local Contexts Labels in the public catalogue, the API and the exports (WS-007, roadmap
 // phase 2, ADR 0008): only rights in force, a holder only when it may be read, statements, licences and Labels by
 // their publishers' IRIs.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

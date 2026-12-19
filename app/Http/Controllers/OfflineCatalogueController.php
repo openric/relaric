@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - offline catalogues (roadmap phase 11c), after Heratio's PortableExportController: the packages
+// RelaRiC - offline catalogues (roadmap phase 11c), after Heratio's PortableExportController: the packages
 // an institution has made, a new one of everything, one repository, one unit or the clipboard, built in the background;
 // downloading and deleting them; and links that let someone without an account download a read-only or editable one.
 // Changed from Heratio: an archive (which may hold drafts and masters) is never given a link; a link's token is shown

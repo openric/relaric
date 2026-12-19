@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Notification Recipients.
+# RelaRiC - OpenRiC Workspace Notification Recipients.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/notification-recipient/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Notification Recipients"@en ;
+    dcterms:title "RelaRiC Notification Recipients"@en ;
     dcterms:description "Who was told of a security compromise (POPIA s.22; Heratio's privacy_breach_notification.notification_type)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:regulator, v:data-subject, v:internal, v:other .

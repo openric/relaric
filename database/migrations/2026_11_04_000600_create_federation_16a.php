@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - federation (roadmap phase 16a), after Heratio's ahg-federation: an institution's peers (federation_peer
+// RelaRiC - federation (roadmap phase 16a), after Heratio's ahg-federation: an institution's peers (federation_peer
 // and federation_peer_search as one), what it shares with them (federation_share_setting), and its federated searches,
 // cached and logged (federation_search_cache, federation_search_log). Each institution chooses its own peers: another
 // institution on this installation, another Workspace or Heratio, or (from 16b) an OAI-PMH, DSpace or Alma catalogue.

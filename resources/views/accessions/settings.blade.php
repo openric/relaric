@@ -1,4 +1,4 @@
-{{-- Relaric - the accession settings: numbering, assignment, what accepting needs, the default priority and checklist, the checklist and appraisal templates and the numbering sequences (Heratio's intake configuration, appraisal templates and numbering, PSIS's accessionIntake config and numbering). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - the accession settings: numbering, assignment, what accepting needs, the default priority and checklist, the checklist and appraisal templates and the numbering sequences (Heratio's intake configuration, appraisal templates and numbering, PSIS's accessionIntake config and numbering). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Accession settings'))
 @section('content')

@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - two-factor sign-in with time-based one-time passwords (roadmap phase 12b, ADR 0021), after
+// RelaRiC - two-factor sign-in with time-based one-time passwords (roadmap phase 12b, ADR 0021), after
 // Heratio's ahg-security-clearance TotpService and MfaPolicyService: a secret set up from a QR code and confirmed with
 // a code, ten recovery codes each good once, and the institution's policy of who must have it, with days of grace.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
@@ -55,7 +55,7 @@ class TwoFactor
         }
         $secret = Base32::encodeUpperUnpadded(random_bytes(20));
         $user->forceFill(['two_factor_secret' => $secret, 'two_factor_confirmed_at' => null, 'two_factor_recovery_codes' => null, 'two_factor_last_step' => null])->save();
-        $issuer = $user->institution->name.' (Relaric)';
+        $issuer = $user->institution->name.' (RelaRiC)';
         $uri = 'otpauth://totp/'.rawurlencode($issuer.':'.$user->email).'?'.http_build_query(['secret' => $secret, 'issuer' => $issuer, 'algorithm' => 'SHA1', 'digits' => self::DIGITS, 'period' => self::STEP]);
         $svg = (new Writer(new ImageRenderer(new RendererStyle(200, 1), new SvgImageBackEnd)))->writeString($uri);
 

@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - an item of an accession's intake checklist (PSIS's and Heratio's accession_intake_checklist).
+// RelaRiC - an item of an accession's intake checklist (PSIS's and Heratio's accession_intake_checklist).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

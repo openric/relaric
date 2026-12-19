@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a field an institution adds to one kind of entity, after Heratio's custom_field_definition (roadmap phase 22b).
+// RelaRiC - a field an institution adds to one kind of entity, after Heratio's custom_field_definition (roadmap phase 22b).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

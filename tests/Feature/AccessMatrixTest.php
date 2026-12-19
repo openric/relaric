@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the access-control matrix (roadmap phase 23): every signed-in route that names an object in its
+// RelaRiC - the access-control matrix (roadmap phase 23): every signed-in route that names an object in its
 // address is tried, with that object taken from one institution, by an administrator of another, and must be refused;
 // a write that is refused leaves no audit row behind. Routes whose objects the matrix does not build yet are listed,
 // so a new route cannot slip past unnoticed.

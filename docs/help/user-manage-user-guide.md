@@ -9,11 +9,11 @@ heratio: user-manage-user-guide.md
 
 # Users
 
-Every person who signs in to Relaric has an account in one institution. **Users** (under **Admin**, `/accounts`) is for those who manage accounts.
+Every person who signs in to RelaRiC has an account in one institution. **Users** (under **Admin**, `/accounts`) is for those who manage accounts.
 
 ## Adding a user
 
-**New user** asks for their name and e-mail address. They are sent a **one-time link to set the password**; Relaric never sends or shows a password. Give them their roles on the same screen.
+**New user** asks for their name and e-mail address. They are sent a **one-time link to set the password**; RelaRiC never sends or shows a password. Give them their roles on the same screen.
 
 Visitors can also ask for an account, where the institution allows it in its settings. Their requests wait under **Requests for an account** until an administrator approves or rejects each.
 

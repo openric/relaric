@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - names and identifiers as entities (rico:Name, rico:Identifier; ADR 0006).
+// RelaRiC - names and identifiers as entities (rico:Name, rico:Identifier; ADR 0006).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

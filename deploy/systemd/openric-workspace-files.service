@@ -1,4 +1,4 @@
-# Relaric - the files worker: the queue of jobs that run file converters (viewing copies, normalisation,
+# RelaRiC - the files worker: the queue of jobs that run file converters (viewing copies, normalisation,
 # format identification, text and metadata extraction, migration plans, offline catalogues), without network beyond
 # this machine (roadmap R1 hardening, after the external production-readiness assessment of 7 November 2026).
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

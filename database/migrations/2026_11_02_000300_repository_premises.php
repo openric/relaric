@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a repository's premises: the places it is or was at, with when (roadmap phase 23b).
+// RelaRiC - a repository's premises: the places it is or was at, with when (roadmap phase 23b).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

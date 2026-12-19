@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Archivematica Job Statuses.
+# RelaRiC - OpenRiC Workspace Archivematica Job Statuses.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/archivematica-job-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Archivematica Job Statuses"@en ;
+    dcterms:title "RelaRiC Archivematica Job Statuses"@en ;
     dcterms:description "Where a transfer to Archivematica, or a package from it, stands (Heratio's am_job.status)."@en ;
     dcterms:issued "2026-11-04"^^xsd:date ;
     skos:hasTopConcept v:pending, v:processing, v:complete, v:failed .

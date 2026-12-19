@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Lens Sharing.
+# RelaRiC - OpenRiC Workspace Lens Sharing.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/lens-sharing/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Lens Sharing"@en ;
+    dcterms:title "RelaRiC Lens Sharing"@en ;
     dcterms:description "Who may run a lens. Sharing gives nobody access to a description: each reader sees only what they may read."@en ;
     dcterms:issued "2026-12-14"^^xsd:date ;
     skos:hasTopConcept v:private, v:institution, v:public .
@@ -19,19 +19,19 @@ v:private a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:prefLabel "Only its maker"@en, "Slegs die maker"@af ;
-    skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of Relaric (ADR 0026)."@en ;
+    skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of RelaRiC (ADR 0026)."@en ;
     skos:definition "Nobody else sees it."@en .
 
 v:institution a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:prefLabel "Everyone with an account"@en, "Almal met 'n rekening"@af ;
-    skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of Relaric (ADR 0026)."@en ;
+    skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of RelaRiC (ADR 0026)."@en ;
     skos:definition "Every account of the institution may run it."@en .
 
 v:public a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:prefLabel "The public"@en, "Die publiek"@af ;
-    skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of Relaric (ADR 0026)."@en ;
+    skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of RelaRiC (ADR 0026)."@en ;
     skos:definition "Anyone may run it in the public catalogue, over what is published."@en .

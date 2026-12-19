@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - create, describe, arrange and date units of description (ISAD(G)).
+// RelaRiC - create, describe, arrange and date units of description (ISAD(G)).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

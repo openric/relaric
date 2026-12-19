@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a donor agreement: a deed of gift, deposit, loan or other agreement under which material comes to
+// RelaRiC - a donor agreement: a deed of gift, deposit, loan or other agreement under which material comes to
 // the institution (Heratio's ahg-donor-manage donor_agreement; exported as a rico:Record; ADR 0010).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

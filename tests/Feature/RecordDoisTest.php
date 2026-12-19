@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - DOIs for units of description (roadmap phase 20c), against a DataCite that answers as its test
+// RelaRiC - DOIs for units of description (roadmap phase 20c), against a DataCite that answers as its test
 // service does: a published unit minted under the institution's prefix and pattern, its DataCite 4 metadata made from
 // what the public reads (creators with their ORCID iDs, subjects, places with their coordinates, funding, the record
 // set it is part of by its DOI), resolving to its IRI, the DOI kept as its identifier and in its citations, its maker

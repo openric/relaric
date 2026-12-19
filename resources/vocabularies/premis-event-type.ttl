@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace PREMIS Event Types.
+# RelaRiC - OpenRiC Workspace PREMIS Event Types.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/premis-event-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric PREMIS Event Types"@en ;
+    dcterms:title "RelaRiC PREMIS Event Types"@en ;
     dcterms:description "What was done to a file, as PREMIS 3 names it (Heratio's preservation_event.event_type; the Library of Congress preservation vocabulary)."@en ;
     dcterms:issued "2026-11-03"^^xsd:date ;
     skos:hasTopConcept v:ingestion, v:creation, v:message-digest-calculation, v:virus-check, v:format-identification, v:metadata-extraction, v:fixity-check, v:validation, v:migration, v:normalization, v:replication, v:deletion .

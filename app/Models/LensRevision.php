@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - one numbered revision of a lens (ADR 0026), never changed once kept.
+// RelaRiC - one numbered revision of a lens (ADR 0026), never changed once kept.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

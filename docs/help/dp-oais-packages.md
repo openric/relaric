@@ -9,7 +9,7 @@ heratio: dp-oais-packages.md
 
 # Information packages
 
-The OAIS reference model speaks of three kinds of information package: what an archive receives, the **Submission Information Package** (SIP); what it keeps, the **Archival Information Package** (AIP); and what it gives out, the **Dissemination Information Package** (DIP). Relaric makes all three from a unit of description.
+The OAIS reference model speaks of three kinds of information package: what an archive receives, the **Submission Information Package** (SIP); what it keeps, the **Archival Information Package** (AIP); and what it gives out, the **Dissemination Information Package** (DIP). RelaRiC makes all three from a unit of description.
 
 ## Making one
 
@@ -32,4 +32,4 @@ Each package is kept in an OCFL object of its own, so it is preserved like every
 
 ## SWORD
 
-Relaric answers SWORD 1.3 deposits as AtoM does, so Archivematica, or another system, can upload a DIP into a unit, signed in with an API key that has the write scope. The service document is at `/sword/servicedocument`.
+RelaRiC answers SWORD 1.3 deposits as AtoM does, so Archivematica, or another system, can upload a DIP into a unit, signed in with an API key that has the write scope. The service document is at `/sword/servicedocument`.

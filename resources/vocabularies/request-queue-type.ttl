@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Request Queue Types.
+# RelaRiC - OpenRiC Workspace Request Queue Types.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/request-queue-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Request Queue Types"@en ;
+    dcterms:title "RelaRiC Request Queue Types"@en ;
     dcterms:description "What a queue of requests is for (Heratio's research_request_queue.queue_type)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:retrieval, v:paging, v:return, v:curatorial, v:reproduction .

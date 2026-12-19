@@ -1,4 +1,4 @@
-{{-- Relaric - the fields of a transfer to the National Archives of Zimbabwe. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - the fields of a transfer to the National Archives of Zimbabwe. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 <p><label for="{{ $x }}-agency">{{ __('Transferring agency') }}</label> <input id="{{ $x }}-agency" name="transferring_agency" size="40" required value="{{ $t?->transferring_agency }}">
     <label for="{{ $x }}-type">{{ __('Type') }}</label> <select id="{{ $x }}-type" name="transfer_type">{!! $options($transferTypes, $t?->transferType?->notation ?? 'scheduled') !!}</select>
     <label for="{{ $x }}-sched">{{ __('Schedule') }}</label> <select id="{{ $x }}-sched" name="schedule_id"><option value="">-</option>@foreach($schedules as $s)<option value="{{ $s->id }}" @selected($t?->schedule_id === $s->id)>{{ $s->schedule_number }} {{ $s->record_series }}</option>@endforeach</select></p>

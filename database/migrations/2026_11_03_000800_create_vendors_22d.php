@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - vendors and the work they do on the institution's records (roadmap phase 22d, ADR 0020), after
+// RelaRiC - vendors and the work they do on the institution's records (roadmap phase 22d, ADR 0020), after
 // Heratio's ahg-vendor: a vendor is an authority record with a vendor profile (its code, type, status, registration,
 // bank details kept encrypted, insurance, ratings), the services it offers at its rates, and transactions that send
 // records to it for a service and bring them back, item by item with their condition before and after, each change

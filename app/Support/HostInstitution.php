@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - which institution a public request is for: the read API and the public catalogue alike.
+// RelaRiC - which institution a public request is for: the read API and the public catalogue alike.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

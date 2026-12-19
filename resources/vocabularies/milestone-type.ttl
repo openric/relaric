@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Milestone Types.
+# RelaRiC - OpenRiC Workspace Milestone Types.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/milestone-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Milestone Types"@en ;
+    dcterms:title "RelaRiC Milestone Types"@en ;
     dcterms:description "What a milestone of a research project is (Heratio's research_milestone.milestone_type)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:milestone, v:deliverable, v:decision-point, v:review, v:dissemination, v:other .

@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - federated search (roadmap phase 16a), after Heratio's ahg-federation FederatedSearchService: an
+// RelaRiC - federated search (roadmap phase 16a), after Heratio's ahg-federation FederatedSearchService: an
 // institution's catalogue answers the peers that search it with what it has published, of the levels it shares, signed;
 // and it searches its own peers at once, each within its time limit, an institution on this installation read here and
 // any other by its federation API, merges what they answer by score and priority, and keeps each peer's answer for
@@ -118,7 +118,7 @@ class FederatedSearch
         if ($remote !== []) {
             $at = microtime(true);
             $responses = Http::pool(fn (Pool $pool) => collect($remote)->map(fn ($r, $id) => $pool->as($id)->withOptions($r[2])->withHeaders(array_filter(['Accept' => 'application/json',
-                'User-Agent' => 'Relaric-Federation/1.0', 'X-API-Key' => $r[0]->api_key]))->timeout(max(1, intdiv($r[0]->timeout_ms, 1000)))->connectTimeout(2)
+                'User-Agent' => 'RelaRiC-Federation/1.0', 'X-API-Key' => $r[0]->api_key]))->timeout(max(1, intdiv($r[0]->timeout_ms, 1000)))->connectTimeout(2)
                 ->get($r[1], ['q' => $query, 'limit' => $r[0]->max_results, 'format' => 'json']))->values()->all());
             foreach ($remote as $id => [$peer]) {
                 $outcomes[$id] = $this->read($peer, $responses[$id] ?? null, (int) ((microtime(true) - $at) * 1000));

@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - AI compliance (roadmap phase 17f), after Heratio's ahg-ai-compliance controllers: the register of
+// RelaRiC - AI compliance (roadmap phase 17f), after Heratio's ahg-ai-compliance controllers: the register of
 // the institution's AI systems with the oversight each is under and how reviewers dealt with its output, halting and
 // resuming one; a system's page with its details, risks and incidents and its technical documentation (Annex IV, as a
 // page and as Markdown); the models seen; and reviewers' attestations. For who may manage the institution, but the
@@ -71,7 +71,7 @@ class AiComplianceController extends Controller
             ? $this->compliance->resume($system, $request->user())
             : $this->compliance->halt($system, (string) $request->validate(['reason' => ['required', 'string', 'max:255']])['reason'], $request->user());
 
-        return back()->with('status', $system->fresh()->halted_at ? __(':name is halted: Relaric will not call it.', ['name' => $system->name]) : __(':name may be called again.', ['name' => $system->name]));
+        return back()->with('status', $system->fresh()->halted_at ? __(':name is halted: RelaRiC will not call it.', ['name' => $system->name]) : __(':name may be called again.', ['name' => $system->name]));
     }
 
     public function storeRisk(Request $request, AiSystem $system): RedirectResponse
@@ -126,7 +126,7 @@ class AiComplianceController extends Controller
     {
         $this->own($request, $system);
         $text = '# '.__('Technical documentation: :name', ['name' => $system->name])."\n\n".collect($this->compliance->annexIv($system))
-            ->map(fn ($s) => '## '.$s[0]."\n\n".$s[1])->join("\n\n")."\n\n".__('Made by Relaric on :date.', ['date' => now()->toDateString()])."\n";
+            ->map(fn ($s) => '## '.$s[0]."\n\n".$s[1])->join("\n\n")."\n\n".__('Made by RelaRiC on :date.', ['date' => now()->toDateString()])."\n";
 
         return response($text, 200, ['Content-Type' => 'text/markdown; charset=utf-8', 'Content-Disposition' => 'attachment; filename="annex-iv-'.$system->service->notation.'.md"']);
     }

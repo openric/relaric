@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Relaric - refresh the interface translations from the two sources a person translated: PSIS (AtoM's XLIFF,
+# RelaRiC - refresh the interface translations from the two sources a person translated: PSIS (AtoM's XLIFF,
 # apps/qubit/i18n and every plugin's i18n) first, then Heratio's lang/<lang>.json. A string either source translates
 # replaces the Workspace's own, a machine string (governance/translations/<lang>-machine.json) included, which then
 # leaves the machine list; what neither translates is kept. Afrikaans is not refreshed: Dr Johan Pieterse reviews it.

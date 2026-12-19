@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - webhooks: another system told when the institution's entities are created, changed, deleted,
+// RelaRiC - webhooks: another system told when the institution's entities are created, changed, deleted,
 // published or withdrawn (roadmap phase 22c, ADR 0020).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
@@ -92,7 +92,7 @@ class Webhooks
         [$code, $answer] = [null, null];
         try {
             $response = Http::timeout(10)->withOptions(OutboundAddress::options($hook->url))->withBody($body, 'application/json')->withHeaders([
-                'User-Agent' => 'Relaric-Webhook', 'X-OpenRiC-Event' => $delivery->payload['event'], 'X-OpenRiC-Delivery' => $delivery->id,
+                'User-Agent' => 'RelaRiC-Webhook', 'X-OpenRiC-Event' => $delivery->payload['event'], 'X-OpenRiC-Delivery' => $delivery->id,
                 'X-OpenRiC-Signature' => 'sha256='.hash_hmac('sha256', $body, $hook->secret)])->post($hook->url);
             [$code, $answer] = [$response->status(), mb_substr($response->body(), 0, 2000)];
         } catch (\Throwable $e) {

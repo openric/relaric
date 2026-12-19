@@ -1,4 +1,4 @@
-{{-- Relaric - requesting work of a vendor, or changing it (Heratio's ahg-vendor add-transaction and edit-transaction). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - requesting work of a vendor, or changing it (Heratio's ahg-vendor add-transaction and edit-transaction). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @php($name = \App\Relations\EntityKinds::label($vendor->agent))
 @section('title', $transaction ? __('Edit :number', ['number' => $transaction->transaction_number]) : __('Request work of :name', ['name' => $name]))

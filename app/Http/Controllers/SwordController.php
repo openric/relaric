@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - SWORD 1.3 deposit (roadmap phase 15d, ADR 0022), as AtoM's qtSwordPlugin answers it, so that
+// RelaRiC - SWORD 1.3 deposit (roadmap phase 15d, ADR 0022), as AtoM's qtSwordPlugin answers it, so that
 // Archivematica's "Upload DIP to AtoM" can deposit a DIP here: a service document listing the top-level units (or a
 // unit's parts) as collections, and a deposit to a unit of a METSArchivematicaDIP package, sent as a ZIP body or named
 // by Content-Location in the folder the installation allows, taken in in the background and answered 202 with an Atom
@@ -101,7 +101,7 @@ class SwordController extends Controller
         return $this->atom(202, '<entry xmlns="http://www.w3.org/2005/Atom" xmlns:sword="http://purl.org/net/sword/">'."\n"
             .'  <title>'.$e(EntityKinds::label($record))."</title>\n  <id>urn:uuid:$id</id>\n  <updated>".now()->toAtomString()."</updated>\n"
             .'  <author><name>'.$e($user->name)."</name></author>\n"
-            .'  <generator uri="'.$e(url('/')).'" version="'.$e(trim((string) @file_get_contents(base_path('VERSION')))).'">Relaric</generator>'."\n"
+            .'  <generator uri="'.$e(url('/')).'" version="'.$e(trim((string) @file_get_contents(base_path('VERSION')))).'">RelaRiC</generator>'."\n"
             .'  <content type="text/html" src="'.$e(route('records.show', $record)).'"/>'."\n"
             ."  <sword:noOp>false</sword:noOp>\n  <sword:packaging>".self::PACKAGING."</sword:packaging>\n"
             .'  <sword:userAgent>'.$e($request->userAgent())."</sword:userAgent>\n</entry>", ['Location' => route('records.show', $record)]);
@@ -133,7 +133,7 @@ class SwordController extends Controller
 
         return $this->atom($status, '<sword:error href="http://purl.org/net/sword/error/'.$kind.'" xmlns="http://www.w3.org/2005/Atom" xmlns:sword="http://purl.org/net/sword/">'."\n"
             .'  <summary type="text">'.$e($summary)."</summary>\n  <title type=\"text\">ERROR</title>\n  <updated>".now()->toAtomString()."</updated>\n"
-            .'  <generator uri="'.$e(url('/')).'">Relaric</generator>'."\n</sword:error>");
+            .'  <generator uri="'.$e(url('/')).'">RelaRiC</generator>'."\n</sword:error>");
     }
 
     private function atom(int $status, string $body, array $headers = []): Response

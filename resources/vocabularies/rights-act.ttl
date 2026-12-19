@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Rights Acts.
+# RelaRiC - OpenRiC Workspace Rights Acts.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/rights-act/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Rights Acts"@en ;
+    dcterms:title "RelaRiC Rights Acts"@en ;
     dcterms:description "An action a right allows, restricts or conditions."@en ;
     dcterms:issued "2026-10-27"^^xsd:date ;
     skos:hasTopConcept v:render, v:disseminate, v:replicate, v:migrate, v:modify, v:delete, v:print, v:publish, v:use .

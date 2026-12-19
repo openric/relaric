@@ -1,4 +1,4 @@
-{{-- Relaric - institution settings. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - institution settings. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Settings'))
 @section('content')
@@ -41,7 +41,7 @@
         <h2>{{ __('Users') }}</h2>
         <label style="font-weight: normal"><input type="hidden" name="registration_open" value="0"><input type="checkbox" name="registration_open" value="1" style="width: auto" @checked(old('registration_open', $institution->registration_open))> {{ __('Visitors may ask for an account; an administrator approves or rejects each request under Accounts') }}</label>
         <h2>{{ __('Interface languages') }}</h2>
-        <p><small>{{ __('The languages people may choose for the screens of Relaric and the public catalogue. English is always offered; a string with no translation in a language is shown in English.') }}</small></p>
+        <p><small>{{ __('The languages people may choose for the screens of RelaRiC and the public catalogue. English is always offered; a string with no translation in a language is shown in English.') }}</small></p>
         @php($chosen = old('interface_languages', $institution->interface_languages ?? ['en']))
         @php($available = \App\Support\InterfaceLanguages::available())
         <input type="hidden" name="interface_languages[]" value="en">

@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Description Detail.
+# RelaRiC - OpenRiC Workspace Description Detail.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/description-detail/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Description Detail"@en ;
+    dcterms:title "RelaRiC Description Detail"@en ;
     dcterms:description "Level of detail of an archival description."@en ;
     dcterms:issued "2026-10-20"^^xsd:date ;
     skos:hasTopConcept v:minimal, v:partial, v:full .

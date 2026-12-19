@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Data Sensitivity.
+# RelaRiC - OpenRiC Workspace Data Sensitivity.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/data-sensitivity/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Data Sensitivity"@en ;
+    dcterms:title "RelaRiC Data Sensitivity"@en ;
     dcterms:description "How sensitive the information of a research project is (Heratio's research_data_sensitivity)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:none, v:personal, v:special-category, v:restricted .

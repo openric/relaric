@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace OAIS Package Types.
+# RelaRiC - OpenRiC Workspace OAIS Package Types.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/oais-package-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric OAIS Package Types"@en ;
+    dcterms:title "RelaRiC OAIS Package Types"@en ;
     dcterms:description "What an OAIS information package is for (ISO 14721; Heratio's preservation_package.package_type)."@en ;
     dcterms:issued "2026-11-04"^^xsd:date ;
     skos:hasTopConcept v:sip, v:aip, v:dip .

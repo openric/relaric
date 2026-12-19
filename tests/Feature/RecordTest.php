@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - units of description: hierarchy and description (WS-002, WS-004); dates are in DateTest.
+// RelaRiC - units of description: hierarchy and description (WS-002, WS-004); dates are in DateTest.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

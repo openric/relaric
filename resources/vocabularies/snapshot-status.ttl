@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Research Snapshot Statuses.
+# RelaRiC - OpenRiC Workspace Research Snapshot Statuses.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/snapshot-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Research Snapshot Statuses"@en ;
+    dcterms:title "RelaRiC Research Snapshot Statuses"@en ;
     dcterms:description "Where a snapshot of a project's records stands (Heratio's research_snapshot.status)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:active, v:frozen, v:archived .

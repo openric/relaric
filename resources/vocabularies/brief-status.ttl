@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Research Brief Statuses.
+# RelaRiC - OpenRiC Workspace Research Brief Statuses.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/brief-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Research Brief Statuses"@en ;
+    dcterms:title "RelaRiC Research Brief Statuses"@en ;
     dcterms:description "Where a project's research design brief stands (Heratio's research_question_brief.status)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:draft, v:final .

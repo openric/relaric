@@ -1,4 +1,4 @@
-{{-- Relaric - a record's security classification (roadmap phase 18c, ADR 0016). Needs: $record. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - a record's security classification (roadmap phase 18c, ADR 0016). Needs: $record. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @php($clearances = app(\App\Rights\Clearances::class))
 @php($effective = $clearances->effective($record))
 @php($levels = $clearances->levels($record->institution_id))

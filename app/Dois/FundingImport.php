@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - funding references for units of description taken in from a CSV (roadmap phase 20c), after
+// RelaRiC - funding references for units of description taken in from a CSV (roadmap phase 20c), after
 // Heratio's DoiFundingImportCommand: each row names its unit (by persistent IRI, id or reference code) and its funder,
 // with the funder's identifier and its scheme and the award; a row whose unit cannot be found, or that repeats one
 // already there, is passed over and said why.

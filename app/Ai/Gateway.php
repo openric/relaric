@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the client of the AHG AI gateway (roadmap phase 17a), after Heratio's ahg-ai-services clients
+// RelaRiC - the client of the AHG AI gateway (roadmap phase 17a), after Heratio's ahg-ai-services clients
 // (HtrService, LlmService, VisionOcrService), which each carried the gateway's Bearer token: the one door through which
 // the Workspace asks a model anything. It refuses unless the installation has a gateway key and the institution has
 // switched AI on and is under its monthly limit, and it records every call it makes, answered or not, in the chained
@@ -94,7 +94,7 @@ class Gateway
             $result = $read($answer);
         } catch (Throwable $e) {
             $record(['succeeded' => false, 'error' => 'unreadable answer: '.$e->getMessage(), 'output' => $response->body()]);
-            throw new AiUnavailable(__('The AI gateway gave an answer Relaric could not read.'));
+            throw new AiUnavailable(__('The AI gateway gave an answer RelaRiC could not read.'));
         }
 
         return ['answer' => $answer, 'read' => $result, 'inference' => $record(['succeeded' => true] + $result)];

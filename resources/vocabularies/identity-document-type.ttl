@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Identity Documents.
+# RelaRiC - OpenRiC Workspace Identity Documents.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/identity-document-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Identity Documents"@en ;
+    dcterms:title "RelaRiC Identity Documents"@en ;
     dcterms:description "The document a researcher's identity is checked against (Heratio's id_type)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:passport, v:national-id, v:drivers-licence, v:student-card, v:other .

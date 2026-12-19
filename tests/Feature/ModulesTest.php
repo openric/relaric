@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - which modules an installation offers (roadmap R1 hardening, external audit of 8 November 2026,
+// RelaRiC - which modules an installation offers (roadmap R1 hardening, external audit of 8 November 2026,
 // finding F08): with none named, an experimental module's addresses answer 404 and leave the menus and the pages that
 // link to them, while the supported ones are untouched; naming a module, or "all", brings it back; every module's
 // patterns name real routes, and none takes a supported one.

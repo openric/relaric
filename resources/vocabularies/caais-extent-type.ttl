@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace CAAIS Extent Types.
+# RelaRiC - OpenRiC Workspace CAAIS Extent Types.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/caais-extent-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric CAAIS Extent Types"@en ;
+    dcterms:title "RelaRiC CAAIS Extent Types"@en ;
     dcterms:description "CAAIS 3.2.1 extent type, the examples CAAIS 1.0 gives, as Heratio seeds them."@en ;
     dcterms:issued "2026-10-29"^^xsd:date ;
     skos:hasTopConcept v:extent-received, v:extent-retained, v:extent-removed .

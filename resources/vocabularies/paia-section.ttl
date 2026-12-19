@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace PAIA Request Kinds.
+# RelaRiC - OpenRiC Workspace PAIA Request Kinds.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/paia-section/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric PAIA Request Kinds"@en ;
+    dcterms:title "RelaRiC PAIA Request Kinds"@en ;
     dcterms:description "Under which part of PAIA a request is made (Heratio's privacy_paia_request.paia_section)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:public-body, v:private-body, v:own-information .

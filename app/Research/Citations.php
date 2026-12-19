@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a record cited for a reference manager or in a bibliography style (roadmap phase 19).
+// RelaRiC - a record cited for a reference manager or in a bibliography style (roadmap phase 19).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

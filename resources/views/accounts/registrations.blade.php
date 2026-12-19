@@ -1,4 +1,4 @@
-{{-- Relaric - requests for an account, to approve or reject (Heratio's registration pending). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - requests for an account, to approve or reject (Heratio's registration pending). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Requests for an account'))
 @section('content')

@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a lens limited to a period or a place, and its result as a timeline and a map (roadmap phase 28g, ADR 0029; OpenRiC CDKR Document 02, section 3.1 and acceptance test A15). Everything here is made up.
+// RelaRiC - a lens limited to a period or a place, and its result as a timeline and a map (roadmap phase 28g, ADR 0029; OpenRiC CDKR Document 02, section 3.1 and acceptance test A15). Everything here is made up.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - requests for an account, made by visitors and decided by an administrator.
+// RelaRiC - requests for an account, made by visitors and decided by an administrator.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

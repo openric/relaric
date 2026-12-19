@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the Europeana EDM export and loans between union members (roadmap phase 16d), after Heratio's
+// RelaRiC - the Europeana EDM export and loans between union members (roadmap phase 16d), after Heratio's
 // ahg-federation: each export of the institution's published records as EDM (ahg_europeana_export) and what it says of
 // itself to Europeana (its data provider, country, language and default rights, Heratio's europeana_* settings); and
 // requests to borrow an item between members of its union (federation_loan_request).

@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Assertion Statuses.
+# RelaRiC - OpenRiC Workspace Assertion Statuses.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/assertion-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Assertion Statuses"@en ;
+    dcterms:title "RelaRiC Assertion Statuses"@en ;
     dcterms:description "Where an assertion stands in review."@en ;
     dcterms:issued "2026-10-20"^^xsd:date ;
     skos:hasTopConcept v:proposed, v:accepted, v:rejected .

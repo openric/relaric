@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - ways into the public catalogue (roadmap phase 17d1), after Heratio's ExploreCollectionController,
+// RelaRiC - ways into the public catalogue (roadmap phase 17d1), after Heratio's ExploreCollectionController,
 // ThemesController, PlacesController, PeopleController, GenresController and TimelineController: the hub with a few of
 // each, each way in in full, the published units one leads to, and the collection over time.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

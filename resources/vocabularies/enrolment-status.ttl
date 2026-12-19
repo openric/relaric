@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Enrolment Statuses.
+# RelaRiC - OpenRiC Workspace Enrolment Statuses.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/enrolment-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Enrolment Statuses"@en ;
+    dcterms:title "RelaRiC Enrolment Statuses"@en ;
     dcterms:description "Where a learner stands in a course (Heratio's training_enrolment.status)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:enrolled, v:in-progress, v:completed .

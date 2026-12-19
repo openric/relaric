@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a community's consent to a record, for Indigenous cultural and intellectual property, after Heratio's
+// RelaRiC - a community's consent to a record, for Indigenous cultural and intellectual property, after Heratio's
 // icip_consent (openric/workspace#19). The community is an authority record; the status is a vocabulary row; whether it
 // has ended is its end date. The record's latest consent decides: once it has ended, or is refused or withdrawn, the
 // record is put under an embargo with the reason "community consent ended" (IcipConsents::sync), which withholds it as

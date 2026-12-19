@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - ResourceSync (ANSI/NISO Z39.99-2017) over the published catalogue (roadmap phase 16e), after
+// RelaRiC - ResourceSync (ANSI/NISO Z39.99-2017) over the published catalogue (roadmap phase 16e), after
 // Heratio's ahg-resourcesync: the source description at /.well-known/resourcesync points to the capability list, which
 // offers a resource list (every published entity by its persistent IRI, with when it last changed) and a change list
 // (what was made or changed since a moment, thirty days back unless asked, and what was withdrawn, as deprecated, since

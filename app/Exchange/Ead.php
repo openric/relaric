@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - export a unit of description and every unit inside it as EAD 2002 or EAD3.
+// RelaRiC - export a unit of description and every unit inside it as EAD 2002 or EAD3.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //
@@ -132,7 +132,7 @@ class Ead
         $x->startElement('profiledesc');
         $x->startElement('creation');
         $x->setIndent(false); // mixed content: no whitespace inside it
-        $x->text('Exported from Relaric on ');
+        $x->text('Exported from RelaRiC on ');
         $x->startElement('date');
         $x->writeAttribute('normal', now()->format('Y-m-d'));
         $x->text(now()->format('Y-m-d'));
@@ -207,7 +207,7 @@ class Ead
         $x->startElement('agenttype');
         $x->writeAttribute('value', 'machine');
         $x->endElement();
-        $x->writeElement('agent', 'Relaric');
+        $x->writeElement('agent', 'RelaRiC');
         $x->writeElement('eventdescription', 'Exported in '.$this->languageName($language).'.');
         $x->endElement();
         $x->endElement();

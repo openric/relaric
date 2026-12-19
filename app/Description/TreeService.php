@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the hierarchy tree beside a unit of description (Heratio's TreeviewService and _treeview).
+// RelaRiC - the hierarchy tree beside a unit of description (Heratio's TreeviewService and _treeview).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

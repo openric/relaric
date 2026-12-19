@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - preservation events and file formats (roadmap phase 15a), after Heratio's ahg-preservation
+// RelaRiC - preservation events and file formats (roadmap phase 15a), after Heratio's ahg-preservation
 // (preservation_event, preservation_format, preservation_object_format): what was done to each file, when, by whom or
 // what, and how it ended, as PREMIS 3 events; and each file's format as PRONOM identifies it, with the format's risk
 // and the institution's action for it.

@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace NAZ Records Classes.
+# RelaRiC - OpenRiC Workspace NAZ Records Classes.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/naz-records-class/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric NAZ Records Classes"@en ;
+    dcterms:title "RelaRiC NAZ Records Classes"@en ;
     dcterms:description "How important a series of records is to the agency (Heratio's naz_records_schedule.classification)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:vital, v:important, v:useful, v:non-essential .

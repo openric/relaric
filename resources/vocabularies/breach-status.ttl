@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Security Compromise Statuses.
+# RelaRiC - OpenRiC Workspace Security Compromise Statuses.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/breach-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Security Compromise Statuses"@en ;
+    dcterms:title "RelaRiC Security Compromise Statuses"@en ;
     dcterms:description "Where a security compromise stands (Heratio's privacy_breach.status)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:detected, v:investigating, v:contained, v:resolved, v:closed .

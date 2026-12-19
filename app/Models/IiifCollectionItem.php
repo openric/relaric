@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - an item of a curated IIIF collection (Heratio's iiif_collection_item): a record of the
+// RelaRiC - an item of a curated IIIF collection (Heratio's iiif_collection_item): a record of the
 // institution, another curated collection, or another institution's manifest or collection by its URI.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

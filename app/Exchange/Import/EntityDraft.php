@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - one authority record, repository, activity, subject or place as an import file gives it, before it is matched or written.
+// RelaRiC - one authority record, repository, activity, subject or place as an import file gives it, before it is matched or written.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

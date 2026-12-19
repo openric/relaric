@@ -1,4 +1,4 @@
-{{-- Relaric - the public catalogue's search of the institution's federation peers (Heratio's federation search; roadmap phase 16a). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - the public catalogue's search of the institution's federation peers (Heratio's federation search; roadmap phase 16a). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.public')
 @section('title', $query !== '' ? __('Search other catalogues: :query', ['query' => $query]) : __('Search other catalogues'))
 @section('content')

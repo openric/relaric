@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace NAZ Transfer Types.
+# RelaRiC - OpenRiC Workspace NAZ Transfer Types.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/naz-transfer-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric NAZ Transfer Types"@en ;
+    dcterms:title "RelaRiC NAZ Transfer Types"@en ;
     dcterms:description "How records come to be transferred to the National Archives (Heratio's naz_transfer.transfer_type)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:scheduled, v:voluntary, v:rescue, v:donation .

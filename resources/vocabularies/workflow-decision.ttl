@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Workflow Decisions.
+# RelaRiC - OpenRiC Workspace Workflow Decisions.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/workflow-decision/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Workflow Decisions"@en ;
+    dcterms:title "RelaRiC Workflow Decisions"@en ;
     dcterms:description "What was decided on a workflow task (Heratio's workflow_decision)."@en ;
     dcterms:issued "2026-10-29"^^xsd:date ;
     skos:hasTopConcept v:pending, v:approved, v:rejected, v:returned .

@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - contact points (ISDIAH 5.2), the control area (5.6), and audited removals.
+// RelaRiC - contact points (ISDIAH 5.2), the control area (5.6), and audited removals.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

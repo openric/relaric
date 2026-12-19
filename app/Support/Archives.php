@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - what an archive the Workspace opens may hold (roadmap R1 hardening, after the external
+// RelaRiC - what an archive the Workspace opens may hold (roadmap R1 hardening, after the external
 // production-readiness assessment of 7 November 2026): an import ZIP, a BagIt package, an Archivematica DIP or a deposit
 // is counted from its own listing before anything is read out of it, and refused when its files together, uncompressed,
 // or their number pass config workspace.archive_limits, so a small file that unpacks to fill the disk is turned away;

@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - Laravel's validation messages in Afrikaans (WS-005, roadmap phase 1), for the rules the
+// RelaRiC - Laravel's validation messages in Afrikaans (WS-005, roadmap phase 1), for the rules the
 // Workspace uses; a rule not listed falls back to Laravel's English. Written for the Workspace: neither Heratio
 // nor PSIS has them. For review by Dr Johan Pieterse.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

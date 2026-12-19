@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a local concept's match to a concept in another vocabulary (skos:exactMatch and the other mapping properties).
+// RelaRiC - a local concept's match to a concept in another vocabulary (skos:exactMatch and the other mapping properties).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

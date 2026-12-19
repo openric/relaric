@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Article Attachment Kinds.
+# RelaRiC - OpenRiC Workspace Article Attachment Kinds.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/article-attachment-kind/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Article Attachment Kinds"@en ;
+    dcterms:title "RelaRiC Article Attachment Kinds"@en ;
     dcterms:description "What a file attached to an article is (Heratio's blog_attachment_kind dropdown)."@en ;
     dcterms:issued "2026-11-04"^^xsd:date ;
     skos:hasTopConcept v:guide, v:template, v:checklist, v:worksheet, v:report, v:dataset, v:presentation, v:policy, v:conference-paper, v:video .

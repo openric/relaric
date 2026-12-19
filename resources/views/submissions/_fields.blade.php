@@ -1,4 +1,4 @@
-{{-- Relaric - a submission's own fields (roadmap phase 19e). Needs $s (or null) and $repositories. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - a submission's own fields (roadmap phase 19e). Needs $s (or null) and $repositories. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @php($p = $s ? 'se' : 'sn')
 <label for="{{ $p }}-title">{{ __('Title') }}</label> <input id="{{ $p }}-title" name="title" required size="50" value="{{ old('title', $s?->title) }}"><br>
 <label for="{{ $p }}-desc">{{ __('Description') }}</label><br><textarea id="{{ $p }}-desc" name="description" rows="3" cols="70">{{ old('description', $s?->description) }}</textarea><br>

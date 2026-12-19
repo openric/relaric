@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the disposal of a record (roadmap phase 13b, ADR 0015), after Heratio's ahg-records-manage
+// RelaRiC - the disposal of a record (roadmap phase 13b, ADR 0015), after Heratio's ahg-records-manage
 // DisposalWorkflowService (initiateDisposal, recommend, approve, clearLegal, reject, cancel, getStats),
 // DisposalExecutionService (executeDestroy, executeTransfer, executeRetain, verifyDestruction) and
 // DestructionCertificateService (the certificate and its number, DC-YYYY-NNNNN).

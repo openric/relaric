@@ -1,4 +1,4 @@
-{{-- Relaric - transcribe, correct, translate or add a note to a record in a language (roadmap phase 17d4), after Heratio's language-transcription form (ahg-semantic-search). Needs $unit, $types, $approved, $language, $languages. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - transcribe, correct, translate or add a note to a record in a language (roadmap phase 17d4), after Heratio's language-transcription form (ahg-semantic-search). Needs $unit, $types, $approved, $language, $languages. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.public')
 @section('title', __('Transcribe or translate'))
 @section('content')

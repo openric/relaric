@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - work assignment and the description workflow (roadmap phase 10a): a team divides a fonds'
+// RelaRiC - work assignment and the description workflow (roadmap phase 10a): a team divides a fonds'
 // description among its members and sees what is left; the pool, claiming, deciding, returning and resubmitting, who
 // may do what, bulk operations, notifications, and the workflows and their steps.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

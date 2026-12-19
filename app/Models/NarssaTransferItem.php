@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a record in a transfer to the National Archives (roadmap phase 18d, ADR 0016).
+// RelaRiC - a record in a transfer to the National Archives (roadmap phase 18d, ADR 0016).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

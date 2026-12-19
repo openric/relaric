@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - DOIs for units of description (roadmap phase 20c), after Heratio's ahg-doi-manage: how an
+// RelaRiC - DOIs for units of description (roadmap phase 20c), after Heratio's ahg-doi-manage: how an
 // institution mints them (its DataCite account is the one its research services already keep), each unit's DOI and its
 // state at DataCite, the queue of what is to be asked of DataCite with its attempts, the log of what was asked, a unit's
 // funding references, and the usage and citation events reported to DataCite. DOI, ORCID iD, ISNI and ROR ID become

@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Delivery Methods.
+# RelaRiC - OpenRiC Workspace Delivery Methods.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/delivery-method/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Delivery Methods"@en ;
+    dcterms:title "RelaRiC Delivery Methods"@en ;
     dcterms:description "How reproductions reach the researcher (Heratio's research_reproduction_request.delivery_method)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:download, v:email, v:post, v:courier, v:collect .

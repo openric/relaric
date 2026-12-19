@@ -1,4 +1,4 @@
-{{-- Relaric - an OAIS information package, its files and events (Heratio's preservation_package; roadmap phase 15d). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - an OAIS information package, its files and events (Heratio's preservation_package; roadmap phase 15d). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', $package->name)
 @section('content')

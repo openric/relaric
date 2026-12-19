@@ -1,4 +1,4 @@
-{{-- Relaric - map a spreadsheet's headings to the columns the import reads (PSIS's ingest map step; roadmap phase 22a). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - map a spreadsheet's headings to the columns the import reads (PSIS's ingest map step; roadmap phase 22a). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Map the columns of :name', ['name' => $import->file_name]))
 @section('content')
@@ -6,7 +6,7 @@
     <h1>{{ __('Map the columns of :name', ['name' => $import->file_name]) }}</h1>
     @if(session('status'))<p role="status">{{ session('status') }}</p>@endif
     @if($errors->any())<div class="error" role="alert">@foreach($errors->all() as $e)<p>{{ $e }}</p>@endforeach</div>@endif
-    <p>{{ __('Each heading of the file is offered the column it most likely is. Change any, leave out what Relaric should not read, give a value for empty cells, and the dry run follows. Two headings mapped to one column are joined with "|".') }}</p>
+    <p>{{ __('Each heading of the file is offered the column it most likely is. Change any, leave out what RelaRiC should not read, give a value for empty cells, and the dry run follows. Two headings mapped to one column are joined with "|".') }}</p>
     @if($profiles->isNotEmpty())
         <form method="get" action="{{ route('imports.mapping', $import) }}"><label for="profile">{{ __('Use a mapping kept before') }}</label>
             <select id="profile" name="profile">@foreach($profiles as $p)<option value="{{ $p->id }}" @selected($profile?->id === $p->id)>{{ $p->name }}</option>@endforeach</select> <button type="submit">{{ __('Use it') }}</button></form>

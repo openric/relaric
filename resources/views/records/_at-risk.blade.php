@@ -1,4 +1,4 @@
-{{-- Relaric - a record's at-risk flag (roadmap phase 17d3), with a way to flag it or change the flag. Needs: $record. Shown to who may change the record. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - a record's at-risk flag (roadmap phase 17d3), with a way to flag it or change the flag. Needs: $record. Shown to who may change the record. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @php($atRisk = \App\Models\EndangeredItem::where('record_resource_id', $record->id)->with('risk.labels', 'urgency.labels', 'captureStatus.labels')->first())
 <section id="at-risk">
     <h2>{{ __('Heritage at risk') }} @include('description._ric', ['term' => null])</h2>

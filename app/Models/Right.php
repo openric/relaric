@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a right held by a unit of description or an instantiation, a rico:Rule (WS-007, roadmap phase 2).
+// RelaRiC - a right held by a unit of description or an instantiation, a rico:Rule (WS-007, roadmap phase 2).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

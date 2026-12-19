@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the institution's static pages (roadmap phase 20a), after Heratio's ahg-static-page: about,
+// RelaRiC - the institution's static pages (roadmap phase 20a), after Heratio's ahg-static-page: about,
 // privacy, terms and any other, each by its slug, written in Markdown in each language it is translated into and shown
 // in the visitor's language where it has one, else in the language it was first written in.
 // Changed from Heratio: each institution has its own pages; any HTML in the text is stripped when it is shown, where

@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a contextual lens (ADR 0026): its name, what it is for, who may run it and which revision is current. An application object, not an archival entity.
+// RelaRiC - a contextual lens (ADR 0026): its name, what it is for, who may run it and which revision is current. An application object, not an archival entity.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

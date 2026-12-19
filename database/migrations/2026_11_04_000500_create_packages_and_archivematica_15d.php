@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - OAIS information packages and Archivematica (roadmap phase 15d, ADR 0022), after Heratio's
+// RelaRiC - OAIS information packages and Archivematica (roadmap phase 15d, ADR 0022), after Heratio's
 // ahg-preservation packages (preservation_package, its objects and its events) and ahg-archivematica (am_job, am_link,
 // and its settings). A package is the institution's; the Archivematica settings are the installation's, set by its
 // operators, as replication targets are.

@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Rights Bases.
+# RelaRiC - OpenRiC Workspace Rights Bases.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/rights-basis/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Rights Bases"@en ;
+    dcterms:title "RelaRiC Rights Bases"@en ;
     dcterms:description "What a right in a record or its instantiation rests on."@en ;
     dcterms:issued "2026-10-27"^^xsd:date ;
     skos:hasTopConcept v:copyright, v:licence, v:statute, v:donor, v:policy, v:other .

@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Provenance Custody Types.
+# RelaRiC - OpenRiC Workspace Provenance Custody Types.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/provenance-custody-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Provenance Custody Types"@en ;
+    dcterms:title "RelaRiC Provenance Custody Types"@en ;
     dcterms:description "The kind of custody the institution has (Heratio's provenance_overview.custody_type)."@en ;
     dcterms:issued "2026-10-29"^^xsd:date ;
     skos:hasTopConcept v:permanent, v:temporary, v:loan, v:deposit .

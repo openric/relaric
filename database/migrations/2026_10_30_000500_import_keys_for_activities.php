@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - import keys for activities, which EAC-F imports (roadmap phase 11a).
+// RelaRiC - import keys for activities, which EAC-F imports (roadmap phase 11a).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

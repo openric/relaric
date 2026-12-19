@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - historical and abbreviated forms of name, narrower than other forms, after Croatia's eArhiv, and
+// RelaRiC - historical and abbreviated forms of name, narrower than other forms, after Croatia's eArhiv, and
 // Afrikaans labels for the name types (Dr Johan Pieterse, 3 November 2026).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

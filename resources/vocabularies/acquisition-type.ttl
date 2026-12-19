@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Acquisition Types.
+# RelaRiC - OpenRiC Workspace Acquisition Types.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/acquisition-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Acquisition Types"@en ;
+    dcterms:title "RelaRiC Acquisition Types"@en ;
     dcterms:description "How the institution acquired an accession (AtoM's accession acquisition type taxonomy, CAAIS 1.4 acquisition method)."@en ;
     dcterms:issued "2026-10-29"^^xsd:date ;
     skos:hasTopConcept v:deposit, v:gift, v:purchase, v:transfer .

@@ -1,4 +1,4 @@
-{{-- Relaric - linking a guide to others by hand (Heratio's help manage-links; roadmap phase 20b). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - linking a guide to others by hand (Heratio's help manage-links; roadmap phase 20b). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Related guides').': '.$article->title)
 @section('content')

@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the Help Center's system map and system breakdown (roadmap phase 20b), after Heratio's ahg-help
+// RelaRiC - the Help Center's system map and system breakdown (roadmap phase 20b), after Heratio's ahg-help
 // SystemMapService and SystemBreakdownService: the map, how a record moves through the Workspace stage by stage, three
 // levels deep; the breakdown, what the Workspace does for each kind of entity, four levels deep. Both are data, in
 // resources/help, written for the Workspace; each node may name the guide that explains it, and a guide the viewer may

@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - what a kind of reproduction costs: a base and so much a unit (Heratio's reproduction pricing; roadmap phase 19c).
+// RelaRiC - what a kind of reproduction costs: a base and so much a unit (Heratio's reproduction pricing; roadmap phase 19c).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

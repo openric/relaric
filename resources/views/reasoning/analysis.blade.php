@@ -1,4 +1,4 @@
-{{-- Relaric - a project's analysis results, their claims, and its theme tags and memos (Heratio's analysis bridge; roadmap phase 19i). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - a project's analysis results, their claims, and its theme tags and memos (Heratio's analysis bridge; roadmap phase 19i). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Analysis results').': '.$project->title)
 @section('content')

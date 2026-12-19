@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the analysis of research: snapshots, the timeline and map, field alerts, the RiC bridge, source
+// RelaRiC - the analysis of research: snapshots, the timeline and map, field alerts, the RiC bridge, source
 // assessments, entity resolution, searches across fonds, research reports and their peer review, and the use of the
 // research services (roadmap phase 19i, ADR 0017).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

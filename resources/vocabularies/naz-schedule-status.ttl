@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace NAZ Records Schedule Statuses.
+# RelaRiC - OpenRiC Workspace NAZ Records Schedule Statuses.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/naz-schedule-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric NAZ Records Schedule Statuses"@en ;
+    dcterms:title "RelaRiC NAZ Records Schedule Statuses"@en ;
     dcterms:description "Where a records schedule stands (Heratio's naz_records_schedule.status)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:draft, v:pending, v:approved, v:superseded, v:archived .

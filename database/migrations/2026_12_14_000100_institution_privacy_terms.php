@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the institution's own terms for the scan for personal information (Heratio's custom terms setting).
+// RelaRiC - the institution's own terms for the scan for personal information (Heratio's custom terms setting).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

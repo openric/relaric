@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - imports of archival description and the keys that make them repeatable (WS-015).
+// RelaRiC - imports of archival description and the keys that make them repeatable (WS-015).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

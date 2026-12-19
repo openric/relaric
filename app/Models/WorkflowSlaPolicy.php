@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a service level policy (Heratio's ahg_workflow_sla_policy): for a queue, a workflow or the
+// RelaRiC - a service level policy (Heratio's ahg_workflow_sla_policy): for a queue, a workflow or the
 // institution, the days before a task is at risk, due and escalated, and what escalating does.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

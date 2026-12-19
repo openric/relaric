@@ -1,4 +1,4 @@
-{{-- Relaric - the interface language switch (WS-005): posts to /language, which keeps the choice and returns to this page. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - the interface language switch (WS-005): posts to /language, which keeps the choice and returns to this page. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 {{-- Each language is named in itself, as Heratio's culture switcher names them; works without JavaScript (the button), and submits on change with it. --}}
 @php($offered = \App\Support\InterfaceLanguages::offered(\App\Support\InterfaceLanguages::institutionFor(request())))
 @if(count($offered) > 1)

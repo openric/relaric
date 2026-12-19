@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - how a relation type reads in one language: from its source (forward) and from its target
+// RelaRiC - how a relation type reads in one language: from its source (forward) and from its target
 // (inverse, Heratio's converse term).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Personal Information Scan Coverage.
+# RelaRiC - OpenRiC Workspace Personal Information Scan Coverage.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/pii-scan-coverage/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Personal Information Scan Coverage"@en ;
+    dcterms:title "RelaRiC Personal Information Scan Coverage"@en ;
     dcterms:description "What a scan for personal information read (Heratio's ahg_pii_scan_report.coverage)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:metadata, v:files .

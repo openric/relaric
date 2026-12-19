@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the modification history of one entity, from the audit log (Heratio's "modifications").
+// RelaRiC - the modification history of one entity, from the audit log (Heratio's "modifications").
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

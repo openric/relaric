@@ -1,4 +1,4 @@
-{{-- Relaric - one fixity run and its checks, failures first (Heratio's ahg-integrity run detail; roadmap phase 12a). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - one fixity run and its checks, failures first (Heratio's ahg-integrity run detail; roadmap phase 12a). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Fixity run'))
 @section('content')

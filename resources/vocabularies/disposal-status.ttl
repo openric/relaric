@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Disposal Statuses.
+# RelaRiC - OpenRiC Workspace Disposal Statuses.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/disposal-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Disposal Statuses"@en ;
+    dcterms:title "RelaRiC Disposal Statuses"@en ;
     dcterms:description "Where a disposal stands in its workflow (Heratio's rm_disposal_action.status)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:pending, v:recommended, v:approved, v:cleared, v:executed, v:retained, v:rejected, v:cancelled .

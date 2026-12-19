@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Vendor Transaction Statuses.
+# RelaRiC - OpenRiC Workspace Vendor Transaction Statuses.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/vendor-transaction-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Vendor Transaction Statuses"@en ;
+    dcterms:title "RelaRiC Vendor Transaction Statuses"@en ;
     dcterms:description "Where work sent to a vendor stands (Heratio's vendor_transaction_status dropdown)."@en ;
     dcterms:issued "2026-11-03"^^xsd:date ;
     skos:hasTopConcept v:pending-approval, v:approved, v:dispatched, v:received-by-vendor, v:in-progress, v:completed, v:ready-for-collection, v:returned, v:cancelled .

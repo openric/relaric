@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - webhooks and their deliveries, for who administers the institution (roadmap phase 22c), after
+// RelaRiC - webhooks and their deliveries, for who administers the institution (roadmap phase 22c), after
 // Heratio's ahg-api WebhookController (list, add, change, a new secret, deliveries).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

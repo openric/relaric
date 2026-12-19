@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - record sets, records and record parts (ISAD(G); RiC-CM record resources).
+// RelaRiC - record sets, records and record parts (ISAD(G); RiC-CM record resources).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

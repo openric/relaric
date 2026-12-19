@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - how the staff browse lists units of description, for the institution or for one account (Heratio's
+// RelaRiC - how the staff browse lists units of description, for the institution or for one account (Heratio's
 // display_mode_global and user_display_preference; roadmap phase 20d).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

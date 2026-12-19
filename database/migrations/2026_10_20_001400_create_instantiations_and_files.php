@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - instantiations of units of description and their digital files (rico:Instantiation; WS-007).
+// RelaRiC - instantiations of units of description and their digital files (rico:Instantiation; WS-007).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

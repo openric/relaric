@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace File Plan Import Sources.
+# RelaRiC - OpenRiC Workspace File Plan Import Sources.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/file-plan-import-source/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric File Plan Import Sources"@en ;
+    dcterms:title "RelaRiC File Plan Import Sources"@en ;
     dcterms:description "Where an imported file plan came from (Heratio's rm_fileplan_import_session.source_type)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:spreadsheet, v:directory, v:xml .

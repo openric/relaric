@@ -1,4 +1,4 @@
-{{-- Relaric - a finding aid: a unit's description and every unit inside it, ready to print; or one unit alone (print). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - a finding aid: a unit's description and every unit inside it, ready to print; or one unit alone (print). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', ($withInside ? 'Finding aid: ' : '').$record->described('title', ['en']))
 @section('content')

@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Data Management Plan Statuses.
+# RelaRiC - OpenRiC Workspace Data Management Plan Statuses.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/dmp-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Data Management Plan Statuses"@en ;
+    dcterms:title "RelaRiC Data Management Plan Statuses"@en ;
     dcterms:description "Where a data management plan stands (Heratio's dmp_status)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:draft, v:in-review, v:approved, v:published, v:superseded .

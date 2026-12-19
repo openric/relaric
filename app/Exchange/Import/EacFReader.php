@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - read activities from EAC-F, the TS-EAS Encoded Archival Context - Functions schema of the EAS
+// RelaRiC - read activities from EAC-F, the TS-EAS Encoded Archival Context - Functions schema of the EAS
 // 2026-07 release (roadmap phase 11a; openric/service #14).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

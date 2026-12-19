@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the system map of the Help Center (roadmap phase 20b), after Heratio's ahg-help system-map.php:
+// RelaRiC - the system map of the Help Center (roadmap phase 20b), after Heratio's ahg-help system-map.php:
 // how a record moves through the Workspace, stage by stage, each stage with its parts and their details, three levels
 // deep. Each node has a label, a line under it, and the guide that explains it (help), if one does. Edit this list to
 // change the map; nothing else needs to change.

@@ -1,4 +1,4 @@
-{{-- Relaric - the register of repatriation claims (roadmap phase 17d2), after Heratio's repatriation/index (ahg-semantic-search), with the institution's choices. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - the register of repatriation claims (roadmap phase 17d2), after Heratio's repatriation/index (ahg-semantic-search), with the institution's choices. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Repatriation claims'))
 @section('content')

@@ -1,4 +1,4 @@
-{{-- Relaric - make or revise a lens (ADR 0026): where it starts, which relations it follows, and what it selects. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - make or revise a lens (ADR 0026): where it starts, which relations it follows, and what it selects. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', $lens ? __('Revise the lens :title', ['title' => $lens->title]) : __('Make a lens'))
 @section('content')

@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace ODRL Rule Types.
+# RelaRiC - OpenRiC Workspace ODRL Rule Types.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/odrl-policy-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric ODRL Rule Types"@en ;
+    dcterms:title "RelaRiC ODRL Rule Types"@en ;
     dcterms:description "Whether a rights policy permits, prohibits or obliges (ODRL's Permission, Prohibition and Duty)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:permission, v:prohibition, v:obligation .

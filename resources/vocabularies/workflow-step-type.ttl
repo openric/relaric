@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Workflow Step Types.
+# RelaRiC - OpenRiC Workspace Workflow Step Types.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/workflow-step-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Workflow Step Types"@en ;
+    dcterms:title "RelaRiC Workflow Step Types"@en ;
     dcterms:description "What a step of a workflow is for (Heratio's workflow_step_type)."@en ;
     dcterms:issued "2026-10-29"^^xsd:date ;
     skos:hasTopConcept v:describe, v:review, v:approve, v:quality-check, v:final-review, v:publish .
@@ -20,7 +20,7 @@ v:describe a skos:Concept ;
     skos:topConceptOf v: ;
     skos:prefLabel "Describe"@en, "Beskryf"@af ;
     skos:scopeNote "Not a RiC-O term: kept with the workflow, as Heratio's ahg-workflow keeps it."@en ;
-    skos:definition "Describing the unit: Relaric adds it, so a team can divide description work."@en .
+    skos:definition "Describing the unit: RelaRiC adds it, so a team can divide description work."@en .
 
 v:review a skos:Concept ;
     skos:inScheme v: ;

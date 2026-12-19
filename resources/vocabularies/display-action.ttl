@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Display Actions.
+# RelaRiC - OpenRiC Workspace Display Actions.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/display-action/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Display Actions"@en ;
+    dcterms:title "RelaRiC Display Actions"@en ;
     dcterms:description "What a reader may do from a unit's public page under a display profile (Heratio's display_profile.available_actions)."@en ;
     dcterms:issued "2026-11-04"^^xsd:date ;
     skos:hasTopConcept v:clipboard, v:favourites, v:order, v:cite, v:feedback, v:download .
@@ -19,40 +19,40 @@ v:clipboard a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:prefLabel "Add to the clipboard"@en, "Voeg by die knipbord"@af ;
-    skos:scopeNote "Not a RiC-O term: how Relaric shows a description to the public under a display profile, as Heratio's ahg-display does; not exported."@en ;
+    skos:scopeNote "Not a RiC-O term: how RelaRiC shows a description to the public under a display profile, as Heratio's ahg-display does; not exported."@en ;
     skos:definition "Put the unit on the reader's clipboard, to export or print with others."@en .
 
 v:favourites a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:prefLabel "Keep as a favourite"@en, "Hou as gunsteling"@af ;
-    skos:scopeNote "Not a RiC-O term: how Relaric shows a description to the public under a display profile, as Heratio's ahg-display does; not exported."@en ;
+    skos:scopeNote "Not a RiC-O term: how RelaRiC shows a description to the public under a display profile, as Heratio's ahg-display does; not exported."@en ;
     skos:definition "Keep the unit among the reader's favourites."@en .
 
 v:order a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:prefLabel "Order a copy"@en, "Bestel 'n kopie"@af ;
-    skos:scopeNote "Not a RiC-O term: how Relaric shows a description to the public under a display profile, as Heratio's ahg-display does; not exported."@en ;
+    skos:scopeNote "Not a RiC-O term: how RelaRiC shows a description to the public under a display profile, as Heratio's ahg-display does; not exported."@en ;
     skos:definition "Order a reproduction from the shop, where the institution sells them."@en .
 
 v:cite a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:prefLabel "Cite"@en, "Haal aan"@af ;
-    skos:scopeNote "Not a RiC-O term: how Relaric shows a description to the public under a display profile, as Heratio's ahg-display does; not exported."@en ;
+    skos:scopeNote "Not a RiC-O term: how RelaRiC shows a description to the public under a display profile, as Heratio's ahg-display does; not exported."@en ;
     skos:definition "Show how to cite the unit."@en .
 
 v:feedback a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:prefLabel "Give feedback"@en, "Gee terugvoer"@af ;
-    skos:scopeNote "Not a RiC-O term: how Relaric shows a description to the public under a display profile, as Heratio's ahg-display does; not exported."@en ;
+    skos:scopeNote "Not a RiC-O term: how RelaRiC shows a description to the public under a display profile, as Heratio's ahg-display does; not exported."@en ;
     skos:definition "Send the institution feedback on the record."@en .
 
 v:download a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:prefLabel "Download the files"@en, "Laai die lêers af"@af ;
-    skos:scopeNote "Not a RiC-O term: how Relaric shows a description to the public under a display profile, as Heratio's ahg-display does; not exported."@en ;
+    skos:scopeNote "Not a RiC-O term: how RelaRiC shows a description to the public under a display profile, as Heratio's ahg-display does; not exported."@en ;
     skos:definition "Download the files the reader may have."@en .

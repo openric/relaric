@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Agreement Statuses.
+# RelaRiC - OpenRiC Workspace Agreement Statuses.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/agreement-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Agreement Statuses"@en ;
+    dcterms:title "RelaRiC Agreement Statuses"@en ;
     dcterms:description "Where a donor agreement stands (Heratio's donor_agreement.status)."@en ;
     dcterms:issued "2026-10-29"^^xsd:date ;
     skos:hasTopConcept v:draft, v:pending-review, v:pending-signature, v:active, v:expired, v:terminated, v:superseded .

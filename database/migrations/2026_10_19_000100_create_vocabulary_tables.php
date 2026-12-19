@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - vocabularies, concepts and their labels.
+// RelaRiC - vocabularies, concepts and their labels.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

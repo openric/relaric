@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - one normalisation or migration of a file, with what it was made from and into, by which
+// RelaRiC - one normalisation or migration of a file, with what it was made from and into, by which
 // tool, and how it ended (Heratio's preservation_format_conversion; roadmap phase 15c).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a researcher's bibliography (Heratio's research_bibliography; roadmap phase 19c). Shared by a link kept as a hash.
+// RelaRiC - a researcher's bibliography (Heratio's research_bibliography; roadmap phase 19c). Shared by a link kept as a hash.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

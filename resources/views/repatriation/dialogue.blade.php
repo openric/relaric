@@ -1,4 +1,4 @@
-{{-- Relaric - the dialogue workspace for one repatriation claim (roadmap phase 17d2), after Heratio's repatriation/dialogue (ahg-semantic-search): what is on record, the dialogue, the status and its history, the links to the shared record, and the knowledge shown with it. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - the dialogue workspace for one repatriation claim (roadmap phase 17d2), after Heratio's repatriation/dialogue (ahg-semantic-search): what is on record, the dialogue, the status and its history, the links to the shared record, and the knowledge shown with it. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Repatriation claim'))
 @section('content')

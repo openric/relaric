@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Custody Handoffs.
+# RelaRiC - OpenRiC Workspace Custody Handoffs.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/custody-handoff-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Custody Handoffs"@en ;
+    dcterms:title "RelaRiC Custody Handoffs"@en ;
     dcterms:description "Each passing of a requested item from hand to hand (Heratio's research_custody_handoff.handoff_type)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:checkout, v:checkin, v:transfer, v:return-to-storage, v:condition-check .

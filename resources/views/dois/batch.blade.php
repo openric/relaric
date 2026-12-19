@@ -1,4 +1,4 @@
-{{-- Relaric - mint DOIs for many published units at once (Heratio's batch mint; roadmap phase 20c). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - mint DOIs for many published units at once (Heratio's batch mint; roadmap phase 20c). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Mint many'))
 @section('content')

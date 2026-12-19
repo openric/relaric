@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the rights report and rights for what is on the clipboard (WS-007, roadmap phase 2), after
+// RelaRiC - the rights report and rights for what is on the clipboard (WS-007, roadmap phase 2), after
 // Heratio's RightsAdminController (ahg-extended-rights: report and batch, the latter cloned there from AtoM's
 // extendedRights/batchAction); the objects chosen are the clipboard's archival descriptions.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

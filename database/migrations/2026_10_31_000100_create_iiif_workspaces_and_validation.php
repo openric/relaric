@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the IIIF viewer layouts an account saves, after Heratio's ahg_iiif_workspace, and the IIIF
+// RelaRiC - the IIIF viewer layouts an account saves, after Heratio's ahg_iiif_workspace, and the IIIF
 // validation results, after PSIS's iiif_validation_result (roadmap phase 14b, ADR 0014). A check and its outcome are
 // vocabulary rows.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

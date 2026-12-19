@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - contact points (ISDIAH 5.2) and the control area of a description (5.6).
+// RelaRiC - contact points (ISDIAH 5.2) and the control area of a description (5.6).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

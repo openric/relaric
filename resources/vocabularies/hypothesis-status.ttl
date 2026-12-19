@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Hypothesis Statuses.
+# RelaRiC - OpenRiC Workspace Hypothesis Statuses.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/hypothesis-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Hypothesis Statuses"@en ;
+    dcterms:title "RelaRiC Hypothesis Statuses"@en ;
     dcterms:description "Where a hypothesis stands (Heratio's research_hypothesis.status)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:proposed, v:testing, v:supported, v:refuted .

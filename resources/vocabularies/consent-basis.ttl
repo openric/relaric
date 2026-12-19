@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Consent Bases.
+# RelaRiC - OpenRiC Workspace Consent Bases.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/consent-basis/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Consent Bases"@en ;
+    dcterms:title "RelaRiC Consent Bases"@en ;
     dcterms:description "On what grounds personal information is processed (Heratio's research_consent_basis)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:informed-consent, v:legitimate-interest, v:public-task, v:anonymised, v:not-applicable .

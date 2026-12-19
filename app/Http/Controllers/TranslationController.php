@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - translation (roadmap phase 17c), after Heratio's ahg-translation TranslationController: a unit's
+// RelaRiC - translation (roadmap phase 17c), after Heratio's ahg-translation TranslationController: a unit's
 // elements translated by machine into another language, each translation proposed for review; and the institution's
 // own wording of the interface, proposed by whoever may translate, with a machine suggestion, accepted or rejected by
 // whoever administers the institution, every change kept.

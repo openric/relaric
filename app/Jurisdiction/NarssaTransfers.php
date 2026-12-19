@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - transfers of records to the National Archives and Records Service of South Africa (roadmap phase
+// RelaRiC - transfers of records to the National Archives and Records Service of South Africa (roadmap phase
 // 18d, ADR 0016).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

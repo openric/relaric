@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - OAI-PMH harvest of a peer (roadmap phase 16b), after Heratio's ahg-federation HarvestClient and
+// RelaRiC - OAI-PMH harvest of a peer (roadmap phase 16b), after Heratio's ahg-federation HarvestClient and
 // HarvestService: a peer's records listed by ListRecords, page after page by resumption token, from its last harvest
 // unless a full one is asked for; each record in Dublin Core taken in as a draft unit of description in the repository
 // the peer's records are kept in, mapped as Heratio maps it (title, description as scope and content, rights as
@@ -189,7 +189,7 @@ class Harvest
     {
         $response = null;
         for ($try = 0; $try < 3; $try++) {
-            $response = Http::timeout(60)->withOptions(OutboundAddress::options($base))->withHeaders(['Accept' => 'text/xml, application/xml', 'User-Agent' => 'Relaric-Harvester/1.0'])->get($base, $query);
+            $response = Http::timeout(60)->withOptions(OutboundAddress::options($base))->withHeaders(['Accept' => 'text/xml, application/xml', 'User-Agent' => 'RelaRiC-Harvester/1.0'])->get($base, $query);
             if ($response->status() !== 503) {
                 break;
             }

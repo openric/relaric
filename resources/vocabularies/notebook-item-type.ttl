@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Notebook Item Types.
+# RelaRiC - OpenRiC Workspace Notebook Item Types.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/notebook-item-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Notebook Item Types"@en ;
+    dcterms:title "RelaRiC Notebook Item Types"@en ;
     dcterms:description "What an item of a research notebook is (Heratio's research_notebook_item.item_type)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:note, v:source-pin, v:saved-query, v:ai-output .

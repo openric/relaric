@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - an event of an accession (CAAIS 5.1, AtoM's accession event): type, date, agent, note.
+// RelaRiC - an event of an accession (CAAIS 5.1, AtoM's accession event): type, date, agent, note.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Processing Register Statuses.
+# RelaRiC - OpenRiC Workspace Processing Register Statuses.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/processing-register-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Processing Register Statuses"@en ;
+    dcterms:title "RelaRiC Processing Register Statuses"@en ;
     dcterms:description "Where an entry of the processing register stands (Heratio's privacy_processing_activity.status)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:draft, v:submitted, v:approved, v:rejected .

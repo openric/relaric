@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Access Request Types.
+# RelaRiC - OpenRiC Workspace Access Request Types.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/access-request-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Access Request Types"@en ;
+    dcterms:title "RelaRiC Access Request Types"@en ;
     dcterms:description "What the requester asks to do."@en ;
     dcterms:issued "2026-10-28"^^xsd:date ;
     skos:hasTopConcept v:view, v:copy, v:publish, v:research, v:other .

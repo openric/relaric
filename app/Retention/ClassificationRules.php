@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - rules that place records and captured e-mail in the file plan (roadmap phase 13c, ADR 0015).
+// RelaRiC - rules that place records and captured e-mail in the file plan (roadmap phase 13c, ADR 0015).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //
@@ -42,7 +42,7 @@ class ClassificationRules
         $type = (string) ($data['rule_type'] ?? 'folder-path');
         $pattern = trim($data['match_pattern']);
         if (in_array($type, self::REGEX_TYPES, true) && @preg_match($this->regex($pattern), '') === false) {
-            throw new InvalidArgumentException(__('That is not a regular expression Relaric can use.'));
+            throw new InvalidArgumentException(__('That is not a regular expression RelaRiC can use.'));
         }
         if ($type === 'metadata' && ! str_contains($pattern, '=')) {
             throw new InvalidArgumentException(__('Write a field value rule as field=value.'));

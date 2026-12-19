@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the authority records or places a mention may be (roadmap phase 17b2), after Heratio's
+// RelaRiC - the authority records or places a mention may be (roadmap phase 17b2), after Heratio's
 // CandidateGeneratorService with its MysqlActorAdapter and MysqlTermAdapter: the institution's own authority records of
 // the right kind (people for a person, corporate bodies and families for an organisation) or places, found by every
 // word of the name in any of their names, ranked by how alike the names are, the best kept (five unless the

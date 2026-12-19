@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - one fixity check of one file, a PREMIS fixity check event (Heratio's integrity_ledger; roadmap phase 12a).
+// RelaRiC - one fixity check of one file, a PREMIS fixity check event (Heratio's integrity_ledger; roadmap phase 12a).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

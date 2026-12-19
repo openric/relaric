@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a template for printing call slips, paging slips, receipts, badges and labels (roadmap phase 19j, ADR 0017).
+// RelaRiC - a template for printing call slips, paging slips, receipts, badges and labels (roadmap phase 19j, ADR 0017).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

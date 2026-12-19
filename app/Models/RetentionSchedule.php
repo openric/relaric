@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a retention schedule, issued under a disposal authority, after Heratio's rm_retention_schedule (roadmap phase 13b, ADR 0015).
+// RelaRiC - a retention schedule, issued under a disposal authority, after Heratio's rm_retention_schedule (roadmap phase 13b, ADR 0015).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

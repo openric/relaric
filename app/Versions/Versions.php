@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - version history of units of description and authority records, with compare and restore (roadmap
+// RelaRiC - version history of units of description and authority records, with compare and restore (roadmap
 // phase 22b).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

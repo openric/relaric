@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - caption tracks on an instantiation's page: added, replaced, removed, and read (roadmap phase 22c).
+// RelaRiC - caption tracks on an instantiation's page: added, replaced, removed, and read (roadmap phase 22c).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - read the institution's audit log.
+// RelaRiC - read the institution's audit log.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

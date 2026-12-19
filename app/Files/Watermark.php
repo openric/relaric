@@ -14,7 +14,7 @@
  * the Free Software Foundation, either version 3 of the License, or
  * (at your option) any later version.
  *
- * Relaric - ported from Heratio, packages/ahg-media-processing/src/Services/WatermarkService.php
+ * RelaRiC - ported from Heratio, packages/ahg-media-processing/src/Services/WatermarkService.php
  * at commit 011766951 (governance/CODE_PROVENANCE.md): apply() (ImageMagick composite, dissolved
  * by the opacity, at a gravity or tiled), POSITION_MAP, the minimum size, and the default branch of
  * getWatermarkConfig(). Changed: composite runs as a Process held to a time limit instead of

@@ -8,13 +8,13 @@ heratio: vocabularies-skos-concept-schemes.md
 
 # Vocabularies
 
-Almost every choice you make in Relaric comes from a vocabulary: levels of description, kinds of date, kinds of name, relation types, subjects, genres, accession statuses, condition grades, rights statements and hundreds more. None of these are fixed lists built into the code. Each is a SKOS concept scheme kept in the database, so an institution can add its own terms, translate them and share them.
+Almost every choice you make in RelaRiC comes from a vocabulary: levels of description, kinds of date, kinds of name, relation types, subjects, genres, accession statuses, condition grades, rights statements and hundreds more. None of these are fixed lists built into the code. Each is a SKOS concept scheme kept in the database, so an institution can add its own terms, translate them and share them.
 
 The screens are under **Describe**, **Vocabularies** (`/vocabularies`).
 
 ## Two kinds of vocabulary
 
-**Bundled vocabularies** ship with Relaric, a little over 370 of them. Each concept has a stable IRI under `https://workspace.openric.org/vocab/`, an English and Afrikaans label, and a scope note that says which RiC-O term it is, or that it is not a RiC term at all and why it is kept. You cannot delete a bundled concept, but you can add your own narrower concepts beside it.
+**Bundled vocabularies** ship with RelaRiC, a little over 370 of them. Each concept has a stable IRI under `https://workspace.openric.org/vocab/`, an English and Afrikaans label, and a scope note that says which RiC-O term it is, or that it is not a RiC term at all and why it is kept. You cannot delete a bundled concept, but you can add your own narrower concepts beside it.
 
 **Your institution's vocabularies** are your own: local subjects, a place hierarchy, a list of your own collection codes. Make one with **New**, choose what kind it is (subjects, places, genres and so on), and add concepts to it.
 

@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - one block of a landing page, of its type and with its settings, perhaps in a column of a row block
+// RelaRiC - one block of a landing page, of its type and with its settings, perhaps in a column of a row block
 // (Heratio's atom_landing_page_block; roadmap phase 20a).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

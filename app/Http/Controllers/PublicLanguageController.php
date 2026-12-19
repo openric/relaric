@@ -1,7 +1,7 @@
 <?php
 
 /*
- * Relaric - the languages of the collection and its research leads in the public catalogue (roadmap phase
+ * RelaRiC - the languages of the collection and its research leads in the public catalogue (roadmap phase
  * 17d4), copied from Heratio, packages/ahg-semantic-search/src/Controllers/LanguageCorpusController.php (index, show,
  * contribute, translate), LanguageTranscriptionController.php (form, contribute) and ResearchLeadsController.php
  * (index, show) at commit bca348f16d70f4a7defb2c6d4923248a88c4068f (governance/CODE_PROVENANCE.md). Changed: only what

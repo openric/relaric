@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - POPIA governance (roadmap phase 18a, ADR 0016), after Heratio's ahg-privacy PrivacyService and
+// RelaRiC - POPIA governance (roadmap phase 18a, ADR 0016), after Heratio's ahg-privacy PrivacyService and
 // PrivacyController: entries of the registers saved with their references and due dates, the processing register's
 // submission and decision, an impact assessment's sign-off, consent withdrawn, a request's identity verified, the
 // notices of a security compromise, and the POPIA report.

@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - form templates: the fields a form shows for one kind of entity, where each template applies, and
+// RelaRiC - form templates: the fields a form shows for one kind of entity, where each template applies, and
 // describing an entity through one (roadmap phase 22b).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

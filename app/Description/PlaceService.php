@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - create, describe and arrange places (rico:Place; ADR 0006).
+// RelaRiC - create, describe and arrange places (rico:Place; ADR 0006).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

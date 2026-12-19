@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - display profiles, browse settings and the code reference (roadmap phase 20d), after Heratio's
+// RelaRiC - display profiles, browse settings and the code reference (roadmap phase 20d), after Heratio's
 // ahg-display and ahg-functions-docs: a unit's public page shows the elements its level's profile names, in its order and
 // under its labels, offers only the actions it allows and leaves the hierarchy out where it says so, while a level
 // without a profile shows everything; the staff browse lists as the institution sets it, or as an account sets its own

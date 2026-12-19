@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a reminder of a donor agreement (roadmap phase 9b), after Heratio's DonorAgreementReminderMail.
+// RelaRiC - a reminder of a donor agreement (roadmap phase 9b), after Heratio's DonorAgreementReminderMail.
 // Changed: a WorkspaceMail, sent through Outbox behind the suppression gate, in the recipient's language, to an account
 // of the institution only, never to the donor.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

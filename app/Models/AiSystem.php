@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - one AI system in the institution's register, with its oversight (roadmap phase 17f; Heratio's ai_system and ai_oversight_policy).
+// RelaRiC - one AI system in the institution's register, with its oversight (roadmap phase 17f; Heratio's ai_system and ai_oversight_policy).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

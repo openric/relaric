@@ -1,4 +1,4 @@
-{{-- Relaric - the public catalogue's page layout (WS-009). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - the public catalogue's page layout (WS-009). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @php($institution ??= \App\Support\HostInstitution::for(request()) ?? abort(404))
 <!doctype html>
 <html lang="{{ app()->getLocale() }}">
@@ -6,7 +6,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>@yield('title') - {{ $institution->headerTitle() }}</title>
-    {{-- The Relaric mark, without its words, as the tab's icon (v1.0.2). --}}
+    {{-- The RelaRiC mark, without its words, as the tab's icon (v1.0.2). --}}
     <link rel="icon" href="{{ asset('favicon.ico') }}" sizes="16x16 32x32 48x48">
     <link rel="icon" type="image/png" href="{{ asset('icon-192.png') }}" sizes="192x192">
     <link rel="apple-touch-icon" href="{{ asset('apple-touch-icon.png') }}">

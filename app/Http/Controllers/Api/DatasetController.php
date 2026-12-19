@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the self-describing dataset (Portability 3) and its change feed (Portability 4, Governance 6),
+// RelaRiC - the self-describing dataset (Portability 3) and its change feed (Portability 4, Governance 6),
 // at /api/ric/v1/dataset and /api/ric/v1/changelog (roadmap phase 11b, ADR 0013).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
@@ -46,7 +46,7 @@ class DatasetController extends Controller
             '@id' => route('api.dataset'),
             '@type' => 'dcat:Dataset',
             'dcterms:title' => $institution->name.': RiC-O Linked Data',
-            'dcterms:description' => 'The published archival descriptions, authority records and repositories of '.$institution->name.', as RiC-O 1.1 in OpenRiC JSON-LD, Turtle and RDF/XML, from Relaric.',
+            'dcterms:description' => 'The published archival descriptions, authority records and repositories of '.$institution->name.', as RiC-O 1.1 in OpenRiC JSON-LD, Turtle and RDF/XML, from RelaRiC.',
             'dcterms:publisher' => ['@type' => 'foaf:Organization', 'foaf:name' => $institution->name],
             'dcat:version' => trim((string) @file_get_contents(base_path('VERSION'))) ?: 'unknown',
             'dcterms:conformsTo' => collect(self::PINNED)->map(fn ($label, $iri) => ['@id' => $iri, 'rdfs:label' => $label])->values()->all(),

@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Identifier Types.
+# RelaRiC - OpenRiC Workspace Identifier Types.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/identifier-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Identifier Types"@en ;
+    dcterms:title "RelaRiC Identifier Types"@en ;
     dcterms:description "What kind of identifier an identifier is."@en ;
     dcterms:issued "2026-10-20"^^xsd:date ;
     skos:hasTopConcept v:local, v:isil, v:previous, v:gazetteer, v:barcode, v:other, v:doi, v:orcid, v:isni, v:ror .

@@ -1,4 +1,4 @@
-{{-- Relaric - a project's review studio (Heratio's review studio; roadmap phase 19g): reviewers' comments on the project or its claims. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - a project's review studio (Heratio's review studio; roadmap phase 19g): reviewers' comments on the project or its claims. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Review studio').': '.$project->title)
 @section('content')

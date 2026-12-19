@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the demonstration installation's public account (after Heratio's demo, whose sign-in page shows
+// RelaRiC - the demonstration installation's public account (after Heratio's demo, whose sign-in page shows
 // its own): made, or put back, as an administrator of the first institution with the password the sign-in page shows.
 // bin/demo-reset runs it after each nightly reset; it does nothing where no demonstration account is configured.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
@@ -36,7 +36,7 @@ class DemoAccount extends Command
         }
         $institution = Institution::query()->orderBy('created_at')->first();
         if ($institution === null) {
-            $this->error('Relaric is not installed: there is no institution.');
+            $this->error('RelaRiC is not installed: there is no institution.');
 
             return self::FAILURE;
         }

@@ -1,4 +1,4 @@
-{{-- Relaric - a workflow's steps in order, and where a task stands among them (Heratio's diagram and task diagram), drawn as SVG on the server. Needs $workflow, $task (or null), $done (step keys approved). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - a workflow's steps in order, and where a task stands among them (Heratio's diagram and task diagram), drawn as SVG on the server. Needs $workflow, $task (or null), $done (step keys approved). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Diagram of :name', ['name' => $workflow->name]))
 @section('content')

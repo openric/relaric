@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the Workspace's RiC-O checked against the RiC-O converter of the Archives nationales de France and
+// RelaRiC - the Workspace's RiC-O checked against the RiC-O converter of the Archives nationales de France and
 // Sparna (ArchivesNationalesFR/rico-converter, CeCILL-B), the reference conversion of EAD to RiC-O (roadmap step 12c).
 // The Workspace exports a fonds as EAD 2002, the converter turns that EAD into RiC-O, and each unit's two graphs are
 // compared by the properties they use. Every difference is either fixed or written down as a choice, with its reason,

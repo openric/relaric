@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the length of a sound or video file, read by ffprobe (roadmap phase 14, ADR 0014).
+// RelaRiC - the length of a sound or video file, read by ffprobe (roadmap phase 14, ADR 0014).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

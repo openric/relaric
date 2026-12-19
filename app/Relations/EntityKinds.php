@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the kinds of entity the Workspace describes, and where each lives.
+// RelaRiC - the kinds of entity the Workspace describes, and where each lives.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //
@@ -101,7 +101,7 @@ final class EntityKinds
                 return $kind;
             }
         }
-        throw new \InvalidArgumentException($entity::class.' is not a kind of entity Relaric describes');
+        throw new \InvalidArgumentException($entity::class.' is not a kind of entity RelaRiC describes');
     }
 
     public static function byTable(string $table): ?string

@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the steps PSIS's ingest wizard has beyond the import's upload, dry run and commit (roadmap phase
+// RelaRiC - the steps PSIS's ingest wizard has beyond the import's upload, dry run and commit (roadmap phase
 // 22a): mapping a spreadsheet's headings to the columns the import reads, with mappings kept by name; entering rows in
 // a grid under a record set; undoing a committed import; and the import as a BagIt bag.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

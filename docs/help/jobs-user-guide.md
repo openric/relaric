@@ -9,7 +9,7 @@ heratio: jobs-user-guide.md
 
 # Background jobs
 
-Some work takes too long to do while you wait: a large import, the viewing copies of a big upload, reading the text of a long PDF, reading the embedded metadata of a batch of images. Relaric hands these to background jobs, run by its queue, and you carry on.
+Some work takes too long to do while you wait: a large import, the viewing copies of a big upload, reading the text of a long PDF, reading the embedded metadata of a batch of images. RelaRiC hands these to background jobs, run by its queue, and you carry on.
 
 ## The list
 
@@ -30,7 +30,7 @@ An installation can also give its figures to Prometheus at `/metrics`, for monit
 
 ## Error log
 
-**Operations, Error log** (`/operations/errors`, for the installation's operators) lists the faults Relaric met: an error page someone was shown, a background job or a scheduled command that failed. Each row gives when it was last seen, how many times, where (the page's route or the command), and the error; open the error to see where in the code it happened.
+**Operations, Error log** (`/operations/errors`, for the installation's operators) lists the faults RelaRiC met: an error page someone was shown, a background job or a scheduled command that failed. Each row gives when it was last seen, how many times, where (the page's route or the command), and the error; open the error to see where in the code it happened.
 
 A fault that comes back while its row is open adds to that row's count, so one recurring fault stays one row. **Resolve** it once it is fixed; if it comes back after that, it opens a new row. **Mark all read** clears the bold of unread rows, **Resolve all open** resolves every open row, and **Clear** removes those not seen for the number of days you give. Errors not seen for 90 days are removed each night (set `WORKSPACE_ERROR_LOG_DAYS` to change it).
 

@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Rights Access Restrictions.
+# RelaRiC - OpenRiC Workspace Rights Access Restrictions.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/rights-access/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Rights Access Restrictions"@en ;
+    dcterms:title "RelaRiC Rights Access Restrictions"@en ;
     dcterms:description "What a right does to access (Heratio's accession_rights.restriction_type)."@en ;
     dcterms:issued "2026-10-29"^^xsd:date ;
     skos:hasTopConcept v:open, v:partial, v:conditional, v:restricted, v:closed .

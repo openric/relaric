@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - close matches for a search that finds nothing (roadmap phase 25a, after docuteam context's fuzzy
+// RelaRiC - close matches for a search that finds nothing (roadmap phase 25a, after docuteam context's fuzzy
 // search; heratio#1583): PostgreSQL's pg_trgm and a trigram index on the indexed titles. pg_trgm is a trusted extension
 // (PostgreSQL 13 and later), so the database's owner, which the Workspace connects as, may create it; no superuser.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

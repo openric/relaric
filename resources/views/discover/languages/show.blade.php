@@ -1,4 +1,4 @@
-{{-- Relaric - what the collection holds in a language, and its community glossary (roadmap phase 17d4), after Heratio's language corpus page (ahg-semantic-search). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - what the collection holds in a language, and its community glossary (roadmap phase 17d4), after Heratio's language corpus page (ahg-semantic-search). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.public')
 @section('title', $label)
 @section('content')

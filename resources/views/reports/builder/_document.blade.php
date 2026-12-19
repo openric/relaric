@@ -1,4 +1,4 @@
-{{-- Relaric - a built report's sections, on screen and in its PDF (roadmap phase 8). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - a built report's sections, on screen and in its PDF (roadmap phase 8). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 {{-- Needs $document (ReportBuilder::document). Optional $limit: on screen, a table shows its first rows only. --}}
 @foreach($document['sections'] as $section)
     <section class="report-section">

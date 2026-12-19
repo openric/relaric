@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - research services, part 19b (roadmap phase 19, ADR 0017): researchers and the reading room,
+// RelaRiC - research services, part 19b (roadmap phase 19, ADR 0017): researchers and the reading room,
 // after Heratio's ahg-research: research_researcher_type, research_researcher, research_verification,
 // research_reading_room, research_reading_room_seat, research_booking, research_seat_assignment,
 // research_material_request, research_request_queue, research_request_status_history,

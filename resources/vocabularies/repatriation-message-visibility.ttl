@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Repatriation Message Visibilities.
+# RelaRiC - OpenRiC Workspace Repatriation Message Visibilities.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/repatriation-message-visibility/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Repatriation Message Visibilities"@en ;
+    dcterms:title "RelaRiC Repatriation Message Visibilities"@en ;
     dcterms:description "Who sees a message in the dialogue on a repatriation claim (Heratio's repatriation_claim_message.visibility)."@en ;
     dcterms:issued "2026-11-05"^^xsd:date ;
     skos:hasTopConcept v:shared, v:internal .

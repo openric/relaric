@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a data subject's consent, given and perhaps withdrawn (Heratio's privacy_consent_record); roadmap phase 18a, ADR 0016.
+// RelaRiC - a data subject's consent, given and perhaps withdrawn (Heratio's privacy_consent_record); roadmap phase 18a, ADR 0016.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

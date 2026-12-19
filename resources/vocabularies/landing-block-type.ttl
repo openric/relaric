@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Landing Page Block Types.
+# RelaRiC - OpenRiC Workspace Landing Page Block Types.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/landing-block-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Landing Page Block Types"@en ;
+    dcterms:title "RelaRiC Landing Page Block Types"@en ;
     dcterms:description "The kinds of block a landing page is built from (Heratio's atom_landing_page_block_type)."@en ;
     dcterms:issued "2026-11-04"^^xsd:date ;
     skos:hasTopConcept v:row-1-col, v:row-2-col, v:row-3-col, v:hero-banner, v:text-content, v:image-carousel, v:search-box, v:statistics, v:browse-panels, v:recent-items, v:holdings-list, v:featured-items, v:repository-spotlight, v:map, v:header-section, v:footer-section, v:quick-links, v:copyright-bar, v:spacer, v:divider .

@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - asking a model to help describe (roadmap phase 17b1), against a gateway that answers as the AHG
+// RelaRiC - asking a model to help describe (roadmap phase 17b1), against a gateway that answers as the AHG
 // AI gateway's NER and Ollama chat routes do: names found in a unit's description and the transcript of its page are
 // proposed as access points and dates, with spaCy's score where it gives one and the passage they were found in, and
 // accepted as any proposal is; a summary of its pages is proposed as its scope and content, without the model's

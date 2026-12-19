@@ -1,4 +1,4 @@
-{{-- Relaric - retrieval queues (Heratio's retrievalQueue; roadmap phase 19b): the requests of a queue, call slips to print, and the queues themselves. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - retrieval queues (Heratio's retrievalQueue; roadmap phase 19b): the requests of a queue, call slips to print, and the queues themselves. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Retrieval queues'))
 @section('content')

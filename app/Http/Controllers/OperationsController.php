@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - operations (roadmap phase 12a): how the installation is doing, the background jobs that failed,
+// RelaRiC - operations (roadmap phase 12a): how the installation is doing, the background jobs that failed,
 // fixity schedules, runs and failures, and /metrics for a monitor. The institution's own fixity is for who may manage it;
 // the installation as a whole only for its operators (App\Operations\Health::operator).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

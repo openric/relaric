@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a reminder of a donor agreement (Heratio's donor_agreement_reminder): what, when, how far ahead,
+// RelaRiC - a reminder of a donor agreement (Heratio's donor_agreement_reminder): what, when, how far ahead,
 // how often, to whom, and whether it was dealt with.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

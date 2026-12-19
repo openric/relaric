@@ -1,4 +1,4 @@
-{{-- Relaric - DoiMail body (roadmap phase 20c). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - DoiMail body (roadmap phase 20c). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 <p>{{ __('Dear :name,', ['name' => $recipient->name]) }}</p>
 @if($doi)
     <p>{{ __(':title now has the DOI :doi, which resolves to its persistent IRI.', ['title' => \App\Relations\EntityKinds::label($unit), 'doi' => $doi->doi]) }}@if($doi->test) {{ __('It was registered with DataCite\'s test service, so it does not resolve at doi.org.') }}@endif</p>

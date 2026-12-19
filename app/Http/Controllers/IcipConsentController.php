@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - record, change and remove a community's consent to a record (openric/workspace#19), after Heratio's
+// RelaRiC - record, change and remove a community's consent to a record (openric/workspace#19), after Heratio's
 // ICIP consent screens. Who may change a record may record its consent.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

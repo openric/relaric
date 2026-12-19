@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - an API key of an account (ADR 0007; Heratio's ahg_api_key).
+// RelaRiC - an API key of an account (ADR 0007; Heratio's ahg_api_key).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

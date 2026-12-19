@@ -1,4 +1,4 @@
-{{-- Relaric - the relations of a described entity, with their assertions and evidence (ADR 0006, WS-006). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - the relations of a described entity, with their assertions and evidence (ADR 0006, WS-006). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 {{-- Needs: $subject, $kind (URL segment), $relations (RelationService::of), $canUpdate. Without update, only accepted and disputed relations show. --}}
 {{-- Optional: $heading; $types, the relation types to show (default: all but access points, App\Relations\RelationTypes); $section, a prefix that keeps
      element ids apart when the partial is included more than once; $add, the relate value (type|side) the add link starts from; $addLabel. --}}

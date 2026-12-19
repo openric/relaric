@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a folder that takes in what is dropped in it, an FTP or SFTP drop among them, after PSIS's ingest_watch_folder (roadmap phase 22a).
+// RelaRiC - a folder that takes in what is dropped in it, an FTP or SFTP drop among them, after PSIS's ingest_watch_folder (roadmap phase 22a).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Source Forms.
+# RelaRiC - OpenRiC Workspace Source Forms.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/source-form/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Source Forms"@en ;
+    dcterms:title "RelaRiC Source Forms"@en ;
     dcterms:description "In what form a source is consulted (Heratio's research_source_assessment.source_form)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:original, v:scan, v:born-digital, v:transcription, v:translation .

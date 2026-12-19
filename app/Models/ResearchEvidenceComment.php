@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a comment on the evidence of a research project: a collection or an item of it (roadmap phase 19f, ADR 0017).
+// RelaRiC - a comment on the evidence of a research project: a collection or an item of it (roadmap phase 19f, ADR 0017).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

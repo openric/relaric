@@ -1,4 +1,4 @@
-{{-- Relaric - the styles every page shares, signed in or public. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - the styles every page shares, signed in or public. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 {{-- The look of openric.org, reused: its shared shell (public/vendor/openric/shell-v1.css, a copy of openric.org/assets/shell/v1.css: tokens and the RiC entity colours) and the base styles of its site layout (_layouts/default.html in openric-spec), served from the Workspace with its fonts so no page calls a third party. The shell's header and contact button are not used: these are the institution's pages. --}}
     {{-- The theme: the reader's choice in the footer (Automatic, Light, Dark), kept in this browser; Automatic follows the device. Set before the page draws, so it never flashes the other theme. ponytail: without JavaScript the page is light; a no-script dark page would need each dark rule twice. --}}
     <script nonce="{{ \Illuminate\Support\Facades\Vite::cspNonce() }}">(function () { var choice = "auto", dark = window.matchMedia("(prefers-color-scheme: dark)"); try { choice = localStorage.getItem("workspace-theme") || "auto"; } catch (e) {} function apply() { document.documentElement.setAttribute("data-theme", choice === "auto" ? (dark.matches ? "dark" : "light") : choice); } apply(); dark.addEventListener("change", apply); window.workspaceTheme = function (value) { if (value) { choice = value; try { localStorage.setItem("workspace-theme", value); } catch (e) {} apply(); } return choice; }; })();</script>
@@ -14,7 +14,7 @@
         @font-face { font-family: "Source Serif 4"; font-style: normal; font-weight: 600; font-display: swap; src: url("{{ asset('vendor/openric/fonts/source-serif-4-latin-600-normal.woff2') }}") format("woff2"); }
         @font-face { font-family: "Source Serif 4"; font-style: normal; font-weight: 700; font-display: swap; src: url("{{ asset('vendor/openric/fonts/source-serif-4-latin-700-normal.woff2') }}") format("woff2"); }
 
-        /* Relaric's names for colours (used in views' inline styles), mapped onto openric.org's tokens. */
+        /* RelaRiC's names for colours (used in views' inline styles), mapped onto openric.org's tokens. */
         :root {
             --ink: var(--oric-fg); --muted: var(--oric-muted); --muted-2: var(--oric-muted-2); --line: var(--oric-border);
             --accent: var(--oric-accent); --link: var(--oric-accent-2); --accent-h: var(--oric-accent-h);
@@ -59,7 +59,7 @@
         :focus-visible { outline: 3px solid var(--link); outline-offset: 2px; border-radius: 3px; }
         .skip { position: absolute; left: -999px; } .skip:focus { left: 1rem; top: .5rem; z-index: 10; background: var(--bg); padding: .5rem; }
 
-        /* Header: the institution's name and logo, with "Relaric" as the product label. */
+        /* Header: the institution's name and logo, with "RelaRiC" as the product label. */
         /* Full-width bars, their content on the same 1180px column as openric.org's navigation. */
         header {
             margin: 0; padding: .7rem max(1.4rem, calc((100% - 1180px) / 2 + 1.4rem));

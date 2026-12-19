@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace CDPA Licence Tiers.
+# RelaRiC - OpenRiC Workspace CDPA Licence Tiers.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/cdpa-licence-tier/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric CDPA Licence Tiers"@en ;
+    dcterms:title "RelaRiC CDPA Licence Tiers"@en ;
     dcterms:description "The tier of a data controller's licence by the number of data subjects (Heratio's cdpa_controller_license.tier)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:tier-1, v:tier-2, v:tier-3, v:tier-4 .

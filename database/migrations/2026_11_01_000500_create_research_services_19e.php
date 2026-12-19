@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - research services, part 19e (roadmap phase 19, ADR 0017): researcher submissions, after
+// RelaRiC - research services, part 19e (roadmap phase 19, ADR 0017): researcher submissions, after
 // Heratio's ahg-researcher-manage and PSIS's ahgResearcherPlugin: researcher_submission, researcher_submission_item,
 // researcher_submission_file and researcher_submission_review. A submission belongs to an account; its research
 // project (Heratio's project_id) arrives with 19f. Those who may review submissions are granted it here.

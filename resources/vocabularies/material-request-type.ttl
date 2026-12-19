@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Material Request Types.
+# RelaRiC - OpenRiC Workspace Material Request Types.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/material-request-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Material Request Types"@en ;
+    dcterms:title "RelaRiC Material Request Types"@en ;
     dcterms:description "What a record is asked for (Heratio's research_material_request.request_type)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:reading-room, v:reproduction, v:loan, v:remote-access .

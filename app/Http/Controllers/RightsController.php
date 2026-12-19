@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - add, change and remove the rights of a unit of description, an instantiation (WS-007, roadmap phase 2) or an accession (phase 9d).
+// RelaRiC - add, change and remove the rights of a unit of description, an instantiation (WS-007, roadmap phase 2) or an accession (phase 9d).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

@@ -9,7 +9,7 @@ heratio: settings-user-guide.md
 
 # Settings
 
-**Settings** (under **Admin**, `/settings`) holds what an institution says about itself and how Relaric behaves for it. It needs the right to administer the institution.
+**Settings** (under **Admin**, `/settings`) holds what an institution says about itself and how RelaRiC behaves for it. It needs the right to administer the institution.
 
 ## The institution
 
@@ -27,7 +27,7 @@ For a home page of your own design, make a landing page the default; see [Landin
 
 ## Languages
 
-**Interface languages** are the languages people may choose for the screens of Relaric and the public catalogue. English is always offered; a string with no translation in a language is shown in English.
+**Interface languages** are the languages people may choose for the screens of RelaRiC and the public catalogue. English is always offered; a string with no translation in a language is shown in English.
 
 ## Images
 

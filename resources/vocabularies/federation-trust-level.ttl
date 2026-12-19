@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Federation Trust Levels.
+# RelaRiC - OpenRiC Workspace Federation Trust Levels.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/federation-trust-level/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Federation Trust Levels"@en ;
+    dcterms:title "RelaRiC Federation Trust Levels"@en ;
     dcterms:description "How far an institution trusts a federation peer (Heratio's federation_trust_level)."@en ;
     dcterms:issued "2026-11-04"^^xsd:date ;
     skos:hasTopConcept v:untrusted, v:basic, v:trusted, v:verified .

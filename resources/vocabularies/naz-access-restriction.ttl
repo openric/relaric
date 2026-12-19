@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace NAZ Access Restrictions.
+# RelaRiC - OpenRiC Workspace NAZ Access Restrictions.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/naz-access-restriction/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric NAZ Access Restrictions"@en ;
+    dcterms:title "RelaRiC NAZ Access Restrictions"@en ;
     dcterms:description "Who may read a series of records (Heratio's naz_records_schedule.access_restriction)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:open, v:restricted, v:confidential, v:secret .

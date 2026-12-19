@@ -1,7 +1,7 @@
 <?php
 
 /*
- * Relaric - copied from Heratio, packages/ahg-semantic-search/src/Mail/RepatriationClaimRegisteredMail.php
+ * RelaRiC - copied from Heratio, packages/ahg-semantic-search/src/Mail/RepatriationClaimRegisteredMail.php
  * and RepatriationClaimStatusMail.php at commit bca348f16d70f4a7defb2c6d4923248a88c4068f (governance/CODE_PROVENANCE.md,
  * roadmap phase 17d2): the claimant's receipt for a claim, and word of each change of its status, at the email the
  * claim gives. Changed: one mailable for both; the claimant has no account, so it is sent through Outbox::address,

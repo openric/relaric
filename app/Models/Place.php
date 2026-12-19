@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a place (rico:Place; ADR 0006): its names are rico:PlaceName entities.
+// RelaRiC - a place (rico:Place; ADR 0006): its names are rico:PlaceName entities.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

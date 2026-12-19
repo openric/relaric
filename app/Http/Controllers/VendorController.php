@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - vendors and the work sent to them (roadmap phase 22d), after Heratio's ahg-vendor VendorController:
+// RelaRiC - vendors and the work sent to them (roadmap phase 22d), after Heratio's ahg-vendor VendorController:
 // the dashboard, the vendor list with its filters, vendor profiles on authority records, the services and what each
 // needs, and transactions with their records, status changes and documents. Another institution's vendor or
 // transaction does not exist here (404); without the permission, 403.

@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - export an activity as EAC-F, the TS-EAS Encoded Archival Context - Functions schema of the EAS
+// RelaRiC - export an activity as EAC-F, the TS-EAS Encoded Archival Context - Functions schema of the EAS
 // 2026-07 release (roadmap phase 11a; openric/service #14).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
@@ -65,7 +65,7 @@ class EacF
             $x->writeAttribute('maintenanceEventType', $type);
             $x->startElement('agent');
             $x->writeAttribute('agentType', $who ? 'human' : 'machine');
-            $x->writeElement('label', $who ?? 'Relaric');
+            $x->writeElement('label', $who ?? 'RelaRiC');
             $x->endElement();
             $x->startElement('eventDateTime');
             $x->writeAttribute('standardDateTime', $at->toAtomString());

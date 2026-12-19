@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a data protection law and its regulator, with the days to answer a request and the hours to report a compromise (Heratio's privacy_jurisdiction); roadmap phase 18a, ADR 0016.
+// RelaRiC - a data protection law and its regulator, with the days to answer a request and the hours to report a compromise (Heratio's privacy_jurisdiction); roadmap phase 18a, ADR 0016.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - security clearance (roadmap phase 18c, ADR 0016): the institution's classification levels and
+// RelaRiC - security clearance (roadmap phase 18c, ADR 0016): the institution's classification levels and
 // compartments, accounts' clearances and their history, records' classifications with their declassification, and
 // requests for, and grants of, access to a classified record above one's clearance, after Heratio's
 // ahg-security-clearance: security_classification, security_compartment, user_security_clearance,

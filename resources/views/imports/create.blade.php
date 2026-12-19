@@ -1,4 +1,4 @@
-{{-- Relaric - upload a file of units of description, authority records or repositories for a dry run. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - upload a file of units of description, authority records or repositories for a dry run. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Import'))
 @section('content')
@@ -33,7 +33,7 @@
             <option value="">{{ __('Do not import them, and list them') }}</option>
             @foreach($levels as $level)<option value="{{ $level->notation }}" @selected(old('default_level') === $level->notation)>{{ __('Import them as :level', ['level' => mb_strtolower($level->label(\App\Support\Vocab::languages()))]) }}</option>@endforeach
         </select>
-        <small id="level-help">{{ __('AtoM lets a unit have no level; Relaric needs one, because the level decides whether a unit is a record set, a record or a record part.') }}</small>
+        <small id="level-help">{{ __('AtoM lets a unit have no level; RelaRiC needs one, because the level decides whether a unit is a record set, a record or a record part.') }}</small>
         <label for="language">{{ __('Language of the file (BCP 47)') }}</label>
         <input id="language" name="language" value="{{ old('language', 'en') }}" required maxlength="35" aria-describedby="language-help">
         <small id="language-help">{{ __('A CSV row\'s culture column, and an EAD3 element\'s lang, take precedence.') }}</small>

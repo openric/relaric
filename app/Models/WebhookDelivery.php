@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - one delivery of a webhook and its attempts, after Heratio's ahg_webhook_delivery (roadmap phase 22c).
+// RelaRiC - one delivery of a webhook and its attempts, after Heratio's ahg_webhook_delivery (roadmap phase 22c).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

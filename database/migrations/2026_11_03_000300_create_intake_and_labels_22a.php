@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - intake and labels (roadmap phase 22a): column mappings kept by name, after PSIS's ahgIngestPlugin
+// RelaRiC - intake and labels (roadmap phase 22a): column mappings kept by name, after PSIS's ahgIngestPlugin
 // (ingest_mapping); watched folders, which take in what is dropped in them, an FTP or SFTP drop among them, after PSIS's
 // ingest_watch_folder and Heratio's ahg-scan, with the log of every file they and the scan API took in (Heratio's scan
 // inbox); label templates after Heratio's ahg-label (label_template). SharePoint intake waits for a pilot (Dr Johan

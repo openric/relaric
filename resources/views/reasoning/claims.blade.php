@@ -1,4 +1,4 @@
-{{-- Relaric - a project's claim ledger (Heratio's claim ledger, assertions and assertion batch review; roadmap phase 19i). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - a project's claim ledger (Heratio's claim ledger, assertions and assertion batch review; roadmap phase 19i). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Claims').': '.$project->title)
 @section('content')

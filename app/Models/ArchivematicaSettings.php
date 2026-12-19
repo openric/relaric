@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the installation's Archivematica: its Dashboard and Storage Service, the transfer source
+// RelaRiC - the installation's Archivematica: its Dashboard and Storage Service, the transfer source
 // and the folder SWORD deposits may come from (Heratio's ahg-archivematica settings; roadmap phase 15d). The API keys are encrypted.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

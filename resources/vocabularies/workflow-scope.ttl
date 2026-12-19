@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Workflow Scopes.
+# RelaRiC - OpenRiC Workspace Workflow Scopes.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/workflow-scope/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Workflow Scopes"@en ;
+    dcterms:title "RelaRiC Workflow Scopes"@en ;
     dcterms:description "Where a workflow applies (Heratio's ahg_workflow.scope_type)."@en ;
     dcterms:issued "2026-10-29"^^xsd:date ;
     skos:hasTopConcept v:global, v:repository, v:collection .

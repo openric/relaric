@@ -112,7 +112,7 @@ return [
 
     'from' => [
         'address' => env('MAIL_FROM_ADDRESS', 'hello@example.com'),
-        'name' => str_replace('OpenRiC Workspace', 'Relaric', (string) env('MAIL_FROM_NAME', env('APP_NAME', 'Relaric'))),
+        'name' => str_replace(['OpenRiC Workspace', 'Relaric'], 'RelaRiC', (string) env('MAIL_FROM_NAME', env('APP_NAME', 'RelaRiC'))),
     ],
 
 ];

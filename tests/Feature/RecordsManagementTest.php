@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the file plan and its imports, captured e-mail, classification rules, declaration, vital
+// RelaRiC - the file plan and its imports, captured e-mail, classification rules, declaration, vital
 // records and compliance assessments (roadmap phase 13c, ADR 0015).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
@@ -152,7 +152,7 @@ class RecordsManagementTest extends TestCase
         $this->actingAs($m)->post(route('records-management.rules.save'), ['name' => 'Clerk mail', 'rule_type' => 'department', 'match_pattern' => 'parish.example.org',
             'file_plan_node_id' => $this->node('PC')->id, 'apply_on' => 'capture', 'priority' => 5, 'is_active' => 1])->assertSessionHasNoErrors();
         $this->actingAs($m)->post(route('records-management.rules.save'), ['name' => 'Bad', 'rule_type' => 'folder-path', 'match_pattern' => '([unclosed', 'file_plan_node_id' => $this->node('PC')->id])
-            ->assertSessionHasErrors(['records' => 'That is not a regular expression Relaric can use.']);
+            ->assertSessionHasErrors(['records' => 'That is not a regular expression RelaRiC can use.']);
 
         $eml = UploadedFile::fake()->createWithContent('minutes.eml', file_get_contents(base_path('tests/Fixtures/mail/minutes.eml')));
         $this->actingAs($m)->post(route('records-management.emails.capture'), ['files' => [$eml, UploadedFile::fake()->createWithContent('quote.msg', file_get_contents(base_path('tests/Fixtures/mail/quote.msg')))]])

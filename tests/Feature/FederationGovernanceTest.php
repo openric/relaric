@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - federation governance, discovery, vocabulary sync and joining (roadmap phase 16c): an untrusted
+// RelaRiC - federation governance, discovery, vocabulary sync and joining (roadmap phase 16c): an untrusted
 // peer is not asked, a peer asked too recently waits, and an unsigned answer is dropped where verification is required;
 // a peer's protocol descriptor is probed; a peer's vocabulary is taken into the institution's own, each concept keeping
 // the peer's IRI as an exact match, a concept the institution has kept or replaced as its rule says, and the

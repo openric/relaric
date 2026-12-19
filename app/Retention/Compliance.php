@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - records management compliance assessments against ISO 15489, ISO 16175, MoReq2010, DoD 5015.2,
+// RelaRiC - records management compliance assessments against ISO 15489, ISO 16175, MoReq2010, DoD 5015.2,
 // ISO 30300 and ISO 23081 (roadmap phase 13c, ADR 0015).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
@@ -134,7 +134,7 @@ class Compliance
             'dod-5015-2' => [
                 $c('DoD-C2.1', __('Records can be declared and are then protected'), (clone $declared)->exists(), __(':n declared records, none deletable outside disposal.', ['n' => (clone $declared)->count()]), __('Declare records; a declared record can then be removed only by its disposal.'), 3),
                 $c('DoD-C2.2', __('Disposals track their approval chain'), ! (clone $executed)->whereNull('d.approved_by_id')->exists(), __('Disposals carried out without an approver: :n.', ['n' => (clone $executed)->whereNull('d.approved_by_id')->count()]), __('Approve every disposal before it is carried out.'), 3),
-                $c('DoD-C2.3', __('A legal hold mechanism'), 'warn', __('Relaric keeps no legal holds; a disposal is cleared by someone other than who approved it, who confirms that none applies.'), __('Record legal holds where the institution keeps them, and clear disposals against them.'), 2),
+                $c('DoD-C2.3', __('A legal hold mechanism'), 'warn', __('RelaRiC keeps no legal holds; a disposal is cleared by someone other than who approved it, who confirms that none applies.'), __('Record legal holds where the institution keeps them, and clear disposals against them.'), 2),
                 $c('DoD-C2.4', __('Disposal waits for legal clearance'), ! (clone $executed)->whereNull('d.cleared_by_id')->exists(), __('Disposals carried out without clearance: :n.', ['n' => (clone $executed)->whereNull('d.cleared_by_id')->count()]), __('Clear every disposal before it is carried out.'), 3),
                 $c('DoD-C2.5', __('Vital records are identified and reviewed'), DB::table('vital_records')->whereIn('record_resource_id', (clone $records)->select('id'))->where('is_active', true)->exists() ? ($vitalOverdue ? 'warn' : true) : false,
                     __('Vital records overdue for review: :n.', ['n' => $vitalOverdue]), __('Flag the records the institution needs to go on working, and review them on time.'), 2),

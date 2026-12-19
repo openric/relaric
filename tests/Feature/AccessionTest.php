@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - accessions (Heratio's ahg-accession-manage, roadmap phase 9a): registered with a number unique
+// RelaRiC - accessions (Heratio's ahg-accession-manage, roadmap phase 9a): registered with a number unique
 // in the institution, described in CAAIS's sections, with donors taking part in the donor role, their confidentiality,
 // CAAIS's extent, language, preservation and event rows, deaccessions, a description made from one, the CSV and CAAIS
 // exports, and staff only.

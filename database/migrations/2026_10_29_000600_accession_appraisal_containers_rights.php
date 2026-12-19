@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - appraisal, valuation, containers and rights of accessions, after PSIS's ahgAccessionManagePlugin
+// RelaRiC - appraisal, valuation, containers and rights of accessions, after PSIS's ahgAccessionManagePlugin
 // AccessionAppraisalService and AccessionContainerService and Heratio's accession appraisal, valuation, containers,
 // rights and settings (roadmap phase 9d; ADR 0010).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

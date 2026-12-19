@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Description Elements.
+# RelaRiC - OpenRiC Workspace Description Elements.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/description-element/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Description Elements"@en ;
+    dcterms:title "RelaRiC Description Elements"@en ;
     dcterms:description "Elements of archival description, grouped under the ICA standard they come from. Only the elements, not the groups, are values of a description."@en ;
     dcterms:issued "2026-10-19"^^xsd:date ;
     skos:hasTopConcept v:isdiah, v:isad-g, v:place, v:isaar-cpf, v:activity, v:instantiation, v:container, v:other-standards, v:accession, v:agreement, v:rule .

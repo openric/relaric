@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - export an authority record as EAC-CPF 2010 (revised), as Heratio does.
+// RelaRiC - export an authority record as EAC-CPF 2010 (revised), as Heratio does.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //
@@ -90,7 +90,7 @@ class EacCpf
             $x->text($at->timezone(config('workspace.timezone'))->format('Y-m-d H:i'));
             $x->endElement();
             $x->writeElement('agentType', $who ? 'human' : 'machine');
-            $x->writeElement('agent', $who ?? 'Relaric');
+            $x->writeElement('agent', $who ?? 'RelaRiC');
             $x->endElement();
         }
         $x->endElement();

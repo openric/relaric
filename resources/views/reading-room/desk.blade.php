@@ -1,4 +1,4 @@
-{{-- Relaric - the reading room desk for a day (roadmap phase 19b): its bookings to confirm, check in and out, its walk-ins, and the bookings waiting for confirmation (Heratio's bookings, walk-in and seat pages). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - the reading room desk for a day (roadmap phase 19b): its bookings to confirm, check in and out, its walk-ins, and the bookings waiting for confirmation (Heratio's bookings, walk-in and seat pages). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Reading room desk'))
 @section('content')

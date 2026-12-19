@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the jurisdiction packs: a transfer packaged for the National Archives and Records Service of
+// RelaRiC - the jurisdiction packs: a transfer packaged for the National Archives and Records Service of
 // South Africa, an NHRA s.32 export permit through its workflow, the National Archives of Zimbabwe's closures,
 // protections, research permits, schedules and transfers, and the Cyber and Data Protection Act's controller licences
 // (roadmap phases 18d and 18e, ADR 0016).

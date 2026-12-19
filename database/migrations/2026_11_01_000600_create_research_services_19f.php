@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - research services, part 19f (roadmap phase 19, ADR 0017): research projects and working
+// RelaRiC - research services, part 19f (roadmap phase 19, ADR 0017): research projects and working
 // together on them, after Heratio's ahg-research: research_project, research_project_collaborator,
 // research_project_resource, research_project_milestone with research_milestone, research_team_member,
 // research_output, research_activity_log, research_discussion, research_evidence_comment,

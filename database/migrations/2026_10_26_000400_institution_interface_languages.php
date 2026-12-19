@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the interface languages an institution offers (WS-005; AtoM's and Heratio's i18n languages setting).
+// RelaRiC - the interface languages an institution offers (WS-005; AtoM's and Heratio's i18n languages setting).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

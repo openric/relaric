@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - fields an institution adds to its records, authority records, repositories, accessions and
+// RelaRiC - fields an institution adds to its records, authority records, repositories, accessions and
 // activities (roadmap phase 22b).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
@@ -56,7 +56,7 @@ class CustomFields
         }
         $rule = trim((string) ($data['validation_rule'] ?? '')) ?: null;
         if ($rule !== null && @preg_match('~'.str_replace('~', '\~', $rule).'~u', '') === false) {
-            throw new InvalidArgumentException(__('The check is not a regular expression Relaric can use.'));
+            throw new InvalidArgumentException(__('The check is not a regular expression RelaRiC can use.'));
         }
         $flag = fn (string $k, bool $default) => array_key_exists($k, $data) ? ! empty($data[$k]) : ($definition?->$k ?? $default);
         $fields = ['entity_table' => $table, 'field_key' => $key, 'label' => $label, 'field_type_id' => $type->id, 'vocabulary_id' => $vocabulary?->id,

@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a package from Archivematica and the unit of description its files were kept with (Heratio's
+// RelaRiC - a package from Archivematica and the unit of description its files were kept with (Heratio's
 // am_link; roadmap phase 15d).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

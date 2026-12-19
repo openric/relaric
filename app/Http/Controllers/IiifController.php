@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - IIIF for anyone (roadmap phase 14a, ADR 0014): the manifests, collections and curated
+// RelaRiC - IIIF for anyone (roadmap phase 14a, ADR 0014): the manifests, collections and curated
 // collections of IIIF Presentation 3, Change Discovery 1.0, Content State 1.0, and the viewer page that opens a
 // record's manifest in Mirador, after Heratio's IiifCollectionController, IiifChangeDiscoveryController and
 // IiifContentStateController. Everything is what the public catalogue shows; a published record that was withdrawn
@@ -85,7 +85,7 @@ class IiifController extends Controller
     {
         $data = $request->validate(['manifest' => ['required', 'url'], 'canvas' => ['nullable', 'url'], 'region' => ['nullable', 'regex:/^xywh=\d+,\d+,\d+,\d+$/']]);
         $token = app(ContentState::class)->encode($data['manifest'], $data['canvas'] ?? null, $data['region'] ?? null);
-        app(ContentState::class)->decode($token) ?? abort(422, 'Not a manifest of this Relaric installation.');
+        app(ContentState::class)->decode($token) ?? abort(422, 'Not a manifest of this RelaRiC installation.');
 
         return response()->json(['iiif-content' => $token], 200, ['Access-Control-Allow-Origin' => '*']);
     }

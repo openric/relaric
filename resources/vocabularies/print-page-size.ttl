@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Print Page Sizes.
+# RelaRiC - OpenRiC Workspace Print Page Sizes.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/print-page-size/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Print Page Sizes"@en ;
+    dcterms:title "RelaRiC Print Page Sizes"@en ;
     dcterms:description "The paper a print template is set for (Heratio's research print template page_size)."@en ;
     dcterms:issued "2026-11-04"^^xsd:date ;
     skos:hasTopConcept v:a4, v:a5, v:a6, v:letter .

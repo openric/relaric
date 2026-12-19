@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the Help Center (roadmap phase 20b): guides read in from Markdown with their headers, read in again
+// RelaRiC - the Help Center (roadmap phase 20b): guides read in from Markdown with their headers, read in again
 // when their files change and removed with them, their HTML escaped, searched with their sections, guides for staff
 // kept from the public, the guide for the screen in hand found by its route, guides linked by their text and by hand
 // (and a link by hand kept when they are read in again), the system map and breakdown linking only to guides that
@@ -110,7 +110,7 @@ class HelpCenterTest extends TestCase
     public function test_the_system_map_and_breakdown_link_only_to_guides_that_exist(): void
     {
         $this->get(route('help.system-map'))->assertOk()->assertSee('Intake')->assertSee('Preservation')->assertDontSee(route('help.article', 'accession-manage-user-guide'), false);
-        $this->get(route('help.system-breakdown'))->assertOk()->assertSee('Relaric');
+        $this->get(route('help.system-breakdown'))->assertOk()->assertSee('RelaRiC');
     }
 
     public function test_the_guides_that_ship_all_read_in_and_their_links_resolve(): void

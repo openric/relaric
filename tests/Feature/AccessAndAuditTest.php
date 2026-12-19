@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - installation, sign-in, default deny, roles from
+// RelaRiC - installation, sign-in, default deny, roles from
 // vocabularies, and the append-only audit log.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

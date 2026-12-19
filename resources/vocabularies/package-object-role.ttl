@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Package Object Roles.
+# RelaRiC - OpenRiC Workspace Package Object Roles.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/package-object-role/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Package Object Roles"@en ;
+    dcterms:title "RelaRiC Package Object Roles"@en ;
     dcterms:description "What a file is in an information package (Heratio's preservation_package_object.object_role)."@en ;
     dcterms:issued "2026-11-04"^^xsd:date ;
     skos:hasTopConcept v:payload, v:metadata, v:tag, v:manifest, v:tagmanifest .

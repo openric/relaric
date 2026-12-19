@@ -1,4 +1,4 @@
-{{-- Relaric - a general request for access: everything, a collection or an item (after Heratio's ahg-access-request new). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - a general request for access: everything, a collection or an item (after Heratio's ahg-access-request new). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('New access request'))
 @section('content')

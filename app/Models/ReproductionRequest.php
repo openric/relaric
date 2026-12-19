@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a researcher's request for reproductions (Heratio's research_reproduction_request; roadmap phase 19c).
+// RelaRiC - a researcher's request for reproductions (Heratio's research_reproduction_request; roadmap phase 19c).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

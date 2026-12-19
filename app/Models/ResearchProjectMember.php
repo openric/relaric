@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a collaborator on a research project, or one invited (roadmap phase 19f, ADR 0017).
+// RelaRiC - a collaborator on a research project, or one invited (roadmap phase 19f, ADR 0017).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

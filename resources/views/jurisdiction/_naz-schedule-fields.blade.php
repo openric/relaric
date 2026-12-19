@@ -1,4 +1,4 @@
-{{-- Relaric - the fields of a National Archives of Zimbabwe records schedule. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - the fields of a National Archives of Zimbabwe records schedule. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 <p><label for="{{ $x }}-agency">{{ __('Agency') }}</label> <input id="{{ $x }}-agency" name="agency_name" size="40" required value="{{ $s?->agency_name }}">
     <label for="{{ $x }}-code">{{ __('Agency code') }}</label> <input id="{{ $x }}-code" name="agency_code" size="10" value="{{ $s?->agency_code }}"></p>
 <p><label for="{{ $x }}-series">{{ __('Series of records') }}</label> <input id="{{ $x }}-series" name="record_series" size="50" required value="{{ $s?->record_series }}"></p>

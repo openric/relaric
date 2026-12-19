@@ -1,4 +1,4 @@
-{{-- Relaric - a table of vendor transactions. Needs $transactions and $none. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - a table of vendor transactions. Needs $transactions and $none. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @php($lang = \App\Support\Vocab::languages())
 <table><thead><tr><th scope="col">{{ __('Number') }}</th><th scope="col">{{ __('Vendor') }}</th><th scope="col">{{ __('Service') }}</th><th scope="col">{{ __('Status') }}</th><th scope="col">{{ __('Requested') }}</th><th scope="col">{{ __('Due back') }}</th></tr></thead>
     <tbody>@forelse($transactions as $t)<tr><td><a href="{{ route('vendors.transaction', $t) }}">{{ $t->transaction_number }}</a></td><td>{{ \App\Relations\EntityKinds::label($t->vendor->agent) }}</td>

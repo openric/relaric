@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the terms a lens's conditions on time and place are written with, and two more ways to show its result: a timeline and a map (roadmap phase 28g, ADR 0029). The conditions themselves are part of the lens's kept definition.
+// RelaRiC - the terms a lens's conditions on time and place are written with, and two more ways to show its result: a timeline and a map (roadmap phase 28g, ADR 0029). The conditions themselves are part of the lens's kept definition.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a control of the compliance catalogue and the regimes it answers (Heratio's ahg_compliance_control and ahg_compliance_mapping); roadmap phase 18a, ADR 0016.
+// RelaRiC - a control of the compliance catalogue and the regimes it answers (Heratio's ahg_compliance_control and ahg_compliance_mapping); roadmap phase 18a, ADR 0016.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - languages (ISO 639) and scripts (ISO 15924) to choose from, named in the interface language,
+// RelaRiC - languages (ISO 639) and scripts (ISO 15924) to choose from, named in the interface language,
 // as AtoM's language and script pick lists name them (sfCultureInfo there; ICU's data, through PHP's intl, here).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

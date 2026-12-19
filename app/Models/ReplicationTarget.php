@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a place the object store is copied to, a folder here or on another server reached by
+// RelaRiC - a place the object store is copied to, a folder here or on another server reached by
 // rsync over SSH, on a schedule (Heratio's preservation_replication_target; roadmap phase 15c).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

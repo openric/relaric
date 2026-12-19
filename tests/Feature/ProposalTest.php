@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - proposals through the API (ADR 0007): what is queued, skipped and refused, relationships as
+// RelaRiC - proposals through the API (ADR 0007): what is queued, skipped and refused, relationships as
 // proposed assertions, and who may list whose proposals.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

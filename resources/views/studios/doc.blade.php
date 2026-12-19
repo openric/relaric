@@ -1,4 +1,4 @@
-{{-- Relaric - a document of the writing studio: its sections, claims and works pulled in, and its versions (Heratio's writing studio; roadmap phase 19g). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - a document of the writing studio: its sections, claims and works pulled in, and its versions (Heratio's writing studio; roadmap phase 19g). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', $doc->title)
 @section('content')

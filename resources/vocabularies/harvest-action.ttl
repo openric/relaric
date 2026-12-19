@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Harvest Actions.
+# RelaRiC - OpenRiC Workspace Harvest Actions.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/harvest-action/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Harvest Actions"@en ;
+    dcterms:title "RelaRiC Harvest Actions"@en ;
     dcterms:description "What a harvest did with one record (Heratio's federation_harvest_log.action)."@en ;
     dcterms:issued "2026-11-04"^^xsd:date ;
     skos:hasTopConcept v:created, v:updated, v:deleted, v:skipped .

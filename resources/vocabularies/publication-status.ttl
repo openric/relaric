@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Publication Statuses.
+# RelaRiC - OpenRiC Workspace Publication Statuses.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/publication-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Publication Statuses"@en ;
+    dcterms:title "RelaRiC Publication Statuses"@en ;
     dcterms:description "Where a manuscript sent to a venue stands (Heratio's research_submission.status in the publication studio)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:drafting, v:submitted, v:reviewed, v:revised, v:accepted, v:published, v:rejected .

@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - duplicate archival descriptions (roadmap phase 22b): found by the default rules, each pair once,
+// RelaRiC - duplicate archival descriptions (roadmap phase 22b): found by the default rules, each pair once,
 // compared, dismissed, and merged, the unit kept taking the other's units, files, names, values and identifiers and the
 // other's IRI answering that it was merged; a declared record is not merged away.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

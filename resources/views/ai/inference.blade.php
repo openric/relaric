@@ -1,4 +1,4 @@
-{{-- Relaric - one call's trace: what was asked and answered, its receipt, the proposals it made and who reviewed them (Heratio's provenance trace; roadmap phase 17a). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - one call's trace: what was asked and answered, its receipt, the proposals it made and who reviewed them (Heratio's provenance trace; roadmap phase 17a). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Receipt :n', ['n' => $inference->seq]))
 @section('content')
@@ -8,7 +8,7 @@
         <tr><th scope="row">{{ __('Service') }}</th><td>{{ $inference->service->label(\App\Support\Vocab::languages()) }}</td></tr>
         <tr><th scope="row">{{ __('Model') }}</th><td><code>{{ $inference->model }}</code> {{ $inference->model_version !== 'unknown' ? $inference->model_version : '' }}</td></tr>
         <tr><th scope="row">{{ __('When') }}</th><td>{{ $inference->occurred_at->timezone(config('workspace.timezone'))->format('Y-m-d H:i:s') }}, {{ __(':ms ms', ['ms' => $inference->elapsed_ms]) }}</td></tr>
-        <tr><th scope="row">{{ __('Asked by') }}</th><td>{{ $inference->user?->name ?? __('Relaric') }}</td></tr>
+        <tr><th scope="row">{{ __('Asked by') }}</th><td>{{ $inference->user?->name ?? __('RelaRiC') }}</td></tr>
         <tr><th scope="row">{{ __('About') }}</th><td>@if($subject instanceof \App\Models\Instantiation)<a href="{{ route('instantiations.show', $subject) }}">{{ __('An instantiation of :title', ['title' => $subject->record->described('title', ['en'])]) }}</a>@elseif($subject instanceof \App\Models\RecordResource)<a href="{{ route('records.show', $subject) }}">{{ $subject->described('title', ['en']) }}</a>@else{{ $inference->subject_table }}@endif{{ $inference->field ? ', '.$inference->field : '' }}</td></tr>
         <tr><th scope="row">{{ __('Answered') }}</th><td>{{ $inference->succeeded ? __('Yes') : __('No').': '.$inference->error }}</td></tr>
         @if($inference->confidence !== null)<tr><th scope="row">{{ __('Confidence') }}</th><td>{{ number_format($inference->confidence, 2) }}</td></tr>@endif

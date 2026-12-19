@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the record set's name-first explorer (roadmap phase 27): its data in Heratio's ExplorerDataService
+// RelaRiC - the record set's name-first explorer (roadmap phase 27): its data in Heratio's ExplorerDataService
 // shape, from the catalogue's relations and the names proposed from the text (reviewed only, unless the set shows the
 // rest), spellings grouped, general words hidden, too-rare names left out, drafts never; the page, the transcript to whoever
 // may have the reference copy, the settings for who may describe the set, and names taken in from a CSV.

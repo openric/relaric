@@ -1,7 +1,7 @@
 <?php
 
 /*
- * Relaric - copied from Heratio, packages/ahg-semantic-search/src/Services/RepatriationNotifier.php at
+ * RelaRiC - copied from Heratio, packages/ahg-semantic-search/src/Services/RepatriationNotifier.php at
  * commit bca348f16d70f4a7defb2c6d4923248a88c4068f (governance/CODE_PROVENANCE.md, roadmap phase 17d2): claimRegistered
  * and claimStatusChanged tell staff of a new claim and each change of its status, and the claimant at the claim's
  * email, and never fail what they tell of; the institution may turn it off. Changed: staff are told by mail, each

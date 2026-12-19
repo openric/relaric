@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - when a built report is made and to whom it is sent (roadmap phase 8; PSIS ahgReportBuilderPlugin, Heratio ahg-reports report_schedule).
+// RelaRiC - when a built report is made and to whom it is sent (roadmap phase 8; PSIS ahgReportBuilderPlugin, Heratio ahg-reports report_schedule).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

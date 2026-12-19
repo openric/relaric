@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - an institution's own fields and form templates as one JSON bundle, to move them to another
+// RelaRiC - an institution's own fields and form templates as one JSON bundle, to move them to another
 // installation (openric/workspace#19).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
@@ -57,7 +57,7 @@ class FormsBundle
      */
     public function plan(string $institutionId, array $bundle, bool $rename = false): array
     {
-        ($bundle['format'] ?? null) === self::FORMAT || throw new \InvalidArgumentException(__('This is not a bundle of fields and form templates from Relaric.'));
+        ($bundle['format'] ?? null) === self::FORMAT || throw new \InvalidArgumentException(__('This is not a bundle of fields and form templates from RelaRiC.'));
         $plan = [];
         $keys = [];
         foreach ($bundle['fields'] ?? [] as $f) {

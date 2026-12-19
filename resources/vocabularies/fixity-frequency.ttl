@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Fixity Check Frequencies.
+# RelaRiC - OpenRiC Workspace Fixity Check Frequencies.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/fixity-frequency/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Fixity Check Frequencies"@en ;
+    dcterms:title "RelaRiC Fixity Check Frequencies"@en ;
     dcterms:description "How often a fixity schedule runs (Heratio's integrity_schedule.frequency)."@en ;
     dcterms:issued "2026-11-03"^^xsd:date ;
     skos:hasTopConcept v:daily, v:weekly, v:monthly .

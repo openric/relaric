@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - DOIs for units of description (roadmap phase 20c), after Heratio's ahg-doi-manage DoiController:
+// RelaRiC - DOIs for units of description (roadmap phase 20c), after Heratio's ahg-doi-manage DoiController:
 // the dashboard, every DOI and its state, the queue of requests to DataCite, one DOI with its log, the settings, the
 // report, minting many at once, and on a unit's page its DOI minted, brought up to date, verified, made findable or
 // hidden, and its funding. Who may publish descriptions works with DOIs; who administers the institution sets them up.

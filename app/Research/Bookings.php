@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - booking the reading room, its seats and its equipment, and walk-ins (roadmap phase 19b,
+// RelaRiC - booking the reading room, its seats and its equipment, and walk-ins (roadmap phase 19b,
 // ADR 0017).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

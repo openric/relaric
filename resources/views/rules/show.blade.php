@@ -1,4 +1,4 @@
-{{-- Relaric - one rule or mandate, with whom it gives authority to and what it regulates (roadmap phase 23b). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - one rule or mandate, with whom it gives authority to and what it regulates (roadmap phase 23b). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', $rule->described('rule-name', [app()->getLocale(), 'en']))
 @section('content')

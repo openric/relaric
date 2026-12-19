@@ -1,4 +1,4 @@
-{{-- Relaric - one repatriation claim as a virtual return, with the knowledge contributed about it (roadmap phase 17d2), after Heratio's virtual-return/show and repatriation-knowledge/form (ahg-semantic-search). Needs $claim, $unit, $knowledge, $types. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - one repatriation claim as a virtual return, with the knowledge contributed about it (roadmap phase 17d2), after Heratio's virtual-return/show and repatriation-knowledge/form (ahg-semantic-search). Needs $claim, $unit, $knowledge, $types. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.public')
 @section('title', __('Virtual return'))
 @section('content')

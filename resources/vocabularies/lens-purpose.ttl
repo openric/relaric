@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Lens Purposes.
+# RelaRiC - OpenRiC Workspace Lens Purposes.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/lens-purpose/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Lens Purposes"@en ;
+    dcterms:title "RelaRiC Lens Purposes"@en ;
     dcterms:description "What a contextual lens is made to ask (ADR 0026)."@en ;
     dcterms:issued "2026-12-14"^^xsd:date ;
     skos:hasTopConcept v:governance, v:relations, v:arrangement, v:research .
@@ -19,26 +19,26 @@ v:governance a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:prefLabel "Governance"@en, "Bestuur"@af ;
-    skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of Relaric (ADR 0026)."@en ;
+    skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of RelaRiC (ADR 0026)."@en ;
     skos:definition "How a body was governed: who led it, under which mandate, with which parts and offices."@en .
 
 v:relations a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:prefLabel "Relations of a person or family"@en, "Verhoudings van 'n persoon of familie"@af ;
-    skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of Relaric (ADR 0026)."@en ;
+    skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of RelaRiC (ADR 0026)."@en ;
     skos:definition "Whom a person or family knew, worked with or descended from, and what they created."@en .
 
 v:arrangement a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:prefLabel "Arrangement"@en, "Ordening"@af ;
-    skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of Relaric (ADR 0026)."@en ;
+    skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of RelaRiC (ADR 0026)."@en ;
     skos:definition "What a record set holds, as it is arranged."@en .
 
 v:research a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:prefLabel "Research question"@en, "Navorsingsvraag"@af ;
-    skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of Relaric (ADR 0026)."@en ;
+    skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of RelaRiC (ADR 0026)."@en ;
     skos:definition "Any other question, said in the lens's own words."@en .

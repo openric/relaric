@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a reading room: its hours, capacity, rules and booking limits (Heratio's research_reading_room; roadmap phase 19b).
+// RelaRiC - a reading room: its hours, capacity, rules and booking limits (Heratio's research_reading_room; roadmap phase 19b).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

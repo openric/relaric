@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - donor agreements (Heratio's ahg-donor-manage agreements, roadmap phase 9b): made with a number unique
+// RelaRiC - donor agreements (Heratio's ahg-donor-manage agreements, roadmap phase 9b): made with a number unique
 // in the institution, described, with its donor, the accessions it documents and the units it covers as relations, its
 // rights, restrictions, documents and reminders, reminders sent when due and moved on when they recur, and staff only.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

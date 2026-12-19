@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Severities.
+# RelaRiC - OpenRiC Workspace Severities.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/breach-severity/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Severities"@en ;
+    dcterms:title "RelaRiC Severities"@en ;
     dcterms:description "How serious a security compromise is (Heratio's privacy_breach.severity)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:low, v:medium, v:high, v:critical .

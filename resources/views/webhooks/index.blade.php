@@ -1,4 +1,4 @@
-{{-- Relaric - webhooks and their deliveries (Heratio's ahg-api webhooks; roadmap phase 22c). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - webhooks and their deliveries (Heratio's ahg-api webhooks; roadmap phase 22c). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Webhooks'))
 @section('content')

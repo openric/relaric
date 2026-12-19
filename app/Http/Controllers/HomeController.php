@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the staff dashboard (phase 26): the work waiting for the account rather than a list of links. Its open
+// RelaRiC - the staff dashboard (phase 26): the work waiting for the account rather than a list of links. Its open
 // tasks, the proposals waiting for review, the institution's descriptions, the installation's health for those who run it,
 // the background jobs, and the descriptions most recently changed that it may read.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

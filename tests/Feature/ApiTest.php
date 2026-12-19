@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the read API: Core Discovery 0.7.0, checked against the spec's JSON Schemas (spec 0.61.0).
+// RelaRiC - the read API: Core Discovery 0.7.0, checked against the spec's JSON Schemas (spec 0.61.0).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the Dropdown manager (roadmap phase 20d), after Heratio's ahg-dropdown-manage: an institution's own
+// RelaRiC - the Dropdown manager (roadmap phase 20d), after Heratio's ahg-dropdown-manage: an institution's own
 // take on the bundled vocabularies its forms offer. Every bundled vocabulary may have its terms relabelled in any
 // language, put in another order and given a default, for this institution alone; the vocabularies open to it (those no
 // code relies on and no standard fixes, config workspace.open_vocabularies) may also take terms of its own and have
@@ -133,7 +133,7 @@ class Dropdowns
     public function add(Vocabulary $vocabulary, Institution $institution, array $data, User $actor): Concept
     {
         $name = self::name($vocabulary);
-        $this->isOpen($name) || throw new InvalidArgumentException(__('This list is fixed: Relaric relies on its terms, or a standard does.'));
+        $this->isOpen($name) || throw new InvalidArgumentException(__('This list is fixed: RelaRiC relies on its terms, or a standard does.'));
         $label = trim((string) ($data['label'] ?? ''));
         $label !== '' || throw new InvalidArgumentException(__('A term has a label.'));
         $language = (string) ($data['language'] ?? 'en');

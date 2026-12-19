@@ -1,5 +1,5 @@
 # =============================================================================
-# Relaric - one image: nginx, PHP 8.3-FPM, the scheduler and a queue worker, under supervisord
+# RelaRiC - one image: nginx, PHP 8.3-FPM, the scheduler and a queue worker, under supervisord
 #
 # After Heratio's docker/Dockerfile, on Ubuntu 24.04 rather than Debian, so the packages are those INSTALL.md and
 # bin/install name (and pg_dump is PostgreSQL 16's, as the database is). Composer runs at build time; the database
@@ -61,7 +61,7 @@ COPY docker/entrypoint.sh /usr/local/bin/openric-workspace-entrypoint
 RUN chmod +x /usr/local/bin/openric-workspace-init /usr/local/bin/openric-workspace-entrypoint \
     && mkdir -p /run/php /var/lib/openric-workspace
 
-LABEL org.opencontainers.image.title="Relaric" \
+LABEL org.opencontainers.image.title="RelaRiC" \
       org.opencontainers.image.source="https://github.com/openric/relaric" \
       org.opencontainers.image.licenses="AGPL-3.0-or-later"
 

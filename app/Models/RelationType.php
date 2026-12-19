@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a relation type: a bundled one with what it connects, or an institution's own narrowing one
+// RelaRiC - a relation type: a bundled one with what it connects, or an institution's own narrowing one
 // (App\Relations\RelationTypes; migration 2026_10_29_000100).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

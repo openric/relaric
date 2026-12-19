@@ -14,7 +14,7 @@
  * the Free Software Foundation, either version 3 of the License, or
  * (at your option) any later version.
  *
- * Relaric - ported from Heratio, packages/ahg-access-request/src/Services/AccessRequestService.php
+ * RelaRiC - ported from Heratio, packages/ahg-access-request/src/Services/AccessRequestService.php
  * at commit 77a0cf787 (governance/CODE_PROVENANCE.md; PSIS ahgAccessRequestPlugin): createRequest,
  * approveRequest, denyRequest, cancelRequest, the pending, my and all requests, and the four mails
  * through trySend (here Outbox, behind the suppression gate). Changed: a request is for the files of

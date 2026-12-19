@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - one examination of the condition of a unit of description or of one of its instantiations: an activity that concerns it, with who examined it, when, why, how sound it was and what is advised (ADR 0030).
+// RelaRiC - one examination of the condition of a unit of description or of one of its instantiations: an activity that concerns it, with who examined it, when, why, how sound it was and what is advised (ADR 0030).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

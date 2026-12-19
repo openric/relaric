@@ -1,4 +1,4 @@
-{{-- Relaric - the public catalogue: what it holds, and search (WS-009). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - the public catalogue: what it holds, and search (WS-009). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.public')
 @section('title', $query !== '' ? __('Search: :query', ['query' => $query]) : __('Catalogue'))
 @section('content')

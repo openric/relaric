@@ -1,4 +1,4 @@
-{{-- Relaric - one instantiation and its files. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - one instantiation and its files. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', $instantiation->described('instantiation-title', [app()->getLocale(), 'en']))
 @section('content')

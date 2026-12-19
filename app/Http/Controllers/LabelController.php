@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - label templates, and labels printed for records and containers (roadmap phase 22a), after
+// RelaRiC - label templates, and labels printed for records and containers (roadmap phase 22a), after
 // Heratio's ahg-label (LabelController, LabelTemplateController, the batch page).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

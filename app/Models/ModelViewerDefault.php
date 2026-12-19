@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - how an institution shows its 3D models by default (roadmap phase 21, 3D objects; Heratio's viewer_3d_settings).
+// RelaRiC - how an institution shows its 3D models by default (roadmap phase 21, 3D objects; Heratio's viewer_3d_settings).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

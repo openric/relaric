@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a seat of a reading room (Heratio's research_reading_room_seat; roadmap phase 19b).
+// RelaRiC - a seat of a reading room (Heratio's research_reading_room_seat; roadmap phase 19b).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

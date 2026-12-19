@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - IIIF (roadmap phase 14a, ADR 0014): a published record's manifest paints the reference copies a
+// RelaRiC - IIIF (roadmap phase 14a, ADR 0014): a published record's manifest paints the reference copies a
 // visitor may receive, with the record's titles, summary, metadata, rights, holder, homepage and RiC-O description;
 // a record with parts is a collection; curated collections are kept, ordered and published; Change Discovery lists
 // each manifest's latest change and withdrawals; a Content State opens the viewer at its canvas; RiC-O names the
@@ -260,7 +260,7 @@ class IiifTest extends TestCase
         $token = $this->get(route('iiif.content-state', ['manifest' => $manifest['id'], 'canvas' => $canvas, 'region' => 'xywh=0,0,100,100']))->assertOk()->json('iiif-content');
         $this->assertMatchesRegularExpression('/^[A-Za-z0-9_-]+$/', $token, 'URL-safe base64 without padding');
         $this->assertSame(['manifest' => $manifest['id'], 'canvas' => $canvas, 'region' => 'xywh=0,0,100,100'], app(ContentState::class)->decode($token));
-        $this->assertNull(app(ContentState::class)->decode(app(ContentState::class)->encode('https://elsewhere.example.org/manifest')), 'only this Relaric installation\'s manifests');
+        $this->assertNull(app(ContentState::class)->decode(app(ContentState::class)->encode('https://elsewhere.example.org/manifest')), 'only this RelaRiC installation\'s manifests');
         $this->get(route('discover.iiif', [$this->letter->id, 'iiif-content' => $token]))->assertOk()->assertSee($manifest['id'], false)->assertSee($canvas, false);
         $this->get(route('discover.record', $this->letter->id))->assertOk()->assertSee(route('iiif.manifest', $this->letter->id), false);
 

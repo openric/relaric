@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - where a record's files must be screened for personal information before the public receives
+// RelaRiC - where a record's files must be screened for personal information before the public receives
 // them (Heratio's settings privacy_screening_repositories and privacy_screening_collections; roadmap phase 18b,
 // ADR 0016): a repository's records, or a record and everything inside it.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

@@ -1,4 +1,4 @@
-{{-- Relaric - citing a record (Heratio's cite page; roadmap phase 19c): in each style to copy, and as a file for a reference manager. Needs $unit, $styles, $files, $institution. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - citing a record (Heratio's cite page; roadmap phase 19c): in each style to copy, and as a file for a reference manager. Needs $unit, $styles, $files, $institution. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends(auth()->check() ? 'layouts.app' : 'layouts.public')
 @section('title', __('Cite this record'))
 @section('content')

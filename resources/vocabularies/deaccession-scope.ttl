@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Deaccession Scopes.
+# RelaRiC - OpenRiC Workspace Deaccession Scopes.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/deaccession-scope/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Deaccession Scopes"@en ;
+    dcterms:title "RelaRiC Deaccession Scopes"@en ;
     dcterms:description "Whether a deaccession takes the whole accession or part of it (AtoM's deaccession scope taxonomy)."@en ;
     dcterms:issued "2026-10-29"^^xsd:date ;
     skos:hasTopConcept v:whole, v:part .

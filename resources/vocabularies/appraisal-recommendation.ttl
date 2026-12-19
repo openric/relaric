@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Appraisal Recommendations.
+# RelaRiC - OpenRiC Workspace Appraisal Recommendations.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/appraisal-recommendation/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Appraisal Recommendations"@en ;
+    dcterms:title "RelaRiC Appraisal Recommendations"@en ;
     dcterms:description "What an appraisal recommends (PSIS's and Heratio's accession_appraisal.recommendation)."@en ;
     dcterms:issued "2026-10-29"^^xsd:date ;
     skos:hasTopConcept v:pending, v:accept, v:reject, v:partial, v:defer .

@@ -1,4 +1,4 @@
-{{-- Relaric - a file plan node's fields (Heratio's rm_fileplan_node; roadmap phase 13c). Needs $n (or null), $x, $nodes, $types, $statuses, $actions, $classes, $activities. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - a file plan node's fields (Heratio's rm_fileplan_node; roadmap phase 13c). Needs $n (or null), $x, $nodes, $types, $statuses, $actions, $classes, $activities. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @php($lang = \App\Support\Vocab::languages())
 <label for="{{ $x }}-code">{{ __('Code') }}</label> @include('description._ric', ['term' => null]) <input id="{{ $x }}-code" name="code" required size="15" value="{{ old('code', $n?->code) }}">
 <label for="{{ $x }}-title">{{ __('Title') }}</label> @include('description._ric', ['term' => null]) <input id="{{ $x }}-title" name="title" required size="40" value="{{ old('title', $n?->title) }}">

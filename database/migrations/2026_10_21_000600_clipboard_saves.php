@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - saved clipboards (Heratio's clipboard_save and clipboard_save_item).
+// RelaRiC - saved clipboards (Heratio's clipboard_save and clipboard_save_item).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

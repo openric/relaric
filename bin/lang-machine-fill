@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Relaric - fill a language's interface strings that no person has translated, by machine, through the AHG AI
+# RelaRiC - fill a language's interface strings that no person has translated, by machine, through the AHG AI
 # gateway's chat model (the gateway's translate route offered only English and Afrikaans on 9 November 2026). The human
 # translations already in lang/<lang>.json (AtoM's, from PSIS) go with every batch as a glossary, so archival terms keep
 # their established form. Each answer is checked: placeholders and the plural bar kept, the text actually translated;
@@ -34,7 +34,7 @@ glossary = dict(sorted(glossary.items(), key=lambda kv: len(kv[0]))[:220])
 todo = [k for k in english if k not in have]
 print(f'{LANG}: {len(have)} translated, {len(todo)} to fill, glossary {len(glossary)}', flush=True)
 
-RULES = (f"You translate the interface of Relaric, an archival records system (Records in Contexts), from English into {NAME}. "
+RULES = (f"You translate the interface of RelaRiC, an archival records system (Records in Contexts), from English into {NAME}. "
          "These are buttons, labels, headings, help sentences and messages on its screens: 'Map' means mapping a file's columns to fields, "
          "'record' an archival record, 'description' an archival description, 'authority record' a description of a person, body or family. "
          "Use the glossary's translations for its terms. Keep every placeholder such as :name, :count or :iri exactly. "

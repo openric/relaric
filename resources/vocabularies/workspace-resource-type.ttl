@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Research Workspace Resource Types.
+# RelaRiC - OpenRiC Workspace Research Workspace Resource Types.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/workspace-resource-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Research Workspace Resource Types"@en ;
+    dcterms:title "RelaRiC Research Workspace Resource Types"@en ;
     dcterms:description "What a resource of a research workspace is (Heratio's research_workspace_resource.resource_type)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:collection, v:project, v:bibliography, v:saved-search, v:document, v:link .

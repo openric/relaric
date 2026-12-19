@@ -1,6 +1,6 @@
-# Deploying Relaric
+# Deploying RelaRiC
 
-To install Relaric on a new server, follow `INSTALL.md` first. The live instance at https://workspace.openric.org runs from `/usr/share/nginx/openric-workspace-live`, a clone that only ever holds a tagged release. Development and tests happen in a separate checkout; nothing there is live.
+To install RelaRiC on a new server, follow `INSTALL.md` first. The live instance at https://workspace.openric.org runs from `/usr/share/nginx/openric-workspace-live`, a clone that only ever holds a tagged release. Development and tests happen in a separate checkout; nothing there is live.
 
 ## Release and deploy
 
@@ -26,7 +26,7 @@ It grants nothing new: the owner of the live directory can already change the co
 
 ## The audit signing key
 
-Every audit row is signed (ADR 0004). The key is `storage/keys/audit-signing.sk` in the live directory, created by the first deploy that needs it (`workspace:audit:create-key --if-missing`) and never replaced. Back it up separately from the database dumps, which do not contain it: if it is lost, Relaric refuses every change until it is restored. `php artisan workspace:audit:verify` checks the whole chain.
+Every audit row is signed (ADR 0004). The key is `storage/keys/audit-signing.sk` in the live directory, created by the first deploy that needs it (`workspace:audit:create-key --if-missing`) and never replaced. Back it up separately from the database dumps, which do not contain it: if it is lost, RelaRiC refuses every change until it is restored. `php artisan workspace:audit:verify` checks the whole chain.
 
 ## Files outside the database
 
@@ -66,7 +66,7 @@ These are not scheduled. Run them as `www-data`, as above. Each is safe to run a
 
 ## Single sign-on and two-factor sign-in
 
-Under Admin, Sign-in settings, an institution adds its identity providers (roadmap phase 12b): Microsoft Entra ID, Google Workspace, Keycloak or any OpenID Connect provider. Register Relaric at the provider as a web application with the redirect address the settings page shows for the provider (`https://<host>/sign-in/provider/<id>/callback`), and give the provider's issuer, client ID and client secret. The sign-in page then shows a "Sign in with" button for it. A sign-in that matches no account becomes a request for one under Users, Requests; approving it links the account to the provider. Relaric must reach the provider's discovery, key and token addresses over https.
+Under Admin, Sign-in settings, an institution adds its identity providers (roadmap phase 12b): Microsoft Entra ID, Google Workspace, Keycloak or any OpenID Connect provider. Register RelaRiC at the provider as a web application with the redirect address the settings page shows for the provider (`https://<host>/sign-in/provider/<id>/callback`), and give the provider's issuer, client ID and client secret. The sign-in page then shows a "Sign in with" button for it. A sign-in that matches no account becomes a request for one under Users, Requests; approving it links the account to the provider. RelaRiC must reach the provider's discovery, key and token addresses over https.
 
 The same page sets who must sign in with a second factor: off, optional, required for administrators, or required, with days of grace. An account sets up its authenticator app under Your profile, Two-factor sign-in, and keeps ten recovery codes; an administrator can turn it off on the account's page for someone who lost both.
 
@@ -97,7 +97,7 @@ Reviewers find them under Manage, Proposals to review (v0.0.48). Accepting write
 
 ## Moving from AtoM
 
-AtoM's CLI exports what the import reads: `csv:repository-export`, `csv:authority-export` and `csv:export --single-slug=<fonds>`. Import them in that order with one source, so descriptions find their holders and creators. For the files, copy AtoM's `uploads` folder (the one holding `r/`) to Relaric host, readable by `www-data`, and set `WORKSPACE_IMPORT_FILES` to it: an import of descriptions takes the file each `digitalObjectURI` names from there and keeps it only when its SHA-256 matches the one AtoM recorded. A file is not fetched over the network; AtoM serves masters only to those who may read them.
+AtoM's CLI exports what the import reads: `csv:repository-export`, `csv:authority-export` and `csv:export --single-slug=<fonds>`. Import them in that order with one source, so descriptions find their holders and creators. For the files, copy AtoM's `uploads` folder (the one holding `r/`) to RelaRiC host, readable by `www-data`, and set `WORKSPACE_IMPORT_FILES` to it: an import of descriptions takes the file each `digitalObjectURI` names from there and keeps it only when its SHA-256 matches the one AtoM recorded. A file is not fetched over the network; AtoM serves masters only to those who may read them.
 
 ## When a deploy fails
 
@@ -111,6 +111,6 @@ The site stays in maintenance mode and the script prints two commands: one to de
 
 ## Email
 
-Relaric sends mail for access requests (v0.0.65) through Laravel's mailer, in the background, so the cron entry for background jobs must be installed. Set `MAIL_MAILER`, `MAIL_HOST`, `MAIL_PORT`, `MAIL_USERNAME`, `MAIL_PASSWORD`, `MAIL_FROM_ADDRESS` and `MAIL_FROM_NAME` in `.env`; with `MAIL_MAILER=log` messages are written to the log and never sent. Every message, sent or held back, is listed under Admin, Email.
+RelaRiC sends mail for access requests (v0.0.65) through Laravel's mailer, in the background, so the cron entry for background jobs must be installed. Set `MAIL_MAILER`, `MAIL_HOST`, `MAIL_PORT`, `MAIL_USERNAME`, `MAIL_PASSWORD`, `MAIL_FROM_ADDRESS` and `MAIL_FROM_NAME` in `.env`; with `MAIL_MAILER=log` messages are written to the log and never sent. Every message, sent or held back, is listed under Admin, Email.
 
 Bounces and complaints come from the mail provider's webhook, `POST /webhooks/email/bounce`, signed with `WORKSPACE_EMAIL_BOUNCE_SECRET` (the HMAC-SHA256 of the body, hex, in `X-AHG-Signature`, optionally prefixed `sha256=`). With no secret every call is refused. Postmark, SES, SparkPost and Mailgun payloads are recognised; `WORKSPACE_EMAIL_BOUNCE_PROVIDER` forces one.

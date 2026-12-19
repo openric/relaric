@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - an entity, or a link, an account keeps for later (Heratio's favorites; roadmap phase 19a).
+// RelaRiC - an entity, or a link, an account keeps for later (Heratio's favorites; roadmap phase 19a).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

@@ -1,4 +1,4 @@
-{{-- Relaric - the rights of a unit of description or an instantiation, each a rico:Rule (WS-007, roadmap phase 2). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - the rights of a unit of description or an instantiation, each a rico:Rule (WS-007, roadmap phase 2). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 {{-- Needs: $subject (RecordResource, Instantiation or Accession), $kind (records, instantiations or accessions), $canUpdate. After Heratio's rights panel (ahg-extended-rights) and accession rights. --}}
 @php($inherits = $subject instanceof \App\Models\Accession)
 @php($rights = app(\App\Rights\RightsService::class)->of($subject))

@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - every outside program run under limits (roadmap R1 hardening, after the external production-readiness
+// RelaRiC - every outside program run under limits (roadmap R1 hardening, after the external production-readiness
 // assessment of 7 November 2026): the converters, identifiers, scanners and archivers the Workspace calls each run in a
 // session of their own (setsid, so a signal one raises never reaches the PHP process that called it), with an address
 // space, CPU time and largest file of their own (prlimit), and single-threaded maths libraries (a thread pool's stacks

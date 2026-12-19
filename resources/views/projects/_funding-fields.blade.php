@@ -1,4 +1,4 @@
-{{-- Relaric - a funding record's fields (Heratio's research_funding; roadmap phase 19h). Needs $f (or null), $x, $funderTypes, $statuses, $currencies, $plans. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - a funding record's fields (Heratio's research_funding; roadmap phase 19h). Needs $f (or null), $x, $funderTypes, $statuses, $currencies, $plans. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @php($lang = \App\Support\Vocab::languages())
 <label for="{{ $x }}-title">{{ __('Title') }}</label> <input id="{{ $x }}-title" name="title" required size="40" value="{{ old('title', $f?->title) }}">
 <label for="{{ $x }}-funder">{{ __('Funder') }}</label> <input id="{{ $x }}-funder" name="funder_name" required size="30" value="{{ old('funder_name', $f?->funder_name) }}">

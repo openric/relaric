@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a request to an address someone else gave (a peer, a harvest source, a webhook, a sign-in provider)
+// RelaRiC - a request to an address someone else gave (a peer, a harvest source, a webhook, a sign-in provider)
 // goes to a public address and stays there (adversarial tests, after the external audit of 8 November 2026). The host is
 // resolved once, every address it resolves to must be public (no loopback, private, link-local, reserved or cloud
 // metadata range), and the request then connects to the address that was checked (curl's CURLOPT_RESOLVE), so a name

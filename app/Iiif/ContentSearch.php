@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - IIIF Content Search 2.0 (roadmap phase 14b, ADR 0014): find words in a manifest's text, and
+// RelaRiC - IIIF Content Search 2.0 (roadmap phase 14b, ADR 0014): find words in a manifest's text, and
 // complete a word as it is typed, so Mirador's search panel works on the Workspace's records.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

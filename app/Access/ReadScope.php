@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - what an account, or the public, may read, as SQL over a list: the same answer, rule by rule, as
+// RelaRiC - what an account, or the public, may read, as SQL over a list: the same answer, rule by rule, as
 // EntityKinds::readable() gives for one entity to an account and ExportView::readable() to the public, so a list can be
 // counted, faceted and paged in the database without counting what it may not show.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

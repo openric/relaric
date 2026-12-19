@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a static page's title and text in one language (Heratio's static_page_i18n; roadmap phase 20a).
+// RelaRiC - a static page's title and text in one language (Heratio's static_page_i18n; roadmap phase 20a).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

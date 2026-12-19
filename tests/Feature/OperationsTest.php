@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - operations (roadmap phase 12a, ADR 0021): fixity schedules that check what they cover, the
+// RelaRiC - operations (roadmap phase 12a, ADR 0021): fixity schedules that check what they cover, the
 // longest unchecked first and within their limits, every check in the ledger, a changed or missing file kept open and
 // its schedule's account told until it passes again; the installation's figures for its operators and, with the token,
 // as Prometheus text; failed background jobs tried again or forgotten; and encrypted fields encrypted again after the

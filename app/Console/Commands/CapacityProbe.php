@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the capacity test's helpers (roadmap R1 hardening): the addresses k6 visits, chosen from the
+// RelaRiC - the capacity test's helpers (roadmap R1 hardening): the addresses k6 visits, chosen from the
 // capacity dataset (the widest fonds, the deepest unit, published units and authority records, units staff may change,
 // search words), and a spreadsheet import of so many rows, timed, through the import the screens use. Only in a database
 // whose name ends in _capacity.

@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - an import's dry run, or the import itself, in the background (roadmap phase 5).
+// RelaRiC - an import's dry run, or the import itself, in the background (roadmap phase 5).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

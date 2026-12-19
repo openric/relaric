@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - read units of description from an EAD 2002 or EAD3 finding aid.
+// RelaRiC - read units of description from an EAD 2002 or EAD3 finding aid.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //
@@ -333,7 +333,7 @@ class EadReader
         if (Bcp47::valid($lang) && strlen(strtok($lang, '-')) === 2) {
             return $lang;
         }
-        $this->report->once("lang=\"$lang\"", "read as {$this->language}: Relaric keeps BCP 47 tags such as en or af", 'note');
+        $this->report->once("lang=\"$lang\"", "read as {$this->language}: RelaRiC keeps BCP 47 tags such as en or af", 'note');
 
         return $this->language;
     }
@@ -380,7 +380,7 @@ class EadReader
         return match ($element) {
             'dao', 'daogrp', 'daoset' => 'digital objects are not kept yet; not read',
             'function', 'title' => 'only subjects, places, names, occupations and documentary form types are read as access points; not read',
-            default => 'no ISAD(G) element Relaric keeps; not read',
+            default => 'no ISAD(G) element RelaRiC keeps; not read',
         };
     }
 }

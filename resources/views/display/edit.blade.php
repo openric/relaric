@@ -1,4 +1,4 @@
-{{-- Relaric - one display profile: its level, elements in order, labels, hierarchy, pictures and actions (Heratio's display profile and field settings; roadmap phase 20d). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - one display profile: its level, elements in order, labels, hierarchy, pictures and actions (Heratio's display profile and field settings; roadmap phase 20d). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', $profile?->name ?? __('New profile'))
 @section('content')

@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - what a lens's reader may read, asked of many entities at once (ADR 0026). It decides nothing itself: records are asked of ReadScope and PublicCatalogue in SQL, everything else of ExportView, the checks every page uses. A relation shows as its own page shows it.
+// RelaRiC - what a lens's reader may read, asked of many entities at once (ADR 0026). It decides nothing itself: records are asked of ReadScope and PublicCatalogue in SQL, everything else of ExportView, the checks every page uses. A relation shows as its own page shows it.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

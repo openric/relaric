@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the provenance and custody history of a unit of description, after Heratio's
+// RelaRiC - the provenance and custody history of a unit of description, after Heratio's
 // ahg-information-object-manage provenance_overview, provenance_entry and provenance_document (PSIS's
 // ahgProvenancePlugin before it; roadmap phase 9e, ADR 0010).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

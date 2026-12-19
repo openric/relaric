@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the institution's own pages on its public site (roadmap phase 20a), after Heratio's
+// RelaRiC - the institution's own pages on its public site (roadmap phase 20a), after Heratio's
 // StaticPageController, BlogController and LandingPageController: its static pages, its articles with their attachments,
 // related articles and comments, the files they show, and its landing pages, the default one the catalogue's home.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

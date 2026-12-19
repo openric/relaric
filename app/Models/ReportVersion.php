@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a snapshot of a built report's definition, to restore (roadmap phase 8; PSIS ahgReportBuilderPlugin VersionService, Heratio ahg-reports report_version).
+// RelaRiC - a snapshot of a built report's definition, to restore (roadmap phase 8; PSIS ahgReportBuilderPlugin VersionService, Heratio ahg-reports report_version).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

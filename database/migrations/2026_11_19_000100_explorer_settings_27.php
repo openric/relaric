@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the explorer settings of a record set (roadmap phase 27): the general words its explorer hides,
+// RelaRiC - the explorer settings of a record set (roadmap phase 27): the general words its explorer hides,
 // the fewest units a name must be on, the year it prefers, and whether names proposed from the text but not yet reviewed
 // show, above a least confidence (Heratio's explorer_hide, explorer_min_mentions and explorer_ner_min_confidence).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

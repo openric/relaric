@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Link Types.
+# RelaRiC - OpenRiC Workspace Link Types.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/link-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Link Types"@en ;
+    dcterms:title "RelaRiC Link Types"@en ;
     dcterms:description "What kind of site a link of a research project goes to (Heratio's research_project_resource.link_type)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:academic, v:archive, v:database, v:government, v:website, v:social-media, v:other .

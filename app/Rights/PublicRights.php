@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the rights and Local Contexts Labels of a unit of description or an instantiation, as the public
+// RelaRiC - the rights and Local Contexts Labels of a unit of description or an instantiation, as the public
 // may see them (WS-007, roadmap phase 2): rights in force today, a holder only if the view may read it. For the public
 // catalogue, the files API and every export, so they all say the same.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

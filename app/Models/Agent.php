@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - an agent described by an authority record (ISAAR(CPF)): a rico:Person, rico:Family, rico:CorporateBody, rico:Position or rico:Mechanism.
+// RelaRiC - an agent described by an authority record (ISAAR(CPF)): a rico:Person, rico:Family, rico:CorporateBody, rico:Position or rico:Mechanism.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

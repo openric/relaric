@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the Dropdown manager (roadmap phase 20d), after Heratio's ahg-dropdown-manage: what an institution
+// RelaRiC - the Dropdown manager (roadmap phase 20d), after Heratio's ahg-dropdown-manage: what an institution
 // makes of the bundled vocabularies its forms offer, without changing them for anyone else: its own labels for a term in
 // any language, the order its terms are offered in, the term chosen by default, and, for the vocabularies open to it,
 // terms it hides. Terms an institution adds to an open vocabulary are concepts of that vocabulary that are its own

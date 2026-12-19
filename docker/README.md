@@ -1,8 +1,8 @@
-# Relaric in Docker
+# RelaRiC in Docker
 
-Two containers: Relaric (nginx, PHP 8.3-FPM, the scheduler and a queue worker, under supervisord) and PostgreSQL 16 with pgvector. After Heratio's Docker install. For a server of its own, without Docker, `bin/install` does the same from the git clone (`INSTALL.md`).
+Two containers: RelaRiC (nginx, PHP 8.3-FPM, the scheduler and a queue worker, under supervisord) and PostgreSQL 16 with pgvector. After Heratio's Docker install. For a server of its own, without Docker, `bin/install` does the same from the git clone (`INSTALL.md`).
 
-Relaric is in development and not yet released for use. Install it to try it, not yet to hold an archive's only copy of anything.
+RelaRiC is in development and not yet released for use. Install it to try it, not yet to hold an archive's only copy of anything.
 
 ## Start
 
@@ -10,7 +10,7 @@ Relaric is in development and not yet released for use. Install it to try it, no
     git checkout "$(git tag --sort=-v:refname | head -1)"
     cp docker/.env.docker.example docker/.env.docker
 
-Edit `docker/.env.docker`: set the three `CHANGEME_` values (the administrator's password, at least 12 characters; the database's; PostgreSQL's superuser's), and the institution, its base IRI and its administrator. Relaric refuses to start while a `CHANGEME_` value is left: the example is public, so its values would be known to anyone.
+Edit `docker/.env.docker`: set the three `CHANGEME_` values (the administrator's password, at least 12 characters; the database's; PostgreSQL's superuser's), and the institution, its base IRI and its administrator. RelaRiC refuses to start while a `CHANGEME_` value is left: the example is public, so its values would be known to anyone.
 
     docker compose -f docker/docker-compose.yml --env-file docker/.env.docker up -d --build
     docker compose -f docker/docker-compose.yml --env-file docker/.env.docker logs -f workspace
@@ -25,7 +25,7 @@ Below, `dc` stands for `docker compose -f docker/docker-compose.yml --env-file d
 |---|---|
 | `workspace-db` | The database |
 | `workspace-storage` | `storage/`: the object store with every file, the audit signing key, the logs |
-| `workspace-state` | `.env` with the application key, and the marker that Relaric is installed |
+| `workspace-state` | `.env` with the application key, and the marker that RelaRiC is installed |
 | `./docker/backups` (a host folder) | What `bin/backup` writes and `bin/restore` reads, at `/backups` inside |
 
 A rebuilt or recreated container keeps all four, so it never installs over what is there. `dc down -v` removes the volumes, and with them every record.
@@ -38,7 +38,7 @@ writes `docker/backups/openric-workspace-<time>/`: the database, the object stor
 
     dc exec workspace bin/restore --from=/backups/openric-workspace-<time>
 
-It checks the backup's digests first, refuses a Relaric installation that already holds records unless given `--replace`, and fails unless the audit chain, the object store and every file's digest verify afterwards. A backup from a server installed with `bin/install` restores here, and the other way round. `deploy/runbooks/restoring.md` is the whole routine, with the drill.
+It checks the backup's digests first, refuses a RelaRiC installation that already holds records unless given `--replace`, and fails unless the audit chain, the object store and every file's digest verify afterwards. A backup from a server installed with `bin/install` restores here, and the other way round. `deploy/runbooks/restoring.md` is the whole routine, with the drill.
 
 ## A public demonstration
 

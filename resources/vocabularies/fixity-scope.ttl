@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Fixity Check Scopes.
+# RelaRiC - OpenRiC Workspace Fixity Check Scopes.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/fixity-scope/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Fixity Check Scopes"@en ;
+    dcterms:title "RelaRiC Fixity Check Scopes"@en ;
     dcterms:description "Which files a fixity schedule checks (Heratio's integrity_schedule.scope_type)."@en ;
     dcterms:issued "2026-11-03"^^xsd:date ;
     skos:hasTopConcept v:all, v:repository, v:record-set .

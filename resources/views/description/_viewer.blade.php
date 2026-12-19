@@ -1,4 +1,4 @@
-{{-- Relaric - an instantiation's file shown in the viewer that suits it. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - an instantiation's file shown in the viewer that suits it. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 {{-- Reused from Heratio (ahg-information-object-manage partials/_digital-object-viewer.blade.php and its vendor files, copied under public/vendor):
      images in OpenSeadragon deep zoom, Mirador or a plain image (Heratio's ahg-iiif-viewer.js, unchanged; with no IIIF image server it opens the
      image itself and Mirador builds its manifest in the browser), OBJ and STL in Heratio's three.js viewer, video and audio with Plyr and a

@@ -1,4 +1,4 @@
-{{-- Relaric - the names of a described entity, as rico:Name entities (ADR 0006). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - the names of a described entity, as rico:Name entities (ADR 0006). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 {{-- Needs: $subject (Describable), $kind (URL segment), $canUpdate. Shows drafts only with $drafts (default true). --}}
 @php($drafts ??= true)
 @php($nameTypes = \App\Models\Concept::choices(\App\Support\Vocab::NAME_TYPES)->get())

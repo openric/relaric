@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the jurisdiction packs: transfers to the National Archives and Records Service of South Africa,
+// RelaRiC - the jurisdiction packs: transfers to the National Archives and Records Service of South Africa,
 // permits to export heritage objects (NHRA s.32), and the National Archives of Zimbabwe's closures, protections,
 // research permits, records schedules and transfers (roadmap phases 18d and 18e, ADR 0016). Zimbabwe's Cyber and Data
 // Protection Act is a jurisdiction of the privacy registers. After Heratio's ahg-narssa and NazController and PSIS's

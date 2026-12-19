@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - access to one classified record for one account, for a time (roadmap phase 18c, ADR 0016).
+// RelaRiC - access to one classified record for one account, for a time (roadmap phase 18c, ADR 0016).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

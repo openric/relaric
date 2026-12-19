@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the product's name: nothing a person reads or an export says still gives the earlier one (version 1.4.0).
+// RelaRiC - the product's name: nothing a person reads or an export says still gives the earlier one (version 1.4.0).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
@@ -19,7 +19,7 @@ class ProductNameTest extends TestCase
 {
     use RefreshDatabase;
 
-    private const OLD = '/OpenRiC[ -](Workspace|werkruimte)|\b([Tt]he|[Dd]ie|[Ll]e|[Tt]his|[Aa]nother) (Workspace|Werkruimte)\b/';
+    private const OLD = '/\bRelaric\b|OpenRiC[ -](Workspace|werkruimte)|\b([Tt]he|[Dd]ie|[Ll]e|[Tt]his|[Aa]nother) (Workspace|Werkruimte)\b/';
 
     public function test_no_page_text_help_translation_or_export_gives_the_earlier_name(): void
     {
@@ -29,8 +29,8 @@ class ProductNameTest extends TestCase
                 foreach (explode("\n", $file->getContents()) as $number => $line) {
                     // Comments are for who reads the code; help and translations have none.
                     $comment = ! in_array($file->getExtension(), ['md', 'json'], true) && Str::startsWith(trim($line), ['//', '*', '/*', '{{--', '#', '<!--']);
-                    // The one line that reads both names, to tell a file's description from its name.
-                    if (! $comment && preg_match(self::OLD, $line) && ! str_contains($line, '(OpenRiC Workspace|Relaric)')) {
+                    // The one line that reads every name, to tell a file's description from its name.
+                    if (! $comment && preg_match(self::OLD, $line) && ! str_contains($line, '(OpenRiC Workspace|Relaric|RelaRiC)')) {
                         $found[] = "$directory/{$file->getRelativePathname()}:".($number + 1);
                     }
                 }
@@ -42,7 +42,7 @@ class ProductNameTest extends TestCase
     public function test_an_installation_takes_the_name_and_keeps_its_own_wording(): void
     {
         $institution = Institution::create(['name' => 'Riverside Archives', 'base_iri' => 'https://archives.example.org', 'header_title' => 'OpenRiC Workspace',
-            'catalogue_introduction' => 'Welcome. OpenRiC Workspace is an archival management application.']);
+            'catalogue_introduction' => 'OpenRiC Workspace is an archival management application. This is the public catalogue of the demonstration Workspace.']);
         $other = Institution::create(['name' => 'Town Archives', 'base_iri' => 'https://town.example.org', 'header_title' => 'Town Archives']);
         $row = ['institution_id' => $institution->id, 'locale' => 'af', 'created_at' => now(), 'updated_at' => now()];
         DB::table('interface_strings')->insert([
@@ -51,10 +51,10 @@ class ProductNameTest extends TestCase
             $row + ['id' => Str::uuid()->toString(), 'key' => 'Title', 'value' => 'Opskrif'],
         ]);
         (require base_path('database/migrations/2026_12_19_000200_rename_the_product_to_relaric.php'))->up();
-        (require base_path('database/migrations/2026_12_19_000300_name_relaric_in_the_catalogue_introduction.php'))->up();
-        $this->assertSame('Welcome. Relaric is an archival management application.', $institution->fresh()->catalogue_introduction);
-        $this->assertSame(['Relaric', 'Town Archives'], [$institution->fresh()->header_title, $other->fresh()->header_title]);
-        $this->assertEquals(['Made by Relaric on :date.' => 'Ons s\'n, :date.', 'Relaric' => 'Ons stelsel', 'Title' => 'Opskrif'],
+        (require base_path('database/migrations/2026_12_19_000300_show_the_name_as_relaric_with_ric_in_capitals.php'))->up();
+        $this->assertSame('RelaRiC is an archival management application. This is the public catalogue of the RelaRiC demonstration.', $institution->fresh()->catalogue_introduction);
+        $this->assertSame(['RelaRiC', 'Town Archives'], [$institution->fresh()->header_title, $other->fresh()->header_title]);
+        $this->assertEquals(['Made by RelaRiC on :date.' => 'Ons s\'n, :date.', 'RelaRiC' => 'Ons stelsel', 'Title' => 'Opskrif'],
             DB::table('interface_strings')->orderBy('key')->pluck('value', 'key')->all());
     }
 
@@ -65,7 +65,7 @@ class ProductNameTest extends TestCase
         app(RoleService::class)->seedDefaults($institution);
         $user = app(AccountService::class)->create($institution, 'Editor', 'editor@example.org', 'correct horse battery staple');
         app(AccountService::class)->grantTemplateRole($user, 'editor');
-        $this->actingAs($user)->get(route('home'))->assertOk()->assertSee('Relaric')->assertDontSee('OpenRiC Workspace');
+        $this->actingAs($user)->get(route('home'))->assertOk()->assertSee('RelaRiC')->assertDontSee('OpenRiC Workspace');
         // The cookie and cache names do not follow the product's: a change of either signs everyone out.
         $this->assertSame(['openric-workspace-session', 'openric-workspace-cache-'], [config('session.cookie'), config('cache.prefix')]);
     }

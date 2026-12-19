@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a record as a snapshot took it (roadmap phase 19i, ADR 0017).
+// RelaRiC - a record as a snapshot took it (roadmap phase 19i, ADR 0017).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

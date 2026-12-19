@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Licences.
+# RelaRiC - OpenRiC Workspace Licences.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/licence/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Licences"@en ;
+    dcterms:title "RelaRiC Licences"@en ;
     dcterms:description "The licence under which a record or instantiation may be reused."@en ;
     dcterms:issued "2026-10-27"^^xsd:date ;
     skos:hasTopConcept <https://creativecommons.org/publicdomain/zero/1.0/>, <https://creativecommons.org/licenses/by/4.0/>, <https://creativecommons.org/licenses/by-sa/4.0/>, <https://creativecommons.org/licenses/by-nc/4.0/>, <https://creativecommons.org/licenses/by-nc-sa/4.0/>, <https://creativecommons.org/licenses/by-nd/4.0/>, <https://creativecommons.org/licenses/by-nc-nd/4.0/>, <https://creativecommons.org/publicdomain/mark/1.0/> .

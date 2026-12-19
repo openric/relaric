@@ -1,4 +1,4 @@
-{{-- Relaric - merge a duplicate authority record into another. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - merge a duplicate authority record into another. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @php($name = $agent->described('agent-authorised-name', ['en']))
 @section('title', __('Merge :name', ['name' => $name]))

@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - look and feel (roadmap phase 26): the dashboard, the footer an institution sets on the web, the colour of
+// RelaRiC - look and feel (roadmap phase 26): the dashboard, the footer an institution sets on the web, the colour of
 // its public catalogue, and the top of a unit's page.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

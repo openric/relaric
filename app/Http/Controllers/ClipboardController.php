@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the clipboard's page and actions (Heratio's ClipboardController, ahg-core).
+// RelaRiC - the clipboard's page and actions (Heratio's ClipboardController, ahg-core).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

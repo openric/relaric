@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the V0.1 demonstration dataset loaded into an installed Workspace (governance/V0.1-DEMONSTRATION-
+// RelaRiC - the V0.1 demonstration dataset loaded into an installed Workspace (governance/V0.1-DEMONSTRATION-
 // SCENARIO.md; roadmap R1 hardening): the synthetic "Riverside Parish Council" papers, every name invented and every
 // title marked synthetic, about forty units in a fonds, two series, files, items and a record part; the council, its
 // clerk, a depositing family and two people named in a marriage entry; the creation of the minute books, the marriage
@@ -47,7 +47,7 @@ class Demo extends Command
     {
         $institution = Institution::orderBy('created_at')->first();
         if ($institution === null) {
-            $this->error('Install Relaric first: php artisan workspace:install.');
+            $this->error('Install RelaRiC first: php artisan workspace:install.');
 
             return self::FAILURE;
         }
@@ -78,7 +78,7 @@ class Demo extends Command
 
         $fonds = $unit('fonds', 'Riverside Parish Council records (synthetic demonstration)', null, 'RPC');
         $records->describe($fonds, ['title' => 'Riverside Gemeenteraad se rekords (sintetiese demonstrasie)'], 'af', $archivist);
-        $records->describe($fonds, ['scope-and-content' => 'Synthetic papers made for Relaric V0.1 demonstration. Every name in them is invented.',
+        $records->describe($fonds, ['scope-and-content' => 'Synthetic papers made for RelaRiC V0.1 demonstration. Every name in them is invented.',
             'conditions-governing-access' => 'Open, except where a unit says otherwise.'], 'en', $archivist);
         $minutes = $unit('series', 'Minutes of the council (synthetic)', $fonds, 'RPC/1');
         $letters = $unit('series', 'Correspondence (synthetic)', $fonds, 'RPC/2');

@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Job Statuses.
+# RelaRiC - OpenRiC Workspace Job Statuses.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/job-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Job Statuses"@en ;
+    dcterms:title "RelaRiC Job Statuses"@en ;
     dcterms:description "Where a background job stands."@en ;
     dcterms:issued "2026-10-27"^^xsd:date ;
     skos:hasTopConcept v:pending, v:running, v:completed, v:failed, v:cancelled .

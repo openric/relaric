@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the RiC-O mapping of the relation types (roadmap phase 23b): every bundled type is exported
+// RelaRiC - the RiC-O mapping of the relation types (roadmap phase 23b): every bundled type is exported
 // by a property, every term it names is defined by RiC-O 1.1 or the extension ontology, and its scope note, which
 // says the same in words, agrees.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

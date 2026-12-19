@@ -1,7 +1,7 @@
 <?php
 
 /*
- * Relaric - copied from Heratio, packages/ahg-semantic-search/src/Services/ScholarshipService.php
+ * RelaRiC - copied from Heratio, packages/ahg-semantic-search/src/Services/ScholarshipService.php
  * (discover, flattenGroups, secondHop, buildPrompt, runAi, parseInsights, shapeConnections, discoverFederated,
  * discoverFederatedCached, accessPointTerms, shapeFederatedConnections, explainFederatedConnections,
  * parseNumberedLines, with their caps) and src/Console/Commands/GenerateDiscoveriesCommand.php (the candidates, most

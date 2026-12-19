@@ -1,4 +1,4 @@
-{{-- Relaric - the fields of an embargo (Heratio's embargo). Needs: $e (an Embargo or null), $p (a prefix for ids), $types, $reasons, $lang. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - the fields of an embargo (Heratio's embargo). Needs: $e (an Embargo or null), $p (a prefix for ids), $types, $reasons, $lang. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 <p><label for="{{ $p }}-type">{{ __('What it withholds') }}</label> @include('description._ric', ['term' => null]) <select id="{{ $p }}-type" name="type" required>
     @foreach($types as $t)<option value="{{ $t->notation }}" @selected(($e?->type->notation ?? old('type')) === $t->notation)>{{ $t->label($lang) }}</option>@endforeach</select></p>
 <p><label for="{{ $p }}-reason">{{ __('Reason') }}</label> @include('description._ric', ['term' => null]) <select id="{{ $p }}-reason" name="reason"><option value="">-</option>

@@ -1,4 +1,4 @@
-{{-- Relaric - AccessRequestPendingMail body. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - AccessRequestPendingMail body. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @component('mail.access-request._layout', ['recipient' => $recipient, 'request' => $request])
 <p>{{ __('A new request for access needs your review.') }}</p>
 <p><strong>{{ __('Asked for') }}:</strong> {{ $file }}@if($request->subject)<br>

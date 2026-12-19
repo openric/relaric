@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Contradiction Kinds.
+# RelaRiC - OpenRiC Workspace Contradiction Kinds.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/contradiction-kind/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Contradiction Kinds"@en ;
+    dcterms:title "RelaRiC Contradiction Kinds"@en ;
     dcterms:description "What a contradiction the engine found is (Heratio's research_contradiction.kind)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:opposing-status, v:shared-source-conflict, v:confidence-drop, v:definition-drift, v:ai-flagged .

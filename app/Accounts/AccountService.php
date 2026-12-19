@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - create, disable and enable accounts, set their roles and passwords.
+// RelaRiC - create, disable and enable accounts, set their roles and passwords.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //
@@ -208,7 +208,7 @@ class AccountService
             if ($e->getCode() !== '23503') {
                 throw $e;
             }
-            throw new AccountException(__('This account has done work in Relaric (it has signed in, imported or made assertions), so it is kept: disable it instead.'));
+            throw new AccountException(__('This account has done work in RelaRiC (it has signed in, imported or made assertions), so it is kept: disable it instead.'));
         }
     }
 

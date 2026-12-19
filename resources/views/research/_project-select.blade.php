@@ -1,4 +1,4 @@
-{{-- Relaric - put one's own research in a project, or take it out (roadmap phase 19f). Needs $thing and $kind. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - put one's own research in a project, or take it out (roadmap phase 19f). Needs $thing and $kind. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @php($choices = app(\App\Research\Projects::class)->contributing(auth()->user()))
 @if($choices->isNotEmpty() || $thing->project_id)
     <form method="post" action="{{ route('research.projects.assign', [$kind, $thing->getKey()]) }}" class="no-print" style="display: inline">@csrf

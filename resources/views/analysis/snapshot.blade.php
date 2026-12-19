@@ -1,4 +1,4 @@
-{{-- Relaric - a snapshot of a project's records, and how it compares with another (roadmap phase 19i). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - a snapshot of a project's records, and how it compares with another (roadmap phase 19i). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', $snapshot->title)
 @section('content')

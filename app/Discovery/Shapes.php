@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a shape per kind of entity in a relationship graph, so the kinds can be told apart without
+// RelaRiC - a shape per kind of entity in a relationship graph, so the kinds can be told apart without
 // colour (17 Dec 2026, after JIKN ANRI's archive network). The same shapes as @openric/viewer 0.5.0 draws.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

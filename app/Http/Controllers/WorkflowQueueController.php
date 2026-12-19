@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - work queues, service levels, overdue tasks, publish gates and readiness, and the workflow
+// RelaRiC - work queues, service levels, overdue tasks, publish gates and readiness, and the workflow
 // diagram (Heratio's ahg-workflow queues, overdue, gate admin, publish readiness and simulate, diagram and task
 // diagram; PSIS's ahgWorkflowPlugin SLA and publish gate services; roadmap phase 10b).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

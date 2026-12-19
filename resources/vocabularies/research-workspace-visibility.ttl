@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Research Workspace Visibilities.
+# RelaRiC - OpenRiC Workspace Research Workspace Visibilities.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/research-workspace-visibility/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Research Workspace Visibilities"@en ;
+    dcterms:title "RelaRiC Research Workspace Visibilities"@en ;
     dcterms:description "Who may see a research workspace (Heratio's research_workspace.visibility)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:private, v:members, v:public .

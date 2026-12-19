@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Appraisal Template Sectors.
+# RelaRiC - OpenRiC Workspace Appraisal Template Sectors.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/appraisal-sector/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Appraisal Template Sectors"@en ;
+    dcterms:title "RelaRiC Appraisal Template Sectors"@en ;
     dcterms:description "The kind of institution an appraisal template is for (PSIS's accession_appraisal_template.sector)."@en ;
     dcterms:issued "2026-10-29"^^xsd:date ;
     skos:hasTopConcept v:archive, v:library, v:museum, v:gallery, v:dam .

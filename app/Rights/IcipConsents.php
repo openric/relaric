@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a community's consent to a record, for Indigenous cultural and intellectual property, and what
+// RelaRiC - a community's consent to a record, for Indigenous cultural and intellectual property, and what
 // follows when it ends, after Heratio's icip_consent and ahg:icip-check-expiry (openric/workspace#19).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
@@ -98,7 +98,7 @@ class IcipConsents
             return;
         }
         $data = ['type' => 'full', 'reason' => 'community-consent', 'starts_on' => $from,
-            'note' => __('Put on by Relaric when the community consent recorded for this record no longer stands. Record a consent that stands to lift it.')];
+            'note' => __('Put on by RelaRiC when the community consent recorded for this record no longer stands. Record a consent that stands to lift it.')];
         $embargo ? $this->embargoes->change($embargo, $data, $actor) : $this->embargoes->impose($record, $data, false, $actor);
     }
 

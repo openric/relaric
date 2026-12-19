@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a research lead promoted from a discovery, shown in the public catalogue only once a curator publishes it (Heratio's research_lead; phase 17d4).
+// RelaRiC - a research lead promoted from a discovery, shown in the public catalogue only once a curator publishes it (Heratio's research_lead; phase 17d4).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

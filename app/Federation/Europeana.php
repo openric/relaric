@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the Europeana export (roadmap phase 16d), after Heratio's ahg-federation EuropeanaExportService:
+// RelaRiC - the Europeana export (roadmap phase 16d), after Heratio's ahg-federation EuropeanaExportService:
 // the institution's published units of description, or those changed since a time, each as an EDM file, with a sitemap
 // of them, in one ZIP bundle kept in an OCFL object of its own, for an aggregator to take in; each run kept.
 // Changed from Heratio: only what the public reads goes in, as every export says it; the bundle is kept, not left in a folder.

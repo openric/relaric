@@ -1,4 +1,4 @@
-{{-- Relaric - an entity's published values, element by element, each in every language it has; empty elements are left out; each area is a collapsible section. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - an entity's published values, element by element, each in every language it has; empty elements are left out; each area is a collapsible section. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 {{-- Needs $subject, $standard, $view (ExportView, the public). The authorised name is shown by the page itself; parallel and other names, and alternate titles, here. A unit of description may pass $display (App\Display\Displays) and $profile, its display profile (phase 20d): its elements in its order, under its labels. --}}
 @php($display ??= null)
 @foreach($display ? $display->byArea($profile) : \App\Description\Elements::byArea($standard) as $area => $elements)

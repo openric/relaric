@@ -1,4 +1,4 @@
-{{-- Relaric - one accession: basic info, its intake, texts, dates, donors, creators, storage and containers, the descriptions made from it, agreements, appraisal, valuation and rights, the CAAIS statements, deaccessions and its record's history (Heratio's accession show). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - one accession: basic info, its intake, texts, dates, donors, creators, storage and containers, the descriptions made from it, agreements, appraisal, valuation and rights, the CAAIS statements, deaccessions and its record's history (Heratio's accession show). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', $accession->heading([app()->getLocale(), 'en']))
 @section('content')

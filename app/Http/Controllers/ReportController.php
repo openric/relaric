@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - reports and statistics (roadmap phase 8), after Heratio's ReportController, CatalogueGrowthController
+// RelaRiC - reports and statistics (roadmap phase 8), after Heratio's ReportController, CatalogueGrowthController
 // and DataQualityController (ahg-reports): the overview, data quality, and the lists with their filters, pages and CSV.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

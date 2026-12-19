@@ -1,4 +1,4 @@
-{{-- Relaric - an import's report: the dry run, or what was imported and its reconciliation. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - an import's report: the dry run, or what was imported and its reconciliation. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Import of :name', ['name' => $import->file_name]))
 @section('content')
@@ -46,7 +46,7 @@
         <h2>{{ __('Reconciliation') }}</h2>
         <p>{{ $rec['holds'] ? __('Reconciled.') : __('Does not reconcile; look at the units below.') }}
             {{ __('Of :in_file entries in the file, :imported_or_matched were imported or matched and :not_imported were not.', $rec) }}
-            {{ __(':present_with_title are in Relaric with an authorised name or title, and :keyed_to_source are keyed to the source, so importing it again updates them.', $rec) }}</p>
+            {{ __(':present_with_title are in RelaRiC with an authorised name or title, and :keyed_to_source are keyed to the source, so importing it again updates them.', $rec) }}</p>
     @endif
 
     <h2>{{ __('Fields not taken as given (:count)', ['count' => count($report['issues'] ?? [])]) }}</h2>

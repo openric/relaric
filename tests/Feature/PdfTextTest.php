@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the text layer of an uploaded PDF becomes a proposed transcript (roadmap phase 5): read in a job,
+// RelaRiC - the text layer of an uploaded PDF becomes a proposed transcript (roadmap phase 5): read in a job,
 // proposed by the account that gave the file, accepted in the review queue; a scan gives none; older PDFs by command.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

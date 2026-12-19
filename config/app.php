@@ -13,8 +13,8 @@ return [
     |
     */
 
-    // An installation from before version 1.4.0 has the product's earlier name in its .env.
-    'name' => str_replace('OpenRiC Workspace', 'Relaric', (string) env('APP_NAME', 'Relaric')),
+    // An installation from before version 1.4.1 has an earlier name or spelling of the product in its .env.
+    'name' => str_replace(['OpenRiC Workspace', 'Relaric'], 'RelaRiC', (string) env('APP_NAME', 'RelaRiC')),
 
     /*
     |--------------------------------------------------------------------------

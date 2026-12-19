@@ -1,7 +1,7 @@
 <?php
 
 /*
- * Relaric - heritage at risk and the displaced-heritage register for staff (roadmap phase 17d3), copied from
+ * RelaRiC - heritage at risk and the displaced-heritage register for staff (roadmap phase 17d3), copied from
  * Heratio, packages/ahg-semantic-search/src/Controllers/EndangeredHeritageController.php (worklist, flagForm, flag,
  * captureStatus), EndangeredInboundController.php (index, review) and DisplacedHeritageController.php (index) at
  * commit bca348f16d70f4a7defb2c6d4923248a88c4068f (governance/CODE_PROVENANCE.md). Changed: a description is flagged

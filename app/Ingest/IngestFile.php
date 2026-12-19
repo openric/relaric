@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - what an import is given beyond a CSV or XML file: a spreadsheet, or a ZIP of a spreadsheet and the
+// RelaRiC - what an import is given beyond a CSV or XML file: a spreadsheet, or a ZIP of a spreadsheet and the
 // files its rows name (roadmap phase 22a).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
@@ -40,7 +40,7 @@ class IngestFile
             return ['content' => (string) file_get_contents($path), 'bundle' => null];
         }
         $zip = new ZipArchive;
-        $zip->open($path, ZipArchive::RDONLY) === true || throw new InvalidArgumentException(__('the file is not a ZIP Relaric can open'));
+        $zip->open($path, ZipArchive::RDONLY) === true || throw new InvalidArgumentException(__('the file is not a ZIP RelaRiC can open'));
         Archives::zip($zip);
         $tables = [];
         for ($i = 0; $i < $zip->numFiles; $i++) {

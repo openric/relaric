@@ -1,4 +1,4 @@
-{{-- Relaric - feedback received (Heratio's submit-success). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - feedback received (Heratio's submit-success). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends(auth()->check() ? 'layouts.app' : 'layouts.public')
 @section('title', __('Feedback'))
 @section('content')

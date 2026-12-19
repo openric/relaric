@@ -1,4 +1,4 @@
-{{-- Relaric - a reading room, its seats, retrieval runs and equipment (Heratio's editRoom, seats and equipment pages; roadmap phase 19b). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - a reading room, its seats, retrieval runs and equipment (Heratio's editRoom, seats and equipment pages; roadmap phase 19b). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', $room?->name ?? __('Add a reading room'))
 @section('content')

@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - OCFL as the one object store (roadmap phase 15b, ADR 0022): a file's place may change once, when
+// RelaRiC - OCFL as the one object store (roadmap phase 15b, ADR 0022): a file's place may change once, when
 // workspace:ocfl:migrate moves it from the old layout into its OCFL object, the same bytes under the same checksum.
 // Nothing else may change it: the command says so for its own transaction only, with SET LOCAL.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

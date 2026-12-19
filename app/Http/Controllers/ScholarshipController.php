@@ -1,7 +1,7 @@
 <?php
 
 /*
- * Relaric - generative scholarship, research leads and the review of language contributions for staff
+ * RelaRiC - generative scholarship, research leads and the review of language contributions for staff
  * (roadmap phase 17d4), copied from Heratio, packages/ahg-semantic-search/src/Controllers/ScholarshipController.php
  * (show: the discovery for one record, and across federation peers), DiscoveriesController.php (index, the cards
  * and their bands), ResearchLeadAdminController.php (the curation list, generate, publish, dismiss, back to pending),

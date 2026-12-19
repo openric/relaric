@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a record's files and their text through the API (ADR 0007, step 4): only what a visitor may
+// RelaRiC - a record's files and their text through the API (ADR 0007, step 4): only what a visitor may
 // have, at the public catalogue's own addresses; masters never; text only once published, and only of online files.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

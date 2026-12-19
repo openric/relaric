@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the cart and the shop (roadmap phase 19a, ADR 0017), after Heratio's CartController (ahg-cart):
+// RelaRiC - the cart and the shop (roadmap phase 19a, ADR 0017), after Heratio's CartController (ahg-cart):
 // the cart, checkout, one's orders and their downloads, paying through PayFast and PayFast's notification, and for
 // who may manage the shop its orders and its settings, products and prices.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

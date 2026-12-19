@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Valuation Types.
+# RelaRiC - OpenRiC Workspace Valuation Types.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/valuation-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Valuation Types"@en ;
+    dcterms:title "RelaRiC Valuation Types"@en ;
     dcterms:description "Why a valuation of an accession was made, for GRAP 103 and IPSAS 45 (PSIS's accession_valuation_history.valuation_type)."@en ;
     dcterms:issued "2026-10-29"^^xsd:date ;
     skos:hasTopConcept v:initial, v:revaluation, v:impairment, v:disposal .

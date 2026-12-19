@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Capture Statuses.
+# RelaRiC - OpenRiC Workspace Capture Statuses.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/capture-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Capture Statuses"@en ;
+    dcterms:title "RelaRiC Capture Statuses"@en ;
     dcterms:description "Where the capture of an item at risk stands (Heratio's endangered_heritage_item.capture_status)."@en ;
     dcterms:issued "2026-11-05"^^xsd:date ;
     skos:hasTopConcept v:flagged, v:in-progress, v:captured, v:unflagged .

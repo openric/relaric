@@ -1,4 +1,4 @@
-{{-- Relaric - an entity's own fields, and describing it through a form template (Heratio's custom fields edit partial and ahg-forms TemplateEditController; roadmap phase 22b). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - an entity's own fields, and describing it through a form template (Heratio's custom fields edit partial and ahg-forms TemplateEditController; roadmap phase 22b). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', \App\Relations\EntityKinds::label($entity))
 @section('content')

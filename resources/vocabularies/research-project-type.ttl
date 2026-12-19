@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Research Project Types.
+# RelaRiC - OpenRiC Workspace Research Project Types.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/research-project-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Research Project Types"@en ;
+    dcterms:title "RelaRiC Research Project Types"@en ;
     dcterms:description "What kind of work a research project is (Heratio's research_project.project_type)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:thesis, v:dissertation, v:publication, v:exhibition, v:documentary, v:genealogy, v:institutional, v:personal, v:public, v:other .

@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - following the relations a lens names (ADR 0026; OpenRiC CDKR Document 02, section 4): breadth first from its starting points, each entity expanded once at its least depth, in a stable order, so the same catalogue gives the same result. The read check runs before a relation or entity is admitted: what the reader may not read is never walked through, counted or mentioned. Past a limit it stops and says so.
+// RelaRiC - following the relations a lens names (ADR 0026; OpenRiC CDKR Document 02, section 4): breadth first from its starting points, each entity expanded once at its least depth, in a stable order, so the same catalogue gives the same result. The read check runs before a relation or entity is admitted: what the reader may not read is never walked through, counted or mentioned. Past a limit it stops and says so.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a field of a unit of description redacted for the public (Heratio's
+// RelaRiC - a field of a unit of description redacted for the public (Heratio's
 // information_object_privacy_field; roadmap phase 18b, ADR 0016): in full, in part by a pattern, or pseudonymised.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

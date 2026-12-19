@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - reproductions, bibliographies, citations and saved searches (roadmap phase 19c, ADR 0017),
+// RelaRiC - reproductions, bibliographies, citations and saved searches (roadmap phase 19c, ADR 0017),
 // after Heratio's ResearchReproductionsController, ResearchBibliographiesController, ResearchCitationsController and
 // ResearchSavedSearchesController (ahg-research).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

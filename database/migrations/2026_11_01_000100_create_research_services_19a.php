@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - research services, part 19a (roadmap phase 19, ADR 0017): favourites and their folders
+// RelaRiC - research services, part 19a (roadmap phase 19, ADR 0017): favourites and their folders
 // (Heratio's ahg-favorites: favorites, favorites_folder, favorites_share), the cart and the shop (ahg-cart: cart,
 // ahg_ecommerce_settings, ahg_product_type, ahg_product_pricing, ahg_order, ahg_order_item, ahg_payment,
 // ahg_download_token), feedback (ahg-feedback: feedback, feedback_i18n) and share links (ahg-share-link:

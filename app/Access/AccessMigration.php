@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - convert an installation's fixed roles to roles and permissions (ADR 0005).
+// RelaRiC - convert an installation's fixed roles to roles and permissions (ADR 0005).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

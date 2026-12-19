@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a researcher's own working pages: collections, annotations and the annotation studio,
+// RelaRiC - a researcher's own working pages: collections, annotations and the annotation studio,
 // notebooks and the research diary (roadmap phase 19d, ADR 0017).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

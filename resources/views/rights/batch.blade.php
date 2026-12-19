@@ -1,4 +1,4 @@
-{{-- Relaric - a right or a Label for the archival descriptions on the clipboard (roadmap phase 2; Heratio's batch rights assignment, after AtoM's extendedRights/batchAction). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - a right or a Label for the archival descriptions on the clipboard (roadmap phase 2; Heratio's batch rights assignment, after AtoM's extendedRights/batchAction). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Rights for the clipboard'))
 @section('content')

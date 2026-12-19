@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a hypothesis of a research project (roadmap phase 19i, ADR 0017).
+// RelaRiC - a hypothesis of a research project (roadmap phase 19i, ADR 0017).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

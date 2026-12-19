@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - running the reading room (roadmap phase 19b, ADR 0017), after Heratio's ResearchAdminController
+// RelaRiC - running the reading room (roadmap phase 19b, ADR 0017), after Heratio's ResearchAdminController
 // (researchers), ResearchBookingsController, ResearchRoomsController, ResearchSeatsController,
 // ResearchWalkInsController, ResearchRetrievalQueueController, ResearchEquipmentController, ResearchCustodyController
 // and ResearchAdminReferenceController (researcher types): for who may manage the reading room.

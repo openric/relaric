@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Format Risk Levels.
+# RelaRiC - OpenRiC Workspace Format Risk Levels.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/format-risk/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Format Risk Levels"@en ;
+    dcterms:title "RelaRiC Format Risk Levels"@en ;
     dcterms:description "How likely a file format is to become unreadable (Heratio's preservation_format.risk_level)."@en ;
     dcterms:issued "2026-11-03"^^xsd:date ;
     skos:hasTopConcept v:low, v:medium, v:high, v:critical .

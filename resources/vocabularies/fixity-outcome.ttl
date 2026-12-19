@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Fixity Check Outcomes.
+# RelaRiC - OpenRiC Workspace Fixity Check Outcomes.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/fixity-outcome/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Fixity Check Outcomes"@en ;
+    dcterms:title "RelaRiC Fixity Check Outcomes"@en ;
     dcterms:description "What a fixity check found (Heratio's integrity_ledger.outcome)."@en ;
     dcterms:issued "2026-11-03"^^xsd:date ;
     skos:hasTopConcept v:pass, v:mismatch, v:missing .

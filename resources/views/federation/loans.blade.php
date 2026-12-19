@@ -1,4 +1,4 @@
-{{-- Relaric - loans between the members of the institution's union, and their figures (Heratio's ahg-federation loans and loan analytics; roadmap phase 16d). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - loans between the members of the institution's union, and their figures (Heratio's ahg-federation loans and loan analytics; roadmap phase 16d). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Loans'))
 @section('content')

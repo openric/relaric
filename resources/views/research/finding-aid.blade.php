@@ -1,4 +1,4 @@
-{{-- Relaric - the finding aid of a collection, to print (Heratio's getCollectionFindingAidData; roadmap phase 19d). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - the finding aid of a collection, to print (Heratio's getCollectionFindingAidData; roadmap phase 19d). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Finding aid').': '.$collection->name)
 @section('content')

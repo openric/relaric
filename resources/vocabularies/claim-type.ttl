@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Claim Types.
+# RelaRiC - OpenRiC Workspace Claim Types.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/claim-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Claim Types"@en ;
+    dcterms:title "RelaRiC Claim Types"@en ;
     dcterms:description "What a claim of the claim ledger asserts (Heratio's research_assertion.assertion_type)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:claim, v:biographical, v:chronological, v:spatial, v:relational, v:attributive .

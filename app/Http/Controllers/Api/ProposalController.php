@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - proposals through the API (ADR 0007): POST /records/{key}/proposals and GET /proposals,
+// RelaRiC - proposals through the API (ADR 0007): POST /records/{key}/proposals and GET /proposals,
 // the contract of Heratio's ProposalController (ported in App\Proposals\ProposalService).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the institution's articles on its public site (roadmap phase 20a), after Heratio's ahg-articles
+// RelaRiC - the institution's articles on its public site (roadmap phase 20a), after Heratio's ahg-articles
 // BlogService and BlogLinkService: written in Markdown, in groups, a draft until published and stamped the first time it
 // is; its attachments (guides, templates, reports and the rest, in sections and in the order chosen, a video played in
 // the page); the articles it links to, each link read from both ends; and visitors' comments, shown at once as Heratio

@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Report Statuses.
+# RelaRiC - OpenRiC Workspace Report Statuses.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/report-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Report Statuses"@en ;
+    dcterms:title "RelaRiC Report Statuses"@en ;
     dcterms:description "Where a report built in the report builder stands."@en ;
     dcterms:issued "2026-10-28"^^xsd:date ;
     skos:hasTopConcept v:draft, v:in-review, v:approved, v:published, v:archived .

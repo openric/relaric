@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - outside programs under limits, archives counted before they are unpacked, file jobs on their own
+// RelaRiC - outside programs under limits, archives counted before they are unpacked, file jobs on their own
 // queue and the CI's actions pinned (roadmap R1 hardening, after the external production-readiness assessment of
 // 7 November 2026): a program past its memory or CPU limit fails and its reason is named; a signal it raises stays in its
 // own session; a ZIP, a tar or a 7z holding more files or bytes than allowed is refused; the jobs that run converters go

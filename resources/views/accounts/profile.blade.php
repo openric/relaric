@@ -1,4 +1,4 @@
-{{-- Relaric - the signed-in account's own profile (Heratio's user profile). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - the signed-in account's own profile (Heratio's user profile). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 {{-- Needs $account, $contact (?ContactPoint) and $languages (all it may translate into, from roles and its own). --}}
 @extends('layouts.app')
 @section('title', __('Profile'))
@@ -29,7 +29,7 @@
     @if(session('whatsapp'))<p role="status">{{ session('whatsapp') }}</p>@endif
     @error('whatsapp_number')<p class="error" role="alert">{{ $message }}</p>@enderror
     <form method="post" action="{{ route('account.whatsapp') }}">@csrf
-        <p>{{ __('The notices Relaric mails you can also come to WhatsApp, as a short message with a link. Mail still comes as before.') }}</p>
+        <p>{{ __('The notices RelaRiC mails you can also come to WhatsApp, as a short message with a link. Mail still comes as before.') }}</p>
         <p><label for="wa-number">{{ __('Your WhatsApp number') }}</label> <input id="wa-number" name="whatsapp_number" type="tel" maxlength="32" value="{{ old('whatsapp_number', $account->whatsapp_number) }}" placeholder="082 123 4567"></p>
         <p><label><input type="checkbox" name="whatsapp_notices" value="1" @checked($account->whatsapp_notices)> {{ __('Send my notices to WhatsApp too') }}</label></p>
         <button type="submit">{{ __('Save') }}</button>

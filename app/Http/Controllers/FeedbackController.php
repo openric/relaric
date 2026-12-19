@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - feedback on the catalogue or a record (roadmap phase 19a, ADR 0017), after Heratio's
+// RelaRiC - feedback on the catalogue or a record (roadmap phase 19a, ADR 0017), after Heratio's
 // FeedbackController (ahg-feedback): anyone sends it, with their name and email; staff who may change descriptions
 // read it, add notes, mark it completed or delete it. Heratio lets administrators only; corrections to descriptions
 // are the cataloguers' work. A hidden field and a rate limit keep robots out.

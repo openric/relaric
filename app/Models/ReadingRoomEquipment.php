@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - equipment of a reading room (Heratio's research_equipment; roadmap phase 19b).
+// RelaRiC - equipment of a reading room (Heratio's research_equipment; roadmap phase 19b).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

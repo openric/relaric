@@ -1,4 +1,4 @@
-{{-- Relaric - one published research lead (roadmap phase 17d4), after Heratio's research-leads/show (ahg-semantic-search). Needs $lead, $unit, $links. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - one published research lead (roadmap phase 17d4), after Heratio's research-leads/show (ahg-semantic-search). Needs $lead, $unit, $links. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.public')
 @section('title', $lead->headline)
 @section('content')

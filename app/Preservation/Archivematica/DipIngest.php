@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - an Archivematica DIP taken in (roadmap phase 15d, ADR 0022), after Heratio's ahg-archivematica
+// RelaRiC - an Archivematica DIP taken in (roadmap phase 15d, ADR 0022), after Heratio's ahg-archivematica
 // DipIngestService and DipMatcher: its METS read, the unit of description it belongs to found, and each of its access
 // files kept as a digital instantiation of that unit, through the same upload every file takes (checked, scanned,
 // identified, copied for viewing, a PREMIS ingestion). What the AIP's PREMIS says of each file (its original name,

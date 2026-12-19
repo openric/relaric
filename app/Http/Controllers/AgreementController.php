@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - donor agreements: the dashboard with its filters, add, view, edit and describe, rights,
+// RelaRiC - donor agreements: the dashboard with its filters, add, view, edit and describe, rights,
 // restrictions, reminders and documents, and the reminders list (Heratio's ahg-donor-manage agreementDashboard,
 // agreementAdd, agreementView, agreementEdit and agreementReminders; roadmap phase 9b, ADR 0010).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

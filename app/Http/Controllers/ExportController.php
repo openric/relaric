@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - export units of description: EAD 2002, EAD3, CSV, Dublin Core and MODS.
+// RelaRiC - export units of description: EAD 2002, EAD3, CSV, Dublin Core and MODS.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

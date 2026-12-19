@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - undo a committed import: what it made, and nothing since changed, is deleted (roadmap phase 22a).
+// RelaRiC - undo a committed import: what it made, and nothing since changed, is deleted (roadmap phase 22a).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

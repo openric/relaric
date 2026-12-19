@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a message about a material request, between staff and the researcher, or staff only (Heratio's research_request_correspondence; roadmap phase 19b).
+// RelaRiC - a message about a material request, between staff and the researcher, or staff only (Heratio's research_request_correspondence; roadmap phase 19b).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

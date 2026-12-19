@@ -1,4 +1,4 @@
-{{-- Relaric - the units nearest this one in meaning, as the same audience sees them (Heratio's related records; roadmap phase 17d1). Needs $unit, $public and $route (the page route for a unit). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - the units nearest this one in meaning, as the same audience sees them (Heratio's related records; roadmap phase 17d1). Needs $unit, $public and $route (the page route for a unit). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @php($related = app(\App\Search\Meaning::class)->settings($unit->institution_id)->by_meaning ? app(\App\Search\Meaning::class)->related('record_resources', $unit->id, $public) : [])
 {{-- Staff see only the related units they may read, as permissions can be set on one unit. --}}
 @if($related && ! $public)

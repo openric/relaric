@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a visitor's request for an account (Heratio's user_registration_request).
+// RelaRiC - a visitor's request for an account (Heratio's user_registration_request).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

@@ -1,4 +1,4 @@
-{{-- Relaric - the provenance and custody history of a unit of description: its overview, the chain of steps, the timeline and the supporting documents (Heratio's provenance page; PSIS's ahgProvenancePlugin). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - the provenance and custody history of a unit of description: its overview, the chain of steps, the timeline and the supporting documents (Heratio's provenance page; PSIS's ahgProvenancePlugin). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Provenance').': '.$record->described('title', ['en']))
 @section('content')

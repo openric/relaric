@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - units of description, agents, repositories, places, rules and activities as OpenRiC JSON-LD (RiC-O 1.1).
+// RelaRiC - units of description, agents, repositories, places, rules and activities as OpenRiC JSON-LD (RiC-O 1.1).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

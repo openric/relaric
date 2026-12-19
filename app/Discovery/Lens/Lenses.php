@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - keeping, sharing and running contextual lenses (ADR 0026; OpenRiC CDKR Document 02, sections 4, 5 and 10). Sharing a lens gives nobody access to anything: each run reads as its reader, its result is shown to that reader alone, and what the result names is checked again each time it is shown.
+// RelaRiC - keeping, sharing and running contextual lenses (ADR 0026; OpenRiC CDKR Document 02, sections 4, 5 and 10). Sharing a lens gives nobody access to anything: each run reads as its reader, its result is shown to that reader alone, and what the result names is checked again each time it is shown.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
@@ -242,7 +242,7 @@ class Lenses
             ...($t->unknown === [] ? [] : ['unknown' => $t->unknown]),
             'consistency' => $snapshot ? 'snapshot' : 'non-atomic',
             'sourceVersions' => [['catalogue' => $execution->lens->institution->base_iri, 'revision' => (string) $seq]],
-            'ontology' => LensDefinition::ONTOLOGY, 'engine' => 'Relaric '.trim((string) @file_get_contents(base_path('VERSION'))),
+            'ontology' => LensDefinition::ONTOLOGY, 'engine' => 'RelaRiC '.trim((string) @file_get_contents(base_path('VERSION'))),
             'limits' => $execution->limits, 'executedAt' => now()->utc()->format('Y-m-d\TH:i:s\Z'),
             // It can be shown again and checked against its checksum; the catalogue as it stood is not kept.
             'replayLevel' => 'manifest-only', 'integrity' => ['canonicalisation' => 'RFC 8785', 'algorithm' => 'SHA-256']];

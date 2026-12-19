@@ -1,4 +1,4 @@
-{{-- Relaric - the fields of a webhook. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - the fields of a webhook. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 <p><label for="{{ $x }}-name">{{ __('Name') }}</label> <input id="{{ $x }}-name" name="name" size="24" required value="{{ old('name', $h?->name) }}">
     <label for="{{ $x }}-url">{{ __('Address') }}</label> <input id="{{ $x }}-url" name="url" type="url" size="50" required value="{{ old('url', $h?->url) }}"></p>
 <fieldset><legend>{{ __('Tell it when') }}</legend>@foreach($events as $e)<label><input type="checkbox" name="events[]" value="{{ $e->notation }}" @checked(in_array($e->notation, old('events', $h?->events ?? ['created', 'updated', 'deleted']), true))> {{ $e->label(\App\Support\Vocab::languages()) }}</label> @endforeach</fieldset>

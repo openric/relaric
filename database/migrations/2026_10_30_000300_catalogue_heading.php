@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the heading of the catalogue's home page and whether it shows the counts of what is published,
+// RelaRiC - the heading of the catalogue's home page and whether it shows the counts of what is published,
 // as the institution sets them beside its introduction.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

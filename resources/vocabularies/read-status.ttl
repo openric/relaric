@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Read Statuses.
+# RelaRiC - OpenRiC Workspace Read Statuses.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/read-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Read Statuses"@en ;
+    dcterms:title "RelaRiC Read Statuses"@en ;
     dcterms:description "How far a researcher has read a source (Heratio's research_source_triage.read_status)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:unread, v:previewed, v:skimmed, v:read, v:deeply-read .

@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - an appraisal template of the institution (PSIS's and Heratio's accession_appraisal_template): its
+// RelaRiC - an appraisal template of the institution (PSIS's and Heratio's accession_appraisal_template): its
 // criteria with their weights and descriptions, and the sector it is for.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

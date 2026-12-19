@@ -1,4 +1,4 @@
-{{-- Relaric - a research project (Heratio's viewProject and its collaboration, milestone, team, output and export pages; roadmap phase 19f). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - a research project (Heratio's viewProject and its collaboration, milestone, team, output and export pages; roadmap phase 19f). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', $project->title)
 @section('content')

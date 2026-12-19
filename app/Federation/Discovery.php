@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - discovery of federation peers (roadmap phase 16c), after Heratio's ahg-federation
+// RelaRiC - discovery of federation peers (roadmap phase 16c), after Heratio's ahg-federation
 // PeerDiscoveryService: each peer's /open-data/protocol fetched, and whether it answers the Federation Query Protocol,
 // its version, the surfaces it declares, its maturity grade where it publishes one (/open-data/maturity) and its
 // federation block kept, for the federation page, the network directory and the choice of whom to ask.

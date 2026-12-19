@@ -1,4 +1,4 @@
-{{-- Relaric - a migration plan, its approval, its run and its files (Heratio's preservation_migration_plan; roadmap phase 15c). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - a migration plan, its approval, its run and its files (Heratio's preservation_migration_plan; roadmap phase 15c). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', $plan->name)
 @section('content')

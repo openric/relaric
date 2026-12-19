@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - embargoes on units of description and their files (roadmap phase 13a, ADR 0015): each type
+// RelaRiC - embargoes on units of description and their files (roadmap phase 13a, ADR 0015): each type
 // withholds what it says from the public and from staff who may not change the record, in the catalogue, the API
 // and the file route; an exception opens it to an account, a role or an IP range; an embargo is in force by its
 // dates and until lifted; it can cover everything inside a record; the daily run warns before one ends and gives

@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a reviewer's attestation that they know how to review AI output (roadmap phase 17f; Heratio's ai_operator_attestation).
+// RelaRiC - a reviewer's attestation that they know how to review AI output (roadmap phase 17f; Heratio's ai_operator_attestation).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-  Relaric - the ImageMagick policy every conversion runs under, on top of the system's own
+  RelaRiC - the ImageMagick policy every conversion runs under, on top of the system's own
   (LimitedProcess sets MAGICK_CONFIGURE_PATH to this folder for ImageMagick; a policy here adds to the system's,
   it cannot loosen it). So an install does not depend on its distribution's policy.xml: no address is fetched,
   no file is read by name from inside an image, and no format that is really a script or a drawing program is read

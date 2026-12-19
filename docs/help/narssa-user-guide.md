@@ -9,7 +9,7 @@ heratio: narssa-user-guide.md
 
 # Transfers to the National Archives
 
-A South African government body must transfer records of enduring value to the National Archives and Records Service of South Africa (NARSSA) when their time comes, under the National Archives and Records Service of South Africa Act 43 of 1996. With the NARSSA jurisdiction pack switched on in **Settings**, Relaric prepares those transfers.
+A South African government body must transfer records of enduring value to the National Archives and Records Service of South Africa (NARSSA) when their time comes, under the National Archives and Records Service of South Africa Act 43 of 1996. With the NARSSA jurisdiction pack switched on in **Settings**, RelaRiC prepares those transfers.
 
 The screens are under **Admin**, **Transfers to the National Archives** (`/jurisdiction/narssa`).
 

@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - one language value of one element of a description (logical model, section 5).
+// RelaRiC - one language value of one element of a description (logical model, section 5).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

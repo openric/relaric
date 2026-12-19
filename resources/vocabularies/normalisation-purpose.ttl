@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Normalisation Purposes.
+# RelaRiC - OpenRiC Workspace Normalisation Purposes.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/normalisation-purpose/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Normalisation Purposes"@en ;
+    dcterms:title "RelaRiC Normalisation Purposes"@en ;
     dcterms:description "What a normalised copy is for (Heratio's preservation_normalization_rule.purpose)."@en ;
     dcterms:issued "2026-11-04"^^xsd:date ;
     skos:hasTopConcept v:preservation, v:access .

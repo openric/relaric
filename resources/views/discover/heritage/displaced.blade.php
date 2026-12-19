@@ -1,4 +1,4 @@
-{{-- Relaric - the public displaced-heritage register (roadmap phase 17d3), after Heratio's displaced-heritage/index (ahg-semantic-search). Needs $report, $records, $origin, $lodging. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - the public displaced-heritage register (roadmap phase 17d3), after Heratio's displaced-heritage/index (ahg-semantic-search). Needs $report, $records, $origin, $lodging. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.public')
 @section('title', __('Displaced heritage'))
 @section('content')

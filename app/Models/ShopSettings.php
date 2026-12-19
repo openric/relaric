@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - an institution's shop: on or off, currency, VAT and PayFast (Heratio's ahg_ecommerce_settings; roadmap phase 19a). The merchant key and passphrase are encrypted.
+// RelaRiC - an institution's shop: on or off, currency, VAT and PayFast (Heratio's ahg_ecommerce_settings; roadmap phase 19a). The merchant key and passphrase are encrypted.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Print Template Types.
+# RelaRiC - OpenRiC Workspace Print Template Types.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/print-template-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Print Template Types"@en ;
+    dcterms:title "RelaRiC Print Template Types"@en ;
     dcterms:description "What a print template prints (Heratio's research_print_template.template_type)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:call-slip, v:paging-slip, v:receipt, v:badge, v:label .

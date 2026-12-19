@@ -1,4 +1,4 @@
-{{-- Relaric - one block of a page being built: its settings, how it is shown, and its place; a row block's columns with theirs (roadmap phase 20a). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - one block of a page being built: its settings, how it is shown, and its place; a row block's columns with theirs (roadmap phase 20a). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 {{-- Needs $block, $page, $pages, $types, $repositories, $ids and $i. A setting that is a list is written as JSON. --}}
 @php($lang = \App\Support\Vocab::languages())
 @php($type = $block->type->notation)

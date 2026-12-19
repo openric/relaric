@@ -1,4 +1,4 @@
-{{-- Relaric - a bibliography (Heratio's viewBibliography; roadmap phase 19c): its entries in its style, adding, importing, exporting and sharing. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - a bibliography (Heratio's viewBibliography; roadmap phase 19c): its entries in its style, adding, importing, exporting and sharing. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', $bibliography->name)
 @section('content')

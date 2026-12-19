@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace DataCite Event Relations.
+# RelaRiC - OpenRiC Workspace DataCite Event Relations.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/datacite-event-relation/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric DataCite Event Relations"@en ;
+    dcterms:title "RelaRiC DataCite Event Relations"@en ;
     dcterms:description "What a usage or citation event reported to DataCite says happened to a DOI (DataCite Event Data relation-type-id)."@en ;
     dcterms:issued "2026-11-04"^^xsd:date ;
     skos:hasTopConcept v:unique-dataset-investigations-regular, v:total-dataset-investigations-regular, v:unique-dataset-requests-regular, v:total-dataset-requests-regular, v:references, v:is-referenced-by .

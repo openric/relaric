@@ -45,7 +45,7 @@ The settings are kept with the set. What the explorer shows is rebuilt whenever 
 
 ## Names found elsewhere
 
-Where the names were read outside Relaric, by a model run elsewhere or from another system's export, an operator takes them in from a CSV as proposals for review:
+Where the names were read outside RelaRiC, by a model run elsewhere or from another system's export, an operator takes them in from a CSV as proposals for review:
 
 ```
 sudo -u www-data php artisan workspace:explorer:names names.csv --as=editor@example.org --source=qwen3
@@ -55,4 +55,4 @@ The CSV has the headings `record`, `type`, `value` and, optionally, `confidence`
 
 ## The same as Heratio's
 
-The explorer's data has the shape of Heratio's explorer (ExplorerDataService), so a Heratio export and a Relaric installation explorer read alike.
+The explorer's data has the shape of Heratio's explorer (ExplorerDataService), so a Heratio export and a RelaRiC installation explorer read alike.

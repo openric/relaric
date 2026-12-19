@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Research Project Export Formats.
+# RelaRiC - OpenRiC Workspace Research Project Export Formats.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/project-export-format/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Research Project Export Formats"@en ;
+    dcterms:title "RelaRiC Research Project Export Formats"@en ;
     dcterms:description "How a research project was exported (Heratio's research_export_log.format)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:zip, v:markdown, v:json, v:bibtex, v:ris, v:csl .

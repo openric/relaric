@@ -17,7 +17,7 @@
  *
  * This file is part of Heratio, released under the GNU Affero General Public License, version 3 or later.
  *
- * Relaric - copied from Heratio, packages/ahg-authority-resolution/src/Services/ContextDerivationService.php
+ * RelaRiC - copied from Heratio, packages/ahg-authority-resolution/src/Services/ContextDerivationService.php
  * at commit bca348f16d70f4a7defb2c6d4923248a88c4068f (governance/CODE_PROVENANCE.md, roadmap phase 17b2). Changed:
  * offsets are in characters (mb_* functions), as spaCy's are, rather than bytes, so no window is cut mid-character;
  * the Workspace's code style.

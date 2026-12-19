@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the institution's own pages on its public site (roadmap phase 20a), after Heratio's ahg-static-page,
+// RelaRiC - the institution's own pages on its public site (roadmap phase 20a), after Heratio's ahg-static-page,
 // ahg-articles and ahg-landing-page: static pages (about, privacy, terms and any other) in each language they are
 // written in; articles with their attachments, the articles they link to and visitors' comments; landing pages built
 // of blocks, the institution's public ones and each user's own dashboards; and the files and images they show, each

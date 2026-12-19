@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Relation States.
+# RelaRiC - OpenRiC Workspace Relation States.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/relation-state/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Relation States"@en ;
+    dcterms:title "RelaRiC Relation States"@en ;
     dcterms:description "Whether a relation holds now."@en ;
     dcterms:issued "2026-10-20"^^xsd:date ;
     skos:hasTopConcept v:present, v:past, v:ongoing, v:unknown .

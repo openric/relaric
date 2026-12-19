@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - research services, part 19j (roadmap phase 19, ADR 0017): lectures, training courses with their
+// RelaRiC - research services, part 19j (roadmap phase 19, ADR 0017): lectures, training courses with their
 // assessments and certificates, research quotas and the downloads they count, notices to researchers and how they
 // want them, document and print templates, rights policies on records (ODRL) and the decisions taken under them, and
 // the researcher's inbox, after Heratio's ahg-research: research_lecture, research_lecture_section,

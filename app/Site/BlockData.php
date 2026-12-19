@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - what each landing page block shows (roadmap phase 20a), after Heratio's ahg-landing-page
+// RelaRiC - what each landing page block shows (roadmap phase 20a), after Heratio's ahg-landing-page
 // BlockDataResolver and its two rules: everything comes from what the public may read, counts as much as lists, since a
 // count tells a visitor how much exists; and a block that cannot be filled shows nothing rather than failing the page.
 // Changed from Heratio: the public catalogue decides what is read, as for every public page (ExportView, ADR 0005),

@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - what federation peers hold that shares a description's access points, and what a model said of each link, kept for a day (Heratio's ahg_scholarship_federated_discovery; phase 17d4).
+// RelaRiC - what federation peers hold that shares a description's access points, and what a model said of each link, kept for a day (Heratio's ahg_scholarship_federated_discovery; phase 17d4).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

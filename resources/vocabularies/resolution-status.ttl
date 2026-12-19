@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Entity Resolution Statuses.
+# RelaRiC - OpenRiC Workspace Entity Resolution Statuses.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/resolution-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Entity Resolution Statuses"@en ;
+    dcterms:title "RelaRiC Entity Resolution Statuses"@en ;
     dcterms:description "Where a proposal that two entities are one stands (Heratio's research_entity_resolution.status)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:proposed, v:accepted, v:rejected .

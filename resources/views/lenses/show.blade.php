@@ -1,4 +1,4 @@
-{{-- Relaric - one lens: what it follows, running it, and for its keeper revising and sharing it (ADR 0026). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - one lens: what it follows, running it, and for its keeper revising and sharing it (ADR 0026). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Lens: :title', ['title' => $lens->title]))
 @section('content')

@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Federation Peer Types.
+# RelaRiC - OpenRiC Workspace Federation Peer Types.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/federation-peer-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Federation Peer Types"@en ;
+    dcterms:title "RelaRiC Federation Peer Types"@en ;
     dcterms:description "What kind of catalogue a federation peer is, and so how it is searched (Heratio's federation_peer.peer_type)."@en ;
     dcterms:issued "2026-11-04"^^xsd:date ;
     skos:hasTopConcept v:institution, v:workspace, v:heratio, v:oai-pmh, v:dspace, v:alma .
@@ -25,9 +25,9 @@ v:institution a skos:Concept ;
 v:workspace a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Relaric"@en, "Relaric"@af ;
+    skos:prefLabel "RelaRiC"@en, "RelaRiC"@af ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's federation with its peers, as Heratio's ahg-federation keeps it."@en ;
-    skos:definition "Another Relaric, searched by its signed federation API."@en .
+    skos:definition "Another RelaRiC, searched by its signed federation API."@en .
 
 v:heratio a skos:Concept ;
     skos:inScheme v: ;

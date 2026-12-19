@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - an OpenAPI 3.1 description of the Workspace's API (roadmap phase 22c), after Heratio's ahg-api
+// RelaRiC - an OpenAPI 3.1 description of the Workspace's API (roadmap phase 22c), after Heratio's ahg-api
 // OpenApiGenerator. It is built from the API's own routes each time it is asked for, so it never describes an
 // address the API does not have; each operation has a summary, its path parameters and the key it needs.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
@@ -66,8 +66,8 @@ class OpenApi
         ksort($paths);
 
         return ['openapi' => '3.1.0',
-            'info' => ['title' => 'Relaric API', 'version' => trim((string) @file_get_contents(base_path('VERSION'))) ?: 'dev',
-                'description' => 'The read API of a Relaric installation: RiC-O JSON-LD for every kind of entity, OAI-PMH, the graph, the dataset and its changes, GraphQL; proposals and intake for keys that may write. Writes through the API are proposals an archivist reviews (ADR 0007).',
+            'info' => ['title' => 'RelaRiC API', 'version' => trim((string) @file_get_contents(base_path('VERSION'))) ?: 'dev',
+                'description' => 'The read API of a RelaRiC installation: RiC-O JSON-LD for every kind of entity, OAI-PMH, the graph, the dataset and its changes, GraphQL; proposals and intake for keys that may write. Writes through the API are proposals an archivist reviews (ADR 0007).',
                 'license' => ['name' => 'AGPL-3.0-or-later', 'identifier' => 'AGPL-3.0-or-later']],
             'servers' => [['url' => url('/api/ric/v1')]],
             'components' => ['securitySchemes' => ['apiKey' => ['type' => 'apiKey', 'in' => 'header', 'name' => 'X-API-Key']]],

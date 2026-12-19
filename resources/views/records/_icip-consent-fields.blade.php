@@ -1,4 +1,4 @@
-{{-- Relaric - the fields of a community's consent (openric/workspace#19). Needs: $c (or null), $p (an id prefix), $communities, $statuses, $lang. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - the fields of a community's consent (openric/workspace#19). Needs: $c (or null), $p (an id prefix), $communities, $statuses, $lang. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 <p><label for="{{ $p }}-community">{{ __('Community') }}</label> @include('description._ric', ['term' => null])
     <select id="{{ $p }}-community" name="community_id" required><option value="">-</option>@foreach($communities as $id => $name)<option value="{{ $id }}" @selected(old('community_id', $c?->community_id) === $id)>{{ $name }}</option>@endforeach</select>
     <label for="{{ $p }}-status">{{ __('Consent') }}</label> @include('description._ric', ['term' => null])

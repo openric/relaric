@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a workflow task (Heratio's ahg_workflow_task): one step of a workflow for one record, who
+// RelaRiC - a workflow task (Heratio's ahg_workflow_task): one step of a workflow for one record, who
 // submitted it and has it, its status, priority, due date and decision, and the checklist ticked.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

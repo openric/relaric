@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace CAAIS Extent Units.
+# RelaRiC - OpenRiC Workspace CAAIS Extent Units.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/caais-extent-unit/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric CAAIS Extent Units"@en ;
+    dcterms:title "RelaRiC CAAIS Extent Units"@en ;
     dcterms:description "CAAIS 3.2.2 unit of measure, the examples CAAIS 1.0 gives, as Heratio seeds them."@en ;
     dcterms:issued "2026-10-29"^^xsd:date ;
     skos:hasTopConcept v:linear-metres, v:centimetres, v:boxes, v:folders, v:items, v:volumes, v:carriers, v:files, v:megabytes, v:gigabytes, v:terabytes .

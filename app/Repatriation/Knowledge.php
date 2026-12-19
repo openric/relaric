@@ -1,7 +1,7 @@
 <?php
 
 /*
- * Relaric - copied from Heratio, packages/ahg-semantic-search/src/Services/RepatriationKnowledgeService.php
+ * RelaRiC - copied from Heratio, packages/ahg-semantic-search/src/Services/RepatriationKnowledgeService.php
  * at commit bca348f16d70f4a7defb2c6d4923248a88c4068f (governance/CODE_PROVENANCE.md, roadmap phase 17d2): contribute
  * (pending until reviewed, the contributor named only with consent), approvedForClaim, moderationQueue,
  * moderationCounts, moderate and the disclaimer, with its limits. Changed: the kinds and statuses are vocabulary rows;

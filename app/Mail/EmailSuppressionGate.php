@@ -6,7 +6,7 @@
  * Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
  * License: AGPL-3.0-or-later
  *
- * Relaric - ported from Heratio, app/Services/EmailSuppressionGate.php at commit 77a0cf787
+ * RelaRiC - ported from Heratio, app/Services/EmailSuppressionGate.php at commit 77a0cf787
  * (governance/CODE_PROVENANCE.md; PSIS ahgEmailDeliveryPlugin): canSend, isSuppressed and clear.
  * The suppression sources are Heratio's: an account with the address has email_bounced_at set (a
  * hard bounce, or soft ones promoted), or the address complained within 12 months. Changed: the

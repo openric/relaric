@@ -9,7 +9,7 @@ heratio: europeana-publish.md
 
 # Europeana
 
-Europeana is Europe's digital cultural heritage platform. It takes records in the Europeana Data Model (EDM), through an aggregator. Relaric exports an institution's published records as EDM, ready for its aggregator.
+Europeana is Europe's digital cultural heritage platform. It takes records in the Europeana Data Model (EDM), through an aggregator. RelaRiC exports an institution's published records as EDM, ready for its aggregator.
 
 The screen is under **Admin**, **Federation**, **Europeana** (`/federation/europeana`).
 
@@ -32,4 +32,4 @@ Its EDM type comes from its files: IMAGE, SOUND, VIDEO or 3D, else TEXT. Its `ed
 
 The records and a sitemap of them go in one ZIP bundle, kept in the object store and downloaded with its SHA-256. Each run is listed with how many records it held and any error.
 
-Europeana takes the bundle in through its aggregator's own ingestion, outside Relaric.
+Europeana takes the bundle in through its aggregator's own ingestion, outside RelaRiC.

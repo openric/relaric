@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - copied from Heratio, packages/ahg-inference-receipts/src/KeyPair.php
+// RelaRiC - copied from Heratio, packages/ahg-inference-receipts/src/KeyPair.php
 // at commit a060339c592bfb4d903679899c04bd56c5fe5744 (governance/CODE_PROVENANCE.md).
 // Copyright 2026 Plain Sailing Information Systems; author Johan Pieterse.
 // Licensed under the Apache License, Version 2.0 (governance/licences/ahg-inference-receipts.LICENSE,

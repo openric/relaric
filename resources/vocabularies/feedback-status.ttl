@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Feedback Statuses.
+# RelaRiC - OpenRiC Workspace Feedback Statuses.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/feedback-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Feedback Statuses"@en ;
+    dcterms:title "RelaRiC Feedback Statuses"@en ;
     dcterms:description "Where feedback stands (Heratio's feedback_i18n.status)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:pending, v:completed .

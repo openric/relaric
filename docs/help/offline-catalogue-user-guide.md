@@ -38,7 +38,7 @@ The package is made in the background. The list shows when it is ready, how many
 | File | What it is |
 | --- | --- |
 | `index.html` | The viewer: a list to search and browse, each description with its files, creators and place in the hierarchy |
-| `data/catalogue.jsonld` | Every description, authority record and repository in RiC-O 1.1, with its persistent IRI, as Relaric's API gives it |
+| `data/catalogue.jsonld` | Every description, authority record and repository in RiC-O 1.1, with its persistent IRI, as RelaRiC's API gives it |
 | `data/catalogue.json` | The same descriptions in a simple form for other programs |
 | `data/manifest.json` | The scope, mode, counts and date |
 | `data/disclosure-summary.json` | What was left out, and why |

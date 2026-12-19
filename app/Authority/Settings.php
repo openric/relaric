@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - an institution's authority resolution settings (roadmap phase 17b2), after Heratio's
+// RelaRiC - an institution's authority resolution settings (roadmap phase 17b2), after Heratio's
 // authority_resolution.* and lookup.* settings: how many candidates a mention is given, the words of role looked for
 // near a name (Heratio's defaults, with Afrikaans beside them, until the institution sets its own), and each outside
 // authority: on or off (off by default), its rate limit, how long its answers are kept, its username where it needs one

@@ -58,7 +58,7 @@ The **Timeline** lists every date in the result as it is recorded, the earliest 
 
 The **Map** shows the places in the result that have coordinates, with how each thing is related to them. Places without coordinates, and entities related to no place, are listed below it. A result has places when its lens follows a relation to a place, or asks for one. The map's background comes from OpenStreetMap, which then sees the reader's internet address; the table below the map does not need it.
 
-The **Inventory** lists only the units of description the lens selected, by reference code, with the record sets each is arranged in, to read or print. It is a selection, not an arrangement, and says so. Printing it keeps nothing in Relaric: if you issue one and want to keep it, add it as a record.
+The **Inventory** lists only the units of description the lens selected, by reference code, with the record sets each is arranged in, to read or print. It is a selection, not an arrangement, and says so. Printing it keeps nothing in RelaRiC: if you issue one and want to keep it, add it as a record.
 
 ## Running it again
 

@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Date Qualifiers.
+# RelaRiC - OpenRiC Workspace Date Qualifiers.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/date-qualifier/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Date Qualifiers"@en ;
+    dcterms:title "RelaRiC Date Qualifiers"@en ;
     dcterms:description "How certain or approximate a date is."@en ;
     dcterms:issued "2026-10-20"^^xsd:date ;
     skos:hasTopConcept v:circa, v:probably, v:before, v:after .

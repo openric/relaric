@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - OAI-PMH harvest and the union catalogue (roadmap phase 16b), after Heratio's ahg-federation: a peer
+// RelaRiC - OAI-PMH harvest and the union catalogue (roadmap phase 16b), after Heratio's ahg-federation: a peer
 // harvested on its interval (federation_peer's harvest columns), each run kept (federation_harvest_session) with what it
 // did to each record (federation_harvest_log), and each unit it took in tied to the record it came from (Heratio's
 // federation provenance properties, as a table); and the union catalogue, its members (federation_member) and their

@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Equipment Types.
+# RelaRiC - OpenRiC Workspace Equipment Types.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/equipment-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Equipment Types"@en ;
+    dcterms:title "RelaRiC Equipment Types"@en ;
     dcterms:description "Equipment in a reading room (Heratio's research_equipment.equipment_type)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:microfilm-reader, v:microfiche-reader, v:scanner, v:computer, v:magnifier, v:book-cradle, v:light-box, v:camera-stand, v:gloves, v:weights, v:other .

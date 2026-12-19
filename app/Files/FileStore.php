@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - where the files of digital instantiations are kept, and how they come in (WS-007).
+// RelaRiC - where the files of digital instantiations are kept, and how they come in (WS-007).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //
@@ -295,7 +295,7 @@ class FileStore
         $name = $logical ?? $this->logical ?? 'file';
         $user = auth()->user();
         try {
-            $written = $this->ocfl()->commit($object, [$name => $path], [], 'Kept by Relaric', $user?->name, $user ? 'mailto:'.$user->email : null);
+            $written = $this->ocfl()->commit($object, [$name => $path], [], 'Kept by RelaRiC', $user?->name, $user ? 'mailto:'.$user->email : null);
         } catch (InvalidArgumentException $e) {
             throw new RuntimeException('the file could not be kept: '.$e->getMessage());
         }

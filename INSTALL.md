@@ -1,6 +1,6 @@
-# Installing Relaric
+# Installing RelaRiC
 
-This guide takes a fresh Ubuntu 24.04 server to a running Relaric. It is written from the live instance at https://workspace.openric.org, which runs exactly this way. Once it is installed, `deploy/README.md` covers releasing and deploying new versions, and `deploy/runbooks/` covers updating and rotating keys.
+This guide takes a fresh Ubuntu 24.04 server to a running RelaRiC. It is written from the live instance at https://workspace.openric.org, which runs exactly this way. Once it is installed, `deploy/README.md` covers releasing and deploying new versions, and `deploy/runbooks/` covers updating and rotating keys.
 
 The examples use `archives.example.org` for the host, `/usr/share/nginx/openric-workspace-live` for the code and `openric_workspace` for the database and its role. Change them to yours.
 
@@ -16,7 +16,7 @@ Version 1.0.0 was released on 15 December 2026. An archive that holds its record
             --admin-name="Your Name" --admin-email=you@example.org --https
 
   `bin/install --help` lists the rest (`--demo`, `--modules=`, `--ref=`, `--skip-packages`). It installs the newest release tag, makes the database role with a generated password, and shows the administrator's generated password once.
-- **Docker**, Relaric and PostgreSQL in two containers: `docker/README.md`.
+- **Docker**, RelaRiC and PostgreSQL in two containers: `docker/README.md`.
 - **By hand**, step by step: the rest of this guide, which is what `bin/install` does.
 
 ## What it needs
@@ -53,14 +53,14 @@ Version 1.0.0 was released on 15 December 2026. An archive that holds its record
 
 Siegfried comes from its own repository (https://github.com/richardlehane/siegfried, "Install"); after installing it, run `sf -update` once to fetch PRONOM's signatures. sodium is built into PHP 8.3 on Ubuntu.
 
-ImageMagick's own policy refuses PDF input; Relaric does not need it, as `pdftoppm` reads PDFs.
+ImageMagick's own policy refuses PDF input; RelaRiC does not need it, as `pdftoppm` reads PDFs.
 
 ## 2. The database
 
     sudo -u postgres createuser --pwprompt openric_workspace
     sudo -u postgres createdb --owner=openric_workspace --encoding=UTF8 openric_workspace
 
-Keep the password for `.env`. Relaric uses PostgreSQL's own features (triggers, `jsonb`, `ON CONFLICT`), so no other database will do.
+Keep the password for `.env`. RelaRiC uses PostgreSQL's own features (triggers, `jsonb`, `ON CONFLICT`), so no other database will do.
 
 ## 3. The code
 
@@ -80,7 +80,7 @@ Use the newest tag (`git tag --sort=-v:refname | head -1`); the live instance on
 
 Set at least:
 
-    APP_NAME="Relaric"
+    APP_NAME="RelaRiC"
     APP_ENV=production
     APP_DEBUG=false
     APP_URL=https://archives.example.org
@@ -115,7 +115,7 @@ And, as they apply:
 | `WORKSPACE_MAX_UPLOAD_MB` | The largest file an upload may be | 60 |
 | `WORKSPACE_VIRUS_SCANNER` | The ClamAV client, or empty for none | `clamdscan` |
 | `WORKSPACE_MODULES` | The experimental modules this installation offers, comma-separated, or `all`; `MODULES.md` lists them and why each is experimental | empty: the supported modules only |
-| `WORKSPACE_SECURITY_CONTACT` | Where `/.well-known/security.txt` tells someone who finds a security problem to report it: the institution's `mailto:` or `https:` address | Relaric project's private advisory form on GitHub |
+| `WORKSPACE_SECURITY_CONTACT` | Where `/.well-known/security.txt` tells someone who finds a security problem to report it: the institution's `mailto:` or `https:` address | RelaRiC project's private advisory form on GitHub |
 | `WORKSPACE_WEBSITE_URL` | Where the front page (`/`) sends a visitor who is not signed in, as a full address, for an installation whose institution has a website of its own; staff who are signed in keep their home page | the public catalogue |
 | `WORKSPACE_SIEGFRIED` | Siegfried's command, or empty for none | `sf` |
 | `WORKSPACE_OPERATORS` | Comma-separated e-mail addresses of the installation's operators, who see its health and set file formats, normalisation rules, replication and Archivematica | With one institution, its administrators |
@@ -174,7 +174,7 @@ Run artisan as `www-data`, never as root: a file artisan writes as root under `s
 
 `workspace:install` loads the vocabularies (from openric.org; `--skip-openric-vocabularies` offline), makes the institution with its role grants and first repository, and the first administrator. It asks for the administrator's password (at least 12 characters); left empty, it generates one and shows it once, so note it. The base IRI is the start of every persistent identifier the institution mints: choose it once, on a domain you will keep.
 
-The audit signing key is `storage/keys/audit-signing.sk`. Every change Relaric makes is signed with it, and without it every change is refused. Back it up now, apart from the database: it is never replaced, and the database dumps do not contain it.
+The audit signing key is `storage/keys/audit-signing.sk`. Every change RelaRiC makes is signed with it, and without it every change is refused. Back it up now, apart from the database: it is never replaced, and the database dumps do not contain it.
 
 Then cache what production caches, and check the configuration:
 
@@ -271,26 +271,26 @@ The ClamAV daemon takes a few minutes to load its signatures on first start. `ww
 
 Schedule it (cron, as the clone's owner), and copy each backup off the server: the folder holds the signing key and `.env`, and is readable by its owner only. `deploy/deploy.sh` also dumps the database before each release (the last ten, in `storage/app/backups/`), which is no substitute: it holds neither the files nor the key.
 
-`bin/restore --from=<backup>` puts one back onto a Relaric installation installed by `bin/install` or Docker, of the same release or newer, and fails unless the audit chain (`workspace:audit:verify`), the object store (`workspace:ocfl:verify`) and every file's digest (`workspace:fixity`) verify and the counts match the backup's. A backup is tested only when it has been restored: `deploy/runbooks/restoring.md` is the routine and the drill, done at least every quarter. Admin, Preservation can also keep a copy of the object store on another disk or server by rsync, on a schedule.
+`bin/restore --from=<backup>` puts one back onto a RelaRiC installation installed by `bin/install` or Docker, of the same release or newer, and fails unless the audit chain (`workspace:audit:verify`), the object store (`workspace:ocfl:verify`) and every file's digest (`workspace:fixity`) verify and the counts match the backup's. A backup is tested only when it has been restored: `deploy/runbooks/restoring.md` is the routine and the drill, done at least every quarter. Admin, Preservation can also keep a copy of the object store on another disk or server by rsync, on a schedule.
 
 ## Optional parts
 
 - Experimental modules (research services, repatriation, the shop, federation, DOIs and the others in `MODULES.md`) are off until named in `WORKSPACE_MODULES`. Name only what the institution has decided to take on.
 - Single sign-on and two-factor sign-in: Admin, Sign-in settings (`deploy/README.md`, "Single sign-on and two-factor sign-in").
-- Archivematica: Admin, Archivematica, set by an operator. Its transfer source must be a folder both Archivematica and this server can reach. Its DIP upload to Relaric uses SWORD at `https://archives.example.org/sword/servicedocument`, signed in with an account's e-mail address and an API key with the write scope.
+- Archivematica: Admin, Archivematica, set by an operator. Its transfer source must be a folder both Archivematica and this server can reach. Its DIP upload to RelaRiC uses SWORD at `https://archives.example.org/sword/servicedocument`, signed in with an account's e-mail address and an API key with the write scope.
 - Replication: Admin, Preservation, Replication. A target on another server needs an SSH key `www-data` can read, and the server's host key accepted once.
 - Metrics: set `WORKSPACE_METRICS_TOKEN` and point Prometheus at `/metrics`.
 - Federation: Admin, Federation. An institution chooses whether it answers peers, and which peers it searches. Peers verify its answers with the audit signing key's public half, published at `/.well-known/openric-federation-key`, so a restored server must keep the same key.
-- The SPARQL endpoint and Sparnatural (phase 16e): an Apache Jena Fuseki server holds Relaric's published RiC-O, and Relaric forwards public queries to it, so Fuseki listens on 127.0.0.1 only and nginx needs nothing new. Create a TDB2 dataset with Fuseki's admin user, for example `curl --user admin -X POST http://127.0.0.1:3030/$/datasets -d dbName=openric-workspace -d dbType=tdb2`, which asks for the password rather than taking it on the command line; set `WORKSPACE_SPARQL_URL=http://127.0.0.1:3030`, `WORKSPACE_SPARQL_DATASET=openric-workspace`, and `WORKSPACE_SPARQL_USER` and `WORKSPACE_SPARQL_PASSWORD` for a Fuseki user that may update it; then fill it once with `php artisan workspace:sparql:sync --full`. The scheduler keeps it current every ten minutes and in full each night. The endpoint is `/sparql`, the explorer `/discover/explore`; while `WORKSPACE_SPARQL_URL` is empty both say the graph is not open. A sync compares each graph with what the store holds and replaces only those that differ, because a TDB2 store does not take back the space of a replaced graph. A dataset that has grown is compacted with `curl --user admin -X POST "http://127.0.0.1:3030/$/compact/openric-workspace"`; the old copy stays on disk until it is deleted.
+- The SPARQL endpoint and Sparnatural (phase 16e): an Apache Jena Fuseki server holds RelaRiC's published RiC-O, and RelaRiC forwards public queries to it, so Fuseki listens on 127.0.0.1 only and nginx needs nothing new. Create a TDB2 dataset with Fuseki's admin user, for example `curl --user admin -X POST http://127.0.0.1:3030/$/datasets -d dbName=openric-workspace -d dbType=tdb2`, which asks for the password rather than taking it on the command line; set `WORKSPACE_SPARQL_URL=http://127.0.0.1:3030`, `WORKSPACE_SPARQL_DATASET=openric-workspace`, and `WORKSPACE_SPARQL_USER` and `WORKSPACE_SPARQL_PASSWORD` for a Fuseki user that may update it; then fill it once with `php artisan workspace:sparql:sync --full`. The scheduler keeps it current every ten minutes and in full each night. The endpoint is `/sparql`, the explorer `/discover/explore`; while `WORKSPACE_SPARQL_URL` is empty both say the graph is not open. A sync compares each graph with what the store holds and replaces only those that differ, because a TDB2 store does not take back the space of a replaced graph. A dataset that has grown is compacted with `curl --user admin -X POST "http://127.0.0.1:3030/$/compact/openric-workspace"`; the old copy stays on disk until it is deleted.
 - The public site (phase 20a): static pages, articles and landing pages are written under Public site in the menu, by anyone who may publish descriptions. Their files are kept in the object store like every other. A landing page's map draws OpenStreetMap's tiles, which the visitor's browser fetches from tile.openstreetmap.org.
 - The Help Center (phase 20b) is at `/help`, with its guides in `docs/help`; it reads them in by itself when they change. `WORKSPACE_HELP_DIRECTORY` points it at another folder of guides.
 - DOIs (phase 20c): give the institution's DataCite repository ID, password and prefix under Research, ORCID and DataCite, on the test service first, then set how DOIs are minted under DOIs, Settings. The scheduler sends the queue every five minutes. Nothing is sent to DataCite until the account is given.
 - Lists and display (phase 20d): under Admin, the Dropdown manager words and orders the bundled lists for the institution, and Display sets the public page's profiles by level and how staff browse. Both work with nothing set. Which lists take an institution's own terms is `open_vocabularies` in `config/workspace.php`.
 - AI (phase 17a): set `AI_GATEWAY_KEY` in `.env` to a key with the gateway scope for `ai.theahg.co.za`, then switch AI on under Admin, AI. Nothing is sent to a model before both. Reading pages needs `tesseract` with the languages of your descriptions (`tesseract-ocr-eng`, `tesseract-ocr-afr`), and a queue worker. `php artisan workspace:ai:verify` checks the log of inferences.
 - Resolving names (phase 17b2): under Admin, Resolving names, switch on the outside authorities to fill new records from (VIAF, Wikidata, GeoNames with your own registered GeoNames username); all are off by default, and the names searched for are sent to them. The scheduler scans parked names nightly; `php artisan workspace:authority:promote` brings names proposed through the API into the queue.
-- Search by meaning (phase 17d1) needs pgvector (0.6 or later) in the database: as a PostgreSQL superuser, run `CREATE EXTENSION IF NOT EXISTS vector;` in Relaric's database before migrating (`sudo -u postgres psql -d <database> -c 'CREATE EXTENSION IF NOT EXISTS vector;'`; on Debian and Ubuntu the package is `postgresql-16-pgvector`). Switch it on under Admin, AI, Search; the scheduler embeds the index every ten minutes.
-- Close matches in search (phase 25a) need pg_trgm, which ships with PostgreSQL (`postgresql-contrib`) and is a trusted extension: the migration creates it as the database's owner, the role Relaric connects as, so no superuser is needed. Where Relaric connects as a role that does not own its database, a superuser runs `CREATE EXTENSION IF NOT EXISTS pg_trgm;` there first.
-- WhatsApp notices to staff: Relaric writes each one into the estate's spool (`/var/spool/ahg-whatsapp`) as the Meta-approved template `ahg_system_notice`, and `ahg-whatsapp-watcher` sends it, so Relaric holds no WhatsApp credential. Put the web server's user in the spool's group (`usermod -aG ahg-whatsapp www-data`, then restart PHP-FPM), and set `WHATSAPP_ENABLED=true` once the template is approved. Each staff member then gives their number on their profile.
+- Search by meaning (phase 17d1) needs pgvector (0.6 or later) in the database: as a PostgreSQL superuser, run `CREATE EXTENSION IF NOT EXISTS vector;` in RelaRiC's database before migrating (`sudo -u postgres psql -d <database> -c 'CREATE EXTENSION IF NOT EXISTS vector;'`; on Debian and Ubuntu the package is `postgresql-16-pgvector`). Switch it on under Admin, AI, Search; the scheduler embeds the index every ten minutes.
+- Close matches in search (phase 25a) need pg_trgm, which ships with PostgreSQL (`postgresql-contrib`) and is a trusted extension: the migration creates it as the database's owner, the role RelaRiC connects as, so no superuser is needed. Where RelaRiC connects as a role that does not own its database, a superuser runs `CREATE EXTENSION IF NOT EXISTS pg_trgm;` there first.
+- WhatsApp notices to staff: RelaRiC writes each one into the estate's spool (`/var/spool/ahg-whatsapp`) as the Meta-approved template `ahg_system_notice`, and `ahg-whatsapp-watcher` sends it, so RelaRiC holds no WhatsApp credential. Put the web server's user in the spool's group (`usermod -aG ahg-whatsapp www-data`, then restart PHP-FPM), and set `WHATSAPP_ENABLED=true` once the template is approved. Each staff member then gives their number on their profile.
 - A public demonstration, as workspace.openric.org is: set `WORKSPACE_DEMO_EMAIL` and `WORKSPACE_DEMO_PASSWORD` in `.env` and run `sudo -u www-data php artisan workspace:demo:account`. The sign-in page then shows the account, an administrator that nobody can change, disable or delete. Take a baseline with `sudo -u www-data bin/demo-snapshot` and install `deploy/cron/openric-workspace-demo-reset`, which puts the demonstration back to it each night at 02:00 (`deploy/runbooks/restoring.md`). Never on an installation that holds real records.
 - ResourceSync is always on, at `/.well-known/resourcesync`. `RESOURCESYNC_CHANGELIST_DAYS` (30) and `RESOURCESYNC_PAGE_SIZE` (1000) change its horizon and page size.
 
@@ -300,4 +300,4 @@ Schedule it (cron, as the clone's owner), and copy each backup off the server: t
 
 ## Help
 
-Heratio's Help Center (https://heratio.org/help/) documents the functions Relaric copies, with user guides and the system map; Relaric's own help follows it in roadmap phase 20. The design decisions are under `architecture/adr/`, and what Relaric does, area by area, is at https://openric.org/application/features/.
+Heratio's Help Center (https://heratio.org/help/) documents the functions RelaRiC copies, with user guides and the system map; RelaRiC's own help follows it in roadmap phase 20. The design decisions are under `architecture/adr/`, and what RelaRiC does, area by area, is at https://openric.org/application/features/.

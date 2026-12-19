@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - activities: browse, create, view and describe (rico:Activity; ADR 0006, WS-003).
+// RelaRiC - activities: browse, create, view and describe (rico:Activity; ADR 0006, WS-003).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

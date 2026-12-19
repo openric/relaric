@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - access requests (roadmap phase 7): a researcher asks for the files of an instantiation available on
+// RelaRiC - access requests (roadmap phase 7): a researcher asks for the files of an instantiation available on
 // request, a reviewer approves for some days or refuses with a reason, each step is emailed, the approved request opens
 // the files until it ends and an expired one does not; requesters see only their own, reviewers those they may review.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

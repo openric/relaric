@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - IIIF validation of a record (roadmap phase 14b, ADR 0014), after PSIS's IiifValidationService
+// RelaRiC - IIIF validation of a record (roadmap phase 14b, ADR 0014), after PSIS's IiifValidationService
 // (validateManifest, checkDerivatives, getValidationHistory, batchValidate, getDashboardStats): what a record's
 // manifest will have, checked before it is relied on, each check kept with its outcome so staff see what to put right.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

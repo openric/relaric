@@ -1,4 +1,4 @@
-{{-- Relaric - the title and description of a vocabulary. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - the title and description of a vocabulary. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 <label for="title">{{ __('Title') }}</label> @include('description._ric', ['term' => 'dcterms:title'])
 <input id="title" name="title" required maxlength="1024" value="{{ old('title', $vocabulary?->title) }}">
 <label for="description">{{ __('Description (optional)') }}</label> @include('description._ric', ['term' => 'dcterms:description'])

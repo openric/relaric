@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - set a password from a one-time link, or change your own.
+// RelaRiC - set a password from a one-time link, or change your own.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

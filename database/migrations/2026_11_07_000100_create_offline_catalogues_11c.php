@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - offline catalogues (roadmap phase 11c), after Heratio's ahg-portable-export (and PSIS's
+// RelaRiC - offline catalogues (roadmap phase 11c), after Heratio's ahg-portable-export (and PSIS's
 // ahgPortableExportPlugin before it): a package of descriptions, authority records, repositories and files, with a
 // viewer that opens from a USB stick without a server, its checksums and what it withholds; what it is for (read only,
 // editable, archive) a vocabulary row; built in the background; links that let someone without an account download

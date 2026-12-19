@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Access Request Urgencies.
+# RelaRiC - OpenRiC Workspace Access Request Urgencies.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/access-request-urgency/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Access Request Urgencies"@en ;
+    dcterms:title "RelaRiC Access Request Urgencies"@en ;
     dcterms:description "How soon the requester needs access."@en ;
     dcterms:issued "2026-10-27"^^xsd:date ;
     skos:hasTopConcept v:low, v:normal, v:high, v:critical .

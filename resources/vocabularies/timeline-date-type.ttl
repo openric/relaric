@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Timeline Date Types.
+# RelaRiC - OpenRiC Workspace Timeline Date Types.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/timeline-date-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Timeline Date Types"@en ;
+    dcterms:title "RelaRiC Timeline Date Types"@en ;
     dcterms:description "What a date on a project's timeline marks (Heratio's research_timeline_event.date_type)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:event, v:creation, v:accession, v:publication .

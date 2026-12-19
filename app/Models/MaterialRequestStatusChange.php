@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a change of a material request's status (Heratio's research_request_status_history; roadmap phase 19b).
+// RelaRiC - a change of a material request's status (Heratio's research_request_status_history; roadmap phase 19b).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

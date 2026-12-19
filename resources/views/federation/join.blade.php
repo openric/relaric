@@ -1,4 +1,4 @@
-{{-- Relaric - ask to join an institution's federation network (Heratio's federation join form; roadmap phase 16c). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - ask to join an institution's federation network (Heratio's federation join form; roadmap phase 16c). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.public')
 @section('title', __('Join the network'))
 @section('content')

@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - usage statistics of the public catalogue (roadmap phase 8), after PSIS's ahgStatisticsPlugin
+// RelaRiC - usage statistics of the public catalogue (roadmap phase 8), after PSIS's ahgStatisticsPlugin
 // (StatisticsService: logEvent, detectBot, aggregateDaily, cleanupOldEvents, getDashboardStats, getViewsOverTime,
 // getTopItems, getItemStats, getRepositoryStats, exportToCsv), which Heratio's ahg-statistics reads. Nothing that
 // identifies a visitor is kept: no address, user agent, referrer or session, and no GeoIP place, so there is no

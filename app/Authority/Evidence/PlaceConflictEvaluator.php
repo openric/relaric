@@ -9,7 +9,7 @@
  *
  * This file is part of Heratio, released under the GNU Affero General Public License, version 3 or later.
  *
- * Relaric - copied from Heratio, packages/ahg-authority-resolution/src/Services/Evidence/PlaceConflictEvaluator.php
+ * RelaRiC - copied from Heratio, packages/ahg-authority-resolution/src/Services/Evidence/PlaceConflictEvaluator.php
  * at commit bca348f16d70f4a7defb2c6d4923248a88c4068f (governance/CODE_PROVENANCE.md, roadmap phase 17b2). Changed: Heratio's is a stub, as AtoM's places have no dates; a Workspace place may have RiC dates, so they are compared as the person evaluator compares an agent's.
  */
 

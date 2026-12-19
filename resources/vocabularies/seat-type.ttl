@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Seat Types.
+# RelaRiC - OpenRiC Workspace Seat Types.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/seat-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Seat Types"@en ;
+    dcterms:title "RelaRiC Seat Types"@en ;
     dcterms:description "What a reading room seat is fitted for (Heratio's research_reading_room_seat.seat_type)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:standard, v:accessible, v:computer, v:microfilm, v:oversize, v:quiet, v:group .

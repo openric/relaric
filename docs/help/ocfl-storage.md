@@ -8,7 +8,7 @@ heratio: ocfl-storage.md
 
 # The object store
 
-Every file Relaric keeps, every master, copy, caption track, package and site file, is kept in one object store laid out by the Oxford Common File Layout (OCFL) 1.1. OCFL is a plain, documented arrangement of folders and files with an inventory of checksums, so the store can be read, checked and moved without Relaric.
+Every file RelaRiC keeps, every master, copy, caption track, package and site file, is kept in one object store laid out by the Oxford Common File Layout (OCFL) 1.1. OCFL is a plain, documented arrangement of folders and files with an inventory of checksums, so the store can be read, checked and moved without RelaRiC.
 
 ## How it is laid out
 

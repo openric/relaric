@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - an agent's authority record exported as a rico:Record of its own, of the documentary form
+// RelaRiC - an agent's authority record exported as a rico:Record of its own, of the documentary form
 // Authority record (the record-documentary-form vocabulary), after Richard Williamson's advice (EGAD) on the Records
 // in Contexts users list of 6 November 2026; and the scope notes of the ISAAR(CPF) control elements, which now say so.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - Heratio fields that roadmap phases 13a and 18a left out, found by the form audit of 31 October
+// RelaRiC - Heratio fields that roadmap phases 13a and 18a left out, found by the form audit of 31 October
 // 2026: an embargo's review date and interval (embargo.review_date, review_interval_months; ADR 0015), a data subject
 // request's priority and notes (privacy_dsar.priority, notes), a PAIA request's fee exemption
 // (privacy_paia_request.fee_exemption_requested), a security compromise's cause (privacy_breach.cause; ADR 0016) and a

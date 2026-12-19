@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a researcher's notices and inbox, research documents and their templates, print templates,
+// RelaRiC - a researcher's notices and inbox, research documents and their templates, print templates,
 // research quotas and the rights policies on records (roadmap phase 19j, ADR 0017), after Heratio's
 // ResearchNotificationsController, InboxController, ResearchDocumentTemplatesController, ResearchQuotaController and
 // ResearchOdrlPoliciesController.

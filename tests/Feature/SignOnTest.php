@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - single sign-on and two-factor sign-in (roadmap phase 12b, ADR 0021). The identity provider is
+// RelaRiC - single sign-on and two-factor sign-in (roadmap phase 12b, ADR 0021). The identity provider is
 // played here: it answers discovery, publishes its signing key and issues signed ID tokens, so the client checks the
 // signature, issuer, audience, nonce and state as it would against Entra ID or Keycloak. A sign-in nobody knows asks
 // for an account and signs in once it is approved; one matched by verified email links its account; a forged or

@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Harvest Statuses.
+# RelaRiC - OpenRiC Workspace Harvest Statuses.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/harvest-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Harvest Statuses"@en ;
+    dcterms:title "RelaRiC Harvest Statuses"@en ;
     dcterms:description "How a harvest of a peer ended (Heratio's federation_harvest_session.status and federation_peer.last_harvest_status)."@en ;
     dcterms:issued "2026-11-04"^^xsd:date ;
     skos:hasTopConcept v:running, v:success, v:partial, v:failed .

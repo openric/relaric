@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace NAZ Transfer Statuses.
+# RelaRiC - OpenRiC Workspace NAZ Transfer Statuses.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/naz-transfer-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric NAZ Transfer Statuses"@en ;
+    dcterms:title "RelaRiC NAZ Transfer Statuses"@en ;
     dcterms:description "Where a transfer to the National Archives stands (Heratio's naz_transfer.status)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:proposed, v:scheduled, v:in-transit, v:received, v:accessioned, v:rejected, v:cancelled .

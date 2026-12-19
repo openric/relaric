@@ -1,4 +1,4 @@
-{{-- Relaric - federation: what the institution shares, its peers and its federated searches (Heratio's ahg-federation; roadmap phase 16a). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - federation: what the institution shares, its peers and its federated searches (Heratio's ahg-federation; roadmap phase 16a). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Federation'))
 @section('content')
@@ -8,7 +8,7 @@
     <p><a href="#union">{{ __('Union catalogue') }}</a> · <a href="#vocabularies">{{ __('Vocabularies') }}</a> · <a href="#joins">{{ __('Requests to join') }}</a> · <a href="{{ route('federation.loans') }}">{{ __('Loans') }}</a> · <a href="{{ route('federation.europeana') }}">{{ __('Europeana') }}</a></p>
     @if(session('status'))<p role="status">{{ session('status') }}</p>@endif
     @if($errors->any())<p class="error" role="alert">{{ $errors->first() }}</p>@endif
-    <p>{{ __('Peers are other catalogues the institution searches at once: another institution on this installation, another Relaric installation or a Heratio. Each answers with what it has published, signed with its key, which is pinned on first use. The institution answers its own peers at :url, signed, with only what it publishes.', ['url' => route('federation.answer')]) }}</p>
+    <p>{{ __('Peers are other catalogues the institution searches at once: another institution on this installation, another RelaRiC installation or a Heratio. Each answers with what it has published, signed with its key, which is pinned on first use. The institution answers its own peers at :url, signed, with only what it publishes.', ['url' => route('federation.answer')]) }}</p>
 
     <h2>{{ __('What the institution shares') }}</h2>
     <form method="post" action="{{ route('federation.share') }}">@csrf

@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - one result of a lens, ready to show to its reader (ADR 0026): its entities and relations, read again from the catalogue by the IRIs its manifest names, as a graph and as rows. It selects nothing. Where the reader may no longer read everything it names, nothing of it is shown.
+// RelaRiC - one result of a lens, ready to show to its reader (ADR 0026): its entities and relations, read again from the catalogue by the IRIs its manifest names, as a graph and as rows. It selects nothing. Where the reader may no longer read everything it names, nothing of it is shown.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Date Properties.
+# RelaRiC - OpenRiC Workspace Date Properties.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/date-property/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Date Properties"@en ;
+    dcterms:title "RelaRiC Date Properties"@en ;
     dcterms:description "The meaning of a date for the entity it belongs to."@en ;
     dcterms:issued "2026-10-20"^^xsd:date ;
     skos:hasTopConcept v:creation, v:accumulation, v:existence, v:birth, v:death, v:beginning, v:end, v:modification, v:relation, v:used-from, v:used-to, v:associated, v:acquisition .

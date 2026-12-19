@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - one unit of description as MODS 3.8.
+// RelaRiC - one unit of description as MODS 3.8.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //
@@ -230,10 +230,10 @@ class Mods
         $x->text($unit->updated_at->toAtomString());
         $x->endElement();
         $x->startElement('recordIdentifier');
-        $x->writeAttribute('source', 'Relaric');
+        $x->writeAttribute('source', 'RelaRiC');
         $x->text($unit->description_identifier ?? $unit->id);
         $x->endElement();
-        $x->writeElement('recordOrigin', 'Exported from Relaric.');
+        $x->writeElement('recordOrigin', 'Exported from RelaRiC.');
         $x->startElement('languageOfCataloging');
         $x->startElement('languageTerm');
         $x->writeAttribute('type', 'code');

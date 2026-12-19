@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a file or image shown on the institution's public site, kept in an OCFL object of its own: an
+// RelaRiC - a file or image shown on the institution's public site, kept in an OCFL object of its own: an
 // article's attachment, cover or picture, or a landing page's image (Heratio's public blog and landing-page uploads;
 // roadmap phase 20a).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

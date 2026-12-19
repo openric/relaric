@@ -1,11 +1,11 @@
-{{-- Relaric - AI: the gateway, the institution's settings and this month's calls (Heratio's AI services and governance pages; roadmap phase 17a). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - AI: the gateway, the institution's settings and this month's calls (Heratio's AI services and governance pages; roadmap phase 17a). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('AI'))
 @section('content')
     <h1>{{ __('AI') }}</h1>
     @if(session('status'))<p role="status">{{ session('status') }}</p>@endif
     @if($errors->any())<p class="error" role="alert">{{ $errors->first() }}</p>@endif
-    <p>{{ __('Every model Relaric asks is reached through the AHG AI gateway. What a model says is never written to a description: it becomes a proposal, which a person accepts, corrects or rejects. Every call is kept in a log of inferences that is chained and signed, so it cannot be changed unnoticed.') }}</p>
+    <p>{{ __('Every model RelaRiC asks is reached through the AHG AI gateway. What a model says is never written to a description: it becomes a proposal, which a person accepts, corrects or rejects. Every call is kept in a log of inferences that is chained and signed, so it cannot be changed unnoticed.') }}</p>
     <p><strong>{{ __('Now') }}:</strong> {{ $refusal ?? __('AI is on for this institution.') }}</p>
     @unless($configured)<p class="meta">{{ __('The installation needs a key for the AI gateway, with the gateway scope, as AI_GATEWAY_KEY in its .env.') }}</p>@endunless
 
@@ -45,7 +45,7 @@
             <p><label><input type="checkbox" name="chatbot_public" value="1" @checked($settings->chatbot_public)> {{ __('Offer it in the public catalogue') }}</label></p>
             <label for="ai-chat-days">{{ __('Delete a conversation so many days after its last message') }}</label><input id="ai-chat-days" name="chatbot_retention_days" type="number" min="1" max="3650" value="{{ $settings->chatbot_retention_days ?? config('workspace.ai.chat_retention_days') }}">
             <label for="ai-chat-cap">{{ __('Public questions answered with the model each day (0 stops it)') }}</label><input id="ai-chat-cap" name="chatbot_daily_cap" type="number" min="0" max="100000" value="{{ $settings->chatbot_daily_cap ?? 200 }}">
-            <label for="ai-chat-rules">{{ __('Instructions to the assistant (empty: Relaric\'s own)') }}</label>
+            <label for="ai-chat-rules">{{ __('Instructions to the assistant (empty: RelaRiC\'s own)') }}</label>
             <textarea id="ai-chat-rules" name="chatbot_instructions" rows="6" maxlength="5000" placeholder="{{ \Illuminate\Support\Str::limit(\App\Ai\Chatbot::RULES, 300) }}">{{ $settings->chatbot_instructions }}</textarea>
             <p><a href="{{ route('ai.compliance') }}">{{ __('AI register and compliance') }}</a> · <a href="{{ route('ai.answers') }}">{{ __('Flagged answers') }}</a></p>
         </fieldset>

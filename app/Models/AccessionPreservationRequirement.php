@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a preservation requirement of an accession (CAAIS 4.3).
+// RelaRiC - a preservation requirement of an accession (CAAIS 4.3).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

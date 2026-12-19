@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Export Permit Statuses.
+# RelaRiC - OpenRiC Workspace Export Permit Statuses.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/export-permit-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Export Permit Statuses"@en ;
+    dcterms:title "RelaRiC Export Permit Statuses"@en ;
     dcterms:description "Where an application for a permit to export heritage objects (NHRA s.32) stands (PSIS's sahra_permit.status)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:draft, v:pending-approval, v:approved, v:returned, v:submitted, v:issued, v:declined, v:expired, v:revoked, v:closed .

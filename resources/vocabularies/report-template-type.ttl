@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Research Report Templates.
+# RelaRiC - OpenRiC Workspace Research Report Templates.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/report-template-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Research Report Templates"@en ;
+    dcterms:title "RelaRiC Research Report Templates"@en ;
     dcterms:description "What kind of report a research report is, and the sections it starts with (Heratio's research_report.template_type and research_report_template)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:research-summary, v:genealogical, v:historical, v:source-analysis, v:finding-aid, v:custom .

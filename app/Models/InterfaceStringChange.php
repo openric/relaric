@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a change to the institution's wording of one interface string, proposed, accepted or rejected
+// RelaRiC - a change to the institution's wording of one interface string, proposed, accepted or rejected
 // (Heratio's ui_string_change; roadmap phase 17c). Written by App\Translation\InterfaceStrings.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

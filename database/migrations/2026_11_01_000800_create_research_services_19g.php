@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - research services, part 19g (roadmap phase 19, ADR 0017): the studios of a research project and
+// RelaRiC - research services, part 19g (roadmap phase 19, ADR 0017): the studios of a research project and
 // research journals, after Heratio's ahg-research: research_writing_doc, research_writing_section and
 // research_writing_version (the writing studio); research_review_comment (the review studio); research_submission,
 // research_submission_requirement and research_submission_response (the publication studio, here

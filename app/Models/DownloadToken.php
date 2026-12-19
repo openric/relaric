@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a time-limited download of a paid digital item (Heratio's ahg_download_token; roadmap phase 19a). Only its hash is kept.
+// RelaRiC - a time-limited download of a paid digital item (Heratio's ahg_download_token; roadmap phase 19a). Only its hash is kept.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

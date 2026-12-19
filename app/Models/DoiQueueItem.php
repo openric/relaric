@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - something to ask of DataCite for a unit's DOI, waiting its turn (Heratio's ahg_doi_queue; roadmap phase 20c).
+// RelaRiC - something to ask of DataCite for a unit's DOI, waiting its turn (Heratio's ahg_doi_queue; roadmap phase 20c).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

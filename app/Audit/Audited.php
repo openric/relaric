@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - audit every create, change and removal of a model.
+// RelaRiC - audit every create, change and removal of a model.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

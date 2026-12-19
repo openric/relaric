@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a vendor: an authority record the institution sends records to for a service, with its vendor
+// RelaRiC - a vendor: an authority record the institution sends records to for a service, with its vendor
 // profile after Heratio's ahg_vendors (roadmap phase 22d). Its names, contact points and relations are the agent's;
 // its bank details are encrypted, as Heratio encrypts them.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

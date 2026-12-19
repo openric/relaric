@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Mention States.
+# RelaRiC - OpenRiC Workspace Mention States.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/mention-state/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Mention States"@en ;
+    dcterms:title "RelaRiC Mention States"@en ;
     dcterms:description "Where the review of a name a description mentions stands (Heratio's ahg_mention.state)."@en ;
     dcterms:issued "2026-11-04"^^xsd:date ;
     skos:hasTopConcept v:pending, v:linked, v:parked, v:rejected, v:new-record-created .

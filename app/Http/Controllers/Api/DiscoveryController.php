@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the OpenRiC read API, Core Discovery profile 0.7.2 (spec 0.61.13).
+// RelaRiC - the OpenRiC read API, Core Discovery profile 0.7.2 (spec 0.61.13).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //
@@ -55,7 +55,7 @@ class DiscoveryController extends Controller
         $institution = $this->institution($request);
 
         return $this->json([
-            'name' => 'Relaric: '.$institution->name,
+            'name' => 'RelaRiC: '.$institution->name,
             'version' => trim((string) @file_get_contents(base_path('VERSION'))) ?: 'unknown',
             'description' => 'The published archival descriptions, authority records and repositories of '.$institution->name.', as RiC-O 1.1 in OpenRiC JSON-LD.',
             'openric_conformance' => ['spec_version' => config('workspace.openric_spec_version'), 'profiles' => self::PROFILES],

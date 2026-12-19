@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Vendor Service Types.
+# RelaRiC - OpenRiC Workspace Vendor Service Types.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/vendor-service-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Vendor Service Types"@en ;
+    dcterms:title "RelaRiC Vendor Service Types"@en ;
     dcterms:description "The work a vendor does on records (Heratio's ahg_vendor_service_types)."@en ;
     dcterms:issued "2026-11-03"^^xsd:date ;
     skos:hasTopConcept v:conservation, v:restoration, v:framing, v:digitisation, v:photography, v:binding, v:cleaning, v:pest-treatment, v:storage-materials, v:transport, v:valuation, v:insurance, v:mounting, v:deacidification, v:encapsulation, v:other .

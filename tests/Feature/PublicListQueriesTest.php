@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the public list decides what may be read without asking the database once per record, found by
+// RelaRiC - the public list decides what may be read without asking the database once per record, found by
 // the capacity test (roadmap R1): the catalogue home had made 10,702 queries for the 980 demonstration records.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

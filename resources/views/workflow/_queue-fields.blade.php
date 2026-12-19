@@ -1,4 +1,4 @@
-{{-- Relaric - the fields of a work queue (Heratio's ahg_workflow_queue). Needs $q (or null), $p. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - the fields of a work queue (Heratio's ahg_workflow_queue). Needs $q (or null), $p. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); gap: 0 1rem">
     <div><label for="{{ $p }}-name">{{ __('Name') }}</label><input id="{{ $p }}-name" name="name" required maxlength="100" value="{{ $q?->name }}"></div>
     <div><label for="{{ $p }}-slug">{{ __('Short name') }}</label><input id="{{ $p }}-slug" name="slug" maxlength="100" value="{{ $q?->slug }}"></div>

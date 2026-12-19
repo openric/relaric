@@ -9,7 +9,7 @@
  *
  * Licensed under the GNU Affero General Public License v3 or later.
  *
- * Relaric - ported from Heratio, packages/ahg-core/src/Controllers/AltTextController.php and
+ * RelaRiC - ported from Heratio, packages/ahg-core/src/Controllers/AltTextController.php and
  * src/Services/AltTextService.php at commit 011766951 (governance/CODE_PROVENANCE.md; PSIS
  * ahgAccessibilityPlugin): the worklist of images without alternative text in a working language,
  * paginated, with the coverage figure, and saving one image's text, a blank one clearing it.

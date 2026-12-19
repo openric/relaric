@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - rules and mandates in full (roadmap step 12d, ADR 0018): a rule's status (draft, in force,
+// RelaRiC - rules and mandates in full (roadmap step 12d, ADR 0018): a rule's status (draft, in force,
 // amended, repealed), its history, RiC-O 1.1's relations of a rule to the agent that issued it, the agent that enforces
 // it and the record that carries its text, rules amending and superseding one another, and the rule a retention
 // schedule is issued under.

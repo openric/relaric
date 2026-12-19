@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace DOI Queue Statuses.
+# RelaRiC - OpenRiC Workspace DOI Queue Statuses.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/doi-queue-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric DOI Queue Statuses"@en ;
+    dcterms:title "RelaRiC DOI Queue Statuses"@en ;
     dcterms:description "Where a request to DataCite waiting in the DOI queue stands (Heratio's ahg_doi_queue.status)."@en ;
     dcterms:issued "2026-11-04"^^xsd:date ;
     skos:hasTopConcept v:pending, v:processing, v:completed, v:failed .

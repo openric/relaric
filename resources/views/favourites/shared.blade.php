@@ -1,4 +1,4 @@
-{{-- Relaric - a folder of favourites opened by its link (Heratio's shared folder view; roadmap phase 19a). Shows only what the public may read. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - a folder of favourites opened by its link (Heratio's shared folder view; roadmap phase 19a). Shows only what the public may read. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.public')
 @section('title', $folder->name)
 @section('content')

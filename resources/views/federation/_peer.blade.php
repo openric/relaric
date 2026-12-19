@@ -1,4 +1,4 @@
-{{-- Relaric - the fields of a federation peer (roadmap phase 16a). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - the fields of a federation peer (roadmap phase 16a). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 <label for="{{ $x }}-name">{{ __('Name') }}</label><input id="{{ $x }}-name" name="name" value="{{ $p?->name }}" required>
 <label for="{{ $x }}-type">{{ __('Kind') }}</label><select id="{{ $x }}-type" name="type">@foreach($types as $t)<option value="{{ $t->notation }}" @selected($p?->type_id === $t->id)>{{ $t->label($lang) }}</option>@endforeach</select>
 <label for="{{ $x }}-inst">{{ __('The institution, where it is on this installation') }}</label><select id="{{ $x }}-inst" name="peer_institution_id"><option value="">-</option>@foreach($institutions as $i)<option value="{{ $i->id }}" @selected($p?->peer_institution_id === $i->id)>{{ $i->name }}</option>@endforeach</select>

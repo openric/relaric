@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a record cited, in which format (Heratio's research_citation_log; roadmap phase 19c).
+// RelaRiC - a record cited, in which format (Heratio's research_citation_log; roadmap phase 19c).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

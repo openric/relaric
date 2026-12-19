@@ -1,4 +1,4 @@
-{{-- Relaric - a project's field alerts (Heratio's living field alerts; roadmap phase 19i): the works it watches, and news of them. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - a project's field alerts (Heratio's living field alerts; roadmap phase 19i): the works it watches, and news of them. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Field alerts').': '.$project->title)
 @section('content')

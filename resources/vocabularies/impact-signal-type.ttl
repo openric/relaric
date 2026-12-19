@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Impact Signal Types.
+# RelaRiC - OpenRiC Workspace Impact Signal Types.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/impact-signal-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Impact Signal Types"@en ;
+    dcterms:title "RelaRiC Impact Signal Types"@en ;
     dcterms:description "What kind of sign of impact a published output has had (Heratio's ImpactTrackingService::TYPES)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:citation, v:mention, v:dataset-reuse, v:policy, v:other .

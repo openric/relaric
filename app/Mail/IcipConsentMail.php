@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a community's consent to a record ending soon, or ended (openric/workspace#19), after Heratio's
+// RelaRiC - a community's consent to a record ending soon, or ended (openric/workspace#19), after Heratio's
 // ahg:icip-check-expiry. A WorkspaceMail, sent through Outbox, in the recipient's language, to an account of the
 // institution only.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

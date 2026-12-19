@@ -1,4 +1,4 @@
-{{-- Relaric - an entity's own fields, shown on its page, with the way to change them (roadmap phase 22b). Needs $entity and $kind; $public shows only what the public sees. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - an entity's own fields, shown on its page, with the way to change them (roadmap phase 22b). Needs $entity and $kind; $public shows only what the public sees. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @php($cfValues = app(\App\CustomFields\CustomFields::class)->values($entity)->filter(fn ($vs) => $vs->first()->definition->is_active && (! ($public ?? false) || $vs->first()->definition->is_visible_public)))
 @if($cfValues->isNotEmpty() || (! ($public ?? false) && \App\Models\CustomFieldDefinition::where(['institution_id' => $entity->institution_id, 'entity_table' => $entity->getTable(), 'is_active' => true])->exists()))
     <section aria-labelledby="cf-heading"><h2 id="cf-heading">{{ __('More about it') }} @include('description._ric', ['term' => null])</h2>

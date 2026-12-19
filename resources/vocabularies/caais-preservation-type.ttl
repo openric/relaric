@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace CAAIS Preservation Requirement Types.
+# RelaRiC - OpenRiC Workspace CAAIS Preservation Requirement Types.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/caais-preservation-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric CAAIS Preservation Requirement Types"@en ;
+    dcterms:title "RelaRiC CAAIS Preservation Requirement Types"@en ;
     dcterms:description "CAAIS 4.3.1 preservation requirement type, the examples CAAIS 1.0 gives, as Heratio seeds them."@en ;
     dcterms:issued "2026-10-29"^^xsd:date ;
     skos:hasTopConcept v:physical-condition, v:conservation, v:supplies, v:labour, v:software-dependency, v:technical-access .

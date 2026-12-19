@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the rights report (WS-007, roadmap phase 2), after Heratio's (ahg-extended-rights: getReportData,
+// RelaRiC - the rights report (WS-007, roadmap phase 2), after Heratio's (ahg-extended-rights: getReportData,
 // exportReportCsv): rights in force by statement, licence and basis; Labels applied; rights holders; and the units of
 // description and instantiations with no right in force. Each list exports as CSV.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

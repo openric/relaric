@@ -1,4 +1,4 @@
-{{-- Relaric - security clearance: levels, compartments, accounts' clearances, requests and classified records (Heratio's security clearance dashboard; roadmap phase 18c). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - security clearance: levels, compartments, accounts' clearances, requests and classified records (Heratio's security clearance dashboard; roadmap phase 18c). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Security clearance'))
 @section('content')

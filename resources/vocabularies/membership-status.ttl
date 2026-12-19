@@ -1,4 +1,4 @@
-# Relaric - OpenRiC Workspace Membership Statuses.
+# RelaRiC - OpenRiC Workspace Membership Statuses.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/membership-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "Relaric Membership Statuses"@en ;
+    dcterms:title "RelaRiC Membership Statuses"@en ;
     dcterms:description "Where an invitation to a research workspace stands (Heratio's research_workspace_member.status)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:pending, v:accepted, v:declined, v:removed .

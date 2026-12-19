@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the mail the Workspace sent, and the addresses it holds back (roadmap phase 7).
+// RelaRiC - the mail the Workspace sent, and the addresses it holds back (roadmap phase 7).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

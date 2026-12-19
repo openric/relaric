@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the deployment check (roadmap phase 23): refuses a production configuration that is unsafe.
+// RelaRiC - the deployment check (roadmap phase 23): refuses a production configuration that is unsafe.
 // After the pre-deployment checklist of Heratio's docs/security.md, made a command so deploy/deploy.sh runs it. An
 // installation may waive a check by name in WORKSPACE_PREFLIGHT_WAIVE (comma-separated), as a demonstration instance
 // that sends no mail waives "mail"; a waived check is still shown.

@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a proposed agent or place made a mention under review (roadmap phase 17b2), after Heratio's
+// RelaRiC - a proposed agent or place made a mention under review (roadmap phase 17b2), after Heratio's
 // PromoteToMentionService: its context is derived from the text the name stands in (the unit's description and the
 // transcripts of its pages, the text names are found in), with the unit's other proposed names, dates and places and
 // the institution's words of role; then its candidates are generated and scored. A name found by spaCy keeps the exact

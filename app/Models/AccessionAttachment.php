@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a file attached to an accession (PSIS's and Heratio's accession_attachment): the file, kept by its
+// RelaRiC - a file attached to an accession (PSIS's and Heratio's accession_attachment): the file, kept by its
 // SHA-256 through FileStore, its category and description.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

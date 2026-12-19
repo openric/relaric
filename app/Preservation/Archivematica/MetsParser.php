@@ -22,7 +22,7 @@
  * You should have received a copy of the GNU Affero General Public License
  * along with Heratio. If not, see <https://www.gnu.org/licenses/>.
  *
- * Relaric - copied from Heratio, packages/ahg-archivematica/src/Services/Mets/MetsParser.php at commit
+ * RelaRiC - copied from Heratio, packages/ahg-archivematica/src/Services/Mets/MetsParser.php at commit
  * 9e3100a6a (governance/CODE_PROVENANCE.md, roadmap phase 15d, ADR 0022). Changed: its namespace, and the Workspace's code style (Pint).
  */
 

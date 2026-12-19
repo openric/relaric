@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - the catalogue's assistant and AI compliance (roadmap phase 17f), after Heratio's ahg-ai-chatbot
+// RelaRiC - the catalogue's assistant and AI compliance (roadmap phase 17f), after Heratio's ahg-ai-chatbot
 // and ahg-ai-compliance: the public assistant exists only where offered; it answers from published records, cited and
 // linked, never a draft, with personal information masked before the model sees it and the call kept in the log of
 // inferences; with nothing to answer from it asks no model; an answer not found in its sources is said to be so; staff

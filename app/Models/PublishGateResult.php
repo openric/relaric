@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - one evaluation of a publish gate rule on a description (PSIS's ahg_publish_gate_result), kept as
+// RelaRiC - one evaluation of a publish gate rule on a description (PSIS's ahg_publish_gate_result), kept as
 // its history.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

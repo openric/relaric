@@ -1,6 +1,6 @@
 <?php
 
-// Relaric - a way to carry files of one format into another, by a tool, with what it loses (Heratio's
+// RelaRiC - a way to carry files of one format into another, by a tool, with what it loses (Heratio's
 // preservation_migration_pathway; roadmap phase 15c).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

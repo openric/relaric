@@ -1,11 +1,11 @@
-{{-- Relaric - sent mail and held addresses (roadmap phase 7). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - sent mail and held addresses (roadmap phase 7). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Email'))
 @section('content')
     @php($lang = \App\Support\Vocab::languages())
     <h1>{{ __('Email') }}</h1>
     @if(session('status'))<p role="status">{{ session('status') }}</p>@endif
-    <p>{{ __('What Relaric sent to the accounts of the institution. An address that bounces, or whose owner marks a message as spam, is held: nothing more is sent to it until the hold is lifted.') }}</p>
+    <p>{{ __('What RelaRiC sent to the accounts of the institution. An address that bounces, or whose owner marks a message as spam, is held: nothing more is sent to it until the hold is lifted.') }}</p>
     <h2>{{ __('Held addresses') }}</h2>
     @if($held->isEmpty())
         <p>{{ __('None.') }}</p>
