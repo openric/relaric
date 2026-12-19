@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the data of a record set's name-first explorer (roadmap phase 27): its units, and every name they
+// Relaric - the data of a record set's name-first explorer (roadmap phase 27): its units, and every name they
 // carry, from the catalogue's own relations (names, places, subjects and activities) and from the names proposed from
 // their text, spellings grouped as one, in the shape of Heratio's ExplorerDataService (heratio v1.166.17), so a Heratio
 // export and a Workspace explorer read the same: records {id, title, ref, date, url, ents, img?, text?, textUrl?} and

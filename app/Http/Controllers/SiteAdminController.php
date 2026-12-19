@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - editing the institution's public site (roadmap phase 20a), after Heratio's StaticPageController,
+// Relaric - editing the institution's public site (roadmap phase 20a), after Heratio's StaticPageController,
 // BlogAdminController and LandingPageController: static pages in each language, articles with their attachments, links
 // and comments, pictures for them, and landing pages built of blocks; and each user's own dashboards, built the same way.
 // Who may publish edits the site; a dashboard only its owner.

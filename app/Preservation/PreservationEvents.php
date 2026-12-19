@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - what is done to each file, kept as PREMIS 3 events (roadmap phase 15a), after Heratio's
+// Relaric - what is done to each file, kept as PREMIS 3 events (roadmap phase 15a), after Heratio's
 // ahg-preservation PreservationService::logEvent: the event, its outcome and detail, and the agent that did it, a person
 // or the software and its version. A file's own model events record its ingestion or creation, the digest worked out at
 // once and its virus check, and its deletion; fixity checks, format identification and metadata extraction record theirs

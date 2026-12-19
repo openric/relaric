@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - export an authority record as EAC-CPF 2010 (revised), as Heratio does.
+// Relaric - export an authority record as EAC-CPF 2010 (revised), as Heratio does.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - sign out an account that was disabled during its session, and send one that must have two-factor
+// Relaric - sign out an account that was disabled during its session, and send one that must have two-factor
 // sign-in and is past its days of grace to set it up before anything else (roadmap phase 12b).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

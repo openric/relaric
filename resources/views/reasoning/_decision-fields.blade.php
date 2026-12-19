@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - a decision's fields (Heratio's research_decision_log; roadmap phase 19i). Needs $d (or null), $x, $types. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - a decision's fields (Heratio's research_decision_log; roadmap phase 19i). Needs $d (or null), $x, $types. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @php($lang = \App\Support\Vocab::languages())
 <label for="{{ $x }}-sum">{{ __('What was decided') }}</label> <input id="{{ $x }}-sum" name="summary" required size="60" value="{{ $d?->summary }}">
 <label for="{{ $x }}-type">{{ __('Kind') }}</label> <select id="{{ $x }}-type" name="decision_type">@foreach($types as $t)<option value="{{ $t->notation }}" @selected(($d?->decisionType->notation ?? 'other') === $t->notation)>{{ $t->label($lang) }}</option>@endforeach</select><br>

@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - privacy in the catalogue (roadmap phase 18b, ADR 0016), after Heratio's ahg-privacy: scans of a
+// Relaric - privacy in the catalogue (roadmap phase 18b, ADR 0016), after Heratio's ahg-privacy: scans of a
 // record for personal information (ahg_pii_scan_report, with ahg_pii_finding_embedded's findings in files' metadata
 // kept among its findings), the fields of a description redacted for the public (information_object_privacy_field),
 // and where files must be screened before the public receives them (Heratio's settings privacy_screening_repositories

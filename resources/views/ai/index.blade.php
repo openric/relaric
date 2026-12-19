@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - AI: the gateway, the institution's settings and this month's calls (Heratio's AI services and governance pages; roadmap phase 17a). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - AI: the gateway, the institution's settings and this month's calls (Heratio's AI services and governance pages; roadmap phase 17a). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('AI'))
 @section('content')

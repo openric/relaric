@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - add or change a workflow and its steps (Heratio's create and edit workflow). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - add or change a workflow and its steps (Heratio's create and edit workflow). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', $workflow ? $workflow->name : __('Add a workflow'))
 @section('content')

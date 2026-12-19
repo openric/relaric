@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - a reviewer's attestation that they know how to review AI output (roadmap phase 17f, after Heratio's ai_operator_attestation; EU AI Act article 14 on automation bias). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - a reviewer's attestation that they know how to review AI output (roadmap phase 17f, after Heratio's ai_operator_attestation; EU AI Act article 14 on automation bias). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Reviewing AI output'))
 @section('content')

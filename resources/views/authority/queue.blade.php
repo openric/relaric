@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the names to resolve to authority records and places (Heratio's authority resolution queue; roadmap phase 17b2). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the names to resolve to authority records and places (Heratio's authority resolution queue; roadmap phase 17b2). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Names to resolve'))
 @section('content')

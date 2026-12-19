@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - move the files kept before OCFL into the OCFL storage root (roadmap phase 15b, ADR 0022).
+// Relaric - move the files kept before OCFL into the OCFL storage root (roadmap phase 15b, ADR 0022).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

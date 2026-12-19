@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the National Archives of Zimbabwe pack: closure periods and protected records, research permits,
+// Relaric - the National Archives of Zimbabwe pack: closure periods and protected records, research permits,
 // records schedules and transfers (roadmap phase 18e, ADR 0016).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

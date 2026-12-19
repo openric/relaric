@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a page built of blocks: one of the institution's public landing pages, its default the catalogue's
+// Relaric - a page built of blocks: one of the institution's public landing pages, its default the catalogue's
 // home, or a user's own dashboard (Heratio's atom_landing_page; roadmap phase 20a).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

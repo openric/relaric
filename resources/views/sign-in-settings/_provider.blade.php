@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - an identity provider's fields (AtoM's arOidcPlugin provider settings). Needs $p (or null), $x, $matches, $roles. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - an identity provider's fields (AtoM's arOidcPlugin provider settings). Needs $p (or null), $x, $matches, $roles. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @php($lang = \App\Support\Vocab::languages())
 <label for="{{ $x }}-label">{{ __('Name on the button, after "Sign in with"') }}</label><input id="{{ $x }}-label" name="label" value="{{ $p?->label }}" required maxlength="100">
 <label for="{{ $x }}-issuer">{{ __('Issuer address') }}</label><input id="{{ $x }}-issuer" name="issuer_url" value="{{ $p?->issuer_url }}" required placeholder="https://login.microsoftonline.com/&lt;tenant&gt;/v2.0">

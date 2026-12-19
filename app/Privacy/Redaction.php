@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the fields of a unit of description redacted for the public (roadmap phase 18b, ADR 0016).
+// Relaric - the fields of a unit of description redacted for the public (roadmap phase 18b, ADR 0016).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

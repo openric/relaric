@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - rules and mandates in full (roadmap step 12d): a new rule asks for its number, status, dates and
+// Relaric - rules and mandates in full (roadmap step 12d): a new rule asks for its number, status, dates and
 // history; it is related to the agent that issued it, the agent that enforces it, the record that carries its text, and
 // the rules it amends and supersedes, as RiC-O 1.1 says the first three and the extension ontology the last two; a
 // mandate's relation cites its section as its basis; and a retention schedule names the rule it is issued under, the

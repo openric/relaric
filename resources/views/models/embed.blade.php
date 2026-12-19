@@ -1,5 +1,5 @@
 <!doctype html>
-{{-- OpenRiC Workspace - a published 3D model alone, to embed in another page (roadmap phase 21, after Heratio's ahg-3d-model embed view). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - a published 3D model alone, to embed in another page (roadmap phase 21, after Heratio's ahg-3d-model embed view). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 <html lang="{{ str_replace('_', '-', app()->getLocale()) }}">
 <head>
     <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">

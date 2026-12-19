@@ -1,4 +1,4 @@
-// OpenRiC Workspace - the V0.1 demonstration scenario's main steps by keyboard alone (roadmap R1 hardening; WCAG 2.1.1
+// Relaric - the V0.1 demonstration scenario's main steps by keyboard alone (roadmap R1 hardening; WCAG 2.1.1
 // keyboard, 2.1.2 no keyboard trap, 2.4.1 bypass blocks, 2.4.7 focus visible): sign in, skip to the content, search,
 // open a record, change a value of its description and save it, publish it, and sign out, with no mouse; at every
 // stop the focused element is visible and shows a focus indicator. Choosing a file to upload is left out: it opens the

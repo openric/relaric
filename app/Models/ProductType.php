@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - what the shop sells of a record: a download, a print or a licence (Heratio's ahg_product_type; roadmap phase 19a).
+// Relaric - what the shop sells of a record: a download, a print or a licence (Heratio's ahg_product_type; roadmap phase 19a).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

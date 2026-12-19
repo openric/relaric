@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a time-limited link that opens one record to someone outside the institution (Heratio's information_object_share_token; roadmap phase 19a). Only the token's hash is kept.
+// Relaric - a time-limited link that opens one record to someone outside the institution (Heratio's information_object_share_token; roadmap phase 19a). Only the token's hash is kept.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

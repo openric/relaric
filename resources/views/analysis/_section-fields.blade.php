@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - a report section's fields (roadmap phase 19i). Needs $s (or null), $x, $sectionTypes, $bibliographies, $collections. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - a report section's fields (roadmap phase 19i). Needs $s (or null), $x, $sectionTypes, $bibliographies, $collections. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @php($lang = \App\Support\Vocab::languages())
 <label for="{{ $x }}-type">{{ __('Kind') }}</label> <select id="{{ $x }}-type" name="section_type">@foreach($sectionTypes as $c)<option value="{{ $c->notation }}" @selected(($s?->sectionType->notation ?? 'text') === $c->notation)>{{ $c->label($lang) }}</option>@endforeach</select>
 <label for="{{ $x }}-title">{{ __('Title') }}</label> <input id="{{ $x }}-title" name="title" size="40" value="{{ $s?->title }}"><br>

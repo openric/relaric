@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a check of a researcher's identity or affiliation (Heratio's research_verification; roadmap phase 19b).
+// Relaric - a check of a researcher's identity or affiliation (Heratio's research_verification; roadmap phase 19b).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

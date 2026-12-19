@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the public catalogue's search of the union catalogue (Heratio's union catalogue; roadmap phase 16b). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the public catalogue's search of the union catalogue (Heratio's union catalogue; roadmap phase 16b). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.public')
 @section('title', $query !== '' ? __('Union catalogue: :query', ['query' => $query]) : __('Union catalogue'))
 @section('content')

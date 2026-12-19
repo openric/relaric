@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - time-limited links that open one record to someone outside the institution (roadmap phase 19a,
+// Relaric - time-limited links that open one record to someone outside the institution (roadmap phase 19a,
 // ADR 0017).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a community's consent to a record, for Indigenous cultural and intellectual property, and what
+// Relaric - a community's consent to a record, for Indigenous cultural and intellectual property, and what
 // follows when it ends, after Heratio's icip_consent and ahg:icip-check-expiry (openric/workspace#19).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

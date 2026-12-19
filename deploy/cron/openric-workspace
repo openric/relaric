@@ -1,4 +1,4 @@
-# OpenRiC Workspace - the Laravel scheduler, which runs the background jobs (roadmap phase 5).
+# Relaric - the Laravel scheduler, which runs the background jobs (roadmap phase 5).
 #
 # Install on the live host as root:
 #   cp deploy/cron/openric-workspace /etc/cron.d/openric-workspace

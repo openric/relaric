@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - duplicate archival descriptions found, reviewed and merged (roadmap phase 22b), after Heratio's
+// Relaric - duplicate archival descriptions found, reviewed and merged (roadmap phase 22b), after Heratio's
 // ahg-dedupe (ahg_duplicate_rule, ahg_duplicate_detection, ahg_merge_log); a merged unit, like a merged agent, keeps
 // its IRI and points to the unit it was merged into.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

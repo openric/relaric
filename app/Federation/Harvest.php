@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - OAI-PMH harvest of a peer (roadmap phase 16b), after Heratio's ahg-federation HarvestClient and
+// Relaric - OAI-PMH harvest of a peer (roadmap phase 16b), after Heratio's ahg-federation HarvestClient and
 // HarvestService: a peer's records listed by ListRecords, page after page by resumption token, from its last harvest
 // unless a full one is asked for; each record in Dublin Core taken in as a draft unit of description in the repository
 // the peer's records are kept in, mapped as Heratio maps it (title, description as scope and content, rights as

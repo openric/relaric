@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the Graph Traversal profile (0.6.0): the subgraph around an entity, every relation, the relations
+// Relaric - the Graph Traversal profile (0.6.0): the subgraph around an entity, every relation, the relations
 // of one entity, and the hierarchy of a unit of description or a place (roadmap phase 23b).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

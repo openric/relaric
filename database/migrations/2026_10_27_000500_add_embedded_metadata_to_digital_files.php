@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - what a file says of itself: EXIF, IPTC, XMP and PDF metadata read with exiftool (roadmap phase 5).
+// Relaric - what a file says of itself: EXIF, IPTC, XMP and PDF metadata read with exiftool (roadmap phase 5).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

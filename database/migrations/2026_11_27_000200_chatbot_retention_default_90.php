@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the catalogue assistant's conversations are kept 90 days by default again (Dr Johan Pieterse,
+// Relaric - the catalogue assistant's conversations are kept 90 days by default again (Dr Johan Pieterse,
 // 27 November 2026), the period configurable with AI_CHAT_RETENTION_DAYS; v0.0.170 had made the column's default 30.
 // No institution's saved period changes.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

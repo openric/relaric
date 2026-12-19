@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a proposal for a record, sent through the API, waiting for review (ADR 0007).
+// Relaric - a proposal for a record, sent through the API, waiting for review (ADR 0007).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - ways into the collection (roadmap phase 17d1), after Heratio's ahg-semantic-search ThemeService,
+// Relaric - ways into the collection (roadmap phase 17d1), after Heratio's ahg-semantic-search ThemeService,
 // PlaceService, PersonService, GenreService, TimelineService and ExploreCollectionController: the subjects under which
 // most published units sit (its themes), the places they are of or about, the people and organisations who made or
 // gathered them, their documentary forms (genres), and how they spread over time by century and decade; each a way in,

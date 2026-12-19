@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the rights in force and the Local Contexts Labels of a unit or an instantiation, in the public catalogue (WS-007, roadmap phase 2). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the rights in force and the Local Contexts Labels of a unit or an instantiation, in the public catalogue (WS-007, roadmap phase 2). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 {{-- Needs $subject, $view (ExportView, the public); optional $compact (one line, for a file). --}}
 @php($public = new \App\Rights\PublicRights($view))
 @php($rights = $public->rights($subject))

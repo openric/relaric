@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a saved view of a 3D model, a reader's own or published by staff (roadmap phase 21, 3D objects; Heratio's object_3d_camera_bookmark).
+// Relaric - a saved view of a 3D model, a reader's own or published by staff (roadmap phase 21, 3D objects; Heratio's object_3d_camera_bookmark).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

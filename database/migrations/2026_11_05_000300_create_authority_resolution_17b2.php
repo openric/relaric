@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - authority resolution (roadmap phase 17b2), after Heratio's ahg-authority-resolution: a name a
+// Relaric - authority resolution (roadmap phase 17b2), after Heratio's ahg-authority-resolution: a name a
 // description mentions, proposed as an agent or a place (by spaCy or through the API), is a mention with the context
 // it stands in (the passage, the other names, dates and places near it, the words of role around it); the authority
 // records and places it may be are its candidates, ranked by name and by evidence (dates, places, relations, roles,

@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the Help Center (roadmap phase 20b), after Heratio's ahg-help: the guides that ship with the
+// Relaric - the Help Center (roadmap phase 20b), after Heratio's ahg-help: the guides that ship with the
 // Workspace in docs/help, each read into an article with its sections for searching, the articles one links to (from
 // its text, or added by hand), and a record of what was last read in, so the library is read again when the files change.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

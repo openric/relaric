@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the fields of a migration pathway (roadmap phase 15c). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the fields of a migration pathway (roadmap phase 15c). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 <label for="{{ $x }}-from">{{ __('From the PRONOM format') }}</label><input id="{{ $x }}-from" name="source_puid" value="{{ $p?->source_puid }}" required placeholder="fmt/40">
 <label for="{{ $x }}-to">{{ __('Into the PRONOM format') }}</label><input id="{{ $x }}-to" name="target_puid" value="{{ $p?->target_puid }}" required placeholder="fmt/354">
 <label for="{{ $x }}-tool">{{ __('Tool') }}</label><select id="{{ $x }}-tool" name="tool">@foreach($choices['conversion-tool'] as $c)<option value="{{ $c->notation }}" @selected($p?->tool_id === $c->id)>{{ $c->label($lang) }}</option>@endforeach</select>

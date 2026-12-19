@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a reproduction made, delivered to the researcher (Heratio's research_reproduction_file; roadmap phase 19c). Only the download token's hash is kept.
+// Relaric - a reproduction made, delivered to the researcher (Heratio's research_reproduction_file; roadmap phase 19c). Only the download token's hash is kept.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

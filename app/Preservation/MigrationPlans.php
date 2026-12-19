@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - migration plans (roadmap phase 15c, ADR 0022), after Heratio's ahg-preservation migration plans: the
+// Relaric - migration plans (roadmap phase 15c, ADR 0022), after Heratio's ahg-preservation migration plans: the
 // institution's files of one format, or those of a repository or a unit and what it includes, carried into another
 // format by a migration pathway. A plan is drawn up, approved by someone other than who drew it up, and run in the
 // background, at once or from its scheduled start; each file's migration is a conversion and a PREMIS migration event,

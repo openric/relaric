@@ -1,7 +1,7 @@
 <?php
 
 /*
- * OpenRiC Workspace - repatriation in the public catalogue (roadmap phase 17d2), copied from Heratio,
+ * Relaric - repatriation in the public catalogue (roadmap phase 17d2), copied from Heratio,
  * packages/ahg-semantic-search/src/Controllers/RepatriationDashboardController.php (index, json),
  * VirtualReturnController.php (show), RepatriationKnowledgeController.php (form, contribute),
  * PublicClaimLodgeController.php (form, submit, thanks, with its hidden field and its three seconds) and

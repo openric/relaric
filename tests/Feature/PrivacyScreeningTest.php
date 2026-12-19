@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - privacy in the catalogue (roadmap phase 18b, ADR 0016): the scanner finds personal information
+// Relaric - privacy in the catalogue (roadmap phase 18b, ADR 0016): the scanner finds personal information
 // by pattern (and checks a South African identity number), a scan reads a record's description, its files' embedded
 // metadata and their transcripts, a field redacted for the public is redacted wherever the public reads it, and where
 // screening is required a record's files wait until a scan of every file found nothing or a person released them.

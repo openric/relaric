@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the displaced-heritage register for staff (roadmap phase 17d3), after Heratio's displaced-heritage (ahg-semantic-search): each traced description, a step from registering a repatriation claim. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the displaced-heritage register for staff (roadmap phase 17d3), after Heratio's displaced-heritage (ahg-semantic-search): each traced description, a step from registering a repatriation claim. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Displaced heritage register'))
 @section('content')

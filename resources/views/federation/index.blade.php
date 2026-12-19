@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - federation: what the institution shares, its peers and its federated searches (Heratio's ahg-federation; roadmap phase 16a). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - federation: what the institution shares, its peers and its federated searches (Heratio's ahg-federation; roadmap phase 16a). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Federation'))
 @section('content')

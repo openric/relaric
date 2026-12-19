@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a lens's result frozen to be cited (ADR 0027): what was found, as its manifest and checksum, with an IRI of its own. It holds IRIs, never the text of a description. An application object, not an archival entity.
+// Relaric - a lens's result frozen to be cited (ADR 0027): what was found, as its manifest and checksum, with an IRI of its own. It holds IRIs, never the text of a description. An application object, not an archival entity.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

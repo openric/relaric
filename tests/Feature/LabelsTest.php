@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - labels (roadmap phase 22a): Code 128 drawn by the Workspace (symbols and check worked by hand,
+// Relaric - labels (roadmap phase 22a): Code 128 drawn by the Workspace (symbols and check worked by hand,
 // and the same strings read back by zbarimg when the templates were written), QR codes, templates that must fit their
 // sheet, and sheets for a record, what is inside it and a container, each only as the account may read.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

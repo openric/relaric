@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - one's research memory (Heratio's research memory; roadmap phase 19i): what to carry forward, from every project, with suggestions from a project's decisions. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - one's research memory (Heratio's research memory; roadmap phase 19i): what to carry forward, from every project, with suggestions from a project's decisions. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Research memory'))
 @section('content')

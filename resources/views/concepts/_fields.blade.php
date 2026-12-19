@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - what a concept says in one language, and its code and broader concept. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - what a concept says in one language, and its code and broader concept. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 {{-- Needs $concept (or null), $language (or null: asked for), $choices (broader concepts), $broader (preselected, or null). --}}
 @php($text = $concept?->labels->firstWhere('language', $language))
 @php($alts = $concept ? $concept->altLabels->where('language', $language) : collect())

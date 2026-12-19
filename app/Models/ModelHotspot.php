@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a labelled point on a 3D model (roadmap phase 21, 3D objects; Heratio's object_3d_hotspot).
+// Relaric - a labelled point on a 3D model (roadmap phase 21, 3D objects; Heratio's object_3d_hotspot).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

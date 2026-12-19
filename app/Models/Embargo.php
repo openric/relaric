@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - an embargo on a unit of description and its files (Heratio's embargo; roadmap phase 13a,
+// Relaric - an embargo on a unit of description and its files (Heratio's embargo; roadmap phase 13a,
 // ADR 0015): in force from its first day to its last, or until lifted when it has none, unless lifted.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

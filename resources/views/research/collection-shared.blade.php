@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - a collection opened by its link (roadmap phase 19d). Shows only what the public may read. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - a collection opened by its link (roadmap phase 19d). Shows only what the public may read. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.public')
 @section('title', $collection->name)
 @section('content')

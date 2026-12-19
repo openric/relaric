@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - check the OCFL storage root and every object in it against OCFL 1.1 (roadmap phase 15b, ADR 0022).
+// Relaric - check the OCFL storage root and every object in it against OCFL 1.1 (roadmap phase 15b, ADR 0022).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - enter archival descriptions in a grid under a record set, imported through the dry run (PSIS's grid entry; roadmap phase 22a). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - enter archival descriptions in a grid under a record set, imported through the dry run (PSIS's grid entry; roadmap phase 22a). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Grid entry'))
 @section('content')

@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the fields of a watched folder. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the fields of a watched folder. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 <p><label for="{{ $x }}-label">{{ __('Name') }}</label> <input id="{{ $x }}-label" name="label" size="30" required value="{{ old('label', $f?->label) }}">
     <label for="{{ $x }}-path">{{ __('Folder, under the intake root') }}</label> <input id="{{ $x }}-path" name="path" size="30" required value="{{ old('path', $f?->path) }}"></p>
 <p><label for="{{ $x }}-repo">{{ __('Repository') }}</label> <select id="{{ $x }}-repo" name="repository_id">@foreach($repositories as $r)<option value="{{ $r->id }}" @selected(old('repository_id', $f?->repository_id) === $r->id)>{{ \App\Relations\EntityKinds::label($r) }}</option>@endforeach</select>

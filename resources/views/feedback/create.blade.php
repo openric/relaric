@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - feedback on the catalogue or a record (roadmap phase 19a), after Heratio's feedback form (ahg-feedback). Needs $types, $record. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - feedback on the catalogue or a record (roadmap phase 19a), after Heratio's feedback form (ahg-feedback). Needs $types, $record. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends(auth()->check() ? 'layouts.app' : 'layouts.public')
 @section('title', __('Feedback'))
 @section('content')

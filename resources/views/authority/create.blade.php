@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - a new authority record or place for a name, filled from outside authorities, each field with where it came from (Heratio's create-new with its prefill; roadmap phase 17b2). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - a new authority record or place for a name, filled from outside authorities, each field with where it came from (Heratio's create-new with its prefill; roadmap phase 17b2). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('A new record for :name', ['name' => $mention->value()]))
 @section('content')

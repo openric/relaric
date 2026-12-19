@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - after Heratio's RepatriationNotifier (ahg-semantic-search, in-app notices to administrators):
+// Relaric - after Heratio's RepatriationNotifier (ahg-semantic-search, in-app notices to administrators):
 // a new repatriation claim, or a change of its status, told to each account that manages claims (roadmap phase 17d2).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

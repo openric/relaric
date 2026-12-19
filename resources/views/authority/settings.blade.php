@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - resolving names: candidates, words of role and outside authorities (Heratio's authority resolution settings; roadmap phase 17b2). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - resolving names: candidates, words of role and outside authorities (Heratio's authority resolution settings; roadmap phase 17b2). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Resolving names'))
 @section('content')

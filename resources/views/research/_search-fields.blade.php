@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the fields of a saved search (Heratio's research_saved_search). Needs $s (or null), $p, and a query and filters for a new one. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the fields of a saved search (Heratio's research_saved_search). Needs $s (or null), $p, and a query and filters for a new one. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @php($lang = \App\Support\Vocab::languages())
 <p><label for="{{ $p }}-name">{{ __('Name') }}</label> <input id="{{ $p }}-name" name="name" required value="{{ $s?->name }}">
     <label for="{{ $p }}-query">{{ __('Words') }}</label> <input id="{{ $p }}-query" name="search_query" required value="{{ $s?->search_query ?? ($query ?? '') }}">

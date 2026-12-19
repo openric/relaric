@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - register or amend a repatriation claim (roadmap phase 17d2), after Heratio's repatriation/form (ahg-semantic-search). Needs $claim (null for a new one), $record, $statuses, $agents, $places. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - register or amend a repatriation claim (roadmap phase 17d2), after Heratio's repatriation/form (ahg-semantic-search). Needs $claim (null for a new one), $record, $statuses, $agents, $places. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', $claim ? __('Edit repatriation claim') : __('Register a repatriation claim'))
 @section('content')

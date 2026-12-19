@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - federation (roadmap phase 16a): two institutions on one installation search each other's
+// Relaric - federation (roadmap phase 16a): two institutions on one installation search each other's
 // published catalogue and neither sees the other's drafts, nor anything from one that does not share; a catalogue
 // answers a peer with a signed answer its published key verifies; a remote Workspace's signed answer is verified, its
 // key pinned on first use, cached, and refused when it later signs with another key; and a peer at a private address is

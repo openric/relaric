@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - full-text search with facets and highlighting (WS-016, roadmap phase 6, ADR 0009), after
+// Relaric - full-text search with facets and highlighting (WS-016, roadmap phase 6, ADR 0009), after
 // Heratio's ahg-search on PostgreSQL. A query takes the syntax people type into a search engine (websearch_to_tsquery):
 // words, "a phrase", -word to leave out, OR. Facets: kind, level of description, repository; a range of years.
 // Phase 25a (after docuteam context; heratio#1583): a search by the words that finds nothing shows the entries whose title

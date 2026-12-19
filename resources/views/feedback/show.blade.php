@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - one piece of feedback (roadmap phase 19a), after Heratio's feedback view and edit. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - one piece of feedback (roadmap phase 19a), after Heratio's feedback view and edit. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', $entry->subject)
 @section('content')

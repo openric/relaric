@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - federated search of catalogues that speak their own protocol (roadmap phase 16b), after Heratio's
+// Relaric - federated search of catalogues that speak their own protocol (roadmap phase 16b), after Heratio's
 // ahg-federation DSpaceConnector and AlmaConnector: a DSpace 7 or later repository by its REST discovery API (items'
 // dc.title, dc.description.abstract, dc.identifier.uri, dc.date.issued, dc.contributor.author), and an Ex Libris Alma
 // catalogue by SRU 1.2 in MARCXML (245 title, 100/110/700 author, 264/260 or 008 date, 520 summary, 001 MMS id, its

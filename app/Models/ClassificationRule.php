@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a rule that places records and captured e-mail in the file plan (roadmap phase 13c, ADR 0015).
+// Relaric - a rule that places records and captured e-mail in the file plan (roadmap phase 13c, ADR 0015).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

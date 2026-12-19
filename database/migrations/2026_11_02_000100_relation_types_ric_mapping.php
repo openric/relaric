@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the RiC-O mapping of each relation type as data (roadmap phase 23b).
+// Relaric - the RiC-O mapping of each relation type as data (roadmap phase 23b).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

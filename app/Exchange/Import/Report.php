@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - what an import did or would do, unit by unit, and every field it could not take as given (WS-015).
+// Relaric - what an import did or would do, unit by unit, and every field it could not take as given (WS-015).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

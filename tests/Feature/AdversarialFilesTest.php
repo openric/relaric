@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - adversarial tests of crafted files (roadmap R1, after the external audit of 8 November 2026):
+// Relaric - adversarial tests of crafted files (roadmap R1, after the external audit of 8 November 2026):
 // archives with links, climbing names or too many entries; SVG and HTML passed off as images; ImageMagick reading by
 // content; malformed PDF; Office documents that name an address; and XML that defines its own entities. Each test is an
 // attack that must fail; a pass is the attack refused, or made harmless.

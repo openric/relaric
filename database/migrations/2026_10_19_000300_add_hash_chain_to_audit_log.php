@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - hash chain and signatures on the audit log (ADR 0004).
+// Relaric - hash chain and signatures on the audit log (ADR 0004).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the provenance overview of a unit of description (Heratio's provenance_overview): where the
+// Relaric - the provenance overview of a unit of description (Heratio's provenance_overview): where the
 // material stands now, how it was acquired, how certain and complete its provenance is, its due diligence and summary.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

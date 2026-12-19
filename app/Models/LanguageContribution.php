@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a transcription, correction, translation or note about a record in a language, shown once reviewed and named only with consent (Heratio's language_transcription_contribution; phase 17d4).
+// Relaric - a transcription, correction, translation or note about a record in a language, shown once reviewed and named only with consent (Heratio's language_transcription_contribution; phase 17d4).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

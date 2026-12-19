@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - one call's trace: what was asked and answered, its receipt, the proposals it made and who reviewed them (Heratio's provenance trace; roadmap phase 17a). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - one call's trace: what was asked and answered, its receipt, the proposals it made and who reviewed them (Heratio's provenance trace; roadmap phase 17a). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Receipt :n', ['n' => $inference->seq]))
 @section('content')

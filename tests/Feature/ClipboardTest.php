@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the clipboard, as Heratio's: gather, remove, save under an ID, load, export; only what the reader may see.
+// Relaric - the clipboard, as Heratio's: gather, remove, save under an ID, load, export; only what the reader may see.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

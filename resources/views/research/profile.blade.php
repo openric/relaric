@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - a researcher's own page (roadmap phase 19b, ADR 0017), after Heratio's researcher registration, profile and dashboard (ahg-research). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - a researcher's own page (roadmap phase 19b, ADR 0017), after Heratio's researcher registration, profile and dashboard (ahg-research). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Researcher'))
 @section('content')

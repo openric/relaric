@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - one block of a landing page, by its type (Heratio's landing-page block partials; roadmap phase 20a). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - one block of a landing page, by its type (Heratio's landing-page block partials; roadmap phase 20a). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 {{-- Needs $block, with ->data from BlockData, and $pages (LandingPages). Every value is escaped; text blocks are Markdown with HTML stripped. --}}
 @php($type = $block->type->notation)
 @php($c = $pages->config($block))

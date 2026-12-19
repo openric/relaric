@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - an institution's choices for repatriation claims (phase 17d2): whether the public catalogue shows
+// Relaric - an institution's choices for repatriation claims (phase 17d2): whether the public catalogue shows
 // the register of claims, whether the public may lodge one,
 // and whether staff and claimants are told of them.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

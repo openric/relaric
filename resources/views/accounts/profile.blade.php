@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the signed-in account's own profile (Heratio's user profile). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the signed-in account's own profile (Heratio's user profile). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 {{-- Needs $account, $contact (?ContactPoint) and $languages (all it may translate into, from roles and its own). --}}
 @extends('layouts.app')
 @section('title', __('Profile'))

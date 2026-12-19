@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a scan of a unit of description for personal information (Heratio's ahg_pii_scan_report;
+// Relaric - a scan of a unit of description for personal information (Heratio's ahg_pii_scan_report;
 // roadmap phase 18b, ADR 0016): what it read, what it found, and the decision on the record's files.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

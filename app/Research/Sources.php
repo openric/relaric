@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - researchers' judgement of sources, proposals that two entities are one, and searches across
+// Relaric - researchers' judgement of sources, proposals that two entities are one, and searches across
 // several fonds (roadmap phase 19i, ADR 0017).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

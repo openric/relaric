@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the languages the collection is described in (roadmap phase 17d4), after Heratio's language corpus index (ahg-semantic-search). Needs $languages. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the languages the collection is described in (roadmap phase 17d4), after Heratio's language corpus index (ahg-semantic-search). Needs $languages. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.public')
 @section('title', __('Languages of the collection'))
 @section('content')

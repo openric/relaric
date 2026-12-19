@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - OAI-PMH harvest, the union catalogue and the DSpace and Alma connectors (roadmap phase 16b): a
+// Relaric - OAI-PMH harvest, the union catalogue and the DSpace and Alma connectors (roadmap phase 16b): a
 // peer's Dublin Core records harvested page by page into draft units of description in a repository of its own, mapped
 // as Heratio maps them, brought up to date and marked deleted as the peer says, each run kept; the union filled with
 // an institution's published records and a member's fetched from its union endpoint, served, and searched; and a

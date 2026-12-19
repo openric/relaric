@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - curated IIIF collections for staff (roadmap phase 14a, ADR 0014), after Heratio's
+// Relaric - curated IIIF collections for staff (roadmap phase 14a, ADR 0014), after Heratio's
 // IiifCollectionController (index, create, store, edit, update, destroy, addItems, removeItem, reorder). Who may publish
 // descriptions may curate them: a curated collection presents published records to the public.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

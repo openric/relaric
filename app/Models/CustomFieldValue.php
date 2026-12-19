@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a value of a field an institution added, after Heratio's custom_field_value (roadmap phase 22b).
+// Relaric - a value of a field an institution added, after Heratio's custom_field_value (roadmap phase 22b).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

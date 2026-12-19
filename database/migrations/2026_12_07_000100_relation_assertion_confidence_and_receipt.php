@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a model's assertion of a relation keeps the confidence the model gave it and the receipt of the
+// Relaric - a model's assertion of a relation keeps the confidence the model gave it and the receipt of the
 // call that produced it (the log of inferences, phase 17a), so the RiC-O export can carry the Inferred-Provenance
 // profile's markers (spec 0.61, section 3: openricx:confidence and openricx:inferenceReceipt).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

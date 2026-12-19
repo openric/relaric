@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - research projects, their collaborators, resources, milestones, team, outputs, clipboard,
+// Relaric - research projects, their collaborators, resources, milestones, team, outputs, clipboard,
 // export and share link, and working together: discussions, comments and presence (roadmap phase 19f, ADR 0017).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

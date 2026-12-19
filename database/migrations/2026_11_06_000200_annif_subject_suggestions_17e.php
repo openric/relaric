@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - subject suggestions by Annif (roadmap phase 17e; Dr Johan Pieterse's choice of 3 November 2026):
+// Relaric - subject suggestions by Annif (roadmap phase 17e; Dr Johan Pieterse's choice of 3 November 2026):
 // each institution names its Annif project behind the AI gateway, the vocabulary its suggestions come from, how many
 // and how sure; a suggestion is a proposed subject access point (the proposal kind subject), applied only when a
 // reviewer accepts it; accepted subjects are taught back to the project; and each trial against the subjects already

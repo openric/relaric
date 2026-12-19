@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a quote, invoice, condition report or photograph filed with a vendor transaction, kept in the
+// Relaric - a quote, invoice, condition report or photograph filed with a vendor transaction, kept in the
 // file store under its checksum (Heratio's ahg_vendor_transaction_attachments; roadmap phase 22d).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

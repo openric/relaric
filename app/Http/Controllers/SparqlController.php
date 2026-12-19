@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the public SPARQL endpoint over the published RiC-O and the graph explorer on it (roadmap phase
+// Relaric - the public SPARQL endpoint over the published RiC-O and the graph explorer on it (roadmap phase
 // 16e, ADR 0023): /sparql forwards a query, and only a query (SELECT, ASK, CONSTRUCT or DESCRIBE), to the Workspace's
 // Fuseki dataset, within a time limit, CORS-open; /sparnatural/config.ttl is Sparnatural's configuration made from the
 // OpenRiC shapes and the relation types; /api/ric/v1/sparql is the same endpoint where the SPARQL Access profile puts it, with

@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - email delivery (roadmap phase 7): the signed bounce webhook, holding an address after a hard bounce,
+// Relaric - email delivery (roadmap phase 7): the signed bounce webhook, holding an address after a hard bounce,
 // a complaint or five soft bounces, the suppression gate before each send, the sent-mail log, and lifting a hold.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

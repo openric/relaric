@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - what one edition of a kept finding aid says of a unit, under one element of description, and where it says it (ADR 0028).
+// Relaric - what one edition of a kept finding aid says of a unit, under one element of description, and where it says it (ADR 0028).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

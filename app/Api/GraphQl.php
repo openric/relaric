@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - read-only GraphQL over what the public may read (roadmap phase 22c), after Heratio's ahg-graphql
+// Relaric - read-only GraphQL over what the public may read (roadmap phase 22c), after Heratio's ahg-graphql
 // GraphqlController: no library, a fixed schema, paging clamped to 100. Changed: the query is parsed, not matched by
 // pattern, so each field asked for is answered and an unknown one is an error, as GraphQL says; and every entity comes
 // from the public catalogue, so the same clearance, publication and embargo hold as for the rest of the API (ADR 0007).

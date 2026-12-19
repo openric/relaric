@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - how an institution mints DOIs for its units of description (Heratio's ahg_doi_config; roadmap phase
+// Relaric - how an institution mints DOIs for its units of description (Heratio's ahg_doi_config; roadmap phase
 // 20c). Its DataCite account is the one its research services keep; the events token is encrypted.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

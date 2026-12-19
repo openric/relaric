@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - a page the public saw, now deleted or merged: its IRI still answers, as deprecated (Governance profile 4, ADR 0013). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - a page the public saw, now deleted or merged: its IRI still answers, as deprecated (Governance profile 4, ADR 0013). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.public')
 @section('title', __('Withdrawn'))
 @section('content')

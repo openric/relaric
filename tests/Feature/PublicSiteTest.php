@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the institution's own pages on its public site (roadmap phase 20a): static pages in each language,
+// Relaric - the institution's own pages on its public site (roadmap phase 20a): static pages in each language,
 // linked from the foot of the catalogue, their HTML stripped; articles that the public sees only once published, with
 // files served only then, related articles from both ends, comments with Heratio's guards and moderation, and reads
 // counted once a session; and landing pages built of blocks, the default one the catalogue's home, whose figures and

@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - what a right allows, disallows or conditions: one PREMIS act (WS-007, roadmap phase 2).
+// Relaric - what a right allows, disallows or conditions: one PREMIS act (WS-007, roadmap phase 2).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

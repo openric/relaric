@@ -1,5 +1,5 @@
 #!/bin/bash
-# OpenRiC Workspace - the capacity test (roadmap R1 hardening, after the external production-readiness assessment of
+# Relaric - the capacity test (roadmap R1 hardening, after the external production-readiness assessment of
 # 7 November 2026). Runs this tree against a database of its own, openric_workspace_capacity, with its own signing key
 # and object store under storage/capacity, so no other Workspace is touched; the dataset is kept between runs.
 #

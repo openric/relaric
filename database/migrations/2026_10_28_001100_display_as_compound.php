@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - whether a description shows the units inside as one compound object (governance/HERATIO-PARITY.md, 28 October 2026).
+// Relaric - whether a description shows the units inside as one compound object (governance/HERATIO-PARITY.md, 28 October 2026).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

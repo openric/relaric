@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - create and describe rules and mandates (rico:Rule, rico:Mandate; roadmap phase 23b).
+// Relaric - create and describe rules and mandates (rico:Rule, rico:Mandate; roadmap phase 23b).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

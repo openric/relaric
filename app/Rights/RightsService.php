@@ -14,7 +14,7 @@
  * the Free Software Foundation, either version 3 of the License, or
  * (at your option) any later version.
  *
- * OpenRiC Workspace - ported from Heratio, packages/ahg-extended-rights/src/Services/ExtendedRightsService.php
+ * Relaric - ported from Heratio, packages/ahg-extended-rights/src/Services/ExtendedRightsService.php
  * at commit 4131171e4 (heratio-dev; governance/CODE_PROVENANCE.md, roadmap phase 2): saveRightsRecord,
  * deleteRightsRecord, getGrantsForRecord and createGrant. Kept: a right per record with its basis, statement,
  * licence, copyright status, jurisdiction, determination date, citation, dates, holder and note, and its grants

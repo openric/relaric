@@ -14,7 +14,7 @@
  * the Free Software Foundation, either version 3 of the License, or
  * (at your option) any later version.
  *
- * OpenRiC Workspace - ported from Heratio, packages/ahg-acl/src/Services/AclService.php (check)
+ * Relaric - ported from Heratio, packages/ahg-acl/src/Services/AclService.php (check)
  * at commit a060339c592bfb4d903679899c04bd56c5fe5744 (governance/CODE_PROVENANCE.md, ADR 0005).
  * Changed: the Workspace's roles and permissions tables; a denial wins over a grant at the
  * same level (Heratio lets a grant win); an account's own permissions are tried before its

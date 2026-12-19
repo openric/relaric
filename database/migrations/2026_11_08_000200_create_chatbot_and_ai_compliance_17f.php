@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the catalogue's assistant and AI compliance (roadmap phase 17f), after Heratio's ahg-ai-chatbot and
+// Relaric - the catalogue's assistant and AI compliance (roadmap phase 17f), after Heratio's ahg-ai-chatbot and
 // ahg-ai-compliance: conversations and their messages, each answer with its sources, the receipt of its inference and
 // what the guardrails found, and a reader's flag with its review; the register of the institution's AI systems (one per
 // AI service it uses), each with its purpose, risk class, lifecycle, role, the human oversight it is under and whether it

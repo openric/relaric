@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - retention and disposal (roadmap phase 13b, ADR 0015), after Heratio's records management dashboard: schedules, records due, reviews due, disposals. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - retention and disposal (roadmap phase 13b, ADR 0015), after Heratio's records management dashboard: schedules, records due, reviews due, disposals. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Retention and disposal'))
 @section('content')

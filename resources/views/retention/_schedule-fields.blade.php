@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the fields of a retention schedule (Heratio's rm_retention_schedule). Needs: $s. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the fields of a retention schedule (Heratio's rm_retention_schedule). Needs: $s. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 <p><label for="s-ref">{{ __('Reference') }}</label> @include('description._ric', ['term' => null]) <input id="s-ref" name="reference" required maxlength="100" value="{{ $s?->reference }}">
     <label for="s-title">{{ __('Title') }}</label> @include('description._ric', ['term' => null]) <input id="s-title" name="title" required maxlength="255" size="40" value="{{ $s?->title }}"></p>
 <p><label for="s-rule">{{ __('The rule it is issued under') }}</label> @include('description._ric', ['term' => 'rico:isOrWasRegulatedBy'])<br>

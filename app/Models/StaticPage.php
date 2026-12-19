@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - one of the institution's static pages, such as about, privacy or terms, in each language it is
+// Relaric - one of the institution's static pages, such as about, privacy or terms, in each language it is
 // written in (Heratio's static_page; roadmap phase 20a).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

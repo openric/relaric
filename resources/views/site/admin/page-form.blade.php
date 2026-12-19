@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - a static page in one language (Heratio's static page edit; roadmap phase 20a). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - a static page in one language (Heratio's static page edit; roadmap phase 20a). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', $page ? __('Edit page') : __('New page'))
 @section('content')

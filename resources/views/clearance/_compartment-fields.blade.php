@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - a compartment's fields (Heratio's security_compartment; roadmap phase 18c). Needs $c (or null), $x, $levels. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - a compartment's fields (Heratio's security_compartment; roadmap phase 18c). Needs $c (or null), $x, $levels. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 <label for="{{ $x }}-code">{{ __('Code') }}</label> <input id="{{ $x }}-code" name="code" required size="14" value="{{ $c?->code }}">
 <label for="{{ $x }}-name">{{ __('Name') }}</label> <input id="{{ $x }}-name" name="name" required size="30" value="{{ $c?->name }}">
 <label for="{{ $x }}-min">{{ __('From the level') }}</label> <select id="{{ $x }}-min" name="min_level_id">@foreach($levels as $l)<option value="{{ $l->id }}" @selected($c?->min_level_id === $l->id)>{{ $l->level }} {{ $l->name }}</option>@endforeach</select><br>

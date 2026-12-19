@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a record asked for, for a reading room visit (Heratio's research_material_request; roadmap phase 19b).
+// Relaric - a record asked for, for a reading room visit (Heratio's research_material_request; roadmap phase 19b).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

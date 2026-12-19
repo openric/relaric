@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - webhooks: another system told when the institution's entities are created, changed, deleted,
+// Relaric - webhooks: another system told when the institution's entities are created, changed, deleted,
 // published or withdrawn (roadmap phase 22c, ADR 0020).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

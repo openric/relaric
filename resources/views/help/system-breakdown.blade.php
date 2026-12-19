@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the system breakdown: what the Workspace does for each kind of entity (Heratio's system breakdown; roadmap phase 20b). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the system breakdown: what the Workspace does for each kind of entity (Heratio's system breakdown; roadmap phase 20b). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends($layout)
 @section('title', __('System breakdown'))
 @section('content')

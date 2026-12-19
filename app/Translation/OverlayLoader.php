@@ -10,7 +10,7 @@
  *
  * This file is part of Heratio, released under the GNU Affero General Public License, version 3 or later.
  *
- * OpenRiC Workspace - copied from Heratio, packages/ahg-translation/src/Translation/DbAwareLoader.php at commit
+ * Relaric - copied from Heratio, packages/ahg-translation/src/Translation/DbAwareLoader.php at commit
  * bca348f16d70f4a7defb2c6d4923248a88c4068f (governance/CODE_PROVENANCE.md, roadmap phase 17c). Changed: the overlay is
  * the institution's own wording (interface_strings), for the signed-in account's institution or the public
  * catalogue's, so one institution's wording never shows another's; it is cached by locale and institution.

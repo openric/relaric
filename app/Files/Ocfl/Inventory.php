@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - an OCFL object's inventory (OCFL 1.1, section 3.5), copied from Heratio's ahg-ocfl Inventory (roadmap
+// Relaric - an OCFL object's inventory (OCFL 1.1, section 3.5), copied from Heratio's ahg-ocfl Inventory (roadmap
 // phase 15b): the manifest of every content file by its digest, every version, and, added here, a fixity block of the
 // SHA-256 the Workspace keeps for each file, so the object says by itself what the Workspace checks.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

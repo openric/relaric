@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the researcher's own workspace: collections, annotations, notebooks, the research diary and
+// Relaric - the researcher's own workspace: collections, annotations, notebooks, the research diary and
 // research workspaces (roadmap phase 19d, ADR 0017).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

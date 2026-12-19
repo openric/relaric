@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a record's security classification (roadmap phase 18c, ADR 0016).
+// Relaric - a record's security classification (roadmap phase 18c, ADR 0016).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

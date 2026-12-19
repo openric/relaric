@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - a Gaussian splat shown in the page (roadmap phase 21), after Heratio's ahg-3d-model _splat-viewer: the GaussianSplats3D viewer and three.js, both served by the Workspace, joined by an import map. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - a Gaussian splat shown in the page (roadmap phase 21), after Heratio's ahg-3d-model _splat-viewer: the GaussianSplats3D viewer and three.js, both served by the Workspace, joined by an import map. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 {{-- Needs $src (the file's URL), $alt (what it shows) and $extension (splat, ksplat or ply). --}}
 @php($splatId = 'splat-'.substr(md5($src), 0, 12))
 <div id="{{ $splatId }}" role="img" aria-label="{{ $alt }}" style="width: 100%; max-width: 48rem; height: min(60vh, 30rem); background: #10373E; position: relative">

@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - one donor agreement: its details, parties, dates and terms, its donor, the accessions it documents and the units it covers, its rights, restrictions, reminders and documents (Heratio's agreement view and edit). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - one donor agreement: its details, parties, dates and terms, its donor, the accessions it documents and the units it covers, its rights, restrictions, reminders and documents (Heratio's agreement view and edit). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', $agreement->heading([app()->getLocale(), 'en']))
 @section('content')

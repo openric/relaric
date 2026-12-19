@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the public catalogue's page layout (WS-009). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the public catalogue's page layout (WS-009). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @php($institution ??= \App\Support\HostInstitution::for(request()) ?? abort(404))
 <!doctype html>
 <html lang="{{ app()->getLocale() }}">

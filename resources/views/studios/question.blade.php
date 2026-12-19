@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - a project's question builder (Heratio's question builder; roadmap phase 19g): the research design brief, its versions and their diagnosis. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - a project's question builder (Heratio's question builder; roadmap phase 19g): the research design brief, its versions and their diagnosis. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Question builder').': '.$project->title)
 @section('content')

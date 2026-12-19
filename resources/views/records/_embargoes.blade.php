@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - a unit of description's embargoes (roadmap phase 13a, ADR 0015), after Heratio's embargo panel (ahg-extended-rights): what each withholds, why, from when to when, who it is opened to; impose, change, lift. Needs: $record, $canUpdate. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - a unit of description's embargoes (roadmap phase 13a, ADR 0015), after Heratio's embargo panel (ahg-extended-rights): what each withholds, why, from when to when, who it is opened to; impose, change, lift. Needs: $record, $canUpdate. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @php($embargoes = \App\Models\Embargo::where('record_resource_id', $record->id)->with('type', 'reason', 'exceptions.user', 'exceptions.role')->orderByDesc('starts_on')->get())
 @php($lang = \App\Support\Vocab::languages())
 @php($types = \App\Models\Concept::choices(\App\Rights\Embargoes::TYPES)->get())

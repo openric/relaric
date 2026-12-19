@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the use of the research services, for who runs them (roadmap phase 19i, ADR 0017).
+// Relaric - the use of the research services, for who runs them (roadmap phase 19i, ADR 0017).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

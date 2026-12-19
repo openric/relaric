@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - an Information Officer or deputy (POPIA s.55; Heratio's privacy_officer); roadmap phase 18a, ADR 0016.
+// Relaric - an Information Officer or deputy (POPIA s.55; Heratio's privacy_officer); roadmap phase 18a, ADR 0016.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

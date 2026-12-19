@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - visitors ask for an account; an administrator approves or rejects (Heratio's registration).
+// Relaric - visitors ask for an account; an administrator approves or rejects (Heratio's registration).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

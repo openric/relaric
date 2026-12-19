@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a type a display standard gives a unit from its own list: RAD's general material designation,
+// Relaric - a type a display standard gives a unit from its own list: RAD's general material designation,
 // the DCMI type or the MODS type of resource (Heratio's materialTypeIds, dcTypeIds and modsTypeIds).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

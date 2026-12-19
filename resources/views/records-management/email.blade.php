@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - a captured e-mail: what was read from it, its place in the file plan, and its declaration as a record (roadmap phase 13c). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - a captured e-mail: what was read from it, its place in the file plan, and its declaration as a record (roadmap phase 13c). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', $email->subject ?? __('[No subject]'))
 @section('content')

@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - take in a DIP deposited by SWORD (roadmap phase 15d), in the background as AtoM's qtSwordPluginWorker
+// Relaric - take in a DIP deposited by SWORD (roadmap phase 15d), in the background as AtoM's qtSwordPluginWorker
 // does: its files kept with the unit it was deposited to, the deposit recorded as a job from Archivematica.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

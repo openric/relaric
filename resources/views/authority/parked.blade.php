@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - parked names, waiting for more to go on (Heratio's park queue; roadmap phase 17b2). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - parked names, waiting for more to go on (Heratio's park queue; roadmap phase 17b2). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Parked names'))
 @section('content')

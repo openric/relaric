@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a search kept to run again, with its results when last looked at and its alerts (Heratio's research_saved_search; roadmap phase 19c).
+// Relaric - a search kept to run again, with its results when last looked at and its alerts (Heratio's research_saved_search; roadmap phase 19c).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the intake of accessions (PSIS's ahgAccessionManagePlugin AccessionIntakeService, and Heratio's
+// Relaric - the intake of accessions (PSIS's ahgAccessionManagePlugin AccessionIntakeService, and Heratio's
 // finalisationBlockers and accession settings; roadmap phase 9c, ADR 0010).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

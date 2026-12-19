@@ -14,7 +14,7 @@
  * the Free Software Foundation, either version 3 of the License, or
  * (at your option) any later version.
  *
- * OpenRiC Workspace - ported from Heratio, packages/ahg-api/src/Controllers/KeyPageController.php
+ * Relaric - ported from Heratio, packages/ahg-api/src/Controllers/KeyPageController.php
  * at commit 5100c0f92 (heratio-dev; governance/CODE_PROVENANCE.md, ADR 0007).
  * Changed: Workspace accounts by UUID; an administrator manages another account's keys from
  * that account's page, within the institution only; scopes are api-scope concepts; the

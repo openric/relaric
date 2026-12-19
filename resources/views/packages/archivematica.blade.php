@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the installation's Archivematica: its settings, the transfers sent and the packages it gave (Heratio's ahg-archivematica settings and jobs; roadmap phase 15d). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the installation's Archivematica: its settings, the transfers sent and the packages it gave (Heratio's ahg-archivematica settings and jobs; roadmap phase 15d). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Archivematica'))
 @section('content')

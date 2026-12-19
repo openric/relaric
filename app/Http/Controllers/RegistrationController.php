@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the request-an-account form, and the administrators' list of requests (Heratio's registration).
+// Relaric - the request-an-account form, and the administrators' list of requests (Heratio's registration).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

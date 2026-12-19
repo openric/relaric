@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - heritage at risk (roadmap phase 17d3), after Heratio's ahg-semantic-search: a description
+// Relaric - heritage at risk (roadmap phase 17d3), after Heratio's ahg-semantic-search: a description
 // flagged for prioritised capture, with what threatens it, how urgent it is, why, and where its capture stands, one
 // flag a description; flags a federation peer pushes, kept for a curator to accept or decline before any is shown,
 // with whether the push was signed by the peer's pinned key; and each institution's choices (whether the public

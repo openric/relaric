@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the self-describing dataset (Portability 3) and its change feed (Portability 4, Governance 6),
+// Relaric - the self-describing dataset (Portability 3) and its change feed (Portability 4, Governance 6),
 // at /api/ric/v1/dataset and /api/ric/v1/changelog (roadmap phase 11b, ADR 0013).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

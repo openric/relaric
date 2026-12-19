@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the publish gate rules, and whether publishing needs an approved workflow (Heratio's gate admin and workflow_required_for_publish). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the publish gate rules, and whether publishing needs an approved workflow (Heratio's gate admin and workflow_required_for_publish). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Publish gates'))
 @section('content')

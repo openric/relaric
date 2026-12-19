@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - one bundled vocabulary as the institution wants it offered (Heratio's dropdown edit; roadmap phase 20d). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - one bundled vocabulary as the institution wants it offered (Heratio's dropdown edit; roadmap phase 20d). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', str_replace('Relaric ', '', (string) $vocabulary->title))
 @section('content')

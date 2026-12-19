@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - IIIF Content State 1.0 (roadmap phase 14a, ADR 0014): a link to a place in a manifest (the
+// Relaric - IIIF Content State 1.0 (roadmap phase 14a, ADR 0014): a link to a place in a manifest (the
 // manifest, a canvas, a region of it) as an annotation, in URL-safe base64 without padding, so a reader can send
 // someone to the same page and the same spot.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

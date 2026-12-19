@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - embargoes on units of description and their files (roadmap phase 13a, ADR 0015), after Heratio's
+// Relaric - embargoes on units of description and their files (roadmap phase 13a, ADR 0015), after Heratio's
 // EmbargoService (getActiveEmbargo, checkAccess, canViewMetadata, canViewThumbnail, canViewDigitalObject, canDownload,
 // createEmbargoWithPropagation, liftEmbargo, the exceptions, getExpiringEmbargoes, getStatistics) and EmbargoProcessCommand
 // with EmbargoNotificationService (the warnings before an embargo ends, and the notice when it has).

@@ -9,7 +9,7 @@
  *
  * This file is part of Heratio, released under the GNU Affero General Public License, version 3 or later.
  *
- * OpenRiC Workspace - copied from Heratio, packages/ahg-authority-resolution/src/Services/Evidence/RoleEvaluator.php
+ * Relaric - copied from Heratio, packages/ahg-authority-resolution/src/Services/Evidence/RoleEvaluator.php
  * at commit bca348f16d70f4a7defb2c6d4923248a88c4068f (governance/CODE_PROVENANCE.md, roadmap phase 17b2). Changed: the history is the candidate's ISAAR(CPF) history, functions, mandates and legal status (Facts).
  */
 

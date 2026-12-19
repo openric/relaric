@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - a project's knowledge graph (Heratio's knowledgeGraph; roadmap phase 19i): its claims as nodes and what they assert as edges, also as JSON. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - a project's knowledge graph (Heratio's knowledgeGraph; roadmap phase 19i): its claims as nodes and what they assert as edges, also as JSON. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Knowledge graph').': '.$project->title)
 @section('content')

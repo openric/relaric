@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a unit sent to Archivematica as a transfer and followed to its AIP, or a package fetched
+// Relaric - a unit sent to Archivematica as a transfer and followed to its AIP, or a package fetched
 // from it (Heratio's am_job; roadmap phase 15d).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

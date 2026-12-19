@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - what an account may do, from its roles and itself (Heratio's per-user ACL pages, read-only). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - what an account may do, from its roles and itself (Heratio's per-user ACL pages, read-only). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 {{-- Needs $account, $own, $roles (the roles that apply) and $kinds: kind => action => [anywhere: bool, rules: [grant, from, scope]]. --}}
 @extends('layouts.app')
 @section('title', $own ? 'What you may do' : 'What '.$account->name.' may do')

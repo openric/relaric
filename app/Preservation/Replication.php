@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - replication of the object store (roadmap phase 15c, ADR 0022), after Heratio's ahg-preservation
+// Relaric - replication of the object store (roadmap phase 15c, ADR 0022), after Heratio's ahg-preservation
 // replication targets and log: the OCFL storage root copied whole to a folder on this server or on another reached by
 // rsync over SSH, on the target's schedule or at once, and compared with it on request. A copy is the storage root as
 // it stands, objects purged by a disposal included, so a destroyed file does not outlive its destruction in a copy.

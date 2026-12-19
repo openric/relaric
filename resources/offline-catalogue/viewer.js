@@ -1,4 +1,4 @@
-// OpenRiC Workspace - the offline catalogue's viewer (roadmap phase 11c), after Heratio's ahg-portable-export viewer.
+// Relaric - the offline catalogue's viewer (roadmap phase 11c), after Heratio's ahg-portable-export viewer.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

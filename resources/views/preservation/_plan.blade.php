@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the fields of a migration plan (roadmap phase 15c). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the fields of a migration plan (roadmap phase 15c). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 <label for="plan-name">{{ __('Name') }}</label><input id="plan-name" name="name" value="{{ old('name', $plan?->name) }}" required>
 <label for="plan-description">{{ __('Description') }}</label><textarea id="plan-description" name="description" rows="2">{{ old('description', $plan?->description) }}</textarea>
 <label for="plan-pathway">{{ __('Migration pathway') }}</label><select id="plan-pathway" name="pathway_id" required>@foreach($pathways as $p)<option value="{{ $p->id }}" @selected($plan?->pathway_id === $p->id)>{{ $p->source_puid }} → {{ $p->target_puid }} ({{ $p->tool->label($lang) }})</option>@endforeach</select>

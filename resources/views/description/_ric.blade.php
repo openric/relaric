@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the RiC-O term a field is kept or exported as, linked to its definition. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the RiC-O term a field is kept or exported as, linked to its definition. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 {{-- With $plain, the term without its link: inside a <summary>, which may hold no control of its own (WCAG 4.1.2, axe nested-interactive). Needs $term: a prefixed term such as rico:scopeAndContent, openricx:generalContext, or for a vocabulary and its concepts skos:prefLabel or dcterms:title, a concept (its ricTerm()), xml:lang (the value's RDF language tag), or null (not in RiC-O 1.1). --}}
 @php($term = $term instanceof \App\Models\Concept ? $term->ricTerm() : $term)
 @php([$prefix, $local] = $term ? explode(':', $term, 2) : [null, null])

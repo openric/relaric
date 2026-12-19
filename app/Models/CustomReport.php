@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a report built in the report builder (roadmap phase 8; PSIS ahgReportBuilderPlugin, Heratio ahg-reports custom_report).
+// Relaric - a report built in the report builder (roadmap phase 8; PSIS ahgReportBuilderPlugin, Heratio ahg-reports custom_report).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

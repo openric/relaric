@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - heritage at risk and displaced heritage (roadmap phase 17d3), after Heratio's ahg-semantic-search:
+// Relaric - heritage at risk and displaced heritage (roadmap phase 17d3), after Heratio's ahg-semantic-search:
 // a description traced as displaced only when its provenance places its origin and its repository or provenance its
 // holding in different regions, and a claim prefilled from the trace; a description flagged for capture by who may
 // change it, one flag a description, the worklist most urgent first and a captured one off it; the public register,

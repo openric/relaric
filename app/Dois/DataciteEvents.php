@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - usage and citation events reported to DataCite for the institution's DOIs (roadmap phase 20c),
+// Relaric - usage and citation events reported to DataCite for the institution's DOIs (roadmap phase 20c),
 // after Heratio's ahg-doi-manage DataciteEventsService: a view of a unit's public page, or a download of one of its
 // files, while its DOI is findable, is kept as an event to report, and each kept event is sent to DataCite's Events API
 // with the institution's token from DataCite Fabrica; one event is reported once, by a hash of what it says. Events

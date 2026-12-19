@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - duplicate archival descriptions: found by rules, reviewed, and merged (roadmap phase 22b).
+// Relaric - duplicate archival descriptions: found by rules, reviewed, and merged (roadmap phase 22b).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

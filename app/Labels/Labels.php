@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - labels for records and containers, printed on a sheet of a template's size (roadmap phase 22a).
+// Relaric - labels for records and containers, printed on a sheet of a template's size (roadmap phase 22a).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

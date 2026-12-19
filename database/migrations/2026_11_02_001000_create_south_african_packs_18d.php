@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - South Africa's packs (roadmap phase 18d, ADR 0016): transfers to the National Archives and Records
+// Relaric - South Africa's packs (roadmap phase 18d, ADR 0016): transfers to the National Archives and Records
 // Service of South Africa, after Heratio's ahg-narssa (narssa_transfer, narssa_transfer_item); and permits to export
 // heritage objects under the National Heritage Resources Act, 1999, s.32, after PSIS's ahgSAHRAPlugin (sahra_permit,
 // sahra_permit_document), its export section only, by Dr Johan Pieterse's choice 2A of 2 November 2026.

@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - work queues, service level policies, publish gates and the requirement of an approved workflow
+// Relaric - work queues, service level policies, publish gates and the requirement of an approved workflow
 // before publishing, after Heratio's ahg-workflow (ahg_workflow_queue, ahg_workflow_sla_policy, ahg_publish_gate_rule,
 // ahg_publish_gate_result, workflow_required_for_publish) and PSIS's ahgWorkflowPlugin (roadmap phase 10b; ADR 0011).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - take in names found in units' text as proposals for review (roadmap phase 27), for an explorer
+// Relaric - take in names found in units' text as proposals for review (roadmap phase 27), for an explorer
 // whose names were read elsewhere (a model run outside the Workspace, or another system's export): a CSV of record,
 // type, value and, optionally, confidence. The record is the unit's IRI, id or local identifier; the type spaCy's label
 // (PERSON, ORG and NORP become people and organisations; GPE, LOC and FAC places). A name the unit already has waiting

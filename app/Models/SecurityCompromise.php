@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a security compromise of personal information (POPIA s.22; Heratio's privacy_breach); roadmap phase 18a, ADR 0016.
+// Relaric - a security compromise of personal information (POPIA s.22; Heratio's privacy_breach); roadmap phase 18a, ADR 0016.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

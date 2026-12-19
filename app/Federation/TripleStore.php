@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the published RiC-O kept in a SPARQL triple store (roadmap phase 16e, ADR 0023): each published unit
+// Relaric - the published RiC-O kept in a SPARQL triple store (roadmap phase 16e, ADR 0023): each published unit
 // of description, authority record, activity, place, rule and repository, as the public API gives it, is a named graph
 // of its own (the graph's name is the entity's IRI) in the Workspace's Apache Jena Fuseki dataset, written by the SPARQL
 // 1.1 Graph Store Protocol; an entity deprecated, or no longer published, has its graph dropped. The store is brought up

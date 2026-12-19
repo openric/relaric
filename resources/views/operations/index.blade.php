@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - operations: how the installation is doing, failed background jobs, and the institution's fixity (roadmap phase 12a). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - operations: how the installation is doing, failed background jobs, and the institution's fixity (roadmap phase 12a). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Operations'))
 @section('content')

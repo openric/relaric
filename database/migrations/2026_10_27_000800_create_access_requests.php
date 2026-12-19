@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - requests for files available on request (roadmap phase 7; WS-007, WS-011).
+// Relaric - requests for files available on request (roadmap phase 7; WS-007, WS-011).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

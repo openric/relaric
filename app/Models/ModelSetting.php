@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - how one 3D model is shown, where it differs from its institution's defaults (roadmap phase 21, 3D objects; Heratio's object_3d_model display columns).
+// Relaric - how one 3D model is shown, where it differs from its institution's defaults (roadmap phase 21, 3D objects; Heratio's object_3d_model display columns).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

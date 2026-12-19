@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - export a unit of description and every unit inside it as EAD 2002 or EAD3.
+// Relaric - export a unit of description and every unit inside it as EAD 2002 or EAD3.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

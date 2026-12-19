@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - one copy of the object store to a replication target, or one comparison with it, and what
+// Relaric - one copy of the object store to a replication target, or one comparison with it, and what
 // it found (Heratio's preservation_replication_log; roadmap phase 15c).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

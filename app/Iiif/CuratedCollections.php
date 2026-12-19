@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - curated IIIF collections, after Heratio's IiifCollectionService (createCollection,
+// Relaric - curated IIIF collections, after Heratio's IiifCollectionService (createCollection,
 // updateCollection, deleteCollection, addItem, removeItem, reorderItems; roadmap phase 14a, ADR 0014). Each change is
 // audited. An item is a record of the institution, another of its curated collections, or another institution's
 // manifest or collection by its URI.

@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a rule for finding duplicate archival descriptions, after Heratio's ahg_duplicate_rule (roadmap phase 22b).
+// Relaric - a rule for finding duplicate archival descriptions, after Heratio's ahg_duplicate_rule (roadmap phase 22b).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

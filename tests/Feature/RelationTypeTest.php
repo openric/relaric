@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - relation types as rows: the bundled types read from relation_types with their Afrikaans, and an
+// Relaric - relation types as rows: the bundled types read from relation_types with their Afrikaans, and an
 // institution's own type, as AtoM's and Heratio's relation type taxonomies allow, narrowing a bundled one with its own
 // wording and converse term, connecting, exporting and counting as that type.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

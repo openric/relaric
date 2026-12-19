@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - reviewing proposals (ADR 0007, step 3): accepting one writes it through the record's own
+// Relaric - reviewing proposals (ADR 0007, step 3): accepting one writes it through the record's own
 // services, as an edit by the reviewer, so it is audited and waits for publication as any other change.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

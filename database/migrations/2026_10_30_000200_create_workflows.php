@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - workflows, their steps, the tasks that move records through them and the history of what was
+// Relaric - workflows, their steps, the tasks that move records through them and the history of what was
 // done, after Heratio's ahg-workflow (ahg_workflow, ahg_workflow_step, ahg_workflow_task, ahg_workflow_history) and
 // PSIS's ahgWorkflowPlugin (roadmap phase 10a).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

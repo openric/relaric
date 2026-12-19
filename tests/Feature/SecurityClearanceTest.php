@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - security clearance checked by the one read check: levels, compartments, clearances,
+// Relaric - security clearance checked by the one read check: levels, compartments, clearances,
 // classification with inheritance, access above one's clearance, and declassification (roadmap phase 18c, ADR 0016).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

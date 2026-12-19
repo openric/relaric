@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - asking a model for names, summaries and condition (roadmap phase 17b1): the model an institution
+// Relaric - asking a model for names, summaries and condition (roadmap phase 17b1): the model an institution
 // summarises with, beside the vision models it reads pages with, and the job type the work runs as.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the guides of one category of the Help Center (Heratio's help category; roadmap phase 20b). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the guides of one category of the Help Center (Heratio's help category; roadmap phase 20b). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends($layout)
 @section('title', __($category))
 @section('content')

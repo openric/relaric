@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a reified RiC relation between two entities (rico:Relation; ADR 0006).
+// Relaric - a reified RiC relation between two entities (rico:Relation; ADR 0006).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

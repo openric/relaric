@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - WorkflowTaskMail body. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - WorkflowTaskMail body. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @php($subject = $task->subject())
 @php($title = $subject ? app(\App\Description\WorkflowService::class)->title($subject) : '')
 <p>{{ __('Dear :name,', ['name' => $recipient->name]) }}</p>

@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - an article attachment's kind, section, title, description and place (roadmap phase 20a). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - an article attachment's kind, section, title, description and place (roadmap phase 20a). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 {{-- Needs $f (an ArticleAttachment or null), $id and $kinds. --}}
 @php($lang = \App\Support\Vocab::languages())
 <label for="af-kind-{{ $id }}">{{ __('Kind') }}</label><select id="af-kind-{{ $id }}" name="kind">@foreach($kinds as $k)<option value="{{ $k->notation }}" @selected(($f?->kind?->notation ?? 'guide') === $k->notation)>{{ $k->label($lang) }}</option>@endforeach</select>

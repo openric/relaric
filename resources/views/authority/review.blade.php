@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - one name to resolve: its context, ranked candidates and their evidence, and the decisions open (Heratio's authority resolution review; roadmap phase 17b2). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - one name to resolve: its context, ranked candidates and their evidence, and the decisions open (Heratio's authority resolution review; roadmap phase 17b2). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Resolve :name', ['name' => $mention->value()]))
 @section('content')

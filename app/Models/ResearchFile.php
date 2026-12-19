@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a file of research services: a researcher's photo, a verification document, a floor plan, an attachment (roadmap phase 19, ADR 0017). Kept by checksum in the file store.
+// Relaric - a file of research services: a researcher's photo, a verification document, a floor plan, an attachment (roadmap phase 19, ADR 0017). Kept by checksum in the file store.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

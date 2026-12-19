@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - a print template's fields (roadmap phase 19j). Needs $t (or null), $x, $types. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - a print template's fields (roadmap phase 19j). Needs $t (or null), $x, $types. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 <label for="{{ $x }}-name">{{ __('Name') }}</label> <input id="{{ $x }}-name" name="name" required size="30" value="{{ $t?->name }}">
 <label for="{{ $x }}-code">{{ __('Code') }}</label> <input id="{{ $x }}-code" name="code" required size="15" value="{{ $t?->code }}">
 <label for="{{ $x }}-type">{{ __('Kind') }}</label> @include('projects._select', ['id' => $x.'-type', 'name' => 'template_type', 'choices' => $types, 'current' => $t?->templateType->notation, 'default' => 'call-slip'])<br>

@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - is a description ready to publish: the publish gates, and what the public would see (Heratio's publish readiness, PSIS's publish simulate). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - is a description ready to publish: the publish gates, and what the public would see (Heratio's publish readiness, PSIS's publish simulate). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Publish readiness'))
 @section('content')

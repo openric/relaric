@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - what tells search engines and readers what the catalogue holds (roadmap phase 22c): sitemaps,
+// Relaric - what tells search engines and readers what the catalogue holds (roadmap phase 22c): sitemaps,
 // robots.txt naming them, and an Atom feed of what was published last, after Heratio's ahg-api PublicSitemapController
 // and FeedController. Each lists only what the public may read, at its public address.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

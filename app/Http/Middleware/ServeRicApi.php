@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the read API: which institution it serves, and the headers every response carries.
+// Relaric - the read API: which institution it serves, and the headers every response carries.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

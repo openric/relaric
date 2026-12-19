@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the V0.1 demonstration dataset loaded into an installed Workspace (governance/V0.1-DEMONSTRATION-
+// Relaric - the V0.1 demonstration dataset loaded into an installed Workspace (governance/V0.1-DEMONSTRATION-
 // SCENARIO.md; roadmap R1 hardening): the synthetic "Riverside Parish Council" papers, every name invented and every
 // title marked synthetic, about forty units in a fonds, two series, files, items and a record part; the council, its
 // clerk, a depositing family and two people named in a marriage entry; the creation of the minute books, the marriage

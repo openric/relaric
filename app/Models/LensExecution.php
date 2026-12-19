@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - one run of a lens (ADR 0026), failed ones too: which revision, under whose read rights, within which limits, and how far it came.
+// Relaric - one run of a lens (ADR 0026), failed ones too: which revision, under whose read rights, within which limits, and how far it came.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

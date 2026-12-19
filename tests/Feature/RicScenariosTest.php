@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the RiC acceptance scenarios (roadmap phase 23b), from the RiC standards gap assessment and the
+// Relaric - the RiC acceptance scenarios (roadmap phase 23b), from the RiC standards gap assessment and the
 // design review of 1 and 2 November 2026: each is built in one institution, published, exported as RiC-O by the
 // public API and imported into another, and must come through with its entities, typed and dated relations, evidence
 // and languages, or be listed in the import's report; nothing is lost in silence.

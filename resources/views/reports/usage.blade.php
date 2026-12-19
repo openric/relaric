@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - usage statistics of the public catalogue (roadmap phase 8; PSIS's statistics dashboard, views, downloads, top items, item, repository and bots pages, ahgStatisticsPlugin). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - usage statistics of the public catalogue (roadmap phase 8; PSIS's statistics dashboard, views, downloads, top items, item, repository and bots pages, ahgStatisticsPlugin). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Usage statistics'))
 @section('content')

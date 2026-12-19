@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the Heratio fields the Workspace lacked (governance/HERATIO-PARITY.md, "Field by field", 28 October 2026).
+// Relaric - the Heratio fields the Workspace lacked (governance/HERATIO-PARITY.md, "Field by field", 28 October 2026).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

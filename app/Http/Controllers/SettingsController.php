@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - institution settings: its name, the header text, the logo, the public catalogue's introduction and
+// Relaric - institution settings: its name, the header text, the logo, the public catalogue's introduction and
 // credits, and the jurisdiction packs it uses.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

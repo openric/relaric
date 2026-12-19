@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - finding aids kept as evidence (roadmap phase 28f, ADR 0028; OpenRiC CDKR-T11): the finding aid an
+// Relaric - finding aids kept as evidence (roadmap phase 28f, ADR 0028; OpenRiC CDKR-T11): the finding aid an
 // import was read from is a unit of description of its own, its file an instantiation, and what each edition of it says
 // of a unit is kept beside the unit's description, so that two that disagree both stay.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

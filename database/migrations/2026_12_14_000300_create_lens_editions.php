@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a lens's result frozen to be cited (roadmap phase 28h, ADR 0027): its manifest, definition and
+// Relaric - a lens's result frozen to be cited (roadmap phase 28h, ADR 0027): its manifest, definition and
 // checksum as they were, under an IRI of its own. It outlives the lens, its runs and the account that froze it. What was
 // frozen never changes; who may see it can widen, and it can be withdrawn, once, with a reason.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

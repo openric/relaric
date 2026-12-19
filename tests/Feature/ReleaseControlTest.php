@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - release control (roadmap R1 hardening, after the external audit of 8 November 2026, findings F01
+// Relaric - release control (roadmap R1 hardening, after the external audit of 8 November 2026, findings F01
 // and F03): the deploy refuses a tag unless every CI job passed on its commit, so its list of jobs is the workflow's,
 // job for job; it verifies the tag's signature against the release already live, so the list of signers is kept and
 // holds a key; and it keeps the release's evidence.

@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - offline catalogues (roadmap phase 11c), after Heratio's ahg-portable-export: a read-only package
+// Relaric - offline catalogues (roadmap phase 11c), after Heratio's ahg-portable-export: a read-only package
 // holds what the public may read (a published unit and its reference copy and thumbnail, never a draft or a master),
 // its viewer, its RiC-O, its checksums and what it withheld and left out; an archive holds what its maker may read,
 // masters too, and is never given a link; a link to a read-only package downloads it until it is used up or revoked;

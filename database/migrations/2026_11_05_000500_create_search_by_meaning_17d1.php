@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - search by meaning (roadmap phase 17d1), after Heratio's ahg-semantic-search and the vector search
+// Relaric - search by meaning (roadmap phase 17d1), after Heratio's ahg-semantic-search and the vector search
 // it reads: each entry of the search index, as the public sees it or as staff do, with its text turned into a vector
 // by the AI gateway's embedding model (nomic-embed-text, 768 dimensions), so a query is matched by meaning as well as
 // by its words, filtered by institution, audience, kind, level, repository and years in the same SQL as the full-text

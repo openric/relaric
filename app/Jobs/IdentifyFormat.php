@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - identify a newly kept file's format in the background (roadmap phase 15a).
+// Relaric - identify a newly kept file's format in the background (roadmap phase 15a).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the version history of a unit of description or an authority record: its versions, one of them,
+// Relaric - the version history of a unit of description or an authority record: its versions, one of them,
 // two compared, and restoring one (roadmap phase 22b), after Heratio's ahg-version-control VersionController.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

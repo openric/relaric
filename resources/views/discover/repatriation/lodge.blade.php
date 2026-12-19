@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - lodge a repatriation claim about a published description (roadmap phase 17d2), after Heratio's repatriation/lodge (ahg-semantic-search). Needs $unit, $disclaimer, $renderedAt. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - lodge a repatriation claim about a published description (roadmap phase 17d2), after Heratio's repatriation/lodge (ahg-semantic-search). Needs $unit, $disclaimer, $renderedAt. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.public')
 @section('title', __('Lodge a repatriation claim'))
 @section('content')

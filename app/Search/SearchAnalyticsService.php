@@ -14,7 +14,7 @@
  * the Free Software Foundation, either version 3 of the License, or
  * (at your option) any later version.
  *
- * OpenRiC Workspace - copied from Heratio, packages/ahg-search/src/Services/SearchAnalyticsService.php at commit
+ * Relaric - copied from Heratio, packages/ahg-search/src/Services/SearchAnalyticsService.php at commit
  * 4131171e4 (heratio-dev; governance/CODE_PROVENANCE.md, roadmap phase 6): recordQuery, topQueries,
  * zeroResultQueries and totals. Changed: the Workspace's table search_queries, per institution and public or staff;
  * nothing about who searched is kept (no account, no anonymised address hash); click tracking (recordClick, the

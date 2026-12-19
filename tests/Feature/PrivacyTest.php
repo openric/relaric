@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - POPIA governance (roadmap phase 18a, ADR 0016): the Information Officer, the processing register
+// Relaric - POPIA governance (roadmap phase 18a, ADR 0016): the Information Officer, the processing register
 // with its submission and decision by another, an impact assessment signed off, consent withdrawn, data subject and
 // PAIA requests numbered and due by their law, a security compromise reported to the Regulator, the POPIA report that
 // says what holds, the jurisdictions and controls, and who may do this work.

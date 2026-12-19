@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the places in a lens's result, on a map and as rows (ADR 0029): only coordinates the catalogue records for the place itself, and everything that could not be placed listed. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the places in a lens's result, on a map and as rows (ADR 0029): only coordinates the catalogue records for the place itself, and everything that could not be placed listed. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @php($where = $shown->places())
 @php($pins = array_map(fn ($p) => ['label' => $p['label'], 'url' => $p['url'], 'at' => [$p['latitude'], $p['longitude']]], $where['points']))
 <p>{{ __('A place is on the map where the catalogue records its coordinates. How something is related to a place is said beside it: it is not always where it was made.') }}</p>

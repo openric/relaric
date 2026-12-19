@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the accessibility statement (roadmap R1 hardening), after Heratio's /accessibility-statement and the W3C model statement: the commitment, the conformance status, what is accessible, the known limitations, how to report a barrier and how the statement was prepared. Honest by design: it claims only what the Workspace's own checks show. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the accessibility statement (roadmap R1 hardening), after Heratio's /accessibility-statement and the W3C model statement: the commitment, the conformance status, what is accessible, the known limitations, how to report a barrier and how the statement was prepared. Honest by design: it claims only what the Workspace's own checks show. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.public')
 @section('title', __('Accessibility statement'))
 @section('content')

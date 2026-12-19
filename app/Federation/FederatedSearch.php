@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - federated search (roadmap phase 16a), after Heratio's ahg-federation FederatedSearchService: an
+// Relaric - federated search (roadmap phase 16a), after Heratio's ahg-federation FederatedSearchService: an
 // institution's catalogue answers the peers that search it with what it has published, of the levels it shares, signed;
 // and it searches its own peers at once, each within its time limit, an institution on this installation read here and
 // any other by its federation API, merges what they answer by score and priority, and keeps each peer's answer for

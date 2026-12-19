@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the staff menus, for a signed-in account, on the Workspace's pages and the public catalogue alike. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the staff menus, for a signed-in account, on the Workspace's pages and the public catalogue alike. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @auth
     @php
         $user = auth()->user();

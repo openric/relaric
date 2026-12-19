@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - an offline catalogue built in the background (roadmap phase 11c), as Heratio's
+// Relaric - an offline catalogue built in the background (roadmap phase 11c), as Heratio's
 // ahg:portable-export-worker builds a pending package.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

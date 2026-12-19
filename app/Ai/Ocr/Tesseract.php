@@ -9,7 +9,7 @@
  *
  * This file is part of Heratio, released under the GNU Affero General Public License, version 3 or later.
  *
- * OpenRiC Workspace - parseTsv() and iso639ToTesseract() copied from Heratio,
+ * Relaric - parseTsv() and iso639ToTesseract() copied from Heratio,
  * packages/ahg-ai-services/src/Services/OcrService.php at commit 9c5d49d25f738dc1dad63f1d78101c70bcbe08e8
  * (governance/CODE_PROVENANCE.md, roadmap phase 17a). Changed: only Tesseract's words and their boxes are kept, as the
  * vision reader's cross-check, never as the text; run through Laravel's Process rather than a shell string; the

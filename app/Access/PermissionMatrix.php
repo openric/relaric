@@ -14,7 +14,7 @@
  * the Free Software Foundation, either version 3 of the License, or
  * (at your option) any later version.
  *
- * OpenRiC Workspace - ported from Heratio, packages/ahg-acl/src/Services/AclService.php
+ * Relaric - ported from Heratio, packages/ahg-acl/src/Services/AclService.php
  * (bucketIoPermissions, applyAclForm, applyUserAclForm) at commit
  * a060339c592bfb4d903679899c04bd56c5fe5744 (governance/CODE_PROVENANCE.md, ADR 0005).
  * Changed: one implementation for a role and for one account (Heratio has two copies); scope

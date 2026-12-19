@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - single sign-on and two-factor sign-in (roadmap phase 12b, ADR 0021): an institution's OpenID
+// Relaric - single sign-on and two-factor sign-in (roadmap phase 12b, ADR 0021): an institution's OpenID
 // Connect providers, after AtoM's arOidcPlugin, each sign-in linked to its account by the provider's subject; a
 // sign-in nobody knows becomes a request for an account that an administrator approves, on Dr Johan Pieterse's
 // choice of 3 November 2026; and TOTP two-factor sign-in with recovery codes under the institution's policy, after

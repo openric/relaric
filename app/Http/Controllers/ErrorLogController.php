@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the error log for the installation's operators (openric/workspace#21), as Heratio's
+// Relaric - the error log for the installation's operators (openric/workspace#21), as Heratio's
 // /admin/errorLog: open, resolved or all, searched; one resolved, reopened or deleted; all read, all resolved, or
 // those not seen for a number of days cleared.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

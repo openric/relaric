@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a lens's larger run, in the background (ADR 0026), under the read rights of who asked as they stand when it runs.
+// Relaric - a lens's larger run, in the background (ADR 0026), under the read rights of who asked as they stand when it runs.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

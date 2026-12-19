@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a change of a vendor transaction's status, by whom and why (Heratio's ahg_vendor_transaction_history; roadmap phase 22d).
+// Relaric - a change of a vendor transaction's status, by whom and why (Heratio's ahg_vendor_transaction_history; roadmap phase 22d).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

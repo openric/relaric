@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the assessment of a training course (roadmap phase 19j, ADR 0017).
+// Relaric - the assessment of a training course (roadmap phase 19j, ADR 0017).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

@@ -14,7 +14,7 @@
  * the Free Software Foundation, either version 3 of the License, or
  * (at your option) any later version.
  *
- * OpenRiC Workspace - ported from Heratio, packages/ahg-pdf-tools/src/Services/PdfTextExtractService.php
+ * Relaric - ported from Heratio, packages/ahg-pdf-tools/src/Services/PdfTextExtractService.php
  * at commit 011766951 (governance/CODE_PROVENANCE.md): extractText, isPdftotextAvailable and
  * getPdftotextVersion. Changed: pdftotext runs as a Process held to a time limit instead of
  * through exec and a shell; its page breaks are kept as a blank line; the text is not stored in

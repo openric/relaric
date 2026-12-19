@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the institution's embargoes (roadmap phase 13a, ADR 0015), after Heratio's embargo admin and EmbargoReportCommand: statistics, in force, ending within 30 days, all, and as CSV. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the institution's embargoes (roadmap phase 13a, ADR 0015), after Heratio's embargo admin and EmbargoReportCommand: statistics, in force, ending within 30 days, all, and as CSV. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Embargoes'))
 @section('content')

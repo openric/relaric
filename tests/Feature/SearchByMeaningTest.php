@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - search by meaning, widening, reranking, grounding and ways in (roadmap phase 17d1), after
+// Relaric - search by meaning, widening, reranking, grounding and ways in (roadmap phase 17d1), after
 // Heratio's ahg-semantic-search, against a gateway whose embedding model puts words of one meaning ("bridge",
 // "crossing") on the same dimension: the index's entries are turned into vectors and kept beside them; a query by
 // meaning finds a unit that holds none of its words, which a search by the words does not, and both together find

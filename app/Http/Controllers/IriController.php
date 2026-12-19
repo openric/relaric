@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - persistent IRIs resolve: {base IRI}/{segment}/{UUID} (mapping section 5).
+// Relaric - persistent IRIs resolve: {base IRI}/{segment}/{UUID} (mapping section 5).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

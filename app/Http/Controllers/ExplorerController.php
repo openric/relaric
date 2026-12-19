@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a record set's name-first explorer in the public catalogue (roadmap phase 27, after the Smuts and
+// Relaric - a record set's name-first explorer in the public catalogue (roadmap phase 27, after the Smuts and
 // Brenthurst explorers and Heratio's /explore/{slug}): the names its units carry, searched by name, each drawn with the
 // units that carry it and the names printed beside it, the evidence alongside. Its settings are kept by whoever may
 // describe the set.

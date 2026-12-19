@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the institution's AI register and compliance (roadmap phase 17f), after Heratio's ahg-ai-compliance pages: each AI system with its risk class, oversight and how reviewers dealt with its output, halted or not; open incidents; the models seen; reviewers' attestations. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the institution's AI register and compliance (roadmap phase 17f), after Heratio's ahg-ai-compliance pages: each AI system with its risk class, oversight and how reviewers dealt with its output, halted or not; open incidents; the models seen; reviewers' attestations. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('AI register and compliance'))
 @section('content')

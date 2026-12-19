@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the Help Center's library (roadmap phase 20b), after Heratio's ahg-help HelpArticleService and its
+// Relaric - the Help Center's library (roadmap phase 20b), after Heratio's ahg-help HelpArticleService and its
 // ingest commands: every guide in docs/help, written in Markdown under a short header (its title, category, order,
 // whether it is for staff, the screens it explains and the Heratio guide it was adapted from), read into an article with
 // its headings as sections, both searched by meaning of their words (PostgreSQL full-text search, where Heratio uses

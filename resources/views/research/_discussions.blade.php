@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the discussions of a research project or workspace (Heratio's discussions; roadmap phase 19f). Needs $home, $homeKind ('projects' or 'workspaces'), $discussions, $talk (0 none, 1 read, 2 write, 3 manage). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the discussions of a research project or workspace (Heratio's discussions; roadmap phase 19f). Needs $home, $homeKind ('projects' or 'workspaces'), $discussions, $talk (0 none, 1 read, 2 write, 3 manage). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 <h2>{{ __('Discussions') }}</h2>
 @forelse($discussions as $d)
     <article style="border-top: 1px solid var(--line); padding: .3rem 0">

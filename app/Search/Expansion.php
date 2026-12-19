@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - widening a search (roadmap phase 17d1), after Heratio's SemanticSearchService::expandQuery and
+// Relaric - widening a search (roadmap phase 17d1), after Heratio's SemanticSearchService::expandQuery and
 // ahg-ai-services QueryExpansionService: each word of a query that names a concept of the institution's vocabularies
 // that describe (by its preferred or an alternative label, in any language) brings that concept's other labels; and, where the
 // institution allows and AI is on, a language model through the gateway suggests a few more terms. At most so many terms

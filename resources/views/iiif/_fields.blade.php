@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the fields of a curated IIIF collection (Heratio's iiif_collection). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the fields of a curated IIIF collection (Heratio's iiif_collection). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @php($c = $collection ?? null)
 <p><label for="label">{{ __('Title') }}</label> @include('description._ric', ['term' => null])<br><input id="label" name="label" required maxlength="255" size="60" value="{{ old('label', $c?->label) }}"></p>
 <p><label for="summary">{{ __('Summary') }}</label> @include('description._ric', ['term' => null])<br><textarea id="summary" name="summary" rows="3" cols="60">{{ old('summary', $c?->summary) }}</textarea></p>

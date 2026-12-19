@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - background jobs (roadmap phase 5; after Heratio's ahg-jobs browse). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - background jobs (roadmap phase 5; after Heratio's ahg-jobs browse). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Jobs'))
 @section('content')

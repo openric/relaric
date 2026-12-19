@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - one copy asked for in a reproduction request (Heratio's research_reproduction_item; roadmap phase 19c).
+// Relaric - one copy asked for in a reproduction request (Heratio's research_reproduction_item; roadmap phase 19c).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

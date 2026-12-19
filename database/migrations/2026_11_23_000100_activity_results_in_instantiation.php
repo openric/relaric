@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - an activity may result in an instantiation (OpenRiC Provenance and Event profile 0.9.0, spec v0.60.0).
+// Relaric - an activity may result in an instantiation (OpenRiC Provenance and Event profile 0.9.0, spec v0.60.0).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

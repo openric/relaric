@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - a project's source triage (Heratio's source triage; roadmap phase 19g): its works and items, sorted and marked by how far they are read. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - a project's source triage (Heratio's source triage; roadmap phase 19g): its works and items, sorted and marked by how far they are read. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Source triage').': '.$project->title)
 @section('content')

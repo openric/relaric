@@ -9,7 +9,7 @@
  *
  * This file is part of Heratio, released under the GNU Affero General Public License, version 3 or later.
  *
- * OpenRiC Workspace - copied from Heratio, packages/ahg-authority-resolution/src/Services/Evidence/GeographicEvaluator.php
+ * Relaric - copied from Heratio, packages/ahg-authority-resolution/src/Services/Evidence/GeographicEvaluator.php
  * at commit bca348f16d70f4a7defb2c6d4923248a88c4068f (governance/CODE_PROVENANCE.md, roadmap phase 17b2). Changed: the candidate's places are the places it has RiC relations with and its ISAAR(CPF) places (Facts).
  */
 

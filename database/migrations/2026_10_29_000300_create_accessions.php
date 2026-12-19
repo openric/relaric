@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - accessions, after Heratio's ahg-accession-manage and AtoM's accession, with the CAAIS 1.0
+// Relaric - accessions, after Heratio's ahg-accession-manage and AtoM's accession, with the CAAIS 1.0
 // profile Heratio adds (roadmap phase 9a; ADR 0010).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

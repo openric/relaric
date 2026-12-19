@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a name a description mentions, proposed as an agent or a place, with the context it stands in,
+// Relaric - a name a description mentions, proposed as an agent or a place, with the context it stands in,
 // under review for the authority record or place it is (Heratio's ahg_mention and ahg_mention_context; phase 17b2).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

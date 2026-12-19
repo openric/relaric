@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the studios of a research project (writing, review, publication, method, question builder,
+// Relaric - the studios of a research project (writing, review, publication, method, question builder,
 // argument builder, source triage), its time machine and export, and research journals with the directory of
 // journals to aim at (roadmap phases 19g and 19i, ADR 0017).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

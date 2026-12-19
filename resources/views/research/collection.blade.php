@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - a collection (Heratio's viewCollection; roadmap phase 19d): its items with notes, tags, reference codes and order; adding by IRI or link; the finding aid; sharing. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - a collection (Heratio's viewCollection; roadmap phase 19d): its items with notes, tags, reference codes and order; adding by IRI or link; the finding aid; sharing. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', $collection->name)
 @section('content')

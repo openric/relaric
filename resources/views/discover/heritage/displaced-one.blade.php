@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - one traced description in the public displaced-heritage register (roadmap phase 17d3), after Heratio's displaced-heritage/show (ahg-semantic-search). Needs $unit, $entry, $lodging. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - one traced description in the public displaced-heritage register (roadmap phase 17d3), after Heratio's displaced-heritage/show (ahg-semantic-search). Needs $unit, $entry, $lodging. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.public')
 @section('title', $entry['title'])
 @section('content')

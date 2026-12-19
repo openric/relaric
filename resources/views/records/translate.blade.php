@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - a unit's elements translated by machine into another language, each proposed for review (Heratio's side-by-side translate page; roadmap phase 17c). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - a unit's elements translated by machine into another language, each proposed for review (Heratio's side-by-side translate page; roadmap phase 17c). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Translate :title', ['title' => $record->described('title', ['en'])]))
 @section('content')

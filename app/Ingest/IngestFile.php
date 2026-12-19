@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - what an import is given beyond a CSV or XML file: a spreadsheet, or a ZIP of a spreadsheet and the
+// Relaric - what an import is given beyond a CSV or XML file: a spreadsheet, or a ZIP of a spreadsheet and the
 // files its rows name (roadmap phase 22a).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

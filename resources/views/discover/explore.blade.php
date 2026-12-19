@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - explore the published RiC-O graph with Sparnatural, without writing SPARQL (roadmap phase 16e). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - explore the published RiC-O graph with Sparnatural, without writing SPARQL (roadmap phase 16e). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.public')
 @section('title', __('Explore the graph'))
 @section('content')

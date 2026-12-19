@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - a public lens and what it finds in what is published (ADR 0026). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - a public lens and what it finds in what is published (ADR 0026). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.public')
 @section('title', $lens->title)
 @section('content')

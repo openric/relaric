@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the job type of an export of every authority record or activity.
+// Relaric - the job type of an export of every authority record or activity.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

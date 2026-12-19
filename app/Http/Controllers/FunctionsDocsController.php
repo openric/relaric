@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the code reference (roadmap phase 20d), after Heratio's ahg-functions-docs FunctionsDocsController:
+// Relaric - the code reference (roadmap phase 20d), after Heratio's ahg-functions-docs FunctionsDocsController:
 // the catalogues, and one of them filtered and a page of its groups at a time. Who administers the institution reads it.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

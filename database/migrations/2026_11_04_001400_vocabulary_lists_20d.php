@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the last fixed lists that describe something become vocabularies (roadmap phase 20d): what a
+// Relaric - the last fixed lists that describe something become vocabularies (roadmap phase 20d): what a
 // publish gate found (passed, failed, warning), and the page size and orientation of a print template. Each row keeps
 // what it had, now as a concept; the lists that standards define (HTML5 caption kinds, BagIt algorithms) stay fixed.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

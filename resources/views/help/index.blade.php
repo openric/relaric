@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the Help Center: its categories, a search, the guides changed last, and the system map and breakdown (Heratio's Help Center; roadmap phase 20b). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the Help Center: its categories, a search, the guides changed last, and the system map and breakdown (Heratio's Help Center; roadmap phase 20b). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends($layout)
 @section('title', __('Help Center'))
 @section('content')

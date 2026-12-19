@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a file in an information package, with its path in the bag and its checksum (Heratio's
+// Relaric - a file in an information package, with its path in the bag and its checksum (Heratio's
 // preservation_package_object; roadmap phase 15d).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

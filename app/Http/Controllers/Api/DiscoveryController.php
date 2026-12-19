@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the OpenRiC read API, Core Discovery profile 0.7.2 (spec 0.61.13).
+// Relaric - the OpenRiC read API, Core Discovery profile 0.7.2 (spec 0.61.13).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

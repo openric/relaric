@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - one version of an OCFL object (OCFL 1.1, section 3.5.3.1), copied from Heratio's ahg-ocfl Version
+// Relaric - one version of an OCFL object (OCFL 1.1, section 3.5.3.1), copied from Heratio's ahg-ocfl Version
 // (roadmap phase 15b): when it was made, by whom, why, and its state, the digest of each of its files by logical path.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - queued work that keeps its record in background_jobs (roadmap phase 5).
+// Relaric - queued work that keeps its record in background_jobs (roadmap phase 5).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the fields of a union catalogue member (Heratio's federation_member; roadmap phase 16b). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the fields of a union catalogue member (Heratio's federation_member; roadmap phase 16b). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 <label for="{{ $x }}-name">{{ __('Name') }}</label><input id="{{ $x }}-name" name="name" value="{{ $m?->name }}" required>
 @unless($m?->is_self)<label for="{{ $x }}-base">{{ __('Its public catalogue\'s address') }}</label><input id="{{ $x }}-base" name="base_url" value="{{ $m?->base_url }}" placeholder="https://archives.example.org">@endunless
 <label for="{{ $x }}-contact">{{ __('Contact') }}</label><input id="{{ $x }}-contact" name="contact" value="{{ $m?->contact }}">

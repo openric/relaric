@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the hierarchy a unit belongs to, depth first, a page of it at a time (#8). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the hierarchy a unit belongs to, depth first, a page of it at a time (#8). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Hierarchy of :name', ['name' => $top->described('title', ['en'])]))
 @section('content')

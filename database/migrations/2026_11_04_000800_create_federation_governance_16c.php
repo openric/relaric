@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - federation governance, discovery, vocabulary sync and joining (roadmap phase 16c), after Heratio's
+// Relaric - federation governance, discovery, vocabulary sync and joining (roadmap phase 16c), after Heratio's
 // ahg-federation: a peer's trust level, rate limit, the surfaces it may be asked for, and what the last probe of its
 // protocol descriptor found (federation_peer's governance columns); whether an institution drops unverified answers and
 // which vocabularies it shares; the vocabularies it synchronises with a peer, each run and each change to a shared one

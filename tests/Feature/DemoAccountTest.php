@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a demonstration installation's public account (after Heratio's demo): shown on the sign-in page
+// Relaric - a demonstration installation's public account (after Heratio's demo): shown on the sign-in page
 // only where configured, an administrator, kept from every change that would take it from the next visitor, and put
 // back by workspace:demo:account after the nightly reset.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

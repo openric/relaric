@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - a research workspace (Heratio's viewWorkspace and workspace files; roadmap phase 19d): its members and invitations, resources, files and the diary entries its members share. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - a research workspace (Heratio's viewWorkspace and workspace files; roadmap phase 19d): its members and invitations, resources, files and the diary entries its members share. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', $workspace->name)
 @section('content')

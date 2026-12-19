@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the fields of a label template. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the fields of a label template. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @php($lang = \App\Support\Vocab::languages())
 <p><label for="{{ $x }}-name">{{ __('Name') }}</label> <input id="{{ $x }}-name" name="name" size="30" required value="{{ old('name', $t?->name) }}">
     <label for="{{ $x }}-page">{{ __('Sheet') }}</label> <select id="{{ $x }}-page" name="page_size">@foreach($pageSizes as $p)<option value="{{ $p->notation }}" @selected(old('page_size', $t?->pageSize?->notation ?? 'a4') === $p->notation)>{{ $p->label($lang) }}</option>@endforeach</select>

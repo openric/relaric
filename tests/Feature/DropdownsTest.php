@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the Dropdown manager (roadmap phase 20d), after Heratio's ahg-dropdown-manage: an institution words
+// Relaric - the Dropdown manager (roadmap phase 20d), after Heratio's ahg-dropdown-manage: an institution words
 // a bundled list its way in each language, orders it and gives it a default, and its forms then offer it so, while
 // another institution's do not change and the term keeps its IRI; in an open list it adds terms of its own, which nobody
 // else sees, and hides terms, which a fixed list refuses; only who administers the institution manages it; and no code

@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - one section of a built report (roadmap phase 8; PSIS ahgReportBuilderPlugin, Heratio ahg-reports report_section).
+// Relaric - one section of a built report (roadmap phase 8; PSIS ahgReportBuilderPlugin, Heratio ahg-reports report_section).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - an identity provider the institution's people sign in with, by OpenID Connect (AtoM's
+// Relaric - an identity provider the institution's people sign in with, by OpenID Connect (AtoM's
 // arOidcPlugin providers; roadmap phase 12b). The client secret is encrypted.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

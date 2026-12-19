@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - an offline catalogue built (roadmap phase 11c), after Heratio's ahg-portable-export
+// Relaric - an offline catalogue built (roadmap phase 11c), after Heratio's ahg-portable-export
 // BundleWorkerCommand: the descriptions in scope that the package's reader may read, their authority records,
 // repositories and files, written into a folder with a viewer that opens from a USB stick with no server, the RiC-O of
 // every entity, the checksum of every file and a page and script to check them, what was withheld and why, and what

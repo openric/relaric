@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - freeze a lens's result to cite it (ADR 0027). Needs $action, $lens and $sharings (empty: for the public). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - freeze a lens's result to cite it (ADR 0027). Needs $action, $lens and $sharings (empty: for the public). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 <details @if($errors->any()) open @endif><summary>{{ __('Freeze this result to cite it') }}</summary>
     <p>{{ __('A frozen result keeps what was found under an address of its own, even when the lens is revised or deleted. It copies no description, and shows each reader the result only while they may read everything in it.') }}</p>
     @foreach($errors->all() as $message)<p class="error" role="alert">{{ $message }}</p>@endforeach

@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a data subject's request to access, correct or delete (POPIA s.23, s.24; Heratio's privacy_dsar); roadmap phase 18a, ADR 0016.
+// Relaric - a data subject's request to access, correct or delete (POPIA s.23, s.24; Heratio's privacy_dsar); roadmap phase 18a, ADR 0016.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

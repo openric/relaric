@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - search statistics (roadmap phase 6; Heratio's search analytics, ahg-search). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - search statistics (roadmap phase 6; Heratio's search analytics, ahg-search). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Search statistics'))
 @section('content')

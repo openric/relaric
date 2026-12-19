@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the institution's own fields and form templates: defining them, and describing an entity with
+// Relaric - the institution's own fields and form templates: defining them, and describing an entity with
 // its own fields or through a template (roadmap phase 22b), after Heratio's ahg-custom-fields admin and edit partial
 // and ahg-forms (FormsController, TemplateEditController).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

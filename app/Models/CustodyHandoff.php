@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a requested item passed from hand to hand (Heratio's research_custody_handoff; roadmap phase 19b).
+// Relaric - a requested item passed from hand to hand (Heratio's research_custody_handoff; roadmap phase 19b).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

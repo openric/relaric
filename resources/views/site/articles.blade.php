@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the institution's articles: nine to a page, by group, sorted, as tiles or a list (Heratio's articles index; roadmap phase 20a). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the institution's articles: nine to a page, by group, sorted, as tiles or a list (Heratio's articles index; roadmap phase 20a). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.public')
 @section('title', __('Articles'))
 @section('head')

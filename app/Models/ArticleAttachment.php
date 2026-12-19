@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a file attached to an article: a guide, template, report or other kind, in its section and order
+// Relaric - a file attached to an article: a guide, template, report or other kind, in its section and order
 // (Heratio's blog_attachment; roadmap phase 20a).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

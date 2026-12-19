@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - personal information found in text by pattern: email addresses, telephone numbers, national
+// Relaric - personal information found in text by pattern: email addresses, telephone numbers, national
 // identity numbers (the South African ID number with its checksum among them), card numbers, IP addresses, dates of
 // birth and an institution's own terms (roadmap phase 18b, ADR 0016).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

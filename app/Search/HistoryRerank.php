@@ -15,7 +15,7 @@
  * @author     Johan Pieterse
  * @license    AGPL-3.0-or-later
  *
- * OpenRiC Workspace - copied from Heratio, packages/ahg-semantic-search/src/Services/HistoryRerankService.php at commit
+ * Relaric - copied from Heratio, packages/ahg-semantic-search/src/Services/HistoryRerankService.php at commit
  * bca348f16d70f4a7defb2c6d4923248a88c4068f (governance/CODE_PROVENANCE.md, roadmap phase 17d1). Changed: the history
  * is the account's own search_history, kept only while its institution reranks and only the last 25, since the
  * Workspace's search statistics keep no one's name; the namespace and code style.

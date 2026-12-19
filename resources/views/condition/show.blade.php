@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - one condition report: what was found, the damage, photographs and advice (openric/workspace#20, ADR 0030). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - one condition report: what was found, the damage, photographs and advice (openric/workspace#20, ADR 0030). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Condition report').' '.$report->examined_on->format('Y-m-d').': '.\App\Relations\EntityKinds::label($record))
 @section('content')

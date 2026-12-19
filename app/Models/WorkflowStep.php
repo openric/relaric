@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a step of a workflow (Heratio's ahg_workflow_step): what it is for and asks, who may take it,
+// Relaric - a step of a workflow (Heratio's ahg_workflow_step): what it is for and asks, who may take it,
 // whether it goes to the pool or to someone, when it escalates, its instructions and checklist.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

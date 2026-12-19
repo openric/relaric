@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - Export-Only 0.9.0: OAI-PMH 2.0 and the per-record RiC-O export (its nine checks, section 6).
+// Relaric - Export-Only 0.9.0: OAI-PMH 2.0 and the per-record RiC-O export (its nine checks, section 6).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

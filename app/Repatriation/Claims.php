@@ -1,7 +1,7 @@
 <?php
 
 /*
- * OpenRiC Workspace - copied from Heratio, packages/ahg-semantic-search/src/Services/RepatriationClaimService.php at
+ * Relaric - copied from Heratio, packages/ahg-semantic-search/src/Services/RepatriationClaimService.php at
  * commit bca348f16d70f4a7defb2c6d4923248a88c4068f (governance/CODE_PROVENANCE.md, roadmap phase 17d2): register,
  * update and updateStatus (each change of status kept with who made it and why, and told), list, statusCounts,
  * dashboard and topGroup, virtualReturn and the disclaimer. Changed: a claim is a model of its institution on one of

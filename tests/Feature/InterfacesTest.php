@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the interfaces of roadmap phase 22c beside webhooks: sitemaps, robots.txt and the Atom feed list
+// Relaric - the interfaces of roadmap phase 22c beside webhooks: sitemaps, robots.txt and the Atom feed list
 // only what the public may read; METS carries the units and files the reader may receive; OpenAPI describes the routes
 // the API has; GraphQL answers what the public may read and nothing else, and writes nothing; places within a box or a
 // radius come as GeoJSON; and WebVTT caption tracks are checked, played with the recording and withheld with it.

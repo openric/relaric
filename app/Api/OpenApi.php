@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - an OpenAPI 3.1 description of the Workspace's API (roadmap phase 22c), after Heratio's ahg-api
+// Relaric - an OpenAPI 3.1 description of the Workspace's API (roadmap phase 22c), after Heratio's ahg-api
 // OpenApiGenerator. It is built from the API's own routes each time it is asked for, so it never describes an
 // address the API does not have; each operation has a summary, its path parameters and the key it needs.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

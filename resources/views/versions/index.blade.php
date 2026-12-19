@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the version history of a unit of description or an authority record: versions, one shown, two compared, restore (Heratio's ahg-version-control; roadmap phase 22b). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the version history of a unit of description or an authority record: versions, one shown, two compared, restore (Heratio's ahg-version-control; roadmap phase 22b). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Versions of :title', ['title' => \App\Relations\EntityKinds::label($entity)]))
 @section('content')

@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - IIIF Authorization Flow 2.0 (roadmap phase 14b, ADR 0014): a file available on request is in
+// Relaric - IIIF Authorization Flow 2.0 (roadmap phase 14b, ADR 0014): a file available on request is in
 // the manifest with a probe service, so a viewer can tell a reader to sign in, and show it once they may have it.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

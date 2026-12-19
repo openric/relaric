@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - names wrongly found, kept to train the named-entity model again (roadmap phase 17b2), after
+// Relaric - names wrongly found, kept to train the named-entity model again (roadmap phase 17b2), after
 // Heratio's NerFeedbackService: every rejected mention with the text it was found in, its span, its label, the reason
 // and who rejected it; exported as JSON Lines or CoNLL for the gateway's NER model to learn from, each row once.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

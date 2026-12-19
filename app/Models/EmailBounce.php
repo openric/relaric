@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a bounce or complaint a mail provider reported (roadmap phase 7; Heratio's ahg_email_bounce).
+// Relaric - a bounce or complaint a mail provider reported (roadmap phase 7; Heratio's ahg_email_bounce).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

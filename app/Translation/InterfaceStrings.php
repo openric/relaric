@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the institution's own wording of the interface (roadmap phase 17c), after Heratio's
+// Relaric - the institution's own wording of the interface (roadmap phase 17c), after Heratio's
 // ahg-translation UiStringService: every string of the interface (the English keys of lang/af.json, which has them all)
 // in each language the interface offers, as the Workspace ships it and as the institution has reworded it; a change
 // proposed by whoever may translate, then accepted or rejected by whoever administers the institution, who may also

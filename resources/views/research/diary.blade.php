@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the research diary (Heratio's research journal entries; roadmap phase 19d): one's entries and those the Workspace writes, with the time spent. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the research diary (Heratio's research journal entries; roadmap phase 19d): one's entries and those the Workspace writes, with the time spent. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Research diary'))
 @section('content')

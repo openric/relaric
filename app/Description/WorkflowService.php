@@ -14,7 +14,7 @@
  * the Free Software Foundation, either version 3 of the License, or
  * (at your option) any later version.
  *
- * OpenRiC Workspace - ported from Heratio, packages/ahg-workflow/src/Services/WorkflowService.php and
+ * Relaric - ported from Heratio, packages/ahg-workflow/src/Services/WorkflowService.php and
  * WorkflowBulkService.php at commit 7663253e9, and PSIS's atom-ahg-plugins/ahgWorkflowPlugin/lib/Services/
  * WorkflowService.php at 15fc8f64 where Heratio's screens are empty (governance/CODE_PROVENANCE.md, roadmap phase
  * 10a): the workflows and steps, startWorkflow with PSIS's getApplicableWorkflow, claim, assign, release, approve

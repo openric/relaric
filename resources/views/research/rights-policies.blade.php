@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the ODRL rights policies of a record for researchers, and the decisions taken under them (Heratio's ODRL policies page; roadmap phase 19j). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the ODRL rights policies of a record for researchers, and the decisions taken under them (Heratio's ODRL policies page; roadmap phase 19j). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Rights policies').' - '.\App\Relations\EntityKinds::label($record))
 @section('content')

@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the work queues with their open and late tasks, PSIS's service level overview, and the queues and service level policies for who manages workflows (Heratio's queues, PSIS's SLA). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the work queues with their open and late tasks, PSIS's service level overview, and the queues and service level policies for who manages workflows (Heratio's queues, PSIS's SLA). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Queues'))
 @section('content')

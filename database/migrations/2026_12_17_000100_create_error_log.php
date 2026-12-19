@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the error log: each fault reported by a web request, a queue job or a scheduled command, kept for
+// Relaric - the error log: each fault reported by a web request, a queue job or a scheduled command, kept for
 // the installation's operators to read and resolve, as Heratio's ahg_error_log (openric/workspace#21). A fault that
 // recurs while open is one row with a count, as Heratio's fingerprint of class, message, file and line.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

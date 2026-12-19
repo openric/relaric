@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the steps of a privacy entry: its status, and its register's own steps (roadmap phase 18a). Needs: $entry, $register, $definition, $lang. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the steps of a privacy entry: its status, and its register's own steps (roadmap phase 18a). Needs: $entry, $register, $definition, $lang. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @php($step = fn (string $s) => route('privacy.step', [$register, $entry->id, $s]))
 @if(isset($definition['status']) && ! in_array($register, ['processing', 'assessments'], true))
     <form method="post" action="{{ $step('status') }}">@csrf <label for="st">{{ __('Status') }}</label> @include('description._ric', ['term' => null])

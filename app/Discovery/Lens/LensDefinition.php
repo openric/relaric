@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a lens's definition: what it starts from, which relations it follows, how far, and which assertions count (ADR 0026; OpenRiC CDKR Document 02, section 3). Checked against its JSON Schema, then against what the Workspace knows: an unknown field, relation type or kind is refused, never ignored.
+// Relaric - a lens's definition: what it starts from, which relations it follows, how far, and which assertions count (ADR 0026; OpenRiC CDKR Document 02, section 3). Checked against its JSON Schema, then against what the Workspace knows: an unknown field, relation type or kind is refused, never ignored.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

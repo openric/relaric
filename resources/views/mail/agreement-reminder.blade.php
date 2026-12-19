@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - AgreementReminderMail body. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - AgreementReminderMail body. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @php($agreement = $reminder->agreement)
 @php($lang = [app()->getLocale(), 'en'])
 <p>{{ __('Dear :name,', ['name' => $recipient->name]) }}</p>

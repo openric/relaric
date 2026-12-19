@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a compartment: material that needs a need to know on top of a level (roadmap phase 18c, ADR 0016).
+// Relaric - a compartment: material that needs a need to know on top of a level (roadmap phase 18c, ADR 0016).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

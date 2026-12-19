@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - working together on research: discussions, comments on evidence, who is looking now, and
+// Relaric - working together on research: discussions, comments on evidence, who is looking now, and
 // comments on annotations, diary entries and collections (roadmap phase 19f, ADR 0017).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

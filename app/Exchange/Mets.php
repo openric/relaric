@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a unit of description and everything inside it as one METS document (roadmap phase 22c).
+// Relaric - a unit of description and everything inside it as one METS document (roadmap phase 22c).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

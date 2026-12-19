@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - retention and disposal (roadmap phase 13b, ADR 0015): a schedule is drafted, given classes and
+// Relaric - retention and disposal (roadmap phase 13b, ADR 0015): a schedule is drafted, given classes and
 // approved; a record's class gives its due date from its trigger; records fall due and go to review; a review starts a
 // disposal; a disposal passes four pairs of hands, never the same twice where Heratio forbids it; destruction erases
 // the record's files (not those another record uses), keeps its description as evidence with a step of its custody

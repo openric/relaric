@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - AI (roadmap phase 17a), after Heratio's ahg-ai-services AiController and ahg-provenance-ai's
+// Relaric - AI (roadmap phase 17a), after Heratio's ahg-ai-services AiController and ahg-provenance-ai's
 // GovernanceController and ProvenanceTraceController: whether the institution uses the AI gateway and how much, the log
 // of inferences with each call's trace to the proposals it made and who reviewed them, the chain checked, and a page's
 // text read by a vision model. Who administers the institution sets AI up and reads the log; who may update a

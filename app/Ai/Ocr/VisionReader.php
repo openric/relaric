@@ -40,7 +40,7 @@
  * You should have received a copy of the GNU Affero General Public License
  * along with Heratio. If not, see <https://www.gnu.org/licenses/>.
  *
- * OpenRiC Workspace - copied from Heratio, packages/ahg-ai-services/src/Services/VisionOcrService.php at commit
+ * Relaric - copied from Heratio, packages/ahg-ai-services/src/Services/VisionOcrService.php at commit
  * 9c5d49d25f738dc1dad63f1d78101c70bcbe08e8 (governance/CODE_PROVENANCE.md, roadmap phase 17a). Changed: every strip
  * is read through App\Ai\Gateway, so it is refused while AI is off and each strip's call is a receipt in the chained
  * log of inferences, the strips of one page sharing a reading id; the models come from the institution's AI settings,

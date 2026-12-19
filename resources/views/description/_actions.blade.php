@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - edit and translate actions for a description. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - edit and translate actions for a description. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 {{-- Needs $subject, $editRoute (route name taking [subject, language]) and $required (the mandatory element). Offers Delete when the account may delete it. --}}
 {{-- Phase 26: the button types - Edit primary, Publication secondary, History tertiary, Delete danger; Translate opens its own small form. --}}
 <div class="actions" style="margin: 0">

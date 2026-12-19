@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - what a service needs at the institution: insurance, a valuation, how long it usually takes, and
+// Relaric - what a service needs at the institution: insurance, a valuation, how long it usually takes, and
 // whether it is offered (Heratio's ahg_vendor_service_types; roadmap phase 22d).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

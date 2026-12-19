@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - an IIIF viewer layout an account saved (Heratio's ahg_iiif_workspace; roadmap phase 14b,
+// Relaric - an IIIF viewer layout an account saved (Heratio's ahg_iiif_workspace; roadmap phase 14b,
 // ADR 0014): its windows, each a manifest of this Workspace and the canvas it shows, to open again.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

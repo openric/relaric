@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - edit an account: an administrator's, or the owner's own profile (as Heratio's user edit and profileEdit). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - edit an account: an administrator's, or the owner's own profile (as Heratio's user edit and profileEdit). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 {{-- Needs $account, $own (the owner editing their own), $contact (?ContactPoint) and $languages (the account's own translation languages). --}}
 @extends('layouts.app')
 @section('title', $own ? 'Edit your profile' : 'Edit '.$account->name)

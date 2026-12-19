@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - IIIF for anyone (roadmap phase 14a, ADR 0014): the manifests, collections and curated
+// Relaric - IIIF for anyone (roadmap phase 14a, ADR 0014): the manifests, collections and curated
 // collections of IIIF Presentation 3, Change Discovery 1.0, Content State 1.0, and the viewer page that opens a
 // record's manifest in Mirador, after Heratio's IiifCollectionController, IiifChangeDiscoveryController and
 // IiifContentStateController. Everything is what the public catalogue shows; a published record that was withdrawn

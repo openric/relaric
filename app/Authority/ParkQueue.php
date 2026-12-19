@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the park queue (roadmap phase 17b2), after Heratio's ParkQueueService: mentions set aside with a
+// Relaric - the park queue (roadmap phase 17b2), after Heratio's ParkQueueService: mentions set aside with a
 // reason, filtered by who parked them, kind, a new candidate, when and why; taken up again, with their candidates
 // generated and scored afresh; and scanned for a new candidate since they were parked, which flags them.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

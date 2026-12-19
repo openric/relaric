@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - where browsers send what the report-only Content-Security-Policy would have blocked (audit of
+// Relaric - where browsers send what the report-only Content-Security-Policy would have blocked (audit of
 // 4 December 2026). Each report is logged with its page, directive and blocked source only, so the inline handlers and
 // outside sources still in use can be found before the policy is enforced. Anyone may send one, so it is throttled,
 // capped in size and never stored beyond the log.

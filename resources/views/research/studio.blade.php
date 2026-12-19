@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the annotation studio of an entity (Heratio's annotationStudio and evidence viewer; roadmap phase 19d): its images to mark a region on, the annotations one may read, their tags, and the form. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the annotation studio of an entity (Heratio's annotationStudio and evidence viewer; roadmap phase 19d): its images to mark a region on, the annotations one may read, their tags, and the form. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Annotate').': '.\App\Relations\EntityKinds::label($entity, \App\Support\Vocab::languages()))
 @section('content')

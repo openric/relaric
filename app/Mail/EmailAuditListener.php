@@ -6,7 +6,7 @@
  * Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
  * License: AGPL-3.0-or-later
  *
- * OpenRiC Workspace - ported from Heratio, app/Listeners/EmailAuditListener.php at commit 77a0cf787
+ * Relaric - ported from Heratio, app/Listeners/EmailAuditListener.php at commit 77a0cf787
  * (governance/CODE_PROVENANCE.md): handleMessageSending stamps an audit id on the message and logs
  * it as queued, handleMessageSent marks it sent; firstAddress, extractAuditId and lookupUserId.
  * Changed: the Workspace's sent_emails table with its status a concept; the institution is the

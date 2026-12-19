@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - a lens's result frozen to be cited, for an account or for the public (ADR 0027). Needs what LensController::edition gives. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - a lens's result frozen to be cited, for an account or for the public (ADR 0027). Needs what LensController::edition gives. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends($layout)
 @section('title', $edition->title)
 @section('content')

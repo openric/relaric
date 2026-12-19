@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - a repatriation claim's shared record link that no longer opens (roadmap phase 17d2), after Heratio's repatriation/shared-inactive. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - a repatriation claim's shared record link that no longer opens (roadmap phase 17d2), after Heratio's repatriation/shared-inactive. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.public')
 @section('title', __('Shared record link not active'))
 @section('content')

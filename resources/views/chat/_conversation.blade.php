@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - a conversation with the catalogue's assistant (roadmap phase 17f), after Heratio's ahg-ai-chatbot page: each answer marked as written by AI, with its sources linked and numbered as it cites them, a warning where it does not rest on them, and a way to flag it; a question asked by an ordinary form. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - a conversation with the catalogue's assistant (roadmap phase 17f), after Heratio's ahg-ai-chatbot page: each answer marked as written by AI, with its sources linked and numbered as it cites them, a warning where it does not rest on them, and a way to flag it; a question asked by an ordinary form. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 {{-- Needs $messages, $public. --}}
 @php($ask = $public ? 'discover.ask' : 'ask')
 @if(session('status'))<p role="status">{{ session('status') }}</p>@endif

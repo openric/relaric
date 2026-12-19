@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - a certificate of destruction, to print (roadmap phase 13b, ADR 0015), after Heratio's DestructionCertificateService certificate. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - a certificate of destruction, to print (roadmap phase 13b, ADR 0015), after Heratio's DestructionCertificateService certificate. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Certificate of destruction :number', ['number' => $certificate->number]))
 @section('content')

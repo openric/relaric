@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - a retention schedule and its disposal classes (roadmap phase 13b, ADR 0015), after Heratio's retention schedule page. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - a retention schedule and its disposal classes (roadmap phase 13b, ADR 0015), after Heratio's retention schedule page. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', $schedule->reference.' v'.$schedule->version)
 @section('content')

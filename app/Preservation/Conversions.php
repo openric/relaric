@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - normalisation and migration of files (roadmap phase 15c, ADR 0022), after Heratio's ahg-preservation
+// Relaric - normalisation and migration of files (roadmap phase 15c, ADR 0022), after Heratio's ahg-preservation
 // NormalizationService: a master normalised by the rule that matches its format (PRONOM before MIME type, then the
 // rule's priority) into a preservation master or an access copy; any file migrated by a pathway into a preservation
 // master. The result is kept in the instantiation's OCFL object beside the master, recorded as a conversion, and is a

@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - a record's share links (roadmap phase 19a, ADR 0017), after Heratio's share link issue panel (ahg-share-link): issue one for someone outside the institution, see each and its uses, revoke it. Needs: $record. Shown to who may change the record. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - a record's share links (roadmap phase 19a, ADR 0017), after Heratio's share link issue panel (ahg-share-link): issue one for someone outside the institution, see each and its uses, revoke it. Needs: $record. Shown to who may change the record. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @php($links = \App\Models\ShareLink::where('record_resource_id', $record->id)->with('issuedBy')->orderByDesc('created_at')->get())
 <section id="share-links">
     <h2>{{ __('Share links') }} @include('description._ric', ['term' => null])</h2>

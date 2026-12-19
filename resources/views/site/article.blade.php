@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - one article: its text, its files in their sections, the articles linked to it, and visitors' comments (Heratio's article page; roadmap phase 20a). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - one article: its text, its files in their sections, the articles linked to it, and visitors' comments (Heratio's article page; roadmap phase 20a). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.public')
 @section('title', $article->title)
 @section('content')

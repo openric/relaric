@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - repatriation claims (roadmap phase 17d2), after Heratio's ahg-semantic-search: a claim
+// Relaric - repatriation claims (roadmap phase 17d2), after Heratio's ahg-semantic-search: a claim
 // registered from its description, every change of its status kept and told to those who manage claims and to the
 // claimant; the dialogue, shared or internal; a link to the shared record that opens it without an account, writes
 // only as the claimant it was given to, and stops when revoked; the register and each claim's virtual return in the

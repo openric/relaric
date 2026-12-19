@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a change of a reproduction request's status (Heratio's research_request_status_history; roadmap phase 19c).
+// Relaric - a change of a reproduction request's status (Heratio's research_request_status_history; roadmap phase 19c).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

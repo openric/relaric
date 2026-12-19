@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the IIIF validation dashboard (roadmap phase 14b, ADR 0014), after PSIS's: the latest outcome of every record checked and recent failures. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the IIIF validation dashboard (roadmap phase 14b, ADR 0014), after PSIS's: the latest outcome of every record checked and recent failures. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('IIIF validation'))
 @section('content')

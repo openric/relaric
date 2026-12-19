@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the published RiC-O in a triple store, queried and explored, and ResourceSync (roadmap phase 16e):
+// Relaric - the published RiC-O in a triple store, queried and explored, and ResourceSync (roadmap phase 16e):
 // the sync puts each published entity as its own named graph and never a draft, drops what is deprecated, and in full
 // what is no longer published; the endpoint forwards a query and refuses an update; Sparnatural's configuration is
 // Turtle with an entity for each RiC-O class and the links between them; and ResourceSync lists what is published, what

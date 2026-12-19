@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - offline catalogues (roadmap phase 11c), after Heratio's portable export page: the packages made, a new one, and links to them. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - offline catalogues (roadmap phase 11c), after Heratio's portable export page: the packages made, a new one, and links to them. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Offline catalogues'))
 @section('content')

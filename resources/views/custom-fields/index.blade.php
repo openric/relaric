@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the institution's own fields and form templates (Heratio's ahg-custom-fields admin and ahg-forms; roadmap phase 22b). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the institution's own fields and form templates (Heratio's ahg-custom-fields admin and ahg-forms; roadmap phase 22b). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Own fields and form templates'))
 @section('content')

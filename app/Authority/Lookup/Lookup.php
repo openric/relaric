@@ -11,7 +11,7 @@
  *
  * This file is part of Heratio, released under the GNU Affero General Public License, version 3 or later.
  *
- * OpenRiC Workspace - copied from Heratio, packages/ahg-authority-resolution/src/Services/Lookup/AbstractLookupAdapter.php
+ * Relaric - copied from Heratio, packages/ahg-authority-resolution/src/Services/Lookup/AbstractLookupAdapter.php
  * and LookupAdapterInterface.php at commit bca348f16d70f4a7defb2c6d4923248a88c4068f (governance/CODE_PROVENANCE.md, roadmap phase 17b2). Changed: the
  * settings are the institution's (Settings::sources()); the rate limit is Laravel's RateLimiter, so it holds across
  * requests and workers rather than one PHP process; the cache is authority_lookup_cache, keyed by the source concept.

@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - a fixity schedule's fields. Needs $s (or null), $x, $scopes, $frequencies, $repositories, $accounts. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - a fixity schedule's fields. Needs $s (or null), $x, $scopes, $frequencies, $repositories, $accounts. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @php($lang = \App\Support\Vocab::languages())
 <label for="{{ $x }}-name">{{ __('Name') }}</label><input id="{{ $x }}-name" name="name" value="{{ $s?->name }}" required maxlength="200">
 <label for="{{ $x }}-scope">{{ __('Which files') }}</label><select id="{{ $x }}-scope" name="scope">@foreach($scopes as $o)<option value="{{ $o->notation }}" @selected(($s?->scope->notation ?? 'all') === $o->notation)>{{ $o->label($lang) }}</option>@endforeach</select>

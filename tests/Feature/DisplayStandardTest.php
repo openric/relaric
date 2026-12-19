@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - display standards (AtoM's and Heratio's display_standard_id): a unit shown and edited in ISAD(G),
+// Relaric - display standards (AtoM's and Heratio's display_standard_id): a unit shown and edited in ISAD(G),
 // DACS, RAD, Dublin Core or MODS, with each standard's numbers, labels and areas over the same values, the elements
 // only DACS, RAD and MODS have, their lists of types, and the choice passed down to the units inside.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

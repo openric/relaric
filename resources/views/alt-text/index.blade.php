@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - images and their alternative text (roadmap phase 5; after Heratio's ahg-core alt-text worklist, PSIS ahgAccessibilityPlugin). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - images and their alternative text (roadmap phase 5; after Heratio's ahg-core alt-text worklist, PSIS ahgAccessibilityPlugin). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Alternative text'))
 @section('content')

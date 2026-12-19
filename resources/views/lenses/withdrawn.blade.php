@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - a frozen lens result that was withdrawn: its address still answers, and says nothing of what it held (ADR 0027). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - a frozen lens result that was withdrawn: its address still answers, and says nothing of what it held (ADR 0027). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends($layout)
 @section('title', __('Withdrawn'))
 @section('content')

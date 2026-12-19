@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - an account's favourites and their folders (roadmap phase 19a, ADR 0017).
+// Relaric - an account's favourites and their folders (roadmap phase 19a, ADR 0017).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

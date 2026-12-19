@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - adversarial tests of what crosses between institutions and past a link's limits (roadmap R1, the
+// Relaric - adversarial tests of what crosses between institutions and past a link's limits (roadmap R1, the
 // item the external audit of 8 November 2026 asked for before the security tester's pack): signed addresses (every
 // link an institution issues), caches, IIIF and its derived images, and background jobs. Each test is an attack that
 // must fail; a pass is the attack refused.

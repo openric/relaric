@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - embargoes on units of description and their files, after Heratio's ahg-extended-rights embargo,
+// Relaric - embargoes on units of description and their files, after Heratio's ahg-extended-rights embargo,
 // embargo_exception and embargo_i18n (roadmap phase 13a, ADR 0015). An embargo is in force from its first day to its
 // last (none: until lifted), unless lifted; its type and reason are vocabulary rows. Exceptions open it to an account,
 // a role or an IP range, for a time. Heratio's embargo_audit is the audit log here.

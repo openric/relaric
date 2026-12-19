@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the capacity test's commands (roadmap R1 hardening): neither runs on a database whose name does not
+// Relaric - the capacity test's commands (roadmap R1 hardening): neither runs on a database whose name does not
 // end in _capacity, so a real Workspace is never filled with synthetic records; a small capacity archive is made through
 // the application's own services, published but for its drafts, with its widest fonds, deepest unit and scans, and the
 // targets k6 visits are written from it; a spreadsheet import is timed.

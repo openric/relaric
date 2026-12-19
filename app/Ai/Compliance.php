@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - AI compliance (roadmap phase 17f), after Heratio's ahg-ai-compliance (EU AI Act articles 9 and 14,
+// Relaric - AI compliance (roadmap phase 17f), after Heratio's ahg-ai-compliance (EU AI Act articles 9 and 14,
 // Annex IV): the register of an institution's AI systems, one for each AI service the Workspace may use, kept with
 // Heratio's fields and filled at first with what the Workspace does (every output but the assistant's a proposal a person
 // reviews); halting a system, which the AI gateway client then refuses to call; the models seen in the log of inferences;

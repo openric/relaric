@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - an entity's research tools on its page (roadmap phase 19d): annotate it, add it to a collection. Needs $entity; shown to a signed-in account inside the favourites button. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - an entity's research tools on its page (roadmap phase 19d): annotate it, add it to a collection. Needs $entity; shown to a signed-in account inside the favourites button. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @php($segment = \App\Relations\EntityKinds::get(\App\Relations\EntityKinds::of($entity))['segment'])
 <a href="{{ route('research.studio', [$segment, $entity->getKey()]) }}" class="no-print" style="font-size: .85rem; margin-left: .5rem">{{ __('Annotate') }}</a>
 @if($entity instanceof \App\Models\RecordResource)<a href="{{ route('research.assess', $entity) }}" class="no-print" style="font-size: .85rem; margin-left: .5rem">{{ __('Assess as a source') }}</a>@endif

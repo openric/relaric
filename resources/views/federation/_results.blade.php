@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - what a federated search found, peer by peer and merged, each result with its source and whether its answer was verified (Heratio's provenance badge; roadmap phase 16a). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - what a federated search found, peer by peer and merged, each result with its source and whether its answer was verified (Heratio's provenance badge; roadmap phase 16a). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @php($lang = \App\Support\Vocab::languages())
 @php($verification = \App\Models\Concept::choices(\App\Support\Vocab::BASE.'federation-verification/')->get()->keyBy('notation'))
 <p class="meta">@foreach($found['peers'] as $p){{ $p['peer']->name }}: {{ trans_choice(':count result|:count results', $p['count'], ['count' => $p['count']]) }}@if($p['status'] !== 'success') ({{ $p['error'] ?? $p['status'] }})@endif @unless($loop->last) · @endunless @endforeach</p>

@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the system breakdown of the Help Center (roadmap phase 20b), after Heratio's ahg-help
+// Relaric - the system breakdown of the Help Center (roadmap phase 20b), after Heratio's ahg-help
 // system-breakdown.php: what the Workspace does for each kind of entity it describes, four levels deep (the Workspace,
 // the kind of entity, an aspect of it, and what it holds). Each node has a label, a line under it, and the guide that
 // explains it (help), if one does. Edit this list to change the tree; nothing else needs to change.

@@ -1,4 +1,4 @@
-# OpenRiC Workspace - keep the GitHub Actions the CI pins by commit SHA up to date (roadmap R1 hardening, 7 November 2026).
+# Relaric - keep the GitHub Actions the CI pins by commit SHA up to date (roadmap R1 hardening, 7 November 2026).
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 version: 2

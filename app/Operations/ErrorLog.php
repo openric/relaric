@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the error log (openric/workspace#21): every reported fault kept for the operators, a recurring one
+// Relaric - the error log (openric/workspace#21): every reported fault kept for the operators, a recurring one
 // counted on its open row, as Heratio's ahg_error_log. The log file keeps everything as before.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

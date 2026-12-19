@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - split an authority record that describes two agents. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - split an authority record that describes two agents. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @php($name = $agent->described('agent-authorised-name', ['en']))
 @section('title', __('Split :name', ['name' => $name]))

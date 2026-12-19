@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - built reports made on a schedule, archived, shared and versioned (roadmap phase 8), after PSIS's
+// Relaric - built reports made on a schedule, archived, shared and versioned (roadmap phase 8), after PSIS's
 // ahgReportBuilderPlugin (ReportScheduler: runDueReports, runSchedule, calculateNextRun, sendEmail; ShareService:
 // createShare, getShare, deactivateShare, isExpired; VersionService: createVersion, restoreVersion) and Heratio's
 // ReportBuilderController (scheduleStore, scheduleDelete, apiShareCreate, apiShareDeactivate, sharedView, apiVersions,

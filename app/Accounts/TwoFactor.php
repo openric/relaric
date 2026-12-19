@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - two-factor sign-in with time-based one-time passwords (roadmap phase 12b, ADR 0021), after
+// Relaric - two-factor sign-in with time-based one-time passwords (roadmap phase 12b, ADR 0021), after
 // Heratio's ahg-security-clearance TotpService and MfaPolicyService: a secret set up from a QR code and confirmed with
 // a code, ten recovery codes each good once, and the institution's policy of who must have it, with days of grace.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

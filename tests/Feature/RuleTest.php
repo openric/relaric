@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - rules and mandates (rico:Rule, rico:Mandate; roadmap phase 23b): made, described and typed, a
+// Relaric - rules and mandates (rico:Rule, rico:Mandate; roadmap phase 23b): made, described and typed, a
 // mandate giving an agent its authority for a time, a rule regulating a unit of description, and none of it reached
 // from another institution.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

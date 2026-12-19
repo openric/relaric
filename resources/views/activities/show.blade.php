@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - one activity, with who performed it, who took part, what it resulted in and what documents it. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - one activity, with who performed it, who took part, what it resulted in and what documents it. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', $activity->described('activity-name', [app()->getLocale(), 'en']))
 @section('content')

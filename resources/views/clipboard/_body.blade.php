@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the clipboard: its entries, save, load and export (Heratio's clipboard page and menu). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the clipboard: its entries, save, load and export (Heratio's clipboard page and menu). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 {{-- Needs $rows (ClipboardService::details). --}}
 <h1>{{ __('Clipboard') }}</h1>
 @if(session('status'))<p role="status">{{ session('status') }}</p>@endif

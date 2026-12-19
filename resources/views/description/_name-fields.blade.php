@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the fields of one name. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the fields of one name. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 <label for="{{ $prefix }}-type">{{ __('Form of name') }}</label> @include('description._ric', ['term' => null])
 <select id="{{ $prefix }}-type" name="type" required style="font: inherit; padding: .5rem">
     @foreach($nameTypes as $concept)<option value="{{ $concept->notation }}" @selected($name?->name_type_id === $concept->id)>{{ $concept->label(\App\Support\Vocab::languages()) }}</option>@endforeach

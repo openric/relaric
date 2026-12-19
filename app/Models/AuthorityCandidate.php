@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - an authority record or place a mention may be, with its rank, name similarity, evidence and
+// Relaric - an authority record or place a mention may be, with its rank, name similarity, evidence and
 // composite score (Heratio's ahg_mention_candidate; phase 17b2).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - how the institution shows its 3D models by default (roadmap phase 21, after Heratio's ahg-3d-model settings and viewer_3d_settings). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - how the institution shows its 3D models by default (roadmap phase 21, after Heratio's ahg-3d-model settings and viewer_3d_settings). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('3D models'))
 @section('content')

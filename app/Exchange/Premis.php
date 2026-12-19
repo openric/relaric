@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a unit of description's preservation metadata as PREMIS 3.0 XML (roadmap phase 15a), after Heratio's
+// Relaric - a unit of description's preservation metadata as PREMIS 3.0 XML (roadmap phase 15a), after Heratio's
 // ahg-preservation PremisXmlSerializer: the unit as an intellectual entity, each instantiation as a representation of
 // it, each file with its SHA-256, size, PRONOM format and original name, a viewing copy related to the master it was
 // made from, and every event done to them with the agents that did it, each event type with the Library of Congress

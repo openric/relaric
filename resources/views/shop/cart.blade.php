@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the cart (roadmap phase 19a, ADR 0017), after Heratio's cart browse (ahg-cart). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the cart (roadmap phase 19a, ADR 0017), after Heratio's cart browse (ahg-cart). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends(auth()->check() ? 'layouts.app' : 'layouts.public')
 @section('title', __('Cart'))
 @section('content')

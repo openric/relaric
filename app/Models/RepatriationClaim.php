@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a repatriation claim: a documented request that an object a description holds belongs with a
+// Relaric - a repatriation claim: a documented request that an object a description holds belongs with a
 // community elsewhere, and where the dialogue around it stands (Heratio's displaced_heritage_claim; phase 17d2).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

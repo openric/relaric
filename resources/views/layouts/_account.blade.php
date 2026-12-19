@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the signed-in account in the header: the clipboard and help as icons, its own pages and log out under its name. Shared by the staff and public layouts. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the signed-in account in the header: the clipboard and help as icons, its own pages and log out under its name. Shared by the staff and public layouts. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
     @auth
         {{-- The account's tools (phase 26): the clipboard and cart, help for this page and the public catalogue as icons, each named for
              screen readers; the account's own pages, and logging out, under its name. --}}

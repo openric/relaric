@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - an entry's field as read (roadmap phase 18a). Needs: $entry, $field, $spec, $lang. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - an entry's field as read (roadmap phase 18a). Needs: $entry, $field, $spec, $lang. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @php($v = $entry->getAttribute($field))
 @php($rel = \Illuminate\Support\Str::camel(substr($field, 0, -3)))
 @switch($spec[0] ?? 'text')

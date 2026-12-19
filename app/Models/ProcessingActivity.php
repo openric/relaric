@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - an entry of the processing register, the documentation of POPIA s.17 (Heratio's privacy_processing_activity); roadmap phase 18a, ADR 0016.
+// Relaric - an entry of the processing register, the documentation of POPIA s.17 (Heratio's privacy_processing_activity); roadmap phase 18a, ADR 0016.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

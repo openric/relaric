@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - Zimbabwe's packs (roadmap phase 18e, ADR 0016): the National Archives of Zimbabwe's closure
+// Relaric - Zimbabwe's packs (roadmap phase 18e, ADR 0016): the National Archives of Zimbabwe's closure
 // periods and protected records (kept as the embargoes that enforce them), research permits, records schedules and
 // transfers, after Heratio's ahg-naz (naz_closure_period, naz_protected_record, naz_research_permit,
 // naz_records_schedule, naz_transfer); and the Cyber and Data Protection Act as a jurisdiction of the privacy

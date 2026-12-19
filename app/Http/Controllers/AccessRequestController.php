@@ -7,7 +7,7 @@
  * Plain Sailing Information Systems
  * Email: johan@plainsailingisystems.co.za
  *
- * OpenRiC Workspace - ported from Heratio, packages/ahg-access-request/src/Controllers/AccessRequestController.php
+ * Relaric - ported from Heratio, packages/ahg-access-request/src/Controllers/AccessRequestController.php
  * at commit 77a0cf787 (governance/CODE_PROVENANCE.md; PSIS ahgAccessRequestPlugin): requestObject and
  * storeObjectRequest (asking for a file), myRequests, view, cancel, pending and browse (one queue with a
  * status filter), approve and deny. Changed: the route names a Workspace instantiation; the reviewer

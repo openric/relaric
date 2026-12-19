@@ -7,7 +7,7 @@
  * @author    Johan Pieterse <johan@plainsailingisystems.co.za>
  * @license   AGPL-3.0-or-later
  *
- * OpenRiC Workspace - ported from Heratio, packages/ahg-audit-trail/src/Services/ChainedAuditWriter.php
+ * Relaric - ported from Heratio, packages/ahg-audit-trail/src/Services/ChainedAuditWriter.php
  * at commit a060339c592bfb4d903679899c04bd56c5fe5744 (governance/CODE_PROVENANCE.md, ADR 0004).
  * Changed: the Workspace's audit_log (UUID ids, jsonb, PostgreSQL); one payload function shared
  * with the verifier instead of two copies kept in step; microsecond timestamps; an advisory lock

@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - one disposal from initiation to its certificate (roadmap phase 13b, ADR 0015), after Heratio's disposal page and timeline. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - one disposal from initiation to its certificate (roadmap phase 13b, ADR 0015), after Heratio's disposal page and timeline. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Disposal of :name', ['name' => \App\Relations\EntityKinds::label($disposal->record)]))
 @section('content')

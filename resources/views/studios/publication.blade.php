@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - a project's publication studio (Heratio's publication studio; roadmap phase 19g): venues, manuscripts sent, their requirements and the reviewers' points. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - a project's publication studio (Heratio's publication studio; roadmap phase 19g): venues, manuscripts sent, their requirements and the reviewers' points. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Publication studio').': '.$project->title)
 @section('content')

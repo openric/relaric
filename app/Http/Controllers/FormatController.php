@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the file formats the institution keeps, as PRONOM identifies them, with each format's risk and the
+// Relaric - the file formats the institution keeps, as PRONOM identifies them, with each format's risk and the
 // action for it (Heratio's ahg-preservation format registry; roadmap phase 15a). A format is one row for the whole
 // installation, so only its operators set its risk and action; each institution sees its own files.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

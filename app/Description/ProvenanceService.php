@@ -14,7 +14,7 @@
  * the Free Software Foundation, either version 3 of the License, or
  * (at your option) any later version.
  *
- * OpenRiC Workspace - ported from Heratio, packages/ahg-information-object-manage/src/Services/ProvenanceService.php
+ * Relaric - ported from Heratio, packages/ahg-information-object-manage/src/Services/ProvenanceService.php
  * at commit 7663253e9 (governance/CODE_PROVENANCE.md, roadmap phase 9e, ADR 0010): getOverview and saveOverview,
  * the chain's createEntry, updateEntry, deleteEntry and resequence, createDocument and deleteDocument, and the CSV
  * export's columns. Kept: Heratio's fields, the chain in order with the next step last, the overview one per record.

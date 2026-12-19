@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - a research project's own fields (Heratio's createProject; roadmap phase 19f). Needs $p (or null), $types, $statuses, $visibilities. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - a research project's own fields (Heratio's createProject; roadmap phase 19f). Needs $p (or null), $types, $statuses, $visibilities. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @php($lang = \App\Support\Vocab::languages())
 @php($x = $p ? 'pe' : 'pn')
 <label for="{{ $x }}-title">{{ __('Title') }}</label> <input id="{{ $x }}-title" name="title" required size="50" value="{{ old('title', $p?->title) }}"><br>

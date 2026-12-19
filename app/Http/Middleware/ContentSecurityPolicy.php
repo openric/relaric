@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the Content-Security-Policy of every HTML page (audit of 4 December 2026: pages sent none).
+// Relaric - the Content-Security-Policy of every HTML page (audit of 4 December 2026: pages sent none).
 // Enforced since v0.0.181: scripts only from the Workspace itself or an inline block carrying this request's nonce, so an
 // injected script or event handler does not run. The page actions that were inline handlers (onclick and the like) are
 // data attributes handled by layouts/_actions.blade.php. Images and fetches may come from other sites (federated

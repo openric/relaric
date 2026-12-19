@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the languages of a collection and generative scholarship (roadmap phase 17d4), after Heratio's
+// Relaric - the languages of a collection and generative scholarship (roadmap phase 17d4), after Heratio's
 // ahg-semantic-search: a community glossary of a language, and transcriptions, corrections, translations and notes
 // people contribute about a record in a language, each shown once reviewed and its contributor named only with consent;
 // the discoveries a model makes in the catalogue graph around a record, each kept with the verified links it rests on,

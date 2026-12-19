@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the footer of every page, public and staff (phase 26): the institution and its own text (Settings), the static pages it gives a place in the footer (Public site, Static pages), help and accessibility, and the open data. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the footer of every page, public and staff (phase 26): the institution and its own text (Settings), the static pages it gives a place in the footer (Public site, Static pages), help and accessibility, and the open data. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @php($footerOf = $institution ?? \App\Models\Institution::current())
 <footer class="site-footer no-print">
     <div class="site-footer-inner">

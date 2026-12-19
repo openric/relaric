@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - queues, service levels, overdue notices, publish gates and the diagram (roadmap phase 10b): a
+// Relaric - queues, service levels, overdue notices, publish gates and the diagram (roadmap phase 10b): a
 // task's standing as its days pass, the daily warnings and escalation, the overdue list and its CSV, gates that block
 // or warn when publishing and the override, and the requirement of an approved workflow before publishing.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

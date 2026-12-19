@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a DOI registered at DataCite for a research project or one of its outputs (roadmap phase 19h, ADR 0017).
+// Relaric - a DOI registered at DataCite for a research project or one of its outputs (roadmap phase 19h, ADR 0017).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

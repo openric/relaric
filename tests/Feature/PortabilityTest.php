@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the Portability profile 0.43.0 (roadmap phase 11b, ADR 0013): a record exported as RiC-O, in
+// Relaric - the Portability profile 0.43.0 (roadmap phase 11b, ADR 0013): a record exported as RiC-O, in
 // JSON-LD, Turtle and RDF/XML, reads back through the import and writes nothing; the same graph under another IRI
 // makes a new record with its title, identifier, description, dates and creators; what the import has no place for is
 // listed; the dataset descriptor is valid against the specification's schema and names every distribution; the

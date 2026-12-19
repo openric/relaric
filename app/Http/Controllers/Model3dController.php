@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - 3D models (roadmap phase 21, 3D objects), after Heratio's Model3dController and
+// Relaric - 3D models (roadmap phase 21, 3D objects), after Heratio's Model3dController and
 // CameraBookmarkController: a model's page for who may change its description (how it is shown, its hotspots placed by
 // clicking on it and written in each language, a turntable video asked for); the institution's defaults; saved views,
 // published ones for every reader and a signed-in reader's own; and an embed page for a published model.

@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - an entry of a bibliography: a record of the catalogue, or a book, article or other work (Heratio's research_bibliography_entry; roadmap phase 19c).
+// Relaric - an entry of a bibliography: a record of the catalogue, or a book, article or other work (Heratio's research_bibliography_entry; roadmap phase 19c).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

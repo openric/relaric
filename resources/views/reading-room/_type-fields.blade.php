@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the fields of a kind of researcher (Heratio's research_researcher_type). Needs $t (or null), $p. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the fields of a kind of researcher (Heratio's research_researcher_type). Needs $t (or null), $p. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 <p><label for="{{ $p }}-name">{{ __('Name') }}</label> <input id="{{ $p }}-name" name="name" required value="{{ $t?->name }}"> <label for="{{ $p }}-code">{{ __('Code') }}</label> <input id="{{ $p }}-code" name="code" size="8" value="{{ $t?->code }}">
     <label for="{{ $p }}-description">{{ __('Description') }}</label> <input id="{{ $p }}-description" name="description" size="40" value="{{ $t?->description }}"></p>
 <p><label for="{{ $p }}-advance">{{ __('Books at most (days ahead)') }}</label> <input id="{{ $p }}-advance" type="number" min="0" name="max_booking_days_advance" value="{{ $t?->max_booking_days_advance }}" style="width: 5rem">

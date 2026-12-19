@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the length of a sound or video file in seconds, read by ffprobe, for its IIIF canvas (roadmap
+// Relaric - the length of a sound or video file in seconds, read by ffprobe, for its IIIF canvas (roadmap
 // phase 14, ADR 0014; Dr Johan Pieterse's choice 1A of 3 November 2026).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

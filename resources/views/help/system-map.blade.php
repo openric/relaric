@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the system map: how a record moves through the Workspace, stage by stage (Heratio's system map; roadmap phase 20b). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the system map: how a record moves through the Workspace, stage by stage (Heratio's system map; roadmap phase 20b). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends($layout)
 @section('title', __('System map'))
 @section('content')

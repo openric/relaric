@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a service a vendor offers, at its rates (Heratio's ahg_vendor_services; roadmap phase 22d).
+// Relaric - a service a vendor offers, at its rates (Heratio's ahg_vendor_services; roadmap phase 22d).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

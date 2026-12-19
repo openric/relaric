@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the Europeana export and loans between union members (roadmap phase 16d), after Heratio's
+// Relaric - the Europeana export and loans between union members (roadmap phase 16d), after Heratio's
 // ahg-federation EuropeanaController and LoanRequestController: what the institution says of itself to Europeana, its
 // exports and their bundles; and its loans, drawn up, moved along their transitions, and their figures.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

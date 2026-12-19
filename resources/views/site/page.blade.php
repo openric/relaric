@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - one of the institution's static pages, in the visitor's language where it has one (Heratio's static page; roadmap phase 20a). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - one of the institution's static pages, in the visitor's language where it has one (Heratio's static page; roadmap phase 20a). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.public')
 @section('title', $text->title)
 @section('content')

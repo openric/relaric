@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - institution settings, the main navigation and the description screens.
+// Relaric - institution settings, the main navigation and the description screens.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

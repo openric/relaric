@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the one way the Workspace sends mail (roadmap phase 7).
+// Relaric - the one way the Workspace sends mail (roadmap phase 7).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

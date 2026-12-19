@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - fields an institution adds to its records, authority records, repositories, accessions and
+// Relaric - fields an institution adds to its records, authority records, repositories, accessions and
 // activities (roadmap phase 22b).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

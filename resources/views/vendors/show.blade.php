@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - a vendor: its profile, services, figures and work (Heratio's ahg-vendor view). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - a vendor: its profile, services, figures and work (Heratio's ahg-vendor view). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @php($name = \App\Relations\EntityKinds::label($vendor->agent))
 @section('title', $name)

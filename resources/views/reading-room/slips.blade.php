@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - call slips to print, one a request (Heratio's paging and call slips; roadmap phase 19b), laid out by the institution's default call slip template when it has one (phase 19j). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - call slips to print, one a request (Heratio's paging and call slips; roadmap phase 19b), laid out by the institution's default call slip template when it has one (phase 19j). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 <!DOCTYPE html>
 <html lang="{{ app()->getLocale() }}"><head><meta charset="utf-8"><title>{{ __('Call slips') }}</title>
 <style>body { font-family: Arial, sans-serif; font-size: 11pt } .slip { border: 1px solid #000; padding: 8px; margin: 0 0 10px; page-break-inside: avoid } dt { font-weight: bold; float: left; width: 9em } dd { margin-left: 9.5em }

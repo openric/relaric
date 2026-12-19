@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the files and images of the institution's public site (roadmap phase 20a): an article's
+// Relaric - the files and images of the institution's public site (roadmap phase 20a): an article's
 // attachments, cover and pictures, and a landing page's images. Heratio keeps these on its public disk; here each is
 // taken in as every file is (held to the upload limit and scanned for viruses), kept in an OCFL object of its own, and
 // served only while what it belongs to may be seen: a file of an article only while the article is published.

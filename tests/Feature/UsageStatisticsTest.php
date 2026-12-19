@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - usage statistics of the public catalogue (roadmap phase 8): views and downloads counted, web crawlers apart, no address kept.
+// Relaric - usage statistics of the public catalogue (roadmap phase 8): views and downloads counted, web crawlers apart, no address kept.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

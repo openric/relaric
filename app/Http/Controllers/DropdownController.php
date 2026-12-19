@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the Dropdown manager (roadmap phase 20d), after Heratio's ahg-dropdown-manage DropdownController:
+// Relaric - the Dropdown manager (roadmap phase 20d), after Heratio's ahg-dropdown-manage DropdownController:
 // every bundled vocabulary the forms offer, and, for one, its terms as the institution wants them: labelled in its own
 // words in each language, ordered, with a default, and, where the vocabulary is open, with terms of its own and terms it
 // hides. Who administers the institution manages it.

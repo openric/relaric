@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a records schedule of an agency under the National Archives of Zimbabwe Act (roadmap phase 18e, ADR 0016).
+// Relaric - a records schedule of an agency under the National Archives of Zimbabwe Act (roadmap phase 18e, ADR 0016).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

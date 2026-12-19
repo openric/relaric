@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - display profiles and browse settings (roadmap phase 20d), after Heratio's ahg-display
+// Relaric - display profiles and browse settings (roadmap phase 20d), after Heratio's ahg-display
 // DisplayService and DisplayController: the profile a unit of description is shown to the public under (its level's,
 // else the institution's default, else none, which shows everything as before), the elements it shows in order and
 // under the institution's labels, what a reader may do from the page; and the browse settings an account lists units

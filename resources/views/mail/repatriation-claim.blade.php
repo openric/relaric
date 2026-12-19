@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - RepatriationClaimMail body (roadmap phase 17d2), after Heratio's RepatriationNotifier messages. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - RepatriationClaimMail body (roadmap phase 17d2), after Heratio's RepatriationNotifier messages. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @php($community = $claim->claimant_community ?: __('an unspecified community'))
 <p>{{ __('Dear :name,', ['name' => $recipient->name]) }}</p>
 @if($toStatus === null)

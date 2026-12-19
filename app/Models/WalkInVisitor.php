@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a visitor to a reading room without a booking (Heratio's research_walk_in_visitor; roadmap phase 19b). The identity number is encrypted.
+// Relaric - a visitor to a reading room without a booking (Heratio's research_walk_in_visitor; roadmap phase 19b). The identity number is encrypted.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

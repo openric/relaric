@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the comments on an annotation, diary entry or collection (Heratio's research_comment; roadmap phase 19f). Needs $subject and $kind (annotation, diary, collection). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the comments on an annotation, diary entry or collection (Heratio's research_comment; roadmap phase 19f). Needs $subject and $kind (annotation, diary, collection). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @php($service = app(\App\Research\Collaboration::class))
 @php($comments = $service->comments($subject))
 <details class="no-print"><summary>{{ trans_choice('{0} Comments|{1} :count comment|[2,*] :count comments', $comments->count(), ['count' => $comments->count()]) }}</summary>

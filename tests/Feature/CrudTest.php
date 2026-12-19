@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - create, read, update and delete on every kind of entity, in the screens.
+// Relaric - create, read, update and delete on every kind of entity, in the screens.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a role of an institution (ADR 0005; Heratio and AtoM groups).
+// Relaric - a role of an institution (ADR 0005; Heratio and AtoM groups).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

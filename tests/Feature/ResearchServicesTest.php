@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - research services, part 19a (roadmap phase 19, ADR 0017): favourites and their folders and
+// Relaric - research services, part 19a (roadmap phase 19, ADR 0017): favourites and their folders and
 // exports, share links that never open more than their issuer may read, feedback from visitors, and the cart and
 // the shop with PayFast's notification trusted only once verified.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

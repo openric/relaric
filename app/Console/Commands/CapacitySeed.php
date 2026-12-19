@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a large synthetic archive for the capacity test (roadmap R1 hardening, after the external
+// Relaric - a large synthetic archive for the capacity test (roadmap R1 hardening, after the external
 // production-readiness assessment of 7 November 2026), made as the application makes records: through the same services,
 // audited and signed, so what is measured afterwards is what an institution's own data would be. By default 100,000 units
 // of description (a fonds of 10,000 items directly under it, a branch eight levels deep and fonds of series, files and

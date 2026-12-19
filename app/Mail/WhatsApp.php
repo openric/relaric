@@ -1,7 +1,7 @@
 <?php
 
 /*
- * OpenRiC Workspace - copied from CallHub, app/Services/WhatsAppNotifier.php (5 November 2026, governance/CODE_PROVENANCE.md):
+ * Relaric - copied from CallHub, app/Services/WhatsAppNotifier.php (5 November 2026, governance/CODE_PROVENANCE.md):
  * the notices the Workspace mails its staff, also handed to the estate's WhatsApp sender for those who ask. The
  * Workspace holds no WhatsApp credential: it writes a JSON payload into the spool, under a dot-name and renamed into
  * place so the watcher never reads half a file, and ahg-whatsapp-watcher sends it. Staff only, never a researcher or

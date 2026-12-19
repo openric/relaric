@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the fields of a workflow step (Heratio's step form, PSIS's edit step). Needs $s (or null), $p (id prefix), $stepTypes, $actions, $roles, $users. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the fields of a workflow step (Heratio's step form, PSIS's edit step). Needs $s (or null), $p (id prefix), $stepTypes, $actions, $roles, $users. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @php($lang = \App\Support\Vocab::languages())
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 0 1rem">
     <div><label for="{{ $p }}-name">{{ __('Name') }}</label><input id="{{ $p }}-name" name="name" required maxlength="255" value="{{ $s?->name }}"></div>

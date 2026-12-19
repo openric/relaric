@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - one record's IIIF validation runs (roadmap phase 14b, ADR 0014), after PSIS's validation history. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - one record's IIIF validation runs (roadmap phase 14b, ADR 0014), after PSIS's validation history. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('IIIF validation of :name', ['name' => \App\Relations\EntityKinds::label($unit)]))
 @section('content')

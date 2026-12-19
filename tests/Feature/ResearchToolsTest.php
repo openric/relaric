@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - reproductions, bibliographies, citations and saved searches (roadmap phase 19c, ADR 0017).
+// Relaric - reproductions, bibliographies, citations and saved searches (roadmap phase 19c, ADR 0017).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

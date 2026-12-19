@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - one message the Workspace sent, or held back (roadmap phase 7; Heratio's ahg_sent_email).
+// Relaric - one message the Workspace sent, or held back (roadmap phase 7; Heratio's ahg_sent_email).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the hierarchy tree beside a unit of description (Heratio's _treeview sidebar). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the hierarchy tree beside a unit of description (Heratio's _treeview sidebar). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 {{-- Needs $tree (TreeService::window) and $branch (route name of the branch endpoint: records.tree-branch or discover.record.tree). Branches open with buttons
      that say whether they are open (aria-expanded); their units load as they open, a page at a time, as Heratio's do. --}}
 @php

@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the institution's sign-in settings: identity providers and the two-factor policy (roadmap phase 12b). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the institution's sign-in settings: identity providers and the two-factor policy (roadmap phase 12b). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Sign-in settings'))
 @section('content')

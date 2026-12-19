@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - OAIS information packages (roadmap phase 15d, ADR 0022), after Heratio's ahg-preservation BagItService
+// Relaric - OAIS information packages (roadmap phase 15d, ADR 0022), after Heratio's ahg-preservation BagItService
 // and OaisLifecycleService: a unit of description, with what it includes where chosen, put together as a BagIt 1.0 bag
 // (RFC 8493) and serialised in one ZIP or TAR file, kept in an OCFL object of its own. A SIP holds the masters; an AIP
 // the masters and preservation masters; a DIP the access copies, or else the reference copies. Each holds its unit's METS

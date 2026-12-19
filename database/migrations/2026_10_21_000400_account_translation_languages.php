@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - languages an account may translate into, besides those of its roles.
+// Relaric - languages an account may translate into, besides those of its roles.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

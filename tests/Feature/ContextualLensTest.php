@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - contextual lenses (roadmap phase 28, ADR 0026): what a definition may say, what a run follows, what
+// Relaric - contextual lenses (roadmap phase 28, ADR 0026): what a definition may say, what a run follows, what
 // is kept, who may run one and see its result, and how it is shown. The tests named A.. are the acceptance tests of OpenRiC
 // CDKR Document 02, section 11. Every record, person and body here is made up.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

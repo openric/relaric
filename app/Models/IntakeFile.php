@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a file a watched folder or the scan API took in, and what became of it (Heratio's scan inbox) (roadmap phase 22a).
+// Relaric - a file a watched folder or the scan API took in, and what became of it (Heratio's scan inbox) (roadmap phase 22a).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

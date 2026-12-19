@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the condition of a unit of description and its carriers: its reports, the damage and photographs in each, and the lists of what is due for a check or at risk (after Heratio's ConditionController at 72d7fc6d4; openric/workspace#20, ADR 0030).
+// Relaric - the condition of a unit of description and its carriers: its reports, the damage and photographs in each, and the lists of what is due for a check or at risk (after Heratio's ConditionController at 72d7fc6d4; openric/workspace#20, ADR 0030).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

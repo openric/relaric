@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the institution's own vocabularies: list, create, browse, export and import (ADR 0006).
+// Relaric - the institution's own vocabularies: list, create, browse, export and import (ADR 0006).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

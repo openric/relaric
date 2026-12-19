@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - places: browse, create, view, describe, arrange and delete (rico:Place; ADR 0006).
+// Relaric - places: browse, create, view, describe, arrange and delete (rico:Place; ADR 0006).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

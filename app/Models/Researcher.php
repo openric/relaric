@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a researcher registered with the institution: who they are, their affiliation and identity, and whether they may use the reading room (Heratio's research_researcher; roadmap phase 19b). The phone and identity number are encrypted.
+// Relaric - a researcher registered with the institution: who they are, their affiliation and identity, and whether they may use the reading room (Heratio's research_researcher; roadmap phase 19b). The phone and identity number are encrypted.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

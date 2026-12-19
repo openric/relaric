@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the union catalogue (roadmap phase 16b), after Heratio's ahg-federation UnionCatalogueService and
+// Relaric - the union catalogue (roadmap phase 16b), after Heratio's ahg-federation UnionCatalogueService and
 // UnionHarvestService: an institution's members, itself among them, each opted in; its own published units of description
 // put into the union as its self member, of the levels it shares; other members' records fetched from their union
 // endpoint, page after page; the union served to others at /union/records as paged JSON; and searched by title.

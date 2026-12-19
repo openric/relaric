@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - authority records as EAC-CPF and activities as EAC-F, out and back in (roadmap phase 11a):
+// Relaric - authority records as EAC-CPF and activities as EAC-F, out and back in (roadmap phase 11a):
 // what the Workspace exports reads back unchanged and writes nothing, EAC-F is valid against the EAS 2026-07 schema,
 // relations keep their direction, a ZIP of every record imports whole, and what a file holds that the Workspace has
 // no place for is listed, never lost silently.

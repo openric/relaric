@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the fields of an institution's own field. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the fields of an institution's own field. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 <input type="hidden" name="entity_table" value="{{ $table }}">
 <p><label for="{{ $x }}-label">{{ __('Label') }}</label> <input id="{{ $x }}-label" name="label" size="30" required value="{{ old('label', $d?->label) }}">
     <label for="{{ $x }}-key">{{ __('Key') }}</label> <input id="{{ $x }}-key" name="field_key" size="20" pattern="[a-z][a-z0-9_]*" value="{{ old('field_key', $d?->field_key) }}">

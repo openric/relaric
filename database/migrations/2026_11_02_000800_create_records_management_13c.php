@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - records management beyond retention and disposal (roadmap phase 13c, ADR 0015): the file plan
+// Relaric - records management beyond retention and disposal (roadmap phase 13c, ADR 0015): the file plan
 // and its imports, a record's place in it, captured e-mail, classification rules and what they classified, record
 // declaration, vital records and compliance assessments, after Heratio's ahg-records-manage: rm_fileplan_node,
 // rm_fileplan_import_session, rm_email_capture, rm_classification_rule, rm_classification_log, record_declaration,

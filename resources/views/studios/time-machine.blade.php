@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - a project's time machine (Heratio's time machine; roadmap phase 19i): how its research developed, and how it stood on a day. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - a project's time machine (Heratio's time machine; roadmap phase 19i): how its research developed, and how it stood on a day. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Time machine').': '.$project->title)
 @section('content')

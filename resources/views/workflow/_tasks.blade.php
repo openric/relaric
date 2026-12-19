@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - a list of workflow tasks, chosen for a bulk operation when $bulk. Needs $tasks; $bulk, $priorities, $accounts for the bulk form. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - a list of workflow tasks, chosen for a bulk operation when $bulk. Needs $tasks; $bulk, $priorities, $accounts for the bulk form. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @php($lang = \App\Support\Vocab::languages())
 @php($titles = app(\App\Description\WorkflowService::class))
 @php($sla = app(\App\Description\WorkflowSlaService::class))

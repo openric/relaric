@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a kind of researcher and what it may do (Heratio's research_researcher_type; roadmap phase 19b).
+// Relaric - a kind of researcher and what it may do (Heratio's research_researcher_type; roadmap phase 19b).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

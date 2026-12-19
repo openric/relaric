@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the network board of heritage at risk across federation peers (roadmap phase 17d3), after Heratio's endangered/global (ahg-semantic-search). Needs $board. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the network board of heritage at risk across federation peers (roadmap phase 17d3), after Heratio's endangered/global (ahg-semantic-search). Needs $board. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.public')
 @section('title', __('Heritage at risk across institutions'))
 @section('content')

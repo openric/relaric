@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a request for access (roadmap phase 7): to the files of an instantiation available on request, or, as
+// Relaric - a request for access (roadmap phase 7): to the files of an instantiation available on request, or, as
 // Heratio's general request, to everything, a collection or an item.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

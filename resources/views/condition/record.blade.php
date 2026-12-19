@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the condition reports on a unit of description and its carriers, the latest first, and a form for another (openric/workspace#20, ADR 0030). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the condition reports on a unit of description and its carriers, the latest first, and a form for another (openric/workspace#20, ADR 0030). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Condition').': '.\App\Relations\EntityKinds::label($record))
 @section('content')

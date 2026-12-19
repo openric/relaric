@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - an output's fields (Heratio's research_output; roadmap phase 19f). Needs $o (or null), $x, $outputTypes, $identifierTypes, $outputStatuses. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - an output's fields (Heratio's research_output; roadmap phase 19f). Needs $o (or null), $x, $outputTypes, $identifierTypes, $outputStatuses. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @php($lang = \App\Support\Vocab::languages())
 <label for="{{ $x }}-title">{{ __('Title') }}</label> <input id="{{ $x }}-title" name="title" required size="50" value="{{ $o?->title }}">
 <label for="{{ $x }}-type">{{ __('Kind') }}</label> <select id="{{ $x }}-type" name="output_type">@foreach($outputTypes as $c)<option value="{{ $c->notation }}" @selected(($o?->outputType->notation ?? 'journal-article') === $c->notation)>{{ $c->label($lang) }}</option>@endforeach</select>

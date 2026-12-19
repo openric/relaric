@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - what the browser checks rest on (roadmap R1 hardening): the demonstration dataset loads, marked
+// Relaric - what the browser checks rest on (roadmap R1 hardening): the demonstration dataset loads, marked
 // synthetic, with its accounts, a closed unit and the rest published, and refuses to load twice; the accessibility
 // statement is public and says what is and is not checked; every staff page offers a skip link before anything else.
 // The WCAG 2.2 AA scans and the keyboard walkthrough themselves run in a browser (tests/browser, npx playwright test).

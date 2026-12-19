@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a workflow of the institution (Heratio's ahg_workflow): its name, where it applies, what starts
+// Relaric - a workflow of the institution (Heratio's ahg_workflow): its name, where it applies, what starts
 // it, what it moves, its settings and its steps in order.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

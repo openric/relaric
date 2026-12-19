@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - translation (roadmap phase 17c), after Heratio's ahg-translation, against a gateway that answers
+// Relaric - translation (roadmap phase 17c), after Heratio's ahg-translation, against a gateway that answers
 // as its NLLB-200 translate route does: a unit's chosen elements are translated one by one, each proposed as the
 // element in the other language with its receipt, an element already in that language left alone, and an accepted
 // translation is the unit's value in that language; nothing is asked while AI is off; an interface string's own

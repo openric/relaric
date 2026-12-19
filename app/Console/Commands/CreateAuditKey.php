@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - create the Ed25519 key that signs the audit log (ADR 0004).
+// Relaric - create the Ed25519 key that signs the audit log (ADR 0004).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

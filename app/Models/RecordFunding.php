@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - who funded the work a unit of description records, for its DOI's fundingReferences (Heratio's
+// Relaric - who funded the work a unit of description records, for its DOI's fundingReferences (Heratio's
 // ahg_io_funding; roadmap phase 20c).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

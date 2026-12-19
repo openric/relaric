@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - what the EAC-CPF and EAC-F readers share (roadmap phase 11a): the documents of an import (one
+// Relaric - what the EAC-CPF and EAC-F readers share (roadmap phase 11a): the documents of an import (one
 // XML file, or the files of a ZIP the import kept as a JSON list), elements found by their local names, and every
 // element of a record the reader did not read listed in the report, so nothing is lost silently.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

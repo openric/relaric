@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - a lens's result, as a graph or as a table from one manifest (ADR 0026). Needs what LensController::represent gives, and $url, a page of it with a query. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - a lens's result, as a graph or as a table from one manifest (ADR 0026). Needs what LensController::represent gives, and $url, a page of it with a query. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @php($lang = \App\Support\Vocab::languages())
 @php($status = $execution->status->notation)
 <h1 id="graph-title">{{ $lens->title }}</h1>

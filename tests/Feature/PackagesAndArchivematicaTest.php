@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - OAIS packages, SWORD and Archivematica (roadmap phase 15d, ADR 0022): a unit put together as a SIP
+// Relaric - OAIS packages, SWORD and Archivematica (roadmap phase 15d, ADR 0022): a unit put together as a SIP
 // in a BagIt bag that validates, carried on into an AIP and a DIP, and a changed package found; a DIP deposited by SWORD,
 // as Archivematica uploads one to AtoM, its files kept with the unit, refused without a key with the write scope, in
 // another packaging or with an MD5 that does not match; and a unit sent to a faked Archivematica as a transfer, followed

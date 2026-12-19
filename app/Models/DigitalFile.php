@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - one file of a digital instantiation: the master as received, or a copy made from it (WS-007).
+// Relaric - one file of a digital instantiation: the master as received, or a copy made from it (WS-007).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

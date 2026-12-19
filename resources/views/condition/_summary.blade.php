@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the last condition report on a unit of description, on its staff page (ADR 0030). Needs $record. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the last condition report on a unit of description, on its staff page (ADR 0030). Needs $record. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 <section id="condition">
     <h2>{{ __('Condition') }} @include('description._ric', ['term' => 'rico:isOrWasAffectedBy'])</h2>
     @php($conditions = app(\App\Description\ConditionReports::class)->of($record))

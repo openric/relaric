@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the catalogue's home page as the landing page: staff land there after signing in, with the staff
+// Relaric - the catalogue's home page as the landing page: staff land there after signing in, with the staff
 // menus; its heading and the counts under the introduction are the institution's to set.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

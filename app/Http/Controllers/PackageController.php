@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - OAIS information packages and Archivematica (roadmap phase 15d, ADR 0022), after Heratio's
+// Relaric - OAIS information packages and Archivematica (roadmap phase 15d, ADR 0022), after Heratio's
 // ahg-preservation package pages and ahg-archivematica transfer panel and settings: a unit's packages, built,
 // validated, carried on from SIP to AIP to DIP, downloaded and removed by who may manage the institution; a unit sent to
 // Archivematica as a transfer; and the installation's Archivematica settings, which its operators set.

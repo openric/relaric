@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - what an institution shares with the peers that search it (Heratio's federation_share_setting;
+// Relaric - what an institution shares with the peers that search it (Heratio's federation_share_setting;
 // roadmap phase 16a): whether it shares at all, and which levels of description. Only what is published is ever shared.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

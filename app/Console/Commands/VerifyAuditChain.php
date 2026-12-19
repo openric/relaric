@@ -7,7 +7,7 @@
  * @author    Johan Pieterse <johan@plainsailingisystems.co.za>
  * @license   AGPL-3.0-or-later
  *
- * OpenRiC Workspace - ported from Heratio, packages/ahg-audit-trail/src/Console/Commands/VerifyChainCommand.php
+ * Relaric - ported from Heratio, packages/ahg-audit-trail/src/Console/Commands/VerifyChainCommand.php
  * at commit a060339c592bfb4d903679899c04bd56c5fe5744 (governance/CODE_PROVENANCE.md, ADR 0004).
  * Changed: the Workspace's audit_log and audit_signing_keys tables; the signing view comes from
  * AuditChain::signingView(), shared with the writer; rows are read in pages by seq; the --from,

@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - an entry of a research project's activity log (roadmap phase 19f, ADR 0017).
+// Relaric - an entry of a research project's activity log (roadmap phase 19f, ADR 0017).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

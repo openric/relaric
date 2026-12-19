@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - what a model found in the catalogue graph around a description, with the verified links it rests on, its confidence and its receipt (Heratio's ahg_scholarship_discovery; phase 17d4).
+// Relaric - what a model found in the catalogue graph around a description, with the verified links it rests on, its confidence and its receipt (Heratio's ahg_scholarship_discovery; phase 17d4).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

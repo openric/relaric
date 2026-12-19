@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - a vendor profile's fields (Heratio's ahg-vendor _form). Needs $vendor (or null), $statuses, $types, $services, $currencies. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - a vendor profile's fields (Heratio's ahg-vendor _form). Needs $vendor (or null), $statuses, $types, $services, $currencies. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @php($lang = \App\Support\Vocab::languages())
 @php($v = fn ($f) => old($f, $vendor?->{$f} instanceof \DateTimeInterface ? $vendor->{$f}->format('Y-m-d') : $vendor?->{$f}))
 <fieldset><legend>{{ __('Vendor') }}</legend>

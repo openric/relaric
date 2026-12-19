@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - tests for the SKOS vocabulary import and the concept guards.
+// Relaric - tests for the SKOS vocabulary import and the concept guards.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

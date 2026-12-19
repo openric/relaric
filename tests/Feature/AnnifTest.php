@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - subject suggestions by Annif (roadmap phase 17e), against a gateway that answers as its annif route
+// Relaric - subject suggestions by Annif (roadmap phase 17e), against a gateway that answers as its annif route
 // will (Annif's REST API, gateway issue ahg-ai#4): nothing is asked until AI is on and a project and vocabulary are
 // chosen; each suggestion of the vocabulary that the record does not have waits for review with its score and receipt,
 // one outside the vocabulary or already its subject left out; an accepted one is the record's subject, the model's

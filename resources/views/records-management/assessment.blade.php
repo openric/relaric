@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - a compliance assessment: its checks, score and recommendations (roadmap phase 13c). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - a compliance assessment: its checks, score and recommendations (roadmap phase 13c). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', $a->reference.' '.$a->title)
 @section('content')

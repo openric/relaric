@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - an accession: what the institution received, from whom and when (Heratio's ahg-accession-manage
+// Relaric - an accession: what the institution received, from whom and when (Heratio's ahg-accession-manage
 // and AtoM's accession, with Heratio's CAAIS profile; exported as a rico:Activity; ADR 0010).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

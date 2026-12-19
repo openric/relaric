@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a role's name and description in one language.
+// Relaric - a role's name and description in one language.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

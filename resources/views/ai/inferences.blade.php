@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the log of inferences: every call a model answered (Heratio's ahg-provenance-ai governance list; roadmap phase 17a). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the log of inferences: every call a model answered (Heratio's ahg-provenance-ai governance list; roadmap phase 17a). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('The log of inferences'))
 @section('content')

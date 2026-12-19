@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a unit of description in record sets besides its parent (rico:Proxy; roadmap phase 24, ADR 0019).
+// Relaric - a unit of description in record sets besides its parent (rico:Proxy; roadmap phase 24, ADR 0019).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

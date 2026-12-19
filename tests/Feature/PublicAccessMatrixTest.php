@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the public side of the access matrix (roadmap phase 23): what a visitor, another institution's
+// Relaric - the public side of the access matrix (roadmap phase 23): what a visitor, another institution's
 // catalogue and API keys that are revoked, expired, of another institution or without the scope must not reach, in the
 // catalogue, the API, OAI-PMH, IIIF, citations, file delivery and the lists and searches that could name it.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

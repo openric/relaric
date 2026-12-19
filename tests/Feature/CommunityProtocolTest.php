@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - community protocols (Heratio's TermProtocolService and TermProtocolGate): a withholding condition on a
+// Relaric - community protocols (Heratio's TermProtocolService and TermProtocolGate): a withholding condition on a
 // term hides it and every record tagged with it from the public, from search, from the API and from accounts that may not
 // change them, and keeps the files back; a Label brings its default condition, which a record may override; who may
 // change the material always sees it.

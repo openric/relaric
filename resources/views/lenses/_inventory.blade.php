@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the units a lens selected as an inventory, to read or print (ADR 0028): the same result as its graph and table, with nothing run again. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the units a lens selected as an inventory, to read or print (ADR 0028): the same result as its graph and table, with nothing run again. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @php($inventory = $shown->inventory())
 <p>{{ __('A list of what this lens selected. It is not how the archive is arranged: the last column says where each unit is arranged.') }}</p>
 @if($inventory['units'] === [])<p>{{ __('The lens selected no unit of description.') }}</p>@else

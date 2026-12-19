@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a transfer of records to the National Archives of Zimbabwe (roadmap phase 18e, ADR 0016).
+// Relaric - a transfer of records to the National Archives of Zimbabwe (roadmap phase 18e, ADR 0016).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

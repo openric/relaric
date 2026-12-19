@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - one cell of the permission matrix (ADR 0005).
+// Relaric - one cell of the permission matrix (ADR 0005).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - one unit of description in the Europeana Data Model (roadmap phase 16d), after Heratio's
+// Relaric - one unit of description in the Europeana Data Model (roadmap phase 16d), after Heratio's
 // ahg-federation EdmSerializer: an edm:ProvidedCHO (title, identifiers, description, creators, subjects, genres,
 // languages, dates, places, its EDM type, rights, extent and holding repository), its ore:Aggregation (data provider,
 // isShownAt its persistent IRI, isShownBy its reference copy, object its thumbnail, edm:rights), an edm:WebResource for

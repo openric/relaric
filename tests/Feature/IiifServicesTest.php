@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - IIIF services (roadmap phase 14b, ADR 0014): Content Search 2.0 finds words in a manifest's
+// Relaric - IIIF services (roadmap phase 14b, ADR 0014): Content Search 2.0 finds words in a manifest's
 // published transcripts and completes them; Authorization Flow 2.0 shows a file on request to who may have it once
 // signed in, by probe, access and token services; an account saves and reopens its viewer layouts; and validation
 // checks each record's manifest and keeps the results for the dashboard.

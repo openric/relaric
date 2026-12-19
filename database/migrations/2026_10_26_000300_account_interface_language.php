@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the interface language an account chose (WS-005; Heratio's user.preferred_locale).
+// Relaric - the interface language an account chose (WS-005; Heratio's user.preferred_locale).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

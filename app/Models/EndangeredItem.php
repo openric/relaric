@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a description flagged for prioritised capture, with what threatens it, how urgent it is and
+// Relaric - a description flagged for prioritised capture, with what threatens it, how urgent it is and
 // where its capture stands (Heratio's endangered_heritage_item; phase 17d3).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

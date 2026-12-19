@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - one AI system in the register (roadmap phase 17f), after Heratio's ahg-ai-compliance: its details and oversight, its risks (article 9) and incidents, and its technical documentation (Annex IV). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - one AI system in the register (roadmap phase 17f), after Heratio's ahg-ai-compliance: its details and oversight, its risks (article 9) and incidents, and its technical documentation (Annex IV). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', $system->name)
 @section('content')

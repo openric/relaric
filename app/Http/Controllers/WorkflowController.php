@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the workflow: the dashboard, my tasks, the pool, team work and history, a task and what is done
+// Relaric - the workflow: the dashboard, my tasks, the pool, team work and history, a task and what is done
 // to it, bulk operations, starting a workflow for a record (and everything inside it), and the workflows and their
 // steps (Heratio's ahg-workflow WorkflowController and PSIS's ahgWorkflowPlugin; roadmap phase 10a).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

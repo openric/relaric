@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - another label of a local concept (skos:altLabel, or skos:hiddenLabel; AtoM's "use for").
+// Relaric - another label of a local concept (skos:altLabel, or skos:hiddenLabel; AtoM's "use for").
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - research journals and the directory of journals to aim at (roadmap phase 19g, ADR 0017).
+// Relaric - research journals and the directory of journals to aim at (roadmap phase 19g, ADR 0017).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

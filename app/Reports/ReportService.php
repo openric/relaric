@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - reports and statistics (roadmap phase 8), after Heratio's ahg-reports: ReportService (getReportStats,
+// Relaric - reports and statistics (roadmap phase 8), after Heratio's ahg-reports: ReportService (getReportStats,
 // and the descriptions, authorities, repositories, updates, user activity and taxonomies reports, with their date filters,
 // pages and CSV), CollectionsHealthService (publication and digital coverage), CatalogueGrowthController (growth by month,
 // holdings by level and by repository) and DataQualityController (ISAD(G) completeness). Their AtoM queries are rewritten

@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a scored criterion of an appraisal (PSIS's accession_appraisal_criterion): a score of 1 to 5 and a weight.
+// Relaric - a scored criterion of an appraisal (PSIS's accession_appraisal_criterion): a score of 1 to 5 and a weight.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

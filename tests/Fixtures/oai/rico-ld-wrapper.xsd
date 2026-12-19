@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- OpenRiC Workspace - the rico_ld wrapper of the OpenRiC reference service: rico:Record holding openricx:jsonld, whose text is the JSON-LD. -->
+<!-- Relaric - the rico_ld wrapper of the OpenRiC reference service: rico:Record holding openricx:jsonld, whose text is the JSON-LD. -->
 <xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:openricx="https://openric.org/ns/ext/v1#"
            targetNamespace="https://www.ica.org/standards/RiC/ontology#" elementFormDefault="qualified">
   <xs:import namespace="https://openric.org/ns/ext/v1#" schemaLocation="openricx-jsonld.xsd"/>

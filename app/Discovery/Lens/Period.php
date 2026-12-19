@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - is this in the period a lens asks about? Yes, no, or not known (ADR 0029; OpenRiC CDKR Document 02, section 3.1). It compares the first and last day a recorded date can mean, invents neither, and answers null where the catalogue does not say enough.
+// Relaric - is this in the period a lens asks about? Yes, no, or not known (ADR 0029; OpenRiC CDKR Document 02, section 3.1). It compares the first and last day a recorded date can mean, invents neither, and answers null where the catalogue does not say enough.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

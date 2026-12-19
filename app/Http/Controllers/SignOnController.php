@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - signing in through the institution's identity provider, and the second factor after a password
+// Relaric - signing in through the institution's identity provider, and the second factor after a password
 // (roadmap phase 12b, ADR 0021).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - create, disable and enable accounts, set their roles and passwords.
+// Relaric - create, disable and enable accounts, set their roles and passwords.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

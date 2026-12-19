@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a request to borrow an item between members of an institution's union, and where it stands
+// Relaric - a request to borrow an item between members of an institution's union, and where it stands
 // (Heratio's federation_loan_request; roadmap phase 16d).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

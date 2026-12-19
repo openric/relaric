@@ -7,7 +7,7 @@
  * Plain Sailing Information Systems
  * Email: johan@plainsailingisystems.co.za
  *
- * OpenRiC Workspace - ported from Heratio, packages/ahg-access-request/src/Mail/AccessRequestPendingMail.php at commit
+ * Relaric - ported from Heratio, packages/ahg-access-request/src/Mail/AccessRequestPendingMail.php at commit
  * 77a0cf787 (governance/CODE_PROVENANCE.md). Sent to each account that may review it. Changed: a WorkspaceMail, sent through Outbox
  * behind the suppression gate, in the recipient's language; the request is the model, named by the
  * file asked for rather than its number.

@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - subject suggestions by Annif (NatLibFi/Annif, Apache 2.0; roadmap phase 17e, Dr Johan Pieterse's
+// Relaric - subject suggestions by Annif (NatLibFi/Annif, Apache 2.0; roadmap phase 17e, Dr Johan Pieterse's
 // choice of 3 November 2026), through the AI gateway's annif route only (gateway issue ArchiveHeritageGroup/ahg-ai#4):
 // the text of a record (its title, scope and content and the transcripts of its pages) is sent to the institution's
 // Annif project; each suggestion that is a concept of the institution's chosen vocabulary, and not already a subject

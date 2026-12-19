@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - records sent to a vendor for a service and brought back (Heratio's ahg_vendor_transactions;
+// Relaric - records sent to a vendor for a service and brought back (Heratio's ahg_vendor_transactions;
 // roadmap phase 22d): its dates and who approved, sent and received them, costs, payment, insurance and shipping.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

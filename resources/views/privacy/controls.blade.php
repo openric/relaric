@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the jurisdictions and the compliance control catalogue (roadmap phase 18a, ADR 0016), after Heratio's jurisdiction list and control catalogue. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the jurisdictions and the compliance control catalogue (roadmap phase 18a, ADR 0016), after Heratio's jurisdiction list and control catalogue. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Jurisdictions and compliance controls'))
 @section('content')

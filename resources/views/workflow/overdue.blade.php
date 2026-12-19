@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - overdue workflow tasks, by queue or account, and their CSV (Heratio's overdue page, PSIS's export). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - overdue workflow tasks, by queue or account, and their CSV (Heratio's overdue page, PSIS's export). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Overdue tasks'))
 @section('content')

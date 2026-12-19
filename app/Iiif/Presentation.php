@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - IIIF Presentation 3: a manifest for each published record, a collection for each record with
+// Relaric - IIIF Presentation 3: a manifest for each published record, a collection for each record with
 // records inside it, the institution's top collection and its curated collections (roadmap phase 14a, ADR 0014).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

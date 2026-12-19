@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - 3D objects (roadmap phase 21, 3D only), after Heratio's ahg-3d-model: an STL, an OBJ in a ZIP and
+// Relaric - 3D objects (roadmap phase 21, 3D only), after Heratio's ahg-3d-model: an STL, an OBJ in a ZIP and
 // a GLB each get a GLB viewing copy and a thumbnail from Blender (where it is installed) and what they are made of; a
 // Gaussian splat is recognised; a model is shown as its institution and then the model set it; a hotspot is a draft
 // until the record is published, then is shown in the reader's language and is an annotation at a point in the model's

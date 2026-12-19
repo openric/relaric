@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - share links (roadmap phase 19a, ADR 0017), after Heratio's ShareLinkIssueController,
+// Relaric - share links (roadmap phase 19a, ADR 0017), after Heratio's ShareLinkIssueController,
 // ShareLinkAdminController and its recipient view (ahg-share-link): issue a link on a record's page, list and revoke
 // links, and open a record by its link.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

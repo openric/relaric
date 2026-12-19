@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a link to an offline catalogue for someone without an account (Heratio's
+// Relaric - a link to an offline catalogue for someone without an account (Heratio's
 // portable_export_share_token; roadmap phase 11c). Only the SHA-256 of its token is kept.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

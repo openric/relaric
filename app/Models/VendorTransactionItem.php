@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - one record sent to a vendor, with its condition before and after, its declared value and the
+// Relaric - one record sent to a vendor, with its condition before and after, its declared value and the
 // work done on it (Heratio's ahg_vendor_transaction_items; roadmap phase 22d).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

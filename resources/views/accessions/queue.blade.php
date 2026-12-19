@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the intake queue: its statistics, and the accessions in it filtered and sorted (PSIS's accessionIntake queue, Heratio's intake queue and accession dashboard). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the intake queue: its statistics, and the accessions in it filtered and sorted (PSIS's accessionIntake queue, Heratio's intake queue and accession dashboard). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Intake queue'))
 @section('content')

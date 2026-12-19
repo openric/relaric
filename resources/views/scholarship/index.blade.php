@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the discoveries a model made in the catalogue graph (roadmap phase 17d4), after Heratio's scholarship/discoveries (ahg-semantic-search). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the discoveries a model made in the catalogue graph (roadmap phase 17d4), after Heratio's scholarship/discoveries (ahg-semantic-search). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Discoveries'))
 @section('content')

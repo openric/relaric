@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - what a lens follows, in words (ADR 0026). Needs what LensController::described gives. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - what a lens follows, in words (ADR 0026). Needs what LensController::described gives. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @if($definition['purpose'] !== '')<p style="white-space: pre-line">{{ $definition['purpose'] }}</p>@endif
 <dl>
     <dt>{{ __('Purpose') }}</dt><dd>{{ $lens->purpose->label(\App\Support\Vocab::languages()) }}</dd>

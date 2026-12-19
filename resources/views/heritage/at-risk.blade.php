@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the capture-priority worklist and every flag (roadmap phase 17d3), after Heratio's endangered/worklist (ahg-semantic-search), with the institution's choices. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the capture-priority worklist and every flag (roadmap phase 17d3), after Heratio's endangered/worklist (ahg-semantic-search), with the institution's choices. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Heritage at risk'))
 @section('content')

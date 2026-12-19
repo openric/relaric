@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - encrypt every encrypted field again with the current APP_KEY (roadmap phase 12a): the step of
+// Relaric - encrypt every encrypted field again with the current APP_KEY (roadmap phase 12a): the step of
 // rotating the application key after APP_PREVIOUS_KEYS holds the old one (deploy/runbooks/rotating-keys.md). A value
 // that neither key opens is reported and left as it is, and the command then exits with failure.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

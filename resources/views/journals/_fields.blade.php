@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - a research journal's fields (Heratio's research_journal; roadmap phase 19g). Needs $j (or null), $kinds, $statuses, $targets. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - a research journal's fields (Heratio's research_journal; roadmap phase 19g). Needs $j (or null), $kinds, $statuses, $targets. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @php($lang = \App\Support\Vocab::languages())
 @php($x = $j ? 'je' : 'jn')
 <label for="{{ $x }}-title">{{ __('Title') }}</label> <input id="{{ $x }}-title" name="title" required size="40" value="{{ old('title', $j?->title) }}">

@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - map a spreadsheet's headings to the columns the import reads (PSIS's ingest map step; roadmap phase 22a). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - map a spreadsheet's headings to the columns the import reads (PSIS's ingest map step; roadmap phase 22a). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Map the columns of :name', ['name' => $import->file_name]))
 @section('content')

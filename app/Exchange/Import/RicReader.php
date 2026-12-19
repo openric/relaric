@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - read records, authority records and repositories from RiC-O, as JSON-LD, Turtle or RDF/XML
+// Relaric - read records, authority records and repositories from RiC-O, as JSON-LD, Turtle or RDF/XML
 // (roadmap phase 11b; the round trip of the Portability profile).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

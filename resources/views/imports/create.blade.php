@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - upload a file of units of description, authority records or repositories for a dry run. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - upload a file of units of description, authority records or repositories for a dry run. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Import'))
 @section('content')

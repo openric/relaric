@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a notice of a security compromise to the Regulator, the data subjects or others (Heratio's privacy_breach_notification); roadmap phase 18a, ADR 0016.
+// Relaric - a notice of a security compromise to the Regulator, the data subjects or others (Heratio's privacy_breach_notification); roadmap phase 18a, ADR 0016.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

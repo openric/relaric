@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - IIIF (roadmap phase 14a, ADR 0014): a published record's manifest paints the reference copies a
+// Relaric - IIIF (roadmap phase 14a, ADR 0014): a published record's manifest paints the reference copies a
 // visitor may receive, with the record's titles, summary, metadata, rights, holder, homepage and RiC-O description;
 // a record with parts is a collection; curated collections are kept, ordered and published; Change Discovery lists
 // each manifest's latest change and withdrawals; a Content State opens the viewer at its canvas; RiC-O names the

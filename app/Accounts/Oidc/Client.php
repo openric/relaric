@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the OpenID Connect client AtoM's arOidcPlugin uses (jumbojett/openid-connect-php, Apache 2.0), fitted
+// Relaric - the OpenID Connect client AtoM's arOidcPlugin uses (jumbojett/openid-connect-php, Apache 2.0), fitted
 // to Laravel (roadmap phase 12b): it sends its redirect back as an exception for the controller to answer instead of
 // calling exit, keeps its state, nonce and code verifier in Laravel's session, and fetches through Laravel's HTTP
 // client. Everything that checks the provider's answer (the state, the token's signature against the provider's

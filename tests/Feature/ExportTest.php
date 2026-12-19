@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - export of units of description: EAD 2002, EAD3, CSV, Dublin Core and MODS.
+// Relaric - export of units of description: EAD 2002, EAD3, CSV, Dublin Core and MODS.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

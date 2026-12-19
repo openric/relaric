@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a page sent to a signed-in account is never kept by the browser (Cache-Control: no-store), so after a
+// Relaric - a page sent to a signed-in account is never kept by the browser (Cache-Control: no-store), so after a
 // timeout or Log out the Back button cannot show it again, which matters on a shared reading-room computer (found by
 // Dr Johan Pieterse, 13 November 2026). Only HTML pages: a file or an export keeps the caching its controller set.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

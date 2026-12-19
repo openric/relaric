@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - researcher submissions (roadmap phase 19e, ADR 0017).
+// Relaric - researcher submissions (roadmap phase 19e, ADR 0017).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - where an annotation points into its entity, as a W3C Web Annotation selector (roadmap phase 19d, ADR 0017).
+// Relaric - where an annotation points into its entity, as a W3C Web Annotation selector (roadmap phase 19d, ADR 0017).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

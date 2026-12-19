@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the Dropdown manager: every bundled vocabulary the forms offer (Heratio's dropdown manager; roadmap phase 20d). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the Dropdown manager: every bundled vocabulary the forms offer (Heratio's dropdown manager; roadmap phase 20d). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Dropdown manager'))
 @section('content')

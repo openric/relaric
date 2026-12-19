@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the embedded metadata of an uploaded file (roadmap phase 5): read with exiftool in a job, kept on the
+// Relaric - the embedded metadata of an uploaded file (roadmap phase 5): read with exiftool in a job, kept on the
 // master without the server's own facts, shown to those who may receive the master, and what a description can use
 // proposed for the record, once.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

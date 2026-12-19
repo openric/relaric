@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - adding a piece of evidence to a claim or hypothesis (roadmap phase 19i). Needs $action, $x, $available, $sources, $relationships. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - adding a piece of evidence to a claim or hypothesis (roadmap phase 19i). Needs $action, $x, $available, $sources, $relationships. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @php($lang = \App\Support\Vocab::languages())
 <details><summary>{{ __('Add evidence') }}</summary>
     <form method="post" action="{{ $action }}">@csrf

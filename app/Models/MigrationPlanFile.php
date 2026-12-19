@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - one file of a migration plan and where its migration stands (Heratio's
+// Relaric - one file of a migration plan and where its migration stands (Heratio's
 // preservation_migration_plan_object; roadmap phase 15c).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

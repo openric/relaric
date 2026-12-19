@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the fields of an appraisal (PSIS's and Heratio's appraisal form). Needs $a (or null), $p (id prefix), $care, $select. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the fields of an appraisal (PSIS's and Heratio's appraisal form). Needs $a (or null), $p (id prefix), $care, $select. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 <label for="{{ $p }}-type">{{ __('Type') }}</label>{{ $select('type', $care['types'], $a?->type->notation ?? 'archival', false, $p.'-type') }}
 <label for="{{ $p }}-significance">{{ __('Significance') }}</label>{{ $select('significance', $care['significance'], $a?->significance?->notation, true, $p.'-significance') }}
 <label for="{{ $p }}-recommendation">{{ __('Recommendation') }}</label>{{ $select('recommendation', $care['recommendations'], $a?->recommendation->notation ?? 'pending', false, $p.'-recommendation') }}

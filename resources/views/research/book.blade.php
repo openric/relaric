@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - booking the reading room (Heratio's book; roadmap phase 19b): a room, a day and times, the records to have ready, and the room's rules. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - booking the reading room (Heratio's book; roadmap phase 19b): a room, a day and times, the records to have ready, and the room's rules. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Book the reading room'))
 @section('content')

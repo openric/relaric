@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - 3D objects (roadmap phase 21, 3D only), after Heratio's ahg-3d-model: how a model is shown (its
+// Relaric - 3D objects (roadmap phase 21, 3D only), after Heratio's ahg-3d-model: how a model is shown (its
 // rotation, camera, field of view, light, shadow, background and augmented reality), as each institution sets it by
 // default and as each model may change it; hotspots, labelled points on a model in several languages, drafted and
 // published with the record; saved camera views, a reader's own or published by staff; and what a model's file is made

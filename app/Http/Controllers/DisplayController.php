@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - display profiles and browse settings (roadmap phase 20d), after Heratio's ahg-display
+// Relaric - display profiles and browse settings (roadmap phase 20d), after Heratio's ahg-display
 // DisplayController (profiles, levels, fields and browse settings): the institution's profiles, each for a level of
 // description or for every level, and how its staff browse. Who administers the institution sets them.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

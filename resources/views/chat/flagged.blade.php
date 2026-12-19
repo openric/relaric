@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the assistant's answers readers flagged as wrong, for review (roadmap phase 17f, after Heratio's chatbot review queue). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the assistant's answers readers flagged as wrong, for review (roadmap phase 17f, after Heratio's chatbot review queue). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Flagged answers'))
 @section('content')

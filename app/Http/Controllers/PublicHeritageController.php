@@ -1,7 +1,7 @@
 <?php
 
 /*
- * OpenRiC Workspace - heritage at risk and displaced heritage in the public catalogue and to federation peers (roadmap
+ * Relaric - heritage at risk and displaced heritage in the public catalogue and to federation peers (roadmap
  * phase 17d3), copied from Heratio, packages/ahg-semantic-search/src/Controllers/EndangeredHeritageController.php
  * (register, global), EndangeredHeritageDashboardController.php (index, json), DisplacedHeritageRegisterController.php
  * (index, show) and packages/ahg-api/src/Controllers/EndangeredApiController.php (index, inbound) at commit

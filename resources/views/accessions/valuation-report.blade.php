@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the valuation report: each accession's current value, totalled by currency and counted by type (PSIS's and Heratio's valuation report, for GRAP 103 and IPSAS 45). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the valuation report: each accession's current value, totalled by currency and counted by type (PSIS's and Heratio's valuation report, for GRAP 103 and IPSAS 45). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Valuation report'))
 @section('content')

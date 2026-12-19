@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the modification history of an entity. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the modification history of an entity. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @php($name = \App\Relations\EntityKinds::label($entity))
 @section('title', __('History of :name', ['name' => $name]))

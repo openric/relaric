@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - what one run of a lens found (ADR 0026): its manifest of IRIs and the SHA-256 of the manifest's canonical JSON (RFC 8785), never changed once kept. It holds no description, name or text of an entity.
+// Relaric - what one run of a lens found (ADR 0026): its manifest of IRIs and the SHA-256 of the manifest's canonical JSON (RFC 8785), never changed once kept. It holds no description, name or text of an entity.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

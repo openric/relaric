@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - reads a captured e-mail: an .eml file (RFC 5322 with MIME), or an Outlook .msg file (a compound
+// Relaric - reads a captured e-mail: an .eml file (RFC 5322 with MIME), or an Outlook .msg file (a compound
 // file of MAPI properties) (roadmap phase 13c, ADR 0015).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

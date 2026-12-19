@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - a record's IIIF manifest in Mirador (roadmap phase 14, ADR 0014), after Heratio's iiif/viewer. A Content State in ?iiif-content= opens it at its canvas; a saved layout (?workspace=) opens with all its windows, and a signed-in reader may save the windows open now (Heratio's workspaces). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - a record's IIIF manifest in Mirador (roadmap phase 14, ADR 0014), after Heratio's iiif/viewer. A Content State in ?iiif-content= opens it at its canvas; a saved layout (?workspace=) opens with all its windows, and a signed-in reader may save the windows open now (Heratio's workspaces). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.public')
 @section('title', $view->label($unit))
 @section('head')<link rel="stylesheet" href="/vendor/ahg-theme-b5/js/vendor/mirador/mirador.min.css">@endsection

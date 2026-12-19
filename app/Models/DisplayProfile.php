@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - how the public sees a unit of description of a level, or of any level (Heratio's display_profile;
+// Relaric - how the public sees a unit of description of a level, or of any level (Heratio's display_profile;
 // roadmap phase 20d).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

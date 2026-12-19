@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - IcipConsentMail body (openric/workspace#19). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - IcipConsentMail body (openric/workspace#19). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @php($record = \App\Relations\EntityKinds::label($consent->record))
 @php($community = \App\Relations\EntityKinds::label($consent->community))
 <p>{{ __('Dear :name,', ['name' => $recipient->name]) }}</p>

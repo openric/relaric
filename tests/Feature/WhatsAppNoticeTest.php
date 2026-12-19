@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - staff notices on WhatsApp (5 November 2026), after CallHub's WhatsAppNotifier: a staff account
+// Relaric - staff notices on WhatsApp (5 November 2026), after CallHub's WhatsAppNotifier: a staff account
 // that gives its number and asks has each notice the Workspace mails it written into the estate's spool as the
 // approved template (the institution, the subject, the link), whole and never half-written; nothing is written while
 // the installation has WhatsApp off, for an account that did not ask, or for one without a staff role; and the

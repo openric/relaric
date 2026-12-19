@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the IIIF viewer layouts an account saves (roadmap phase 14b, ADR 0014), after Heratio's
+// Relaric - the IIIF viewer layouts an account saves (roadmap phase 14b, ADR 0014), after Heratio's
 // WorkspaceController and WorkspaceService: save the open windows from the viewer, open them again, rename, delete,
 // and choose the one the viewer opens with. Each account sees only its own.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

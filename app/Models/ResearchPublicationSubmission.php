@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a manuscript of a research project sent to a venue (roadmap phase 19g, ADR 0017).
+// Relaric - a manuscript of a research project sent to a venue (roadmap phase 19g, ADR 0017).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - what every message the Workspace sends shares (roadmap phase 7).
+// Relaric - what every message the Workspace sends shares (roadmap phase 7).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

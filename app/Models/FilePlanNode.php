@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a node of the file plan: a function, activity, series, sub-series or class (roadmap phase 13c, ADR 0015).
+// Relaric - a node of the file plan: a function, activity, series, sub-series or class (roadmap phase 13c, ADR 0015).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

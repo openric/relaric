@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - a team member's fields (Heratio's research_team_member; roadmap phase 19f). Needs $m (or null), $x, $teamRoles, $teamStatuses. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - a team member's fields (Heratio's research_team_member; roadmap phase 19f). Needs $m (or null), $x, $teamRoles, $teamStatuses. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @php($lang = \App\Support\Vocab::languages())
 <label for="{{ $x }}-name">{{ __('Name') }}</label> <input id="{{ $x }}-name" name="person_name" required size="30" value="{{ $m?->person_name }}">
 <label for="{{ $x }}-role">{{ __('Role') }}</label> <select id="{{ $x }}-role" name="role">@foreach($teamRoles as $c)<option value="{{ $c->notation }}" @selected(($m?->role->notation ?? 'researcher') === $c->notation)>{{ $c->label($lang) }}</option>@endforeach</select>

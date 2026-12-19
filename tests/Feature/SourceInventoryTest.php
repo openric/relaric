@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - finding aids kept as evidence, and a lens result as an inventory (roadmap phase 28f, ADR 0028; OpenRiC CDKR-T11, acceptance tests A06 and A12). Everything here is made up.
+// Relaric - finding aids kept as evidence, and a lens result as an inventory (roadmap phase 28f, ADR 0028; OpenRiC CDKR-T11, acceptance tests A06 and A12). Everything here is made up.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

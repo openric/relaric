@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - federation (roadmap phase 16a), after Heratio's ahg-federation FederationController and ahg-api's
+// Relaric - federation (roadmap phase 16a), after Heratio's ahg-federation FederationController and ahg-api's
 // protocol and federation index: the institution's catalogue answering peers (its signed search, its key, its protocol
 // descriptor and the index of the peers it federates with), the public federated search of its peers, and, for who may
 // manage the institution, what it shares, its peers, a test of each and the log of its federated searches. From 16b, the

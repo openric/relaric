@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the reasoning of a research project: its claim ledger and assertions, the knowledge graph,
+// Relaric - the reasoning of a research project: its claim ledger and assertions, the knowledge graph,
 // hypotheses, contradictions, decision log, research memory and analysis results (roadmap phase 19i, ADR 0017).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

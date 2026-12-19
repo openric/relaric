@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the intake of accessions (PSIS's accessionIntake, Heratio's intake queue, finalise, intake
+// Relaric - the intake of accessions (PSIS's accessionIntake, Heratio's intake queue, finalise, intake
 // configuration and numbering; roadmap phase 9c): numbers from the institution's masks, PSIS's workflow with Heratio's
 // requirement of an agreement before accepting, assignment, the checklist from a template, attachments, the timeline
 // and the queue.

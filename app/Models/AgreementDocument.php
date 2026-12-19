@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a document of a donor agreement (Heratio's donor_agreement_document): the file, kept by its SHA-256
+// Relaric - a document of a donor agreement (Heratio's donor_agreement_document): the file, kept by its SHA-256
 // through FileStore, and what it is, when, which version, whether signed and by whom, and whether it is confidential.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

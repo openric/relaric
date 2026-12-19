@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - an import's report: the dry run, or what was imported and its reconciliation. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - an import's report: the dry run, or what was imported and its reconciliation. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Import of :name', ['name' => $import->file_name]))
 @section('content')

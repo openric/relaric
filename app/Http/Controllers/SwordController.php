@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - SWORD 1.3 deposit (roadmap phase 15d, ADR 0022), as AtoM's qtSwordPlugin answers it, so that
+// Relaric - SWORD 1.3 deposit (roadmap phase 15d, ADR 0022), as AtoM's qtSwordPlugin answers it, so that
 // Archivematica's "Upload DIP to AtoM" can deposit a DIP here: a service document listing the top-level units (or a
 // unit's parts) as collections, and a deposit to a unit of a METSArchivematicaDIP package, sent as a ZIP body or named
 // by Content-Location in the folder the installation allows, taken in in the background and answered 202 with an Atom

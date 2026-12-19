@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - background jobs (roadmap phase 5): uploads make their viewing copies, and imports their dry runs
+// Relaric - background jobs (roadmap phase 5): uploads make their viewing copies, and imports their dry runs
 // and imports, in the background; a job's record follows it from waiting to done, failed or cancelled; each account
 // sees its own jobs and one that manages the institution sees, clears and exports all of them.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

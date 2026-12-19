@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a container in which records are kept, such as a box or a folder (openricx:Container, extension ontology 1.6.0).
+// Relaric - a container in which records are kept, such as a box or a folder (openricx:Container, extension ontology 1.6.0).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

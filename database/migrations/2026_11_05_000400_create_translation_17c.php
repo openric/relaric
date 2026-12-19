@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - translation (roadmap phase 17c), after Heratio's ahg-translation: the language an institution
+// Relaric - translation (roadmap phase 17c), after Heratio's ahg-translation: the language an institution
 // translates into by default and the elements it offers, beside its other AI settings; and the institution's own
 // wording of the interface, by language and string, with every change proposed, reviewed and kept
 // (Heratio's ui_string and ui_string_change). A machine translation of a description is a proposal of the review

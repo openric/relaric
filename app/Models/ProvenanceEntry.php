@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a step in the provenance chain of a unit of description (Heratio's provenance_entry), a
+// Relaric - a step in the provenance chain of a unit of description (Heratio's provenance_entry), a
 // rico:Activity that affects the record, with its owner or holder taking part: who, when, how it passed on, at what
 // price, how certain, and on what evidence.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

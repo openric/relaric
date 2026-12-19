@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - knowledge someone contributes about the object a repatriation claim concerns, shown once
+// Relaric - knowledge someone contributes about the object a repatriation claim concerns, shown once
 // reviewed, its contributor named only with consent (Heratio's repatriation_knowledge_contribution; phase 17d2).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

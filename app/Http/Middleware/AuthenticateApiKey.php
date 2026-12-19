@@ -14,7 +14,7 @@
  * the Free Software Foundation, either version 3 of the License, or
  * (at your option) any later version.
  *
- * OpenRiC Workspace - ported from Heratio, packages/ahg-api/src/Middleware/ApiAuthenticate.php
+ * Relaric - ported from Heratio, packages/ahg-api/src/Middleware/ApiAuthenticate.php
  * and ApiRateLimit.php at commit 5100c0f92 (heratio-dev; governance/CODE_PROVENANCE.md, ADR 0007).
  * Changed: one middleware for both; a key is optional on reads, which see what the Public role
  * sees with or without one, and required where the route names a scope; a key works only on

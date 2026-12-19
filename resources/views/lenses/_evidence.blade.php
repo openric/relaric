@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - what a relation in a lens's result rests on (ADR 0026): how it was asserted, where it stands in review, its source and evidence, and for one a model asserted, the marks of the Inferred-Provenance profile. Needs $basis (LensView::basis), $assertion, $kindLabels, $statusLabels, $execution. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - what a relation in a lens's result rests on (ADR 0026): how it was asserted, where it stands in review, its source and evidence, and for one a model asserted, the marks of the Inferred-Provenance profile. Needs $basis (LensView::basis), $assertion, $kindLabels, $statusLabels, $execution. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 {{ $kindLabels[$assertion['kind']] ?? $assertion['kind'] }}, {{ mb_strtolower($statusLabels[$assertion['status']] ?? $assertion['status']) }}
 @if($relation = $basis['relation'])
     @if($basis['inferred']->isNotEmpty())

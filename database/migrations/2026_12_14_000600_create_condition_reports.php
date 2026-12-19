@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - condition reports on a unit of description or one of its instantiations, with the damage found and photographs of it (openric/workspace#20, ADR 0030; after Heratio's condition_report, condition_damage and condition_image tables).
+// Relaric - condition reports on a unit of description or one of its instantiations, with the damage found and photographs of it (openric/workspace#20, ADR 0030; after Heratio's condition_report, condition_damage and condition_image tables).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

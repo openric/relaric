@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - security clearance: levels, compartments, accounts' clearances, records' classifications and
+// Relaric - security clearance: levels, compartments, accounts' clearances, records' classifications and
 // requests for access above one's clearance (roadmap phase 18c, ADR 0016), after Heratio's
 // SecurityClearanceController (its dashboard, levels, compartments, clearances, classify, declassify, access requests).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

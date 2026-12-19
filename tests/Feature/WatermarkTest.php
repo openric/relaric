@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the watermark (roadmap phase 5): set by an administrator, written on an image's reference copy only,
+// Relaric - the watermark (roadmap phase 5): set by an administrator, written on an image's reference copy only,
 // never on the master or the thumbnail, skipped below the minimum size, and the viewing copies made again after a change.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

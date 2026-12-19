@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - EmbargoMail body. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - EmbargoMail body. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @php($lang = [app()->getLocale(), 'en'])
 <p>{{ __('Dear :name,', ['name' => $recipient->name]) }}</p>
 <p>@switch($event)

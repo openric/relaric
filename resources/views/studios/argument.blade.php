@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - a project's argument builder (Heratio's argument builder; roadmap phase 19g): nine steps from problem to implication, each on a claim, with its warnings. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - a project's argument builder (Heratio's argument builder; roadmap phase 19g): nine steps from problem to implication, each on a claim, with its warnings. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Argument builder').': '.$project->title)
 @section('content')

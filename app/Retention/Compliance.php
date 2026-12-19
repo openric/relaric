@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - records management compliance assessments against ISO 15489, ISO 16175, MoReq2010, DoD 5015.2,
+// Relaric - records management compliance assessments against ISO 15489, ISO 16175, MoReq2010, DoD 5015.2,
 // ISO 30300 and ISO 23081 (roadmap phase 13c, ADR 0015).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

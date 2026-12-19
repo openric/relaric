@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - SHACL is the gate, not a guideline (Governance profile 0.45.0, section 5; roadmap phase 11b,
+// Relaric - SHACL is the gate, not a guideline (Governance profile 0.45.0, section 5; roadmap phase 11b,
 // ADR 0013): every kind of RiC-O the API publishes, and a deprecated entity, conforms to the pinned OpenRiC shapes.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

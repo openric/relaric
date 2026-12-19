@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - confirm deleting an account (Heratio's user confirmDelete). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - confirm deleting an account (Heratio's user confirmDelete). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Delete :name', ['name' => $account->name]))
 @section('content')

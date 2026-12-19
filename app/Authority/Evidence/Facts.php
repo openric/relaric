@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - what the evaluators know of a candidate (roadmap phase 17b2), read from the Workspace's RiC
+// Relaric - what the evaluators know of a candidate (roadmap phase 17b2), read from the Workspace's RiC
 // description where Heratio's evaluators read AtoM's tables: an agent's years (its dates of existence as RiC dates,
 // else its ISAAR(CPF) 5.2.1 text), the places it is related to and its ISAAR(CPF) 5.2.3 places, the agents it is
 // related to, the text of its history, functions, mandates and legal status; a place's broader places, the agents

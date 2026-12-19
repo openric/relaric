@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - read units of description from an EAD 2002 or EAD3 finding aid.
+// Relaric - read units of description from an EAD 2002 or EAD3 finding aid.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

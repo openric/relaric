@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the rest of accessions (roadmap phase 9d): Heratio's whole add form, appraisal with its template,
+// Relaric - the rest of accessions (roadmap phase 9d): Heratio's whole add form, appraisal with its template,
 // scored criteria and the requirement before accepting, valuations and their report, containers made from the
 // accession, and rights held by the accession and passed to the descriptions made from it.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

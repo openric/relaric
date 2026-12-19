@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the jurisdiction packs an institution switches on in its settings (roadmap phase 18, ADR 0016):
+// Relaric - the jurisdiction packs an institution switches on in its settings (roadmap phase 18, ADR 0016):
 // transfers to the National Archives and Records Service of South Africa, NHRA s.32 export permits, the National
 // Archives of Zimbabwe and Zimbabwe's Cyber and Data Protection Act. A pack switched off has no menu entry and its pages
 // answer 404; what it holds is kept (Dr Johan Pieterse, 2 November 2026).

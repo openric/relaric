@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - privacy in the catalogue (roadmap phase 18b, ADR 0016), after Heratio's PII scan dashboard and its screening settings (ahg-privacy): where a record's files must be screened before the public receives them, the scans that found personal information and wait for a decision, and the files withheld. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - privacy in the catalogue (roadmap phase 18b, ADR 0016), after Heratio's PII scan dashboard and its screening settings (ahg-privacy): where a record's files must be screened before the public receives them, the scans that found personal information and wait for a decision, and the files withheld. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Personal information in the catalogue'))
 @section('content')

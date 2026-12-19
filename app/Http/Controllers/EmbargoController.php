@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - embargoes on units of description (roadmap phase 13a, ADR 0015), after Heratio's RightsController
+// Relaric - embargoes on units of description (roadmap phase 13a, ADR 0015), after Heratio's RightsController
 // and RightsAdminController embargo actions: put a record under embargo (and everything inside it), change it, lift it,
 // open it to an account, a role or an IP range, and the list of embargoes with their statistics and the ones ending
 // soon, as Heratio's EmbargoReportCommand reports them, and as CSV. Who may change a record may put it under embargo.

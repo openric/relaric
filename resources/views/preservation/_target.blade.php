@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the fields of a replication target (roadmap phase 15c). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the fields of a replication target (roadmap phase 15c). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 <label for="{{ $x }}-name">{{ __('Name') }}</label><input id="{{ $x }}-name" name="name" value="{{ $t?->name }}" required>
 <label for="{{ $x }}-description">{{ __('Description') }}</label><input id="{{ $x }}-description" name="description" value="{{ $t?->description }}">
 <label for="{{ $x }}-type">{{ __('Kind') }}</label><select id="{{ $x }}-type" name="type">@foreach($choices['replication-target-type'] as $c)<option value="{{ $c->notation }}" @selected($t?->type_id === $c->id)>{{ $c->label($lang) }}</option>@endforeach</select>

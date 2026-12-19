@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - files taken in without a person at the screen: from a watched folder or the scan API (roadmap
+// Relaric - files taken in without a person at the screen: from a watched folder or the scan API (roadmap
 // phase 22a).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

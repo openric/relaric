@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - load one SKOS concept scheme into the vocabulary tables.
+// Relaric - load one SKOS concept scheme into the vocabulary tables.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - research leads to curate (roadmap phase 17d4), after Heratio's research-leads/admin (ahg-semantic-search). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - research leads to curate (roadmap phase 17d4), after Heratio's research-leads/admin (ahg-semantic-search). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Research leads'))
 @section('content')

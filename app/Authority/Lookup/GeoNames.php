@@ -9,7 +9,7 @@
  *
  * This file is part of Heratio, released under the GNU Affero General Public License, version 3 or later.
  *
- * OpenRiC Workspace - copied from Heratio, packages/ahg-authority-resolution/src/Services/Lookup/Adapters/GeoNamesAdapter.php
+ * Relaric - copied from Heratio, packages/ahg-authority-resolution/src/Services/Lookup/Adapters/GeoNamesAdapter.php
  * at commit bca348f16d70f4a7defb2c6d4923248a88c4068f (governance/CODE_PROVENANCE.md, roadmap phase 17b2). Changed: the namespace and name, HTTPS, the username from the institution's settings (no 'demo' default, which GeoNames limits).
  */
 

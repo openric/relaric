@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - federation trust (roadmap phase 16a), after Heratio's ahg-federation FederationSigner and
+// Relaric - federation trust (roadmap phase 16a), after Heratio's ahg-federation FederationSigner and
 // FederationVerifier: every answer to a peer is signed with the installation's one Ed25519 key, the audit signing key,
 // as Heratio signs with its one key; and a peer's answer is verified against its published key, pinned on first use, so
 // a peer that later signs with another key is not trusted until an operator clears the pin. The scheme is Heratio's,

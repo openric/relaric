@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the IIIF validation dashboard (roadmap phase 14b, ADR 0014), after PSIS's validation dashboard:
+// Relaric - the IIIF validation dashboard (roadmap phase 14b, ADR 0014), after PSIS's validation dashboard:
 // the latest outcome of every record checked, recent failures, a record's runs, and checking one record or all those
 // with files. Who may publish descriptions may check them.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

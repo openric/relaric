@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - API keys (ADR 0007): issuing, scopes no wider than the account's, reads as the public,
+// Relaric - API keys (ADR 0007): issuing, scopes no wider than the account's, reads as the public,
 // revoking, expiry, the hourly and daily limits, and the key pages.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the review queue of proposals sent through the API (ADR 0007). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the review queue of proposals sent through the API (ADR 0007). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Proposals to review'))
 @section('content')

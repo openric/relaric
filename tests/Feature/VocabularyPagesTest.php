@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the Workspace's vocabulary IRIs resolve, publicly.
+// Relaric - the Workspace's vocabulary IRIs resolve, publicly.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

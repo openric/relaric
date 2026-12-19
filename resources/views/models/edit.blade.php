@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - a 3D model's page (roadmap phase 21), after Heratio's ahg-3d-model edit view: how it is shown, what it is made of, its hotspots placed by clicking on it and written in each language, and its turntable video. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - a 3D model's page (roadmap phase 21), after Heratio's ahg-3d-model edit view: how it is shown, what it is made of, its hotspots placed by clicking on it and written in each language, and its turntable video. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('3D model'))
 @section('content')

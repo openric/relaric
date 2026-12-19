@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - make the Workspace's own vocabulary IRIs resolve.
+// Relaric - make the Workspace's own vocabulary IRIs resolve.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

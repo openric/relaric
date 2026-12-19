@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - activities (rico:Activity): the V0.1 demonstration steps 5 to 7 (WS-003, WS-006).
+// Relaric - activities (rico:Activity): the V0.1 demonstration steps 5 to 7 (WS-003, WS-006).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

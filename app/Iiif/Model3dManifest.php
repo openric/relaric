@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a IIIF manifest for a 3D model (roadmap phase 21), after Heratio's ahg-3d-model
+// Relaric - a IIIF manifest for a 3D model (roadmap phase 21), after Heratio's ahg-3d-model
 // Iiif3dManifestBuilder (#1180), aligned to the IIIF 3D Technical Specification Group's model (release candidate of
 // January 2026, folding into Presentation 4): a canvas with a depth, the model, a camera and a light painted on it, and
 // the model's published hotspots as annotations at a point (PointSelector x, y, z). Provisional, as the release

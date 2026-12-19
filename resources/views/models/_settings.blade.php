@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the settings of how a 3D model is shown, for one model or an institution's defaults (roadmap phase 21, after Heratio's ahg-3d-model). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the settings of how a 3D model is shown, for one model or an institution's defaults (roadmap phase 21, after Heratio's ahg-3d-model). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 {{-- Needs $action, $own (the row kept, or null), $effective (what applies now) and $placements. --}}
 @php($lang = \App\Support\Vocab::languages())
 @php($yesNo = fn (string $field, string $label) => ['field' => $field, 'label' => $label])

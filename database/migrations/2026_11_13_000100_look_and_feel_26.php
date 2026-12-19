@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - look and feel (roadmap phase 26): the colour an institution gives its public catalogue, the text of its
+// Relaric - look and feel (roadmap phase 26): the colour an institution gives its public catalogue, the text of its
 // footer (an address, contact details, opening hours), and which of its static pages its footer lists, in what order.
 // About, privacy and terms, which the footer listed before, start in it.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

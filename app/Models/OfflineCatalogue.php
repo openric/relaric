@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - one offline catalogue: a package of descriptions and files with a viewer that opens without a
+// Relaric - one offline catalogue: a package of descriptions and files with a viewer that opens without a
 // server (Heratio's portable_export; roadmap phase 11c).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

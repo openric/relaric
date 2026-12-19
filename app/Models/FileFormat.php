@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a file format as PRONOM identifies it, with its risk and the institution's action for it (Heratio's
+// Relaric - a file format as PRONOM identifies it, with its risk and the institution's action for it (Heratio's
 // preservation_format; roadmap phase 15a).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

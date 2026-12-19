@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - an OAIS information package of a unit of description, a SIP, AIP or DIP serialised as a BagIt
+// Relaric - an OAIS information package of a unit of description, a SIP, AIP or DIP serialised as a BagIt
 // bag (Heratio's preservation_package; roadmap phase 15d).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

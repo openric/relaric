@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the public assistant's daily cap and a shorter default retention (AHG-AIIA-003, ASK-R2 and ASK-R3).
+// Relaric - the public assistant's daily cap and a shorter default retention (AHG-AIIA-003, ASK-R2 and ASK-R3).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

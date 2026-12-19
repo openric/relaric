@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the database session is in UTC, as the application is, so a time the application writes is the
+// Relaric - the database session is in UTC, as the application is, so a time the application writes is the
 // time stored, whatever the server's own zone; and a weekly report falls due in the future at any hour of its day.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a link to a repatriation claim's shared record, for a claimant's representative without an
+// Relaric - a link to a repatriation claim's shared record, for a claimant's representative without an
 // account; only its token's hash is kept (Heratio's repatriation_claim_access; phase 17d2).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

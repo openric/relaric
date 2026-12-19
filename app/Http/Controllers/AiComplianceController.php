@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - AI compliance (roadmap phase 17f), after Heratio's ahg-ai-compliance controllers: the register of
+// Relaric - AI compliance (roadmap phase 17f), after Heratio's ahg-ai-compliance controllers: the register of
 // the institution's AI systems with the oversight each is under and how reviewers dealt with its output, halting and
 // resuming one; a system's page with its details, risks and incidents and its technical documentation (Annex IV, as a
 // page and as Markdown); the models seen; and reviewers' attestations. For who may manage the institution, but the

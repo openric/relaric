@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - one carrier of a unit of description, such as a digital file or a paper copy (rico:Instantiation; WS-007).
+// Relaric - one carrier of a unit of description, such as a digital file or a paper copy (rico:Instantiation; WS-007).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

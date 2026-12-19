@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the fields of a product type and its price (Heratio's ahg_product_type and ahg_product_pricing). Needs $t (or null), $p, $uses. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the fields of a product type and its price (Heratio's ahg_product_type and ahg_product_pricing). Needs $t (or null), $p, $uses. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 <p><label for="{{ $p }}-name">{{ __('Name') }}</label> <input id="{{ $p }}-name" name="name" required maxlength="255" size="40" value="{{ $t?->name }}">
     <label for="{{ $p }}-price">{{ __('Price') }}</label> <input id="{{ $p }}-price" name="price" type="number" step="0.01" min="0" required value="{{ $t?->prices->first()?->price ?? 0 }}" style="width: 8rem"></p>
 <p><label for="{{ $p }}-description">{{ __('Description') }}</label> <input id="{{ $p }}-description" name="description" size="60" value="{{ $t?->description }}"></p>

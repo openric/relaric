@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - physical storage: containers, storage places and movements (openricx:Container, extension ontology 1.6.0).
+// Relaric - physical storage: containers, storage places and movements (openricx:Container, extension ontology 1.6.0).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

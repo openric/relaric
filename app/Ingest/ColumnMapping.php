@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the columns of a spreadsheet mapped to the AtoM CSV columns an import reads (roadmap phase 22a).
+// Relaric - the columns of a spreadsheet mapped to the AtoM CSV columns an import reads (roadmap phase 22a).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

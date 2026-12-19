@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - Edit and Delete beside an entity in a list, as far as the account may. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - Edit and Delete beside an entity in a list, as far as the account may. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 {{-- Needs $entity: a unit of description, a repository or a place. --}}
 @php($kindDefinition = \App\Relations\EntityKinds::get(\App\Relations\EntityKinds::of($entity)))
 @php($editRoute = \Illuminate\Support\Str::before($kindDefinition['route'], '.').'.edit')

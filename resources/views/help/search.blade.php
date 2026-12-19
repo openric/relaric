@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - a search of the Help Center's guides and their sections (Heratio's help search; roadmap phase 20b). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - a search of the Help Center's guides and their sections (Heratio's help search; roadmap phase 20b). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends($layout)
 @section('title', __('Search the help'))
 @section('content')

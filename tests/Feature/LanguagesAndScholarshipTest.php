@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the languages of a collection and generative scholarship (roadmap phase 17d4), after Heratio's
+// Relaric - the languages of a collection and generative scholarship (roadmap phase 17d4), after Heratio's
 // ahg-semantic-search: each language the published records are described in, Afrikaans just before Dutch, its records
 // and terms, and a glossary and transcriptions shown once reviewed, a contributor named only with consent; a model
 // shown only the published links around a record, its leads kept with those links, the confidence and the receipt,

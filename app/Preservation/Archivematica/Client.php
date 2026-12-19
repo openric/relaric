@@ -14,7 +14,7 @@
  * the Free Software Foundation, either version 3 of the License, or
  * (at your option) any later version.
  *
- * OpenRiC Workspace - ported from Heratio, packages/ahg-archivematica/src/Services/ArchivematicaDashboardClient.php
+ * Relaric - ported from Heratio, packages/ahg-archivematica/src/Services/ArchivematicaDashboardClient.php
  * and ArchivematicaSsClient.php at commit 9e3100a6a (governance/CODE_PROVENANCE.md, roadmap phase 15d, ADR 0022):
  * the Dashboard's start_transfer (paths[] each base64 of the transfer source location UUID and the path, sent as
  * repeated form keys), approve, unapproved, transfer and ingest status; the Storage Service's package list, paged

@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the catalogue home page's carousel of collections. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the catalogue home page's carousel of collections. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 {{-- Reused from Heratio's heritage landing page (ahg-heritage-manage landing.blade.php and public/css/heritage-landing.css): the scrolling track of collection cards, the arrows, the dots and the rotation every five seconds, paused while pointed at or focused. Changed here: openric.org's tokens instead of Heratio's colours, inline icons instead of Font Awesome, a pause button (WCAG 2.2.2), no movement when the reader asks for reduced motion, and dots that say which one is current. --}}
 {{-- Needs $featured (DiscoverController::featured) and $view. --}}
 <style>

@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - community protocols (governance/HERATIO-PARITY.md, "Term", 28 October 2026).
+// Relaric - community protocols (governance/HERATIO-PARITY.md, "Term", 28 October 2026).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

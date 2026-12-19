@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - display standards (governance/HERATIO-PARITY.md, "Archival description", 29 October 2026).
+// Relaric - display standards (governance/HERATIO-PARITY.md, "Archival description", 29 October 2026).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - how a source of an accession is to be handled (CAAIS 2.1.6).
+// Relaric - how a source of an accession is to be handled (CAAIS 2.1.6).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

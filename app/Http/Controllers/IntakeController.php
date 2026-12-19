@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - watched folders and the log of what they and the scan API took in (roadmap phase 22a), after
+// Relaric - watched folders and the log of what they and the scan API took in (roadmap phase 22a), after
 // PSIS's watch folder settings and Heratio's scan inbox; and the scan API itself, after Heratio's ScanApiController:
 // a scanner or capture station posts a file, or the pages of one item, with its description or a sidecar, using an API
 // key with the write scope, and a record is made of it as a watched folder would.

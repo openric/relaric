@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - vendors (roadmap phase 22d, ADR 0020): an authority record made a vendor, numbered as Heratio
+// Relaric - vendors (roadmap phase 22d, ADR 0020): an authority record made a vendor, numbered as Heratio
 // numbers them, its bank details encrypted and kept out of the audit log; work requested only of an active vendor for
 // a service it offers, due back after the service's usual days; records sent only once approved, insured and valued
 // where the service asks it, and never while out with another vendor; each status stamping its date and who did it

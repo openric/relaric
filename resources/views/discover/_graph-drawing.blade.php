@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - a relationship graph drawn: the interactive viewer in 2D and 3D, and the picture for a browser without JavaScript (WS-009; a lens's result too, ADR 0026). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - a relationship graph drawn: the interactive viewer in 2D and 3D, and the picture for a browser without JavaScript (WS-009; a lens's result too, ADR 0026). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 {{-- Needs $graph (App\Discovery\Graph), and on the page a heading with the id graph-title and a description with the id graph-desc. --}}
     {{-- The interactive viewer (@openric/viewer, as on openric.org): 2D, or 3D on request; the drawing below stays for a browser without JavaScript. --}}
     <div class="graph-viewer" hidden>

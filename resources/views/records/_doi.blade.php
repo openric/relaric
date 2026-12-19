@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - a unit's DOI and its funding, on its page (Heratio's DOI record badge and actions; roadmap phase 20c). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - a unit's DOI and its funding, on its page (Heratio's DOI record badge and actions; roadmap phase 20c). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 {{-- Needs $record. --}}
 @php($doi = \App\Models\RecordDoi::where('record_resource_id', $record->id)->with('state.labels')->first())
 @php($funding = \App\Models\RecordFunding::where('record_resource_id', $record->id)->get())

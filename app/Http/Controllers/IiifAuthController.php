@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the services of IIIF Authorization Flow 2.0 (roadmap phase 14b, ADR 0014), after Heratio's
+// Relaric - the services of IIIF Authorization Flow 2.0 (roadmap phase 14b, ADR 0014), after Heratio's
 // IiifAuthFlow2Controller: the probe a viewer asks with its token, the access service a viewer opens in a window to
 // sign in, and the token service it loads in a frame, which posts the token to the viewer's window.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - check an EDTF date and find its earliest and latest day.
+// Relaric - check an EDTF date and find its earliest and latest day.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the described elements of a description, one collapsible section per area. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the described elements of a description, one collapsible section per area. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 {{-- Needs $subject and $standard (Elements::ISDIAH or Elements::ISAD_G); $drafts (default true) false shows published values only. An element with no value, and an area with none, is left out; the edit page shows every element. --}}
 @php
     $drafts ??= true;

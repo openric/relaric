@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - how the installation is doing (roadmap phase 12a, ADR 0021), after Heratio's ahg-observability:
+// Relaric - how the installation is doing (roadmap phase 12a, ADR 0021), after Heratio's ahg-observability:
 // the same figures as a page for the operator and as Prometheus text for a monitor. Changed: no metrics library or
 // shared store; each figure is read from the database, the queue and the disk when asked for, so nothing has to run
 // in between, and HTTP latency histograms, which need a store shared by every PHP worker, are left to nginx.

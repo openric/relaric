@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# OpenRiC Workspace - fill a language's interface strings that no person has translated, by machine, through the AHG AI
+# Relaric - fill a language's interface strings that no person has translated, by machine, through the AHG AI
 # gateway's chat model (the gateway's translate route offered only English and Afrikaans on 9 November 2026). The human
 # translations already in lang/<lang>.json (AtoM's, from PSIS) go with every batch as a glossary, so archival terms keep
 # their established form. Each answer is checked: placeholders and the plural bar kept, the text actually translated;

@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the code reference (roadmap phase 20d), after Heratio's ahg-functions-docs FunctionsDocsService:
+// Relaric - the code reference (roadmap phase 20d), after Heratio's ahg-functions-docs FunctionsDocsService:
 // catalogues of what the Workspace is made of, for who administers it and for developers: its PHP classes with their
 // public methods, its Blade templates, its routes, its console commands and its bundled vocabularies, each entry with
 // what its own comment says and where it is.

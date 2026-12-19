@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the reasoning of a research project: claims and their evidence, assertions reviewed together,
+// Relaric - the reasoning of a research project: claims and their evidence, assertions reviewed together,
 // the knowledge graph, hypotheses, the contradiction engine, the decision log, research memory and analysis results
 // (roadmap phase 19i, ADR 0017).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

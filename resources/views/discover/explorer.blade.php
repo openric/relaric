@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - a record set's name-first explorer (roadmap phase 27), after the Smuts and Brenthurst explorers and Heratio's explorer page (ahg-api resources/explorer/index.html), whose data it reads: search a name, see it drawn with the units that carry it and the names printed beside it, the picture and text alongside. Double-click to drill down; right-click for the options. One quiet screen, no application frame. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - a record set's name-first explorer (roadmap phase 27), after the Smuts and Brenthurst explorers and Heratio's explorer page (ahg-api resources/explorer/index.html), whose data it reads: search a name, see it drawn with the units that carry it and the names printed beside it, the picture and text alongside. Double-click to drill down; right-click for the options. One quiet screen, no application frame. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 <!doctype html>
 <html lang="{{ str_replace('_', '-', app()->getLocale()) }}">
 <head>

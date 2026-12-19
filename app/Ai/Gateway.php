@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the client of the AHG AI gateway (roadmap phase 17a), after Heratio's ahg-ai-services clients
+// Relaric - the client of the AHG AI gateway (roadmap phase 17a), after Heratio's ahg-ai-services clients
 // (HtrService, LlmService, VisionOcrService), which each carried the gateway's Bearer token: the one door through which
 // the Workspace asks a model anything. It refuses unless the installation has a gateway key and the institution has
 // switched AI on and is under its monthly limit, and it records every call it makes, answered or not, in the chained

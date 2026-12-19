@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a scheduled report, sent with its file (roadmap phase 8), after PSIS's ReportScheduler::sendEmail
+// Relaric - a scheduled report, sent with its file (roadmap phase 8), after PSIS's ReportScheduler::sendEmail
 // (ahgReportBuilderPlugin). Changed: a WorkspaceMail, sent through Outbox behind the suppression gate, in the recipient's
 // language, to an account of the institution only.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the institution's own wording of the interface, by language (Heratio's UI strings; roadmap phase 17c). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the institution's own wording of the interface, by language (Heratio's UI strings; roadmap phase 17c). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Interface wording'))
 @section('content')

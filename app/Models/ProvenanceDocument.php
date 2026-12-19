@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a document supporting the provenance of a unit of description, or one step of it (Heratio's
+// Relaric - a document supporting the provenance of a unit of description, or one step of it (Heratio's
 // provenance_document): an uploaded file kept by the file store, a link or an archive reference.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

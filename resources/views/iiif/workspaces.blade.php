@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the viewer layouts this account saved (roadmap phase 14b, ADR 0014), after Heratio's workspaces page: open, rename, choose the default, delete. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the viewer layouts this account saved (roadmap phase 14b, ADR 0014), after Heratio's workspaces page: open, rename, choose the default, delete. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('My viewer layouts'))
 @section('content')

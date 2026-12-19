@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - declarations awaiting approval, declared records and vital records (Heratio's declaration and vital record pages; roadmap phase 13c). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - declarations awaiting approval, declared records and vital records (Heratio's declaration and vital record pages; roadmap phase 13c). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Declarations and vital records'))
 @section('content')

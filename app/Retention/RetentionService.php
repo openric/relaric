@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - retention schedules, disposal classes and reviews (roadmap phase 13b, ADR 0015), after Heratio's
+// Relaric - retention schedules, disposal classes and reviews (roadmap phase 13b, ADR 0015), after Heratio's
 // ahg-records-manage RetentionScheduleService (create, update, approve, supersede), DisposalClassService (create,
 // update, assignToRecord, unassignFromRecord, calculateDisposalDate, getAssignmentForRecord) and ReviewScheduleService
 // (schedule, complete, assign, counts).

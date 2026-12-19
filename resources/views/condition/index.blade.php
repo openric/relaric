@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - what is due for a condition check, and what the last report found at risk (after Heratio's condition dashboard and risk page; openric/workspace#20). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - what is due for a condition check, and what the last report found at risk (after Heratio's condition dashboard and risk page; openric/workspace#20). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Condition checks'))
 @section('content')

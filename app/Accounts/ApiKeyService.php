@@ -14,7 +14,7 @@
  * the Free Software Foundation, either version 3 of the License, or
  * (at your option) any later version.
  *
- * OpenRiC Workspace - ported from Heratio, packages/ahg-api/src/Services/ApiKeyService.php
+ * Relaric - ported from Heratio, packages/ahg-api/src/Services/ApiKeyService.php
  * at commit 5100c0f92 (heratio-dev; governance/CODE_PROVENANCE.md, ADR 0007).
  * Changed: Workspace tables and UUIDs; scopes are api-scope concepts, and the scopes an
  * account may give its keys come from config workspace.api_scope_requires and its

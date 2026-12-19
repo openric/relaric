@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - preservation planning (roadmap phase 15c, ADR 0022), after Heratio's ahg-preservation pages: the
+// Relaric - preservation planning (roadmap phase 15c, ADR 0022), after Heratio's ahg-preservation pages: the
 // normalisation rules and migration pathways, set by the installation's operators as file formats are; the institution's
 // conversions and its migration plans; and the replication targets the object store is copied to, which are the
 // installation's too. Who may manage the institution sees all of it.

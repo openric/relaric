@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - PREMIS events and file formats (roadmap phase 15a): a file kept is an ingestion, its viewing copies
+// Relaric - PREMIS events and file formats (roadmap phase 15a): a file kept is an ingestion, its viewing copies
 // creations from it, its digest and checks events with their outcome and agent; its format is identified against PRONOM
 // by Siegfried; its deletion is an event that outlives it; and the unit's preservation metadata exports as PREMIS 3.0,
 // valid against the PREMIS schema where PREMIS_XSD names a copy of it.

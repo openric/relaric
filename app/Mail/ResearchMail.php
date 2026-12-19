@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a notice of research services to a researcher or to staff (roadmap phase 19, ADR 0017), after
+// Relaric - a notice of research services to a researcher or to staff (roadmap phase 19, ADR 0017), after
 // Heratio's research mails (BookingCreatedMail, BookingCancelledMail and the registration notices): a subject and a
 // few lines, with a link. A WorkspaceMail, sent through Outbox behind the suppression gate, in the recipient's
 // language, to an account of the institution only.

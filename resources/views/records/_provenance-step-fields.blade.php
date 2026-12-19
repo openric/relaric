@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the fields of a provenance step (Heratio's provenance entry form). Needs $step (or null), $p (id prefix), $choices, $agents. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the fields of a provenance step (Heratio's provenance entry form). Needs $step (or null), $p (id prefix), $choices, $agents. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @php($lang = \App\Support\Vocab::languages())
 @php($select = function (string $name, ?string $current, bool $optional = true, ?string $named = null) use ($choices, $lang, $p) {
     $html = '<select id="'.e($p.'-'.$name).'" name="'.e($name).'"'.($named ? ' aria-label="'.e($named).'"' : '').' style="font: inherit; padding: .5rem">'.($optional ? '<option value="">'.e(__('Not set')).'</option>' : '');

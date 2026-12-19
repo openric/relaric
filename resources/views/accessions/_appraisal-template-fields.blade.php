@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the fields of an appraisal template (PSIS's and Heratio's appraisal templates). Needs $t (or null), $prefix, $criteria (one per line), $sectors. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the fields of an appraisal template (PSIS's and Heratio's appraisal templates). Needs $t (or null), $prefix, $criteria (one per line), $sectors. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 <label for="{{ $prefix }}-name">{{ __('Name') }}</label><input id="{{ $prefix }}-name" name="name" required maxlength="255" value="{{ $t?->name }}">
 <label for="{{ $prefix }}-description">{{ __('Description') }}</label><input id="{{ $prefix }}-description" name="description" maxlength="2000" value="{{ $t?->description }}">
 <label for="{{ $prefix }}-sector">{{ __('Sector') }}</label>

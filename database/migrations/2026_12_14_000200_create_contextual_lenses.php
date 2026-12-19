@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - contextual lenses (ADR 0026; OpenRiC CDKR Document 02): a lens and its numbered revisions, each run
+// Relaric - contextual lenses (ADR 0026; OpenRiC CDKR Document 02): a lens and its numbered revisions, each run
 // of it, and the result each run kept. A revision and a result never change once written. The institution may lower the
 // limits a lens runs under.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

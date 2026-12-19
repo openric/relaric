@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - research services, part 19c (roadmap phase 19, ADR 0017): reproductions, bibliographies, the
+// Relaric - research services, part 19c (roadmap phase 19, ADR 0017): reproductions, bibliographies, the
 // citation log and saved searches, after Heratio's ahg-research: research_reproduction_request,
 // research_reproduction_item, research_reproduction_file (and research_request_status_history for them),
 // research_bibliography, research_bibliography_entry, research_citation_log, research_saved_search and

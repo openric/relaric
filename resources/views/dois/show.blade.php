@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - one DOI, what was registered and what was asked of DataCite (Heratio's DOI view; roadmap phase 20c). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - one DOI, what was registered and what was asked of DataCite (Heratio's DOI view; roadmap phase 20c). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', $doi->doi)
 @section('content')

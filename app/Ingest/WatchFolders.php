@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - watched folders: what is dropped in a folder on the server, by a scanner, a person or an FTP or
+// Relaric - watched folders: what is dropped in a folder on the server, by a scanner, a person or an FTP or
 // SFTP account, is taken in unattended (roadmap phase 22a).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

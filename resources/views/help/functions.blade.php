@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the code reference: its catalogues (Heratio's functions docs; roadmap phase 20d). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the code reference: its catalogues (Heratio's functions docs; roadmap phase 20d). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Code reference'))
 @section('content')

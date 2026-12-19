@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a checklist template of the institution (PSIS's and Heratio's accession_intake_template): its name,
+// Relaric - a checklist template of the institution (PSIS's and Heratio's accession_intake_template): its name,
 // description and items in order.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

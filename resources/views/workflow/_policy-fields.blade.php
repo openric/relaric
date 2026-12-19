@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the fields of a service level policy (Heratio's ahg_workflow_sla_policy). Needs $pol (or null), $p, $queues, $workflowList, $users, $actions. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the fields of a service level policy (Heratio's ahg_workflow_sla_policy). Needs $pol (or null), $p, $queues, $workflowList, $users, $actions. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @php($lang = \App\Support\Vocab::languages())
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); gap: 0 1rem">
     <div><label for="{{ $p }}-name">{{ __('Name') }}</label><input id="{{ $p }}-name" name="name" required maxlength="255" value="{{ $pol?->name }}"></div>

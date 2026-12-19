@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - checking out (roadmap phase 19a, ADR 0017), after Heratio's checkout (ahg-cart): an order when the shop is open, else a request to publish for each record. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - checking out (roadmap phase 19a, ADR 0017), after Heratio's checkout (ahg-cart): an order when the shop is open, else a request to publish for each record. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Check out'))
 @section('content')

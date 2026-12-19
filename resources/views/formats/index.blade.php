@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the file formats kept, as PRONOM identifies them (Heratio's ahg-preservation format registry; roadmap phase 15a). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the file formats kept, as PRONOM identifies them (Heratio's ahg-preservation format registry; roadmap phase 15a). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('File formats'))
 @section('content')

@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the catalogue's assistant (roadmap phase 17f), after Heratio's ahg-ai-chatbot ChatbotService: a
+// Relaric - the catalogue's assistant (roadmap phase 17f), after Heratio's ahg-ai-chatbot ChatbotService: a
 // reader's question answered from the records they may read, each cited as [N] and linked, and nothing else.
 // Retrieval: in the public catalogue, the grounding packs of the public entities the question names (phase 17d1's
 // Grounding, from their public RiC-O); for staff, what the search finds that they may read, and the Workspace's own

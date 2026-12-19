@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - a research memory item's fields (Heratio's research_memory_item; roadmap phase 19i). Needs $m (or null), $x, $kinds, $statuses, $projects, $project. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - a research memory item's fields (Heratio's research_memory_item; roadmap phase 19i). Needs $m (or null), $x, $kinds, $statuses, $projects, $project. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @php($lang = \App\Support\Vocab::languages())
 <label for="{{ $x }}-title">{{ __('Title') }}</label> <input id="{{ $x }}-title" name="title" required size="50" value="{{ $m?->title }}">
 <label for="{{ $x }}-kind">{{ __('Kind') }}</label> <select id="{{ $x }}-kind" name="kind">@foreach($kinds as $k)<option value="{{ $k->notation }}" @selected(($m?->kind->notation ?? 'other') === $k->notation)>{{ $k->label($lang) }}</option>@endforeach</select>

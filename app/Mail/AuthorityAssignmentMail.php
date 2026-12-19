@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a mention was given to an archivist to resolve (Heratio's assignment of a mention, roadmap phase
+// Relaric - a mention was given to an archivist to resolve (Heratio's assignment of a mention, roadmap phase
 // 17b2), to that archivist.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

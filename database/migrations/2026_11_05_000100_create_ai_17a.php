@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the AI foundation (roadmap phase 17a), after Heratio's ahg-provenance-ai and ahg-inference-receipts:
+// Relaric - the AI foundation (roadmap phase 17a), after Heratio's ahg-provenance-ai and ahg-inference-receipts:
 // an institution's AI settings (off until it switches them on, and only once the installation has a gateway key), and
 // one log of every call a model answered through the AI gateway: the service, the model and its version, what went in
 // and came out (hashed, with an excerpt), the confidence, what it was about and who asked. The log is a chain, each row

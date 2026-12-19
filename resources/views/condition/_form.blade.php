@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - the fields of a condition report (ADR 0030). Needs $record, $editing (a report or null), $contexts, $grades, $priorities, $carriers, $today. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - the fields of a condition report (ADR 0030). Needs $record, $editing (a report or null), $contexts, $grades, $priorities, $carriers, $today. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @php($lang = \App\Support\Vocab::languages())
 @csrf
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 0 1rem">

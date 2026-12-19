@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - a lecture section's fields (roadmap phase 19j). Needs $s (or null), $x, $mediaTypes. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - a lecture section's fields (roadmap phase 19j). Needs $s (or null), $x, $mediaTypes. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @php($lang = \App\Support\Vocab::languages())
 <label for="{{ $x }}-heading">{{ __('Heading') }}</label> <input id="{{ $x }}-heading" name="heading" size="40" value="{{ $s?->heading }}">
 <label for="{{ $x }}-order">{{ __('Order') }}</label> <input id="{{ $x }}-order" name="sort_order" type="number" style="width: 5rem" value="{{ $s?->sort_order }}"><br>

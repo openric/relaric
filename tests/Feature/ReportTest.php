@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - reports and statistics (roadmap phase 8): the overview, data quality, and the lists with their filters and CSV.
+// Relaric - reports and statistics (roadmap phase 8): the overview, data quality, and the lists with their filters and CSV.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

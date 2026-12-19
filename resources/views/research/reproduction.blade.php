@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - a reproduction request (Heratio's viewReproduction; roadmap phase 19c): its copies and their cost, sending it, and for staff its steps, payment, handling and the files made. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - a reproduction request (Heratio's viewReproduction; roadmap phase 19c): its copies and their cost, sending it, and for staff its steps, payment, handling and the files made. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', $reproduction->reference)
 @section('content')

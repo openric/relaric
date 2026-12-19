@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a funding call a researcher watches (roadmap phase 19h, ADR 0017).
+// Relaric - a funding call a researcher watches (roadmap phase 19h, ADR 0017).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

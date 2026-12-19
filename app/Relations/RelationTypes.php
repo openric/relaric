@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the relation types: the bundled ones and an institution's own (migration 2026_10_29_000100).
+// Relaric - the relation types: the bundled ones and an institution's own (migration 2026_10_29_000100).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

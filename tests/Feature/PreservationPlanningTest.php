@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - preservation planning (roadmap phase 15c, ADR 0022): a master normalised by the rules into a
+// Relaric - preservation planning (roadmap phase 15c, ADR 0022): a master normalised by the rules into a
 // preservation master and an access copy beside it in its OCFL object, each a conversion and a PREMIS normalisation
 // event, a tool that fails a failure event; a migration plan approved by a second person and run, its files migrated by
 // the pathway and checked for fixity; the object store replicated to a folder, compared with it, and a folder that is

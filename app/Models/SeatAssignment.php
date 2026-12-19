@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a seat given to a booking (Heratio's research_seat_assignment; roadmap phase 19b).
+// Relaric - a seat given to a booking (Heratio's research_seat_assignment; roadmap phase 19b).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

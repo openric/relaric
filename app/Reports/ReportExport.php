@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a built report as CSV, XLSX, PDF or Word (roadmap phase 8), after PSIS's ahgReportBuilderPlugin
+// Relaric - a built report as CSV, XLSX, PDF or Word (roadmap phase 8), after PSIS's ahgReportBuilderPlugin
 // (Export/PdfExporter with Dompdf, Export/WordExporter with PhpWord) and its XLSX and CSV export with PhpSpreadsheet.
 // Each draws the same document (ReportBuilder::document): the title and description, then each section in order.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - an entry of the deprecation register (Governance profile section 4): a deleted or merged entity's
+// Relaric - an entry of the deprecation register (Governance profile section 4): a deleted or merged entity's
 // IRI, what it was, why it went and what replaced it (ADR 0013).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

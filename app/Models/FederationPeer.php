@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a federation peer of an institution: another institution here, another Workspace or Heratio, or a
+// Relaric - a federation peer of an institution: another institution here, another Workspace or Heratio, or a
 // catalogue searched by its own protocol, with how it is searched and whether its answers are trusted (Heratio's
 // federation_peer and federation_peer_search; roadmap phase 16a). Its API key is encrypted.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

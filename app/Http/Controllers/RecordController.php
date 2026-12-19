@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - units of description: arrange, describe and date them (ISAD(G), WS-002, WS-004).
+// Relaric - units of description: arrange, describe and date them (ISAD(G), WS-002, WS-004).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

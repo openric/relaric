@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the one-per-subject check locks the subject's row, not an advisory key.
+// Relaric - the one-per-subject check locks the subject's row, not an advisory key.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

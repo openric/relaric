@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a work queue of the institution (Heratio's ahg_workflow_queue): where tasks wait, with the days
+// Relaric - a work queue of the institution (Heratio's ahg_workflow_queue): where tasks wait, with the days
 // its work should take.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

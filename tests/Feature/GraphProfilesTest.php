@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the Authority & Context (0.4.0) and Graph Traversal (0.6.0) profiles (roadmap phase 23b): places,
+// Relaric - the Authority & Context (0.4.0) and Graph Traversal (0.6.0) profiles (roadmap phase 23b): places,
 // rules and activities one by one and as lists, the subgraph, every relation, the relations of one entity and the
 // hierarchy, each valid against the specification's JSON Schemas; relations to what the public may not read left out.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

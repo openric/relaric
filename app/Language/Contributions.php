@@ -1,7 +1,7 @@
 <?php
 
 /*
- * OpenRiC Workspace - copied from Heratio, packages/ahg-semantic-search/src/Services/LanguageTranscriptionService.php
+ * Relaric - copied from Heratio, packages/ahg-semantic-search/src/Services/LanguageTranscriptionService.php
  * at commit bca348f16d70f4a7defb2c6d4923248a88c4068f (governance/CODE_PROVENANCE.md, roadmap phase 17d4):
  * transcriptions, corrections, translations and notes people contribute about a published record in a language, each
  * pending until reviewed and its contributor named only with consent; approvedForItem, approvedForCulture, the

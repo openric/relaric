@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - an ethics approval's fields (Heratio's research_ethics; roadmap phase 19h). Needs $a (or null), $x, $types, $statuses, $bases, $sensitivities, $plans. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - an ethics approval's fields (Heratio's research_ethics; roadmap phase 19h). Needs $a (or null), $x, $types, $statuses, $bases, $sensitivities, $plans. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @php($lang = \App\Support\Vocab::languages())
 <label for="{{ $x }}-title">{{ __('Title') }}</label> <input id="{{ $x }}-title" name="title" required size="40" value="{{ $a?->title }}">
 <label for="{{ $x }}-type">{{ __('Covers') }}</label> @include('projects._select', ['id' => $x.'-type', 'name' => 'approval_type', 'choices' => $types, 'current' => $a?->approvalType->notation, 'default' => 'human-subjects'])

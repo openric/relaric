@@ -1,7 +1,7 @@
 <?php
 
 /*
- * OpenRiC Workspace - copied from Heratio, packages/ahg-semantic-search/src/Services/DisplacedHeritageService.php at
+ * Relaric - copied from Heratio, packages/ahg-semantic-search/src/Services/DisplacedHeritageService.php at
  * commit bca348f16d70f4a7defb2c6d4923248a88c4068f (governance/CODE_PROVENANCE.md, roadmap phase 17d3): the
  * displaced-heritage register, a conservative, heuristic origin-against-holding test that flags for curatorial review
  * a description whose recorded origin and the place it is held resolve to different countries or regions, and never

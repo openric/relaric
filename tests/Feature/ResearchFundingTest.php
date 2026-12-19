@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a research project's funding, grant applications, data management plans, ethics approvals,
+// Relaric - a research project's funding, grant applications, data management plans, ethics approvals,
 // impact, compliance, replication pack, DOIs and ORCID (roadmap phase 19h, ADR 0017).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - lens results frozen to be cited (roadmap phase 28h, ADR 0027): what a frozen result keeps, what outlives what, who may read it, how it is cited, withdrawn and put in a replication pack. The tests named A.. are the acceptance tests of OpenRiC CDKR Document 02, section 11. Everything here is made up.
+// Relaric - lens results frozen to be cited (roadmap phase 28h, ADR 0027): what a frozen result keeps, what outlives what, who may read it, how it is cited, withdrawn and put in a replication pack. The tests named A.. are the acceptance tests of OpenRiC CDKR Document 02, section 11. Everything here is made up.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

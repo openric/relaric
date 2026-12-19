@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a record's place in the file plan (roadmap phase 13c, ADR 0015).
+// Relaric - a record's place in the file plan (roadmap phase 13c, ADR 0015).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

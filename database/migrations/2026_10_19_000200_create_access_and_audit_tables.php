@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - account roles, role grants and the audit log.
+// Relaric - account roles, role grants and the audit log.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

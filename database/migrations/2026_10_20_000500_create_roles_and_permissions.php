@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - roles, their members and the permission matrix (ADR 0005).
+// Relaric - roles, their members and the permission matrix (ADR 0005).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //

@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - one check of a record's IIIF manifest and its outcome (PSIS's iiif_validation_result; roadmap
+// Relaric - one check of a record's IIIF manifest and its outcome (PSIS's iiif_validation_result; roadmap
 // phase 14b, ADR 0014). The results of one run share its run_id.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

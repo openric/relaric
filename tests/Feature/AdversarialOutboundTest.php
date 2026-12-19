@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - adversarial tests of requests to addresses someone else gave (roadmap R1, after the external audit
+// Relaric - adversarial tests of requests to addresses someone else gave (roadmap R1, after the external audit
 // of 8 November 2026): a peer, harvest source, webhook, sign-in provider or SPARQL query must never make the server ask
 // an address inside its own network, by naming it, by a name that resolves to it, or by a redirect to it.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

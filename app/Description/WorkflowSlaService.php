@@ -14,7 +14,7 @@
  * the Free Software Foundation, either version 3 of the License, or
  * (at your option) any later version.
  *
- * OpenRiC Workspace - ported from PSIS's atom-ahg-plugins/ahgWorkflowPlugin/lib/Services/WorkflowSlaService.php and
+ * Relaric - ported from PSIS's atom-ahg-plugins/ahgWorkflowPlugin/lib/Services/WorkflowSlaService.php and
  * config/sla_policies.yml at 15fc8f64, with Heratio's ahg-workflow queues and getOverdueTasks at 7663253e9
  * (governance/CODE_PROVENANCE.md, roadmap phase 10b): resolvePolicy with the priority factors, compute,
  * computeForTask, applyPolicy, processSlaBreach with handleBreach and the once-a-day warnings, the overview, the stats

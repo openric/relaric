@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - asking for the files of an instantiation available on request (roadmap phase 7; after Heratio's ahg-access-request request-object). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - asking for the files of an instantiation available on request (roadmap phase 7; after Heratio's ahg-access-request request-object). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Ask for access'))
 @section('content')

@@ -14,7 +14,7 @@
  * the Free Software Foundation, either version 3 of the License, or
  * (at your option) any later version.
  *
- * OpenRiC Workspace - ported from Heratio, packages/ahg-metadata-extraction/src/Services/MetadataExtractionService.php
+ * Relaric - ported from Heratio, packages/ahg-metadata-extraction/src/Services/MetadataExtractionService.php
  * at commit 011766951 (governance/CODE_PROVENANCE.md): runExifTool, extractNormalised (its source
  * priority, XMP before IPTC before EXIF before PDF), normaliseIsoDate and cleanString. Changed:
  * exiftool alone reads every kind of file, so PHP's exif_read_data, iptcparse and the hand-made

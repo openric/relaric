@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - researchers and the reading room (roadmap phase 19b, ADR 0017): registration and its review,
+// Relaric - researchers and the reading room (roadmap phase 19b, ADR 0017): registration and its review,
 // a booking within the room's and the researcher type's limits, the desk's day (confirm, check in with a seat,
 // fetch, hand over, check out), walk-ins, equipment, and who may do what.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

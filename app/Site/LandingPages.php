@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - pages built of blocks (roadmap phase 20a), after Heratio's ahg-landing-page LandingPageService:
+// Relaric - pages built of blocks (roadmap phase 20a), after Heratio's ahg-landing-page LandingPageService:
 // the institution's public landing pages, its default one the catalogue's home, and each user's own dashboards; each
 // page's blocks in order, a row block holding others in its columns, each of its type with its settings, shown or
 // hidden, copied and moved; and the data each block shows, from what the public may read (BlockData).

@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a researcher's own pages (roadmap phase 19b, ADR 0017), after Heratio's
+// Relaric - a researcher's own pages (roadmap phase 19b, ADR 0017), after Heratio's
 // ResearchRegistrationController and ResearchBookingsController (ahg-research): register, keep one's details up,
 // renew, book the reading room with the records to have ready, see a booking and its requests, write about them,
 // and book equipment.

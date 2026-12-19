@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the public catalogue: which institution it shows (WS-009).
+// Relaric - the public catalogue: which institution it shows (WS-009).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

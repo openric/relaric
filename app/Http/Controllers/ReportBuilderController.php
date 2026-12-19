@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the report builder (roadmap phase 8), after Heratio's ReportBuilderController (ahg-reports: index,
+// Relaric - the report builder (roadmap phase 8), after Heratio's ReportBuilderController (ahg-reports: index,
 // create, store, edit, update, view, cloneReport, export, apiStatusChange, apiSectionSave, apiSectionDelete,
 // apiSectionReorder, templates, apiTemplateSave, apiTemplateApply, deleteTemplate) and PSIS's ahgReportBuilderPlugin.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

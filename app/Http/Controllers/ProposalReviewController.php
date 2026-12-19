@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - the review queue (ADR 0007, step 3): proposals sent through the API, and relations proposed
+// Relaric - the review queue (ADR 0007, step 3): proposals sent through the API, and relations proposed
 // through it, for those who hold review-proposals on the record and may change it.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

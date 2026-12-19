@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - a funding call's fields (Heratio's research_grant_call; roadmap phase 19h). Needs $c (or null), $x, $statuses, $projects, $lang. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - a funding call's fields (Heratio's research_grant_call; roadmap phase 19h). Needs $c (or null), $x, $statuses, $projects, $lang. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 <label for="{{ $x }}-title">{{ __('Title') }}</label> <input id="{{ $x }}-title" name="title" required size="40" value="{{ $c?->title }}">
 <label for="{{ $x }}-funder">{{ __('Funder') }}</label> <input id="{{ $x }}-funder" name="funder" required size="30" value="{{ $c?->funder }}"><br>
 <label for="{{ $x }}-url">{{ __('Web address') }}</label> <input id="{{ $x }}-url" name="url" type="url" size="40" value="{{ $c?->url }}">

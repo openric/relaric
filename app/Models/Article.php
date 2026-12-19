@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - an article on the institution's public site, with its attachments, the articles it links to and
+// Relaric - an article on the institution's public site, with its attachments, the articles it links to and
 // visitors' comments (Heratio's blog_post; roadmap phase 20a).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

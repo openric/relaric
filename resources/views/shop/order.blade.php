@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - an order (Heratio's order confirmation; roadmap phase 19a): its lines, paying, its downloads once paid, its payments, and its status for who manages the shop. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - an order (Heratio's order confirmation; roadmap phase 19a): its lines, paying, its downloads once paid, its payments, and its status for who manages the shop. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
 @section('title', __('Order :reference', ['reference' => $order->reference]))
 @section('content')

@@ -1,4 +1,4 @@
-{{-- OpenRiC Workspace - an article's fields (Heratio's research_journal_article; roadmap phase 19g). Needs $a (or null), $journal, $articleStatuses, $targets. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Relaric - an article's fields (Heratio's research_journal_article; roadmap phase 19g). Needs $a (or null), $journal, $articleStatuses, $targets. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @php($lang = \App\Support\Vocab::languages())
 @php($x = $a ? 'ae' : 'an')
 <label for="{{ $x }}-title">{{ __('Title') }}</label> <input id="{{ $x }}-title" name="title" required size="50" value="{{ $a?->title }}"><br>

@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - an institution's own fields and form templates as one JSON bundle, to move them to another
+// Relaric - an institution's own fields and form templates as one JSON bundle, to move them to another
 // installation (openric/workspace#19).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later

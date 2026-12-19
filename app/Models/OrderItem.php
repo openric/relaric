@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a line of an order (Heratio's ahg_order_item; roadmap phase 19a).
+// Relaric - a line of an order (Heratio's ahg_order_item; roadmap phase 19a).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

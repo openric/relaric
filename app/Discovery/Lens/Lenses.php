@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - keeping, sharing and running contextual lenses (ADR 0026; OpenRiC CDKR Document 02, sections 4, 5 and 10). Sharing a lens gives nobody access to anything: each run reads as its reader, its result is shown to that reader alone, and what the result names is checked again each time it is shown.
+// Relaric - keeping, sharing and running contextual lenses (ADR 0026; OpenRiC CDKR Document 02, sections 4, 5 and 10). Sharing a lens gives nobody access to anything: each run reads as its reader, its result is shown to that reader alone, and what the result names is checked again each time it is shown.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

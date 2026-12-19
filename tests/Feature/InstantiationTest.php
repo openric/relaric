@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - instantiations and their files: upload, fixity, controlled delivery (WS-007; the V0.1 demonstration step 8).
+// Relaric - instantiations and their files: upload, fixity, controlled delivery (WS-007; the V0.1 demonstration step 8).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - a request to join an institution's federation network, and its review (Heratio's federation_join_request; roadmap phase 16c).
+// Relaric - a request to join an institution's federation network, and its review (Heratio's federation_join_request; roadmap phase 16c).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
