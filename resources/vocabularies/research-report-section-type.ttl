@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/research-report-section-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Research Report Section Types"@en ;
+    dcterms:title "Relaric Research Report Section Types"@en ;
     dcterms:description "What a section of a research report holds (Heratio's research_report_section.section_type)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:title-page, v:toc, v:heading, v:text, v:bibliography, v:collection-list, v:annotation-list, v:timeline, v:custom .

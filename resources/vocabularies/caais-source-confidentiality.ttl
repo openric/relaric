@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/caais-source-confidentiality/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace CAAIS Source Confidentiality"@en ;
+    dcterms:title "Relaric CAAIS Source Confidentiality"@en ;
     dcterms:description "CAAIS 2.1.6 source confidentiality, the examples CAAIS 1.0 gives, as Heratio seeds them; a source with one is withheld from a CAAIS export for outside use."@en ;
     dcterms:issued "2026-10-29"^^xsd:date ;
     skos:hasTopConcept v:internal-use-only, v:not-public, v:anonymous .

@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/seat-assignment-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Seat Assignment Statuses"@en ;
+    dcterms:title "Relaric Seat Assignment Statuses"@en ;
     dcterms:description "Where a seat given to a booking stands (Heratio's research_seat_assignment.status)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:assigned, v:occupied, v:released, v:no-show .

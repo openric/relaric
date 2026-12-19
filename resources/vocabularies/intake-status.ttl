@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/intake-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Intake Statuses"@en ;
+    dcterms:title "Relaric Intake Statuses"@en ;
     dcterms:description "Where an accession stands in the intake workflow (PSIS's and Heratio's accession_v2.status)."@en ;
     dcterms:issued "2026-10-29"^^xsd:date ;
     skos:hasTopConcept v:draft, v:submitted, v:under-review, v:accepted, v:rejected, v:returned .

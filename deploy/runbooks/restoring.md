@@ -1,4 +1,4 @@
-# Backing up and restoring the OpenRiC Workspace
+# Backing up and restoring Relaric
 
 A backup is tested only when it has been restored. This runbook is the routine for both, and the drill that proves a backup good (roadmap phase 3). `bin/backup` and `bin/restore` do the work; `INSTALL.md` (Backups) and `docker/README.md` say where they fit.
 
@@ -32,15 +32,15 @@ Schedule it each night, and copy each backup off the machine. It holds the signi
 
 ## Restore
 
-Onto a Workspace installed by `bin/install` or Docker, of the backup's release or newer:
+Onto a Relaric installation installed by `bin/install` or Docker, of the backup's release or newer:
 
     sudo bin/restore --from=/mnt/backups/openric-workspace-<time>
     dc exec workspace bin/restore --from=/backups/openric-workspace-<time>
 
-It refuses a Workspace that already holds records unless given `--replace`, which keeps the old database as `<name>_before_restore_<time>` and the old files and keys beside them. In order it:
+It refuses a Relaric installation that already holds records unless given `--replace`, which keeps the old database as `<name>_before_restore_<time>` and the old files and keys beside them. In order it:
 
 1. checks every file of the backup against `SHA256SUMS`, before it touches anything;
-2. takes the site down and makes the database afresh as PostgreSQL's superuser, with pgvector, pg_trgm and unaccent, then restores the dump owned by the Workspace's own role;
+2. takes the site down and makes the database afresh as PostgreSQL's superuser, with pgvector, pg_trgm and unaccent, then restores the dump owned by Relaric's own role;
 3. puts back the object store, the signing key and the branding, and takes the backup's application key into `.env` (the whole of the backup's `.env` is left beside it as `.env.from-backup`, to compare);
 4. migrates a backup of an older release up to this one, caches, and brings the site back;
 5. verifies, and fails unless all pass: the audit chain (`workspace:audit:verify`), the object store (`workspace:ocfl:verify`), every file's digest (`workspace:fixity`), and the counts of records, files and audit rows against the manifest.

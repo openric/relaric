@@ -8,7 +8,7 @@ heratio: help-user-guide.md
 
 # Using the Help Center
 
-The Help Center is the Workspace's own library of guides: what each part does and how to do it. It is at `/help`, and the **Help** link in the menu opens it at the guide for the screen you are on.
+The Help Center is Relaric's own library of guides: what each part does and how to do it. It is at `/help`, and the **Help** link in the menu opens it at the guide for the screen you are on.
 
 ## Finding a guide
 
@@ -28,7 +28,7 @@ Most guides are open to anyone, including visitors to the public catalogue. Guid
 
 ## For administrators: adding and changing guides
 
-Guides are not edited in the browser. Each is a Markdown file in `docs/help` that ships with the Workspace, under a short header:
+Guides are not edited in the browser. Each is a Markdown file in `docs/help` that ships with Relaric, under a short header:
 
 ```
 ---
@@ -46,6 +46,6 @@ heratio: help-user-guide.md
 - **routes** names the screens it explains, by route name or a pattern such as `records.*`, for help in context.
 - **heratio** names the Heratio guide it was adapted from.
 
-The Workspace reads the guides in again by itself whenever the files change, so a release that brings new guides needs no extra step. `php artisan workspace:help:ingest` reads them in at once if you need to.
+Relaric reads the guides in again by itself whenever the files change, so a release that brings new guides needs no extra step. `php artisan workspace:help:ingest` reads them in at once if you need to.
 
 A link in a guide's text to `/help/article/` and another guide's name links the two. An administrator can also link two guides by hand from the foot of either; a link made by hand is kept when the guides are read in again.

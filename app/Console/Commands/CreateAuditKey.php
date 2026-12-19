@@ -27,7 +27,7 @@ class CreateAuditKey extends Command
         }
         $kid = AuditChain::createKey();
         $this->info("Audit signing key $kid created at ".AuditChain::keyPath());
-        $this->warn('Back this key up with the database: without it no change can be recorded, and the Workspace refuses changes.');
+        $this->warn('Back this key up with the database: without it no change can be recorded, and Relaric refuses changes.');
 
         return self::SUCCESS;
     }

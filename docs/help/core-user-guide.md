@@ -1,18 +1,18 @@
 ---
-title: Getting started with the OpenRiC Workspace
+title: Getting started with Relaric
 category: Getting started
 order: 10
 routes: home
 heratio: core-user-guide.md
 ---
 
-# Getting started with the OpenRiC Workspace
+# Getting started with Relaric
 
-The OpenRiC Workspace is an archival description and management system built on Records in Contexts (RiC-CM 1.0.1 and the RiC-O 1.1 ontology). It does what Heratio does for an archive, from intake to the public catalogue, but every record it keeps is a RiC entity with a persistent IRI, and everything it publishes can be read as RiC-O.
+Relaric is an archival description and management system built on Records in Contexts (RiC-CM 1.0.1 and the RiC-O 1.1 ontology). It does what Heratio does for an archive, from intake to the public catalogue, but every record it keeps is a RiC entity with a persistent IRI, and everything it publishes can be read as RiC-O.
 
 This guide is the map for a first day. The other guides go into each area.
 
-## What the Workspace keeps
+## What Relaric keeps
 
 Everything you describe is one of a small number of entity kinds:
 

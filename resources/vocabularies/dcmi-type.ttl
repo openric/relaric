@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/dcmi-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace DCMI Types"@en ;
+    dcterms:title "Relaric DCMI Types"@en ;
     dcterms:description "The DCMI Type Vocabulary, AtoM's Dublin Core type taxonomy (Heratio's dcTypeIds)."@en ;
     dcterms:issued "2026-10-29"^^xsd:date ;
     skos:hasTopConcept v:collection, v:dataset, v:event, v:image, v:interactive-resource, v:moving-image, v:physical-object, v:service, v:software, v:sound, v:still-image, v:text .

@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/researcher-affiliation/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Researcher Affiliations"@en ;
+    dcterms:title "Relaric Researcher Affiliations"@en ;
     dcterms:description "Who a researcher works for (Heratio's research_researcher.affiliation_type)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:academic, v:government, v:private, v:independent, v:student, v:other .

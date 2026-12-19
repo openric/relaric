@@ -118,7 +118,7 @@ class FederatedSearch
         if ($remote !== []) {
             $at = microtime(true);
             $responses = Http::pool(fn (Pool $pool) => collect($remote)->map(fn ($r, $id) => $pool->as($id)->withOptions($r[2])->withHeaders(array_filter(['Accept' => 'application/json',
-                'User-Agent' => 'OpenRiC-Workspace-Federation/1.0', 'X-API-Key' => $r[0]->api_key]))->timeout(max(1, intdiv($r[0]->timeout_ms, 1000)))->connectTimeout(2)
+                'User-Agent' => 'Relaric-Federation/1.0', 'X-API-Key' => $r[0]->api_key]))->timeout(max(1, intdiv($r[0]->timeout_ms, 1000)))->connectTimeout(2)
                 ->get($r[1], ['q' => $query, 'limit' => $r[0]->max_results, 'format' => 'json']))->values()->all());
             foreach ($remote as $id => [$peer]) {
                 $outcomes[$id] = $this->read($peer, $responses[$id] ?? null, (int) ((microtime(true) - $at) * 1000));

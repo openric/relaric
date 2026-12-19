@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/custom-field-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Custom Field Types"@en ;
+    dcterms:title "Relaric Custom Field Types"@en ;
     dcterms:description "The kind of value a field an institution adds holds (Heratio's custom_field_definition.field_type)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:text, v:textarea, v:number, v:date, v:boolean, v:concept, v:concepts, v:url .

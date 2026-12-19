@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/report-category/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Report Categories"@en ;
+    dcterms:title "Relaric Report Categories"@en ;
     dcterms:description "What a report is filed under in the list of reports (Heratio's custom_report.category, ahg-reports)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:archives, v:collections, v:heritage, v:compliance, v:general .

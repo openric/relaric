@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/publish-gate-severity/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Publish Gate Severities"@en ;
+    dcterms:title "Relaric Publish Gate Severities"@en ;
     dcterms:description "What a failed publish gate does (Heratio's publish gate severity)."@en ;
     dcterms:issued "2026-10-29"^^xsd:date ;
     skos:hasTopConcept v:blocker, v:warning .

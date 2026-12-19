@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/repatriation-message-visibility/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Repatriation Message Visibilities"@en ;
+    dcterms:title "Relaric Repatriation Message Visibilities"@en ;
     dcterms:description "Who sees a message in the dialogue on a repatriation claim (Heratio's repatriation_claim_message.visibility)."@en ;
     dcterms:issued "2026-11-05"^^xsd:date ;
     skos:hasTopConcept v:shared, v:internal .

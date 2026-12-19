@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/repatriation-knowledge-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Repatriation Knowledge Statuses"@en ;
+    dcterms:title "Relaric Repatriation Knowledge Statuses"@en ;
     dcterms:description "Whether knowledge contributed about an object a repatriation claim concerns is shown (Heratio's repatriation_knowledge_contribution.moderation_status)."@en ;
     dcterms:issued "2026-11-05"^^xsd:date ;
     skos:hasTopConcept v:pending, v:approved, v:rejected .

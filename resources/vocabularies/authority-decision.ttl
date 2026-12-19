@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/authority-decision/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Authority Decisions"@en ;
+    dcterms:title "Relaric Authority Decisions"@en ;
     dcterms:description "What an archivist decided about a name a description mentions (Heratio's ahg_mention_decision.decision_type)."@en ;
     dcterms:issued "2026-11-04"^^xsd:date ;
     skos:hasTopConcept v:link, v:link-different, v:create-new, v:park, v:reject .
@@ -20,14 +20,14 @@ v:link a skos:Concept ;
     skos:topConceptOf v: ;
     skos:prefLabel "Linked to a candidate"@en, "Aan kandidaat gekoppel"@af ;
     skos:scopeNote "Not a RiC-O term: kept with the review of a name a description mentions, as Heratio's ahg-authority-resolution keeps it; what is decided is exported as the relation it makes, with its assertions."@en ;
-    skos:definition "Linked to one of the candidates the Workspace ranked."@en .
+    skos:definition "Linked to one of the candidates Relaric ranked."@en .
 
 v:link-different a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:prefLabel "Linked to another record"@en, "Aan ander rekord gekoppel"@af ;
     skos:scopeNote "Not a RiC-O term: kept with the review of a name a description mentions, as Heratio's ahg-authority-resolution keeps it; what is decided is exported as the relation it makes, with its assertions."@en ;
-    skos:definition "Linked to an authority record or place the Workspace did not rank."@en .
+    skos:definition "Linked to an authority record or place Relaric did not rank."@en .
 
 v:create-new a skos:Concept ;
     skos:inScheme v: ;

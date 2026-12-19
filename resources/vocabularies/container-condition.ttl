@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/container-condition/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Container Conditions"@en ;
+    dcterms:title "Relaric Container Conditions"@en ;
     dcterms:description "The physical condition of a container and what it holds (PSIS's accession_container.condition_status)."@en ;
     dcterms:issued "2026-10-29"^^xsd:date ;
     skos:hasTopConcept v:excellent, v:good, v:fair, v:poor, v:critical .

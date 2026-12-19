@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/return-condition/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Return Conditions"@en ;
+    dcterms:title "Relaric Return Conditions"@en ;
     dcterms:description "The state equipment or an item comes back in (Heratio's condition_on_return)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:excellent, v:good, v:fair, v:damaged .

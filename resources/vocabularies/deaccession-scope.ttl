@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/deaccession-scope/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Deaccession Scopes"@en ;
+    dcterms:title "Relaric Deaccession Scopes"@en ;
     dcterms:description "Whether a deaccession takes the whole accession or part of it (AtoM's deaccession scope taxonomy)."@en ;
     dcterms:issued "2026-10-29"^^xsd:date ;
     skos:hasTopConcept v:whole, v:part .

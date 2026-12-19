@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/reminder-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Reminder Statuses"@en ;
+    dcterms:title "Relaric Reminder Statuses"@en ;
     dcterms:description "Where a reminder stands (Heratio's donor_agreement_reminder.status)."@en ;
     dcterms:issued "2026-10-29"^^xsd:date ;
     skos:hasTopConcept v:active, v:snoozed, v:completed, v:cancelled .

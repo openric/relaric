@@ -19,7 +19,7 @@ Once AI is switched on for the institution (see [AI and the log of inferences](a
 - **places** become proposed places;
 - **dates** become proposed dates.
 
-Each proposal shows the passage it was found in. Where spaCy gives a score, the proposal carries it as its confidence. Where spaCy gives none, which is usual, it has no confidence rather than an invented one. A name the unit already has waiting or accepted is not proposed twice. Kinds of name the Workspace does not take, such as titles of works, are left out.
+Each proposal shows the passage it was found in. Where spaCy gives a score, the proposal carries it as its confidence. Where spaCy gives none, which is usual, it has no confidence rather than an invented one. A name the unit already has waiting or accepted is not proposed twice. Kinds of name Relaric does not take, such as titles of works, are left out.
 
 At most 20,000 characters are read in one call. A longer description is cut there.
 
@@ -27,7 +27,7 @@ At most 20,000 characters are read in one call. A longer description is cut ther
 
 **Summarise its pages with AI** asks a language model for a summary of 30 to 200 words of the transcripts of the unit's pages, in the description's language. Facts, dates and names are kept. The summary is proposed as the unit's **scope and content** (ISAD(G) 3.3.1), with evidence saying how many pages it came from. A unit with no transcripts has nothing to summarise: read its pages first.
 
-The model is the Workspace's default (`qwen3:8b`) unless the AI page names another. Any reasoning the model writes before its answer is removed.
+The model is Relaric's default (`qwen3:8b`) unless the AI page names another. Any reasoning the model writes before its answer is removed.
 
 ## Assessing condition
 
@@ -43,4 +43,4 @@ The vision model is not a trained condition model, and its evidence says so. A t
 
 ## Compared with Heratio
 
-Heratio finds names with spaCy, falling back to a language model when spaCy is unavailable. It writes them to a table of its own for review, and summarises through its LLM service. The Workspace finds names through the gateway's spaCy route only, so every name is from one known model, and sends them to the same review queue as any other proposal. Heratio's condition check calls a server directly and was never finished; the Workspace goes through the gateway.
+Heratio finds names with spaCy, falling back to a language model when spaCy is unavailable. It writes them to a table of its own for review, and summarises through its LLM service. Relaric finds names through the gateway's spaCy route only, so every name is from one known model, and sends them to the same review queue as any other proposal. Heratio's condition check calls a server directly and was never finished; Relaric goes through the gateway.

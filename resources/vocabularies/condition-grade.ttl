@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/condition-grade/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Condition Grades"@en ;
+    dcterms:title "Relaric Condition Grades"@en ;
     dcterms:description "How sound a record is, before or after work on it (Heratio's condition_grade dropdown)."@en ;
     dcterms:issued "2026-11-03"^^xsd:date ;
     skos:hasTopConcept v:excellent, v:good, v:fair, v:poor, v:unacceptable .

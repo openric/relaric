@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/declaration-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Record Declaration Statuses"@en ;
+    dcterms:title "Relaric Record Declaration Statuses"@en ;
     dcterms:description "Where the declaration of a record stands (Heratio's record_declaration.status)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:pending-approval, v:declared, v:rejected .

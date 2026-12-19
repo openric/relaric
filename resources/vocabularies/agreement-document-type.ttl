@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/agreement-document-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Agreement Document Types"@en ;
+    dcterms:title "Relaric Agreement Document Types"@en ;
     dcterms:description "Kinds of document kept with a donor agreement (Heratio's donor_agreement_document.document_type)."@en ;
     dcterms:issued "2026-10-29"^^xsd:date ;
     skos:hasTopConcept v:signed-agreement, v:draft, v:amendment, v:addendum, v:schedule, v:correspondence, v:appraisal-report, v:inventory, v:deed-of-gift, v:transfer-form, v:receipt, v:payment-record, v:legal-opinion, v:board-resolution, v:donor-identification, v:provenance-evidence, v:valuation, v:insurance, v:photograph, v:other .

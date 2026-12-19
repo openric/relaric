@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/relation-certainty/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Relation Certainty"@en ;
+    dcterms:title "Relaric Relation Certainty"@en ;
     dcterms:description "The level of certitude of a relation."@en ;
     dcterms:issued "2026-10-20"^^xsd:date ;
     skos:hasTopConcept v:certain, v:probable, v:possible .

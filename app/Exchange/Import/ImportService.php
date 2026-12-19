@@ -145,7 +145,7 @@ class ImportService
     public static function unzip(string $path): string
     {
         $zip = new \ZipArchive;
-        $zip->open($path, \ZipArchive::RDONLY) === true || throw new InvalidArgumentException(__('the file is not a ZIP the Workspace can open'));
+        $zip->open($path, \ZipArchive::RDONLY) === true || throw new InvalidArgumentException(__('the file is not a ZIP Relaric can open'));
         Archives::zip($zip);
         $files = [];
         for ($i = 0; $i < $zip->numFiles; $i++) {
@@ -675,7 +675,7 @@ class ImportService
         $language = $draft->language($this->import->language);
         $type = $draft->typeIri === null ? null : Concept::where('iri', $draft->typeIri)->value('id');
         if ($draft->typeIri !== null && $type === null) {
-            $this->report->issue($draft->location, 'classification', $draft->typeIri, 'not an activity type the Workspace knows; left out', 'left-out');
+            $this->report->issue($draft->location, 'classification', $draft->typeIri, 'not an activity type Relaric knows; left out', 'left-out');
         }
         if ($activity === null) {
             if (! $this->user->may('create', 'authority')) {
@@ -770,7 +770,7 @@ class ImportService
                 continue;
             }
             if (! RelationTypes::get($type, $this->institution->id)) {
-                $this->report->issue($draft->location, 'relation', $relation['label'], '"'.$relation['type'].'" is not a relation type the Workspace knows; not linked', 'left-out');
+                $this->report->issue($draft->location, 'relation', $relation['label'], '"'.$relation['type'].'" is not a relation type Relaric knows; not linked', 'left-out');
 
                 continue;
             }
@@ -887,7 +887,7 @@ class ImportService
         $type = Concept::choices(Agent::TYPES)->get()->first(fn (Concept $c) => mb_strtolower((string) $c->notation) === $wanted
             || $c->labels->contains(fn ($l) => mb_strtolower($l->pref_label) === $wanted));
 
-        return $type?->notation ?? throw new InvalidArgumentException('"'.$draft->type.'" is not a type of entity the Workspace knows');
+        return $type?->notation ?? throw new InvalidArgumentException('"'.$draft->type.'" is not a type of entity Relaric knows');
     }
 
     /**
@@ -924,7 +924,7 @@ class ImportService
         $found = Concept::choices($vocabulary)->get()->first(fn (Concept $c) => mb_strtolower((string) $c->notation) === $wanted
             || $c->labels->contains(fn ($l) => mb_strtolower($l->pref_label) === $wanted));
         if ($found === null) {
-            $this->report->issue($draft->location, $field, $label, 'not a value the Workspace knows; left as it was', 'left-out');
+            $this->report->issue($draft->location, $field, $label, 'not a value Relaric knows; left as it was', 'left-out');
         }
 
         return $found?->iri;
@@ -1013,9 +1013,9 @@ class ImportService
             ?? $this->newLevel($draft);
         if ($level === null) {
             if ($new) {
-                throw new InvalidArgumentException('"'.$draft->level.'" is not a level of description the Workspace knows; let the import make new terms, or add the level to a level-of-description vocabulary');
+                throw new InvalidArgumentException('"'.$draft->level.'" is not a level of description Relaric knows; let the import make new terms, or add the level to a level-of-description vocabulary');
             }
-            $this->report->issue($draft->location, 'level', $draft->level, 'not a level of description the Workspace knows; the level is kept', 'left-out');
+            $this->report->issue($draft->location, 'level', $draft->level, 'not a level of description Relaric knows; the level is kept', 'left-out');
         }
 
         return $level?->iri;
@@ -1052,7 +1052,7 @@ class ImportService
             $wanted = mb_strtolower($identifier['type']);
             $type = $types->first(fn (Concept $c) => mb_strtolower((string) $c->notation) === $wanted || $c->labels->contains(fn ($l) => mb_strtolower($l->pref_label) === $wanted));
             if ($type === null) {
-                $this->report->issue($draft->location, 'identifier type', $identifier['type'], 'not an identifier type the Workspace knows; kept as another identifier', 'note');
+                $this->report->issue($draft->location, 'identifier type', $identifier['type'], 'not an identifier type Relaric knows; kept as another identifier', 'note');
             }
             $notation = $type?->notation ?? 'other';
             if ($notation === 'local') {
@@ -1078,7 +1078,7 @@ class ImportService
             $found = Concept::choices($vocabulary)->get()->first(fn (Concept $c) => mb_strtolower((string) $c->notation) === $wanted
                 || $c->labels->contains(fn ($l) => mb_strtolower($l->pref_label) === $wanted));
             if ($found === null) {
-                $this->report->issue($draft->location, $field, $label, 'not a value the Workspace knows; left as it was', 'left-out');
+                $this->report->issue($draft->location, $field, $label, 'not a value Relaric knows; left as it was', 'left-out');
 
                 return false;
             }
@@ -1158,7 +1158,7 @@ class ImportService
             $other = $this->existing(RecordResource::where('iri', $iri)) ?? collect($this->byKey)->first(fn ($u) => $u->iri === $iri);
             if ($other === null) {
                 // A link to a unit later in the same file is made when that unit is read.
-                $this->report->issue($draft->location, 'related unit', $iri, 'no unit of description with this IRI is in the Workspace yet; not linked', 'left-out');
+                $this->report->issue($draft->location, 'related unit', $iri, 'no unit of description with this IRI is in Relaric yet; not linked', 'left-out');
             } elseif ($other->id !== $unit->id) {
                 $this->relate($draft, $unit, 'associated-record', $other);
             }
@@ -1173,7 +1173,7 @@ class ImportService
         $language = $draft->language($this->import->language);
         $type = $draft->typeIri === null ? null : Concept::where('iri', $draft->typeIri)->value('id');
         if ($draft->typeIri !== null && $type === null) {
-            $this->report->issue($draft->location, 'rule type', $draft->typeIri, 'not a rule type the Workspace knows; left out', 'left-out');
+            $this->report->issue($draft->location, 'rule type', $draft->typeIri, 'not a rule type Relaric knows; left out', 'left-out');
         }
         if ($rule === null) {
             if (! $this->user->may('create', 'authority')) {
@@ -1284,14 +1284,14 @@ class ImportService
             $type = collect($relation['types'] ?? [$relation['type']])->first(fn ($t) => collect(RelationTypes::get($t, $this->institution->id)['pairs'] ?? [])
                 ->contains(fn ($pair) => $this->fits($pair[0], $source, $kinds[0]) && $this->fits($pair[1], $target, $kinds[1])));
             if ($type === null) {
-                $this->report->issue($draft->location, 'relation', $relation['iri'], 'no relation type the Workspace knows connects a '.$kinds[0].' to a '.$kinds[1].' this way; not linked', 'left-out');
+                $this->report->issue($draft->location, 'relation', $relation['iri'], 'no relation type Relaric knows connects a '.$kinds[0].' to a '.$kinds[1].' this way; not linked', 'left-out');
 
                 continue;
             }
             $certainty = $relation['certainty'] ?? null;
             if ($certainty !== null && ! Concept::where('iri', Vocab::BASE.'relation-certainty/'.$certainty)->exists()) {
                 $this->report->issue($draft->location, 'certainty', $certainty, $certainty === 'disputed'
-                    ? 'the source disputes this relation: linked, for review here' : 'not a certainty the Workspace knows; linked without it', 'note');
+                    ? 'the source disputes this relation: linked, for review here' : 'not a certainty Relaric knows; linked without it', 'note');
                 $certainty = null;
             }
             // The relation's own source and description keep their language; a file that gives none says und (undetermined).

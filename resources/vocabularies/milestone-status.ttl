@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/milestone-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Milestone Statuses"@en ;
+    dcterms:title "Relaric Milestone Statuses"@en ;
     dcterms:description "Where a milestone of a research project stands (Heratio's research_milestone.status and research_project_milestone.status)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:planned, v:in-progress, v:completed, v:delayed, v:cancelled .

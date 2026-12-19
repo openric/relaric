@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/file-availability/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace File Availability"@en ;
+    dcterms:title "Relaric File Availability"@en ;
     dcterms:description "Whether the files of an instantiation are delivered."@en ;
     dcterms:issued "2026-10-20"^^xsd:date ;
     skos:hasTopConcept v:online, v:on-request, v:withdrawn, v:lost .

@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/ai-lifecycle/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace AI System Lifecycle"@en ;
+    dcterms:title "Relaric AI System Lifecycle"@en ;
     dcterms:description "Where an AI system is in its life (Heratio's ai_system.lifecycle_status, roadmap phase 17f)."@en ;
     dcterms:issued "2026-11-08"^^xsd:date ;
     skos:hasTopConcept v:development, v:deployed, v:suspended, v:retired .

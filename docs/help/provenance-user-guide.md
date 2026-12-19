@@ -8,7 +8,7 @@ heratio: provenance-user-guide.md
 
 # Provenance and custody history
 
-Provenance answers the question every researcher and every claimant asks: who has held this, and how did it come to be here? The Workspace keeps a unit's provenance as an overview and a chain of steps. Each step is a `rico:Activity` that affected the record, with the owner or holder taking part as an agent, so the custody history is part of the record's RiC description and goes out with it.
+Provenance answers the question every researcher and every claimant asks: who has held this, and how did it come to be here? Relaric keeps a unit's provenance as an overview and a chain of steps. Each step is a `rico:Activity` that affected the record, with the owner or holder taking part as an agent, so the custody history is part of the record's RiC description and goes out with it.
 
 Open it from a unit's page with **Manage provenance**, or **Full provenance** to read it (`/records/{record}/provenance`).
 

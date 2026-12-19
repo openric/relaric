@@ -73,9 +73,9 @@ final class LensDefinition
                 continue;
             }
             if (in_array(substr($iri, strlen(self::RICO)), self::RICO_1_2, true) && str_starts_with($iri, self::RICO)) {
-                throw new LensError(LensError::UNSUPPORTED, __('This relation comes with a later version of RiC-O than the Workspace follows: :iri', ['iri' => $iri]));
+                throw new LensError(LensError::UNSUPPORTED, __('This relation comes with a later version of RiC-O than Relaric follows: :iri', ['iri' => $iri]));
             }
-            throw new LensError(LensError::INVALID, __('The Workspace has no relation :iri', ['iri' => $iri]));
+            throw new LensError(LensError::INVALID, __('Relaric has no relation :iri', ['iri' => $iri]));
         }
         foreach ([['direction', [$data['direction']], 'lens-direction'], ['assertionKinds', $data['assertionKinds'], 'assertion-kind'], ['reviewStatuses', $data['reviewStatuses'], 'review-status']] as [$field, $values, $vocabulary]) {
             if (array_diff($values, Vocab::notations($vocabulary)) !== []) {

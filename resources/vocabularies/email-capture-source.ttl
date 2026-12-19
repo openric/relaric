@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/email-capture-source/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace E-mail Capture Sources"@en ;
+    dcterms:title "Relaric E-mail Capture Sources"@en ;
     dcterms:description "How an e-mail came to be captured (Heratio's rm_email_capture_source)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:eml-upload, v:msg-upload .

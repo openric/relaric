@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/naz-schedule-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace NAZ Records Schedule Statuses"@en ;
+    dcterms:title "Relaric NAZ Records Schedule Statuses"@en ;
     dcterms:description "Where a records schedule stands (Heratio's naz_records_schedule.status)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:draft, v:pending, v:approved, v:superseded, v:archived .

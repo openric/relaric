@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/naz-closure-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace NAZ Closure Types"@en ;
+    dcterms:title "Relaric NAZ Closure Types"@en ;
     dcterms:description "How long a record stays closed (Heratio's naz_closure_period.closure_type)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:standard, v:extended, v:indefinite, v:ministerial .

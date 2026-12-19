@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/workflow-task-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Workflow Task Statuses"@en ;
+    dcterms:title "Relaric Workflow Task Statuses"@en ;
     dcterms:description "Where a workflow task stands (Heratio's workflow_task_status and PSIS's statuses)."@en ;
     dcterms:issued "2026-10-29"^^xsd:date ;
     skos:hasTopConcept v:pending, v:claimed, v:in-progress, v:returned, v:approved, v:rejected, v:cancelled .

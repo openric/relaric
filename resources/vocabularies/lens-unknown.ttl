@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/lens-unknown/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Lens Treatment of the Unknown"@en ;
+    dcterms:title "Relaric Lens Treatment of the Unknown"@en ;
     dcterms:description "What a contextual lens does where the catalogue does not say enough to compare (OpenRiC CDKR Document 02, section 3.1)."@en ;
     dcterms:issued "2026-12-14"^^xsd:date ;
     skos:hasTopConcept v:keep, v:leave-out .
@@ -19,12 +19,12 @@ v:keep a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:prefLabel "Keep them, and say how many"@en, "Behou hulle, en sê hoeveel"@af ;
-    skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of the Workspace (ADR 0026, ADR 0029)."@en ;
+    skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of Relaric (ADR 0026, ADR 0029)."@en ;
     skos:definition "Selected as if it met the condition, and counted on the result."@en .
 
 v:leave-out a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:prefLabel "Leave them out, and say how many"@en, "Laat hulle weg, en sê hoeveel"@af ;
-    skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of the Workspace (ADR 0026, ADR 0029)."@en ;
+    skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of Relaric (ADR 0026, ADR 0029)."@en ;
     skos:definition "Not selected, and counted on the result."@en .

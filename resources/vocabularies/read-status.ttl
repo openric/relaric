@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/read-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Read Statuses"@en ;
+    dcterms:title "Relaric Read Statuses"@en ;
     dcterms:description "How far a researcher has read a source (Heratio's research_source_triage.read_status)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:unread, v:previewed, v:skimmed, v:read, v:deeply-read .

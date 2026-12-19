@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/project-activity-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Research Project Activity Types"@en ;
+    dcterms:title "Relaric Research Project Activity Types"@en ;
     dcterms:description "What was done on a research project, for its activity log (Heratio's research_activity_log.activity_type)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:create, v:update, v:share, v:collect, v:remove, v:milestone, v:output, v:team, v:discuss, v:clipboard-add, v:export, v:funding, v:grant, v:dmp, v:ethics, v:impact, v:replication, v:doi .

@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/ethics-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Ethics Approval Statuses"@en ;
+    dcterms:title "Relaric Ethics Approval Statuses"@en ;
     dcterms:description "Where an ethics approval stands (Heratio's research_ethics_status)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:not-required, v:pending, v:approved, v:conditions, v:expired, v:rejected .

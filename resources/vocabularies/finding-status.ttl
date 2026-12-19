@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/finding-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Finding Statuses"@en ;
+    dcterms:title "Relaric Finding Statuses"@en ;
     dcterms:description "Where a finding of the contradiction engine stands (Heratio's research_contradiction.status)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:open, v:dismissed, v:resolved .

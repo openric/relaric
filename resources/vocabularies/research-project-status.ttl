@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/research-project-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Research Project Statuses"@en ;
+    dcterms:title "Relaric Research Project Statuses"@en ;
     dcterms:description "Where a research project stands (Heratio's research_project.status)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:planning, v:active, v:on-hold, v:completed, v:archived .

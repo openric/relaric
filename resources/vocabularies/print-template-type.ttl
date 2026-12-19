@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/print-template-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Print Template Types"@en ;
+    dcterms:title "Relaric Print Template Types"@en ;
     dcterms:description "What a print template prints (Heratio's research_print_template.template_type)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:call-slip, v:paging-slip, v:receipt, v:badge, v:label .

@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/damage-severity/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Damage Severities"@en ;
+    dcterms:title "Relaric Damage Severities"@en ;
     dcterms:description "How bad the damage to a record is."@en ;
     dcterms:issued "2026-12-14"^^xsd:date ;
     skos:hasTopConcept v:minor, v:moderate, v:severe, v:critical .

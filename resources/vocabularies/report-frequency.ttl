@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/report-frequency/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Report Frequencies"@en ;
+    dcterms:title "Relaric Report Frequencies"@en ;
     dcterms:description "How often a scheduled report is made and sent."@en ;
     dcterms:issued "2026-10-28"^^xsd:date ;
     skos:hasTopConcept v:daily, v:weekly, v:monthly, v:quarterly .

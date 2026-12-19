@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/naz-permit-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace NAZ Research Permit Statuses"@en ;
+    dcterms:title "Relaric NAZ Research Permit Statuses"@en ;
     dcterms:description "Where a research permit stands (Heratio's naz_research_permit.status)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:pending, v:approved, v:rejected, v:active, v:expired, v:revoked .

@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/assertion-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Assertion Statuses"@en ;
+    dcterms:title "Relaric Assertion Statuses"@en ;
     dcterms:description "Where an assertion stands in review."@en ;
     dcterms:issued "2026-10-20"^^xsd:date ;
     skos:hasTopConcept v:proposed, v:accepted, v:rejected .

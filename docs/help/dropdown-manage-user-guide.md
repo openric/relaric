@@ -9,7 +9,7 @@ heratio: dropdown-manage-user-guide.md
 
 # Dropdown manager
 
-Every list a form offers in the Workspace, from accession statuses to seat types, is a SKOS vocabulary that ships with it, one Turtle file in `resources/vocabularies` for each. None is a database enum. The Dropdown manager, at `/admin/dropdowns`, lets an institution make those lists its own without changing them for anyone else on the installation.
+Every list a form offers in Relaric, from accession statuses to seat types, is a SKOS vocabulary that ships with it, one Turtle file in `resources/vocabularies` for each. None is a database enum. The Dropdown manager, at `/admin/dropdowns`, lets an institution make those lists its own without changing them for anyone else on the installation.
 
 It is under **Admin**, and only an account that may administer the institution opens it.
 
@@ -27,7 +27,7 @@ A hidden term is no longer offered, but whatever already uses it keeps it. Hidin
 
 ## Fixed and open lists
 
-A list is fixed when the Workspace's own code relies on its terms, or a standard defines them. Examples are the publication states, the levels of description, the relation types and the date qualifiers that EAD writes out. Hiding one of those terms, or adding another, would break something, so the manager refuses both and still lets you reword and reorder them.
+A list is fixed when Relaric's own code relies on its terms, or a standard defines them. Examples are the publication states, the levels of description, the relation types and the date qualifiers that EAD writes out. Hiding one of those terms, or adding another, would break something, so the manager refuses both and still lets you reword and reorder them.
 
 The open lists are named in `config/workspace.php` as `open_vocabularies`. A test checks that no code names a term of an open list. It also checks that every form which sends a term's code into an open list looks it up in a way that finds the institution's own terms too, so a list can only be made open where that is safe.
 
@@ -47,7 +47,7 @@ Every save is in the audit log.
 
 ## Compared with Heratio
 
-Heratio keeps its lists in one `ahg_dropdown` table that an administrator edits for the whole installation, with a colour and an icon for each term. In the Workspace the lists are the bundled vocabularies themselves. An institution changes them only for itself, and its own terms are concepts with IRIs of their own. Colours and icons are not carried over.
+Heratio keeps its lists in one `ahg_dropdown` table that an administrator edits for the whole installation, with a colour and an icon for each term. In Relaric the lists are the bundled vocabularies themselves. An institution changes them only for itself, and its own terms are concepts with IRIs of their own. Colours and icons are not carried over.
 
 ## Related
 

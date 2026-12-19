@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/vendor-attachment-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Vendor Attachment Types"@en ;
+    dcterms:title "Relaric Vendor Attachment Types"@en ;
     dcterms:description "What a document kept with work sent to a vendor is (Heratio's ahg_vendor_transaction_attachments.attachment_type)."@en ;
     dcterms:issued "2026-11-03"^^xsd:date ;
     skos:hasTopConcept v:quote, v:invoice, v:condition-report, v:photograph, v:other .

@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/vendor-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Vendor Statuses"@en ;
+    dcterms:title "Relaric Vendor Statuses"@en ;
     dcterms:description "Whether work may be sent to a vendor (Heratio's vendor_status dropdown)."@en ;
     dcterms:issued "2026-11-03"^^xsd:date ;
     skos:hasTopConcept v:active, v:inactive, v:suspended, v:pending-approval .

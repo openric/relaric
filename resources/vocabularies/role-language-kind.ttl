@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/role-language-kind/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Role Language Kinds"@en ;
+    dcterms:title "Relaric Role Language Kinds"@en ;
     dcterms:description "What a word near a name says of the role of the one named (Heratio's role_language_tokens)."@en ;
     dcterms:issued "2026-11-04"^^xsd:date ;
     skos:hasTopConcept v:kinship, v:witness, v:location, v:movement, v:other .

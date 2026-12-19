@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/package-object-role/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Package Object Roles"@en ;
+    dcterms:title "Relaric Package Object Roles"@en ;
     dcterms:description "What a file is in an information package (Heratio's preservation_package_object.object_role)."@en ;
     dcterms:issued "2026-11-04"^^xsd:date ;
     skos:hasTopConcept v:payload, v:metadata, v:tag, v:manifest, v:tagmanifest .

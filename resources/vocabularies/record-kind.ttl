@@ -12,7 +12,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/record-kind/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Record Kinds"@en ;
+    dcterms:title "Relaric Record Kinds"@en ;
     dcterms:description "Kinds of record that permissions are granted on."@en ;
     dcterms:issued "2026-10-20"^^xsd:date ;
     skos:hasTopConcept v:institution, v:repository, v:description, v:vocabulary, v:authority, v:storage, v:accession, v:agreement, v:vendor .

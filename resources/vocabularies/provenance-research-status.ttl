@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/provenance-research-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Provenance Research Statuses"@en ;
+    dcterms:title "Relaric Provenance Research Statuses"@en ;
     dcterms:description "How far provenance research has gone (Heratio's provenance_overview.research_status)."@en ;
     dcterms:issued "2026-10-29"^^xsd:date ;
     skos:hasTopConcept v:not-started, v:in-progress, v:complete, v:blocked .

@@ -31,7 +31,7 @@ class CsvReader
      * reason means the column is read with another.
      */
     private const ATOM_EXPORT = [
-        'slug' => 'AtoM\'s web address name for a unit is not kept: the Workspace mints a persistent IRI, and legacyId keys the unit to its source',
+        'slug' => 'AtoM\'s web address name for a unit is not kept: Relaric mints a persistent IRI, and legacyId keys the unit to its source',
         'digitalObjectChecksum' => '',
         'eventDescriptions' => 'a note on an AtoM event is not kept: a creator is a relation and a date is a date; not read',
         'eventPlaces' => 'the place of an AtoM event is not kept: a creator is a relation, not an activity with a place; not read',
@@ -105,7 +105,7 @@ class CsvReader
                 } elseif (str_starts_with($column, 'custom_')) {
                     // The institution's own field (phase 22b): read, and checked against its definition on import.
                 } elseif (! array_key_exists($column, DescriptionCsv::COLUMNS)) {
-                    $report->once($column, 'not a column of AtoM\'s ISAD(G) template or the Workspace; not read');
+                    $report->once($column, 'not a column of AtoM\'s ISAD(G) template or Relaric; not read');
                 } elseif (DescriptionCsv::COLUMNS[$column] === null && ! in_array($column, ['qubitParentSlug', 'digitalObjectURI', 'digitalObjectPath', 'physicalObjectName', 'physicalObjectLocation', 'physicalObjectType'], true)) {
                     $report->once($column, $this->why($column));
                 }
@@ -218,7 +218,7 @@ class CsvReader
             $type = mb_strtolower(trim($lists['eventTypes'][$i] ?? '')) ?: 'creation';
             $kind = self::EVENTS[$type] ?? 'associated';
             if (! isset(self::EVENTS[$type])) {
-                $report->issue($draft->location, 'eventTypes', $type, 'an event type the Workspace has no date property for; its date is kept as an associated date', 'note');
+                $report->issue($draft->location, 'eventTypes', $type, 'an event type Relaric has no date property for; its date is kept as an associated date', 'note');
             }
             $start = $this->day($lists['eventStartDates'][$i] ?? '', $draft, $report);
             $end = $this->day($lists['eventEndDates'][$i] ?? '', $draft, $report);

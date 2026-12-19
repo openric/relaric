@@ -46,7 +46,7 @@
         <h2>{{ __('Reconciliation') }}</h2>
         <p>{{ $rec['holds'] ? __('Reconciled.') : __('Does not reconcile; look at the units below.') }}
             {{ __('Of :in_file entries in the file, :imported_or_matched were imported or matched and :not_imported were not.', $rec) }}
-            {{ __(':present_with_title are in the Workspace with an authorised name or title, and :keyed_to_source are keyed to the source, so importing it again updates them.', $rec) }}</p>
+            {{ __(':present_with_title are in Relaric with an authorised name or title, and :keyed_to_source are keyed to the source, so importing it again updates them.', $rec) }}</p>
     @endif
 
     <h2>{{ __('Fields not taken as given (:count)', ['count' => count($report['issues'] ?? [])]) }}</h2>

@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/provenance-document-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Provenance Document Types"@en ;
+    dcterms:title "Relaric Provenance Document Types"@en ;
     dcterms:description "Kinds of document that support a provenance (Heratio's provenance_document.document_type)."@en ;
     dcterms:issued "2026-10-29"^^xsd:date ;
     skos:hasTopConcept v:deed-of-gift, v:bill-of-sale, v:invoice, v:receipt, v:auction-catalog, v:exhibition-catalog, v:inventory, v:insurance-record, v:photograph, v:correspondence, v:certificate, v:customs-document, v:export-licence, v:import-permit, v:appraisal, v:condition-report, v:newspaper-clipping, v:publication, v:oral-history, v:affidavit, v:legal-document, v:other .

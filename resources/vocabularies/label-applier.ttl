@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/label-applier/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Label Appliers"@en ;
+    dcterms:title "Relaric Label Appliers"@en ;
     dcterms:description "Who applied a Local Contexts Label to a record."@en ;
     dcterms:issued "2026-10-27"^^xsd:date ;
     skos:hasTopConcept v:community, v:institution .

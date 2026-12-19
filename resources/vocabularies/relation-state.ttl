@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/relation-state/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Relation States"@en ;
+    dcterms:title "Relaric Relation States"@en ;
     dcterms:description "Whether a relation holds now."@en ;
     dcterms:issued "2026-10-20"^^xsd:date ;
     skos:hasTopConcept v:present, v:past, v:ongoing, v:unknown .

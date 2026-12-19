@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/contradiction-severity/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Contradiction Severities"@en ;
+    dcterms:title "Relaric Contradiction Severities"@en ;
     dcterms:description "How serious a contradiction is (Heratio's research_contradiction.severity)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:low, v:medium, v:high .

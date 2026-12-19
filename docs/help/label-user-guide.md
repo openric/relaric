@@ -9,7 +9,7 @@ heratio: label-user-guide.md
 
 # Labels
 
-Boxes, folders and shelves need labels: a title and reference code to read, and a barcode or QR code to scan. The Workspace prints them onto label sheets.
+Boxes, folders and shelves need labels: a title and reference code to read, and a barcode or QR code to scan. Relaric prints them onto label sheets.
 
 ## Printing labels
 
@@ -21,7 +21,7 @@ Labels are printed from a unit of description, for it alone or for every unit in
 4. say how many labels on the sheet are already used, so printing starts at the next free one;
 5. **Print**.
 
-The labels open as a page sized to the sheet, ready for the browser's print. Barcodes and QR codes are drawn by the Workspace itself; nothing is sent to an outside service.
+The labels open as a page sized to the sheet, ready for the browser's print. Barcodes and QR codes are drawn by Relaric itself; nothing is sent to an outside service.
 
 ## Templates
 

@@ -7,7 +7,7 @@ heratio: record-translation-user-guide.md
 
 # Translating a description
 
-A description in the Workspace is not written in one language. Each value, whether a title, a scope and content note or a history, is kept with the language it is in, so the same field can hold an English value, an Afrikaans one and a French one side by side. The public sees the one in its own language where there is one, and the description's own language otherwise.
+A description in Relaric is not written in one language. Each value, whether a title, a scope and content note or a history, is kept with the language it is in, so the same field can hold an English value, an Afrikaans one and a French one side by side. The public sees the one in its own language where there is one, and the description's own language otherwise.
 
 ## Adding a translation
 

@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/reminder-priority/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Reminder Priorities"@en ;
+    dcterms:title "Relaric Reminder Priorities"@en ;
     dcterms:description "How urgent a reminder is (Heratio's donor_agreement_reminder.priority)."@en ;
     dcterms:issued "2026-10-29"^^xsd:date ;
     skos:hasTopConcept v:low, v:normal, v:high, v:urgent .

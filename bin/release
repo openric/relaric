@@ -1,6 +1,6 @@
 #!/bin/bash
 # =============================================================================
-# bin/release - release a commit of the OpenRiC Workspace: pushed to main, checked by CI, tagged (signed), deployed to
+# bin/release - release a commit of Relaric: pushed to main, checked by CI, tagged (signed), deployed to
 # the live instance, its evidence published with the tag and its note dropped for KM.
 # =============================================================================
 #   bin/release VERSION KIND [KM-NOTE]
@@ -115,7 +115,7 @@ fi
 
 # 8. The note for KM, with the release's kind.
 km=$(mktemp)
-if [ -n "$note" ]; then cat "$note" > "$km"; else printf '# OpenRiC Workspace v%s (%s)\n\n%s\n' "$v" "$(date +%F)" "$(git log -1 --format=%B "$sha")" > "$km"; fi
+if [ -n "$note" ]; then cat "$note" > "$km"; else printf '# Relaric v%s (%s)\n\n%s\n' "$v" "$(date +%F)" "$(git log -1 --format=%B "$sha")" > "$km"; fi
 printf '\nRelease kind under the feature freeze: %s.\n' "${kind:-not given}" >> "$km"
 if [ -d /var/spool/km-ingest ]; then
   cp "$km" "/var/spool/km-ingest/openric-workspace-$(date +%F)-v$v.md" && echo "km v$v"

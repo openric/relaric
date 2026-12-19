@@ -54,13 +54,13 @@ class AtomEntityReader
 
     /** Columns not read, and why. */
     private const NOT_READ = [
-        'subjectAccessPoints' => 'an authority record has no subject access points in RiC-O or the Workspace: a subject is what a record is about; not read',
+        'subjectAccessPoints' => 'an authority record has no subject access points in RiC-O or Relaric: a subject is what a record is about; not read',
         'digitalObjectURI' => 'a file is kept for a unit of description, not for an authority record; not read',
         'digitalObjectPath' => 'a file is kept for a unit of description, not for an authority record; not read',
         'digitalObjectChecksum' => '',
         'language' => 'language and script codes of the description are not kept yet; not read',
         'script' => 'language and script codes of the description are not kept yet; not read',
-        'institutionIdentifier' => 'ISDIAH 5.6.2, the institution responsible for the description, is the Workspace institution; not read',
+        'institutionIdentifier' => 'ISDIAH 5.6.2, the institution responsible for the description, is the institution here; not read',
         'types' => 'repository types (ISDIAH 5.1.5) are not kept yet; not read',
         'geographicSubregions' => 'AtoM\'s geographic subregions are not kept; not read',
         'thematicAreas' => 'AtoM\'s thematic areas are not kept; not read',

@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/mods-resource-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace MODS Types of Resource"@en ;
+    dcterms:title "Relaric MODS Types of Resource"@en ;
     dcterms:description "MODS typeOfResource values, AtoM's MODS resource type taxonomy (Heratio's modsTypeIds)."@en ;
     dcterms:issued "2026-10-29"^^xsd:date ;
     skos:hasTopConcept v:text, v:cartographic, v:notated-music, v:sound-recording, v:sound-recording-musical, v:sound-recording-nonmusical, v:still-image, v:moving-image, v:three-dimensional-object, v:software-multimedia, v:mixed-material .

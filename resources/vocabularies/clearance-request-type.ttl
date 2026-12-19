@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/clearance-request-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Clearance Request Types"@en ;
+    dcterms:title "Relaric Clearance Request Types"@en ;
     dcterms:description "What an account asks to do with a classified record above its clearance (Heratio's security_access_request.request_type)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:view, v:download .

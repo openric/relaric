@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/rad-material-designation/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace RAD General Material Designations"@en ;
+    dcterms:title "Relaric RAD General Material Designations"@en ;
     dcterms:description "RAD 1.1C, AtoM's material type taxonomy (Heratio's materialTypeIds): the broad class of material a unit belongs to."@en ;
     dcterms:issued "2026-10-29"^^xsd:date ;
     skos:hasTopConcept v:architectural-drawing, v:cartographic-material, v:graphic-material, v:moving-images, v:multiple-media, v:object, v:philatelic-record, v:sound-recording, v:technical-drawing, v:textual-record .

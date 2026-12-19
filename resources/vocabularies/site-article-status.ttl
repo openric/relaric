@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/site-article-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Site Article Statuses"@en ;
+    dcterms:title "Relaric Site Article Statuses"@en ;
     dcterms:description "Whether an article on the public site is seen by the public (Heratio's blog_post.status)."@en ;
     dcterms:issued "2026-11-04"^^xsd:date ;
     skos:hasTopConcept v:draft, v:published .

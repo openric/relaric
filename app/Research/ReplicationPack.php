@@ -75,7 +75,7 @@ class ReplicationPack
         $files['project.json'] = $json(array_diff_key($bundle, ['manifest' => true]));
         $files['sources.bib'] = $this->export->sources($user, $project, 'bibtex');
         $included['project'] = ['what' => __('The project, its milestones, team and outputs, and its sources'), 'count' => 1];
-        $files['README.md'] = '# '.$project->title."\n\n".__('Replication pack, built from the OpenRiC Workspace by :name on :date.', ['name' => $user->name, 'date' => now(config('workspace.timezone'))->format('j F Y H:i')])
+        $files['README.md'] = '# '.$project->title."\n\n".__('Replication pack, built from Relaric by :name on :date.', ['name' => $user->name, 'date' => now(config('workspace.timezone'))->format('j F Y H:i')])
             ."\n\n".collect($included)->map(fn ($i, $name) => "- $name: {$i['what']}")->implode("\n")
             .($omitted ? "\n\n".__('Not included:')."\n\n".collect($omitted)->map(fn ($o) => "- $o")->implode("\n") : '')."\n";
         $files = ['ro-crate-metadata.json' => $json($this->crate($project, $files))] + $files;

@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/appraisal-significance/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Appraisal Significance Levels"@en ;
+    dcterms:title "Relaric Appraisal Significance Levels"@en ;
     dcterms:description "How significant an appraisal finds an accession (PSIS's accession_appraisal.significance)."@en ;
     dcterms:issued "2026-10-29"^^xsd:date ;
     skos:hasTopConcept v:low, v:medium, v:high, v:exceptional, v:national-significance .

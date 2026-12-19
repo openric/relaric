@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/submission-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Researcher Submission Statuses"@en ;
+    dcterms:title "Relaric Researcher Submission Statuses"@en ;
     dcterms:description "Where a researcher's submission stands (Heratio's researcher_submission.status)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:draft, v:submitted, v:under-review, v:approved, v:published, v:returned, v:rejected .

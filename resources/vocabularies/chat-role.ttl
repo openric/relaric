@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/chat-role/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Chat Roles"@en ;
+    dcterms:title "Relaric Chat Roles"@en ;
     dcterms:description "Who wrote a message in a conversation with the catalogue's assistant (Heratio's ahg_ai_chatbot_message.role, roadmap phase 17f)."@en ;
     dcterms:issued "2026-11-08"^^xsd:date ;
     skos:hasTopConcept v:user, v:assistant .

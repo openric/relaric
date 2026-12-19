@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/rights-statement/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Rights Statements"@en ;
+    dcterms:title "Relaric Rights Statements"@en ;
     dcterms:description "The copyright status of a record or instantiation, as RightsStatements.org states it."@en ;
     dcterms:issued "2026-10-27"^^xsd:date ;
     skos:hasTopConcept <http://rightsstatements.org/vocab/InC/1.0/>, <http://rightsstatements.org/vocab/InC-OW-EU/1.0/>, <http://rightsstatements.org/vocab/InC-EDU/1.0/>, <http://rightsstatements.org/vocab/InC-NC/1.0/>, <http://rightsstatements.org/vocab/InC-RUU/1.0/>, <http://rightsstatements.org/vocab/NoC-CR/1.0/>, <http://rightsstatements.org/vocab/NoC-NC/1.0/>, <http://rightsstatements.org/vocab/NoC-OKLR/1.0/>, <http://rightsstatements.org/vocab/NoC-US/1.0/>, <http://rightsstatements.org/vocab/CNE/1.0/>, <http://rightsstatements.org/vocab/UND/1.0/>, <http://rightsstatements.org/vocab/NKC/1.0/> .

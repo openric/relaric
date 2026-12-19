@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/journal-kind/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Research Journal Kinds"@en ;
+    dcterms:title "Relaric Research Journal Kinds"@en ;
     dcterms:description "What a research journal is (Heratio's research_journal.kind)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:publication, v:manuscript .

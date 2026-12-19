@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/feedback-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Feedback Types"@en ;
+    dcterms:title "Relaric Feedback Types"@en ;
     dcterms:description "What feedback is about (Heratio's feedback types)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:general, v:bug, v:feature, v:correction, v:compliment .

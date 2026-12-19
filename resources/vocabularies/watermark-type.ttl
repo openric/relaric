@@ -10,8 +10,8 @@
 @prefix v:       <https://workspace.openric.org/vocab/watermark-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Watermark Types"@en ;
-    dcterms:description "What the Workspace writes on the reference copy of an image."@en ;
+    dcterms:title "Relaric Watermark Types"@en ;
+    dcterms:description "What Relaric writes on the reference copy of an image."@en ;
     dcterms:issued "2026-10-27"^^xsd:date ;
     skos:hasTopConcept v:copyright, v:confidential, v:draft, v:custom .
 

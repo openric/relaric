@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/repatriation-claim-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Repatriation Claim Statuses"@en ;
+    dcterms:title "Relaric Repatriation Claim Statuses"@en ;
     dcterms:description "Where a repatriation claim and the dialogue around it stand (Heratio's displaced_heritage_claim.claim_status). None asserts a legal outcome."@en ;
     dcterms:issued "2026-11-05"^^xsd:date ;
     skos:hasTopConcept v:registered, v:under-review, v:acknowledged, v:virtual-return, v:returned, v:disputed .

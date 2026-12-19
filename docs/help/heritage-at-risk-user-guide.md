@@ -40,7 +40,7 @@ The public **network board** puts the institution's published register beside ea
 
 Those who manage repatriation claims find **Displaced heritage** in the menu. It traces descriptions whose recorded origin and present holding place resolve to different countries or regions:
 
-- **Origin** is the location of the earliest owner in the description's provenance. The museum fields Heratio reads (place of creation, of discovery, cultural group) come to the Workspace in phase 21.
+- **Origin** is the location of the earliest owner in the description's provenance. The museum fields Heratio reads (place of creation, of discovery, cultural group) come to Relaric in phase 21.
 - **Holding** is the country in the contact details of the description's repository, else the location of its latest owner.
 - Both are matched against a short, well-known list of countries, peoples and cultures. "Benin City" and "Nigerian" both mean Nigeria.
 

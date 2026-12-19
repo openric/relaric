@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/funding-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Research Funding Statuses"@en ;
+    dcterms:title "Relaric Research Funding Statuses"@en ;
     dcterms:description "Where a grant or award stands (Heratio's research_funding_status)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:applied, v:awarded, v:active, v:completed, v:declined .

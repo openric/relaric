@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/acquisition-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Acquisition Types"@en ;
+    dcterms:title "Relaric Acquisition Types"@en ;
     dcterms:description "How the institution acquired an accession (AtoM's accession acquisition type taxonomy, CAAIS 1.4 acquisition method)."@en ;
     dcterms:issued "2026-10-29"^^xsd:date ;
     skos:hasTopConcept v:deposit, v:gift, v:purchase, v:transfer .

@@ -8,7 +8,7 @@ heratio: ead-import-and-finding-aid.md
 
 # EAD and finding aids
 
-Encoded Archival Description is how finding aids travel between archives. The Workspace reads EAD 2002 and EAD3, and writes both, so a finding aid can come in from AtoM or ArchivesSpace and go out to an aggregator such as the Archives Portal Europe.
+Encoded Archival Description is how finding aids travel between archives. Relaric reads EAD 2002 and EAD3, and writes both, so a finding aid can come in from AtoM or ArchivesSpace and go out to an aggregator such as the Archives Portal Europe.
 
 ## Bringing a finding aid in
 

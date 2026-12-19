@@ -104,7 +104,7 @@ class EacCpfReader
                     }
                     if ($use = $this->child($entry, 'useDates')) {
                         $this->markAll($use);
-                        $this->report->issue($this->location, 'useDates', trim($use->textContent), 'the dates a name was used are kept on its name in the Workspace, not read from EAC-CPF', 'left-out');
+                        $this->report->issue($this->location, 'useDates', trim($use->textContent), 'the dates a name was used are kept on its name in Relaric, not read from EAC-CPF', 'left-out');
                     }
                 }
             }

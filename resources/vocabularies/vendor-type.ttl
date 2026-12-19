@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/vendor-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Vendor Types"@en ;
+    dcterms:title "Relaric Vendor Types"@en ;
     dcterms:description "What kind of body a vendor is (Heratio's vendor_type dropdown)."@en ;
     dcterms:issued "2026-11-03"^^xsd:date ;
     skos:hasTopConcept v:company, v:individual, v:institution, v:government .

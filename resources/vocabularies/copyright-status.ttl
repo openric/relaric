@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/copyright-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Copyright Statuses"@en ;
+    dcterms:title "Relaric Copyright Statuses"@en ;
     dcterms:description "Whether the material is protected by copyright."@en ;
     dcterms:issued "2026-10-27"^^xsd:date ;
     skos:hasTopConcept v:copyrighted, v:public-domain, v:unknown .

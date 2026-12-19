@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/conversion-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Conversion Statuses"@en ;
+    dcterms:title "Relaric Conversion Statuses"@en ;
     dcterms:description "Where a normalisation or migration of one file stands (Heratio's preservation_format_conversion.status and preservation_migration_plan_object.status)."@en ;
     dcterms:issued "2026-11-04"^^xsd:date ;
     skos:hasTopConcept v:pending, v:processing, v:completed, v:failed, v:skipped .

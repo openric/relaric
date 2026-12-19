@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/complaint-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Complaint Types"@en ;
+    dcterms:title "Relaric Complaint Types"@en ;
     dcterms:description "What a privacy complaint is about (Heratio's privacy_complaint.complaint_type)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:processing, v:access, v:correction, v:disclosure, v:marketing, v:other .

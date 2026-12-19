@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/redaction-pattern/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Redaction Patterns"@en ;
+    dcterms:title "Relaric Redaction Patterns"@en ;
     dcterms:description "What a partial redaction keeps (Heratio's PrivacyRedactionService::applyPattern)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:email-partial, v:phone-partial, v:id-last4, v:year-only .

@@ -75,7 +75,7 @@ class WhatsApp
 
         return $this->spool(['to' => $number, 'purpose' => 'transactional', 'template' => (string) config('workspace.whatsapp.template'),
             'language' => (string) config('workspace.whatsapp.language', 'en'), 'components' => [['type' => 'body', 'parameters' => array_map(fn ($v) => ['type' => 'text', 'text' => $text($v)],
-                [$to->institution?->name ?? 'OpenRiC Workspace', $subject, $mail->whatsappLink()])]]], $to->id);
+                [$to->institution?->name ?? 'Relaric', $subject, $mail->whatsappLink()])]]], $to->id);
     }
 
     /** Write the payload into the spool: a dot-name first, then renamed, so the watcher never sees part of it. */

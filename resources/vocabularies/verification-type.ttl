@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/verification-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Verification Types"@en ;
+    dcterms:title "Relaric Verification Types"@en ;
     dcterms:description "How a researcher's identity or affiliation is verified (Heratio's research_verification.verification_type)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:id-document, v:institutional-letter, v:institutional-email, v:orcid .

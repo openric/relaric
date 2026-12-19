@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/webhook-delivery-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Webhook Delivery Statuses"@en ;
+    dcterms:title "Relaric Webhook Delivery Statuses"@en ;
     dcterms:description "Where a webhook delivery stands (Heratio's ahg_webhook_delivery.status)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:pending, v:delivered, v:retrying, v:failed .
@@ -19,26 +19,26 @@ v:pending a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:prefLabel "Waiting"@en, "Wag"@af ;
-    skos:scopeNote "Not a RiC-O term: what the Workspace tells another system when it happens, as Heratio's ahg-api webhooks keep it."@en ;
+    skos:scopeNote "Not a RiC-O term: what Relaric tells another system when it happens, as Heratio's ahg-api webhooks keep it."@en ;
     skos:definition "Not yet sent."@en .
 
 v:delivered a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:prefLabel "Delivered"@en, "Afgelewer"@af ;
-    skos:scopeNote "Not a RiC-O term: what the Workspace tells another system when it happens, as Heratio's ahg-api webhooks keep it."@en ;
+    skos:scopeNote "Not a RiC-O term: what Relaric tells another system when it happens, as Heratio's ahg-api webhooks keep it."@en ;
     skos:definition "The receiver answered with success."@en .
 
 v:retrying a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:prefLabel "Trying again"@en, "Probeer weer"@af ;
-    skos:scopeNote "Not a RiC-O term: what the Workspace tells another system when it happens, as Heratio's ahg-api webhooks keep it."@en ;
+    skos:scopeNote "Not a RiC-O term: what Relaric tells another system when it happens, as Heratio's ahg-api webhooks keep it."@en ;
     skos:definition "It failed and will be sent again."@en .
 
 v:failed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:prefLabel "Failed"@en, "Misluk"@af ;
-    skos:scopeNote "Not a RiC-O term: what the Workspace tells another system when it happens, as Heratio's ahg-api webhooks keep it."@en ;
+    skos:scopeNote "Not a RiC-O term: what Relaric tells another system when it happens, as Heratio's ahg-api webhooks keep it."@en ;
     skos:definition "It failed five times; no more attempts."@en .

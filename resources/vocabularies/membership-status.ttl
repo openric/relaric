@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/membership-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Membership Statuses"@en ;
+    dcterms:title "Relaric Membership Statuses"@en ;
     dcterms:description "Where an invitation to a research workspace stands (Heratio's research_workspace_member.status)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:pending, v:accepted, v:declined, v:removed .

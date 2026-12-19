@@ -132,7 +132,7 @@ class Ead
         $x->startElement('profiledesc');
         $x->startElement('creation');
         $x->setIndent(false); // mixed content: no whitespace inside it
-        $x->text('Exported from OpenRiC Workspace on ');
+        $x->text('Exported from Relaric on ');
         $x->startElement('date');
         $x->writeAttribute('normal', now()->format('Y-m-d'));
         $x->text(now()->format('Y-m-d'));
@@ -207,7 +207,7 @@ class Ead
         $x->startElement('agenttype');
         $x->writeAttribute('value', 'machine');
         $x->endElement();
-        $x->writeElement('agent', 'OpenRiC Workspace');
+        $x->writeElement('agent', 'Relaric');
         $x->writeElement('eventdescription', 'Exported in '.$this->languageName($language).'.');
         $x->endElement();
         $x->endElement();

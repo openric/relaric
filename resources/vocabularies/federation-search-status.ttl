@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/federation-search-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Federation Search Statuses"@en ;
+    dcterms:title "Relaric Federation Search Statuses"@en ;
     dcterms:description "How a peer answered a federated search (Heratio's federation_peer_search.last_search_status)."@en ;
     dcterms:issued "2026-11-04"^^xsd:date ;
     skos:hasTopConcept v:success, v:timeout, v:error, v:skipped .

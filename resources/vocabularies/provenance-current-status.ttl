@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/provenance-current-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Provenance Current Statuses"@en ;
+    dcterms:title "Relaric Provenance Current Statuses"@en ;
     dcterms:description "Where the material stands now (Heratio's provenance_overview.current_status)."@en ;
     dcterms:issued "2026-10-29"^^xsd:date ;
     skos:hasTopConcept v:owned, v:on-loan, v:deposited, v:disputed, v:unknown .

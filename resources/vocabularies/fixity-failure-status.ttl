@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/fixity-failure-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Fixity Failure Statuses"@en ;
+    dcterms:title "Relaric Fixity Failure Statuses"@en ;
     dcterms:description "Where a failed file stands (Heratio's integrity_dead_letter.status)."@en ;
     dcterms:issued "2026-11-03"^^xsd:date ;
     skos:hasTopConcept v:open, v:acknowledged, v:investigating, v:resolved, v:ignored .

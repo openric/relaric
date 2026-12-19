@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/inbound-flag-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Inbound Risk Flag Statuses"@en ;
+    dcterms:title "Relaric Inbound Risk Flag Statuses"@en ;
     dcterms:description "What a curator decided about a flag a federation peer pushed (Heratio's endangered_inbound_flag.review_status)."@en ;
     dcterms:issued "2026-11-05"^^xsd:date ;
     skos:hasTopConcept v:pending, v:accepted, v:declined .

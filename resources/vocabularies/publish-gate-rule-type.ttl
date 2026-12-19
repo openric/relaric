@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/publish-gate-rule-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Publish Gate Rule Types"@en ;
+    dcterms:title "Relaric Publish Gate Rule Types"@en ;
     dcterms:description "What a publish gate checks before a description is published (Heratio's and PSIS's publish_gate_rule_type)."@en ;
     dcterms:issued "2026-10-29"^^xsd:date ;
     skos:hasTopConcept v:field-required, v:field-not-empty, v:min-description-length, v:has-digital-object, v:has-rights, v:has-access-condition, v:workflow-completed, v:security-cleared, v:iiif-ready .

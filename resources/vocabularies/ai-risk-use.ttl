@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/ai-risk-use/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace AI Risk Uses"@en ;
+    dcterms:title "Relaric AI Risk Uses"@en ;
     dcterms:description "Whether a risk comes from the intended use of an AI system or from misuse that can be foreseen (Heratio's ai_risk_register.intended_or_misuse, roadmap phase 17f)."@en ;
     dcterms:issued "2026-11-08"^^xsd:date ;
     skos:hasTopConcept v:intended, v:misuse .

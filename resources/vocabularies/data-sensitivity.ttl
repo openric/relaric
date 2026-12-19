@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/data-sensitivity/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Data Sensitivity"@en ;
+    dcterms:title "Relaric Data Sensitivity"@en ;
     dcterms:description "How sensitive the information of a research project is (Heratio's research_data_sensitivity)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:none, v:personal, v:special-category, v:restricted .

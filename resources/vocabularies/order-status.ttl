@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/order-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Order Statuses"@en ;
+    dcterms:title "Relaric Order Statuses"@en ;
     dcterms:description "Where an order of the shop stands (Heratio's ahg_order.status)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:pending, v:paid, v:processing, v:completed, v:cancelled, v:refunded .

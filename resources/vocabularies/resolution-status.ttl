@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/resolution-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Entity Resolution Statuses"@en ;
+    dcterms:title "Relaric Entity Resolution Statuses"@en ;
     dcterms:description "Where a proposal that two entities are one stands (Heratio's research_entity_resolution.status)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:proposed, v:accepted, v:rejected .

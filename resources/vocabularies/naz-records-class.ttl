@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/naz-records-class/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace NAZ Records Classes"@en ;
+    dcterms:title "Relaric NAZ Records Classes"@en ;
     dcterms:description "How important a series of records is to the agency (Heratio's naz_records_schedule.classification)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:vital, v:important, v:useful, v:non-essential .

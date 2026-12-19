@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/cultural-property-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Cultural Property Statuses"@en ;
+    dcterms:title "Relaric Cultural Property Statuses"@en ;
     dcterms:description "Whether the material is subject to a cultural property or restitution concern (Heratio's provenance_overview.cultural_property_status)."@en ;
     dcterms:issued "2026-10-29"^^xsd:date ;
     skos:hasTopConcept v:none, v:flagged, v:claimed, v:restituted, v:cleared .

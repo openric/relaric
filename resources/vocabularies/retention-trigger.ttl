@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/retention-trigger/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Retention Triggers"@en ;
+    dcterms:title "Relaric Retention Triggers"@en ;
     dcterms:description "From when a disposal class's retention period runs (Heratio's rm_disposal_class.retention_trigger)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:creation-end, v:accumulation-end, v:assignment, v:event .

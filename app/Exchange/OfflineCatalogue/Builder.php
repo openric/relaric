@@ -316,7 +316,7 @@ CHECKING THAT NOTHING WAS CHANGED
 Open verify.html and choose this folder, or run  sh verify.sh  here (Linux or macOS).
 Both compare every file with its SHA-256 and say which, if any, differ.
 
-Made with the OpenRiC Workspace (https://openric.org), free software under the GNU AGPL.
+Made with Relaric (https://openric.org), free software under the GNU AGPL.
 The descriptions and files belong to {$institution->name} and their rights holders. {$year}.
 
 TXT);
@@ -353,7 +353,7 @@ researcher-exchange.json, which holds all your notes, sources, suggestions and f
 
 4. Bringing it back
 
-Sign in to the Workspace of {$institution->name}, open Research, then Submissions, and
+Sign in to Relaric at {$institution->name}, open Research, then Submissions, and
 import researcher-exchange.json (up to 50 MB). It becomes a draft submission of yours:
 each note, source and suggestion a note on its record, each file a described file. You
 check it and send it for review. Nothing changes in the catalogue until an archivist

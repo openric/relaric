@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/intake-priority/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Intake Priorities"@en ;
+    dcterms:title "Relaric Intake Priorities"@en ;
     dcterms:description "How urgent an accession's intake is (PSIS's and Heratio's accession_v2.priority)."@en ;
     dcterms:issued "2026-10-29"^^xsd:date ;
     skos:hasTopConcept v:low, v:normal, v:high, v:urgent .

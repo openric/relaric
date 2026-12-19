@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/dmp-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Data Management Plan Statuses"@en ;
+    dcterms:title "Relaric Data Management Plan Statuses"@en ;
     dcterms:description "Where a data management plan stands (Heratio's dmp_status)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:draft, v:in-review, v:approved, v:published, v:superseded .

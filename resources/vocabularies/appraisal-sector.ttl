@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/appraisal-sector/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Appraisal Template Sectors"@en ;
+    dcterms:title "Relaric Appraisal Template Sectors"@en ;
     dcterms:description "The kind of institution an appraisal template is for (PSIS's accession_appraisal_template.sector)."@en ;
     dcterms:issued "2026-10-29"^^xsd:date ;
     skos:hasTopConcept v:archive, v:library, v:museum, v:gallery, v:dam .

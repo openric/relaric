@@ -4,7 +4,7 @@
 @section('content')
     <p><a href="{{ route('authority.queue') }}">{{ __('Names to resolve') }}</a></p>
     <h1>{{ __('Parked names') }}</h1>
-    <p>{{ __('Names set aside until there is more to go on. Each night the Workspace looks for their candidates again, and flags a name when one has appeared that was not there before.') }}</p>
+    <p>{{ __('Names set aside until there is more to go on. Each night Relaric looks for their candidates again, and flags a name when one has appeared that was not there before.') }}</p>
     <form method="get" style="display: flex; gap: .75rem; flex-wrap: wrap; align-items: end">
         <div><label for="pk-by" style="margin-top: 0">{{ __('Parked by') }}</label><select id="pk-by" name="parked_by"><option value="">{{ __('Anyone') }}</option>@foreach($archivists as $a)<option value="{{ $a->id }}" @selected(($filters['parked_by'] ?? '') === $a->id)>{{ $a->name }} ({{ $counts[$a->id] ?? 0 }})</option>@endforeach</select></div>
         <div><label for="pk-kind" style="margin-top: 0">{{ __('Kind') }}</label><select id="pk-kind" name="kind"><option value="">{{ __('Any') }}</option><option value="agent" @selected(($filters['kind'] ?? '') === 'agent')>{{ __('People and organisations') }}</option><option value="place" @selected(($filters['kind'] ?? '') === 'place')>{{ __('Places') }}</option></select></div>

@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/attachment-category/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Attachment Categories"@en ;
+    dcterms:title "Relaric Attachment Categories"@en ;
     dcterms:description "Kinds of file attached to an accession (PSIS's and Heratio's accession_attachment.category)."@en ;
     dcterms:issued "2026-10-29"^^xsd:date ;
     skos:hasTopConcept v:general, v:deed-of-gift, v:photograph, v:correspondence, v:inventory, v:other .

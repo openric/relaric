@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/equipment-booking-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Equipment Booking Statuses"@en ;
+    dcterms:title "Relaric Equipment Booking Statuses"@en ;
     dcterms:description "Where a booking of equipment stands (Heratio's research_equipment_booking.status)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:reserved, v:in-use, v:returned, v:cancelled, v:no-show .

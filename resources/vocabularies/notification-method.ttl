@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/notification-method/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Notification Methods"@en ;
+    dcterms:title "Relaric Notification Methods"@en ;
     dcterms:description "How a notice was given (POPIA s.22(4); Heratio's privacy_breach_notification.method)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:email, v:post, v:website, v:media, v:portal, v:other .

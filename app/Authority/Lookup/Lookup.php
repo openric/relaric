@@ -31,7 +31,7 @@ use Throwable;
 abstract class Lookup
 {
     /** As the Workspace introduces itself to an outside authority. */
-    protected const USER_AGENT = 'OpenRiC Workspace authority resolution (https://openric.org/application/)';
+    protected const USER_AGENT = 'Relaric authority resolution (https://openric.org/application/)';
 
     protected const HTTP_TIMEOUT = 8;
 

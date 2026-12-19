@@ -40,7 +40,7 @@ class IngestFile
             return ['content' => (string) file_get_contents($path), 'bundle' => null];
         }
         $zip = new ZipArchive;
-        $zip->open($path, ZipArchive::RDONLY) === true || throw new InvalidArgumentException(__('the file is not a ZIP the Workspace can open'));
+        $zip->open($path, ZipArchive::RDONLY) === true || throw new InvalidArgumentException(__('the file is not a ZIP Relaric can open'));
         Archives::zip($zip);
         $tables = [];
         for ($i = 0; $i < $zip->numFiles; $i++) {

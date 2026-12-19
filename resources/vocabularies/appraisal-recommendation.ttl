@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/appraisal-recommendation/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Appraisal Recommendations"@en ;
+    dcterms:title "Relaric Appraisal Recommendations"@en ;
     dcterms:description "What an appraisal recommends (PSIS's and Heratio's accession_appraisal.recommendation)."@en ;
     dcterms:issued "2026-10-29"^^xsd:date ;
     skos:hasTopConcept v:pending, v:accept, v:reject, v:partial, v:defer .

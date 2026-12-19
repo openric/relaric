@@ -1,5 +1,5 @@
 #!/bin/bash
-# OpenRiC Workspace - first boot inside the container, run at every start and idempotent: bin/install's stages 5 to 8
+# Relaric - first boot inside the container, run at every start and idempotent: bin/install's stages 5 to 8
 # where the container does not already provide them (the database is its own container; nginx and the workers run
 # under supervisord).
 #
@@ -82,5 +82,5 @@ case "${APP_URL:-}" in https://*) ;; *) WAIVE="https,cookies" ;; esac
 [ "${MAIL_MAILER:-log}" = smtp ] || WAIVE="${WAIVE:+$WAIVE,}mail"
 set_env WORKSPACE_PREFLIGHT_WAIVE "$WAIVE"
 artisan config:cache >/dev/null && artisan route:cache >/dev/null && artisan view:cache >/dev/null
-artisan workspace:preflight || say "preflight refused the configuration above: put it right before the Workspace holds anything"
+artisan workspace:preflight || say "preflight refused the configuration above: put it right before Relaric holds anything"
 say "ready at ${APP_URL}"

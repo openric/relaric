@@ -53,7 +53,7 @@ The dialogue is between named parties and is not moderated.
 
 **Make a link to the shared record** gives a claimant's representative a way in without an account. Choose who it is for and as what: a claimant, a mediator, or an observer, who may only read. A link may be read-only for anyone, and may end on a date.
 
-The link is shown once, at the top of the page, when it is made. Copy it then and send it: the Workspace keeps only a fingerprint of it and cannot show it again. If it is lost, revoke it and make another.
+The link is shown once, at the top of the page, when it is made. Copy it then and send it: Relaric keeps only a fingerprint of it and cannot show it again. If it is lost, revoke it and make another.
 
 Whoever opens the link sees the object, the claimant community, the place of origin, the current holder, the evidence, the status and its history, and the shared messages. Internal messages, the contact details and the staff notes are not shown. They can write in the dialogue, as the person the link was made for, unless the link is read-only. A revoked, expired or unknown link shows only that it is not active.
 

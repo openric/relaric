@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/submission-source/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Researcher Submission Sources"@en ;
+    dcterms:title "Relaric Researcher Submission Sources"@en ;
     dcterms:description "How a researcher's submission came in (Heratio's researcher_submission.source_type)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:online, v:offline .
@@ -20,11 +20,11 @@ v:online a skos:Concept ;
     skos:topConceptOf v: ;
     skos:prefLabel "Online"@en, "Aanlyn"@af ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-researcher-manage keeps it."@en ;
-    skos:definition "Made in the Workspace."@en .
+    skos:definition "Made in Relaric."@en .
 
 v:offline a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:prefLabel "Offline"@en, "Vanlyn"@af ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-researcher-manage keeps it."@en ;
-    skos:definition "Imported from an exchange file made away from the Workspace."@en .
+    skos:definition "Imported from an exchange file made away from Relaric."@en .

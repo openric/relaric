@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/ar-placement/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace AR Placements"@en ;
+    dcterms:title "Relaric AR Placements"@en ;
     dcterms:description "Where augmented reality puts a 3D model (model-viewer's ar-placement, Heratio's object_3d_model.ar_placement, roadmap phase 21)."@en ;
     dcterms:issued "2026-11-08"^^xsd:date ;
     skos:hasTopConcept v:floor, v:wall .

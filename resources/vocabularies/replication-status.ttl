@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/replication-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Replication Statuses"@en ;
+    dcterms:title "Relaric Replication Statuses"@en ;
     dcterms:description "How a replication run ended (Heratio's preservation_replication_log.status)."@en ;
     dcterms:issued "2026-11-04"^^xsd:date ;
     skos:hasTopConcept v:started, v:completed, v:partial, v:failed .

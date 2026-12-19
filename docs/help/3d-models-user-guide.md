@@ -39,7 +39,7 @@ Under the model, **Views, measuring and cross-section** holds:
 
 A model with animations shows a player: play and pause, the animation to play, and where in it.
 
-On an Android phone or tablet, a model can be placed in the room in augmented reality where its settings allow it. iPhone and iPad need a USDZ copy, which the Workspace does not make yet.
+On an Android phone or tablet, a model can be placed in the room in augmented reality where its settings allow it. iPhone and iPad need a USDZ copy, which Relaric does not make yet.
 
 ## How a model is shown
 

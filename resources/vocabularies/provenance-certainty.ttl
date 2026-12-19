@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/provenance-certainty/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Provenance Certainty Levels"@en ;
+    dcterms:title "Relaric Provenance Certainty Levels"@en ;
     dcterms:description "How certain the provenance is (Heratio's certainty and certainty_level)."@en ;
     dcterms:issued "2026-10-29"^^xsd:date ;
     skos:hasTopConcept v:certain, v:probable, v:possible, v:uncertain, v:unknown .

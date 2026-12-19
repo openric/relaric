@@ -295,7 +295,7 @@ class FileStore
         $name = $logical ?? $this->logical ?? 'file';
         $user = auth()->user();
         try {
-            $written = $this->ocfl()->commit($object, [$name => $path], [], 'Kept by the OpenRiC Workspace', $user?->name, $user ? 'mailto:'.$user->email : null);
+            $written = $this->ocfl()->commit($object, [$name => $path], [], 'Kept by Relaric', $user?->name, $user ? 'mailto:'.$user->email : null);
         } catch (InvalidArgumentException $e) {
             throw new RuntimeException('the file could not be kept: '.$e->getMessage());
         }

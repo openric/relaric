@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/migration-quality-impact/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Migration Quality Impacts"@en ;
+    dcterms:title "Relaric Migration Quality Impacts"@en ;
     dcterms:description "What a migration pathway loses of its source (Heratio's preservation_migration_pathway.quality_impact)."@en ;
     dcterms:issued "2026-11-04"^^xsd:date ;
     skos:hasTopConcept v:lossless, v:minimal, v:moderate, v:significant .

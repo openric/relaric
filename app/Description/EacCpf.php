@@ -90,7 +90,7 @@ class EacCpf
             $x->text($at->timezone(config('workspace.timezone'))->format('Y-m-d H:i'));
             $x->endElement();
             $x->writeElement('agentType', $who ? 'human' : 'machine');
-            $x->writeElement('agent', $who ?? 'OpenRiC Workspace');
+            $x->writeElement('agent', $who ?? 'Relaric');
             $x->endElement();
         }
         $x->endElement();

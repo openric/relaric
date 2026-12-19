@@ -8,7 +8,7 @@ heratio: storage-manage-user-guide.md
 
 # Storage
 
-Knowing where everything is kept is as basic as describing it. The Workspace keeps storage places, the buildings, strongrooms, aisles, bays and shelves, and the containers kept in them, joined to the accessions and units of description they hold.
+Knowing where everything is kept is as basic as describing it. Relaric keeps storage places, the buildings, strongrooms, aisles, bays and shelves, and the containers kept in them, joined to the accessions and units of description they hold.
 
 The screens are under **Manage**: **Storage places** (`/storage-places`) and **Containers** (`/containers`).
 
@@ -45,4 +45,4 @@ A container is a box, folder, binder, map drawer, crate or canister, of a contai
 
 Container and shelf labels with barcodes and QR codes are printed from label templates; see [Labels](/help/article/label-user-guide).
 
-Storage is collection management, not description, so none of it is exported as RiC-O. It stays in the Workspace for the institution's own use.
+Storage is collection management, not description, so none of it is exported as RiC-O. It stays in Relaric for the institution's own use.

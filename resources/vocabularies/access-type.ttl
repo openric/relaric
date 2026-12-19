@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/access-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Access Types"@en ;
+    dcterms:title "Relaric Access Types"@en ;
     dcterms:description "How the requester wants to use the files."@en ;
     dcterms:issued "2026-10-28"^^xsd:date ;
     skos:hasTopConcept v:view, v:download, v:copy .

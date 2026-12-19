@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/workflow-priority/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Workflow Priorities"@en ;
+    dcterms:title "Relaric Workflow Priorities"@en ;
     dcterms:description "How urgent a workflow task is (Heratio's workflow_priority)."@en ;
     dcterms:issued "2026-10-29"^^xsd:date ;
     skos:hasTopConcept v:low, v:normal, v:high, v:urgent .

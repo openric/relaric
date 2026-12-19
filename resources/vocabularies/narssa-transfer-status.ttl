@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/narssa-transfer-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace NARSSA Transfer Statuses"@en ;
+    dcterms:title "Relaric NARSSA Transfer Statuses"@en ;
     dcterms:description "Where a transfer to the National Archives and Records Service of South Africa stands (Heratio's narssa_transfer.status)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:draft, v:packaged, v:transmitted, v:accepted, v:returned .

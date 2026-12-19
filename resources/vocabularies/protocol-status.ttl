@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/protocol-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Method Protocol Statuses"@en ;
+    dcterms:title "Relaric Method Protocol Statuses"@en ;
     dcterms:description "Where a method protocol stands (Heratio's method_protocol_status)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:draft, v:in-review, v:final .

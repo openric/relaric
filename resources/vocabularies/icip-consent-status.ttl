@@ -11,7 +11,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/icip-consent-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Community Consent Statuses"@en ;
+    dcterms:title "Relaric Community Consent Statuses"@en ;
     dcterms:description "Where a community's consent to a record stands, for Indigenous cultural and intellectual property (Heratio's icip_consent consent_status)."@en ;
     dcterms:issued "2026-12-18"^^xsd:date ;
     skos:hasTopConcept v:granted, v:refused, v:withdrawn .

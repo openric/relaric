@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/fixity-run-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Fixity Run Statuses"@en ;
+    dcterms:title "Relaric Fixity Run Statuses"@en ;
     dcterms:description "How a fixity run ended (Heratio's integrity_run.status)."@en ;
     dcterms:issued "2026-11-03"^^xsd:date ;
     skos:hasTopConcept v:running, v:completed, v:partial, v:failed .

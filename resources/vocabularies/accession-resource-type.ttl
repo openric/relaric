@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/accession-resource-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Accession Resource Types"@en ;
+    dcterms:title "Relaric Accession Resource Types"@en ;
     dcterms:description "Whether an accession came from a public body or a private one (AtoM's accession resource type taxonomy)."@en ;
     dcterms:issued "2026-10-29"^^xsd:date ;
     skos:hasTopConcept v:public-transfer, v:private-transfer .

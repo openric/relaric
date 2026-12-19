@@ -12,7 +12,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/icip-sensitivity/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace ICIP Sensitivity Levels"@en ;
+    dcterms:title "Relaric ICIP Sensitivity Levels"@en ;
     dcterms:description "How culturally sensitive an agent's description is, under ICIP protocols."@en ;
     dcterms:issued "2026-10-28"^^xsd:date ;
     skos:hasTopConcept v:open, v:restricted, v:culturally-sensitive, v:gender-restricted, v:age-restricted, v:deceased-persons-content, v:sacred-secret .

@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/access-request-scope/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Access Request Scopes"@en ;
+    dcterms:title "Relaric Access Request Scopes"@en ;
     dcterms:description "What the request covers."@en ;
     dcterms:issued "2026-10-28"^^xsd:date ;
     skos:hasTopConcept v:all, v:collection, v:item .

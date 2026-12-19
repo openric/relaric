@@ -10,7 +10,7 @@
         <p><strong>{{ $t->name }}</strong> ({{ $t->code }}) · {{ $t->templateType->label($lang) }} · {{ $t->pageSize?->label($lang) }} {{ $t->pageOrientation?->label($lang) }}@if($t->is_default) · {{ __('default') }}@endif @unless($t->is_active) · {{ __('not in use') }}@endunless</p>
         <details><summary>{{ __('Change') }}</summary><form method="post" action="{{ route('research.print-templates.save', $t) }}">@csrf @include('research._print-fields', ['t' => $t, 'x' => 'p'.$loop->index])<button type="submit">{{ __('Save') }}</button></form></details>
     @empty
-        <p>{{ __('None: call slips are laid out as the Workspace lays them out.') }}</p>
+        <p>{{ __('None: call slips are laid out as Relaric lays them out.') }}</p>
     @endforelse
     <details><summary>{{ __('Add a template') }}</summary><form method="post" action="{{ route('research.print-templates.save') }}">@csrf @include('research._print-fields', ['t' => null, 'x' => 'pn'])<button type="submit">{{ __('Add') }}</button></form></details>
 @endsection

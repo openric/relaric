@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/two-factor-policy/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Two-factor Policies"@en ;
+    dcterms:title "Relaric Two-factor Policies"@en ;
     dcterms:description "Who must sign in with a second factor (Heratio's MFA policy enforcement)."@en ;
     dcterms:issued "2026-11-03"^^xsd:date ;
     skos:hasTopConcept v:off, v:optional, v:required-for-administrators, v:required .

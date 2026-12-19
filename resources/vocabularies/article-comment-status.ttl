@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/article-comment-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Article Comment Statuses"@en ;
+    dcterms:title "Relaric Article Comment Statuses"@en ;
     dcterms:description "Whether a visitor's comment on an article is shown (Heratio's blog_comment.status)."@en ;
     dcterms:issued "2026-11-04"^^xsd:date ;
     skos:hasTopConcept v:approved, v:pending, v:spam .

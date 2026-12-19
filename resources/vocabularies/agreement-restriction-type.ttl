@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/agreement-restriction-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Agreement Restriction Types"@en ;
+    dcterms:title "Relaric Agreement Restriction Types"@en ;
     dcterms:description "Kinds of restriction a donor agreement places on the material (Heratio's donor_agreement_restriction.restriction_type)."@en ;
     dcterms:issued "2026-10-29"^^xsd:date ;
     skos:hasTopConcept v:closure, v:partial-closure, v:redaction, v:permission-only, v:researcher-only, v:on-site-only, v:no-copying, v:no-publication, v:anonymisation, v:time-embargo, v:review-required, v:security-clearance, v:popia-restricted, v:legal-hold, v:cultural-protocol .

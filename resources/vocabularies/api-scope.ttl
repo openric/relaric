@@ -12,7 +12,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/api-scope/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace API Scopes"@en ;
+    dcterms:title "Relaric API Scopes"@en ;
     dcterms:description "What an API key may be used for."@en ;
     dcterms:issued "2026-10-26"^^xsd:date ;
     skos:hasTopConcept v:read, v:write .

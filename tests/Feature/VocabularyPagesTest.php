@@ -21,7 +21,7 @@ class VocabularyPagesTest extends TestCase
 
     public function test_a_scheme_iri_serves_html_without_signing_in(): void
     {
-        $this->get('/vocab/account-role/')->assertOk()->assertSee('OpenRiC Workspace Account Roles')->assertSee('administrator');
+        $this->get('/vocab/account-role/')->assertOk()->assertSee('Relaric Account Roles')->assertSee('administrator');
     }
 
     public function test_a_scheme_iri_serves_turtle_when_asked(): void

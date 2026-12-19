@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/endangered-urgency/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Heritage Risk Urgencies"@en ;
+    dcterms:title "Relaric Heritage Risk Urgencies"@en ;
     dcterms:description "How soon an item at risk should be captured (Heratio's endangered_heritage_item.urgency)."@en ;
     dcterms:issued "2026-11-05"^^xsd:date ;
     skos:hasTopConcept v:critical, v:high, v:medium, v:low .

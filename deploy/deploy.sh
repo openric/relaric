@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# OpenRiC Workspace - deploy a tagged release to the live instance.
+# Relaric - deploy a tagged release to the live instance.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
@@ -129,7 +129,7 @@ trap on_error ERR
 echo "== 5. Dependencies, migrations, signing key, caches"
 owner composer install --no-dev --optimize-autoloader --no-interaction --no-progress --quiet
 artisan migrate --force
-# The Workspace's own vocabularies may gain concepts in a release; importing is idempotent.
+# Relaric's own vocabularies may gain concepts in a release; importing is idempotent.
 artisan workspace:vocabulary:import --bundled
 # Every audit row is signed (ADR 0004): without the key no change can be recorded.
 artisan workspace:audit:create-key --if-missing

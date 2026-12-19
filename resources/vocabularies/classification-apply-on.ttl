@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/classification-apply-on/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Classification Rule Uses"@en ;
+    dcterms:title "Relaric Classification Rule Uses"@en ;
     dcterms:description "When a classification rule is tried (Heratio's rm_classification_rule.apply_on)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:declare, v:capture, v:both .

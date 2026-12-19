@@ -230,10 +230,10 @@ class Mods
         $x->text($unit->updated_at->toAtomString());
         $x->endElement();
         $x->startElement('recordIdentifier');
-        $x->writeAttribute('source', 'OpenRiC Workspace');
+        $x->writeAttribute('source', 'Relaric');
         $x->text($unit->description_identifier ?? $unit->id);
         $x->endElement();
-        $x->writeElement('recordOrigin', 'Exported from OpenRiC Workspace.');
+        $x->writeElement('recordOrigin', 'Exported from Relaric.');
         $x->startElement('languageOfCataloging');
         $x->startElement('languageTerm');
         $x->writeAttribute('type', 'code');

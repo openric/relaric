@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/processing-register-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Processing Register Statuses"@en ;
+    dcterms:title "Relaric Processing Register Statuses"@en ;
     dcterms:description "Where an entry of the processing register stands (Heratio's privacy_processing_activity.status)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:draft, v:submitted, v:approved, v:rejected .

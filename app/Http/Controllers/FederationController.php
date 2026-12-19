@@ -61,7 +61,7 @@ class FederationController extends Controller
     {
         $institution = $request->attributes->get('institution');
 
-        return response()->json(['protocol' => 'Federation Query Protocol', 'protocol_version' => '1.0', 'name' => $institution->name.' (OpenRiC Workspace)', 'self' => url('/'),
+        return response()->json(['protocol' => 'Federation Query Protocol', 'protocol_version' => '1.0', 'name' => $institution->name.' (Relaric)', 'self' => url('/'),
             'federation' => ['surfaces' => ['search', 'union', 'vocabularies'], 'search_url' => route('federation.answer'), 'public_key_url' => route('federation.key'),
                 'peer_index' => route('federation.index-public'), 'union_url' => route('federation.union-records'), 'vocabularies_url' => route('federation.vocabularies'),
                 'network_url' => route('federation.network'), 'join_url' => route('federation.join'),

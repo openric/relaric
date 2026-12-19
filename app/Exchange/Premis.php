@@ -83,7 +83,7 @@ class Premis
                 $x->startElement('fixity');
                 $x->writeElement('messageDigestAlgorithm', 'SHA-256');
                 $x->writeElement('messageDigest', $file->sha256);
-                $x->writeElement('messageDigestOriginator', 'OpenRiC Workspace');
+                $x->writeElement('messageDigestOriginator', 'Relaric');
                 $x->endElement();
                 $x->writeElement('size', (string) $file->size_bytes);
                 $x->startElement('format');

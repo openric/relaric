@@ -69,7 +69,7 @@ trait ReadsXmlRecords
             }
         }
         foreach ($unread as $name => $text) {
-            $this->report->issue($this->location, $name, $text === '' ? null : $text, 'not read: the Workspace has no place for it here', 'left-out');
+            $this->report->issue($this->location, $name, $text === '' ? null : $text, 'not read: Relaric has no place for it here', 'left-out');
         }
     }
 

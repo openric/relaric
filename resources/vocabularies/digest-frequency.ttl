@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/digest-frequency/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Digest Frequencies"@en ;
+    dcterms:title "Relaric Digest Frequencies"@en ;
     dcterms:description "How often notices of one kind are sent by e-mail (Heratio's digest_frequency)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:immediate, v:hourly, v:daily, v:weekly, v:never .

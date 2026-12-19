@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/peer-review-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Peer Review Statuses"@en ;
+    dcterms:title "Relaric Peer Review Statuses"@en ;
     dcterms:description "Where a peer review of a research report stands (Heratio's research_peer_review.status)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:pending, v:in-progress, v:completed, v:declined .

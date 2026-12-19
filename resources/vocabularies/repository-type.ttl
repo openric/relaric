@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/repository-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Repository Types"@en ;
+    dcterms:title "Relaric Repository Types"@en ;
     dcterms:description "The type of a repository (ISDIAH 5.1.5), as AtoM lists them."@en ;
     dcterms:issued "2026-10-28"^^xsd:date ;
     skos:hasTopConcept v:international, v:national, v:regional, v:provincial-state, v:community, v:religious, v:university, v:municipal, v:aboriginal, v:educational, v:medical, v:military, v:private .

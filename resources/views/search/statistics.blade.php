@@ -3,7 +3,7 @@
 @section('title', __('Search statistics'))
 @section('content')
     <h1>{{ __('Search statistics') }}</h1>
-    <p>{{ __('What people searched for, in the public catalogue and in the Workspace. Nothing about who searched is kept.') }}</p>
+    <p>{{ __('What people searched for, in the public catalogue and in Relaric. Nothing about who searched is kept.') }}</p>
     <p>@foreach([7, 30, 90, 365] as $d)@if($d === $days)<strong>{{ __('Last :days days', ['days' => $d]) }}</strong>@else<a href="{{ route('search.statistics', ['days' => $d]) }}">{{ __('Last :days days', ['days' => $d]) }}</a>@endif @if(! $loop->last) · @endif @endforeach</p>
     <p>{{ __(':total searches, :unique different, :zero found nothing; :public in the public catalogue.', ['total' => $totals['total'], 'unique' => $totals['unique_queries'], 'zero' => $totals['zero'], 'public' => $totals['public']]) }}</p>
     <h2>{{ __('Searched most') }}</h2>

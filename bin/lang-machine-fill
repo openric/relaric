@@ -34,7 +34,7 @@ glossary = dict(sorted(glossary.items(), key=lambda kv: len(kv[0]))[:220])
 todo = [k for k in english if k not in have]
 print(f'{LANG}: {len(have)} translated, {len(todo)} to fill, glossary {len(glossary)}', flush=True)
 
-RULES = (f"You translate the interface of the OpenRiC Workspace, an archival records system (Records in Contexts), from English into {NAME}. "
+RULES = (f"You translate the interface of Relaric, an archival records system (Records in Contexts), from English into {NAME}. "
          "These are buttons, labels, headings, help sentences and messages on its screens: 'Map' means mapping a file's columns to fields, "
          "'record' an archival record, 'description' an archival description, 'authority record' a description of a person, body or family. "
          "Use the glossary's translations for its terms. Keep every placeholder such as :name, :count or :iri exactly. "

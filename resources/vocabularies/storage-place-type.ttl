@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/storage-place-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Storage Place Types"@en ;
+    dcterms:title "Relaric Storage Place Types"@en ;
     dcterms:description "Kinds of storage place."@en ;
     dcterms:issued "2026-10-20"^^xsd:date ;
     skos:hasTopConcept v:building, v:floor, v:room, v:strongroom, v:aisle, v:bay, v:rack, v:shelf .

@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/privacy-request-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Data Subject Request Types"@en ;
+    dcterms:title "Relaric Data Subject Request Types"@en ;
     dcterms:description "What a data subject asks of the institution (POPIA s.23 and s.24; Heratio's privacy_dsar.request_type)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:access, v:correction, v:deletion, v:objection, v:restriction, v:portability .

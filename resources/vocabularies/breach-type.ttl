@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/breach-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Security Compromise Types"@en ;
+    dcterms:title "Relaric Security Compromise Types"@en ;
     dcterms:description "What a security compromise affected (POPIA s.22; Heratio's privacy_breach.breach_type)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:confidentiality, v:integrity, v:availability .

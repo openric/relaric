@@ -128,7 +128,7 @@ class MigrateToOcfl extends Command
         if ($add === []) {
             return 0;
         }
-        $content = $ocfl->commit($id, $add, [], 'Moved into OCFL by the OpenRiC Workspace');
+        $content = $ocfl->commit($id, $add, [], 'Moved into OCFL by Relaric');
         DB::transaction(function () use ($rows, $content) {
             // The one change of place the file guard allows (migration 2026_11_04_000300), for this transaction only.
             DB::statement("SET LOCAL workspace.moving_files = 'on'");

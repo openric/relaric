@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/ai-risk-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace AI Risk Statuses"@en ;
+    dcterms:title "Relaric AI Risk Statuses"@en ;
     dcterms:description "Where a risk in the register stands (Heratio's ai_risk_register.status, roadmap phase 17f)."@en ;
     dcterms:issued "2026-11-08"^^xsd:date ;
     skos:hasTopConcept v:active, v:mitigated, v:accepted, v:closed .

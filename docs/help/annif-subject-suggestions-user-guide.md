@@ -8,7 +8,7 @@ routes: ai.annif-trial
 
 # Subjects suggested by Annif
 
-Annif is open-source subject indexing software from the National Library of Finland. Given the text of a description, it says which concepts of a vocabulary the description is about, each with a score. The Workspace asks it through the AI gateway, and every subject it suggests waits for a person to accept it.
+Annif is open-source subject indexing software from the National Library of Finland. Given the text of a description, it says which concepts of a vocabulary the description is about, each with a score. Relaric asks it through the AI gateway, and every subject it suggests waits for a person to accept it.
 
 ## Setting it up
 

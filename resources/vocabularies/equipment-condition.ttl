@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/equipment-condition/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Equipment Conditions"@en ;
+    dcterms:title "Relaric Equipment Conditions"@en ;
     dcterms:description "The state of a piece of equipment (Heratio's research_equipment.condition_status)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:excellent, v:good, v:fair, v:needs-repair, v:out-of-service .

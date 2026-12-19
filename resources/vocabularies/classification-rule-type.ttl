@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/classification-rule-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Classification Rule Types"@en ;
+    dcterms:title "Relaric Classification Rule Types"@en ;
     dcterms:description "What a classification rule matches (Heratio's rm_classification_rule_type)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:folder-path, v:repository, v:tag, v:mime-type, v:metadata, v:department .

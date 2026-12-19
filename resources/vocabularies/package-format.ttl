@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/package-format/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Package Formats"@en ;
+    dcterms:title "Relaric Package Formats"@en ;
     dcterms:description "How an information package is serialised (Heratio's preservation_package.package_format)."@en ;
     dcterms:issued "2026-11-04"^^xsd:date ;
     skos:hasTopConcept v:zip, v:tar .
