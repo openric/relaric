@@ -41,7 +41,8 @@ class ProductNameTest extends TestCase
 
     public function test_an_installation_takes_the_name_and_keeps_its_own_wording(): void
     {
-        $institution = Institution::create(['name' => 'Riverside Archives', 'base_iri' => 'https://archives.example.org', 'header_title' => 'OpenRiC Workspace']);
+        $institution = Institution::create(['name' => 'Riverside Archives', 'base_iri' => 'https://archives.example.org', 'header_title' => 'OpenRiC Workspace',
+            'catalogue_introduction' => 'Welcome. OpenRiC Workspace is an archival management application.']);
         $other = Institution::create(['name' => 'Town Archives', 'base_iri' => 'https://town.example.org', 'header_title' => 'Town Archives']);
         $row = ['institution_id' => $institution->id, 'locale' => 'af', 'created_at' => now(), 'updated_at' => now()];
         DB::table('interface_strings')->insert([
@@ -50,6 +51,8 @@ class ProductNameTest extends TestCase
             $row + ['id' => Str::uuid()->toString(), 'key' => 'Title', 'value' => 'Opskrif'],
         ]);
         (require base_path('database/migrations/2026_12_19_000200_rename_the_product_to_relaric.php'))->up();
+        (require base_path('database/migrations/2026_12_19_000300_name_relaric_in_the_catalogue_introduction.php'))->up();
+        $this->assertSame('Welcome. Relaric is an archival management application.', $institution->fresh()->catalogue_introduction);
         $this->assertSame(['Relaric', 'Town Archives'], [$institution->fresh()->header_title, $other->fresh()->header_title]);
         $this->assertEquals(['Made by Relaric on :date.' => 'Ons s\'n, :date.', 'Relaric' => 'Ons stelsel', 'Title' => 'Opskrif'],
             DB::table('interface_strings')->orderBy('key')->pluck('value', 'key')->all());

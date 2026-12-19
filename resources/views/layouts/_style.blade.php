@@ -14,7 +14,7 @@
         @font-face { font-family: "Source Serif 4"; font-style: normal; font-weight: 600; font-display: swap; src: url("{{ asset('vendor/openric/fonts/source-serif-4-latin-600-normal.woff2') }}") format("woff2"); }
         @font-face { font-family: "Source Serif 4"; font-style: normal; font-weight: 700; font-display: swap; src: url("{{ asset('vendor/openric/fonts/source-serif-4-latin-700-normal.woff2') }}") format("woff2"); }
 
-        /* The Workspace's names for colours (used in views' inline styles), mapped onto openric.org's tokens. */
+        /* Relaric's names for colours (used in views' inline styles), mapped onto openric.org's tokens. */
         :root {
             --ink: var(--oric-fg); --muted: var(--oric-muted); --muted-2: var(--oric-muted-2); --line: var(--oric-border);
             --accent: var(--oric-accent); --link: var(--oric-accent-2); --accent-h: var(--oric-accent-h);
