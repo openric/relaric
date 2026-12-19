@@ -1,6 +1,6 @@
 # Installing Relaric
 
-This guide takes a fresh Ubuntu 24.04 server to a running Workspace. It is written from the live instance at https://workspace.openric.org, which runs exactly this way. Once it is installed, `deploy/README.md` covers releasing and deploying new versions, and `deploy/runbooks/` covers updating and rotating keys.
+This guide takes a fresh Ubuntu 24.04 server to a running Relaric. It is written from the live instance at https://workspace.openric.org, which runs exactly this way. Once it is installed, `deploy/README.md` covers releasing and deploying new versions, and `deploy/runbooks/` covers updating and rotating keys.
 
 The examples use `archives.example.org` for the host, `/usr/share/nginx/openric-workspace-live` for the code and `openric_workspace` for the database and its role. Change them to yours.
 
@@ -10,7 +10,7 @@ Version 1.0.0 was released on 15 December 2026. An archive that holds its record
 
 - **One command on a server**, after Heratio's installer: clone, then `bin/install`, which does every step below in order, each skipped when already done, so a stopped run is simply run again:
 
-        git clone https://github.com/openric/workspace.git /usr/share/nginx/openric-workspace-live
+        git clone https://github.com/openric/relaric.git /usr/share/nginx/openric-workspace-live
         cd /usr/share/nginx/openric-workspace-live
         sudo bin/install --domain=archives.example.org --institution="Riverside Archives" \
             --admin-name="Your Name" --admin-email=you@example.org --https
@@ -66,7 +66,7 @@ Keep the password for `.env`. Relaric uses PostgreSQL's own features (triggers, 
 
     sudo mkdir -p /usr/share/nginx/openric-workspace-live
     sudo chown "$USER": /usr/share/nginx/openric-workspace-live
-    git clone https://github.com/openric/workspace.git /usr/share/nginx/openric-workspace-live
+    git clone https://github.com/openric/relaric.git /usr/share/nginx/openric-workspace-live
     cd /usr/share/nginx/openric-workspace-live
     git checkout vX.Y.Z
 

@@ -72,7 +72,7 @@ class SecurityHeadersTest extends TestCase
     public function test_security_txt_names_a_contact_and_never_expires_in_the_past(): void
     {
         $text = $this->get('/.well-known/security.txt')->assertOk()->assertHeader('Content-Type', 'text/plain; charset=utf-8')->getContent();
-        $this->assertStringContainsString("Contact: https://github.com/openric/workspace/security/advisories/new\n", $text);
+        $this->assertStringContainsString("Contact: https://github.com/openric/relaric/security/advisories/new\n", $text);
         preg_match('/^Expires: (.+)$/m', $text, $expires);
         $this->assertTrue(now()->addMonths(11)->lt($expires[1]));
         config(['workspace.security_contact' => 'mailto:security@riverside.example.org']);

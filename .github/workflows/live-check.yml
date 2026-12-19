@@ -17,11 +17,14 @@ on:
 
 jobs:
   live:
-    name: The live Workspace answers, SPARQL included
+    name: The live demonstration answers, SPARQL included
     runs-on: ubuntu-latest
     steps:
       - name: The catalogue answers
-        run: curl --silent --show-error --fail --max-time 30 -o /dev/null https://workspace.openric.org/discover
+        run: |
+          curl --silent --show-error --fail --max-time 30 -o /dev/null https://demo.relaric.com/discover
+          # The address identifiers were published under keeps answering.
+          curl --silent --show-error --fail --max-time 30 -o /dev/null https://workspace.openric.org/discover
       - name: The public SPARQL endpoint answers a question
         run: |
           answer="$(curl --silent --show-error --fail --max-time 60 -H 'Accept: application/sparql-results+json' \

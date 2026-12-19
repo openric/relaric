@@ -62,7 +62,7 @@ RUN chmod +x /usr/local/bin/openric-workspace-init /usr/local/bin/openric-worksp
     && mkdir -p /run/php /var/lib/openric-workspace
 
 LABEL org.opencontainers.image.title="Relaric" \
-      org.opencontainers.image.source="https://github.com/openric/workspace" \
+      org.opencontainers.image.source="https://github.com/openric/relaric" \
       org.opencontainers.image.licenses="AGPL-3.0-or-later"
 
 EXPOSE 80

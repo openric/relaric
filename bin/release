@@ -27,7 +27,7 @@ set -o pipefail
 v=${1:-}; kind=${2:-}; note=${3:-}
 [ -n "$v" ] || { echo "Usage: bin/release VERSION KIND [KM-NOTE]"; exit 2; }
 
-REPO=https://github.com/openric/workspace.git
+REPO=https://github.com/openric/relaric.git
 SRC=$(cd "$(dirname "$0")/.." && pwd)
 LIVE=${WORKSPACE_LIVE:-/usr/share/nginx/openric-workspace-live}
 cd "$SRC"
@@ -65,17 +65,17 @@ bin/lang-refresh --check || { echo "A language is behind PSIS or Heratio: run bi
 w() {
   local id="" i
   for i in $(seq 1 90); do
-    id=$(gh run list -R openric/workspace --workflow ci.yml "$@" --limit 1 --json databaseId --jq '.[0].databaseId' 2>/dev/null || true)
+    id=$(gh run list -R openric/relaric --workflow ci.yml "$@" --limit 1 --json databaseId --jq '.[0].databaseId' 2>/dev/null || true)
     [ -n "$id" ] && break
     sleep 10
   done
   [ -n "$id" ] || { echo "no run"; return 1; }
   # Poll until the run has finished: gh run watch can return early on a passing network error.
   for i in $(seq 1 240); do
-    [ "$(gh run view -R openric/workspace "$id" --json status --jq .status 2>/dev/null)" = completed ] && break
+    [ "$(gh run view -R openric/relaric "$id" --json status --jq .status 2>/dev/null)" = completed ] && break
     sleep 15
   done
-  gh run view -R openric/workspace "$id" --json conclusion --jq .conclusion
+  gh run view -R openric/relaric "$id" --json conclusion --jq .conclusion
 }
 
 # 4. Pushed, and checked by CI on main.
@@ -85,7 +85,7 @@ echo "pushed $sha"
 r=$(w --commit "$sha" --branch main); echo "main: $r"; [ "$r" = success ] || exit 1
 # GitHub's list of successful runs, which the tag check reads, can lag behind the run itself.
 for i in $(seq 1 60); do
-  n=$(gh api "repos/openric/workspace/actions/workflows/ci.yml/runs?head_sha=$sha" --jq '[.workflow_runs[] | select(.head_branch == "main" and .conclusion == "success")] | length' 2>/dev/null || echo 0)
+  n=$(gh api "repos/openric/relaric/actions/workflows/ci.yml/runs?head_sha=$sha" --jq '[.workflow_runs[] | select(.head_branch == "main" and .conclusion == "success")] | length' 2>/dev/null || echo 0)
   [ "$n" -gt 0 ] && break
   sleep 20
 done
@@ -108,7 +108,7 @@ sudo -n -u www-data /usr/bin/php "$LIVE/artisan" workspace:ai:verify
 
 # 7. The release's evidence (deploy.sh from v0.0.144 on writes it), published as the tag's GitHub release.
 if [ -f "$LIVE/storage/app/releases/v$v.md" ]; then
-  gh release create "v$v" -R openric/workspace --verify-tag --title "v$v" --notes-file "$LIVE/storage/app/releases/v$v.md" && echo "evidence published"
+  gh release create "v$v" -R openric/relaric --verify-tag --title "v$v" --notes-file "$LIVE/storage/app/releases/v$v.md" && echo "evidence published"
 else
   echo "no evidence file for v$v (deployed by the previous release's gate)"
 fi

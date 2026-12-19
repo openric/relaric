@@ -1,6 +1,6 @@
 {
     "$schema": "https://getcomposer.org/schema.json",
-    "name": "openric/workspace",
+    "name": "openric/relaric",
     "type": "project",
     "description": "Relaric: an archival management application built natively on Records in Contexts (RiC-CM 1.0.1, RiC-O 1.1).",
     "keywords": [

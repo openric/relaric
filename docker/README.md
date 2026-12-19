@@ -6,7 +6,7 @@ Relaric is in development and not yet released for use. Install it to try it, no
 
 ## Start
 
-    git clone https://github.com/openric/workspace.git && cd workspace
+    git clone https://github.com/openric/relaric.git && cd relaric
     git checkout "$(git tag --sort=-v:refname | head -1)"
     cp docker/.env.docker.example docker/.env.docker
 

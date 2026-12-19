@@ -31,7 +31,7 @@ class PublishingController extends Controller
     public function securityTxt(): Response
     {
         $lines = ['Contact: '.config('workspace.security_contact'), 'Expires: '.now()->addYear()->startOfDay()->toIso8601ZuluString(),
-            'Preferred-Languages: en, af', 'Canonical: '.route('security-txt'), 'Policy: https://github.com/openric/workspace/blob/main/SECURITY.md'];
+            'Preferred-Languages: en, af', 'Canonical: '.route('security-txt'), 'Policy: https://github.com/openric/relaric/blob/main/SECURITY.md'];
 
         return response(implode("\n", $lines)."\n", 200, ['Content-Type' => 'text/plain; charset=utf-8', 'Cache-Control' => 'public, max-age=86400']);
     }

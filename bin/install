@@ -5,7 +5,7 @@
 # After Heratio's bin/install: one command, in stages, each skipped when already done, so a stopped run is run again
 # and carries on. It does what INSTALL.md describes step by step, which stays the reference.
 #
-#   git clone https://github.com/openric/workspace.git /usr/share/nginx/openric-workspace-live
+#   git clone https://github.com/openric/relaric.git /usr/share/nginx/openric-workspace-live
 #   cd /usr/share/nginx/openric-workspace-live
 #   sudo bin/install --domain=archives.example.org --institution="Riverside Archives" \
 #       --admin-name="Your Name" --admin-email=you@example.org --https
@@ -101,7 +101,7 @@ env_get() { grep -E "^$1=" "$DIR/.env" 2>/dev/null | tail -1 | cut -d= -f2- | se
 # =============================================================================
 say "1/13 Preflight"
 [ "$(id -u)" -eq 0 ] || die "run it with sudo: sudo bin/install ..."
-[ -d "$DIR/.git" ] || die "$DIR is not a git clone of Relaric (git clone https://github.com/openric/workspace.git)"
+[ -d "$DIR/.git" ] || die "$DIR is not a git clone of Relaric (git clone https://github.com/openric/relaric.git)"
 . /etc/os-release 2>/dev/null || true
 [ "${ID:-}" = ubuntu ] && [ "${VERSION_ID:-}" = 24.04 ] && ok "Ubuntu 24.04" || warn "written for Ubuntu 24.04; this is ${PRETTY_NAME:-unknown}, so package names may differ"
 ask DOMAIN "The host name (e.g. archives.example.org)"

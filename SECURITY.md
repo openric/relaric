@@ -21,7 +21,7 @@ The development instance holds demonstration data only. Read-only checks against
 
 ## Supported versions
 
-There is one line of development, from `main`. Fixes go into the next release, which is the supported one; older releases do not get backported fixes, so an installation keeps up with the releases. From 1.0.0 the version's last number counts fixes, and a change an installation must act on is named in the release notes. Published advisories are under [Security advisories](https://github.com/openric/workspace/security/advisories); each names the release that fixes it.
+There is one line of development, from `main`. Fixes go into the next release, which is the supported one; older releases do not get backported fixes, so an installation keeps up with the releases. From 1.0.0 the version's last number counts fixes, and a change an installation must act on is named in the release notes. Published advisories are under [Security advisories](https://github.com/openric/relaric/security/advisories); each names the release that fixes it.
 
 ## What Relaric does now
 

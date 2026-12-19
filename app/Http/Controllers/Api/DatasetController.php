@@ -76,7 +76,7 @@ class DatasetController extends Controller
             'dataset_version' => trim((string) @file_get_contents(base_path('VERSION'))) ?: 'unknown',
             'openric_spec_version' => config('workspace.openric_spec_version'),
             'pinned_standards' => self::PINNED,
-            'governance_pin' => 'https://github.com/openric/workspace/blob/main/conformance/governance-pin.md',
+            'governance_pin' => 'https://github.com/openric/relaric/blob/main/conformance/governance-pin.md',
             'deprecated_entities' => Deprecation::where(['institution_id' => $institution->id, 'was_public' => true])->count(),
             'changes' => json_decode((string) file_get_contents(resource_path('linked-data-changes.json')), true, 512, JSON_THROW_ON_ERROR),
         ]);
