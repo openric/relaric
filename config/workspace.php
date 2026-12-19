@@ -10,6 +10,9 @@ return [
     // conformance/README.md). Raised only together with the conformance matrix.
     'openric_spec_version' => '0.61.13',
 
+    // Where the front page sends a visitor who is not signed in, as a full address; empty for the public catalogue.
+    'website_url' => env('WORKSPACE_WEBSITE_URL', ''),
+
     // Ed25519 key that signs every audit row (ADR 0004). Kept outside git and the
     // database, readable only by the application; back it up with the database.
     'audit_signing_key' => env('WORKSPACE_AUDIT_SIGNING_KEY', storage_path('keys/audit-signing.sk')),

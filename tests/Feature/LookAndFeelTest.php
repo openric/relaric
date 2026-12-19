@@ -46,6 +46,14 @@ class LookAndFeelTest extends TestCase
         $this->get('/')->assertRedirect(route('discover.home'));
     }
 
+    public function test_the_front_page_sends_only_visitors_to_the_website_the_installation_names(): void
+    {
+        config(['workspace.website_url' => 'https://www.example.org/']);
+        $this->get('/')->assertRedirect('https://www.example.org/');
+        $this->get('/discover')->assertOk();
+        $this->actingAs($this->admin)->get('/')->assertOk()->assertSee('My tasks');
+    }
+
     public function test_an_administrator_sets_the_footer_text_and_the_catalogue_colour_on_the_web(): void
     {
         $this->actingAs($this->admin)->get('/settings')->assertOk()->assertSee('Text in the footer')->assertSee('Colour of the public catalogue');

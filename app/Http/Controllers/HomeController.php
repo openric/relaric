@@ -26,9 +26,11 @@ class HomeController extends Controller
 
     public function __invoke(Request $request, WorkflowService $workflows, Health $health): View|RedirectResponse
     {
-        // A visitor who is not signed in has the public catalogue.
+        // A visitor who is not signed in has the installation's own website where it names one, else the public catalogue.
         if ($request->user() === null) {
-            return redirect()->route('discover.home');
+            $website = (string) config('workspace.website_url');
+
+            return $website !== '' ? redirect()->away($website) : redirect()->route('discover.home');
         }
         $user = $request->user()->load('institution', 'roles.labels');
         $institution = $user->institution_id;
