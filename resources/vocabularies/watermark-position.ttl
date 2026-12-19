@@ -10,8 +10,8 @@
 @prefix v:       <https://workspace.openric.org/vocab/watermark-position/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Watermark Positions"@en ;
-    dcterms:description "Where the Workspace places the watermark on a reference copy."@en ;
+    dcterms:title "Relaric Watermark Positions"@en ;
+    dcterms:description "Where Relaric places the watermark on a reference copy."@en ;
     dcterms:issued "2026-10-27"^^xsd:date ;
     skos:hasTopConcept v:top-left, v:top-center, v:top-right, v:center-left, v:center, v:center-right, v:bottom-left, v:bottom-center, v:bottom-right, v:repeat .
 

@@ -2,7 +2,7 @@
 {{-- Needs $keys, $scopes (the api-scope concepts this account may give), $newKey (?string, once), $storeUrl and $revokeUrl (fn (ApiKey) => string). --}}
 @if($newKey)
     <div role="status">
-        <p><strong>{{ __('The new key') }}</strong>{{ __('. Copy it now: it is shown only this once, and the Workspace keeps only a fingerprint of it.') }}</p>
+        <p><strong>{{ __('The new key') }}</strong>{{ __('. Copy it now: it is shown only this once, and Relaric keeps only a fingerprint of it.') }}</p>
         <p><code style="word-break: break-all">{{ $newKey }}</code></p>
     </div>
 @endif

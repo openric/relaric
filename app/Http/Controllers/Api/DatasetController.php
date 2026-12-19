@@ -46,7 +46,7 @@ class DatasetController extends Controller
             '@id' => route('api.dataset'),
             '@type' => 'dcat:Dataset',
             'dcterms:title' => $institution->name.': RiC-O Linked Data',
-            'dcterms:description' => 'The published archival descriptions, authority records and repositories of '.$institution->name.', as RiC-O 1.1 in OpenRiC JSON-LD, Turtle and RDF/XML, from the OpenRiC Workspace.',
+            'dcterms:description' => 'The published archival descriptions, authority records and repositories of '.$institution->name.', as RiC-O 1.1 in OpenRiC JSON-LD, Turtle and RDF/XML, from Relaric.',
             'dcterms:publisher' => ['@type' => 'foaf:Organization', 'foaf:name' => $institution->name],
             'dcat:version' => trim((string) @file_get_contents(base_path('VERSION'))) ?: 'unknown',
             'dcterms:conformsTo' => collect(self::PINNED)->map(fn ($label, $iri) => ['@id' => $iri, 'rdfs:label' => $label])->values()->all(),

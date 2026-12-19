@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/dmp-template/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Data Management Plan Templates"@en ;
+    dcterms:title "Relaric Data Management Plan Templates"@en ;
     dcterms:description "The outline a data management plan follows (Heratio's dmp_funder_template). Each template's sections are rows of research_template_sections."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:generic, v:horizon-europe, v:nsf, v:wellcome, v:nrf .

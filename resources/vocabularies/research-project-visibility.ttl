@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/research-project-visibility/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Research Project Visibilities"@en ;
+    dcterms:title "Relaric Research Project Visibilities"@en ;
     dcterms:description "Who may see a research project (Heratio's research_project.visibility)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:private, v:collaborators, v:public .

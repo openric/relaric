@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/email-bounce-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Email Bounce Types"@en ;
+    dcterms:title "Relaric Email Bounce Types"@en ;
     dcterms:description "Kinds of report a mail provider sends back about a message."@en ;
     dcterms:issued "2026-10-27"^^xsd:date ;
     skos:hasTopConcept v:hard, v:soft, v:complaint, v:unknown .

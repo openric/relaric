@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/agreement-permission/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Agreement Permissions"@en ;
+    dcterms:title "Relaric Agreement Permissions"@en ;
     dcterms:description "Whether a donor agreement allows a right (Heratio's donor_agreement_right.permission)."@en ;
     dcterms:issued "2026-10-29"^^xsd:date ;
     skos:hasTopConcept v:granted, v:restricted, v:prohibited, v:conditional .

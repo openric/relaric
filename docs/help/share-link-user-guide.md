@@ -20,7 +20,7 @@ On a unit of description, **Share it with someone outside the institution**:
 4. Add a note of why.
 5. **Make the link**.
 
-The link is shown once, to copy and send; the Workspace keeps only a hash of it. It opens a read-only view of the record, with its files where you allowed them, for anyone who has it, until it expires or is used up. Only who may change the record can make one.
+The link is shown once, to copy and send; Relaric keeps only a hash of it. It opens a read-only view of the record, with its files where you allowed them, for anyone who has it, until it expires or is used up. Only who may change the record can make one.
 
 ## Keeping track
 
@@ -30,4 +30,4 @@ The link is shown once, to copy and send; the Workspace keeps only a hash of it.
 
 The recipient sees the record as the person who made the link may read it, decided again at every use and never more, and its files only while that person may still receive them. Use it for a person; to open a record to everyone, publish it.
 
-A link opens only on its own institution's site. Where one installation serves several institutions, a link tried on another's address is not found, and the attempt is neither counted nor logged. The same holds for every other link the Workspace makes: a shared report, bibliography, favourites folder or offline catalogue, and a repatriation claim's link.
+A link opens only on its own institution's site. Where one installation serves several institutions, a link tried on another's address is not found, and the attempt is neither counted nor logged. The same holds for every other link Relaric makes: a shared report, bibliography, favourites folder or offline catalogue, and a repatriation claim's link.

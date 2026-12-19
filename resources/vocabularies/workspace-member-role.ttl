@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/workspace-member-role/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Research Workspace Roles"@en ;
+    dcterms:title "Relaric Research Workspace Roles"@en ;
     dcterms:description "What a member of a research workspace may do (Heratio's research_workspace_member.role)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:owner, v:admin, v:editor, v:contributor, v:member, v:viewer .

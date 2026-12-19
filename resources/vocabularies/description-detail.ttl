@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/description-detail/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Description Detail"@en ;
+    dcterms:title "Relaric Description Detail"@en ;
     dcterms:description "Level of detail of an archival description."@en ;
     dcterms:issued "2026-10-20"^^xsd:date ;
     skos:hasTopConcept v:minimal, v:partial, v:full .

@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/payment-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Payment Statuses"@en ;
+    dcterms:title "Relaric Payment Statuses"@en ;
     dcterms:description "Where a payment of an order stands (Heratio's ahg_payment.status)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:pending, v:processing, v:completed, v:failed, v:refunded .

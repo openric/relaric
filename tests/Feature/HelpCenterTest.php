@@ -110,7 +110,7 @@ class HelpCenterTest extends TestCase
     public function test_the_system_map_and_breakdown_link_only_to_guides_that_exist(): void
     {
         $this->get(route('help.system-map'))->assertOk()->assertSee('Intake')->assertSee('Preservation')->assertDontSee(route('help.article', 'accession-manage-user-guide'), false);
-        $this->get(route('help.system-breakdown'))->assertOk()->assertSee('OpenRiC Workspace');
+        $this->get(route('help.system-breakdown'))->assertOk()->assertSee('Relaric');
     }
 
     public function test_the_guides_that_ship_all_read_in_and_their_links_resolve(): void

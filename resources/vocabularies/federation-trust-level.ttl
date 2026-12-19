@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/federation-trust-level/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Federation Trust Levels"@en ;
+    dcterms:title "Relaric Federation Trust Levels"@en ;
     dcterms:description "How far an institution trusts a federation peer (Heratio's federation_trust_level)."@en ;
     dcterms:issued "2026-11-04"^^xsd:date ;
     skos:hasTopConcept v:untrusted, v:basic, v:trusted, v:verified .

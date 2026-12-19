@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/access-request-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Access Request Statuses"@en ;
+    dcterms:title "Relaric Access Request Statuses"@en ;
     dcterms:description "Where a request for access to a file stands."@en ;
     dcterms:issued "2026-10-27"^^xsd:date ;
     skos:hasTopConcept v:pending, v:approved, v:denied, v:cancelled, v:expired .

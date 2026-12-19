@@ -11,7 +11,7 @@ The **Help** link at the end of the staff menu opens, in a new tab, the guide th
 
 ## How a screen finds its guide
 
-Each guide names, in its header, the screens it explains: by the screen's route name, such as `records.show`, or by a pattern, such as `records.*` for every screen of units of description. When you ask for help, the Workspace picks the guide that names the screen exactly; failing that, the guide with the longest pattern that matches it, which is the most specific one.
+Each guide names, in its header, the screens it explains: by the screen's route name, such as `records.show`, or by a pattern, such as `records.*` for every screen of units of description. When you ask for help, Relaric picks the guide that names the screen exactly; failing that, the guide with the longest pattern that matches it, which is the most specific one.
 
 A guide meant only for staff is never offered to a visitor, so the public catalogue's own screens lead to the public guides.
 

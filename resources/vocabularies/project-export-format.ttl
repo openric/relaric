@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/project-export-format/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Research Project Export Formats"@en ;
+    dcterms:title "Relaric Research Project Export Formats"@en ;
     dcterms:description "How a research project was exported (Heratio's research_export_log.format)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:zip, v:markdown, v:json, v:bibtex, v:ris, v:csl .

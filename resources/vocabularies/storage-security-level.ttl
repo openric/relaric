@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/storage-security-level/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Storage Security Levels"@en ;
+    dcterms:title "Relaric Storage Security Levels"@en ;
     dcterms:description "How closely a container is guarded."@en ;
     dcterms:issued "2026-10-20"^^xsd:date ;
     skos:hasTopConcept v:open, v:restricted, v:confidential, v:secure, v:vault .

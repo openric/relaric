@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/claim-evidence-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Claim Evidence Types"@en ;
+    dcterms:title "Relaric Claim Evidence Types"@en ;
     dcterms:description "What kind of evidence a claim rests on (Heratio's research_claim_meta.evidence_type)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:primary-source, v:secondary-source, v:archival-record, v:oral-testimony, v:material-object, v:observation, v:derived-analysis .

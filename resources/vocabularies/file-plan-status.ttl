@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/file-plan-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace File Plan Node Statuses"@en ;
+    dcterms:title "Relaric File Plan Node Statuses"@en ;
     dcterms:description "Whether a node of a file plan takes records (Heratio's rm_fileplan_node.status)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:active, v:closed .

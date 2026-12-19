@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/share-link-event/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Share Link Events"@en ;
+    dcterms:title "Relaric Share Link Events"@en ;
     dcterms:description "What happened when a share link was used (Heratio's information_object_share_access.action)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:view, v:download, v:denied-expired, v:denied-revoked, v:denied-quota, v:auto-expired .

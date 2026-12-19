@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/alert-frequency/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Alert Frequencies"@en ;
+    dcterms:title "Relaric Alert Frequencies"@en ;
     dcterms:description "How often a saved search is run for new results (Heratio's research_saved_search.alert_frequency)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:daily, v:weekly, v:monthly .

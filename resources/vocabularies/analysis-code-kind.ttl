@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/analysis-code-kind/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Analysis Code Kinds"@en ;
+    dcterms:title "Relaric Analysis Code Kinds"@en ;
     dcterms:description "What a code of a project's analysis is (Heratio's research_analysis_code.kind)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:theme-tag, v:memo .

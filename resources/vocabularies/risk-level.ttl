@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/risk-level/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Risk Levels"@en ;
+    dcterms:title "Relaric Risk Levels"@en ;
     dcterms:description "How severe, how likely or how great what remains of a risk is (Heratio's ai_risk_register severity, likelihood and residual risk, roadmap phase 17f)."@en ;
     dcterms:issued "2026-11-08"^^xsd:date ;
     skos:hasTopConcept v:low, v:medium, v:high, v:critical .

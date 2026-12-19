@@ -97,7 +97,7 @@ class FavouritesExport
         $x->writeAttribute('value', 'new');
         $x->endElement();
         $x->startElement('maintenanceagency');
-        $x->writeElement('agencyname', $institution?->name ?? 'OpenRiC Workspace');
+        $x->writeElement('agencyname', $institution?->name ?? 'Relaric');
         $x->endElement();
         $x->endElement();
         $x->startElement('archdesc');

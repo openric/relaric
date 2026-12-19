@@ -17,9 +17,9 @@ class ImportVocabulary extends Command
     protected $signature = 'workspace:vocabulary:import
         {source?* : URL or file path of a SKOS vocabulary in Turtle}
         {--configured : Import every vocabulary listed in config/workspace.php}
-        {--bundled : Import the Workspace\'s own vocabularies (resources/vocabularies)}';
+        {--bundled : Import Relaric\'s own vocabularies (resources/vocabularies)}';
 
-    protected $description = 'Load SKOS vocabularies into the Workspace; safe to run again';
+    protected $description = 'Load SKOS vocabularies into Relaric; safe to run again';
 
     public function handle(SkosImporter $importer): int
     {

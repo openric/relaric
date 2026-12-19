@@ -8,7 +8,7 @@ routes: account.profile
 
 # Notices on WhatsApp
 
-The Workspace mails staff when something waits for them: a request for access, a workflow task, a name to resolve, a repatriation claim, a fixity failure, an embargo ending, a DOI. Any member of staff can have those notices on WhatsApp too.
+Relaric mails staff when something waits for them: a request for access, a workflow task, a name to resolve, a repatriation claim, a fixity failure, an embargo ending, a DOI. Any member of staff can have those notices on WhatsApp too.
 
 ## Asking for them
 
@@ -26,4 +26,4 @@ The middle is the subject of the mail, and the link opens the page it is about. 
 
 ## For the installation
 
-The Workspace never holds the WhatsApp credential. It writes each notice into the estate's spool and the estate's sender, `ahg-whatsapp-watcher`, sends it from the business number. It is off until `WHATSAPP_ENABLED` is set, which waits for Meta to approve the template `ahg_system_notice` (see INSTALL.md). A notice that cannot be written is logged without the number, and never stops the mail.
+Relaric never holds the WhatsApp credential. It writes each notice into the estate's spool and the estate's sender, `ahg-whatsapp-watcher`, sends it from the business number. It is off until `WHATSAPP_ENABLED` is set, which waits for Meta to approve the template `ahg_system_notice` (see INSTALL.md). A notice that cannot be written is logged without the number, and never stops the mail.

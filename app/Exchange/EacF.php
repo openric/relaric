@@ -65,7 +65,7 @@ class EacF
             $x->writeAttribute('maintenanceEventType', $type);
             $x->startElement('agent');
             $x->writeAttribute('agentType', $who ? 'human' : 'machine');
-            $x->writeElement('label', $who ?? 'OpenRiC Workspace');
+            $x->writeElement('label', $who ?? 'Relaric');
             $x->endElement();
             $x->startElement('eventDateTime');
             $x->writeAttribute('standardDateTime', $at->toAtomString());

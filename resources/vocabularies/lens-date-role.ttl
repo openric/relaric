@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/lens-date-role/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Lens Date Roles"@en ;
+    dcterms:title "Relaric Lens Date Roles"@en ;
     dcterms:description "Which date a contextual lens compares with the period it asks about (OpenRiC CDKR Document 02, section 3.1)."@en ;
     dcterms:issued "2026-12-14"^^xsd:date ;
     skos:hasTopConcept v:creation, v:accumulation, v:existence, v:assertion-validity .
@@ -19,26 +19,26 @@ v:creation a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:prefLabel "When records were created"@en, "Wanneer rekords geskep is"@af ;
-    skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of the Workspace (ADR 0026, ADR 0029)."@en ;
+    skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of Relaric (ADR 0026, ADR 0029)."@en ;
     skos:definition "The date of creation of a unit of description. It says nothing of other entities."@en .
 
 v:accumulation a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:prefLabel "When records were accumulated"@en, "Wanneer rekords versamel is"@af ;
-    skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of the Workspace (ADR 0026, ADR 0029)."@en ;
+    skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of Relaric (ADR 0026, ADR 0029)."@en ;
     skos:definition "The date of accumulation of a unit of description. It says nothing of other entities."@en .
 
 v:existence a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:prefLabel "When a person, body, activity or rule existed"@en, "Wanneer 'n persoon, liggaam, aktiwiteit of reël bestaan het"@af ;
-    skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of the Workspace (ADR 0026, ADR 0029)."@en ;
+    skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of Relaric (ADR 0026, ADR 0029)."@en ;
     skos:definition "The dates of existence of an agent, activity, rule or repository, or else from its birth or beginning to its death or end. It says nothing of records."@en .
 
 v:assertion-validity a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:prefLabel "When a relation held"@en, "Wanneer 'n verhouding gegeld het"@af ;
-    skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of the Workspace (ADR 0026, ADR 0029)."@en ;
+    skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of Relaric (ADR 0026, ADR 0029)."@en ;
     skos:definition "The dates of a relation, such as the years somebody held a position. It says nothing of the entities, nor of how records are arranged."@en .

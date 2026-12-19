@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/repatriation-knowledge-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Repatriation Knowledge Types"@en ;
+    dcterms:title "Relaric Repatriation Knowledge Types"@en ;
     dcterms:description "What kind of knowledge someone contributes about an object a repatriation claim concerns (Heratio's repatriation_knowledge_contribution.contribution_type)."@en ;
     dcterms:issued "2026-11-05"^^xsd:date ;
     skos:hasTopConcept v:provenance, v:oral-history, v:correction, v:source-community, v:other .

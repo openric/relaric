@@ -101,7 +101,7 @@ final class EntityKinds
                 return $kind;
             }
         }
-        throw new \InvalidArgumentException($entity::class.' is not a kind of entity the Workspace describes');
+        throw new \InvalidArgumentException($entity::class.' is not a kind of entity Relaric describes');
     }
 
     public static function byTable(string $table): ?string

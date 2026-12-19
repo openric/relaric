@@ -14,7 +14,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/display-element/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Display Elements"@en ;
+    dcterms:title "Relaric Display Elements"@en ;
     dcterms:description "The elements each display standard shows, with their numbers and labels in it."@en ;
     dcterms:issued "2026-10-29"^^xsd:date ;
     skos:hasTopConcept v:dacs, v:rad, v:dc, v:mods .

@@ -208,7 +208,7 @@ class AccountService
             if ($e->getCode() !== '23503') {
                 throw $e;
             }
-            throw new AccountException(__('This account has done work in the Workspace (it has signed in, imported or made assertions), so it is kept: disable it instead.'));
+            throw new AccountException(__('This account has done work in Relaric (it has signed in, imported or made assertions), so it is kept: disable it instead.'));
         }
     }
 

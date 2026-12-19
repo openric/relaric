@@ -20,7 +20,7 @@ On a unit of description's page, open **Instantiations: digital files and other 
 4. Choose its **availability**: online, on request, withdrawn or lost.
 5. Save.
 
-As the file arrives, the Workspace:
+As the file arrives, Relaric:
 
 - takes its SHA-256 and keeps the file exactly as received, as the master, in the object store;
 - scans it for viruses, where a scanner is set up;

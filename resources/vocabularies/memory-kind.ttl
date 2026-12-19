@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/memory-kind/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Research Memory Kinds"@en ;
+    dcterms:title "Relaric Research Memory Kinds"@en ;
     dcterms:description "What an item of a researcher's research memory is (Heratio's research_memory_item.kind)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:unresolved-question, v:future-article, v:unused-source, v:abandoned-hypothesis, v:reusable-dataset, v:collaboration, v:conference, v:grant, v:other .

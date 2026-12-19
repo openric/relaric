@@ -1,4 +1,4 @@
-# Modules of the OpenRiC Workspace
+# Modules of Relaric
 
 What an installation offers, module by module, for a first institutional deployment. Made on 9 November 2026 after the external audit of 8 November (finding F08), which asked for each release to say what is supported, what is experimental and what is off, and for what is not supported to be off unless chosen.
 

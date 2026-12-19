@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/caais-content-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace CAAIS Content Types"@en ;
+    dcterms:title "Relaric CAAIS Content Types"@en ;
     dcterms:description "CAAIS 3.2.3 content type, the examples CAAIS 1.0 gives, as Heratio seeds them."@en ;
     dcterms:issued "2026-10-29"^^xsd:date ;
     skos:hasTopConcept v:architectural-technical-drawings, v:artefacts, v:cartographic, v:datasets, v:graphic, v:interactive, v:moving-images, v:natural-objects, v:philatelic, v:photographs, v:sound-recordings, v:textual .

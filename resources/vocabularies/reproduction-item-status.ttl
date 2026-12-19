@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/reproduction-item-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Reproduction Item Statuses"@en ;
+    dcterms:title "Relaric Reproduction Item Statuses"@en ;
     dcterms:description "Where one copy asked for stands (Heratio's research_reproduction_item.status)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:pending, v:in-progress, v:completed, v:cancelled .

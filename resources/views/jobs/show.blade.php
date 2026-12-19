@@ -11,7 +11,7 @@
         <tbody>
             <tr><th scope="row">{{ __('Type') }}</th><td>{{ $job->type->label($lang) }}</td></tr>
             <tr><th scope="row">{{ __('Status') }}</th><td>{{ $job->status->label($lang) }}@if($job->active()) <small>{{ __('This page refreshes itself until it is done.') }}</small>@endif</td></tr>
-            <tr><th scope="row">{{ __('Asked for by') }}</th><td>{{ $job->user?->name ?? __('The Workspace') }}</td></tr>
+            <tr><th scope="row">{{ __('Asked for by') }}</th><td>{{ $job->user?->name ?? __('Relaric') }}</td></tr>
             <tr><th scope="row">{{ __('Created') }}</th><td>{{ $job->created_at->timezone(config('workspace.timezone'))->format('Y-m-d H:i:s') }}</td></tr>
             <tr><th scope="row">{{ __('Started') }}</th><td>{{ $job->started_at?->timezone(config('workspace.timezone'))->format('Y-m-d H:i:s') ?? '-' }}</td></tr>
             <tr><th scope="row">{{ __('Completed') }}</th><td>{{ $job->completed_at?->timezone(config('workspace.timezone'))->format('Y-m-d H:i:s') ?? '-' }}</td></tr>

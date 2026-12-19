@@ -13,7 +13,7 @@ One search box finds everything the catalogue describes: units of description, a
 There are two searches:
 
 - **The public catalogue's** (`/discover`), for anyone: it finds only what is published.
-- **The Workspace's** (`/search`), for staff: it finds drafts too, with what your role lets you read.
+- **Relaric's** (`/search`), for staff: it finds drafts too, with what your role lets you read.
 
 ## Writing a query
 
@@ -47,7 +47,7 @@ Signed-in users can **Save this search**, to run it again later and be told when
 
 ## Search statistics
 
-**Search statistics** (`/search/statistics`, for administrators) shows what people searched for, in the public catalogue and in the Workspace: what was searched most, what found nothing, and how many results searches found on average. The searches that found nothing are the most useful list: they show what people look for that the catalogue does not yet describe, or describes in other words. Nothing about who searched is kept.
+**Search statistics** (`/search/statistics`, for administrators) shows what people searched for, in the public catalogue and in Relaric: what was searched most, what found nothing, and how many results searches found on average. The searches that found nothing are the most useful list: they show what people look for that the catalogue does not yet describe, or describes in other words. Nothing about who searched is kept.
 
 ## When something does not appear
 

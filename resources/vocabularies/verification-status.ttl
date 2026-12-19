@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/verification-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Verification Statuses"@en ;
+    dcterms:title "Relaric Verification Statuses"@en ;
     dcterms:description "Where a verification stands (Heratio's research_verification.status)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:pending, v:verified, v:rejected, v:expired .

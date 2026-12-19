@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/rule-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Rule Statuses"@en ;
+    dcterms:title "Relaric Rule Statuses"@en ;
     dcterms:description "Whether a rule or mandate is in force (roadmap step 12d)."@en ;
     dcterms:issued "2026-11-03"^^xsd:date ;
     skos:hasTopConcept v:draft, v:in-force, v:amended, v:repealed .

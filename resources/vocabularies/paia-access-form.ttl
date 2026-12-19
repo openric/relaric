@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/paia-access-form/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace PAIA Forms of Access"@en ;
+    dcterms:title "Relaric PAIA Forms of Access"@en ;
     dcterms:description "How access to a record is given (PAIA s.29; Heratio's access_form)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:inspection, v:copy, v:transcription, v:viewing .

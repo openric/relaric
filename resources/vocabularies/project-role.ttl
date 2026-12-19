@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/project-role/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Research Project Roles"@en ;
+    dcterms:title "Relaric Research Project Roles"@en ;
     dcterms:description "What a collaborator on a research project may do (Heratio's research_project_collaborator.role)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:owner, v:editor, v:contributor, v:viewer .

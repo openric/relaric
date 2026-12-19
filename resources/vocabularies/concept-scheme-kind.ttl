@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/concept-scheme-kind/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Concept Scheme Kinds"@en ;
+    dcterms:title "Relaric Concept Scheme Kinds"@en ;
     dcterms:description "The kinds of vocabulary an institution keeps for its access points and types."@en ;
     dcterms:issued "2026-10-20"^^xsd:date ;
     skos:hasTopConcept v:subject, v:occupation-type, v:place-type, v:documentary-form-type, v:legal-status, v:activity-type, v:container-type, v:storage-place-type, v:level-of-description, v:relation-type, v:rule-type .

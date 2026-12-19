@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/document-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Research Document Types"@en ;
+    dcterms:title "Relaric Research Document Types"@en ;
     dcterms:description "What a document made from a research document template is (Heratio's research_document_template.document_type)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:research-report, v:finding-aid, v:accession-form, v:condition-report, v:other .

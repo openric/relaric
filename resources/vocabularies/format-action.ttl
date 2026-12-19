@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/format-action/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Format Preservation Actions"@en ;
+    dcterms:title "Relaric Format Preservation Actions"@en ;
     dcterms:description "What the institution does with files of a format (Heratio's preservation_format.preservation_action)."@en ;
     dcterms:issued "2026-11-03"^^xsd:date ;
     skos:hasTopConcept v:none, v:monitor, v:migrate, v:normalise .

@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/description-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Description Status"@en ;
+    dcterms:title "Relaric Description Status"@en ;
     dcterms:description "Status of an archival description."@en ;
     dcterms:issued "2026-10-20"^^xsd:date ;
     skos:hasTopConcept v:draft, v:revised, v:final .

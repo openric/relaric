@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/contradiction-kind/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Contradiction Kinds"@en ;
+    dcterms:title "Relaric Contradiction Kinds"@en ;
     dcterms:description "What a contradiction the engine found is (Heratio's research_contradiction.kind)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:opposing-status, v:shared-source-conflict, v:confidence-drop, v:definition-drift, v:ai-flagged .

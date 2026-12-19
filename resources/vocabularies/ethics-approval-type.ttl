@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/ethics-approval-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Ethics Approval Types"@en ;
+    dcterms:title "Relaric Ethics Approval Types"@en ;
     dcterms:description "What an ethics approval covers (Heratio's research_ethics_approval_type)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:human-subjects, v:animal, v:data-protection, v:biosafety, v:other .

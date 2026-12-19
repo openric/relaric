@@ -92,7 +92,7 @@ class Webhooks
         [$code, $answer] = [null, null];
         try {
             $response = Http::timeout(10)->withOptions(OutboundAddress::options($hook->url))->withBody($body, 'application/json')->withHeaders([
-                'User-Agent' => 'OpenRiC-Workspace-Webhook', 'X-OpenRiC-Event' => $delivery->payload['event'], 'X-OpenRiC-Delivery' => $delivery->id,
+                'User-Agent' => 'Relaric-Webhook', 'X-OpenRiC-Event' => $delivery->payload['event'], 'X-OpenRiC-Delivery' => $delivery->id,
                 'X-OpenRiC-Signature' => 'sha256='.hash_hmac('sha256', $body, $hook->secret)])->post($hook->url);
             [$code, $answer] = [$response->status(), mb_substr($response->body(), 0, 2000)];
         } catch (\Throwable $e) {

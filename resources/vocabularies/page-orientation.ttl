@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/page-orientation/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Page Orientations"@en ;
+    dcterms:title "Relaric Page Orientations"@en ;
     dcterms:description "Which way up a print template's page is (Heratio's research print template orientation)."@en ;
     dcterms:issued "2026-11-04"^^xsd:date ;
     skos:hasTopConcept v:portrait, v:landscape .

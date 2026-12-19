@@ -8,7 +8,7 @@ heratio: research-user-guide.md
 
 # Research projects
 
-The Workspace is a place to work as well as a catalogue. A registered researcher has a set of tools under **Research** for gathering sources, thinking about them and writing up, alone or with others, with every source tied to the record it came from.
+Relaric is a place to work as well as a catalogue. A registered researcher has a set of tools under **Research** for gathering sources, thinking about them and writing up, alone or with others, with every source tied to the record it came from.
 
 ## Gathering
 

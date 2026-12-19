@@ -10,8 +10,8 @@
 @prefix v:       <https://workspace.openric.org/vocab/sign-in-match/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Sign-in Matching"@en ;
-    dcterms:description "How a single sign-on finds the Workspace account it is for (AtoM's arOidcPlugin user_matching_source)."@en ;
+    dcterms:title "Relaric Sign-in Matching"@en ;
+    dcterms:description "How a single sign-on finds Relaric account it is for (AtoM's arOidcPlugin user_matching_source)."@en ;
     dcterms:issued "2026-11-03"^^xsd:date ;
     skos:hasTopConcept v:email, v:subject .
 

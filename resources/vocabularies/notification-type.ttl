@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/notification-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Research Notification Types"@en ;
+    dcterms:title "Relaric Research Notification Types"@en ;
     dcterms:description "What a notice to a researcher is about (Heratio's research notification types)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:alert, v:invitation, v:comment, v:reply, v:system, v:reminder, v:collaboration, v:booking .
@@ -48,7 +48,7 @@ v:system a skos:Concept ;
     skos:topConceptOf v: ;
     skos:prefLabel "System"@en, "Stelsel"@af ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
-    skos:definition "A notice from the Workspace."@en .
+    skos:definition "A notice from Relaric."@en .
 
 v:reminder a skos:Concept ;
     skos:inScheme v: ;

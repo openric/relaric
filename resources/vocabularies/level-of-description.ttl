@@ -11,7 +11,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/level-of-description/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Levels of Description"@en ;
+    dcterms:title "Relaric Levels of Description"@en ;
     dcterms:description "Levels of arrangement of a unit of description (ISAD(G) 3.1.4)."@en ;
     dcterms:issued "2026-10-20"^^xsd:date ;
     skos:hasTopConcept v:fonds, v:collection, v:record-group, v:subfonds, v:series, v:subseries, v:file, v:item, v:part .

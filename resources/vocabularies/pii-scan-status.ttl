@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/pii-scan-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Personal Information Scan Statuses"@en ;
+    dcterms:title "Relaric Personal Information Scan Statuses"@en ;
     dcterms:description "Where a scan of a record for personal information stands, and so whether its files may reach the public where screening is required (Heratio's ahg_pii_scan_report.status)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:pending, v:withheld, v:redacted, v:accepted-risk .

@@ -47,7 +47,7 @@ Under the list, **How I browse** saves your own view, sort, direction, page size
 
 ## Compared with Heratio
 
-Heratio's ahg-display serves a whole GLAM sector: museum, library and gallery collection types, and profiles assigned record by record. The Workspace keeps the archival part. A profile is chosen by level of description, and every choice in it is a vocabulary term. Heratio keeps a separate table so MySQL can sort large catalogues by title and date. PostgreSQL sorts those directly, so the Workspace has no such table, but it offers the same date sorts.
+Heratio's ahg-display serves a whole GLAM sector: museum, library and gallery collection types, and profiles assigned record by record. Relaric keeps the archival part. A profile is chosen by level of description, and every choice in it is a vocabulary term. Heratio keeps a separate table so MySQL can sort large catalogues by title and date. PostgreSQL sorts those directly, so Relaric has no such table, but it offers the same date sorts.
 
 ## Related
 

@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/enrolment-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Enrolment Statuses"@en ;
+    dcterms:title "Relaric Enrolment Statuses"@en ;
     dcterms:description "Where a learner stands in a course (Heratio's training_enrolment.status)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:enrolled, v:in-progress, v:completed .

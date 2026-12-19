@@ -39,7 +39,7 @@ class Demo extends Command
     protected $signature = 'workspace:demo
         {--password= : The password the demonstration accounts sign in with (at least 12 characters)}';
 
-    protected $description = 'Load the synthetic V0.1 demonstration dataset (the Riverside Parish Council papers) into the installed Workspace';
+    protected $description = 'Load the synthetic V0.1 demonstration dataset (the Riverside Parish Council papers) into the installation';
 
     private const LEVEL = Vocab::BASE.'level-of-description/';
 
@@ -47,7 +47,7 @@ class Demo extends Command
     {
         $institution = Institution::orderBy('created_at')->first();
         if ($institution === null) {
-            $this->error('Install the Workspace first: php artisan workspace:install.');
+            $this->error('Install Relaric first: php artisan workspace:install.');
 
             return self::FAILURE;
         }
@@ -78,7 +78,7 @@ class Demo extends Command
 
         $fonds = $unit('fonds', 'Riverside Parish Council records (synthetic demonstration)', null, 'RPC');
         $records->describe($fonds, ['title' => 'Riverside Gemeenteraad se rekords (sintetiese demonstrasie)'], 'af', $archivist);
-        $records->describe($fonds, ['scope-and-content' => 'Synthetic papers made for the OpenRiC Workspace V0.1 demonstration. Every name in them is invented.',
+        $records->describe($fonds, ['scope-and-content' => 'Synthetic papers made for Relaric V0.1 demonstration. Every name in them is invented.',
             'conditions-governing-access' => 'Open, except where a unit says otherwise.'], 'en', $archivist);
         $minutes = $unit('series', 'Minutes of the council (synthetic)', $fonds, 'RPC/1');
         $letters = $unit('series', 'Correspondence (synthetic)', $fonds, 'RPC/2');

@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/report-section-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Report Section Types"@en ;
+    dcterms:title "Relaric Report Section Types"@en ;
     dcterms:description "The kinds of section a built report is made of."@en ;
     dcterms:issued "2026-10-28"^^xsd:date ;
     skos:hasTopConcept v:summary, v:table, v:counts, v:text .

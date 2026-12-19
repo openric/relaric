@@ -4,6 +4,6 @@
 @section('content')
     @include('help._nav')
     <h1>{{ __('System breakdown') }}</h1>
-    <p>{{ __('What the Workspace does for each kind of entity it describes: the entity, an aspect of it, and what that holds. Each links to the guide that explains it.') }}</p>
+    <p>{{ __('What Relaric does for each kind of entity it describes: the entity, an aspect of it, and what that holds. Each links to the guide that explains it.') }}</p>
     @include('help._tree', ['nodes' => $tree, 'depth' => 0])
 @endsection

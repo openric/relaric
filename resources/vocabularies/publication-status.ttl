@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/publication-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Publication Statuses"@en ;
+    dcterms:title "Relaric Publication Statuses"@en ;
     dcterms:description "Where a manuscript sent to a venue stands (Heratio's research_submission.status in the publication studio)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:drafting, v:submitted, v:reviewed, v:revised, v:accepted, v:published, v:rejected .

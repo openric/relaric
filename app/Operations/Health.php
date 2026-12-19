@@ -44,7 +44,7 @@ class Health
         $oldest = DB::table('jobs')->min('available_at');
 
         return [
-            'up' => [1, 'The Workspace answers.'],
+            'up' => [1, 'Relaric answers.'],
             'database_up' => [rescue(fn () => (int) (DB::select('SELECT 1 AS ok')[0]->ok === 1), 0, false), 'The database answers.'],
             'queue_pending_jobs' => [DB::table('jobs')->count(), 'Background jobs waiting.'],
             'queue_oldest_pending_seconds' => [$oldest ? max(0, now()->getTimestamp() - (int) $oldest) : 0, 'How long the oldest waiting job has waited.'],

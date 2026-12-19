@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/agreement-right/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Agreement Rights"@en ;
+    dcterms:title "Relaric Agreement Rights"@en ;
     dcterms:description "What a donor agreement allows or restricts the institution to do (Heratio's donor_agreement_right.right_type)."@en ;
     dcterms:issued "2026-10-29"^^xsd:date ;
     skos:hasTopConcept v:replicate, v:migrate, v:modify, v:use, v:disseminate, v:delete, v:display, v:publish, v:digitise, v:reproduce, v:loan, v:exhibit, v:broadcast, v:commercial-use, v:derivative-works .

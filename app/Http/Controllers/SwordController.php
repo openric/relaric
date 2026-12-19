@@ -101,7 +101,7 @@ class SwordController extends Controller
         return $this->atom(202, '<entry xmlns="http://www.w3.org/2005/Atom" xmlns:sword="http://purl.org/net/sword/">'."\n"
             .'  <title>'.$e(EntityKinds::label($record))."</title>\n  <id>urn:uuid:$id</id>\n  <updated>".now()->toAtomString()."</updated>\n"
             .'  <author><name>'.$e($user->name)."</name></author>\n"
-            .'  <generator uri="'.$e(url('/')).'" version="'.$e(trim((string) @file_get_contents(base_path('VERSION')))).'">OpenRiC Workspace</generator>'."\n"
+            .'  <generator uri="'.$e(url('/')).'" version="'.$e(trim((string) @file_get_contents(base_path('VERSION')))).'">Relaric</generator>'."\n"
             .'  <content type="text/html" src="'.$e(route('records.show', $record)).'"/>'."\n"
             ."  <sword:noOp>false</sword:noOp>\n  <sword:packaging>".self::PACKAGING."</sword:packaging>\n"
             .'  <sword:userAgent>'.$e($request->userAgent())."</sword:userAgent>\n</entry>", ['Location' => route('records.show', $record)]);
@@ -133,7 +133,7 @@ class SwordController extends Controller
 
         return $this->atom($status, '<sword:error href="http://purl.org/net/sword/error/'.$kind.'" xmlns="http://www.w3.org/2005/Atom" xmlns:sword="http://purl.org/net/sword/">'."\n"
             .'  <summary type="text">'.$e($summary)."</summary>\n  <title type=\"text\">ERROR</title>\n  <updated>".now()->toAtomString()."</updated>\n"
-            .'  <generator uri="'.$e(url('/')).'">OpenRiC Workspace</generator>'."\n</sword:error>");
+            .'  <generator uri="'.$e(url('/')).'">Relaric</generator>'."\n</sword:error>");
     }
 
     private function atom(int $status, string $body, array $headers = []): Response

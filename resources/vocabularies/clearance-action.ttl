@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/clearance-action/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Clearance Actions"@en ;
+    dcterms:title "Relaric Clearance Actions"@en ;
     dcterms:description "What happened to an account's security clearance (Heratio's security_clearance_history.action)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:granted, v:upgraded, v:downgraded, v:renewed, v:revoked, v:expired .

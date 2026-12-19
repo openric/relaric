@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/vocabulary-conflict-rule/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Vocabulary Conflict Rules"@en ;
+    dcterms:title "Relaric Vocabulary Conflict Rules"@en ;
     dcterms:description "Which wins when a concept taken in from a peer is one the institution has already (Heratio's federation_vocab_sync.conflict_resolution)."@en ;
     dcterms:issued "2026-11-04"^^xsd:date ;
     skos:hasTopConcept v:prefer-local, v:prefer-remote .

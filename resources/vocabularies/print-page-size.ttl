@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/print-page-size/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Print Page Sizes"@en ;
+    dcterms:title "Relaric Print Page Sizes"@en ;
     dcterms:description "The paper a print template is set for (Heratio's research print template page_size)."@en ;
     dcterms:issued "2026-11-04"^^xsd:date ;
     skos:hasTopConcept v:a4, v:a5, v:a6, v:letter .

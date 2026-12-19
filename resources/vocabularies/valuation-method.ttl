@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/valuation-method/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Valuation Methods"@en ;
+    dcterms:title "Relaric Valuation Methods"@en ;
     dcterms:description "How a valuation was arrived at (PSIS's accession_valuation_history.method)."@en ;
     dcterms:issued "2026-10-29"^^xsd:date ;
     skos:hasTopConcept v:cost, v:market, v:income, v:replacement, v:nominal .

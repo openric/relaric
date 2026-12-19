@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/grant-template/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Grant Templates"@en ;
+    dcterms:title "Relaric Grant Templates"@en ;
     dcterms:description "The outline a grant application follows (Heratio's grant_funder_template). Each template's sections are rows of research_template_sections."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:generic, v:nrf, v:erc, v:nih, v:wellcome .

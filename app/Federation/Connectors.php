@@ -37,7 +37,7 @@ class Connectors
         $rest = str_contains($base, '/server/api') ? $base : $base.'/server/api';
         // The REST address is checked here, where it is asked: it may differ from the base address checked before.
         $response = Http::timeout(max(1, intdiv($peer->timeout_ms, 1000)))->connectTimeout(2)->acceptJson()->withOptions(OutboundAddress::options($rest))
-            ->withHeaders(array_filter(['X-API-Key' => $peer->api_key, 'User-Agent' => 'OpenRiC-Workspace-Federation/1.0']))
+            ->withHeaders(array_filter(['X-API-Key' => $peer->api_key, 'User-Agent' => 'Relaric-Federation/1.0']))
             ->get($rest.'/discover/search/objects', ['query' => $query, 'size' => max(1, min($peer->max_results, 100)), 'dsoType' => 'item']);
         $response->successful() || throw new RuntimeException('HTTP '.$response->status());
         // DSpace's metadata keys have dots in them (dc.title), so they are read as keys, not as paths.
@@ -63,7 +63,7 @@ class Connectors
     private function alma(FederationPeer $peer, string $query): array
     {
         $response = Http::timeout(max(1, intdiv($peer->timeout_ms, 1000)))->connectTimeout(2)->accept('application/xml')->withOptions(OutboundAddress::options((string) $peer->base_url))
-            ->withHeaders(['User-Agent' => 'OpenRiC-Workspace-Federation/1.0'])
+            ->withHeaders(['User-Agent' => 'Relaric-Federation/1.0'])
             ->get(rtrim((string) $peer->base_url, '/'), ['version' => '1.2', 'operation' => 'searchRetrieve', 'recordSchema' => 'marcxml',
                 'maximumRecords' => max(1, min($peer->max_results, 50)), 'query' => 'alma.all_for_ui="'.str_replace('"', ' ', $query).'"']);
         $response->successful() || throw new RuntimeException('HTTP '.$response->status());

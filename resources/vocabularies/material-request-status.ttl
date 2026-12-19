@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/material-request-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Material Request Statuses"@en ;
+    dcterms:title "Relaric Material Request Statuses"@en ;
     dcterms:description "Where a request for a record stands (Heratio's research_material_request.status)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:requested, v:retrieved, v:delivered, v:in-use, v:returned, v:unavailable .

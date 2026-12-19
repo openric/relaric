@@ -25,7 +25,7 @@ class PreservationEvents
     /** The Workspace as the agent of what it does by itself. */
     public static function workspace(): string
     {
-        return 'OpenRiC Workspace '.(trim((string) @file_get_contents(base_path('VERSION'))) ?: 'dev');
+        return 'Relaric '.(trim((string) @file_get_contents(base_path('VERSION'))) ?: 'dev');
     }
 
     public function record(DigitalFile $file, string $type, string $outcome = 'success', ?string $detail = null, ?string $outcomeDetail = null,

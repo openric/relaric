@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/community-contribution-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Community Contribution Statuses"@en ;
+    dcterms:title "Relaric Community Contribution Statuses"@en ;
     dcterms:description "Whether something a member of the public contributed (a glossary entry, a transcription) is shown (Heratio's moderation_status)."@en ;
     dcterms:issued "2026-11-06"^^xsd:date ;
     skos:hasTopConcept v:pending, v:approved, v:rejected .

@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/writing-doc-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Writing Document Types"@en ;
+    dcterms:title "Relaric Writing Document Types"@en ;
     dcterms:description "What a document of the writing studio is (Heratio's research_writing_doc.doc_type)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:thesis-chapter, v:article, v:review, v:section, v:other .

@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/licence-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Licence Statuses"@en ;
+    dcterms:title "Relaric Licence Statuses"@en ;
     dcterms:description "Where a data controller's licence stands (Heratio's cdpa_controller_license.status)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:active, v:pending-renewal, v:suspended, v:expired .

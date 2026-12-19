@@ -85,7 +85,7 @@ class IiifController extends Controller
     {
         $data = $request->validate(['manifest' => ['required', 'url'], 'canvas' => ['nullable', 'url'], 'region' => ['nullable', 'regex:/^xywh=\d+,\d+,\d+,\d+$/']]);
         $token = app(ContentState::class)->encode($data['manifest'], $data['canvas'] ?? null, $data['region'] ?? null);
-        app(ContentState::class)->decode($token) ?? abort(422, 'Not a manifest of this Workspace.');
+        app(ContentState::class)->decode($token) ?? abort(422, 'Not a manifest of this Relaric installation.');
 
         return response()->json(['iiif-content' => $token], 200, ['Access-Control-Allow-Origin' => '*']);
     }

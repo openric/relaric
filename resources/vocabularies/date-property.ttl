@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/date-property/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Date Properties"@en ;
+    dcterms:title "Relaric Date Properties"@en ;
     dcterms:description "The meaning of a date for the entity it belongs to."@en ;
     dcterms:issued "2026-10-20"^^xsd:date ;
     skos:hasTopConcept v:creation, v:accumulation, v:existence, v:birth, v:death, v:beginning, v:end, v:modification, v:relation, v:used-from, v:used-to, v:associated, v:acquisition .

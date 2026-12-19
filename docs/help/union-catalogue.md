@@ -8,7 +8,7 @@ heratio: union-catalogue.md
 
 # The union catalogue
 
-A union catalogue lists, in one place, what a group of institutions hold: a regional network of archives, a university's libraries and archives, a consortium. In the Workspace, an institution keeps the members of its union and their records, and searches them together.
+A union catalogue lists, in one place, what a group of institutions hold: a regional network of archives, a university's libraries and archives, a consortium. In Relaric, an institution keeps the members of its union and their records, and searches them together.
 
 ## Members
 

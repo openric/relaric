@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/processing-priority/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Processing Priorities"@en ;
+    dcterms:title "Relaric Processing Priorities"@en ;
     dcterms:description "How soon an accession is to be processed (AtoM's accession processing priority taxonomy)."@en ;
     dcterms:issued "2026-10-29"^^xsd:date ;
     skos:hasTopConcept v:high, v:medium, v:low .

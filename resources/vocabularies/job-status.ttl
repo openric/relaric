@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/job-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Job Statuses"@en ;
+    dcterms:title "Relaric Job Statuses"@en ;
     dcterms:description "Where a background job stands."@en ;
     dcterms:issued "2026-10-27"^^xsd:date ;
     skos:hasTopConcept v:pending, v:running, v:completed, v:failed, v:cancelled .

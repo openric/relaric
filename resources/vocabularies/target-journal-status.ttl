@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/target-journal-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Target Journal Statuses"@en ;
+    dcterms:title "Relaric Target Journal Statuses"@en ;
     dcterms:description "Whether a journal of the directory is offered (Heratio's research_target_journal.status)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:active, v:inactive .

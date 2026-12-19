@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/source-completeness/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Source Completeness"@en ;
+    dcterms:title "Relaric Source Completeness"@en ;
     dcterms:description "How much of a source survives (Heratio's research_source_assessment.completeness)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:complete, v:partial, v:fragment, v:missing-pages, v:redacted .

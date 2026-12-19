@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/team-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Research Team Member Statuses"@en ;
+    dcterms:title "Relaric Research Team Member Statuses"@en ;
     dcterms:description "Whether a member of a research project's team is still on it (Heratio's research_team_member.status)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:active, v:inactive, v:former .

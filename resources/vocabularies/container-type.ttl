@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/container-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Container Types"@en ;
+    dcterms:title "Relaric Container Types"@en ;
     dcterms:description "Kinds of storage container."@en ;
     dcterms:issued "2026-10-20"^^xsd:date ;
     skos:hasTopConcept v:box, v:folder, v:binder, v:map-drawer, v:crate, v:canister .

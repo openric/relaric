@@ -55,7 +55,7 @@ class TwoFactor
         }
         $secret = Base32::encodeUpperUnpadded(random_bytes(20));
         $user->forceFill(['two_factor_secret' => $secret, 'two_factor_confirmed_at' => null, 'two_factor_recovery_codes' => null, 'two_factor_last_step' => null])->save();
-        $issuer = $user->institution->name.' (OpenRiC Workspace)';
+        $issuer = $user->institution->name.' (Relaric)';
         $uri = 'otpauth://totp/'.rawurlencode($issuer.':'.$user->email).'?'.http_build_query(['secret' => $secret, 'issuer' => $issuer, 'algorithm' => 'SHA1', 'digits' => self::DIGITS, 'period' => self::STEP]);
         $svg = (new Writer(new ImageRenderer(new RendererStyle(200, 1), new SvgImageBackEnd)))->writeString($uri);
 

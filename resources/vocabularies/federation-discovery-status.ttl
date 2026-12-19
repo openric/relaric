@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/federation-discovery-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Federation Discovery Statuses"@en ;
+    dcterms:title "Relaric Federation Discovery Statuses"@en ;
     dcterms:description "What the last probe of a peer's protocol descriptor found (Heratio's federation_discovery_status)."@en ;
     dcterms:issued "2026-11-04"^^xsd:date ;
     skos:hasTopConcept v:ok, v:unreachable, v:non-compliant, v:unknown .

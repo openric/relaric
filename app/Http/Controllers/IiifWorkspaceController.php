@@ -28,7 +28,7 @@ class IiifWorkspaceController extends Controller
         $data = $request->validate(['name' => ['required', 'string', 'max:255'], 'windows' => ['required', 'json']]);
         $windows = $this->windows(json_decode($data['windows'], true));
         if ($windows === []) {
-            return back()->withErrors(['windows' => __('Open a manifest of this Workspace in the viewer first.')]);
+            return back()->withErrors(['windows' => __('Open a manifest of this Relaric installation in the viewer first.')]);
         }
         $saved = DB::transaction(fn () => AuditLog::actingAs($request->user(), fn () => IiifViewerWorkspace::create(['user_id' => $request->user()->id,
             'name' => trim($data['name']), 'windows' => $windows])));

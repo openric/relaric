@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/compliance-framework/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Compliance Frameworks"@en ;
+    dcterms:title "Relaric Compliance Frameworks"@en ;
     dcterms:description "The standard a records management compliance assessment checks against (Heratio's rm_compliance_framework)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:iso-15489, v:iso-16175, v:moreq2010, v:dod-5015-2, v:iso-30300, v:iso-23081 .

@@ -9,7 +9,7 @@ heratio: doi-manage-user-guide.md
 
 # DOIs
 
-A DOI (Digital Object Identifier) is a persistent identifier that researchers, journals and repositories trust, resolving at `https://doi.org/`. The Workspace registers DOIs for published units of description at DataCite, under the institution's own prefix, and each DOI resolves to the unit's persistent IRI.
+A DOI (Digital Object Identifier) is a persistent identifier that researchers, journals and repositories trust, resolving at `https://doi.org/`. Relaric registers DOIs for published units of description at DataCite, under the institution's own prefix, and each DOI resolves to the unit's persistent IRI.
 
 The screens are under **Public site**, **DOIs** (`/dois`), for anyone who may publish descriptions.
 

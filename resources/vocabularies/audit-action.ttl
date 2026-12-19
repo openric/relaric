@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/audit-action/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Audit Actions"@en ;
+    dcterms:title "Relaric Audit Actions"@en ;
     dcterms:description "Kinds of event recorded in the append-only audit log."@en ;
     dcterms:issued "2026-10-19"^^xsd:date ;
     skos:hasTopConcept v:create, v:update, v:sign-in, v:sign-in-failed, v:sign-out, v:grant-role, v:revoke-role, v:install, v:issue-password-link, v:set-password, v:delete .
@@ -61,7 +61,7 @@ v:install a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:prefLabel "Install"@en ;
-    skos:definition "The Workspace was installed and its first institution created."@en .
+    skos:definition "Relaric was installed and its first institution created."@en .
 
 v:issue-password-link a skos:Concept ;
     skos:inScheme v: ;

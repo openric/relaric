@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/naz-protection-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace NAZ Protection Types"@en ;
+    dcterms:title "Relaric NAZ Protection Types"@en ;
     dcterms:description "Why a record is protected (Heratio's naz_protected_record.protection_type)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:cabinet, v:security, v:personal, v:legal, v:commercial .

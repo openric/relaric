@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/file-use/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace File Uses"@en ;
+    dcterms:title "Relaric File Uses"@en ;
     dcterms:description "What each file of a digital instantiation is for."@en ;
     dcterms:issued "2026-10-20"^^xsd:date ;
     skos:hasTopConcept v:master, v:reference, v:thumbnail, v:preservation, v:access .

@@ -5,7 +5,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>@yield('title') - {{ \App\Models\Institution::current()?->headerTitle() ?? config('app.name') }}</title>
-    {{-- The OpenRiC Workspace mark, without its words, as the tab's icon (v1.0.2). --}}
+    {{-- The Relaric mark, without its words, as the tab's icon (v1.0.2). --}}
     <link rel="icon" href="{{ asset('favicon.ico') }}" sizes="16x16 32x32 48x48">
     <link rel="icon" type="image/png" href="{{ asset('icon-192.png') }}" sizes="192x192">
     <link rel="apple-touch-icon" href="{{ asset('apple-touch-icon.png') }}">
@@ -21,7 +21,7 @@
     <a class="brand" href="{{ route('home') }}">
         @if($brand?->logo_path)<img src="{{ route('branding.logo') }}?v={{ md5($brand->logo_path) }}" alt="" style="max-height: 40px; max-width: 150px">@endif
         <strong>{{ $brand?->headerTitle() ?? config('app.name') }}</strong>
-        @unless(str_contains($brand?->headerTitle() ?? config('app.name'), 'Workspace'))<span class="product">Workspace</span>@endunless
+        @unless(str_contains($brand?->headerTitle() ?? config('app.name'), 'Relaric'))<span class="product">Relaric</span>@endunless
     </a>
     @include('layouts._staff-nav')
     <div class="header-tools">

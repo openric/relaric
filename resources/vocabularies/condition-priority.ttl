@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/condition-priority/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Condition Treatment Priorities"@en ;
+    dcterms:title "Relaric Condition Treatment Priorities"@en ;
     dcterms:description "How soon a record needs treatment."@en ;
     dcterms:issued "2026-12-14"^^xsd:date ;
     skos:hasTopConcept v:low, v:normal, v:high, v:urgent .

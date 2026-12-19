@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/field-alert-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Field Alert Types"@en ;
+    dcterms:title "Relaric Field Alert Types"@en ;
     dcterms:description "What a field alert tells of a cited work (Heratio's research_field_alert.alert_type)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:retraction, v:update, v:new-related .

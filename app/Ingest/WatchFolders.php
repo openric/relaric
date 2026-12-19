@@ -179,7 +179,7 @@ class WatchFolders
         $work = sys_get_temp_dir().'/bag-'.Str::random(12);
         try {
             $zip = new ZipArchive;
-            $zip->open("$dir/$name", ZipArchive::RDONLY) === true || throw new InvalidArgumentException(__('the file is not a ZIP the Workspace can open'));
+            $zip->open("$dir/$name", ZipArchive::RDONLY) === true || throw new InvalidArgumentException(__('the file is not a ZIP Relaric can open'));
             Archives::zip($zip);
             for ($i = 0; $i < $zip->numFiles; $i++) {
                 in_array('..', explode('/', (string) $zip->getNameIndex($i)), true) && throw new InvalidArgumentException(__('the ZIP names a file outside itself'));

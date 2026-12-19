@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/provenance-transfer-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Provenance Transfer Types"@en ;
+    dcterms:title "Relaric Provenance Transfer Types"@en ;
     dcterms:description "How a provenance step passed the material on (Heratio's provenance_entry.transfer_type, in its groups)."@en ;
     dcterms:issued "2026-10-29"^^xsd:date ;
     skos:hasTopConcept v:sale, v:purchase, v:auction, v:gift, v:donation, v:bequest, v:inheritance, v:descent, v:transfer, v:exchange, v:loan-out, v:loan-return, v:deposit, v:withdrawal, v:creation, v:commission, v:discovery, v:excavation, v:found, v:theft, v:recovery, v:confiscation, v:restitution, v:repatriation, v:accessioning, v:deaccessioning, v:unknown, v:other, v:destruction .

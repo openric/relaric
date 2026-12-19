@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/repatriation-party/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Repatriation Parties"@en ;
+    dcterms:title "Relaric Repatriation Parties"@en ;
     dcterms:description "Who speaks in the dialogue on a repatriation claim, or holds a link to its shared record (Heratio's author_role and grantee_role)."@en ;
     dcterms:issued "2026-11-05"^^xsd:date ;
     skos:hasTopConcept v:institution, v:claimant, v:mediator, v:observer .

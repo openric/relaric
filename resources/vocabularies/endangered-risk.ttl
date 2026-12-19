@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/endangered-risk/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Heritage Risk Categories"@en ;
+    dcterms:title "Relaric Heritage Risk Categories"@en ;
     dcterms:description "What threatens an item flagged for prioritised capture (Heratio's endangered_heritage_item.risk_category)."@en ;
     dcterms:issued "2026-11-05"^^xsd:date ;
     skos:hasTopConcept v:conflict, v:climate, v:decay, v:funding, v:displacement, v:digitisation-gap, v:other .

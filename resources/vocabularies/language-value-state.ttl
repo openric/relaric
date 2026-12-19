@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/language-value-state/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Language Value States"@en ;
+    dcterms:title "Relaric Language Value States"@en ;
     dcterms:description "States of one language value of a description."@en ;
     dcterms:issued "2026-10-19"^^xsd:date ;
     skos:hasTopConcept v:draft, v:reviewed, v:published, v:withdrawn .

@@ -8,7 +8,7 @@ heratio: information-object-manage-user-guide.md
 
 # Describing units of description
 
-A unit of description is what most people mean by "a record" in an archive: a fonds, a series, a file or a single item. In the Workspace each is a RiC entity, a `rico:RecordSet` (a fonds or series), a `rico:Record` (an item) or a `rico:RecordPart` (a part of one), at the level of description you give it, with a persistent IRI that never changes and is never reused.
+A unit of description is what most people mean by "a record" in an archive: a fonds, a series, a file or a single item. In Relaric each is a RiC entity, a `rico:RecordSet` (a fonds or series), a `rico:Record` (an item) or a `rico:RecordPart` (a part of one), at the level of description you give it, with a persistent IRI that never changes and is never reused.
 
 The screens are under **Describe**, **Archival descriptions** (`/records`).
 

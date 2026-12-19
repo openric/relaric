@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/lecture-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Lecture Types"@en ;
+    dcterms:title "Relaric Lecture Types"@en ;
     dcterms:description "What a lecture is (Heratio's ResearchLectureService::TYPES)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:curriculum, v:talk, v:standalone .

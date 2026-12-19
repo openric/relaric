@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/inbox-origin/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Inbox Origins"@en ;
+    dcterms:title "Relaric Inbox Origins"@en ;
     dcterms:description "Where an inbox item came from (Heratio's InboxService::ORIGINS)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:web, v:email-in, v:clipper, v:mobile .
@@ -20,7 +20,7 @@ v:web a skos:Concept ;
     skos:topConceptOf v: ;
     skos:prefLabel "Web"@en, "Web"@af ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
-    skos:definition "The Workspace."@en .
+    skos:definition "Relaric."@en .
 
 v:email-in a skos:Concept ;
     skos:inScheme v: ;

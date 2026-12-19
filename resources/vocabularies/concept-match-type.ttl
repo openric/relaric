@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/concept-match-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Concept Match Types"@en ;
+    dcterms:title "Relaric Concept Match Types"@en ;
     dcterms:description "The SKOS mapping property between a concept and one in another vocabulary."@en ;
     dcterms:issued "2026-10-20"^^xsd:date ;
     skos:hasTopConcept v:exact, v:close, v:broad, v:narrow, v:related .

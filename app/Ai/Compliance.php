@@ -198,7 +198,7 @@ class Compliance
             [__('2. Elements and development'), $models->isEmpty() ? __('No model has answered yet.') : $models->map(fn (AiModel $m) => '- '.$m->model.' ('.$m->model_version.'): '
                 .__(':n calls from :first to :last', ['n' => $m->calls, 'first' => $m->first_seen_at->toDateString(), 'last' => $m->last_seen_at->toDateString()])
                 .($m->known_limits ? '. '.__('Known limits: :k', ['k' => $m->known_limits]) : '').($m->training_data_summary ? '. '.__('Training data: :t', ['t' => $m->training_data_summary]) : ''))->join("\n")
-                ."\n".__('Every call goes through the AHG AI gateway, which holds the models; the Workspace sends the text or picture asked about and keeps what came back.')],
+                ."\n".__('Every call goes through the AHG AI gateway, which holds the models; Relaric sends the text or picture asked about and keeps what came back.')],
             [__('3. Monitoring, functioning and control'), implode("\n", array_filter([$system->human_oversight, $system->requires_human_review ? __('A person reviews every output before it changes a record.') : null,
                 $system->dual_review_required ? __('Two people review each output.') : null,
                 __('In the last 30 days: :p waiting, :a accepted, :r rejected.', ['p' => $o['proposed'], 'a' => $o['accepted'], 'r' => $o['rejected']]),
@@ -207,7 +207,7 @@ class Compliance
                 .__('severity :s, :status', ['s' => $r->severity->label($lang), 'status' => $r->status->label($lang)]).')'.($r->mitigation ? ': '.$r->mitigation : ''))->join("\n")],
             [__('5. Incidents'), $system->incidents->isEmpty() ? __('None.') : $system->incidents->map(fn ($i) => '- '.$i->created_at->toDateString().': '.$i->description
                 .($i->resolved_at ? ' ('.__('resolved :d', ['d' => $i->resolved_at->toDateString()]).')' : ''))->join("\n")],
-            [__('6. Record-keeping (Article 12)'), __('Every call is kept in the Workspace\'s log of inferences: the service, model and version, a hash of what was sent and of what came back, the time, the account and the record concerned, each entry chained to the one before and signed (php artisan workspace:ai:verify checks the chain).')],
+            [__('6. Record-keeping (Article 12)'), __('Every call is kept in Relaric\'s log of inferences: the service, model and version, a hash of what was sent and of what came back, the time, the account and the record concerned, each entry chained to the one before and signed (php artisan workspace:ai:verify checks the chain).')],
         ];
     }
 

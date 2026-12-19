@@ -8,7 +8,7 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
 return [
-    ['label' => 'OpenRiC Workspace', 'sub' => 'An archival system on Records in Contexts', 'help' => 'core-user-guide', 'children' => [
+    ['label' => 'Relaric', 'sub' => 'An archival system on Records in Contexts', 'help' => 'core-user-guide', 'children' => [
         ['label' => 'Units of description', 'sub' => 'rico:Record, rico:RecordSet, rico:RecordPart', 'help' => 'information-object-manage-user-guide', 'children' => [
             ['label' => 'Description', 'sub' => 'ISAD(G) areas on RiC terms', 'children' => [
                 ['label' => 'Identity', 'sub' => 'Reference code, title, dates, level, extent'],

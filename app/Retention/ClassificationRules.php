@@ -42,7 +42,7 @@ class ClassificationRules
         $type = (string) ($data['rule_type'] ?? 'folder-path');
         $pattern = trim($data['match_pattern']);
         if (in_array($type, self::REGEX_TYPES, true) && @preg_match($this->regex($pattern), '') === false) {
-            throw new InvalidArgumentException(__('That is not a regular expression the Workspace can use.'));
+            throw new InvalidArgumentException(__('That is not a regular expression Relaric can use.'));
         }
         if ($type === 'metadata' && ! str_contains($pattern, '=')) {
             throw new InvalidArgumentException(__('Write a field value rule as field=value.'));

@@ -7,7 +7,7 @@
     @if($errors->any())<p class="error" role="alert">{{ $errors->first() }}</p>@endif
     <form method="post" action="{{ route('research.services.settings.update') }}">@csrf
         <h2>{{ __('ORCID') }}</h2>
-        <p>{{ __('Register the Workspace as a member API client at ORCID, with this address to return to:') }} <code>{{ route('research.orcid.callback') }}</code></p>
+        <p>{{ __('Register Relaric as a member API client at ORCID, with this address to return to:') }} <code>{{ route('research.orcid.callback') }}</code></p>
         <label for="s-orcid-id">{{ __('Client ID') }}</label> <input id="s-orcid-id" name="orcid_client_id" size="25" placeholder="APP-XXXXXXXXXXXXXXXX" value="{{ old('orcid_client_id', $settings->orcid_client_id) }}">
         <label for="s-orcid-secret">{{ __('Client secret') }}</label> <input id="s-orcid-secret" name="orcid_client_secret" type="password" autocomplete="new-password" size="30" placeholder="{{ $settings->orcid_client_secret ? __('Kept; type to replace') : '' }}">
         <input type="hidden" name="orcid_sandbox" value="0"><label><input type="checkbox" name="orcid_sandbox" value="1" @checked($settings->orcid_sandbox)> {{ __('ORCID sandbox') }}</label>

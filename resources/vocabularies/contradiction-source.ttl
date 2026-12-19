@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/contradiction-source/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Contradiction Sources"@en ;
+    dcterms:title "Relaric Contradiction Sources"@en ;
     dcterms:description "What found a contradiction (Heratio's research_contradiction.source)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:heuristic, v:ai .

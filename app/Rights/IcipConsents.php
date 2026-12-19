@@ -98,7 +98,7 @@ class IcipConsents
             return;
         }
         $data = ['type' => 'full', 'reason' => 'community-consent', 'starts_on' => $from,
-            'note' => __('Put on by the Workspace when the community consent recorded for this record no longer stands. Record a consent that stands to lift it.')];
+            'note' => __('Put on by Relaric when the community consent recorded for this record no longer stands. Record a consent that stands to lift it.')];
         $embargo ? $this->embargoes->change($embargo, $data, $actor) : $this->embargoes->impose($record, $data, false, $actor);
     }
 

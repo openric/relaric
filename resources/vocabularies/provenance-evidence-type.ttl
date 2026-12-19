@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/provenance-evidence-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Provenance Evidence Types"@en ;
+    dcterms:title "Relaric Provenance Evidence Types"@en ;
     dcterms:description "The kind of evidence for a provenance step (Heratio's provenance_entry.evidence_type)."@en ;
     dcterms:issued "2026-10-29"^^xsd:date ;
     skos:hasTopConcept v:documentary, v:physical, v:oral, v:circumstantial, v:none .

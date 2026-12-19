@@ -94,7 +94,7 @@ class Gateway
             $result = $read($answer);
         } catch (Throwable $e) {
             $record(['succeeded' => false, 'error' => 'unreadable answer: '.$e->getMessage(), 'output' => $response->body()]);
-            throw new AiUnavailable(__('The AI gateway gave an answer the Workspace could not read.'));
+            throw new AiUnavailable(__('The AI gateway gave an answer Relaric could not read.'));
         }
 
         return ['answer' => $answer, 'read' => $result, 'inference' => $record(['succeeded' => true] + $result)];

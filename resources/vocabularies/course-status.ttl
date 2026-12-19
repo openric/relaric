@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/course-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Training Course Statuses"@en ;
+    dcterms:title "Relaric Training Course Statuses"@en ;
     dcterms:description "Where a training course stands (Heratio's ResearchTrainingService::STATUSES)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:draft, v:published, v:archived .

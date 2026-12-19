@@ -178,6 +178,6 @@ class FunctionsDocs
     {
         $text = preg_replace('/\s*(Copyright \(C\)|SPDX-License-Identifier).*$/s', '', $text);
 
-        return trim(preg_replace('/\s+/', ' ', preg_replace('/^OpenRiC Workspace - /', '', trim($text))));
+        return trim(preg_replace('/\s+/', ' ', preg_replace('/^(OpenRiC Workspace|Relaric) - /', '', trim($text))));
     }
 }

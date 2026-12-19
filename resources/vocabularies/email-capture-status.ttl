@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/email-capture-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace E-mail Capture Statuses"@en ;
+    dcterms:title "Relaric E-mail Capture Statuses"@en ;
     dcterms:description "Where a captured e-mail stands (Heratio's rm_email_capture.status)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:captured, v:classified, v:declared .

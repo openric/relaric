@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/lecture-media-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Lecture Media Types"@en ;
+    dcterms:title "Relaric Lecture Media Types"@en ;
     dcterms:description "What the media of a section of a lecture is (Heratio's ResearchLectureService::MEDIA_TYPES)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:image, v:video, v:audio, v:embed .

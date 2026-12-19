@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/claim-source-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Claim Evidence Sources"@en ;
+    dcterms:title "Relaric Claim Evidence Sources"@en ;
     dcterms:description "What a piece of evidence for a claim or hypothesis is (Heratio's research_assertion_evidence.source_type)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:record, v:collection-item, v:annotation, v:bibliography, v:bibliography-entry, v:claim .

@@ -12,7 +12,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/account-role/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Account Roles"@en ;
+    dcterms:title "Relaric Account Roles"@en ;
     dcterms:description "Templates of the roles an institution starts with, after Heratio's standard groups. Public and signed-in are system roles that cannot be removed."@en ;
     dcterms:issued "2026-10-19"^^xsd:date ;
     skos:hasTopConcept v:administrator, v:archivist, v:reviewer, v:public, v:signed-in, v:editor, v:contributor, v:translator .

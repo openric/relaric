@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/bibliography-entry-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Bibliography Entry Types"@en ;
+    dcterms:title "Relaric Bibliography Entry Types"@en ;
     dcterms:description "What an entry of a bibliography is (Heratio's research_bibliography_entry.entry_type)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:archival, v:book, v:article, v:chapter, v:thesis, v:website, v:other .

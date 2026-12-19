@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/assessment-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Compliance Assessment Statuses"@en ;
+    dcterms:title "Relaric Compliance Assessment Statuses"@en ;
     dcterms:description "Where a compliance assessment stands (Heratio's rm_compliance_assessment.status)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:in-progress, v:finalised .

@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/usage-event/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Usage Events"@en ;
+    dcterms:title "Relaric Usage Events"@en ;
     dcterms:description "What a visitor to the public catalogue did."@en ;
     dcterms:issued "2026-10-28"^^xsd:date ;
     skos:hasTopConcept v:view, v:download .

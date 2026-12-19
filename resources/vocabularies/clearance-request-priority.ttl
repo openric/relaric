@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/clearance-request-priority/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Clearance Request Priorities"@en ;
+    dcterms:title "Relaric Clearance Request Priorities"@en ;
     dcterms:description "How urgent a request for access to a classified record is (Heratio's security_access_request.priority)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:normal, v:urgent, v:immediate .

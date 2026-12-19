@@ -56,4 +56,4 @@ Each leads to its published units. Only what a visitor may see is counted.
 
 ## Compared with Heratio
 
-Heratio searches by meaning with a Qdrant collection and widens searches from a thesaurus table of its own. The Workspace keeps the vectors in its own database (pgvector), so they obey the same rules of institution and audience as the records. Its synonyms are the SKOS labels its vocabularies already hold. Its grounding packs are read from the public RiC-O, the projection its triplestore is fed from.
+Heratio searches by meaning with a Qdrant collection and widens searches from a thesaurus table of its own. Relaric keeps the vectors in its own database (pgvector), so they obey the same rules of institution and audience as the records. Its synonyms are the SKOS labels its vocabularies already hold. Its grounding packs are read from the public RiC-O, the projection its triplestore is fed from.

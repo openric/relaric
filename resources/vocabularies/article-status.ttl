@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/article-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Journal Article Statuses"@en ;
+    dcterms:title "Relaric Journal Article Statuses"@en ;
     dcterms:description "Where an article of a research journal stands (Heratio's research_journal_article.status)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:draft, v:submitted, v:published .

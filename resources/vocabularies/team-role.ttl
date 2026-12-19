@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/team-role/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Research Team Roles"@en ;
+    dcterms:title "Relaric Research Team Roles"@en ;
     dcterms:description "What a member of a research project's team does (Heratio's research_team_member.role)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:principal-investigator, v:co-investigator, v:researcher, v:student, v:advisor, v:partner, v:technician, v:other .

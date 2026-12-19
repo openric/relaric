@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/vendor-payment-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Vendor Payment Statuses"@en ;
+    dcterms:title "Relaric Vendor Payment Statuses"@en ;
     dcterms:description "Where payment for a vendor's work stands (Heratio's payment_status dropdown)."@en ;
     dcterms:issued "2026-11-03"^^xsd:date ;
     skos:hasTopConcept v:not-invoiced, v:invoiced, v:pending, v:processing, v:completed, v:failed, v:refunded, v:disputed .

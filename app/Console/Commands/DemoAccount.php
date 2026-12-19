@@ -36,7 +36,7 @@ class DemoAccount extends Command
         }
         $institution = Institution::query()->orderBy('created_at')->first();
         if ($institution === null) {
-            $this->error('The Workspace is not installed: there is no institution.');
+            $this->error('Relaric is not installed: there is no institution.');
 
             return self::FAILURE;
         }

@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/researcher-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Researcher Statuses"@en ;
+    dcterms:title "Relaric Researcher Statuses"@en ;
     dcterms:description "Where a researcher's registration stands (Heratio's research_researcher.status)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:pending, v:approved, v:suspended, v:expired, v:rejected .

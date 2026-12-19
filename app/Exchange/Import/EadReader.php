@@ -333,7 +333,7 @@ class EadReader
         if (Bcp47::valid($lang) && strlen(strtok($lang, '-')) === 2) {
             return $lang;
         }
-        $this->report->once("lang=\"$lang\"", "read as {$this->language}: the Workspace keeps BCP 47 tags such as en or af", 'note');
+        $this->report->once("lang=\"$lang\"", "read as {$this->language}: Relaric keeps BCP 47 tags such as en or af", 'note');
 
         return $this->language;
     }
@@ -380,7 +380,7 @@ class EadReader
         return match ($element) {
             'dao', 'daogrp', 'daoset' => 'digital objects are not kept yet; not read',
             'function', 'title' => 'only subjects, places, names, occupations and documentary form types are read as access points; not read',
-            default => 'no ISAD(G) element the Workspace keeps; not read',
+            default => 'no ISAD(G) element Relaric keeps; not read',
         };
     }
 }

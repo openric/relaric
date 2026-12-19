@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/ai-risk-class/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace AI Risk Classes"@en ;
+    dcterms:title "Relaric AI Risk Classes"@en ;
     dcterms:description "How an AI system is classified for risk, after the EU AI Act's tiers (Heratio's ai_system.risk_classification, roadmap phase 17f)."@en ;
     dcterms:issued "2026-11-08"^^xsd:date ;
     skos:hasTopConcept v:prohibited, v:high, v:limited, v:minimal .

@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/naz-permit-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace NAZ Research Permit Types"@en ;
+    dcterms:title "Relaric NAZ Research Permit Types"@en ;
     dcterms:description "What a research permit opens (Heratio's naz_research_permit.permit_type)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:general, v:restricted, v:special .

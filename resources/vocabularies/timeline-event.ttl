@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/timeline-event/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Accession Timeline Events"@en ;
+    dcterms:title "Relaric Accession Timeline Events"@en ;
     dcterms:description "What happened to an accession, for its chain of custody (PSIS's and Heratio's accession_timeline.event_type)."@en ;
     dcterms:issued "2026-10-29"^^xsd:date ;
     skos:hasTopConcept v:created, v:submitted, v:assigned, v:reviewed, v:accepted, v:rejected, v:returned, v:appraised, v:containerised, v:rights-assigned, v:deaccessioned, v:note .

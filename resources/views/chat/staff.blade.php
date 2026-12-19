@@ -3,6 +3,6 @@
 @section('title', __('Ask the assistant'))
 @section('content')
     <h1>{{ __('Ask the assistant') }}</h1>
-    <p>{{ __('It answers from the records you may read, drafts too where you may see them, and from the Workspace\'s help guides.') }}</p>
+    <p>{{ __('It answers from the records you may read, drafts too where you may see them, and from Relaric\'s help guides.') }}</p>
     @include('chat._conversation')
 @endsection

@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/retention-schedule-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Retention Schedule Statuses"@en ;
+    dcterms:title "Relaric Retention Schedule Statuses"@en ;
     dcterms:description "Where a retention schedule stands (Heratio's rm_retention_schedule.status)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:draft, v:approved, v:superseded .

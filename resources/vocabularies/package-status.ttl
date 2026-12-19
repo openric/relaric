@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/package-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Package Statuses"@en ;
+    dcterms:title "Relaric Package Statuses"@en ;
     dcterms:description "Where an information package stands (Heratio's preservation_package.status)."@en ;
     dcterms:issued "2026-11-04"^^xsd:date ;
     skos:hasTopConcept v:building, v:complete, v:validated, v:exported, v:error .

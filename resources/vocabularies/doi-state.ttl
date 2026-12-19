@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/doi-state/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace DOI States"@en ;
+    dcterms:title "Relaric DOI States"@en ;
     dcterms:description "Where a DOI stands at DataCite (DataCite's draft, registered and findable states)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:draft, v:registered, v:findable .

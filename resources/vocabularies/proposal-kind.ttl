@@ -12,7 +12,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/proposal-kind/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Proposal Kinds"@en ;
+    dcterms:title "Relaric Proposal Kinds"@en ;
     dcterms:description "What a proposal asks to add to a record, for an archivist to review."@en ;
     dcterms:issued "2026-10-26"^^xsd:date ;
     skos:hasTopConcept v:agent, v:place, v:date, v:value, v:transcript, v:subject .

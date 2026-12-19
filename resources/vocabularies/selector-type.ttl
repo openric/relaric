@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/selector-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Annotation Selector Types"@en ;
+    dcterms:title "Relaric Annotation Selector Types"@en ;
     dcterms:description "How an annotation points into its record, as the W3C Web Annotation model has it (Heratio's research_annotation_target.selector_type)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:text-quote, v:fragment, v:svg, v:point, v:range, v:time .

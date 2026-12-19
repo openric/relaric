@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/timeline-date-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Timeline Date Types"@en ;
+    dcterms:title "Relaric Timeline Date Types"@en ;
     dcterms:description "What a date on a project's timeline marks (Heratio's research_timeline_event.date_type)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:event, v:creation, v:accession, v:publication .

@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/datacite-resource-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace DataCite Resource Types"@en ;
+    dcterms:title "Relaric DataCite Resource Types"@en ;
     dcterms:description "The general type of a resource a DOI names (DataCite resourceTypeGeneral)."@en ;
     dcterms:issued "2026-11-04"^^xsd:date ;
     skos:hasTopConcept v:Audiovisual, v:Book, v:BookChapter, v:Collection, v:ComputationalNotebook, v:ConferencePaper, v:ConferenceProceeding, v:DataPaper, v:Dataset, v:Dissertation, v:Event, v:Image, v:Instrument, v:InteractiveResource, v:Journal, v:JournalArticle, v:Model, v:OutputManagementPlan, v:PeerReview, v:PhysicalObject, v:Preprint, v:Report, v:Service, v:Software, v:Sound, v:Standard, v:StudyRegistration, v:Text, v:Workflow, v:Other .

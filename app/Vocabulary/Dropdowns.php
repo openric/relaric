@@ -133,7 +133,7 @@ class Dropdowns
     public function add(Vocabulary $vocabulary, Institution $institution, array $data, User $actor): Concept
     {
         $name = self::name($vocabulary);
-        $this->isOpen($name) || throw new InvalidArgumentException(__('This list is fixed: the Workspace relies on its terms, or a standard does.'));
+        $this->isOpen($name) || throw new InvalidArgumentException(__('This list is fixed: Relaric relies on its terms, or a standard does.'));
         $label = trim((string) ($data['label'] ?? ''));
         $label !== '' || throw new InvalidArgumentException(__('A term has a label.'));
         $language = (string) ($data['language'] ?? 'en');

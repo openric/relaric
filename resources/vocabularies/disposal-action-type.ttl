@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/disposal-action-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Disposal Actions"@en ;
+    dcterms:title "Relaric Disposal Actions"@en ;
     dcterms:description "What a disposal class or a disposal does with a record when its retention ends (Heratio's disposal_action and action_type)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:destroy, v:transfer, v:retain, v:review .

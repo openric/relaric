@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/research-lead-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Research Lead Statuses"@en ;
+    dcterms:title "Relaric Research Lead Statuses"@en ;
     dcterms:description "Where a research lead stands with its curators (Heratio's research_lead.status)."@en ;
     dcterms:issued "2026-11-06"^^xsd:date ;
     skos:hasTopConcept v:pending, v:published, v:dismissed .

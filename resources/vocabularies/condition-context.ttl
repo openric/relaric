@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/condition-context/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Condition Report Contexts"@en ;
+    dcterms:title "Relaric Condition Report Contexts"@en ;
     dcterms:description "Why the condition of a record was examined."@en ;
     dcterms:issued "2026-12-14"^^xsd:date ;
     skos:hasTopConcept v:routine, v:acquisition, v:conservation, v:storage, v:transit, v:digitisation, v:reading-room, v:incident, v:insurance, v:audit, v:other .

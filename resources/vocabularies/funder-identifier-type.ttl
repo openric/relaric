@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/funder-identifier-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Funder Identifier Types"@en ;
+    dcterms:title "Relaric Funder Identifier Types"@en ;
     dcterms:description "The scheme a funder's identifier is in (DataCite funderIdentifierType; Heratio's ahg_io_funding.funder_identifier_type)."@en ;
     dcterms:issued "2026-11-04"^^xsd:date ;
     skos:hasTopConcept v:ror, v:crossref-funder-id, v:isni, v:grid, v:other .

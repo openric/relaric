@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/milestone-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Milestone Types"@en ;
+    dcterms:title "Relaric Milestone Types"@en ;
     dcterms:description "What a milestone of a research project is (Heratio's research_milestone.milestone_type)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:milestone, v:deliverable, v:decision-point, v:review, v:dissemination, v:other .

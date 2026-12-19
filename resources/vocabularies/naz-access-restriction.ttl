@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/naz-access-restriction/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace NAZ Access Restrictions"@en ;
+    dcterms:title "Relaric NAZ Access Restrictions"@en ;
     dcterms:description "Who may read a series of records (Heratio's naz_records_schedule.access_restriction)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:open, v:restricted, v:confidential, v:secret .

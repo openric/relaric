@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/analysis-relationship/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Analysis Result Relationships"@en ;
+    dcterms:title "Relaric Analysis Result Relationships"@en ;
     dcterms:description "What an analysis result does for a claim (Heratio's research_analysis_result_claim.relationship)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:supports, v:weakens, v:contextualises .

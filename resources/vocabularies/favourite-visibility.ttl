@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/favourite-visibility/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Favourite Folder Visibilities"@en ;
+    dcterms:title "Relaric Favourite Folder Visibilities"@en ;
     dcterms:description "Who may open a folder of favourites (Heratio's favorites_folder.visibility)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:private, v:shared, v:public .

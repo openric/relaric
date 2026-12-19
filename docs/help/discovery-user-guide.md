@@ -30,7 +30,7 @@ Authority records, repositories, places, activities and rules have pages of thei
 
 ## The graph
 
-Every page links to the entity's **graph**: the entity and what it is related to, one step out or two. See [Records in Contexts in the Workspace](/help/article/ric-user-guide).
+Every page links to the entity's **graph**: the entity and what it is related to, one step out or two. See [Records in Contexts in Relaric](/help/article/ric-user-guide).
 
 A record set with units inside it also links to its **explorer**: its people, places and events, name first. See [The record set explorer](/help/article/record-set-explorer-user-guide).
 

@@ -129,7 +129,7 @@ class RicReader
         // A described node that no entry read and nothing points at: a class the import has no place for.
         foreach ($this->graph->resources() as $node) {
             if (! isset($this->nodes[$node->getUri()]) && ! isset($pointedAt[$node->getUri()]) && ($classes = $this->classes($node)) !== []) {
-                $this->report->issue($node->getUri(), 'rico:'.$classes[0], $this->label($node), 'not read: the Workspace imports records, authority records, repositories, places, rules and activities', 'left-out');
+                $this->report->issue($node->getUri(), 'rico:'.$classes[0], $this->label($node), 'not read: Relaric imports records, authority records, repositories, places, rules and activities', 'left-out');
             }
         }
 
@@ -584,7 +584,7 @@ class RicReader
             if (! isset($this->read[$property])) {
                 $value = $node->get('<'.$property.'>');
                 $this->report->issue($location, $this->short($property), $value instanceof Literal ? mb_substr($this->lexical($value), 0, 200) : ($value instanceof Resource ? $value->getUri() : null),
-                    'not read: the Workspace has no place for it here', 'left-out');
+                    'not read: Relaric has no place for it here', 'left-out');
             }
         }
     }

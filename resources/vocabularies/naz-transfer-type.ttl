@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/naz-transfer-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace NAZ Transfer Types"@en ;
+    dcterms:title "Relaric NAZ Transfer Types"@en ;
     dcterms:description "How records come to be transferred to the National Archives (Heratio's naz_transfer.transfer_type)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:scheduled, v:voluntary, v:rescue, v:donation .

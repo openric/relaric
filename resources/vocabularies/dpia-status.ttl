@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/dpia-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Impact Assessment Statuses"@en ;
+    dcterms:title "Relaric Impact Assessment Statuses"@en ;
     dcterms:description "Where a personal information impact assessment stands (Heratio's ahg_dpia.status)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:draft, v:in-review, v:signed-off, v:archived .

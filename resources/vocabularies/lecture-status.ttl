@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/lecture-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Lecture Statuses"@en ;
+    dcterms:title "Relaric Lecture Statuses"@en ;
     dcterms:description "Where a lecture stands (Heratio's ResearchLectureService::STATUSES)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:draft, v:scheduled, v:delivered, v:published, v:archived .

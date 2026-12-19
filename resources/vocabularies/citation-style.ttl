@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/citation-style/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Citation Styles"@en ;
+    dcterms:title "Relaric Citation Styles"@en ;
     dcterms:description "How a bibliography is written out (Heratio's citation styles and its CitationService)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:chicago, v:apa, v:mla, v:harvard, v:turabian, v:isadg .

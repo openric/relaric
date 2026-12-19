@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/grant-draft-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Grant Draft Statuses"@en ;
+    dcterms:title "Relaric Grant Draft Statuses"@en ;
     dcterms:description "Where a grant application being written stands (Heratio's grant_draft_status)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:draft, v:in-review, v:ready, v:submitted .

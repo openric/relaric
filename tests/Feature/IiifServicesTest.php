@@ -157,7 +157,7 @@ class IiifServicesTest extends TestCase
             ['manifestId' => $manifest, 'canvasId' => $canvas], ['manifestId' => 'https://elsewhere.example.org/manifest'], ['manifestId' => $manifest, 'canvasId' => 'https://evil.example.org/c'],
         ])])->assertRedirect(route('iiif-workspaces.index'));
         $saved = IiifViewerWorkspace::sole();
-        $this->assertEquals([['manifestId' => $manifest, 'canvasId' => $canvas], ['manifestId' => $manifest]], $saved->windows, 'only this Workspace\'s manifests and their canvases');
+        $this->assertEquals([['manifestId' => $manifest, 'canvasId' => $canvas], ['manifestId' => $manifest]], $saved->windows, 'only this Relaric installation\'s manifests and their canvases');
         $this->actingAs($this->editor)->post(route('iiif-workspaces.update', $saved), ['default' => '1'])->assertRedirect();
         $this->assertTrue($saved->fresh()->is_default);
         $this->actingAs($this->editor)->get(route('iiif-workspaces.open', $saved))->assertRedirect(route('discover.iiif', [$this->letter->id, 'workspace' => $saved->id]));

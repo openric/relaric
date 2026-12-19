@@ -177,7 +177,7 @@ class Impact
     private function get(string $url, array $query = []): array
     {
         try {
-            $response = Http::withHeaders(['User-Agent' => 'OpenRiC-Workspace/'.trim((string) @file_get_contents(base_path('VERSION'))).' (mailto:'.config('mail.from.address').')'])
+            $response = Http::withHeaders(['User-Agent' => 'Relaric/'.trim((string) @file_get_contents(base_path('VERSION'))).' (mailto:'.config('mail.from.address').')'])
                 ->acceptJson()->timeout(self::TIMEOUT)->get($url, $query);
 
             return $response->successful() ? (array) $response->json() : [];

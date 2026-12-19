@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/submission-item-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Researcher Submission Item Types"@en ;
+    dcterms:title "Relaric Researcher Submission Item Types"@en ;
     dcterms:description "What an item of a researcher's submission is (Heratio's researcher_submission_item.item_type)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:description, v:note, v:repository, v:creator .

@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/quota-period/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Quota Periods"@en ;
+    dcterms:title "Relaric Quota Periods"@en ;
     dcterms:description "Over what time a research quota counts (Heratio's quota_period)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:monthly, v:total .

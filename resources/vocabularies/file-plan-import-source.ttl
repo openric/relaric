@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/file-plan-import-source/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace File Plan Import Sources"@en ;
+    dcterms:title "Relaric File Plan Import Sources"@en ;
     dcterms:description "Where an imported file plan came from (Heratio's rm_fileplan_import_session.source_type)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:spreadsheet, v:directory, v:xml .

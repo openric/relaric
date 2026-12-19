@@ -5,7 +5,7 @@
     @php($lang = \App\Support\Vocab::languages())
     <h1>{{ __('Email') }}</h1>
     @if(session('status'))<p role="status">{{ session('status') }}</p>@endif
-    <p>{{ __('What the Workspace sent to the accounts of the institution. An address that bounces, or whose owner marks a message as spam, is held: nothing more is sent to it until the hold is lifted.') }}</p>
+    <p>{{ __('What Relaric sent to the accounts of the institution. An address that bounces, or whose owner marks a message as spam, is held: nothing more is sent to it until the hold is lifted.') }}</p>
     <h2>{{ __('Held addresses') }}</h2>
     @if($held->isEmpty())
         <p>{{ __('None.') }}</p>

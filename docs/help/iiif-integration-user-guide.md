@@ -18,7 +18,7 @@ Each file is shown in the viewer that suits it, both on the staff pages and in t
 | Video | A media player, with its caption tracks |
 | 3D models (GLB) | A model viewer you can turn and zoom |
 
-The viewers are served by the Workspace itself, so a page calls no third party to show a file.
+The viewers are served by Relaric itself, so a page calls no third party to show a file.
 
 ## IIIF
 

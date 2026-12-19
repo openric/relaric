@@ -1,12 +1,12 @@
 {{-- OpenRiC Workspace - one bundled vocabulary as the institution wants it offered (Heratio's dropdown edit; roadmap phase 20d). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
-@section('title', str_replace('OpenRiC Workspace ', '', (string) $vocabulary->title))
+@section('title', str_replace('Relaric ', '', (string) $vocabulary->title))
 @section('content')
-    <h1>{{ str_replace('OpenRiC Workspace ', '', (string) $vocabulary->title) }}</h1>
+    <h1>{{ str_replace('Relaric ', '', (string) $vocabulary->title) }}</h1>
     <p><a href="{{ route('dropdowns.index') }}">{{ __('Dropdown manager') }}</a> · <span class="meta">{{ $vocabulary->iri }}</span></p>
     @if(session('status'))<p role="status">{{ session('status') }}</p>@endif
     @if($errors->any())<p class="error" role="alert">{{ $errors->first() }}</p>@endif
-    <p>{{ $open ? __('An open list: you may add terms of your own and hide the ones you do not use.') : __('A fixed list: the Workspace relies on its terms, or a standard does, so terms are not added or hidden. You may still word them your way, order them and choose a default.') }}</p>
+    <p>{{ $open ? __('An open list: you may add terms of your own and hide the ones you do not use.') : __('A fixed list: Relaric relies on its terms, or a standard does, so terms are not added or hidden. You may still word them your way, order them and choose a default.') }}</p>
     <form method="post" action="{{ route('dropdowns.save', $vocabulary) }}">@csrf
         <table><thead><tr><th scope="col">{{ __('Term') }}</th>@foreach($languages as $l)<th scope="col">{{ __('Our wording') }} ({{ $l }})</th>@endforeach<th scope="col">{{ __('Order') }}</th><th scope="col">{{ __('Default') }}</th>@if($open)<th scope="col">{{ __('Hidden') }}</th>@endif</tr></thead>
             <tbody>

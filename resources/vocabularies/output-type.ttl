@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/output-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Research Output Types"@en ;
+    dcterms:title "Relaric Research Output Types"@en ;
     dcterms:description "What a research project gave out (Heratio's research_output.output_type)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:journal-article, v:dataset, v:software, v:presentation, v:thesis, v:report, v:chapter, v:other .

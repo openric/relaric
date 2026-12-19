@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/privacy-request-priority/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Data Subject Request Priorities"@en ;
+    dcterms:title "Relaric Data Subject Request Priorities"@en ;
     dcterms:description "How urgent a data subject request is (Heratio's privacy_dsar.priority)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:low, v:normal, v:high, v:urgent .

@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/damage-type/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Damage Types"@en ;
+    dcterms:title "Relaric Damage Types"@en ;
     dcterms:description "What is wrong with a record."@en ;
     dcterms:issued "2026-12-14"^^xsd:date ;
     skos:hasTopConcept v:tear, v:loss, v:stain, v:foxing, v:mould, v:insect-damage, v:water-damage, v:fire-damage, v:fading, v:discolouration, v:brittleness, v:deformation, v:abrasion, v:crack, v:binding, v:vinegar-syndrome, v:corrosion, v:carrier-failure, v:other .

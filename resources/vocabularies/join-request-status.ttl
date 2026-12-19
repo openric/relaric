@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/join-request-status/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Join Request Statuses"@en ;
+    dcterms:title "Relaric Join Request Statuses"@en ;
     dcterms:description "Where a request to join an institution's federation network stands (Heratio's federation_join_request.status)."@en ;
     dcterms:issued "2026-11-04"^^xsd:date ;
     skos:hasTopConcept v:pending, v:approved, v:declined .

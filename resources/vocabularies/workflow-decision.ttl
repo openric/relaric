@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/workflow-decision/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Workflow Decisions"@en ;
+    dcterms:title "Relaric Workflow Decisions"@en ;
     dcterms:description "What was decided on a workflow task (Heratio's workflow_decision)."@en ;
     dcterms:issued "2026-10-29"^^xsd:date ;
     skos:hasTopConcept v:pending, v:approved, v:rejected, v:returned .

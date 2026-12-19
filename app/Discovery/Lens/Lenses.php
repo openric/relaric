@@ -242,7 +242,7 @@ class Lenses
             ...($t->unknown === [] ? [] : ['unknown' => $t->unknown]),
             'consistency' => $snapshot ? 'snapshot' : 'non-atomic',
             'sourceVersions' => [['catalogue' => $execution->lens->institution->base_iri, 'revision' => (string) $seq]],
-            'ontology' => LensDefinition::ONTOLOGY, 'engine' => 'OpenRiC Workspace '.trim((string) @file_get_contents(base_path('VERSION'))),
+            'ontology' => LensDefinition::ONTOLOGY, 'engine' => 'Relaric '.trim((string) @file_get_contents(base_path('VERSION'))),
             'limits' => $execution->limits, 'executedAt' => now()->utc()->format('Y-m-d\TH:i:s\Z'),
             // It can be shown again and checked against its checksum; the catalogue as it stood is not kept.
             'replayLevel' => 'manifest-only', 'integrity' => ['canonicalisation' => 'RFC 8785', 'algorithm' => 'SHA-256']];

@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/triage-category/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Source Triage Categories"@en ;
+    dcterms:title "Relaric Source Triage Categories"@en ;
     dcterms:description "How a researcher sorts a source of a project (Heratio's research_source_triage.triage_category)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:essential, v:useful, v:background, v:contested, v:weak, v:duplicate, v:excluded, v:read-later, v:method-source, v:theory-source, v:evidence-source .

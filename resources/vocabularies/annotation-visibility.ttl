@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/annotation-visibility/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Annotation Visibilities"@en ;
+    dcterms:title "Relaric Annotation Visibilities"@en ;
     dcterms:description "Who may read a researcher's annotation (Heratio's research_annotation.visibility)."@en ;
     dcterms:issued "2026-10-31"^^xsd:date ;
     skos:hasTopConcept v:private, v:shared, v:public .

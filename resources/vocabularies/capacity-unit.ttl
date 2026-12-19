@@ -10,7 +10,7 @@
 @prefix v:       <https://workspace.openric.org/vocab/capacity-unit/> .
 
 v: a skos:ConceptScheme ;
-    dcterms:title "OpenRiC Workspace Capacity Units"@en ;
+    dcterms:title "Relaric Capacity Units"@en ;
     dcterms:description "Units of storage capacity."@en ;
     dcterms:issued "2026-10-20"^^xsd:date ;
     skos:hasTopConcept v:boxes, v:files, v:folders, v:items, v:volumes, v:linear-metres .

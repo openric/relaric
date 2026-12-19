@@ -57,7 +57,7 @@ class FormsBundle
      */
     public function plan(string $institutionId, array $bundle, bool $rename = false): array
     {
-        ($bundle['format'] ?? null) === self::FORMAT || throw new \InvalidArgumentException(__('This is not a bundle of fields and form templates from the Workspace.'));
+        ($bundle['format'] ?? null) === self::FORMAT || throw new \InvalidArgumentException(__('This is not a bundle of fields and form templates from Relaric.'));
         $plan = [];
         $keys = [];
         foreach ($bundle['fields'] ?? [] as $f) {
