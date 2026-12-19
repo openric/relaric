@@ -99,7 +99,7 @@ r=$(w --branch "v$v"); echo "tag: $r"; [ "$r" = success ] || exit 1
 
 # 6. Deployed, and the live instance checked.
 log=$(mktemp)
-(cd "$LIVE" && ./deploy/deploy.sh "v$v") > "$log" 2>&1 || { tail -22 "$log"; echo "deploy failed; its log is $log"; exit 1; }
+(cd "$LIVE" && WORKSPACE_REPO=openric/relaric ./deploy/deploy.sh "v$v") > "$log" 2>&1 || { tail -22 "$log"; echo "deploy failed; its log is $log"; exit 1; }
 tail -22 "$log"
 grep -q "Deployed v$v" "$log" || { echo "deploy did not report v$v; its log is $log"; exit 1; }
 # The object store, and the log of inferences.
