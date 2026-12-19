@@ -238,6 +238,14 @@ class ContextExchangeTest extends TestCase
         $this->actingAs($admin)->get(route('jobs.show', $job))->assertOk()->assertDontSee('Download the export (ZIP)');
         $this->actingAs($admin)->get(route('exports.contexts.file', $job))->assertNotFound();
 
+        // Nor does another institution's administrator, for whom the job does not exist at all.
+        $elsewhere = Institution::create(['name' => 'Town Archives', 'base_iri' => 'https://town.example.org']);
+        app(RoleService::class)->seedDefaults($elsewhere);
+        $stranger = app(AccountService::class)->create($elsewhere, 'Stranger', 'stranger@example.org', 'correct horse battery staple');
+        app(AccountService::class)->grantTemplateRole($stranger, 'administrator');
+        $this->actingAs($stranger)->get(route('jobs.show', $job))->assertNotFound();
+        $this->actingAs($stranger)->get(route('exports.contexts.file', $job))->assertNotFound();
+
         $this->travel(8)->days();
         $this->artisan('workspace:exports:prune')->assertSuccessful();
         $this->actingAs($this->editor)->get(route('exports.contexts.file', $job))->assertNotFound();

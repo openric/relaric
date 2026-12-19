@@ -68,6 +68,7 @@ favourites.toggle
 favourites.export
 jobs.show
 jobs.cancel
+exports.contexts.file
 iiif-workspaces.update
 iiif-workspaces.destroy
 iiif-workspaces.open
