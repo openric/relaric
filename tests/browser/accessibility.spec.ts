@@ -121,6 +121,29 @@ test.describe('Accessibility (WCAG 2.2 AA, automated), staff pages', () => {
     });
   }
 
+  // On a phone the account menu opened past the left edge, its entries cut off (until 1.4.4).
+  for (const width of [360, 820]) {
+    test(`every menu opens inside a window ${width} pixels wide`, async ({ page }) => {
+      await page.setViewportSize({ width, height: 740 });
+      const record = await first(page, '/records', /\/records\/[0-9a-f-]{36}$/);
+      for (const url of ['/discover', record!]) {
+        await page.goto(url, { waitUntil: 'load' });
+        const menus = page.locator('.main-nav details:has(.menu-panel), details.user-menu, details.more');
+        expect(await menus.count()).toBeGreaterThan(1);
+        for (let i = 0; i < await menus.count(); i++) {
+          const outside = await menus.nth(i).evaluate(async (d: HTMLDetailsElement) => {
+            document.querySelectorAll('details[open]').forEach(o => o.contains(d) || o.removeAttribute('open'));
+            d.open = true;
+            await new Promise(done => setTimeout(done, 60)); // the toggle event comes after the change
+            const box = (d.querySelector('.menu-panel') ?? d.querySelector(':scope > ul'))!.getBoundingClientRect();
+            return box.width > 0 && (box.left < 0 || box.right > window.innerWidth) ? `${d.querySelector('summary')!.textContent!.trim()}: ${box.left} to ${box.right}` : '';
+          });
+          expect(outside, `${url}: a menu reaches past the window`).toBe('');
+        }
+      }
+    });
+  }
+
   test('staff record, its form and an authority record\'s form have no new critical or serious violations', async ({ page }) => {
     const record = await first(page, '/records', /\/records\/[0-9a-f-]{36}$/);
     await page.goto(record, { waitUntil: 'domcontentloaded' });

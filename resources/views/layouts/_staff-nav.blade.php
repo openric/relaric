@@ -178,15 +178,6 @@
     </nav>
     <script nonce="{{ \Illuminate\Support\Facades\Vite::cspNonce() }}">
         // Close an open menu on Escape or a click outside it; the menus work without this.
-        // An open menu that would reach past either side of the window is moved back inside it (v1.0.1).
-        document.querySelectorAll('.main-nav details').forEach(d => d.addEventListener('toggle', () => {
-            const panel = d.querySelector('.menu-panel');
-            if (!d.open || !panel) return;
-            panel.style.translate = '';
-            const box = panel.getBoundingClientRect(), room = document.documentElement.clientWidth - 8;
-            const shift = box.right > room ? room - box.right : (box.left < 8 ? 8 - box.left : 0);
-            if (shift) panel.style.translate = Math.max(shift, 8 - box.left) + 'px 0';
-        }));
         document.addEventListener('click', e => document.querySelectorAll('.main-nav details[open]').forEach(d => d.contains(e.target) || d.removeAttribute('open')));
         document.addEventListener('keydown', e => {
             if (e.key !== 'Escape') return;

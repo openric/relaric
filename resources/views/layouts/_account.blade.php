@@ -57,10 +57,18 @@
             </details>
         </div>
         <script nonce="{{ \Illuminate\Support\Facades\Vite::cspNonce() }}">
-            // The open menu ends inside the window, however low the header puts it (v1.0.1); the list scrolls within it.
-            document.querySelectorAll('details.user-menu').forEach(d => d.addEventListener('toggle', () => {
-                const list = d.querySelector(':scope > ul');
-                if (d.open && list) list.style.maxHeight = Math.max(200, window.innerHeight - list.getBoundingClientRect().top - 8) + 'px';
-            }));
+            // Every menu that opens over the page stays inside the window: one that would reach past either side is moved back
+            // (v1.0.1 for the main menus; the account menu and "More" since 1.4.4), and the account menu scrolls within its height.
+            document.addEventListener('toggle', e => {
+                const d = e.target;
+                if (!(d instanceof HTMLDetailsElement) || !d.open) return;
+                const panel = d.matches('.main-nav details') ? d.querySelector('.menu-panel') : d.matches('.user-menu, .more') ? d.querySelector(':scope > ul') : null;
+                if (!panel) return;
+                panel.style.translate = '';
+                const box = panel.getBoundingClientRect(), room = document.documentElement.clientWidth - 8;
+                const shift = box.right > room ? room - box.right : (box.left < 8 ? 8 - box.left : 0);
+                if (shift) panel.style.translate = Math.max(shift, 8 - box.left) + 'px 0';
+                if (d.matches('.user-menu')) panel.style.maxHeight = Math.max(200, window.innerHeight - box.top - 8) + 'px';
+            }, true);
         </script>
     @endauth
