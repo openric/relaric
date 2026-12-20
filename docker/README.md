@@ -2,7 +2,7 @@
 
 Two containers: RelaRiC (nginx, PHP 8.3-FPM, the scheduler and a queue worker, under supervisord) and PostgreSQL 16 with pgvector. After Heratio's Docker install. For a server of its own, without Docker, `bin/install` does the same from the git clone (`INSTALL.md`).
 
-RelaRiC is in development and not yet released for use. Install it to try it, not yet to hold an archive's only copy of anything.
+Version 1.0.0 was released on 15 December 2026. An archive that holds its records in RelaRiC keeps tested backups apart from the machine (Back up and restore, below), and keeps up with the releases.
 
 ## Start
 
