@@ -1,6 +1,6 @@
 # Installing RelaRiC
 
-This guide takes a fresh Ubuntu 24.04 server to a running RelaRiC. It is written from the live instance at https://workspace.openric.org, which runs exactly this way. Once it is installed, `deploy/README.md` covers releasing and deploying new versions, and `deploy/runbooks/` covers updating and rotating keys.
+This guide takes a fresh Ubuntu 24.04 server to a running RelaRiC. It is written from the live instance at https://demo.relaric.com, which runs exactly this way. Once it is installed, `deploy/README.md` covers releasing and deploying new versions, and `deploy/runbooks/` covers updating and rotating keys.
 
 The examples use `archives.example.org` for the host, `/usr/share/nginx/openric-workspace-live` for the code and `openric_workspace` for the database and its role. Change them to yours.
 
