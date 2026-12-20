@@ -8,7 +8,7 @@ Version 1.0.0 was released on 15 December 2026. An archive that holds its record
 
 ## Three ways in
 
-- **One command on a server**, after Heratio's installer: clone, then `bin/install`, which does every step below in order, each skipped when already done, so a stopped run is simply run again:
+- **One command on a server**, clone, then `bin/install`, which does every step below in order, each skipped when already done, so a stopped run is simply run again:
 
         git clone https://github.com/openric/relaric.git /usr/share/nginx/openric-workspace-live
         cd /usr/share/nginx/openric-workspace-live
