@@ -300,4 +300,4 @@ Schedule it (cron, as the clone's owner), and copy each backup off the server: t
 
 ## Help
 
-Heratio's Help Center (https://heratio.org/help/) documents the functions RelaRiC copies, with user guides and the system map; RelaRiC's own help follows it in roadmap phase 20. The design decisions are under `architecture/adr/`, and what RelaRiC does, area by area, is at https://openric.org/application/features/.
+RelaRiC's Help Center is at `/help` in every installation, and at https://demo.relaric.com/help; its short version of this guide is `docs/help/installation-guide.md`. The design decisions are under `architecture/adr/`, and what RelaRiC does, area by area, is at https://openric.org/application/features/.

@@ -130,6 +130,8 @@ class HelpCenterTest extends TestCase
             }
             $this->assertDoesNotMatchRegularExpression('/[\x{2013}\x{2014}\x{2015}]/u', $article->body_markdown, $article->slug.': plain hyphens only');
         }
+        // How to install it is for anyone to read, before they have an account (1.4.2).
+        $this->get(route('help.article', 'installation-guide'))->assertOk()->assertSee('bin/install', false)->assertSee('docker compose', false);
         $walk = function (array $nodes) use (&$walk, $slugs) {
             foreach ($nodes as $node) {
                 ! isset($node['help']) || $this->assertTrue(isset($slugs[$node['help']]), 'the map names '.$node['help'].', which is not a guide');
