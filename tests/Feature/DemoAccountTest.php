@@ -41,7 +41,8 @@ class DemoAccountTest extends TestCase
 
     public function test_nothing_of_it_exists_unless_configured(): void
     {
-        $this->get('/sign-in')->assertOk()->assertDontSee('Demonstration</strong>', false);
+        $this->get('/sign-in')->assertOk()->assertDontSee('demo-account-title', false);
+        $this->get('/discover')->assertOk()->assertDontSee('demo-account-title', false);
         $this->artisan('workspace:demo:account')->expectsOutputToContain('nothing to do')->assertSuccessful();
         $this->assertFalse(User::where('email', 'louise@theahg.co.za')->exists());
     }
@@ -54,9 +55,15 @@ class DemoAccountTest extends TestCase
         $this->assertTrue($louise->isDemo());
         $this->assertTrue($louise->may('manage-institution', 'institution'));
 
-        $this->get('/sign-in')->assertOk()->assertSee('<code>louise@theahg.co.za</code> / <code>Password@123</code>', false);
+        // On the sign-in page and the catalogue's home page, with a button that signs in with it; not in a search, nor once signed in.
+        foreach (['/sign-in', '/discover'] as $page) {
+            $this->get($page)->assertOk()->assertSee('demo-account-title', false)->assertSee('<code>louise@theahg.co.za</code>', false)
+                ->assertSee('<code>Password@123</code>', false)->assertSee(__('Log in to the demonstration'));
+        }
+        $this->get('/discover?q=minutes')->assertOk()->assertDontSee('demo-account-title', false);
         $this->post('/sign-in', ['email' => 'louise@theahg.co.za', 'password' => 'Password@123'])->assertRedirect();
         $this->assertAuthenticatedAs($louise);
+        $this->get('/discover')->assertOk()->assertDontSee('demo-account-title', false);
     }
 
     public function test_no_visitor_can_take_it_from_the_next_and_the_reset_puts_it_back(): void

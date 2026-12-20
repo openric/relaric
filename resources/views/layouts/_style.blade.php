@@ -145,6 +145,16 @@
         div.error[role="alert"], p.error[role="alert"] { padding: .75rem 1rem; background: var(--error-bg); border-left: 3px solid var(--oric-danger); border-radius: 0 var(--radius) var(--radius) 0; }
         div.error[role="alert"] p { margin: .2rem 0; }
 
+        /* A demonstration's public account, on the catalogue's home page and the sign-in page. */
+        .demo-account { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem 2rem; margin: .8rem 0 1.5rem; padding: 1.2rem 1.4rem; background: var(--tint); border: 2px solid var(--accent); border-radius: 12px; }
+        .demo-account > div { flex: 1 1 20rem; min-width: 0; }
+        .demo-account h2 { margin: 0 0 .3rem; padding: 0; border: 0; font-size: 1.25rem; }
+        .demo-account p { margin: 0 0 .7rem; }
+        .demo-account dl { display: flex; flex-wrap: wrap; gap: .4rem 2rem; margin: 0; }
+        .demo-account dt { font-size: .85rem; font-weight: 600; }
+        .demo-account dd { margin: 0; font-size: 1.1rem; }
+        .demo-account form, .demo-account button { margin: 0; }
+
         /* Main menu, as openric.org's navigation: quiet links that light up on hover. */
         @media print { nav[aria-label="Main"], header form, .no-print { display: none; } }
         .main-nav { border-bottom: 1px solid var(--line); background: color-mix(in srgb, var(--bg) 85%, transparent); backdrop-filter: saturate(180%) blur(8px); -webkit-backdrop-filter: saturate(180%) blur(8px); position: sticky; top: 0; z-index: 50; }

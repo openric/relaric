@@ -42,7 +42,7 @@ It checks the backup's digests first, refuses a RelaRiC installation that alread
 
 ## A public demonstration
 
-Set `WORKSPACE_DEMO_EMAIL` and `WORKSPACE_DEMO_PASSWORD` (at least 12 characters) in `docker/.env.docker`, as Heratio's demo does with its own: the sign-in page shows them, and `dc exec workspace gosu www-data php artisan workspace:demo:account` makes that account an administrator. It cannot be changed, disabled or deleted, so no visitor can take it from the next. Take the baseline with `dc exec workspace gosu www-data bin/demo-snapshot`, and run `dc exec workspace bin/demo-reset` each night from the host's cron to put everything back to it. Never on an installation that holds real records: both refuse unless `WORKSPACE_DEMO_EMAIL` is set.
+Set `WORKSPACE_DEMO_EMAIL` and `WORKSPACE_DEMO_PASSWORD` (at least 12 characters) in `docker/.env.docker`, as Heratio's demo does with its own: the catalogue's home page and the sign-in page show them, and `dc exec workspace gosu www-data php artisan workspace:demo:account` makes that account an administrator. It cannot be changed, disabled or deleted, so no visitor can take it from the next. Take the baseline with `dc exec workspace gosu www-data bin/demo-snapshot`, and run `dc exec workspace bin/demo-reset` each night from the host's cron to put everything back to it. Never on an installation that holds real records: both refuse unless `WORKSPACE_DEMO_EMAIL` is set.
 
 ## Updating
 

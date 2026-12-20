@@ -3,6 +3,7 @@
 @section('title', $query !== '' ? __('Search: :query', ['query' => $query]) : __('Catalogue'))
 @section('content')
     @if($query === '')
+        @include('auth._demo-account')
         {{-- The hero, as openric.org's: the institution's own introduction, what is published, and search. --}}
         <section class="catalogue-hero">
             <h1>{{ $institution->catalogue_heading ?? __('The catalogue of :institution', ['institution' => $institution->name]) }}</h1>
