@@ -3,7 +3,7 @@ title: Uploading files
 category: Digital objects and viewers
 order: 10
 routes: instantiations.*, files.*
-heratio: multi-file-upload.md
+adapted_from: multi-file-upload.md
 ---
 
 # Uploading files

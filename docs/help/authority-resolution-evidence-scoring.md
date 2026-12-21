@@ -4,12 +4,12 @@ category: AI assistance
 order: 40
 staff: true
 routes: authority.review
-heratio: authority-resolution-evidence-scoring.md
+adapted_from: authority-resolution-evidence-scoring.md
 ---
 
 # Scoring the evidence for a name
 
-Each candidate for a name begins with how alike the two names are: 1 for the same name, otherwise Heratio's character similarity. It is taken on the names as written and on their words in order, and the better of the two counts, so "Botha, Maria" and "Maria Botha" score 1. Then each kind of evidence says one of four things:
+Each candidate for a name begins with how alike the two names are: 1 for the same name, otherwise how many characters they share. It is taken on the names as written and on their words in order, and the better of the two counts, so "Botha, Maria" and "Maria Botha" score 1. Then each kind of evidence says one of four things:
 
 - it **agrees**, adding 0.10;
 - it **contradicts**, taking away 0.30;

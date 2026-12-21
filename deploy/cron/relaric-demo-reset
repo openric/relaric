@@ -8,8 +8,8 @@
 # session, new showcase content, a release): sudo -u www-data bin/demo-snapshot. Dr Johan Pieterse, 16 November 2026,
 # replacing the daily 16:00 snapshot of 10 November, which kept every visitor's change made before 16:00, the learners'
 # exercises and capstones of Archives from the Ground Up among them. Times are the server's (Africa/Johannesburg).
-# Only for a demonstration: bin/demo-reset refuses unless WORKSPACE_DEMO_EMAIL is set. Install as root:
-#   cp deploy/cron/openric-workspace-demo-reset /etc/cron.d/ && chmod 0644 /etc/cron.d/openric-workspace-demo-reset
+# Only for a demonstration: bin/demo-reset refuses unless RELARIC_DEMO_EMAIL is set. Install as root:
+#   cp deploy/cron/relaric-demo-reset /etc/cron.d/ && chmod 0644 /etc/cron.d/relaric-demo-reset
 # and take the first baseline: sudo -u www-data bin/demo-snapshot.
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
@@ -18,4 +18,4 @@ SHELL=/bin/bash
 PATH=/usr/local/sbin:/usr/local/bin:/sbin:/bin:/usr/sbin:/usr/bin
 MAILTO=""
 
-0 6 * * 0 root [ $(( $(date +\%s) / 604800 \% 2 )) -eq 0 ] && /usr/share/nginx/openric-workspace-live/bin/demo-reset >> /usr/share/nginx/openric-workspace-live/storage/logs/demo-reset.log 2>&1
+0 6 * * 0 root [ $(( $(date +\%s) / 604800 \% 2 )) -eq 0 ] && /usr/share/nginx/relaric/bin/demo-reset >> /usr/share/nginx/relaric/storage/logs/demo-reset.log 2>&1

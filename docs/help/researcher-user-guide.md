@@ -3,7 +3,7 @@ title: Registering as a researcher
 category: Research and the reading room
 order: 10
 routes: research.profile, research.register, reading-room.researchers*
-heratio: researcher-user-guide.md
+adapted_from: researcher-user-guide.md
 ---
 
 # Registering as a researcher

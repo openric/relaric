@@ -13,7 +13,7 @@ use Illuminate\Console\Command;
 
 class FormsExport extends Command
 {
-    protected $signature = 'workspace:forms:export
+    protected $signature = 'relaric:forms:export
         {file : Where to write the JSON bundle}
         {--institution= : The institution, by id or name; needed only when there is more than one}';
 

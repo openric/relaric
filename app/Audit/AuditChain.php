@@ -138,7 +138,7 @@ final class AuditChain
         $path = self::keyPath();
         if (self::$signer === null || self::$signerPath !== $path) {
             if (! is_readable($path)) {
-                throw new RuntimeException("the audit signing key is not readable at $path; run `php artisan workspace:audit:create-key`");
+                throw new RuntimeException("the audit signing key is not readable at $path; run `php artisan relaric:audit:create-key`");
             }
             self::$signer = new Signer(KeyPair::loadFrom($path));
             self::$signerPath = $path;

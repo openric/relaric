@@ -25,14 +25,17 @@
 set -euo pipefail
 
 TAG=${1:-}
-LIVE=${WORKSPACE_LIVE:-/usr/share/nginx/openric-workspace-live}
-URL=${WORKSPACE_URL:-https://workspace.openric.org}
-REPO=${WORKSPACE_REPO:-openric/relaric}
+# The clone this script is in, and the address its .env names, unless told otherwise.
+LIVE=${RELARIC_LIVE:-${WORKSPACE_LIVE:-$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)}}
+URL=${RELARIC_URL:-${WORKSPACE_URL:-$(grep -E '^APP_URL=' "$LIVE/.env" | tail -1 | cut -d= -f2- | tr -d '"' || true)}}
+URL=${URL%/}
+REPO=${RELARIC_REPO:-${WORKSPACE_REPO:-openric/relaric}}
 # Every job of .github/workflows/ci.yml: a release passes only when each passed on its commit.
 REQUIRED_CHECKS=("Tests on PostgreSQL 16" "Accessibility (WCAG 2.2 AA)" "Docker install builds, starts and backs up" "Dependencies, secrets and SBOM" "The tag is signed and its commit passed on main")
 KEEP_BACKUPS=10
 
 fail() { echo "deploy: $*" >&2; exit 1; }
+[[ -n $URL ]] || fail "no APP_URL in $LIVE/.env"
 [[ $TAG =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]] || fail "usage: deploy.sh vX.Y.Z"
 cd "$LIVE" || fail "no live instance at $LIVE"
 OWNER=$(stat -c %U "$LIVE")
@@ -53,6 +56,7 @@ on_error() {
   echo "  Bring up as it is:   cd $LIVE && sudo -u www-data php artisan up" >&2
 }
 
+# The variable stays WORKSPACE_DEPLOY_STAGE: stage 1 of an earlier release sets it for stage 2 of a later one, and back again.
 if [[ ${WORKSPACE_DEPLOY_STAGE:-} != 2 ]]; then
   echo "== 1. Release $TAG"
   owner git fetch --quiet --tags origin
@@ -130,12 +134,12 @@ echo "== 5. Dependencies, migrations, signing key, caches"
 owner composer install --no-dev --optimize-autoloader --no-interaction --no-progress --quiet
 artisan migrate --force
 # RelaRiC's own vocabularies may gain concepts in a release; importing is idempotent.
-artisan workspace:vocabulary:import --bundled
+artisan relaric:vocabulary:import --bundled
 # Every audit row is signed (ADR 0004): without the key no change can be recorded.
-artisan workspace:audit:create-key --if-missing
+artisan relaric:audit:create-key --if-missing
 artisan optimize
 # An unsafe production configuration stops the release here, before the site comes back (roadmap phase 23).
-artisan workspace:preflight
+artisan relaric:preflight
 evidence "- Migrations, vocabularies, caches and the preflight check passed"
 # A worker that outlives a release (the files worker, deploy/systemd) takes the new code once its job is done.
 artisan queue:restart
@@ -155,7 +159,7 @@ for path in /.env /composer.json /composer.lock /storage/logs/laravel.log /vendo
 done
 echo "private files refused"
 evidence "- /sign-in and /vocab/permission/ answer 200; private files are refused"
-AUDIT=$(artisan workspace:audit:verify)
+AUDIT=$(artisan relaric:audit:verify)
 echo "$AUDIT"
 evidence "- $AUDIT" "- Finished: $(date -u +%Y-%m-%dT%H:%M:%SZ)"
 echo "Deployed $TAG (was $PREVIOUS). Evidence: ${EVIDENCE:-none}"

@@ -3,7 +3,7 @@ title: Donors and agreements
 category: Accessions and storage
 order: 20
 routes: agreements.*, accessions.donors
-heratio: donor-agreement-user-guide.md
+adapted_from: donor-agreement-user-guide.md
 ---
 
 # Donors and agreements

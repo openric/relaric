@@ -4,19 +4,19 @@
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
-# Install (as root), then set WORKSPACE_FILES_WORKER=true in the live .env so the scheduler's worker leaves this queue:
-#   cp deploy/systemd/openric-workspace-files.service /etc/systemd/system/
-#   systemctl daemon-reload && systemctl enable --now openric-workspace-files
+# Install (as root), then set RELARIC_FILES_WORKER=true in the live .env so the scheduler's worker leaves this queue:
+#   cp deploy/systemd/relaric-files.service /etc/systemd/system/
+#   systemctl daemon-reload && systemctl enable --now relaric-files
 # A deploy restarts it (php artisan queue:restart), as it restarts any worker.
 
 [Unit]
-Description=OpenRiC Workspace files worker (converters, no outside network)
+Description=RelaRiC files worker (converters, no outside network)
 After=network.target postgresql.service
 
 [Service]
 User=www-data
 Group=www-data
-WorkingDirectory=/usr/share/nginx/openric-workspace-live
+WorkingDirectory=/usr/share/nginx/relaric
 ExecStart=/usr/bin/php8.3 artisan queue:work --queue=files --tries=1 --timeout=7200 --max-time=3600 --sleep=5
 Restart=always
 RestartSec=5
@@ -35,7 +35,7 @@ ProtectHome=yes
 ProtectKernelTunables=yes
 ProtectKernelModules=yes
 ProtectControlGroups=yes
-ReadWritePaths=/usr/share/nginx/openric-workspace-live/storage /usr/share/nginx/openric-workspace-live/bootstrap/cache
+ReadWritePaths=/usr/share/nginx/relaric/storage /usr/share/nginx/relaric/bootstrap/cache
 
 [Install]
 WantedBy=multi-user.target

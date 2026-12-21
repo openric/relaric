@@ -19,7 +19,7 @@
         @unless($own)
             <label for="translation_languages">{{ __('Languages this account may translate into, besides those of its roles') }}</label>
             <input id="translation_languages" name="translation_languages" value="{{ old('translation_languages', implode(', ', $languages)) }}" aria-describedby="languages-help" placeholder="{{ __('af, fr') }}">
-            <small id="languages-help">{{ __('BCP 47 tags, separated by commas, as Heratio\'s per-user translate languages. Its roles may add more.') }}</small>
+            <small id="languages-help">{{ __('BCP 47 tags, separated by commas. Its roles may add more.') }}</small>
         @endunless
         <button type="submit">{{ __('Save user') }}</button>
     </form>

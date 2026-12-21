@@ -111,9 +111,9 @@ class ReadingRoomTest extends TestCase
         $this->register($this->other, ['institution' => 'Rhodes University'])->assertSessionHasNoErrors();
         $this->assertSame('pending', $otto->fresh()->status->notation);
         $this->travelTo('2027-04-10 07:00');
-        $this->artisan('workspace:researchers')->expectsOutputToContain('Warned 1')->assertSuccessful();
+        $this->artisan('relaric:researchers')->expectsOutputToContain('Warned 1')->assertSuccessful();
         $this->travelTo('2027-05-03 07:00');
-        $this->artisan('workspace:researchers')->assertSuccessful();
+        $this->artisan('relaric:researchers')->assertSuccessful();
         $this->assertSame('expired', $researcher->fresh()->status->notation);
         $this->actingAs($this->reader)->post(route('research.renew'))->assertSessionHasNoErrors();
         $this->assertSame('pending', $researcher->fresh()->status->notation);

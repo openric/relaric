@@ -3,7 +3,7 @@ title: The object store
 category: Preservation
 order: 60
 staff: true
-heratio: ocfl-storage.md
+adapted_from: ocfl-storage.md
 ---
 
 # The object store
@@ -21,11 +21,11 @@ Packages, Europeana bundles and the public site's files each have objects of the
 
 ## Checking it
 
-`php artisan workspace:ocfl:verify` checks every object against its inventory and checksums. Each release runs it after deploying; see also [Fixity](/help/article/dp-fixity-and-checksums).
+`php artisan relaric:ocfl:verify` checks every object against its inventory and checksums. Each release runs it after deploying; see also [Fixity](/help/article/dp-fixity-and-checksums).
 
 ## Files kept before OCFL
 
-Versions up to 0.0.115 kept files in another layout. `php artisan workspace:ocfl:migrate`, run once by an operator, moves them into OCFL objects. A file moves only if its checksum is still the one recorded, and the old layout is removed only once every object verifies; `--keep-old` leaves it in place. It is safe to run again.
+Versions up to 0.0.115 kept files in another layout. `php artisan relaric:ocfl:migrate`, run once by an operator, moves them into OCFL objects. A file moves only if its checksum is still the one recorded, and the old layout is removed only once every object verifies; `--keep-old` leaves it in place. It is safe to run again.
 
 ## Deleting
 

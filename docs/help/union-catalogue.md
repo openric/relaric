@@ -3,7 +3,7 @@ title: The union catalogue
 category: Federation and open data
 order: 40
 routes: discover.union, federation.union-records
-heratio: union-catalogue.md
+adapted_from: union-catalogue.md
 ---
 
 # The union catalogue

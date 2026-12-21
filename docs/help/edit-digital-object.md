@@ -3,7 +3,7 @@ title: A file and its copies
 category: Digital objects and viewers
 order: 20
 routes: files.show
-heratio: edit-digital-object.md
+adapted_from: edit-digital-object.md
 ---
 
 # A file and its copies

@@ -25,7 +25,7 @@ use Illuminate\Validation\Rules\Password;
 
 class Install extends Command
 {
-    protected $signature = 'workspace:install
+    protected $signature = 'relaric:install
         {--institution= : Name of the institution}
         {--base-iri= : Base of the IRIs the institution mints, e.g. https://archives.example.org}
         {--admin-name= : Name of the first administrator}
@@ -76,13 +76,13 @@ class Install extends Command
             $this->line($importer->import(file_get_contents(resource_path("vocabularies/$file")))->summary());
         }
         if (! $this->option('skip-openric-vocabularies')) {
-            $this->call('workspace:vocabulary:import', ['--configured' => true]);
+            $this->call('relaric:vocabulary:import', ['--configured' => true]);
         }
 
-        // Asked for when interactive; otherwise taken from WORKSPACE_INSTALL_PASSWORD (the Docker install's), never from the
+        // Asked for when interactive; otherwise taken from RELARIC_INSTALL_PASSWORD (the Docker install's), never from the
         // command line, where every process may read it; else generated.
         $password = $this->input->isInteractive() ? $this->secret('Administrator password (at least 12 characters; empty to generate one)')
-            : ((string) getenv('WORKSPACE_INSTALL_PASSWORD') ?: null);
+            : ((string) (getenv('RELARIC_INSTALL_PASSWORD') ?: getenv('WORKSPACE_INSTALL_PASSWORD')) ?: null);
         $generated = $password === null || $password === '';
         if ($generated) {
             $password = Str::password(24);
@@ -93,7 +93,7 @@ class Install extends Command
         }
 
         // Every audit row is signed (ADR 0004), so the key comes before the first one.
-        $this->call('workspace:audit:create-key', ['--if-missing' => true]);
+        $this->call('relaric:audit:create-key', ['--if-missing' => true]);
         // The object store now, not with the first file: until it exists Operations reports it cannot be written to.
         File::ensureDirectoryExists(app(FileStore::class)->root());
 

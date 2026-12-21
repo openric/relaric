@@ -4,7 +4,7 @@ category: AI assistance
 order: 10
 staff: true
 routes: ai.*, instantiations.read-text
-heratio: ai-inference-provenance-user-guide.md
+adapted_from: ai-inference-provenance-user-guide.md
 ---
 
 # AI and the log of inferences
@@ -26,7 +26,7 @@ The same page sets a limit on calls a calendar month, if you want one, beside th
 
 ## Reading the text of a page
 
-On an instantiation whose master or reference copy is an image, **Read the text with AI** reads the page in the background. This follows the method Heratio proved on the Brenthurst Library cuttings, where reading the image with a vision model scored 95.0% real words, against 89.1% for Tesseract alone:
+On an instantiation whose master or reference copy is an image, **Read the text with AI** reads the page in the background. The method was proved on the Brenthurst Library cuttings, where reading the image with a vision model scored 95.0% real words, against 89.1% for Tesseract alone:
 
 - The page is cut into strips of about 1,200 pixels, at the whitest row near each cut, so no line of text is split.
 - A vision model reads each strip and is told to copy what is printed, never to correct, modernise or complete it.
@@ -56,7 +56,7 @@ The strips of one page are separate receipts, linked to each other.
 
 ## Checking the chain
 
-Each receipt holds the hash of the one before it and is signed with the installation's Ed25519 key, the key that signs the audit log. **Check every receipt** on the AI page, or `php artisan workspace:ai:verify` on the server, walks the whole chain. It reports the first receipt that is missing, out of order, changed or wrongly signed. The table refuses changes and deletions, so a broken chain means someone went around RelaRiC.
+Each receipt holds the hash of the one before it and is signed with the installation's Ed25519 key, the key that signs the audit log. **Check every receipt** on the AI page, or `php artisan relaric:ai:verify` on the server, walks the whole chain. It reports the first receipt that is missing, out of order, changed or wrongly signed. The table refuses changes and deletions, so a broken chain means someone went around RelaRiC.
 
 ## What the public sees
 
@@ -70,6 +70,6 @@ Its relation node also carries the profile's markers:
 
 RelaRiC does not declare the profile yet, since a model that gives no confidence leaves its relation without the full set of markers.
 
-## Compared with Heratio
+## How it is kept
 
-Heratio keeps an inference record (`ahg_ai_inference`) and a separate receipt chain (`ahg-inference-receipts`), and records a correction as an override when a field is saved. RelaRiC keeps the record and its receipt as one row. A correction is the reviewer's accepted value on the proposal, since no model output is ever saved to a field without review.
+RelaRiC keeps the record of an inference and its receipt as one row. A correction is the reviewer's accepted value on the proposal, since no model output is ever saved to a field without review.

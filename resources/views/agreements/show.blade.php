@@ -229,5 +229,5 @@
     </section>
 
     @include('description._identifiers', ['subject' => $agreement, 'kind' => 'agreements', 'canUpdate' => $canUpdate])
-    <p class="meta">{{ __('Every change to the agreement is kept in its history, as Heratio\'s agreement history.') }}</p>
+    <p class="meta">{{ __('Every change to the agreement is kept in its history.') }}</p>
 @endsection

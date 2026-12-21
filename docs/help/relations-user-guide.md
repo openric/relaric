@@ -3,7 +3,7 @@ title: Relations between entities
 category: Describing
 order: 50
 routes: relations.*
-heratio: ric-user-guide.md
+adapted_from: ric-user-guide.md
 ---
 
 # Relations between entities

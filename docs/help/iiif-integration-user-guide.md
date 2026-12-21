@@ -3,7 +3,7 @@ title: Viewers and IIIF
 category: Digital objects and viewers
 order: 40
 routes: iiif-collections.*, iiif-workspaces.*, iiif-validation.*, discover.iiif
-heratio: iiif-integration-user-guide.md
+adapted_from: iiif-integration-user-guide.md
 ---
 
 # Viewers and IIIF

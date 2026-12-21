@@ -26,7 +26,7 @@ On a server, as the clone's owner or `www-data` (who can read `.env` and the sig
 
 In Docker:
 
-    dc exec workspace bin/backup --to=/backups --keep=14
+    dc exec relaric bin/backup --to=/backups --keep=14
 
 Schedule it each night, and copy each backup off the machine. It holds the signing key and `.env`: keep it where those may be kept.
 
@@ -34,8 +34,8 @@ Schedule it each night, and copy each backup off the machine. It holds the signi
 
 Onto a RelaRiC installation installed by `bin/install` or Docker, of the backup's release or newer:
 
-    sudo bin/restore --from=/mnt/backups/openric-workspace-<time>
-    dc exec workspace bin/restore --from=/backups/openric-workspace-<time>
+    sudo bin/restore --from=/mnt/backups/relaric-<time>
+    dc exec relaric bin/restore --from=/backups/relaric-<time>
 
 It refuses a RelaRiC installation that already holds records unless given `--replace`, which keeps the old database as `<name>_before_restore_<time>` and the old files and keys beside them. In order it:
 
@@ -43,7 +43,7 @@ It refuses a RelaRiC installation that already holds records unless given `--rep
 2. takes the site down and makes the database afresh as PostgreSQL's superuser, with pgvector, pg_trgm and unaccent, then restores the dump owned by RelaRiC's own role;
 3. puts back the object store, the signing key and the branding, and takes the backup's application key into `.env` (the whole of the backup's `.env` is left beside it as `.env.from-backup`, to compare);
 4. migrates a backup of an older release up to this one, caches, and brings the site back;
-5. verifies, and fails unless all pass: the audit chain (`workspace:audit:verify`), the object store (`workspace:ocfl:verify`), every file's digest (`workspace:fixity`), and the counts of records, files and audit rows against the manifest.
+5. verifies, and fails unless all pass: the audit chain (`relaric:audit:verify`), the object store (`relaric:ocfl:verify`), every file's digest (`relaric:fixity`), and the counts of records, files and audit rows against the manifest.
 
 On a server the superuser is reached by `sudo -u postgres`; in Docker by `PG_SUPERUSER` and `PG_SUPERPASSWORD`, which the compose file gives the container.
 
@@ -53,7 +53,7 @@ Afterwards, sign in, and check Admin, Operations. The settings in `.env` that ar
 
 At least each quarter, and after any change to these scripts: restore the newest backup onto a fresh install that is not the live one, and keep the record of it here.
 
-1. Install a fresh Workspace: in Docker, with its own project name and port (`docker compose -p restore-drill ... up -d`), or with `bin/install` on a spare server.
+1. Install a fresh RelaRiC: in Docker, with its own project name and port (`docker compose -p restore-drill ... up -d`), or with `bin/install` on a spare server.
 2. Copy the newest backup to it, and run `bin/restore --from=...`.
 3. It passes when `bin/restore` ends with "Restored and verified", the catalogue answers, and an administrator signs in.
 4. Remove the drill's install (`docker compose -p restore-drill down -v`).
@@ -66,8 +66,8 @@ At least each quarter, and after any change to these scripts: restore the newest
 
 ## The demonstration's nightly reset
 
-A public demonstration (`WORKSPACE_DEMO_EMAIL` and `WORKSPACE_DEMO_PASSWORD` set, shown on the sign-in page with full administrator rights) is put back each night to a baseline, after Heratio's demo:
+A public demonstration (`RELARIC_DEMO_EMAIL` and `RELARIC_DEMO_PASSWORD` set, shown on the sign-in page with full administrator rights) is put back each night to a baseline:
 
 - `bin/demo-snapshot` takes the baseline (a `bin/backup` into `storage/app/demo-baseline/`), by hand only, whenever the demonstration data is deliberately changed (a recording session, new showcase content, a release); the baseline is otherwise fixed, so every visitor's change is undone that night.
-- `bin/demo-reset`, from `deploy/cron/openric-workspace-demo-reset` at 02:00, restores it with `bin/restore --discard` and puts the public account back (`workspace:demo:account`). It refuses on an installation that is not a demonstration, without a baseline, or with a baseline from a newer release than the code.
+- `bin/demo-reset`, from `deploy/cron/relaric-demo-reset` at 02:00, restores it with `bin/restore --discard` and puts the public account back (`relaric:demo:account`). It refuses on an installation that is not a demonstration, without a baseline, or with a baseline from a newer release than the code.
 - The public account cannot be changed, disabled or deleted, nor set up for two-factor sign-in, by anyone, so no visitor can take it from the next.

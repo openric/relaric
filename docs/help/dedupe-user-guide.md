@@ -4,7 +4,7 @@ category: Describing
 order: 70
 staff: true
 routes: duplicates.*
-heratio: dedupe-user-guide.md
+adapted_from: dedupe-user-guide.md
 ---
 
 # Finding duplicate descriptions

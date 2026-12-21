@@ -2,11 +2,11 @@
 # =============================================================================
 # bin/install - install RelaRiC on a fresh Ubuntu 24.04 server, from its git clone
 # =============================================================================
-# After Heratio's bin/install: one command, in stages, each skipped when already done, so a stopped run is run again
+# One command, in stages, each skipped when already done, so a stopped run is run again
 # and carries on. It does what INSTALL.md describes step by step, which stays the reference.
 #
-#   git clone https://github.com/openric/relaric.git /usr/share/nginx/openric-workspace-live
-#   cd /usr/share/nginx/openric-workspace-live
+#   git clone https://github.com/openric/relaric.git /usr/share/nginx/relaric
+#   cd /usr/share/nginx/relaric
 #   sudo bin/install --domain=archives.example.org --institution="Riverside Archives" \
 #       --admin-name="Your Name" --admin-email=you@example.org --https
 #
@@ -18,8 +18,8 @@
 #   --base-iri=IRI           where the institution's identifiers start (default https://HOST); chosen once, keep it
 #   --language=TAG           the language names are written in (default en)
 #   --ref=TAG                the release to install (default: the newest tag; --ref=current keeps the checkout)
-#   --db-name=NAME           database and role (default openric_workspace)
-#   --modules=LIST           WORKSPACE_MODULES: experimental modules to offer, or all (MODULES.md; default none)
+#   --db-name=NAME           database and role (default relaric, or the one .env already names)
+#   --modules=LIST           RELARIC_MODULES: experimental modules to offer, or all (MODULES.md; default none)
 #   --https                  take a certificate from Let's Encrypt (certbot) and set secure cookies
 #   --demo                   load the demonstration dataset after installing
 #   --skip-packages          do not apt-get install (they are there already)
@@ -34,7 +34,7 @@
 #    5. Settings       .env from .env.example, the application key, readable by the web server only
 #    6. Folders        storage/ for www-data, the php-fpm drop-in (ProtectSystem=full), upload limits
 #    7. Schema         migrations, the audit signing key, the institution and its administrator
-#    8. Caches         config, routes and views cached; workspace:preflight
+#    8. Caches         config, routes and views cached; relaric:preflight
 #    9. nginx          the site, and with --https its certificate
 #   10. Background     the scheduler's cron entry and the files worker without outside network
 #   11. Scanners       ClamAV's daemon and Siegfried's signatures
@@ -47,7 +47,7 @@
 set -euo pipefail
 
 DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
-DOMAIN="" INSTITUTION="" ADMIN_NAME="" ADMIN_EMAIL="" BASE_IRI="" LANGUAGE=en REF="" DB_NAME=openric_workspace MODULES=""
+DOMAIN="" INSTITUTION="" ADMIN_NAME="" ADMIN_EMAIL="" BASE_IRI="" LANGUAGE=en REF="" DB_NAME="" MODULES=""
 HTTPS=0 DEMO=0 SKIP_PACKAGES=0 SKIP_NGINX=0 NON_INTERACTIVE=0
 PHP=/usr/bin/php8.3
 
@@ -110,6 +110,9 @@ ask ADMIN_NAME "The first administrator's name"
 ask ADMIN_EMAIL "The first administrator's e-mail"
 BASE_IRI="${BASE_IRI:-https://$DOMAIN}"
 [[ "$BASE_IRI" == https://* ]] || die "the base IRI must be https: $BASE_IRI"
+# Run again on an installation that is there, it keeps that installation's database, whatever the default is now.
+if [ -z "$DB_NAME" ] && [ -f "$DIR/.env" ] && [ -n "$(env_get DB_PASSWORD)" ]; then DB_NAME="$(env_get DB_DATABASE)"; fi
+DB_NAME="${DB_NAME:-relaric}"
 [[ "$DB_NAME" =~ ^[a-z_][a-z0-9_]*$ ]] || die "--db-name takes lower-case letters, digits and _"
 ok "$INSTITUTION at https://$DOMAIN, identifiers under $BASE_IRI, code in $DIR owned by $OWNER"
 
@@ -185,8 +188,8 @@ env_set DB_USERNAME "$DB_NAME"
 env_set DB_PASSWORD "$DB_PASS"
 env_set SESSION_SECURE_COOKIE "$([ "$HTTPS" -eq 1 ] && echo true || echo false)"
 env_set QUEUE_CONNECTION database
-env_set WORKSPACE_OPERATORS "$ADMIN_EMAIL"
-[ -n "$MODULES" ] && env_set WORKSPACE_MODULES "$MODULES"
+env_set RELARIC_OPERATORS "$ADMIN_EMAIL"
+[ -n "$MODULES" ] && env_set RELARIC_MODULES "$MODULES"
 [ -n "$(env_get APP_KEY)" ] || "$PHP" "$DIR/artisan" key:generate --force --no-interaction >/dev/null
 chown "$OWNER":www-data "$DIR/.env" && chmod 640 "$DIR/.env"
 ok ".env written; mail is logged until MAIL_* are set (INSTALL.md, step 4)"
@@ -198,14 +201,14 @@ chown -R www-data:www-data "$DIR/storage" "$DIR/bootstrap/cache"
 setfacl -R -m u:www-data:rwx -m u:"$OWNER":rwx "$DIR/storage" "$DIR/bootstrap/cache"
 setfacl -R -d -m u:www-data:rwx -m u:"$OWNER":rwx "$DIR/storage" "$DIR/bootstrap/cache"
 mkdir -p /etc/systemd/system/php8.3-fpm.service.d
-cat > /etc/systemd/system/php8.3-fpm.service.d/openric-workspace-storage.conf <<UNIT
+cat > /etc/systemd/system/php8.3-fpm.service.d/relaric-storage.conf <<UNIT
 # Written by bin/install: Ubuntu's php8.3-fpm runs with ProtectSystem=full, so RelaRiC's storage must be allowed.
 [Service]
 ReadWritePaths=$DIR/storage
 ReadWritePaths=$DIR/bootstrap/cache
 UNIT
-cat > /etc/php/8.3/fpm/conf.d/99-openric-workspace.ini <<INI
-; Written by bin/install: uploads as large as WORKSPACE_MAX_UPLOAD_MB (60).
+cat > /etc/php/8.3/fpm/conf.d/99-relaric.ini <<INI
+; Written by bin/install: uploads as large as RELARIC_MAX_UPLOAD_MB (60).
 upload_max_filesize = 64M
 post_max_size = 64M
 memory_limit = 512M
@@ -216,16 +219,16 @@ ok "storage/ for www-data; php-fpm may write it and take 64 MB uploads"
 # =============================================================================
 say "7/13 Schema, audit key and institution"
 artisan migrate --force --no-interaction
-artisan workspace:audit:create-key --if-missing
+artisan relaric:audit:create-key --if-missing
 if sudo -u postgres psql -tAc "SELECT 1 FROM institutions LIMIT 1" "$DB_NAME" 2>/dev/null | grep -q 1; then
     ok "already installed: an institution exists"
 else
-    artisan workspace:install --no-interaction --institution="$INSTITUTION" --base-iri="$BASE_IRI" \
-        --admin-name="$ADMIN_NAME" --admin-email="$ADMIN_EMAIL" --language="$LANGUAGE" | tee /root/openric-workspace-install.log
-    chmod 600 /root/openric-workspace-install.log
-    ok "the administrator's password is shown above once, and kept in /root/openric-workspace-install.log: note it, then delete that file"
+    artisan relaric:install --no-interaction --institution="$INSTITUTION" --base-iri="$BASE_IRI" \
+        --admin-name="$ADMIN_NAME" --admin-email="$ADMIN_EMAIL" --language="$LANGUAGE" | tee /root/relaric-install.log
+    chmod 600 /root/relaric-install.log
+    ok "the administrator's password is shown above once, and kept in /root/relaric-install.log: note it, then delete that file"
 fi
-if [ "$DEMO" -eq 1 ]; then artisan workspace:demo && ok "demonstration dataset loaded"; fi
+if [ "$DEMO" -eq 1 ]; then artisan relaric:demo && ok "demonstration dataset loaded"; fi
 
 # =============================================================================
 say "8/13 Caches and preflight"
@@ -234,11 +237,11 @@ say "8/13 Caches and preflight"
 WAIVE=""
 [ "$HTTPS" -eq 1 ] || WAIVE="https,cookies"
 [ "$(env_get MAIL_MAILER)" = smtp ] || WAIVE="${WAIVE:+$WAIVE,}mail"
-env_set WORKSPACE_PREFLIGHT_WAIVE "$WAIVE"
-[ -z "$WAIVE" ] || warn "preflight waives $WAIVE until they are set (WORKSPACE_PREFLIGHT_WAIVE in .env)"
+env_set RELARIC_PREFLIGHT_WAIVE "$WAIVE"
+[ -z "$WAIVE" ] || warn "preflight waives $WAIVE until they are set (RELARIC_PREFLIGHT_WAIVE in .env)"
 artisan config:cache >/dev/null && artisan route:cache >/dev/null && artisan view:cache >/dev/null
 ok "config, routes and views cached"
-artisan workspace:preflight || warn "preflight refused the configuration above; put it right before RelaRiC holds anything"
+artisan relaric:preflight || warn "preflight refused the configuration above; put it right before RelaRiC holds anything"
 
 # =============================================================================
 say "9/13 nginx"
@@ -299,12 +302,17 @@ fi
 
 # =============================================================================
 say "10/13 Scheduler and files worker"
-sed "s|/usr/share/nginx/openric-workspace-live|$DIR|g" "$DIR/deploy/cron/openric-workspace" > /etc/cron.d/openric-workspace
-chown root:root /etc/cron.d/openric-workspace && chmod 0644 /etc/cron.d/openric-workspace
+# Their names until version 1.4.5: left in place, this installation's scheduler and worker would run twice.
+if grep -qsF "$DIR/artisan" /etc/cron.d/openric-workspace; then rm -f /etc/cron.d/openric-workspace; fi
+if grep -qsF "WorkingDirectory=$DIR" /etc/systemd/system/openric-workspace-files.service; then
+    systemctl disable --now --quiet openric-workspace-files; rm -f /etc/systemd/system/openric-workspace-files.service
+fi
+sed "s|/usr/share/nginx/relaric|$DIR|g" "$DIR/deploy/cron/relaric" > /etc/cron.d/relaric
+chown root:root /etc/cron.d/relaric && chmod 0644 /etc/cron.d/relaric
 ok "the scheduler runs each minute as www-data"
-sed "s|/usr/share/nginx/openric-workspace-live|$DIR|g" "$DIR/deploy/systemd/openric-workspace-files.service" > /etc/systemd/system/openric-workspace-files.service
-systemctl daemon-reload && systemctl enable --now --quiet openric-workspace-files
-env_set WORKSPACE_FILES_WORKER true
+sed "s|/usr/share/nginx/relaric|$DIR|g" "$DIR/deploy/systemd/relaric-files.service" > /etc/systemd/system/relaric-files.service
+systemctl daemon-reload && systemctl enable --now --quiet relaric-files
+env_set RELARIC_FILES_WORKER true
 artisan config:cache >/dev/null
 ok "the files worker runs converters with no outside network"
 
@@ -313,7 +321,7 @@ say "11/13 ClamAV and Siegfried"
 if systemctl list-unit-files clamav-daemon.service >/dev/null 2>&1; then
     systemctl enable --now --quiet clamav-daemon && ok "ClamAV's daemon (it loads its signatures in a few minutes)"
 else
-    env_set WORKSPACE_VIRUS_SCANNER ""; artisan config:cache >/dev/null
+    env_set RELARIC_VIRUS_SCANNER ""; artisan config:cache >/dev/null
     warn "no ClamAV: uploads are kept as not scanned"
 fi
 if command -v sf >/dev/null; then sudo -u www-data sf -update >/dev/null 2>&1 && ok "Siegfried's PRONOM signatures" || warn "sf -update failed"; fi
@@ -322,8 +330,8 @@ if command -v sf >/dev/null; then sudo -u www-data sf -update >/dev/null 2>&1 &&
 say "12/13 Check"
 CODE="$(curl -s -o /dev/null -w '%{http_code}' -H "Host: $DOMAIN" http://127.0.0.1/sign-in || true)"
 [ "$CODE" = 200 ] || [ "$CODE" = 301 ] || [ "$CODE" = 302 ] && ok "the sign-in page answers ($CODE)" || warn "the sign-in page answered $CODE"
-artisan workspace:audit:verify && ok "audit chain"
-artisan workspace:ocfl:verify && ok "object store"
+artisan relaric:audit:verify && ok "audit chain"
+artisan relaric:ocfl:verify && ok "object store"
 
 # =============================================================================
 say "13/13 Done"

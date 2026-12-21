@@ -79,7 +79,7 @@ class AuditLog
     private static function action(string $iri): string
     {
         return self::$actions[$iri] ??= Concept::where('iri', $iri)->value('id')
-            ?? throw new RuntimeException("audit action $iri is not loaded; run workspace:install or import the audit-action vocabulary");
+            ?? throw new RuntimeException("audit action $iri is not loaded; run relaric:install or import the audit-action vocabulary");
     }
 
     private static function encode(?array $values): ?string

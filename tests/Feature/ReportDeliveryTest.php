@@ -82,9 +82,9 @@ class ReportDeliveryTest extends TestCase
         $this->assertTrue($schedule->next_run_at->isFuture());
 
         // Not yet due, nothing is made; once due, it is made, kept and sent, and the next run moves on a week.
-        $this->artisan('workspace:reports:run-scheduled')->expectsOutputToContain('0 scheduled reports made')->assertSuccessful();
+        $this->artisan('relaric:reports:run-scheduled')->expectsOutputToContain('0 scheduled reports made')->assertSuccessful();
         $schedule->update(['next_run_at' => now()->subMinute()]);
-        $this->artisan('workspace:reports:run-scheduled')->expectsOutputToContain('1 scheduled reports made, 0 failed')->assertSuccessful();
+        $this->artisan('relaric:reports:run-scheduled')->expectsOutputToContain('1 scheduled reports made, 0 failed')->assertSuccessful();
         $archive = ReportArchive::firstOrFail();
         $this->assertSame(['xlsx', $schedule->id, 1], [$archive->format, $archive->schedule_id, $archive->entities]);
         Storage::disk('local')->assertExists($archive->path);

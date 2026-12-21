@@ -3,7 +3,7 @@ title: Describing authority records
 category: Describing
 order: 20
 routes: agents.*
-heratio: actor-manage-user-guide.md
+adapted_from: actor-manage-user-guide.md
 ---
 
 # Describing authority records

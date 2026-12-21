@@ -234,7 +234,7 @@ class OperationsTest extends TestCase
 
         // Pruned once not seen for the retention period.
         DB::table('error_log')->where('id', $row->id)->update(['last_seen_at' => now()->subDays(91)]);
-        $this->artisan('workspace:errors:prune')->assertSuccessful();
+        $this->artisan('relaric:errors:prune')->assertSuccessful();
         $this->assertNull(DB::table('error_log')->find($row->id));
         $this->assertSame(1, DB::table('error_log')->count());
     }
@@ -257,7 +257,7 @@ class OperationsTest extends TestCase
         $this->actingAs($this->admin)->get(route('fixity.schedules'))->assertOk()->assertSee('Everything');
         $this->actingAs($this->admin)->get(route('fixity.run', $run))->assertOk()->assertSee('scan.png');
         $this->actingAs($this->admin)->get(route('fixity.failures'))->assertOk()->assertSee('None.');
-        $this->assertSame(0, $this->artisan('workspace:fixity')->run());
+        $this->assertSame(0, $this->artisan('relaric:fixity')->run());
     }
 
     public function test_encrypted_fields_are_encrypted_again_with_a_new_application_key(): void
@@ -270,7 +270,7 @@ class OperationsTest extends TestCase
         config(['app.key' => $new, 'app.previous_keys' => [$old]]);
         app()->forgetInstance('encrypter');
         Crypt::clearResolvedInstance('encrypter');
-        $this->artisan('workspace:keys:reencrypt')->expectsOutputToContain('values encrypted again, 0 not opened')->assertSuccessful();
+        $this->artisan('relaric:keys:reencrypt')->expectsOutputToContain('values encrypted again, 0 not opened')->assertSuccessful();
         $after = DB::table('vendors')->where('id', $vendor->id)->value('bank_account_number');
         $this->assertNotSame($before, $after);
         config(['app.previous_keys' => []]);

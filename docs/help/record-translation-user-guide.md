@@ -2,7 +2,7 @@
 title: Translating a description
 category: Describing
 order: 80
-heratio: record-translation-user-guide.md
+adapted_from: record-translation-user-guide.md
 ---
 
 # Translating a description

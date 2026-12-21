@@ -3,7 +3,7 @@
 What an installation offers, module by module, for a first institutional deployment. Made on 9 November 2026 after the external audit of 8 November (finding F08), which asked for each release to say what is supported, what is experimental and what is off, and for what is not supported to be off unless chosen.
 
 - **Supported**: the archives work V1.0 is for (ROADMAP.md, Releases): accession, arrangement, description, authorities, digital objects, controlled publication, import and export, monitoring. Always on. Under test in every release, and part of what an outside archivist and security tester are asked to sign off.
-- **Experimental**: built, tested and copied from Heratio, but beyond V1.0, or depending on an outside service or on demand not yet shown. **Off unless the installation names it** in `WORKSPACE_MODULES` (comma-separated, or `all`). An experimental module that is off is not there: its addresses answer 404, and it leaves the menus and the pages that link to it (`App\Support\Modules`, `App\Http\Middleware\RequireModule`).
+- **Experimental**: built and tested, but beyond V1.0, or depending on an outside service or on demand not yet shown. **Off unless the installation names it** in `RELARIC_MODULES` (comma-separated, or `all`). An experimental module that is off is not there: its addresses answer 404, and it leaves the menus and the pages that link to it (`App\Support\Modules`, `App\Http\Middleware\RequireModule`).
 - **Own switch**: modules that were already off until something is given, a key, an address or a choice. They keep their own switch.
 
 Turning an experimental module off hides it; it never deletes what was made with it. Its scheduled commands still run and find nothing new to do. The test suite and the accessibility check run with `all`.
@@ -26,9 +26,9 @@ Turning an experimental module off hides it; it never deletes what was made with
 
 An address of a module that is not offered answers 404, as if it did not exist. Which module an address belongs to is decided by its route's name (`app/Support/Modules.php`); every route has a name, and one without is not offered at all. `ModulesTest` checks that every experimental address answers 404 with no module offered, and that no controller serves two modules, or a module and the supported core, unless that split has been reviewed.
 
-| `WORKSPACE_MODULES` name | What it is | Why it is experimental |
+| `RELARIC_MODULES` name | What it is | Why it is experimental |
 |---|---|---|
-| `research` | Reading rooms, researchers and their registration, bookings, reproductions, research projects and the rest of Heratio's ahg-research (phase 19) | The largest module (about 80,000 lines of Heratio), beyond V1.0; no institution has asked for it yet |
+| `research` | Reading rooms, researchers and their registration, bookings, reproductions, research projects and the rest of the research services (phase 19) | The largest module (about 80,000 lines), beyond V1.0; no institution has asked for it yet |
 | `repatriation` | Repatriation claims, their dialogue, the public register and lodging (phase 17d2) | Needs an institution's policy before a claim is accepted publicly |
 | `heritage` | Heritage at risk and displaced heritage (phase 17d3) | Network registers that depend on federation peers |
 | `scholarship` | Discoveries, research leads, the languages of the collection, community transcriptions and translations (phase 17d4) | Public contributions need moderation an institution must staff |
@@ -51,12 +51,12 @@ An address of a module that is not offered answers 404, as if it did not exist. 
 | Module | Off until |
 |---|---|
 | AI: OCR, names, summaries, condition, translation, subjects, search by meaning, the assistant, the AI register (phase 17) | The installation has `AI_GATEWAY_KEY` and the institution switches AI on in Admin, AI; the public assistant also needs "Offer it in the public catalogue" |
-| SPARQL and Sparnatural (phase 16e) | `WORKSPACE_SPARQL_URL` names the Fuseki dataset |
+| SPARQL and Sparnatural (phase 16e) | `RELARIC_SPARQL_URL` names the Fuseki dataset |
 | Single sign-on (phase 12b) | An identity provider is added in Admin, Sign-in settings |
 | WhatsApp staff notices | `WHATSAPP_ENABLED=true`, once Meta approves the template |
 | Jurisdiction packs | Chosen in Settings |
-| The virus scanner | On by default (`clamdscan`); `WORKSPACE_VIRUS_SCANNER=` empty turns it off, for development only |
+| The virus scanner | On by default (`clamdscan`); `RELARIC_VIRUS_SCANNER=` empty turns it off, for development only |
 
 ## The demonstration instance
 
-workspace.openric.org runs with `WORKSPACE_MODULES=all`, as a demonstration of everything, on synthetic data. A first institution starts with none named, and names each module it decides to take on.
+demo.relaric.com runs with `RELARIC_MODULES=all`, as a demonstration of everything, on synthetic data. A first institution starts with none named, and names each module it decides to take on.

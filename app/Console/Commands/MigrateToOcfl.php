@@ -22,7 +22,7 @@ use Illuminate\Support\Facades\DB;
 
 class MigrateToOcfl extends Command
 {
-    protected $signature = 'workspace:ocfl:migrate {--keep-old : leave the old layout in place}';
+    protected $signature = 'relaric:ocfl:migrate {--keep-old : leave the old layout in place}';
 
     protected $description = 'Move the files kept before OCFL into OCFL objects, then remove the old layout';
 

@@ -21,7 +21,7 @@ use Illuminate\Console\Command;
 
 class ReadFiles extends Command
 {
-    protected $signature = 'workspace:files:read {--as= : the email address of the account the proposals come from}';
+    protected $signature = 'relaric:files:read {--as= : the email address of the account the proposals come from}';
 
     protected $description = 'Queue the embedded metadata of every master never read, and the text of every PDF never read';
 

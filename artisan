@@ -6,6 +6,9 @@ use Symfony\Component\Console\Input\ArgvInput;
 
 define('LARAVEL_START', microtime(true));
 
+// The commands were workspace:... until version 1.4.5: a cron line or script that still says so runs the same command.
+$_SERVER['argv'] = preg_replace('/^workspace:(?=[a-z])/', 'relaric:', $_SERVER['argv']);
+
 // Register the Composer autoloader...
 require __DIR__.'/vendor/autoload.php';
 

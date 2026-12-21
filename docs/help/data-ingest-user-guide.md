@@ -3,7 +3,7 @@ title: Importing
 category: Import and export
 order: 10
 routes: imports.*
-heratio: data-ingest-user-guide.md
+adapted_from: data-ingest-user-guide.md
 ---
 
 # Importing

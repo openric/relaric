@@ -3,7 +3,7 @@ title: Working with concepts
 category: Describing
 order: 45
 routes: concepts.*
-heratio: term-taxonomy-user-guide.md
+adapted_from: term-taxonomy-user-guide.md
 ---
 
 # Working with concepts

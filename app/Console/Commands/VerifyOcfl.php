@@ -11,7 +11,7 @@ use Illuminate\Console\Command;
 
 class VerifyOcfl extends Command
 {
-    protected $signature = 'workspace:ocfl:verify';
+    protected $signature = 'relaric:ocfl:verify';
 
     protected $description = 'Check the OCFL storage root and every object in it: inventories, sidecars, versions and content digests';
 

@@ -4,7 +4,7 @@ category: Describing
 order: 60
 staff: true
 routes: custom-fields.*
-heratio: custom-fields-user-guide.md
+adapted_from: custom-fields-user-guide.md
 ---
 
 # Own fields and form templates
@@ -40,9 +40,9 @@ Each template applies where its assignments say: to a level of description, a re
 
 An administrator can copy your own fields and form templates to another RelaRiC installation, or keep a copy, from the server's command line:
 
-    php artisan workspace:forms:export forms.json
-    php artisan workspace:forms:import forms.json --as=admin@example.org --dry-run
-    php artisan workspace:forms:import forms.json --as=admin@example.org
+    php artisan relaric:forms:export forms.json
+    php artisan relaric:forms:import forms.json --as=admin@example.org --dry-run
+    php artisan relaric:forms:import forms.json --as=admin@example.org
 
 `--dry-run` lists what would be created and what clashes, and changes nothing. Nothing already there is overwritten: a field whose key is taken, or a template whose name is taken, is left out and named in the list. Add `--rename` to bring in a template whose name is taken as "name (imported)". A field tied to a vocabulary comes in only where that vocabulary is installed, and a template that shows a field neither installation has is left out.
 

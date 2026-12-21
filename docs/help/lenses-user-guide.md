@@ -11,7 +11,7 @@ A search finds records by their words. A lens finds what is connected: start fro
 
 A lens changes nothing in the catalogue. It shows each reader only what they may read, whoever made it.
 
-Lenses are an experimental module. Where the menu has no **Manage, Lenses**, the installation has not switched it on (`WORKSPACE_MODULES`, the name is `lenses`).
+Lenses are an experimental module. Where the menu has no **Manage, Lenses**, the installation has not switched it on (`RELARIC_MODULES`, the name is `lenses`).
 
 ## Making one
 

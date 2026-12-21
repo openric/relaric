@@ -3,7 +3,7 @@ title: Research projects
 category: Research and the reading room
 order: 40
 routes: research.*
-heratio: research-user-guide.md
+adapted_from: research-user-guide.md
 ---
 
 # Research projects

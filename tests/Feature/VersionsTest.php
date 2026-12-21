@@ -100,9 +100,9 @@ class VersionsTest extends TestCase
         $holder = app(RepositoryService::class)->create($this->institution, 'Riverside Archives', 'en', 'RA');
         app(RecordService::class)->create($this->institution, self::LEVEL.'fonds', 'Council records', 'en', null, $holder, 'C');
         EntityVersion::query()->delete();
-        Artisan::call('workspace:versions:capture');
+        Artisan::call('relaric:versions:capture');
         $this->assertSame(1, EntityVersion::count());
-        Artisan::call('workspace:versions:capture');
+        Artisan::call('relaric:versions:capture');
         $this->assertSame(1, EntityVersion::count(), 'captured once');
     }
 }

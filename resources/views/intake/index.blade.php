@@ -7,8 +7,8 @@
     <h1>{{ __('Intake') }}</h1>
     @if(session('status'))<p role="status">{{ session('status') }}</p>@endif
     @if($errors->any())<p class="error" role="alert">{{ $errors->first() }}</p>@endif
-    <p>{{ __('A watched folder takes in what is dropped in it, every minute: a CSV, spreadsheet, ZIP or EAD file is imported with the folder\'s settings; a BagIt bag is checked and its files taken in; any other file becomes a record, with the files of the same name and a Heratio scan sidecar beside it. An FTP or SFTP account kept to such a folder is how files arrive from outside. Scanners may also post to the scan API with a key that may write.') }}</p>
-    <p class="meta">{{ $root ? __('Intake root on the server: :root', ['root' => $root]) : __('The installation has no intake root (WORKSPACE_INTAKE_ROOT), so no folder can be watched yet.') }}</p>
+    <p>{{ __('A watched folder takes in what is dropped in it, every minute: a CSV, spreadsheet, ZIP or EAD file is imported with the folder\'s settings; a BagIt bag is checked and its files taken in; any other file becomes a record, with the files of the same name and a scan sidecar beside it. An FTP or SFTP account kept to such a folder is how files arrive from outside. Scanners may also post to the scan API with a key that may write.') }}</p>
+    <p class="meta">{{ $root ? __('Intake root on the server: :root', ['root' => $root]) : __('The installation has no intake root (RELARIC_INTAKE_ROOT), so no folder can be watched yet.') }}</p>
 
     <h2>{{ __('Watched folders') }}</h2>
     @forelse($folders as $f)

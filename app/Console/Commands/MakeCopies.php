@@ -18,7 +18,7 @@ use Illuminate\Console\Command;
 
 class MakeCopies extends Command
 {
-    protected $signature = 'workspace:copies';
+    protected $signature = 'relaric:copies';
 
     protected $description = 'Make the reference copy and thumbnail of every kept master that has none';
 

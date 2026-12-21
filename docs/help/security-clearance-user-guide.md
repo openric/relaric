@@ -4,7 +4,7 @@ category: Rights and access
 order: 40
 staff: true
 routes: clearance.*
-heratio: security-clearance-user-guide.md
+adapted_from: security-clearance-user-guide.md
 ---
 
 # Security clearance

@@ -3,12 +3,12 @@ title: Offline catalogues
 category: Import and export
 order: 35
 routes: offline-catalogues.*
-heratio: portable-export-user-guide.md
+adapted_from: portable-export-user-guide.md
 ---
 
 # Offline catalogues
 
-An offline catalogue is your catalogue, or part of it, in one ZIP file that opens with a double-click. No internet, server or installation is needed: unzip it on a USB stick, a disc or a reading-room computer and open `index.html` in any recent browser. It comes from Heratio's portable export.
+An offline catalogue is your catalogue, or part of it, in one ZIP file that opens with a double-click. No internet, server or installation is needed: unzip it on a USB stick, a disc or a reading-room computer and open `index.html` in any recent browser.
 
 Making one needs the permission **Make offline catalogues**, which administrators and editors hold. Open **Import and export**, then **Offline catalogues**.
 

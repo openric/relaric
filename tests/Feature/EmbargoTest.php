@@ -240,7 +240,7 @@ class EmbargoTest extends TestCase
         $this->assertSame(['warned' => 0, 'ended' => 0], $embargoes->process($today->addDays(42)));
         Mail::assertQueued(EmbargoMail::class, fn ($m) => $m->event === 'ending');
         Mail::assertQueued(EmbargoMail::class, fn ($m) => $m->event === 'ended');
-        $this->artisan('workspace:embargoes')->assertSuccessful();
+        $this->artisan('relaric:embargoes')->assertSuccessful();
     }
 
     public function test_an_embargo_is_reviewed_on_its_day_as_heratio_lists_them(): void

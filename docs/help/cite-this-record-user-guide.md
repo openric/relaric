@@ -3,7 +3,7 @@ title: Citing a record
 category: Search and discovery
 order: 40
 routes: cite
-heratio: cite-this-record-user-guide.md
+adapted_from: cite-this-record-user-guide.md
 ---
 
 # Citing a record

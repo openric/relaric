@@ -36,7 +36,7 @@ use Throwable;
 
 class Demo extends Command
 {
-    protected $signature = 'workspace:demo
+    protected $signature = 'relaric:demo
         {--password= : The password the demonstration accounts sign in with (at least 12 characters)}';
 
     protected $description = 'Load the synthetic V0.1 demonstration dataset (the Riverside Parish Council papers) into the installation';
@@ -47,7 +47,7 @@ class Demo extends Command
     {
         $institution = Institution::orderBy('created_at')->first();
         if ($institution === null) {
-            $this->error('Install RelaRiC first: php artisan workspace:install.');
+            $this->error('Install RelaRiC first: php artisan relaric:install.');
 
             return self::FAILURE;
         }

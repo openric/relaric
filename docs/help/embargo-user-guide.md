@@ -3,7 +3,7 @@ title: Embargoes
 category: Rights and access
 order: 20
 routes: embargoes.*, records.embargoes.*
-heratio: embargo-user-guide.md
+adapted_from: embargo-user-guide.md
 ---
 
 # Embargoes

@@ -4,7 +4,7 @@ category: Preservation
 order: 10
 staff: true
 routes: preservation.*
-heratio: dp-digital-preservation-overview.md
+adapted_from: dp-digital-preservation-overview.md
 ---
 
 # Digital preservation

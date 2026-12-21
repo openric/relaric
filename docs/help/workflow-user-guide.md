@@ -4,7 +4,7 @@ category: Records management and workflow
 order: 20
 staff: true
 routes: workflow.*
-heratio: workflow-user-guide.md
+adapted_from: workflow-user-guide.md
 ---
 
 # Workflows

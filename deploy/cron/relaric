@@ -1,0 +1,14 @@
+# RelaRiC - the Laravel scheduler, which runs the background jobs (roadmap phase 5).
+#
+# Install on the live host as root:
+#   cp deploy/cron/relaric /etc/cron.d/relaric
+#   chown root:root /etc/cron.d/relaric && chmod 0644 /etc/cron.d/relaric
+#
+# Runs as www-data, which owns storage/ and can read the audit signing key; artisan run
+# as root would leave files under storage/ that the web server cannot write.
+
+SHELL=/bin/bash
+PATH=/usr/local/sbin:/usr/local/bin:/sbin:/bin:/usr/sbin:/usr/bin
+MAILTO=""
+
+* * * * * www-data flock -n /run/lock/relaric-schedule.lock -c '/usr/bin/php8.3 /usr/share/nginx/relaric/artisan schedule:run >> /usr/share/nginx/relaric/storage/logs/schedule.log 2>&1'

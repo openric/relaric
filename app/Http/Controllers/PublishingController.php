@@ -25,7 +25,7 @@ class PublishingController extends Controller
 
     /**
      * RFC 9116 security.txt (audit of 4 December 2026): where to report a security problem with this installation.
-     * The contact is the institution's own (WORKSPACE_SECURITY_CONTACT, a mailto: or https: address), else the Workspace
+     * The contact is the institution's own (RELARIC_SECURITY_CONTACT, a mailto: or https: address), else the Workspace
      * project's private advisory form; Expires is always a year ahead, so the file never goes stale.
      */
     public function securityTxt(): Response

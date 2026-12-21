@@ -99,7 +99,7 @@ class Compliance
         $classified = DB::table('record_disposal_classes')->whereIn('record_resource_id', (clone $records)->select('id'))->count();
         $placed = DB::table('file_plan_placements')->whereIn('record_resource_id', (clone $records)->select('id'))->count();
         $share = fn (int $n) => $recordCount ? $n / $recordCount : 0;
-        $auditIntact = rescue(fn () => Artisan::call('workspace:audit:verify') === 0, false, false);
+        $auditIntact = rescue(fn () => Artisan::call('relaric:audit:verify') === 0, false, false);
         $approvedSchedule = $status(DB::table('retention_schedules')->where('institution_id', $i), 'retention-schedule-status', 'approved')->exists();
         $vitalOverdue = DB::table('vital_records')->whereIn('record_resource_id', (clone $records)->select('id'))->where('is_active', true)->where('next_review_on', '<', now()->toDateString())->count();
         $withCreator = DB::table('relations as r')->join('concepts as t', 't.id', '=', 'r.relation_type_id')->where('r.institution_id', $i)->where('r.source_table', 'record_resources')

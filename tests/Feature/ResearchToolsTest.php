@@ -177,9 +177,9 @@ class ResearchToolsTest extends TestCase
         app(SearchIndex::class)->flush();
         $this->actingAs($this->reader)->get(route('research.searches.step', [$search, 'diff']))->assertOk()->assertSee('Plans of the bridge');
 
-        $this->artisan('workspace:saved-search-alerts')->expectsOutputToContain('1 owners told')->assertSuccessful();
+        $this->artisan('relaric:saved-search-alerts')->expectsOutputToContain('1 owners told')->assertSuccessful();
         $this->assertSame([1, 2, 1, true], [SearchAlertLogEntry::sole()->previous_count, SearchAlertLogEntry::sole()->new_count, SearchAlertLogEntry::sole()->new_items_count, SearchAlertLogEntry::sole()->notification_sent]);
-        $this->artisan('workspace:saved-search-alerts')->assertSuccessful();
+        $this->artisan('relaric:saved-search-alerts')->assertSuccessful();
         $this->assertSame(1, SearchAlertLogEntry::count(), 'weekly: not again the next day');
         $this->actingAs($this->reader)->post(route('research.searches.step', [$search, 'snapshot']))->assertSessionHas('status', 'The snapshot holds 2 results.');
         $this->actingAs($this->admin)->get(route('research.searches.step', [$search, 'diff']))->assertNotFound();

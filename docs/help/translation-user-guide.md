@@ -4,7 +4,7 @@ category: AI assistance
 order: 50
 staff: true
 routes: records.translate, records.translate.start, translation.*
-heratio: translation-user-guide.md
+adapted_from: translation-user-guide.md
 ---
 
 # Translating descriptions and the interface
@@ -36,7 +36,7 @@ An element that already has a value in the language translated into is left alon
 
 The institution's wording is shown only to its own staff and on its own public catalogue. Another institution on the same installation keeps RelaRiC's wording, or its own.
 
-## Compared with Heratio
+## Drafts and interface strings
 
-- **Drafts.** Heratio keeps machine translations as drafts in a table of their own, applied or rejected. In RelaRiC they are proposals, so they are reviewed in the same queue as every other proposal and each names its receipt.
-- **Interface strings.** Heratio's are set for the whole installation. In RelaRiC each institution sets its own.
+- **Drafts.** Machine translations are proposals, so they are reviewed in the same queue as every other proposal and each names its receipt.
+- **Interface strings.** Each institution sets its own.

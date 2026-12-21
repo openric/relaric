@@ -49,7 +49,7 @@ class IntakeController extends Controller
             'level' => ['required', 'string', 'max:64'], 'user_id' => ['required', 'uuid'], 'auto_commit' => ['nullable', 'boolean'], 'is_enabled' => ['nullable', 'boolean']]);
         $fail = fn (string $message) => back()->withInput()->withErrors(['intake' => $message]);
         if (WatchFolders::resolve($data['path']) === null) {
-            return $fail(WatchFolders::root() === null ? __('The installation has no intake root (WORKSPACE_INTAKE_ROOT); ask who runs the server.')
+            return $fail(WatchFolders::root() === null ? __('The installation has no intake root (RELARIC_INTAKE_ROOT); ask who runs the server.')
                 : __('Name a folder that exists under the intake root, relative to it.'));
         }
         $repository = Repository::where('institution_id', $institution)->whereNull('deleted_at')->find($data['repository_id']) ?? abort(404);

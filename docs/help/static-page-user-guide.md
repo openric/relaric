@@ -4,7 +4,7 @@ category: Public site
 order: 10
 staff: true
 routes: site.pages*
-heratio: static-page-user-guide.md
+adapted_from: static-page-user-guide.md
 ---
 
 # Static pages

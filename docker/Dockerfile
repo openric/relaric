@@ -1,7 +1,7 @@
 # =============================================================================
 # RelaRiC - one image: nginx, PHP 8.3-FPM, the scheduler and a queue worker, under supervisord
 #
-# After Heratio's docker/Dockerfile, on Ubuntu 24.04 rather than Debian, so the packages are those INSTALL.md and
+# On Ubuntu 24.04, so the packages are those INSTALL.md and
 # bin/install name (and pg_dump is PostgreSQL 16's, as the database is). Composer runs at build time; the database
 # schema, the audit key and the first institution are made at first boot by docker/init.sh, which is idempotent.
 # The database is its own container (docker/docker-compose.yml).
@@ -39,7 +39,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
 
 COPY --from=composer:2 /usr/bin/composer /usr/bin/composer
 
-WORKDIR /var/www/openric-workspace
+WORKDIR /var/www/relaric
 
 # The lock first, so a change to the code alone does not install the packages again.
 COPY composer.json composer.lock ./
@@ -52,14 +52,14 @@ RUN composer dump-autoload --optimize --no-dev --no-interaction \
     && chown -R www-data:www-data storage bootstrap/cache
 
 COPY docker/nginx.conf /etc/nginx/sites-available/default
-COPY docker/php-fpm.conf /etc/php/8.3/fpm/pool.d/zz-openric-workspace.conf
-COPY docker/php.ini /etc/php/8.3/fpm/conf.d/99-openric-workspace.ini
-COPY docker/php.ini /etc/php/8.3/cli/conf.d/99-openric-workspace.ini
-COPY docker/supervisord.conf /etc/supervisor/conf.d/openric-workspace.conf
-COPY docker/init.sh /usr/local/bin/openric-workspace-init
-COPY docker/entrypoint.sh /usr/local/bin/openric-workspace-entrypoint
-RUN chmod +x /usr/local/bin/openric-workspace-init /usr/local/bin/openric-workspace-entrypoint \
-    && mkdir -p /run/php /var/lib/openric-workspace
+COPY docker/php-fpm.conf /etc/php/8.3/fpm/pool.d/zz-relaric.conf
+COPY docker/php.ini /etc/php/8.3/fpm/conf.d/99-relaric.ini
+COPY docker/php.ini /etc/php/8.3/cli/conf.d/99-relaric.ini
+COPY docker/supervisord.conf /etc/supervisor/conf.d/relaric.conf
+COPY docker/init.sh /usr/local/bin/relaric-init
+COPY docker/entrypoint.sh /usr/local/bin/relaric-entrypoint
+RUN chmod +x /usr/local/bin/relaric-init /usr/local/bin/relaric-entrypoint \
+    && mkdir -p /run/php /var/lib/relaric
 
 LABEL org.opencontainers.image.title="RelaRiC" \
       org.opencontainers.image.source="https://github.com/openric/relaric" \
@@ -67,5 +67,5 @@ LABEL org.opencontainers.image.title="RelaRiC" \
 
 EXPOSE 80
 HEALTHCHECK --interval=30s --timeout=5s --start-period=120s --retries=5 CMD curl -fsS http://127.0.0.1/up || exit 1
-ENTRYPOINT ["/usr/local/bin/openric-workspace-entrypoint"]
+ENTRYPOINT ["/usr/local/bin/relaric-entrypoint"]
 CMD ["/usr/bin/supervisord", "-n", "-c", "/etc/supervisor/supervisord.conf"]

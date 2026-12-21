@@ -4,7 +4,7 @@ category: Administration
 order: 30
 staff: true
 routes: settings.*
-heratio: settings-user-guide.md
+adapted_from: settings-user-guide.md
 ---
 
 # Settings

@@ -1,12 +1,12 @@
 # Archivist's pack
 
-For a working archivist who has not used the OpenRiC Workspace before and is asked whether it can hold their institution's descriptions. Prepared on 4 December 2026 for roadmap R1. It is the human half of `governance/V0.1-ACCEPTANCE-SCRIPT.md`: that script lists the eleven steps and the evidence for each; this pack is what you need to do them, in a day and a half, with a witness beside you.
+For a working archivist who has not used RelaRiC before and is asked whether it can hold their institution's descriptions. Prepared on 4 December 2026 for roadmap R1. It is the human half of `governance/V0.1-ACCEPTANCE-SCRIPT.md`: that script lists the eleven steps and the evidence for each; this pack is what you need to do them, in a day and a half, with a witness beside you.
 
-We are not asking you to learn the Workspace first. Come to it as you would to a new system at a new post. Where you cannot see how to do something, the Workspace has failed, not you. Say so, and ask the witness to note it.
+We are not asking you to learn RelaRiC first. Come to it as you would to a new system at a new post. Where you cannot see how to do something, RelaRiC has failed, not you. Say so, and ask the witness to note it.
 
 ## Before the day
 
-You need a Workspace installed by someone other than its developers (`INSTALLER-PACK.md`), with the demonstration dataset loaded (`php artisan workspace:demo`). That gives a synthetic parish council's papers, marked "(synthetic)" in every title, and two accounts besides the administrator's: `archivist@demo.invalid`, who may describe, and `reader@demo.invalid`, who may only read. The installer tells you the password. Ask for a second administrator account in your own name too, since step 7 needs two people.
+You need a RelaRiC installed by someone other than its developers (`INSTALLER-PACK.md`), with the demonstration dataset loaded (`php artisan relaric:demo`). That gives a synthetic parish council's papers, marked "(synthetic)" in every title, and two accounts besides the administrator's: `archivist@demo.invalid`, who may describe, and `reader@demo.invalid`, who may only read. The installer tells you the password. Ask for a second administrator account in your own name too, since step 7 needs two people.
 
 Bring, if you can, a real but non-confidential example from your own holdings: a small series with a creator that changed its name, a few scans, and a finding aid in EAD or a spreadsheet. Your own material finds more than ours does. Bring nothing that is closed, personal or under embargo.
 
@@ -55,9 +55,9 @@ Use your profession's words, not ours. "The system has no place for a former nam
 
 ## Your report
 
-One dated page or two, signed by you and the witness, with: the steps done and not done; for each defect, what you were doing, what you expected and what happened, and whether it would stop you using the Workspace, slow you, or merely annoy you; what you would need before your institution put its only copy of a description in it; and anything it does better than what you use now. The witness adds the evidence and the steps to repeat each defect.
+One dated page or two, signed by you and the witness, with: the steps done and not done; for each defect, what you were doing, what you expected and what happened, and whether it would stop you using RelaRiC, slow you, or merely annoy you; what you would need before your institution put its only copy of a description in it; and anything it does better than what you use now. The witness adds the evidence and the steps to repeat each defect.
 
-Send it as an issue on https://github.com/openric/workspace titled "Archivist acceptance report" with the date, or to the address in `SECURITY.md` if you would rather it were not public. We will answer each defect in the issue, and publish your name only if you agree.
+Send it as an issue on https://github.com/openric/relaric titled "Archivist acceptance report" with the date, or to the address in `SECURITY.md` if you would rather it were not public. We will answer each defect in the issue, and publish your name only if you agree.
 
 ## What this pack does not ask
 

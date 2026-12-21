@@ -5,6 +5,6 @@
     <h1>{{ __('How 3D models are shown') }}</h1>
     @if(session('status'))<p role="status">{{ session('status') }}</p>@endif
     @if($errors->any())<div class="error" role="alert">@foreach($errors->all() as $e)<p>{{ $e }}</p>@endforeach</div>@endif
-    <p>{{ __('The institution\'s defaults. A model may change any of them on its own page; left empty here, each is as Heratio shows a model.') }}</p>
+    <p>{{ __('The institution\'s defaults. A model may change any of them on its own page; left empty here, each keeps RelaRiC\'s own default.') }}</p>
     @include('models._settings', ['action' => route('models.defaults.save'), 'own' => $own, 'effective' => \App\Files\ModelViews::DEFAULTS, 'placements' => $placements])
 @endsection

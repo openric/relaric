@@ -8,21 +8,21 @@
 #   schema         migrations, at every start (a new image brings its own)
 #   audit key      made once, in storage/keys (the storage volume)
 #   institution    made once, unless the database already has one (a restore); then the marker in the state volume
-#   caches         config, routes and views; workspace:preflight
+#   caches         config, routes and views; relaric:preflight
 #
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
 set -euo pipefail
-cd /var/www/openric-workspace
+cd /var/www/relaric
 
-STATE=/var/lib/openric-workspace
+STATE=/var/lib/relaric
 MARKER="$STATE/installed"
 web() { gosu www-data "$@"; }
 artisan() { web php artisan "$@"; }
 say() { echo "[init] $*"; }
 
 # A value from the public example is not a secret: refuse to start on one.
-for name in DB_PASSWORD WORKSPACE_INSTALL_PASSWORD PG_SUPERPASSWORD; do
+for name in DB_PASSWORD RELARIC_INSTALL_PASSWORD PG_SUPERPASSWORD; do
     case "${!name:-}" in
         ""|CHANGEME_*) say "FATAL: $name is empty or still the example's CHANGEME_ value; set it in docker/.env.docker"; exit 1 ;;
     esac
@@ -48,7 +48,7 @@ set_env APP_DEBUG false
 set_env LOG_LEVEL "${LOG_LEVEL:-info}"
 set_env DB_CONNECTION pgsql
 set_env QUEUE_CONNECTION database
-set_env WORKSPACE_FILES_WORKER false
+set_env RELARIC_FILES_WORKER false
 case "${APP_URL:-}" in https://*) set_env SESSION_SECURE_COOKIE true ;; *) set_env SESSION_SECURE_COOKIE false ;; esac
 
 # The storage volume, for the web server.
@@ -61,16 +61,16 @@ pg_isready -q -h "$DB_HOST" -p "$DB_PORT" || { say "FATAL: the database did not 
 
 artisan config:clear >/dev/null
 artisan migrate --force --no-interaction
-artisan workspace:audit:create-key --if-missing
+artisan relaric:audit:create-key --if-missing
 
 if [ ! -f "$MARKER" ]; then
     if PGPASSWORD="$DB_PASSWORD" psql -tA -h "$DB_HOST" -U "$DB_USERNAME" -d "$DB_DATABASE" -c 'SELECT 1 FROM institutions LIMIT 1' | grep -q 1; then
         say "an institution exists already (a restore, or an earlier start): not installing over it"
     else
-        artisan workspace:install --no-interaction --institution="$WORKSPACE_INSTITUTION" --base-iri="$WORKSPACE_BASE_IRI" \
-            --admin-name="$WORKSPACE_ADMIN_NAME" --admin-email="$WORKSPACE_ADMIN_EMAIL" --language="${WORKSPACE_LANGUAGE:-en}"
-        say "installed: $WORKSPACE_ADMIN_EMAIL signs in with WORKSPACE_ADMIN_PASSWORD"
-        if [ "${WORKSPACE_DEMO:-false}" = true ]; then artisan workspace:demo && say "demonstration dataset loaded"; fi
+        artisan relaric:install --no-interaction --institution="$RELARIC_INSTITUTION" --base-iri="$RELARIC_BASE_IRI" \
+            --admin-name="$RELARIC_ADMIN_NAME" --admin-email="$RELARIC_ADMIN_EMAIL" --language="${RELARIC_LANGUAGE:-en}"
+        say "installed: $RELARIC_ADMIN_EMAIL signs in with RELARIC_ADMIN_PASSWORD"
+        if [ "${RELARIC_DEMO:-false}" = true ]; then artisan relaric:demo && say "demonstration dataset loaded"; fi
     fi
     date -u +%Y-%m-%dT%H:%M:%SZ > "$MARKER"
 fi
@@ -80,7 +80,7 @@ fi
 WAIVE=""
 case "${APP_URL:-}" in https://*) ;; *) WAIVE="https,cookies" ;; esac
 [ "${MAIL_MAILER:-log}" = smtp ] || WAIVE="${WAIVE:+$WAIVE,}mail"
-set_env WORKSPACE_PREFLIGHT_WAIVE "$WAIVE"
+set_env RELARIC_PREFLIGHT_WAIVE "$WAIVE"
 artisan config:cache >/dev/null && artisan route:cache >/dev/null && artisan view:cache >/dev/null
-artisan workspace:preflight || say "preflight refused the configuration above: put it right before RelaRiC holds anything"
+artisan relaric:preflight || say "preflight refused the configuration above: put it right before RelaRiC holds anything"
 say "ready at ${APP_URL}"

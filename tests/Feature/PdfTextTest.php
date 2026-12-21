@@ -166,13 +166,13 @@ class PdfTextTest extends TestCase
         BackgroundJob::query()->delete();
         Queue::fake();
 
-        $this->artisan('workspace:files:read')->assertFailed();
-        $this->artisan('workspace:files:read', ['--as' => 'nobody@example.org'])->expectsOutputToContain('No account has the email address nobody@example.org.')->assertFailed();
-        $this->artisan('workspace:files:read', ['--as' => 'admin@example.org'])->expectsOutputToContain('Queued: the embedded metadata of 1 files, the text of 1 PDFs.')->assertSuccessful();
+        $this->artisan('relaric:files:read')->assertFailed();
+        $this->artisan('relaric:files:read', ['--as' => 'nobody@example.org'])->expectsOutputToContain('No account has the email address nobody@example.org.')->assertFailed();
+        $this->artisan('relaric:files:read', ['--as' => 'admin@example.org'])->expectsOutputToContain('Queued: the embedded metadata of 1 files, the text of 1 PDFs.')->assertSuccessful();
         $job = BackgroundJob::whereHas('type', fn ($q) => $q->where('notation', 'file-text'))->sole();
         $this->assertSame($this->admin->id, $job->user_id);
         app()->call([new ExtractFileText($job->id, $job->subject_id), 'handle']);
         $this->assertSame('Ledger of rates, 1903', Proposal::sole()->value);
-        $this->artisan('workspace:files:read', ['--as' => 'admin@example.org'])->expectsOutputToContain('Queued: the embedded metadata of 0 files, the text of 0 PDFs.')->assertSuccessful();
+        $this->artisan('relaric:files:read', ['--as' => 'admin@example.org'])->expectsOutputToContain('Queued: the embedded metadata of 0 files, the text of 0 PDFs.')->assertSuccessful();
     }
 }

@@ -3,7 +3,7 @@ title: Accessibility
 category: Getting started
 order: 90
 routes: accessibility.statement
-heratio: accessibility-statement-user-guide.md
+adapted_from: accessibility-statement-user-guide.md
 ---
 
 # Accessibility
@@ -12,7 +12,7 @@ RelaRiC aims at WCAG 2.2 level AA, the international baseline for web accessibil
 
 ## The accessibility statement
 
-Every catalogue has one at `/accessibility-statement`, linked from the foot of each public page. It follows the W3C model statement, as Heratio's does: the institution's commitment, the conformance status (partially conformant, level AA targeted), what has been done, the known limitations, how to report a barrier (through the catalogue's feedback form) and how the statement was prepared. It names RelaRiC version it describes.
+Every catalogue has one at `/accessibility-statement`, linked from the foot of each public page. It follows the W3C model statement: the institution's commitment, the conformance status (partially conformant, level AA targeted), what has been done, the known limitations, how to report a barrier (through the catalogue's feedback form) and how the statement was prepared. It names the RelaRiC version it describes.
 
 ## Light and dark
 
@@ -33,11 +33,11 @@ Choosing a file to upload is not in the keyboard check: it opens the system's ow
 The checks need Node 20 and the test tools in `package.json` (Playwright and axe-core, pinned):
 
     npm ci && npx playwright install chromium
-    php artisan workspace:install ... && php artisan workspace:demo --password=<at least 12 characters>
+    php artisan relaric:install ... && php artisan relaric:demo --password=<at least 12 characters>
     php artisan serve --port=8000 &
     DEMO_PASSWORD=<the same> npx playwright test
 
-`workspace:demo` loads the synthetic Riverside Parish Council papers of the V0.1 demonstration scenario, about forty units marked synthetic, with an archivist and a reader account. Run it on an instance meant for trying things out, never on one with real records.
+`relaric:demo` loads the synthetic Riverside Parish Council papers of the V0.1 demonstration scenario, about forty units marked synthetic, with an archivist and a reader account. Run it on an instance meant for trying things out, never on one with real records.
 
 ## What the checks cannot say
 

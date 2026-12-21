@@ -38,7 +38,7 @@ use ImagickPixel;
 
 class CapacitySeed extends Command
 {
-    protected $signature = 'workspace:capacity:seed
+    protected $signature = 'relaric:capacity:seed
         {--password= : The password the capacity accounts sign in with (at least 12 characters)}
         {--units=100000 : Units of description}
         {--agents=10000 : Authority records}
@@ -91,7 +91,7 @@ class CapacitySeed extends Command
         }
         $institution = Institution::orderBy('created_at')->first();
         if ($institution === null) {
-            $this->error('Install RelaRiC first: php artisan workspace:install.');
+            $this->error('Install RelaRiC first: php artisan relaric:install.');
 
             return self::FAILURE;
         }

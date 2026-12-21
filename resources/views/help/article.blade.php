@@ -18,7 +18,7 @@
             <span>@if($adjacent['prev'])<a href="{{ route('help.article', $adjacent['prev']->slug) }}" rel="prev">{{ __('Before: :title', ['title' => $adjacent['prev']->title]) }}</a>@endif</span>
             <span>@if($adjacent['next'])<a href="{{ route('help.article', $adjacent['next']->slug) }}" rel="next">{{ __('Next: :title', ['title' => $adjacent['next']->title]) }}</a>@endif</span>
         </p>
-        @auth<p class="meta">{{ $article->source_file }}@if($article->heratio_source) · {{ __('adapted from Heratio\'s :guide', ['guide' => $article->heratio_source]) }}@endif
+        @auth<p class="meta">{{ $article->source_file }}
             @if(auth()->user()->hasPermission(\App\Support\Vocab::permission('manage-institution'))) · <a href="{{ route('help.links', $article->slug) }}">{{ __('Link to other guides') }}</a>@endif</p>@endauth
     </article>
 @endsection

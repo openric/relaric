@@ -4,7 +4,7 @@ category: Preservation
 order: 40
 staff: true
 routes: packages.*
-heratio: dp-oais-packages.md
+adapted_from: dp-oais-packages.md
 ---
 
 # Information packages

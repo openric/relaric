@@ -4,7 +4,7 @@ category: Federation and open data
 order: 80
 staff: true
 routes: dois.*, records.doi, records.funding.*
-heratio: doi-manage-user-guide.md
+adapted_from: doi-manage-user-guide.md
 ---
 
 # DOIs
@@ -55,7 +55,7 @@ The DOI's metadata, in the DataCite Metadata Schema 4, is made from what the pub
 
 ## Funding
 
-**Add funding** on a unit records who funded the work: the funder, its identifier and scheme (ROR, Crossref Funder ID, ISNI or GRID), and the award's number, address and title. A CSV of funding can be taken in at once with `php artisan workspace:doi:funding-import`, each row naming its unit by IRI or reference code.
+**Add funding** on a unit records who funded the work: the funder, its identifier and scheme (ROR, Crossref Funder ID, ISNI or GRID), and the award's number, address and title. A CSV of funding can be taken in at once with `php artisan relaric:doi:funding-import`, each row naming its unit by IRI or reference code.
 
 ## Many at once
 
@@ -71,4 +71,4 @@ The DOI's metadata, in the DataCite Metadata Schema 4, is made from what the pub
 
 ## Usage events
 
-With usage events switched on, a public view of a unit with a findable DOI, or a download of one of its files, is reported to DataCite's Events API, once a DOI and day, so the DOI's page at DataCite shows how it is used. `php artisan workspace:doi:metrics-backfill` reports the views and downloads already counted.
+With usage events switched on, a public view of a unit with a findable DOI, or a download of one of its files, is reported to DataCite's Events API, once a DOI and day, so the DOI's page at DataCite shows how it is used. `php artisan relaric:doi:metrics-backfill` reports the views and downloads already counted.

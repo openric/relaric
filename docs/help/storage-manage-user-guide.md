@@ -3,7 +3,7 @@ title: Storage
 category: Accessions and storage
 order: 30
 routes: containers.*, storage.*
-heratio: storage-manage-user-guide.md
+adapted_from: storage-manage-user-guide.md
 ---
 
 # Storage

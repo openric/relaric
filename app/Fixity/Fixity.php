@@ -8,7 +8,7 @@
 // was found, a file that fails kept open (Heratio's dead letter) until it passes again or someone closes it with a
 // reason, runs within their limits of files and time and left partial for the next run, the longest unchecked files
 // first, and whoever the schedule names told of what failed. Changed: a check says whether the file is missing or
-// changed, not only that it failed; and the manual check on a file's page and the workspace:fixity command go through
+// changed, not only that it failed; and the manual check on a file's page and the relaric:fixity command go through
 // the same ledger, so each file has one history.
 
 namespace App\Fixity;

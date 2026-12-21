@@ -54,16 +54,16 @@ class AccessibilityTest extends TestCase
 
     public function test_the_demonstration_dataset_loads_once_marked_synthetic(): void
     {
-        $this->artisan('workspace:demo', ['--password' => 'demonstration-password'])->assertFailed();
+        $this->artisan('relaric:demo', ['--password' => 'demonstration-password'])->assertFailed();
         $this->install();
-        $this->artisan('workspace:demo', ['--password' => 'short'])->assertExitCode(2);
-        $this->artisan('workspace:demo', ['--password' => 'demonstration-password'])->assertSuccessful();
+        $this->artisan('relaric:demo', ['--password' => 'short'])->assertExitCode(2);
+        $this->artisan('relaric:demo', ['--password' => 'demonstration-password'])->assertSuccessful();
         $this->assertGreaterThanOrEqual(35, RecordResource::count());
         $this->assertSame(5, Agent::count());
         $this->assertTrue(RecordResource::all()->every(fn ($r) => preg_match('/synthetic|sinteties/i', (string) $r->described('title', ['en', 'af']))), 'every title says it is synthetic');
         $this->assertTrue(User::where('email', 'archivist@demo.invalid')->sole()->may('update', 'description'));
         $this->post('/sign-in', ['email' => 'reader@demo.invalid', 'password' => 'demonstration-password'])->assertRedirect();
-        $this->artisan('workspace:demo', ['--password' => 'demonstration-password'])->assertFailed();
+        $this->artisan('relaric:demo', ['--password' => 'demonstration-password'])->assertFailed();
 
         auth()->logout();
         $this->get('/discover?q=minutes')->assertOk()->assertSee('Minutes, January to June 1952 (synthetic)');

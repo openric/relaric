@@ -3,7 +3,7 @@ title: The system breakdown
 category: Getting started
 order: 50
 routes: help.system-breakdown
-heratio: system-breakdown-user-guide.md
+adapted_from: system-breakdown-user-guide.md
 ---
 
 # The system breakdown

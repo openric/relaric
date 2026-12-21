@@ -3,7 +3,7 @@ title: PREMIS and METS
 category: Preservation
 order: 50
 staff: true
-heratio: dp-preservation-metadata-premis-mets.md
+adapted_from: dp-preservation-metadata-premis-mets.md
 ---
 
 # PREMIS and METS

@@ -4,7 +4,7 @@ category: Rights and access
 order: 50
 staff: true
 routes: privacy.*, records.privacy.*
-heratio: privacy-user-guide.md
+adapted_from: privacy-user-guide.md
 ---
 
 # Privacy and POPIA

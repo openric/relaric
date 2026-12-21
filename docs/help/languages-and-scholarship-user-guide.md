@@ -4,14 +4,14 @@ category: Search and discovery
 order: 70
 staff: false
 routes: discover.languages*, discover.transcribe*, discover.research-leads*, scholarship.*, languages.review
-heratio: language-revival-corpus-user-guide.md
+adapted_from: language-revival-corpus-user-guide.md
 ---
 
 # Languages of the collection, discoveries and research leads
 
 ## The languages of the collection
 
-**Languages of the collection**, under **Ways in** in the public catalogue, lists every language the published records are described in, with how many records are described in it and how many terms and places are named in it. The language with the most records comes first. Afrikaans is always placed just before Dutch, as Heratio places it.
+**Languages of the collection**, under **Ways in** in the public catalogue, lists every language the published records are described in, with how many records are described in it and how many terms and places are named in it. The language with the most records comes first. Afrikaans is always placed just before Dutch.
 
 A language's page gathers what the collection holds in it:
 
@@ -33,7 +33,7 @@ Nothing appears until it is reviewed. Under **Language contributions to review**
 
 ## Discoveries
 
-Under **Discoveries**, those who may publish descriptions can have a model look for connections a cataloguer might not have spotted. The model is shown only the links around a published record, one and two steps out in its relationship graph, as the public may see them, and is told to use nothing else and to invent nothing. A discovery keeps those links, what the model drew from them, a confidence score and the receipt of the call. The score comes from the number of links, a second step and whether the model found a lead, as in Heratio:
+Under **Discoveries**, those who may publish descriptions can have a model look for connections a cataloguer might not have spotted. The model is shown only the links around a published record, one and two steps out in its relationship graph, as the public may see them, and is told to use nothing else and to invent nothing. A discovery keeps those links, what the model drew from them, a confidence score and the receipt of the call. The score comes from the number of links, a second step and whether the model found a lead:
 
 - 70 and above: high confidence;
 - 40 and above: moderate confidence;
@@ -49,4 +49,4 @@ With AI off, a discovery still shows its links, without leads. Discoveries are n
 
 The public catalogue's **Research leads** shows only published leads on records the public catalogue shows. Each lead shows its links and is marked as drawn by AI. A lead is a starting point for enquiry, not a finding. Check every one against the records it cites.
 
-For the command line: `workspace:scholarship:discover`, `workspace:scholarship:generate`, `workspace:scholarship:leads` and `workspace:scholarship:federated`.
+For the command line: `relaric:scholarship:discover`, `relaric:scholarship:generate`, `relaric:scholarship:leads` and `relaric:scholarship:federated`.

@@ -3,7 +3,7 @@ title: Saved searches
 category: Search and discovery
 order: 30
 routes: research.searches.*
-heratio: saved-searches.md
+adapted_from: saved-searches.md
 ---
 
 # Saved searches

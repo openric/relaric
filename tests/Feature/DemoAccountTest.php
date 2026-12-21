@@ -2,7 +2,7 @@
 
 // RelaRiC - a demonstration installation's public account (after Heratio's demo): shown on the sign-in page
 // only where configured, an administrator, kept from every change that would take it from the next visitor, and put
-// back by workspace:demo:account after the nightly reset.
+// back by relaric:demo:account after the nightly reset.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
@@ -43,14 +43,14 @@ class DemoAccountTest extends TestCase
     {
         $this->get('/sign-in')->assertOk()->assertDontSee('demo-account-title', false);
         $this->get('/discover')->assertOk()->assertDontSee('demo-account-title', false);
-        $this->artisan('workspace:demo:account')->expectsOutputToContain('nothing to do')->assertSuccessful();
+        $this->artisan('relaric:demo:account')->expectsOutputToContain('nothing to do')->assertSuccessful();
         $this->assertFalse(User::where('email', 'louise@theahg.co.za')->exists());
     }
 
     public function test_the_account_is_made_shown_and_signs_in_as_an_administrator(): void
     {
         $this->demo();
-        $this->artisan('workspace:demo:account')->assertSuccessful();
+        $this->artisan('relaric:demo:account')->assertSuccessful();
         $louise = User::where('email', 'louise@theahg.co.za')->sole();
         $this->assertTrue($louise->isDemo());
         $this->assertTrue($louise->may('manage-institution', 'institution'));
@@ -69,7 +69,7 @@ class DemoAccountTest extends TestCase
     public function test_no_visitor_can_take_it_from_the_next_and_the_reset_puts_it_back(): void
     {
         $this->demo();
-        $this->artisan('workspace:demo:account')->assertSuccessful();
+        $this->artisan('relaric:demo:account')->assertSuccessful();
         $louise = User::where('email', 'louise@theahg.co.za')->sole();
         $accounts = app(AccountService::class);
         foreach ([
@@ -99,7 +99,7 @@ class DemoAccountTest extends TestCase
 
         // Whatever happened to it, the reset's repair puts it back.
         $louise->forceFill(['password' => 'changed behind the guard', 'disabled_at' => now()])->save();
-        $this->artisan('workspace:demo:account')->assertSuccessful();
+        $this->artisan('relaric:demo:account')->assertSuccessful();
         $this->assertTrue(Hash::check('Password@123', $louise->fresh()->password));
         $this->assertNull($louise->fresh()->disabled_at);
     }

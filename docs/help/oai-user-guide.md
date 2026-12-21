@@ -2,7 +2,7 @@
 title: Open data and harvesting
 category: Federation and open data
 order: 10
-heratio: oai-user-guide.md
+adapted_from: oai-user-guide.md
 ---
 
 # Open data and harvesting

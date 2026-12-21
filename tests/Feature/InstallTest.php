@@ -22,7 +22,7 @@ class InstallTest extends TestCase
     {
         $store = sys_get_temp_dir().'/workspace-objects-'.bin2hex(random_bytes(6));
         config(['workspace.object_store' => $store]);
-        $this->artisan('workspace:install', [
+        $this->artisan('relaric:install', [
             '--institution' => 'Riverside Parish Council Archives',
             '--base-iri' => 'https://archives.example.org/',
             '--admin-name' => 'The Administrator',
@@ -42,12 +42,12 @@ class InstallTest extends TestCase
         $this->assertDirectoryExists($store, 'the object store is made at install, so Operations finds it writable before the first file');
         rmdir($store);
 
-        $this->artisan('workspace:install', ['--no-interaction' => true])->assertFailed();
+        $this->artisan('relaric:install', ['--no-interaction' => true])->assertFailed();
     }
 
     public function test_install_refuses_a_base_iri_that_is_not_https(): void
     {
-        $this->artisan('workspace:install', [
+        $this->artisan('relaric:install', [
             '--institution' => 'X', '--base-iri' => 'http://archives.example.org', '--admin-name' => 'A',
             '--admin-email' => 'a@example.org', '--skip-openric-vocabularies' => true, '--no-interaction' => true,
         ])->assertExitCode(2);

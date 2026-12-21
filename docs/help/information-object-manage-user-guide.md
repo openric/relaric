@@ -3,7 +3,7 @@ title: Describing units of description
 category: Describing
 order: 10
 routes: records.*, publication.*, names.*
-heratio: information-object-manage-user-guide.md
+adapted_from: information-object-manage-user-guide.md
 ---
 
 # Describing units of description

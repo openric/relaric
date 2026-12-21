@@ -3,7 +3,7 @@ title: Describing repositories
 category: Describing
 order: 30
 routes: repositories.*
-heratio: repository-manage-user-guide.md
+adapted_from: repository-manage-user-guide.md
 ---
 
 # Describing repositories

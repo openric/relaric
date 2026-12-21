@@ -3,7 +3,7 @@ title: Exporting
 category: Import and export
 order: 30
 routes: records.export*, exports.*
-heratio: export-data-user-guide.md
+adapted_from: export-data-user-guide.md
 ---
 
 # Exporting

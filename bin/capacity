@@ -6,7 +6,7 @@
 #   bin/capacity setup             fetch k6 (pinned, checked against its SHA-256), migrate, install, make the key
 #   bin/capacity reset empty-it    empty the capacity database, its key and store, after a load that failed part way;
 #                                  a complete dataset is kept between runs and is never reset by anything else here
-#   bin/capacity seed PASSWORD     load the synthetic archive (php artisan workspace:capacity:seed)
+#   bin/capacity seed PASSWORD     load the synthetic archive (php artisan relaric:capacity:seed)
 #   bin/capacity pages PASSWORD    the pages, with 1, 10 and 25 users at once (k6), against 32 PHP workers
 #   bin/capacity jobs PASSWORD     the heavy jobs, timed, with their peak memory
 #
@@ -27,10 +27,10 @@ RESULTS="$DIR/results/$(date +%Y-%m-%d)"
 
 # The capacity Workspace: its database, key and store, and nothing that reaches outside (no AI, mail, SPARQL or scanner).
 export DB_DATABASE=openric_workspace_capacity
-export WORKSPACE_AUDIT_SIGNING_KEY="$PWD/$DIR/keys/audit-signing.sk"
-export WORKSPACE_OBJECT_STORE="$PWD/$DIR/objects"
+export RELARIC_AUDIT_SIGNING_KEY="$PWD/$DIR/keys/audit-signing.sk"
+export RELARIC_OBJECT_STORE="$PWD/$DIR/objects"
 export APP_URL="http://127.0.0.1:$PORT"
-export AI_GATEWAY_KEY='' WORKSPACE_SPARQL_URL='' WORKSPACE_VIRUS_SCANNER='' MAIL_MAILER=log QUEUE_CONNECTION=sync
+export AI_GATEWAY_KEY='' RELARIC_SPARQL_URL='' RELARIC_VIRUS_SCANNER='' MAIL_MAILER=log QUEUE_CONNECTION=sync
 # As live's php-fpm (/etc/php/8.3/fpm): memory and opcache, so the numbers are those an institution would see. Its time
 # limit is for web requests only (SERVE below): console commands run without one, as live's do.
 PHP=(php -d memory_limit=4G -d opcache.enable_cli=1 -d opcache.memory_consumption=512 -d opcache.jit=off)
@@ -73,16 +73,16 @@ case "${1:-}" in
     fi
     "$DIR/bin/k6" version
     "${PHP[@]}" artisan migrate --force
-    "${PHP[@]}" artisan workspace:install --institution="Capacity Test Archive (synthetic)" --base-iri=https://capacity.example.org \
+    "${PHP[@]}" artisan relaric:install --institution="Capacity Test Archive (synthetic)" --base-iri=https://capacity.example.org \
       --admin-name="Capacity administrator" --admin-email=admin@capacity.invalid --skip-openric-vocabularies --no-interaction
     ;;
   seed)
     password "${2:-}"
-    /usr/bin/time -v "${PHP[@]}" artisan workspace:capacity:seed --password="$2" 2>&1 | tee "$RESULTS/seed.log"
+    /usr/bin/time -v "${PHP[@]}" artisan relaric:capacity:seed --password="$2" 2>&1 | tee "$RESULTS/seed.log"
     ;;
   pages)
     password "${2:-}"
-    "${PHP[@]}" artisan workspace:capacity:probe targets --out="$RESULTS/targets.json"
+    "${PHP[@]}" artisan relaric:capacity:probe targets --out="$RESULTS/targets.json"
     serve
     for vus in 1 10 25; do
       echo "== $vus users"
@@ -92,7 +92,7 @@ case "${1:-}" in
     ;;
   jobs)
     password "${2:-}"
-    "${PHP[@]}" artisan workspace:capacity:probe targets --out="$RESULTS/targets.json"
+    "${PHP[@]}" artisan relaric:capacity:probe targets --out="$RESULTS/targets.json"
     wide=$(php -r 'echo json_decode(file_get_contents($argv[1]))->wide_fonds;' "$RESULTS/targets.json")
     serve
     # The widest fonds and all it reaches, as an archivist and as the public would ask for it.
@@ -104,7 +104,7 @@ case "${1:-}" in
       curl -s -b "$jar" -o /dev/null -m 600 -w "$label of the widest fonds: HTTP %{http_code}, %{time_total} s, %{size_download} bytes\n" "http://127.0.0.1:$PORT/$path" | tee -a "$RESULTS/jobs.txt"
     done
     rm -f "$jar"
-    for job in "workspace:capacity:probe import --rows=1000" "workspace:search:rebuild" "workspace:audit:verify" "workspace:ocfl:verify"; do
+    for job in "relaric:capacity:probe import --rows=1000" "relaric:search:rebuild" "relaric:audit:verify" "relaric:ocfl:verify"; do
       echo "== $job" | tee -a "$RESULTS/jobs.txt"
       # shellcheck disable=SC2086
       /usr/bin/time -f "%e s, peak %M KB" "${PHP[@]}" artisan $job 2>&1 | tail -4 | tee -a "$RESULTS/jobs.txt"

@@ -3,7 +3,7 @@ title: Using the Help Center
 category: Getting started
 order: 20
 routes: help.*
-heratio: help-user-guide.md
+adapted_from: help-user-guide.md
 ---
 
 # Using the Help Center
@@ -20,7 +20,7 @@ The Help Center is RelaRiC's own library of guides: what each part does and how 
 
 ## Reading a guide
 
-A longer guide opens with its contents; each entry jumps to that heading. The category and the length are shown above the text. Signed-in staff also see which file the guide comes from and, where it was adapted from one, which Heratio guide.
+A longer guide opens with its contents; each entry jumps to that heading. The category and the length are shown above the text. Signed-in staff also see which file the guide comes from.
 
 ## Who sees what
 
@@ -37,15 +37,15 @@ category: Getting started
 order: 20
 staff: false
 routes: help.*
-heratio: help-user-guide.md
+adapted_from: help-user-guide.md
 ---
 ```
 
 - **title** and **category** place it in the library. **order** is its place in the category.
 - **staff: true** keeps it from the public.
 - **routes** names the screens it explains, by route name or a pattern such as `records.*`, for help in context.
-- **heratio** names the Heratio guide it was adapted from.
+- **adapted_from** names an earlier guide it was adapted from, for the record; it is not shown.
 
-RelaRiC reads the guides in again by itself whenever the files change, so a release that brings new guides needs no extra step. `php artisan workspace:help:ingest` reads them in at once if you need to.
+RelaRiC reads the guides in again by itself whenever the files change, so a release that brings new guides needs no extra step. `php artisan relaric:help:ingest` reads them in at once if you need to.
 
 A link in a guide's text to `/help/article/` and another guide's name links the two. An administrator can also link two guides by hand from the foot of either; a link made by hand is kept when the guides are read in again.

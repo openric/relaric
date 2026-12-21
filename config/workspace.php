@@ -4,6 +4,7 @@
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
+// Each setting is RELARIC_...; the WORKSPACE_... name it had until version 1.4.5 is still read, for installations made before.
 return [
 
     // The OpenRiC specification release this build implements (ADR 0003, rule 1;
@@ -15,11 +16,11 @@ return [
     'context_export_at_once' => 100,
 
     // Where the front page sends a visitor who is not signed in, as a full address; empty for the public catalogue.
-    'website_url' => env('WORKSPACE_WEBSITE_URL', ''),
+    'website_url' => env('RELARIC_WEBSITE_URL', env('WORKSPACE_WEBSITE_URL', '')),
 
     // Ed25519 key that signs every audit row (ADR 0004). Kept outside git and the
     // database, readable only by the application; back it up with the database.
-    'audit_signing_key' => env('WORKSPACE_AUDIT_SIGNING_KEY', storage_path('keys/audit-signing.sk')),
+    'audit_signing_key' => env('RELARIC_AUDIT_SIGNING_KEY', env('WORKSPACE_AUDIT_SIGNING_KEY', storage_path('keys/audit-signing.sk'))),
 
     // The Workspace's own vocabularies, bundled with the code (resources/vocabularies).
     'bundled_vocabularies' => ['account-role.ttl', 'permission.ttl', 'audit-action.ttl', 'description-element.ttl', 'language-value-state.ttl', 'description-status.ttl', 'description-detail.ttl', 'level-of-description.ttl', 'record-kind.ttl', 'date-property.ttl', 'date-qualifier.ttl', 'name-type.ttl', 'identifier-type.ttl', 'relation-type.ttl', 'relation-state.ttl', 'relation-certainty.ttl', 'assertion-origin.ttl', 'assertion-status.ttl', 'concept-scheme-kind.ttl', 'concept-match-type.ttl', 'agent-type.ttl', 'carrier-type.ttl', 'file-use.ttl', 'file-availability.ttl', 'container-type.ttl', 'storage-place-type.ttl', 'container-status.ttl', 'capacity-unit.ttl', 'storage-security-level.ttl', 'api-scope.ttl', 'proposal-kind.ttl', 'rights-basis.ttl', 'rights-statement.ttl', 'licence.ttl', 'copyright-status.ttl', 'rights-act.ttl', 'rights-restriction.ttl', 'tk-label.ttl', 'label-applier.ttl', 'job-type.ttl', 'job-status.ttl', 'watermark-type.ttl', 'watermark-position.ttl', 'email-bounce-type.ttl', 'email-status.ttl', 'access-request-status.ttl', 'access-request-urgency.ttl', 'usage-event.ttl', 'web-crawler.ttl', 'report-status.ttl', 'report-section-type.ttl', 'report-frequency.ttl', 'repository-type.ttl', 'access-request-type.ttl', 'access-type.ttl', 'access-request-scope.ttl', 'icip-sensitivity.ttl', 'community-access-condition.ttl', 'display-standard.ttl', 'display-element.ttl', 'rad-material-designation.ttl', 'dcmi-type.ttl', 'mods-resource-type.ttl', 'acquisition-type.ttl', 'accession-resource-type.ttl', 'processing-status.ttl', 'processing-priority.ttl', 'accession-event-type.ttl', 'deaccession-scope.ttl', 'caais-extent-type.ttl', 'caais-extent-unit.ttl', 'caais-content-type.ttl', 'caais-carrier-type.ttl', 'caais-preservation-type.ttl', 'caais-source-confidentiality.ttl', 'agreement-type.ttl', 'agreement-status.ttl', 'agreement-right.ttl', 'agreement-permission.ttl', 'agreement-restriction-type.ttl', 'popia-category.ttl', 'agreement-document-type.ttl', 'reminder-type.ttl', 'reminder-recurrence.ttl', 'reminder-priority.ttl', 'reminder-status.ttl', 'intake-status.ttl', 'intake-priority.ttl', 'timeline-event.ttl', 'attachment-category.ttl', 'appraisal-type.ttl', 'appraisal-significance.ttl', 'appraisal-recommendation.ttl', 'valuation-type.ttl', 'valuation-method.ttl', 'appraisal-sector.ttl', 'container-condition.ttl', 'rights-access.ttl', 'provenance-current-status.ttl', 'provenance-custody-type.ttl', 'provenance-acquisition-type.ttl', 'provenance-certainty.ttl', 'provenance-research-status.ttl', 'cultural-property-status.ttl', 'provenance-owner-type.ttl', 'provenance-evidence-type.ttl', 'provenance-document-type.ttl', 'provenance-transfer-type.ttl', 'workflow-scope.ttl', 'workflow-trigger.ttl', 'workflow-step-type.ttl', 'workflow-action.ttl', 'workflow-task-status.ttl', 'workflow-priority.ttl', 'workflow-decision.ttl', 'workflow-history-action.ttl', 'workflow-escalation-action.ttl', 'publish-gate-rule-type.ttl', 'publish-gate-severity.ttl', 'iiif-behavior.ttl', 'iiif-resource-type.ttl', 'iiif-validation-check.ttl', 'iiif-validation-status.ttl', 'embargo-type.ttl', 'embargo-reason.ttl', 'retention-schedule-status.ttl', 'retention-trigger.ttl', 'disposal-action-type.ttl', 'disposal-status.ttl', 'review-decision.ttl', 'privacy-request-type.ttl', 'privacy-request-status.ttl', 'lawful-basis.ttl', 'processing-register-status.ttl', 'breach-type.ttl', 'breach-severity.ttl', 'breach-status.ttl', 'notification-recipient.ttl', 'notification-method.ttl', 'complaint-type.ttl', 'paia-section.ttl', 'paia-access-form.ttl', 'paia-refusal-ground.ttl', 'dpia-status.ttl', 'privacy-request-priority.ttl', 'report-category.ttl', 'pii-scan-status.ttl', 'pii-scan-coverage.ttl', 'redaction-type.ttl', 'redaction-pattern.ttl', 'favourite-visibility.ttl', 'order-status.ttl', 'payment-status.ttl', 'feedback-type.ttl', 'feedback-status.ttl', 'share-link-event.ttl', 'researcher-affiliation.ttl', 'identity-document-type.ttl', 'researcher-status.ttl', 'verification-type.ttl', 'verification-status.ttl', 'seat-type.ttl', 'booking-status.ttl', 'seat-assignment-status.ttl', 'material-request-type.ttl', 'request-priority.ttl', 'material-location.ttl', 'material-request-status.ttl', 'request-queue-type.ttl', 'equipment-type.ttl', 'equipment-condition.ttl', 'equipment-booking-status.ttl', 'return-condition.ttl', 'custody-handoff-type.ttl', 'reproduction-status.ttl', 'reproduction-type.ttl', 'colour-mode.ttl', 'reproduction-item-status.ttl', 'delivery-method.ttl', 'bibliography-entry-type.ttl', 'citation-style.ttl', 'alert-frequency.ttl',
@@ -63,7 +64,7 @@ return [
     ],
 
     // Requests a key may make per hour unless it says otherwise (Heratio's default rate limit).
-    'api_key_hourly_limit' => (int) env('WORKSPACE_API_KEY_HOURLY_LIMIT', 1000),
+    'api_key_hourly_limit' => (int) env('RELARIC_API_KEY_HOURLY_LIMIT', env('WORKSPACE_API_KEY_HOURLY_LIMIT', 1000)),
 
     // The shape of the permission matrix: for each kind of record (record-kind
     // vocabulary), the actions that apply to it (permission vocabulary), as
@@ -190,7 +191,7 @@ return [
         'translator' => ['parent' => 'signed-in', 'grants' => ['description' => ['read', 'view-draft', 'translate'], 'authority' => ['read']]],
     ],
 
-    // Vocabularies every installation loads (`php artisan workspace:vocabulary:import --configured`).
+    // Vocabularies every installation loads (`php artisan relaric:vocabulary:import --configured`).
     // Published OpenRiC vocabularies are used as they are, never copied into local ones
     // (logical model, section 2).
     'vocabularies' => [
@@ -203,31 +204,31 @@ return [
     // Digital files (WS-007). Uploads larger than this are refused; nginx and PHP must allow
     // at least as much. The scanner is a ClamAV client run on every upload (clamdscan, which
     // uses the running daemon); empty, files are kept as not scanned.
-    'max_upload_megabytes' => (int) env('WORKSPACE_MAX_UPLOAD_MB', 60),
-    'object_store' => env('WORKSPACE_OBJECT_STORE'),
+    'max_upload_megabytes' => (int) env('RELARIC_MAX_UPLOAD_MB', env('WORKSPACE_MAX_UPLOAD_MB', 60)),
+    'object_store' => env('RELARIC_OBJECT_STORE', env('WORKSPACE_OBJECT_STORE')),
 
-    // Checks of workspace:preflight an installation waives, comma-separated (roadmap phase 23): a demonstration
+    // Checks of relaric:preflight an installation waives, comma-separated (roadmap phase 23): a demonstration
     // instance that sends no mail waives "mail". A waived check is still shown when deploying.
-    'preflight_waive' => env('WORKSPACE_PREFLIGHT_WAIVE', ''),
+    'preflight_waive' => env('RELARIC_PREFLIGHT_WAIVE', env('WORKSPACE_PREFLIGHT_WAIVE', '')),
 
     // A demonstration installation's public account (after Heratio's demo): shown on the sign-in page, an administrator,
     // kept from being changed, disabled or deleted, and its installation reset each night (bin/demo-reset). Unset on any
     // real installation: then nothing of it exists.
     'demo_account' => [
-        'email' => env('WORKSPACE_DEMO_EMAIL'),
-        'password' => env('WORKSPACE_DEMO_PASSWORD'),
+        'email' => env('RELARIC_DEMO_EMAIL', env('WORKSPACE_DEMO_EMAIL')),
+        'password' => env('RELARIC_DEMO_PASSWORD', env('WORKSPACE_DEMO_PASSWORD')),
     ],
-    'virus_scanner' => env('WORKSPACE_VIRUS_SCANNER', 'clamdscan'),
+    'virus_scanner' => env('RELARIC_VIRUS_SCANNER', env('WORKSPACE_VIRUS_SCANNER', 'clamdscan')),
     // Format identification against PRONOM (roadmap phase 15a): Siegfried's sf command; empty, files are left unidentified.
-    'siegfried' => env('WORKSPACE_SIEGFRIED', 'sf'),
+    'siegfried' => env('RELARIC_SIEGFRIED', env('WORKSPACE_SIEGFRIED', 'sf')),
     // Blender, which makes a 3D model's GLB viewing copy, thumbnail and turntable (roadmap phase 21); empty, none are made.
-    'blender' => env('WORKSPACE_BLENDER', 'blender'),
+    'blender' => env('RELARIC_BLENDER', env('WORKSPACE_BLENDER', 'blender')),
 
     // Every outside program runs in a session of its own under these limits (App\Support\LimitedProcess; R1 hardening of
     // 7 November 2026): its address space, CPU seconds and largest file. Measured on Ubuntu 24.04: Siegfried, ImageMagick,
     // Ghostscript, FFmpeg and LibreOffice all convert ordinary files within 1 GiB; the budgets leave room for large ones.
     'process_limits' => [
-        'enabled' => env('WORKSPACE_PROCESS_LIMITS', true),
+        'enabled' => env('RELARIC_PROCESS_LIMITS', env('WORKSPACE_PROCESS_LIMITS', true)),
         'default' => ['memory_mb' => 2048, 'cpu_seconds' => 900, 'file_mb' => 8192],
         'tools' => [
             'libreoffice' => ['memory_mb' => 4096],
@@ -242,33 +243,33 @@ return [
     // What an archive the Workspace unpacks may hold (an Archivematica DIP, a BagIt package, an import ZIP): its files
     // together, uncompressed, and how many. A larger one is refused before anything is written.
     'archive_limits' => [
-        'max_bytes' => (int) env('WORKSPACE_ARCHIVE_MAX_BYTES', 50 * 1024 ** 3),
-        'max_entries' => (int) env('WORKSPACE_ARCHIVE_MAX_ENTRIES', 200000),
+        'max_bytes' => (int) env('RELARIC_ARCHIVE_MAX_BYTES', env('WORKSPACE_ARCHIVE_MAX_BYTES', 50 * 1024 ** 3)),
+        'max_entries' => (int) env('RELARIC_ARCHIVE_MAX_ENTRIES', env('WORKSPACE_ARCHIVE_MAX_ENTRIES', 200000)),
     ],
 
-    // Whether a separate worker, without network, runs the files queue (deploy/systemd/openric-workspace-files.service).
+    // Whether a separate worker, without network, runs the files queue (deploy/systemd/relaric-files.service).
     // Until it is installed the scheduler's worker runs the files queue too, as before.
-    'files_worker' => env('WORKSPACE_FILES_WORKER', false),
+    'files_worker' => env('RELARIC_FILES_WORKER', env('WORKSPACE_FILES_WORKER', false)),
 
     // A copy of AtoM's uploads folder (the one holding r/), from which an import of
     // archival descriptions takes the file each digitalObjectURI names; empty, none is.
-    'import_files' => env('WORKSPACE_IMPORT_FILES'),
+    'import_files' => env('RELARIC_IMPORT_FILES', env('WORKSPACE_IMPORT_FILES')),
 
     // Watched folders (roadmap phase 22a): the one folder on the server under which every watched folder lies, an FTP
     // or SFTP drop among them, and how long a file must be left unchanged before it is taken in.
-    'intake_root' => env('WORKSPACE_INTAKE_ROOT'),
-    'intake_settle_seconds' => (int) env('WORKSPACE_INTAKE_SETTLE_SECONDS', 60),
+    'intake_root' => env('RELARIC_INTAKE_ROOT', env('WORKSPACE_INTAKE_ROOT')),
+    'intake_settle_seconds' => (int) env('RELARIC_INTAKE_SETTLE_SECONDS', env('WORKSPACE_INTAKE_SETTLE_SECONDS', 60)),
 
     // Operations (roadmap phase 12a): the accounts, by email, that see the installation as a whole on the operations page
     // (the queue, failed jobs, disks), comma-separated; empty, whoever manages the only institution does. The bearer
     // token a monitor sends to read /metrics (empty, /metrics is not served), and the addresses it may come from.
     // The experimental modules this installation offers, comma-separated, or "all" (MODULES.md): none unless named.
-    'modules' => env('WORKSPACE_MODULES', ''),
-    'operators' => env('WORKSPACE_OPERATORS', ''),
-    'metrics_token' => env('WORKSPACE_METRICS_TOKEN', ''),
+    'modules' => env('RELARIC_MODULES', env('WORKSPACE_MODULES', '')),
+    'operators' => env('RELARIC_OPERATORS', env('WORKSPACE_OPERATORS', '')),
+    'metrics_token' => env('RELARIC_METRICS_TOKEN', env('WORKSPACE_METRICS_TOKEN', '')),
     // The error log (openric/workspace#21): errors not seen for this many days are removed each night.
-    'error_log_retention_days' => (int) env('WORKSPACE_ERROR_LOG_DAYS', 90),
-    'metrics_ips' => env('WORKSPACE_METRICS_IPS', ''),
+    'error_log_retention_days' => (int) env('RELARIC_ERROR_LOG_DAYS', env('WORKSPACE_ERROR_LOG_DAYS', 90)),
+    'metrics_ips' => env('RELARIC_METRICS_IPS', env('WORKSPACE_METRICS_IPS', '')),
 
     // Contextual lenses (ADR 0026): the most a run may gather, which an institution may lower in Settings; less for a visitor;
     // and above how many entities a staff run waits for a background worker.
@@ -278,11 +279,11 @@ return [
     // Workspace keeps there, fed only with what is published; its user and password may update the dataset. Off while
     // no address is set. The public query endpoint is /sparql, which forwards queries only, never updates.
     'sparql' => [
-        'url' => env('WORKSPACE_SPARQL_URL', ''),
-        'dataset' => env('WORKSPACE_SPARQL_DATASET', 'openric-workspace'),
-        'user' => env('WORKSPACE_SPARQL_USER', ''),
-        'password' => env('WORKSPACE_SPARQL_PASSWORD', ''),
-        'timeout_seconds' => (int) env('WORKSPACE_SPARQL_TIMEOUT', 15),
+        'url' => env('RELARIC_SPARQL_URL', env('WORKSPACE_SPARQL_URL', '')),
+        'dataset' => env('RELARIC_SPARQL_DATASET', env('WORKSPACE_SPARQL_DATASET', 'openric-workspace')),
+        'user' => env('RELARIC_SPARQL_USER', env('WORKSPACE_SPARQL_USER', '')),
+        'password' => env('RELARIC_SPARQL_PASSWORD', env('WORKSPACE_SPARQL_PASSWORD', '')),
+        'timeout_seconds' => (int) env('RELARIC_SPARQL_TIMEOUT', env('WORKSPACE_SPARQL_TIMEOUT', 15)),
     ],
 
     // The bundled vocabularies an institution may add its own terms to, and hide terms of, in the Dropdown manager (roadmap
@@ -305,30 +306,30 @@ return [
         'translation_targets' => ['en', 'af', 'zu', 'xh', 'st', 'tn', 'nso', 'ts', 'ss', 've', 'nr', 'nd', 'sn', 'nl', 'fr', 'de', 'es', 'pt', 'sw', 'ar', 'it']],
 
     // The Help Center's guides (roadmap phase 20b): Markdown files read in whenever they change.
-    'help_directory' => env('WORKSPACE_HELP_DIRECTORY', ''),
+    'help_directory' => env('RELARIC_HELP_DIRECTORY', env('WORKSPACE_HELP_DIRECTORY', '')),
 
     // ResourceSync (phase 16e), as Heratio's ahg-resourcesync: the change list's horizon in days, and the size of a page.
     'resourcesync' => ['changelist_days' => (int) env('RESOURCESYNC_CHANGELIST_DAYS', 30), 'page_size' => (int) env('RESOURCESYNC_PAGE_SIZE', 1000)],
 
     // Webhooks (roadmap phase 22c) post only to hosts that resolve to public addresses; tests, which post to fake hosts, switch the look-up off.
-    'webhooks_check_hosts' => (bool) env('WORKSPACE_WEBHOOKS_CHECK_HOSTS', true),
+    'webhooks_check_hosts' => (bool) env('RELARIC_WEBHOOKS_CHECK_HOSTS', env('WORKSPACE_WEBHOOKS_CHECK_HOSTS', true)),
     // Where security.txt sends a finder: the institution's own mailto: or https: address (audit of 4 December 2026).
-    'security_contact' => env('WORKSPACE_SECURITY_CONTACT') ?: 'https://github.com/openric/relaric/security/advisories/new',
+    'security_contact' => env('RELARIC_SECURITY_CONTACT', env('WORKSPACE_SECURITY_CONTACT')) ?: 'https://github.com/openric/relaric/security/advisories/new',
 
     // The OAI-PMH adminEmail when no repository gives a contact email (Export-Only).
-    'oai_admin_email' => env('WORKSPACE_OAI_ADMIN_EMAIL'),
+    'oai_admin_email' => env('RELARIC_OAI_ADMIN_EMAIL', env('WORKSPACE_OAI_ADMIN_EMAIL')),
 
     // Email delivery (roadmap phase 7). The mail provider's bounce and complaint webhook,
     // POST /webhooks/email/bounce, is signed with this secret (an HMAC-SHA256 of the body in
     // X-AHG-Signature); empty, every call is refused. The provider is found from the payload,
     // or forced here: postmark, ses, sparkpost, mailgun or generic.
-    'email_bounce_secret' => env('WORKSPACE_EMAIL_BOUNCE_SECRET'),
-    'email_bounce_provider' => env('WORKSPACE_EMAIL_BOUNCE_PROVIDER'),
+    'email_bounce_secret' => env('RELARIC_EMAIL_BOUNCE_SECRET', env('WORKSPACE_EMAIL_BOUNCE_SECRET')),
+    'email_bounce_provider' => env('RELARIC_EMAIL_BOUNCE_PROVIDER', env('WORKSPACE_EMAIL_BOUNCE_PROVIDER')),
 
     // Usage statistics (roadmap phase 8): days the raw usage events are kept, as PSIS's retention_days; the daily
     // counts made from them are kept for good. The events hold no address, so this limits size, not exposure.
-    'usage_retention_days' => (int) env('WORKSPACE_USAGE_RETENTION_DAYS', 90),
+    'usage_retention_days' => (int) env('RELARIC_USAGE_RETENTION_DAYS', env('WORKSPACE_USAGE_RETENTION_DAYS', 90)),
 
     // The time zone the times of scheduled reports are given in (roadmap phase 8).
-    'timezone' => env('WORKSPACE_TIMEZONE', 'Africa/Johannesburg'),
+    'timezone' => env('RELARIC_TIMEZONE', env('WORKSPACE_TIMEZONE', 'Africa/Johannesburg')),
 ];

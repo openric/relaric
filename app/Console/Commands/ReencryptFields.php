@@ -15,7 +15,7 @@ use Illuminate\Support\Facades\DB;
 
 class ReencryptFields extends Command
 {
-    protected $signature = 'workspace:keys:reencrypt';
+    protected $signature = 'relaric:keys:reencrypt';
 
     protected $description = 'Encrypt every encrypted field again with the current application key, after APP_PREVIOUS_KEYS was set to the old one';
 

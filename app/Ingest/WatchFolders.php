@@ -6,7 +6,7 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //
 // After PSIS's ahgIngestPlugin (ingest_watch_folder, ingest:watch) and Heratio's ahg-scan (ScanWatchCommand). Each
-// folder lies under the installation's intake root (WORKSPACE_INTAKE_ROOT), so a folder named in the Workspace can never
+// folder lies under the installation's intake root (RELARIC_INTAKE_ROOT), so a folder named in the Workspace can never
 // reach the rest of the server; an FTP or SFTP account chrooted to such a folder is how Heratio's FTP upload is carried
 // (Dr Johan Pieterse's choice 2B of 3 November 2026). Every minute each enabled folder is read: a file still changing
 // (written in the last minute) waits for the next pass. A CSV, spreadsheet, ZIP or EAD file is imported with the

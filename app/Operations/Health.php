@@ -23,7 +23,7 @@ class Health
     public function __construct(private FileStore $store) {}
 
     /**
-     * Who may see the installation as a whole (the queue, failed jobs, disks): the accounts WORKSPACE_OPERATORS names,
+     * Who may see the installation as a whole (the queue, failed jobs, disks): the accounts RELARIC_OPERATORS names,
      * or, where it names none and the installation holds one institution, whoever may manage that institution.
      */
     public static function operator(User $user): bool
@@ -74,7 +74,7 @@ class Health
         return array_filter([
             'database_up' => $v('database_up') ? null : __('The database does not answer.'),
             'scheduler_heartbeat_age_seconds' => $v('scheduler_heartbeat_age_seconds') >= 0 && $v('scheduler_heartbeat_age_seconds') <= self::HEARTBEAT_STALE_SECONDS ? null
-                : __('The scheduler has not run in the last five minutes: background jobs, fixity and webhooks wait. Install deploy/cron/openric-workspace.'),
+                : __('The scheduler has not run in the last five minutes: background jobs, fixity and webhooks wait. Install deploy/cron/relaric.'),
             'queue_oldest_pending_seconds' => $v('queue_oldest_pending_seconds') < 600 ? null : __('A background job has waited more than ten minutes.'),
             'queue_failed_jobs' => $v('queue_failed_jobs') === 0 ? null : __('Background jobs have failed.'),
             'object_store_writable' => $v('object_store_writable') ? null : __('The object store cannot be written to: uploads fail.'),

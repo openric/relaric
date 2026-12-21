@@ -3,7 +3,7 @@ title: Reproductions
 category: Research and the reading room
 order: 30
 routes: research.reproductions.*, shop.*
-heratio: reproduction-requests.md
+adapted_from: reproduction-requests.md
 ---
 
 # Reproductions

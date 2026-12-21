@@ -218,9 +218,9 @@ class InstantiationTest extends TestCase
         DB::table('digital_files')->where('id', $instantiation->file('reference')->id)->delete();
         $this->upload($this->scan(400, 300))->assertRedirect();
 
-        $this->artisan('workspace:copies')->expectsOutputToContain('1 copy made of helmet.glb')->expectsOutputToContain('2 instantiations with files looked at, 1 copies made.')->assertSuccessful();
+        $this->artisan('relaric:copies')->expectsOutputToContain('1 copy made of helmet.glb')->expectsOutputToContain('2 instantiations with files looked at, 1 copies made.')->assertSuccessful();
         $this->assertSame('model/gltf-binary', $instantiation->fresh()->load('files.use')->file('reference')?->mime_type);
-        $this->artisan('workspace:copies')->expectsOutputToContain('0 copies made.')->assertSuccessful();
+        $this->artisan('relaric:copies')->expectsOutputToContain('0 copies made.')->assertSuccessful();
         $this->assertSame(1, DigitalFile::where('instantiation_id', $instantiation->id)->where('mime_type', 'model/gltf-binary')->where('original_name', 'helmet-reference.glb')->count());
     }
 
@@ -264,11 +264,11 @@ class InstantiationTest extends TestCase
         $this->upload($this->scan(200, 100))->assertRedirect();
         $master = DigitalFile::whereHas('use', fn ($q) => $q->where('notation', 'master'))->sole();
         $audited = DB::table('audit_log')->count();
-        $this->assertSame(0, Artisan::call('workspace:fixity'));
+        $this->assertSame(0, Artisan::call('relaric:fixity'));
         $this->assertSame($audited, DB::table('audit_log')->count(), 'a passing check is not audited');
 
         file_put_contents(app(InstantiationService::class)->path($master), 'changed on disk');
-        $this->assertSame(1, Artisan::call('workspace:fixity'));
+        $this->assertSame(1, Artisan::call('relaric:fixity'));
         $this->assertStringContainsString('1 failed', Artisan::output());
         $this->assertNotNull($master->fresh()->fixity_failed_at);
         $this->assertTrue(DB::table('audit_log')->where(['subject_table' => 'digital_files', 'subject_id' => $master->id])->whereNotNull('after->fixity_failed_at')->exists());

@@ -42,7 +42,7 @@ class AuditChainTest extends TestCase
 
     public function test_an_intact_chain_verifies(): void
     {
-        $this->artisan('workspace:audit:verify')->expectsOutputToContain('intact: 2 chained rows')->assertSuccessful();
+        $this->artisan('relaric:audit:verify')->expectsOutputToContain('intact: 2 chained rows')->assertSuccessful();
     }
 
     public function test_a_row_changed_around_the_application_is_detected(): void
@@ -52,7 +52,7 @@ class AuditChainTest extends TestCase
         DB::table('audit_log')->where('seq', 0)->update(['ip' => '10.6.6.6']);
         DB::statement('ALTER TABLE audit_log ENABLE TRIGGER audit_log_append_only');
 
-        $this->artisan('workspace:audit:verify')->expectsOutputToContain('broken at row 0')->assertFailed();
+        $this->artisan('relaric:audit:verify')->expectsOutputToContain('broken at row 0')->assertFailed();
     }
 
     public function test_a_removed_row_is_detected(): void
@@ -61,7 +61,7 @@ class AuditChainTest extends TestCase
         DB::table('audit_log')->where('seq', 0)->delete();
         DB::statement('ALTER TABLE audit_log ENABLE TRIGGER audit_log_append_only');
 
-        $this->artisan('workspace:audit:verify')->expectsOutputToContain('a row is missing')->assertFailed();
+        $this->artisan('relaric:audit:verify')->expectsOutputToContain('a row is missing')->assertFailed();
     }
 
     public function test_without_the_signing_key_nothing_changes(): void

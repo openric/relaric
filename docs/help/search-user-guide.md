@@ -3,7 +3,7 @@ title: Searching the catalogue
 category: Search and discovery
 order: 10
 routes: search, discover.home
-heratio: search-user-guide.md
+adapted_from: search-user-guide.md
 ---
 
 # Searching the catalogue

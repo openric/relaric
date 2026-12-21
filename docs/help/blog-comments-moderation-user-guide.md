@@ -4,12 +4,12 @@ category: Public site
 order: 30
 staff: true
 routes: site.comments*
-heratio: blog-comments-moderation-user-guide.md
+adapted_from: blog-comments-moderation-user-guide.md
 ---
 
 # Article comments
 
-Visitors can comment on an article, without an account. A comment is shown under the article as soon as it is posted, as in Heratio, and editors take down what should not be there.
+Visitors can comment on an article, without an account. A comment is shown under the article as soon as it is posted, and editors take down what should not be there.
 
 ## What stops abuse
 

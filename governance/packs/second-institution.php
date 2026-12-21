@@ -1,6 +1,6 @@
 <?php
 
-// OpenRiC Workspace - security tester's pack: a second institution on a test install, so that what must stay apart
+// RelaRiC - security tester's pack: a second institution on a test install, so that what must stay apart
 // between institutions can be tried. Not for an install holding real records. Run from the install's folder, as the
 // web server's user:
 //

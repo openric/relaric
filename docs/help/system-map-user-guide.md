@@ -3,7 +3,7 @@ title: The system map
 category: Getting started
 order: 40
 routes: help.system-map
-heratio: system-map-user-guide.md
+adapted_from: system-map-user-guide.md
 ---
 
 # The system map
@@ -30,4 +30,4 @@ The stages are listed in order across the top. Below, each is a heading you can 
 
 The map is a picture of how the parts fit together, not a list of what you may do. Your role still decides which screens you can open.
 
-The map is kept as data in RelaRiC (`resources/help/system-map.php`), written for RelaRiC rather than copied from Heratio's, so it changes with each release that adds a stage or a part.
+The map is kept as data in RelaRiC (`resources/help/system-map.php`), so it changes with each release that adds a stage or a part.

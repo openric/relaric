@@ -1,7 +1,7 @@
 <?php
 
 // RelaRiC - which modules an installation offers (roadmap R1 hardening, after the external audit of 8 November
-// 2026, finding F08): the supported modules are always there; each experimental one is off unless WORKSPACE_MODULES names
+// 2026, finding F08): the supported modules are always there; each experimental one is off unless RELARIC_MODULES names
 // it ("all" for every one), and its addresses then answer 404 and leave the menus. MODULES.md lists both kinds and why.
 // Modules with a switch of their own (AI, SPARQL, single sign-on, WhatsApp, the jurisdiction packs) keep it.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems

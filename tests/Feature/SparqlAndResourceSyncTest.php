@@ -124,7 +124,7 @@ class SparqlAndResourceSyncTest extends TestCase
         $since = collect($this->sent)->where(0, 'PUT')->pluck(1);
         $this->assertContains($letter->iri, $since);
         $this->assertNotContains($draft->iri, $since);
-        $this->artisan('workspace:sparql:sync')->expectsOutputToContain('Riverside Archives:')->assertSuccessful();
+        $this->artisan('relaric:sparql:sync')->expectsOutputToContain('Riverside Archives:')->assertSuccessful();
     }
 
     public function test_a_full_sync_puts_only_what_the_store_does_not_hold_already(): void

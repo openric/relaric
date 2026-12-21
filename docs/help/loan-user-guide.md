@@ -4,7 +4,7 @@ category: Federation and open data
 order: 60
 staff: true
 routes: federation.loans*
-heratio: loan-user-guide.md
+adapted_from: loan-user-guide.md
 ---
 
 # Loans between institutions

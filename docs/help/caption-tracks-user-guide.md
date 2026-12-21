@@ -3,7 +3,7 @@ title: Caption tracks
 category: Digital objects and viewers
 order: 30
 routes: captions.*
-heratio: caption-tracks-user-guide.md
+adapted_from: caption-tracks-user-guide.md
 ---
 
 # Caption tracks

@@ -16,21 +16,21 @@ use Illuminate\Support\Facades\DB;
 
 class DemoAccount extends Command
 {
-    protected $signature = 'workspace:demo:account';
+    protected $signature = 'relaric:demo:account';
 
-    protected $description = 'Make or put back the demonstration installation\'s public administrator account (WORKSPACE_DEMO_EMAIL)';
+    protected $description = 'Make or put back the demonstration installation\'s public administrator account (RELARIC_DEMO_EMAIL)';
 
     public function handle(AccountService $accounts): int
     {
         $email = mb_strtolower(trim((string) config('workspace.demo_account.email')));
         $password = (string) config('workspace.demo_account.password');
         if ($email === '' || $password === '') {
-            $this->info('No demonstration account is configured (WORKSPACE_DEMO_EMAIL, WORKSPACE_DEMO_PASSWORD): nothing to do.');
+            $this->info('No demonstration account is configured (RELARIC_DEMO_EMAIL, RELARIC_DEMO_PASSWORD): nothing to do.');
 
             return self::SUCCESS;
         }
         if (mb_strlen($password) < 12) {
-            $this->error('WORKSPACE_DEMO_PASSWORD must be at least 12 characters, as every password is.');
+            $this->error('RELARIC_DEMO_PASSWORD must be at least 12 characters, as every password is.');
 
             return self::INVALID;
         }

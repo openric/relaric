@@ -9,7 +9,7 @@
 // preferences but wrote no notice and read no preference; here every research notice (a ResearchMail) is one. For
 // each kind of notice an account chooses whether it shows in the Workspace, whether it is mailed, and how often:
 // at once, gathered hourly, daily or weekly into one digest, or never. Without a choice, a notice shows and is
-// mailed at once. The digests go out from workspace:research-digests, every hour.
+// mailed at once. The digests go out from relaric:research-digests, every hour.
 
 namespace App\Research;
 

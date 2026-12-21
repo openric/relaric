@@ -10,7 +10,7 @@
 // date on each scan, and up to 25 works citing it; Crossref Event Data gives up to 25 mentions, a DataCite or
 // dataset or supplement link counting as reuse. A signal is raised once: the same type and address is not raised
 // again. A member may also record one by hand. The scan runs from the project's page and nightly
-// (workspace:research-impact). Unlike Heratio, a failed lookup is logged, not silently dropped, and no AI inference
+// (relaric:research-impact). Unlike Heratio, a failed lookup is logged, not silently dropped, and no AI inference
 // record is written, since none is made.
 
 namespace App\Research;

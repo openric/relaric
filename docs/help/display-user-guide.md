@@ -4,7 +4,7 @@ category: Administration
 order: 80
 staff: true
 routes: display.*, records.index, records.browse-settings
-heratio: display-user-guide.md
+adapted_from: display-user-guide.md
 ---
 
 # Display profiles and browsing
@@ -45,9 +45,9 @@ Under the list, **How I browse** saves your own view, sort, direction, page size
 
 **Print this list** and **Download this list as CSV** take the list exactly as filtered and sorted, up to 5,000 units, and only those your account may read. The print view is a table of reference code, title, level, dates and extent, ready for the browser's print command. The CSV has IRI, reference code, title, level, repository, dates, extent and scope and content, with a byte order mark so spreadsheets read its accents correctly. To export everything with every field, use **Export as CSV** at the top of the page instead.
 
-## Compared with Heratio
+## What a profile is
 
-Heratio's ahg-display serves a whole GLAM sector: museum, library and gallery collection types, and profiles assigned record by record. RelaRiC keeps the archival part. A profile is chosen by level of description, and every choice in it is a vocabulary term. Heratio keeps a separate table so MySQL can sort large catalogues by title and date. PostgreSQL sorts those directly, so RelaRiC has no such table, but it offers the same date sorts.
+RelaRiC's profiles are for archives, not for museum, library or gallery collections. A profile is chosen by level of description, and every choice in it is a vocabulary term.
 
 ## Related
 

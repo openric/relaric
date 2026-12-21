@@ -4,7 +4,7 @@ category: Import and export
 order: 40
 staff: true
 routes: intake.*
-heratio: scan-user-guide.md
+adapted_from: scan-user-guide.md
 ---
 
 # Scanning and watched folders
@@ -15,7 +15,7 @@ The screen is under **Import and export**, **Intake** (`/intake`). It needs the 
 
 ## Watched folders
 
-A watched folder is a folder under the installation's intake root (`WORKSPACE_INTAKE_ROOT`), which an operator sets up on the server. Without one, no folder can be watched yet, and the screen says so.
+A watched folder is a folder under the installation's intake root (`RELARIC_INTAKE_ROOT`), which an operator sets up on the server. Without one, no folder can be watched yet, and the screen says so.
 
 **Add a watched folder**, giving:
 

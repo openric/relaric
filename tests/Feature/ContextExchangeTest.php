@@ -247,7 +247,7 @@ class ContextExchangeTest extends TestCase
         $this->actingAs($stranger)->get(route('exports.contexts.file', $job))->assertNotFound();
 
         $this->travel(8)->days();
-        $this->artisan('workspace:exports:prune')->assertSuccessful();
+        $this->artisan('relaric:exports:prune')->assertSuccessful();
         $this->actingAs($this->editor)->get(route('exports.contexts.file', $job))->assertNotFound();
         $this->actingAs($this->editor)->get(route('jobs.show', $job))->assertOk()->assertSee('The export is no longer kept.');
     }

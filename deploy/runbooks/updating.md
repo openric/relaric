@@ -1,6 +1,6 @@
 # Updating RelaRiC
 
-This is the routine for taking the live instance at https://workspace.openric.org to a new release. The deploy script does the work; this runbook is what to check before, during and after, and what to do when something goes wrong. `deploy/README.md` describes the script itself.
+This is the routine for taking an installation of RelaRiC to a new release. The deploy script does the work; this runbook is what to check before, during and after, and what to do when something goes wrong. `deploy/README.md` describes the script itself.
 
 ## Before
 
@@ -12,10 +12,10 @@ This is the routine for taking the live instance at https://workspace.openric.or
 
 From the live directory, as the owner of the live tree:
 
-    cd /usr/share/nginx/openric-workspace-live
+    cd /usr/share/nginx/relaric
     ./deploy/deploy.sh vX.Y.Z
 
-The script backs up the database first (the last ten dumps are kept in `storage/app/backups/`), puts the site in maintenance mode, checks out the tag, installs dependencies, runs the migrations, caches configuration, routes and views, runs `workspace:preflight`, brings the site back and checks that it answers. It ends with "Deployed vX.Y.Z (was vA.B.C)" and the audit chain's state.
+The script backs up the database first (the last ten dumps are kept in `storage/app/backups/`), puts the site in maintenance mode, checks out the tag, installs dependencies, runs the migrations, caches configuration, routes and views, runs `relaric:preflight`, brings the site back and checks that it answers. It ends with "Deployed vX.Y.Z (was vA.B.C)" and the audit chain's state.
 
 Migrations that load vocabularies or grant new permissions to the default roles run inside the deploy; nothing else is needed for them.
 
@@ -25,7 +25,7 @@ Migrations that load vocabularies or grant new permissions to the default roles 
 2. Open Admin, Operations. The scheduler heartbeat should be under a minute or two old, no background job should have waited long, and nothing should need attention.
 3. Run anything the release asked for by hand, as `www-data`:
 
-        sudo -n -u www-data /usr/bin/php /usr/share/nginx/openric-workspace-live/artisan <command>
+        sudo -n -u www-data /usr/bin/php /usr/share/nginx/relaric/artisan <command>
 
 4. Publish the release note to KM, as every release does.
 
@@ -33,7 +33,7 @@ Migrations that load vocabularies or grant new permissions to the default roles 
 
 The site stays in maintenance mode and the script prints two commands: one that deploys the previous release again, and one that brings the site up as it is. A migration that failed inside PostgreSQL has already rolled back. To undo a migration that completed, restore the dump the script named:
 
-    pg_restore --clean --if-exists --no-owner -h 127.0.0.1 -U openric_workspace -d openric_workspace <backup.dump>
+    pg_restore --clean --if-exists --no-owner -h 127.0.0.1 -U relaric -d relaric <backup.dump>
 
 and deploy the previous tag. Files are not touched by a deploy, so the object store needs no restore.
 

@@ -4,7 +4,7 @@ category: Public site
 order: 20
 staff: true
 routes: site.articles*, site.attachments.*, site.links.*, site.images.*
-heratio: articles-authoring-user-guide.md
+adapted_from: articles-authoring-user-guide.md
 ---
 
 # Articles

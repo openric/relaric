@@ -19,7 +19,7 @@ use Illuminate\Console\Command;
 
 class ExplorerNames extends Command
 {
-    protected $signature = 'workspace:explorer:names {file : a CSV with the headings record, type, value and optionally confidence}
+    protected $signature = 'relaric:explorer:names {file : a CSV with the headings record, type, value and optionally confidence}
         {--as= : the email address of the account that proposes them} {--source=text : a short label of where the names came from}';
 
     protected $description = 'Take in names found in units\' text as proposals for review, for the record set explorer';

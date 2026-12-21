@@ -4,12 +4,12 @@ category: Records management and workflow
 order: 10
 staff: true
 routes: records-management.*, retention.*, disposals.*, records.retention*, records.records-management
-heratio: records-manage-user-guide.md
+adapted_from: records-manage-user-guide.md
 ---
 
 # Records management
 
-Records management governs records as evidence across their whole life: how they are classified when they are made, how long they are kept, and how they are destroyed or transferred when that time is up, each step authorised and recorded. RelaRiC carries Heratio's records management for a government body or a company that runs its records and its archive in one place.
+Records management governs records as evidence across their whole life: how they are classified when they are made, how long they are kept, and how they are destroyed or transferred when that time is up, each step authorised and recorded. RelaRiC has it for a government body or a company that runs its records and its archive in one place.
 
 ## The file plan
 

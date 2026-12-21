@@ -4,7 +4,7 @@ category: AI assistance
 order: 40
 staff: true
 routes: ai.compliance, ai.systems.show, ai.attestation
-heratio: ai-compliance-article-9.md
+adapted_from: ai-compliance-article-9.md
 ---
 
 # AI register and compliance
@@ -25,11 +25,11 @@ Beside each system the register shows its oversight over the last 30 days: how m
 
 On a system's page, **Add a risk** records what could go wrong: the risk, its severity and likelihood, whether it arises from intended use or foreseeable misuse, who is affected, the mitigation, the risk left after it, and its status. Each change is kept with who reviewed it.
 
-**Record an incident** records what did go wrong, optionally against the risk it bears on; **Resolve** closes it with how. The nightly monitor (`php artisan workspace:ai:monitor`) raises an incident itself when reviewers rejected more than half of at least 20 of a system's proposals in 30 days, or found three of the assistant's answers wrong, and raises no second one while the first is open.
+**Record an incident** records what did go wrong, optionally against the risk it bears on; **Resolve** closes it with how. The nightly monitor (`php artisan relaric:ai:monitor`) raises an incident itself when reviewers rejected more than half of at least 20 of a system's proposals in 30 days, or found three of the assistant's answers wrong, and raises no second one while the first is open.
 
 ## Models and record-keeping (article 12)
 
-Every model that answered appears under **Models**, with its version, its calls and when it was first and last seen, taken from the log of inferences. Add what is known of its training data, its limits and its intended purpose, and mark a model retired. The log itself keeps every call, chained and signed; `php artisan workspace:ai:verify` checks the chain.
+Every model that answered appears under **Models**, with its version, its calls and when it was first and last seen, taken from the log of inferences. Add what is known of its training data, its limits and its intended purpose, and mark a model retired. The log itself keeps every call, chained and signed; `php artisan relaric:ai:verify` checks the chain.
 
 ## Technical documentation (Annex IV)
 

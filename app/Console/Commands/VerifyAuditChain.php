@@ -27,7 +27,7 @@ use Illuminate\Support\Facades\DB;
 
 class VerifyAuditChain extends Command
 {
-    protected $signature = 'workspace:audit:verify';
+    protected $signature = 'relaric:audit:verify';
 
     protected $description = 'Walk the audit chain, recompute every hash and check every signature';
 

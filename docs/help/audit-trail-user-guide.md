@@ -4,7 +4,7 @@ category: Records management and workflow
 order: 40
 staff: true
 routes: audit, history
-heratio: audit-trail-user-guide.md
+adapted_from: audit-trail-user-guide.md
 ---
 
 # The audit log
@@ -19,7 +19,7 @@ A record's own **History** shows its changes alone, and **Versions** on a unit o
 
 ## Tamper evidence
 
-Each row of the log is signed with the institution's audit key (Ed25519) and chained to the row before it, by a hash of that row. Altering, removing or inserting a row after the fact breaks the chain, and the break shows where it happened. Every release checks the chain after deploying, and `php artisan workspace:audit:verify` checks it at any time.
+Each row of the log is signed with the institution's audit key (Ed25519) and chained to the row before it, by a hash of that row. Altering, removing or inserting a row after the fact breaks the chain, and the break shows where it happened. Every release checks the chain after deploying, and `php artisan relaric:audit:verify` checks it at any time.
 
 The audit key is kept outside the code, readable only by the web server; a restored server must keep the same key for the chain to verify.
 

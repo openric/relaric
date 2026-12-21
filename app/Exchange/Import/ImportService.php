@@ -547,7 +547,7 @@ class ImportService
 
     /**
      * The file AtoM kept for the unit, read from the copy of AtoM's uploads folder an administrator made
-     * (WORKSPACE_IMPORT_FILES), where the path of digitalObjectURI after /uploads/ finds it, and checked
+     * (RELARIC_IMPORT_FILES), where the path of digitalObjectURI after /uploads/ finds it, and checked
      * against AtoM's checksum. A path that climbs out of the folder is refused. A dry run checks the file and keeps
      * nothing; a unit that has the file already (the same SHA-256) does not take it again.
      * ponytail: files are hashed and kept one by one inside the import's transaction; many large files want a queued job.
@@ -561,7 +561,7 @@ class ImportService
         $root = config('workspace.import_files');
         $root = $root ? realpath($root) : false;
         if ($root === false) {
-            $this->report->issue($draft->location, 'digitalObjectURI', $uri, 'no copy of AtoM\'s uploads folder is set up for imports (WORKSPACE_IMPORT_FILES); the file is not kept', 'left-out');
+            $this->report->issue($draft->location, 'digitalObjectURI', $uri, 'no copy of AtoM\'s uploads folder is set up for imports (RELARIC_IMPORT_FILES); the file is not kept', 'left-out');
 
             return;
         }

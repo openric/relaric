@@ -162,7 +162,7 @@ class JurisdictionPacksTest extends TestCase
 
         // An issued permit expires the day after its period ends.
         $this->travelTo('2027-03-01 09:00');
-        Artisan::call('workspace:jurisdiction-daily');
+        Artisan::call('relaric:jurisdiction-daily');
         $this->assertSame('expired', $permit->fresh()->status->notation);
         $step($colleague, 'close')->assertSessionHasNoErrors();
         $this->assertSame('closed', $permit->fresh()->status->notation);
@@ -211,7 +211,7 @@ class JurisdictionPacksTest extends TestCase
         $this->actingAs($colleague)->post(route('jurisdiction.naz.step', ['approve', $permit->id]))->assertSessionHasNoErrors();
         $this->assertSame('approved', $permit->fresh()->status->notation);
         $this->travelTo('2026-12-02 09:00');
-        Artisan::call('workspace:jurisdiction-daily');
+        Artisan::call('relaric:jurisdiction-daily');
         $this->assertSame('active', $permit->fresh()->status->notation);
         $this->actingAs($colleague)->post(route('jurisdiction.naz.step', ['revoke', $permit->id]))->assertSessionHasErrors('jurisdiction');
         $this->actingAs($colleague)->post(route('jurisdiction.naz.step', ['revoke', $permit->id]), ['reason' => 'Conditions broken'])->assertSessionHasNoErrors();
@@ -237,7 +237,7 @@ class JurisdictionPacksTest extends TestCase
         $this->assertSame('cdpa', $licence->jurisdiction->code);
         $this->assertSame('active', $licence->status->notation);
         $this->travelTo('2027-01-01 09:00');
-        Artisan::call('workspace:jurisdiction-daily');
+        Artisan::call('relaric:jurisdiction-daily');
         $this->assertSame('expired', $licence->fresh()->status->notation);
     }
 

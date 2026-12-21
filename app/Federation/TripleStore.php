@@ -55,7 +55,7 @@ class TripleStore
      */
     public function sync(Institution $institution, bool $full = false): array
     {
-        self::configured() || throw new RuntimeException(__('No SPARQL triple store is set up (WORKSPACE_SPARQL_URL).'));
+        self::configured() || throw new RuntimeException(__('No SPARQL triple store is set up (RELARIC_SPARQL_URL).'));
         $state = DB::table('sparql_sync_state')->where('institution_id', $institution->id)->first();
         // Search entries are stamped with the time their transaction began, so one still open when the last sync began is
         // committed with an earlier time; looking back a quarter of an hour before it takes those in, and putting a graph

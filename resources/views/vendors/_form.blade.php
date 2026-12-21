@@ -2,7 +2,7 @@
 @php($lang = \App\Support\Vocab::languages())
 @php($v = fn ($f) => old($f, $vendor?->{$f} instanceof \DateTimeInterface ? $vendor->{$f}->format('Y-m-d') : $vendor?->{$f}))
 <fieldset><legend>{{ __('Vendor') }}</legend>
-    <label for="vendor_code">{{ __('Vendor code') }}</label><small id="code-help">{{ __('Left empty, the next code is given, VND and the year, as Heratio numbers them.') }}</small>
+    <label for="vendor_code">{{ __('Vendor code') }}</label><small id="code-help">{{ __('Left empty, the next code is given: VND, the year and a number.') }}</small>
     <input id="vendor_code" name="vendor_code" value="{{ $v('vendor_code') }}" maxlength="50" aria-describedby="code-help" @if($vendor) readonly @endif>
     <label for="vendor_type">{{ __('Type') }}</label><select id="vendor_type" name="vendor_type">@foreach($types as $o)<option value="{{ $o->notation }}" @selected(old('vendor_type', $vendor?->vendorType->notation) === $o->notation)>{{ $o->label($lang) }}</option>@endforeach</select>
     <label for="status">{{ __('Status') }}</label><select id="status" name="status">@foreach($statuses as $o)<option value="{{ $o->notation }}" @selected(old('status', $vendor?->status->notation ?? 'active') === $o->notation)>{{ $o->label($lang) }}</option>@endforeach</select>
@@ -12,7 +12,7 @@
     <label><input type="checkbox" name="is_bbbee_compliant" value="1" @checked(old('is_bbbee_compliant', $vendor?->is_bbbee_compliant))> {{ __('B-BBEE compliant') }}</label>
 </fieldset>
 <fieldset><legend>{{ __('Bank details') }}</legend>
-    <small>{{ __('Kept encrypted, as Heratio keeps them, and never in the audit log.') }}</small>
+    <small>{{ __('Kept encrypted, and never in the audit log.') }}</small>
     @foreach(['bank_name' => __('Bank'), 'bank_branch' => __('Branch'), 'bank_account_number' => __('Account number'), 'bank_branch_code' => __('Branch code'), 'bank_account_type' => __('Account type')] as $f => $label)
         <label for="{{ $f }}">{{ $label }}</label><input id="{{ $f }}" name="{{ $f }}" value="{{ $v($f) }}" maxlength="100" autocomplete="off">
     @endforeach

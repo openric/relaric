@@ -3,7 +3,7 @@ title: Records in Contexts in RelaRiC
 category: Getting started
 order: 15
 routes: discover.graph
-heratio: ric-user-guide.md
+adapted_from: ric-user-guide.md
 ---
 
 # Records in Contexts in RelaRiC

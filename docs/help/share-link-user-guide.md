@@ -3,7 +3,7 @@ title: Share links
 category: Rights and access
 order: 60
 routes: share-links.*, records.share-links.*
-heratio: share-link-user-guide.md
+adapted_from: share-link-user-guide.md
 ---
 
 # Share links

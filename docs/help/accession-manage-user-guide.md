@@ -3,7 +3,7 @@ title: Accessions
 category: Accessions and storage
 order: 10
 routes: accessions.*
-heratio: accession-manage-user-guide.md
+adapted_from: accession-manage-user-guide.md
 ---
 
 # Accessions

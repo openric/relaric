@@ -154,7 +154,7 @@ class CustomFieldsTest extends TestCase
             'fields' => [['target' => 'title'], ['target' => 'custom:box_number', 'label' => 'Box', 'section_name' => 'Where']],
             'assignments' => [['collection_iri' => $this->fonds->iri, 'priority' => 10]]])->assertRedirect();
         $file = tempnam(sys_get_temp_dir(), 'forms');
-        $this->artisan('workspace:forms:export', ['file' => $file, '--institution' => $this->institution->id])->assertSuccessful();
+        $this->artisan('relaric:forms:export', ['file' => $file, '--institution' => $this->institution->id])->assertSuccessful();
         $bundle = json_decode(file_get_contents($file), true);
         $this->assertSame('openric-workspace-forms', $bundle['format']);
         $this->assertSame(['box_number', 'level_kept'], array_column($bundle['fields'], 'field_key'));
@@ -165,10 +165,10 @@ class CustomFieldsTest extends TestCase
         app(RoleService::class)->seedDefaults($other);
         $admin = app(AccountService::class)->create($other, 'Admin', 'admin@hillside.example.org', 'correct horse battery staple');
         app(AccountService::class)->grantTemplateRole($admin, 'administrator');
-        $this->artisan('workspace:forms:import', ['file' => $file, '--as' => 'admin@hillside.example.org', '--dry-run' => true])
+        $this->artisan('relaric:forms:import', ['file' => $file, '--as' => 'admin@hillside.example.org', '--dry-run' => true])
             ->expectsOutputToContain('Dry run: 3 would be created')->assertSuccessful();
         $this->assertSame(0, CustomFieldDefinition::where('institution_id', $other->id)->count(), 'a dry run changes nothing');
-        $this->artisan('workspace:forms:import', ['file' => $file, '--as' => 'admin@hillside.example.org'])->expectsOutputToContain('3 created.')->assertSuccessful();
+        $this->artisan('relaric:forms:import', ['file' => $file, '--as' => 'admin@hillside.example.org'])->expectsOutputToContain('3 created.')->assertSuccessful();
         $box = CustomFieldDefinition::where(['institution_id' => $other->id, 'field_key' => 'box_number'])->sole();
         $this->assertTrue($box->is_required);
         $this->assertSame('Location', $box->field_group);
@@ -181,9 +181,9 @@ class CustomFieldsTest extends TestCase
 
         // Again: everything clashes and is kept; with --rename the template is added beside the first.
         $box->update(['label' => 'Changed here']);
-        $this->artisan('workspace:forms:import', ['file' => $file, '--as' => 'admin@hillside.example.org'])->expectsOutputToContain('0 created.')->assertSuccessful();
+        $this->artisan('relaric:forms:import', ['file' => $file, '--as' => 'admin@hillside.example.org'])->expectsOutputToContain('0 created.')->assertSuccessful();
         $this->assertSame('Changed here', $box->fresh()->label, 'nothing there is overwritten');
-        $this->artisan('workspace:forms:import', ['file' => $file, '--as' => 'admin@hillside.example.org', '--rename' => true])->expectsOutputToContain('1 created.')->assertSuccessful();
+        $this->artisan('relaric:forms:import', ['file' => $file, '--as' => 'admin@hillside.example.org', '--rename' => true])->expectsOutputToContain('1 created.')->assertSuccessful();
         $this->assertTrue(FormTemplate::where(['institution_id' => $other->id, 'name' => 'Minute books (imported)'])->exists());
 
         // A template that shows a field neither here nor in the bundle is refused; a file that is no bundle is refused.
@@ -193,9 +193,9 @@ class CustomFieldsTest extends TestCase
         app(RoleService::class)->seedDefaults($third);
         app(AccountService::class)->grantTemplateRole(app(AccountService::class)->create($third, 'Admin', 'admin@valley.example.org', 'correct horse battery staple'), 'administrator');
         file_put_contents($file, json_encode($bundle));
-        $this->artisan('workspace:forms:import', ['file' => $file, '--as' => 'admin@valley.example.org'])->expectsOutputToContain('refuse')->expectsOutputToContain('0 created.')->assertSuccessful();
+        $this->artisan('relaric:forms:import', ['file' => $file, '--as' => 'admin@valley.example.org'])->expectsOutputToContain('refuse')->expectsOutputToContain('0 created.')->assertSuccessful();
         file_put_contents($file, json_encode(['templates' => []]));
-        $this->artisan('workspace:forms:import', ['file' => $file, '--as' => 'admin@valley.example.org'])->assertFailed();
+        $this->artisan('relaric:forms:import', ['file' => $file, '--as' => 'admin@valley.example.org'])->assertFailed();
         @unlink($file);
     }
 }

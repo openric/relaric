@@ -4,7 +4,7 @@ category: Import and export
 order: 50
 staff: true
 routes: labels.*
-heratio: label-user-guide.md
+adapted_from: label-user-guide.md
 ---
 
 # Labels

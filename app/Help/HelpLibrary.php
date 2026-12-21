@@ -111,7 +111,7 @@ class HelpLibrary
         $text = trim((string) preg_replace('/\s+/', ' ', html_entity_decode(strip_tags($html))));
         $sections = self::sections($markdown);
         $fields = ['title' => $title, 'category' => $meta['category'] ?? 'Getting started', 'subcategory' => ($meta['subcategory'] ?? '') ?: null,
-            'source_file' => 'docs/help/'.basename($path), 'heratio_source' => ($meta['heratio'] ?? '') ?: null, 'body_markdown' => $markdown, 'body_html' => $html, 'body_text' => $text,
+            'source_file' => 'docs/help/'.basename($path), 'heratio_source' => ($meta['adapted_from'] ?? '') ?: null, 'body_markdown' => $markdown, 'body_html' => $html, 'body_text' => $text,
             'toc' => json_encode(array_map(fn ($s) => ['level' => $s['level'], 'text' => $s['heading'], 'anchor' => $s['anchor']], $sections)),
             'word_count' => str_word_count($text), 'sort_order' => (int) ($meta['order'] ?? 100), 'staff_only' => filter_var($meta['staff'] ?? false, FILTER_VALIDATE_BOOLEAN),
             'routes' => json_encode(array_values(array_filter(array_map('trim', explode(',', $meta['routes'] ?? ''))))), 'tags' => ($meta['tags'] ?? '') ?: null, 'updated_at' => now()];

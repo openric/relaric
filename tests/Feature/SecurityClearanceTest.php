@@ -195,7 +195,7 @@ class SecurityClearanceTest extends TestCase
         // On its date it is declassified, and the public reads it again.
         $this->assertFalse($this->publicSees($this->letter));
         $this->travelTo('2026-11-10 06:00');
-        $this->artisan('workspace:declassify')->expectsOutput('1 records declassified.')->assertSuccessful();
+        $this->artisan('relaric:declassify')->expectsOutput('1 records declassified.')->assertSuccessful();
         app(Clearances::class)::flush();
         $this->assertTrue($this->publicSees($this->letter));
         $this->assertSame(1, app(SearchService::class)->search($this->institution, 'bunker', true)['total']);

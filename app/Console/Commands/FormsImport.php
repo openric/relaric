@@ -1,6 +1,6 @@
 <?php
 
-// RelaRiC - import fields and form templates from a bundle made by workspace:forms:export
+// RelaRiC - import fields and form templates from a bundle made by relaric:forms:export
 // (openric/workspace#19), after Heratio's ahg:forms-import. Nothing that is there already is overwritten.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
@@ -14,8 +14,8 @@ use InvalidArgumentException;
 
 class FormsImport extends Command
 {
-    protected $signature = 'workspace:forms:import
-        {file : A JSON bundle from workspace:forms:export}
+    protected $signature = 'relaric:forms:import
+        {file : A JSON bundle from relaric:forms:export}
         {--as= : The email address of the administrator the import is recorded as}
         {--dry-run : Say what would be created and what clashes, and change nothing}
         {--rename : Add a template whose name is taken as "<name> (imported)" instead of leaving it out}';

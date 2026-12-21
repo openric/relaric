@@ -4,7 +4,7 @@ category: Preservation
 order: 70
 staff: true
 routes: archivematica.*
-heratio: archivematica-integration.md
+adapted_from: archivematica-integration.md
 ---
 
 # Archivematica
@@ -33,4 +33,4 @@ Archivematica's own processing configuration decides what it does with a transfe
 
 ## Testing the connection
 
-`php artisan workspace:archivematica:ping` asks the Dashboard and the Storage Service whether they answer, and prints one line for each. An operator runs it on the server after changing an address or a key.
+`php artisan relaric:archivematica:ping` asks the Dashboard and the Storage Service whether they answer, and prints one line for each. An operator runs it on the server after changing an address or a key.

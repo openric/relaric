@@ -4,7 +4,7 @@ category: Federation and open data
 order: 50
 staff: true
 routes: federation.europeana*
-heratio: europeana-publish.md
+adapted_from: europeana-publish.md
 ---
 
 # Europeana

@@ -21,7 +21,7 @@ use Illuminate\Support\Facades\DB;
 
 class CapacityProbe extends Command
 {
-    protected $signature = 'workspace:capacity:probe
+    protected $signature = 'relaric:capacity:probe
         {action : targets (write the addresses k6 visits as JSON) or import (time a spreadsheet import)}
         {--out= : Where targets are written}
         {--rows=1000 : Rows in the spreadsheet import}';
@@ -62,7 +62,7 @@ class CapacityProbe extends Command
                 'audit_rows' => DB::table('audit_log')->count(), 'instantiations' => DB::table('instantiations')->count()],
         ];
         if (! $wide || ! $deep || $items->isEmpty()) {
-            $this->error('The capacity dataset is not loaded: run workspace:capacity:seed first.');
+            $this->error('The capacity dataset is not loaded: run relaric:capacity:seed first.');
 
             return self::FAILURE;
         }

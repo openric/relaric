@@ -1,5 +1,5 @@
 // RelaRiC - the capacity test's pages (roadmap R1 hardening), run by k6 against a Workspace holding the
-// capacity dataset (php artisan workspace:capacity:seed). Each virtual user is a reader of the public catalogue or an
+// capacity dataset (php artisan relaric:capacity:seed). Each virtual user is a reader of the public catalogue or an
 // archivist signed in, each from an address of its own and pausing between pages as a person does, visiting what each
 // does most: the catalogue, a search, a record and its tree, an authority record, the widest and the deepest units;
 // staff also open a record's form and save it. Every page is tagged, so the summary gives p50 and p95 per page. Run by bin/capacity, which sets BASE, TARGETS, PASSWORD, VUS and DURATION.

@@ -4,7 +4,7 @@ category: Rights and access
 order: 80
 staff: true
 routes: repatriation.*, discover.repatriation*
-heratio: repatriation-claims.md
+adapted_from: repatriation-claims.md
 ---
 
 # Repatriation claims, dialogue and virtual return

@@ -3,7 +3,7 @@ title: Booking the reading room
 category: Research and the reading room
 order: 20
 routes: research.book*, research.bookings.*, reading-room.*
-heratio: reading-room-booking.md
+adapted_from: reading-room-booking.md
 ---
 
 # Booking the reading room

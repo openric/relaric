@@ -112,7 +112,7 @@ class IntakeTest extends TestCase
         $this->bag("$dir/plans-bag", false);
         $this->bag("$dir/bad-bag", true);
 
-        Artisan::call('workspace:watch-folders');
+        Artisan::call('relaric:watch-folders');
 
         $book = RecordResource::where('parent_id', $this->fonds->id)->get()->first(fn ($r) => $r->identifier === 'MB-1902');
         $this->assertNotNull($book, 'the sidecar named the record');

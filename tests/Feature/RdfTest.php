@@ -53,7 +53,7 @@ class RdfTest extends TestCase
         app(RepositoryService::class)->create($institution, 'Riverside Demonstration Archive (synthetic)', 'en');
         $admin = app(AccountService::class)->create($institution, 'Admin', 'admin@demo.invalid', 'correct horse battery staple');
         app(AccountService::class)->grantTemplateRole($admin, 'administrator');
-        $this->artisan('workspace:demo', ['--password' => 'demonstration-password'])->assertSuccessful();
+        $this->artisan('relaric:demo', ['--password' => 'demonstration-password'])->assertSuccessful();
         $catalogue = new PublicCatalogue(Institution::firstOrFail());
         $writer = new JsonLd($catalogue->view);
         $before = Rdf::$fallbacks;

@@ -4,7 +4,7 @@ category: AI assistance
 order: 20
 staff: true
 routes: records.ask, instantiations.assess-condition
-heratio: ai-tools-user-guide.md
+adapted_from: ai-tools-user-guide.md
 ---
 
 # Names, summaries and condition from AI
@@ -41,6 +41,6 @@ This is proposed as the instantiation's **physical characteristics**, for exampl
 
 The vision model is not a trained condition model, and its evidence says so. A trained model behind the gateway will replace it when the gateway has one (ArchiveHeritageGroup/ahg-ai#5). Always check the object itself before accepting.
 
-## Compared with Heratio
+## Where the names come from
 
-Heratio finds names with spaCy, falling back to a language model when spaCy is unavailable. It writes them to a table of its own for review, and summarises through its LLM service. RelaRiC finds names through the gateway's spaCy route only, so every name is from one known model, and sends them to the same review queue as any other proposal. Heratio's condition check calls a server directly and was never finished; RelaRiC goes through the gateway.
+RelaRiC finds names through the gateway's spaCy route only, so every name is from one known model, and sends them to the same review queue as any other proposal. The condition check goes through the gateway too.

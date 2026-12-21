@@ -12,6 +12,7 @@ use App\Models\Institution;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\File;
+use Illuminate\Support\Facades\Process;
 use Illuminate\Support\Str;
 use Tests\TestCase;
 
@@ -68,5 +69,26 @@ class ProductNameTest extends TestCase
         $this->actingAs($user)->get(route('home'))->assertOk()->assertSee('RelaRiC')->assertDontSee('OpenRiC Workspace');
         // The cookie and cache names do not follow the product's: a change of either signs everyone out.
         $this->assertSame(['openric-workspace-session', 'openric-workspace-cache-'], [config('session.cookie'), config('cache.prefix')]);
+    }
+
+    /** Until 1.4.5 the guides installed RelaRiC under the earlier name, and an installation made then must go on working. */
+    public function test_an_installation_guide_gives_the_name_and_the_earlier_commands_and_settings_still_work(): void
+    {
+        foreach (['INSTALL.md', 'docker/README.md', 'docs/help/installation-guide.md', 'bin/install', 'docker/docker-compose.yml', 'docker/.env.docker.example'] as $file) {
+            // What is said about installations from before 1.4.5, and the application's own configuration file.
+            $text = preg_replace(['/## Installed before version 1\.4\.5.*?(?=\n## )/s', '/\*\*From a version before 1\.4\.5\*\*.*?(?=\n## )/s', '/# Their names until version 1\.4\.5.*?\nfi\n/s', '#config/workspace\.php#'], '', (string) file_get_contents(base_path($file)));
+            $this->assertDoesNotMatchRegularExpression('/workspace|heratio/i', $text, $file);
+        }
+        foreach (['relaric:preflight', 'workspace:preflight'] as $command) {
+            $run = Process::path(base_path())->run([PHP_BINARY, 'artisan', 'help', $command]);
+            $this->assertTrue($run->successful(), $run->errorOutput());
+            $this->assertStringContainsString('relaric:preflight', $run->output());
+        }
+        $kept = $_SERVER;
+        $_SERVER['WORKSPACE_OAI_ADMIN_EMAIL'] = 'old@example.org';
+        $this->assertSame('old@example.org', (require config_path('workspace.php'))['oai_admin_email']);
+        $_SERVER['RELARIC_OAI_ADMIN_EMAIL'] = 'new@example.org';
+        $this->assertSame('new@example.org', (require config_path('workspace.php'))['oai_admin_email']);
+        $_SERVER = $kept;
     }
 }

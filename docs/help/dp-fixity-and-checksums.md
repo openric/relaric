@@ -4,7 +4,7 @@ category: Preservation
 order: 20
 staff: true
 routes: fixity.*
-heratio: dp-fixity-and-checksums.md
+adapted_from: dp-fixity-and-checksums.md
 ---
 
 # Fixity
@@ -42,4 +42,4 @@ Where the store is replicated, the copy can be compared to find a good one; see 
 
 ## The whole store
 
-`php artisan workspace:ocfl:verify` checks every OCFL object in the store against its inventory, its versions and its checksums, and says how many objects it checked and how many problems it found. Every release runs it after deploying.
+`php artisan relaric:ocfl:verify` checks every OCFL object in the store against its inventory, its versions and its checksums, and says how many objects it checked and how many problems it found. Every release runs it after deploying.

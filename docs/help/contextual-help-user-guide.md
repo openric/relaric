@@ -2,7 +2,7 @@
 title: Help for the screen you are on
 category: Getting started
 order: 30
-heratio: contextual-help-user-guide.md
+adapted_from: contextual-help-user-guide.md
 ---
 
 # Help for the screen you are on

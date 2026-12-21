@@ -19,7 +19,7 @@ use Illuminate\Console\Command;
 
 class CheckFixity extends Command
 {
-    protected $signature = 'workspace:fixity {--older-than=0 : Check only files not checked for this many days}';
+    protected $signature = 'relaric:fixity {--older-than=0 : Check only files not checked for this many days}';
 
     protected $description = 'Check the SHA-256 of every kept file against what was recorded when it came in';
 

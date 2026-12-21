@@ -4,7 +4,7 @@ category: Records management and workflow
 order: 30
 staff: true
 routes: reports.*
-heratio: report-builder-user-guide.md
+adapted_from: report-builder-user-guide.md
 ---
 
 # Reports

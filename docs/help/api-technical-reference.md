@@ -2,7 +2,7 @@
 title: The API
 category: Technical reference
 order: 10
-heratio: api-technical-reference.md
+adapted_from: api-technical-reference.md
 ---
 
 # The API

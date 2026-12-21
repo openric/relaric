@@ -94,7 +94,7 @@ class IcipConsentTest extends TestCase
         $this->assertSame(['warned' => 0, 'ended' => 1], $consents->process(90, $today->addDays(101)));
         $this->assertSame(['warned' => 0, 'ended' => 0], $consents->process(90, $today->addDays(102)));
         $this->assertSame([$consent->id], $consents->ending(null, 200)->pluck('id')->all());
-        $this->artisan('workspace:icip-consents')->assertSuccessful();
+        $this->artisan('relaric:icip-consents')->assertSuccessful();
 
         // Withdrawn: withheld at once. Recorded again as granted with no end: released.
         $this->actingAs($this->editor)->post(route('records.icip-consents.update', [$this->song, $consent]), ['community_id' => $this->community->id, 'status' => 'withdrawn'])->assertSessionHasNoErrors();

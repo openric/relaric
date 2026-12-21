@@ -96,10 +96,10 @@ jobs:
           --health-timeout 5s
           --health-retries 10
     env:
-      WORKSPACE_SPARQL_URL: http://127.0.0.1:3030
-      WORKSPACE_SPARQL_DATASET: openric-workspace
-      WORKSPACE_SPARQL_USER: admin
-      WORKSPACE_SPARQL_PASSWORD: fuseki-ci
+      RELARIC_SPARQL_URL: http://127.0.0.1:3030
+      RELARIC_SPARQL_DATASET: openric-workspace
+      RELARIC_SPARQL_USER: admin
+      RELARIC_SPARQL_PASSWORD: fuseki-ci
       DB_CONNECTION: pgsql
       DB_HOST: 127.0.0.1
       DB_PORT: 5432
@@ -107,11 +107,11 @@ jobs:
       DB_USERNAME: workspace
       DB_PASSWORD: workspace
       DEMO_PASSWORD: demonstration-password
-      WORKSPACE_URL: http://127.0.0.1:8000
-      # No virus scanner on the runner, as in the test suite: the demonstration's files are made by workspace:demo itself.
-      WORKSPACE_VIRUS_SCANNER: ''
+      RELARIC_URL: http://127.0.0.1:8000
+      # No virus scanner on the runner, as in the test suite: the demonstration's files are made by relaric:demo itself.
+      RELARIC_VIRUS_SCANNER: ''
       # Every module, experimental ones too, so the pages checked include the 3D model's and the offline catalogues' (MODULES.md).
-      WORKSPACE_MODULES: all
+      RELARIC_MODULES: all
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962 # v2
@@ -139,11 +139,11 @@ jobs:
           cp .env.example .env && php artisan key:generate
           PGPASSWORD=workspace psql -h 127.0.0.1 -U workspace -d openric_workspace_a11y -c 'CREATE EXTENSION IF NOT EXISTS vector'
           php artisan migrate --force
-          php artisan workspace:install --institution="Riverside Demonstration Archive (synthetic)" --base-iri=https://demo.example.org \
+          php artisan relaric:install --institution="Riverside Demonstration Archive (synthetic)" --base-iri=https://demo.example.org \
             --admin-name="Demonstration administrator" --admin-email=admin@demo.invalid --skip-openric-vocabularies --no-interaction
-          php artisan workspace:demo --password="$DEMO_PASSWORD"
+          php artisan relaric:demo --password="$DEMO_PASSWORD"
           for i in $(seq 1 30); do curl -fsS -o /dev/null http://127.0.0.1:3030/\$/ping && break; sleep 2; done
-          php artisan workspace:sparql:sync --full
+          php artisan relaric:sparql:sync --full
           php artisan serve --host=127.0.0.1 --port=8000 > storage/logs/serve.log 2>&1 &
           for i in $(seq 1 30); do curl -fsS -o /dev/null http://127.0.0.1:8000/sign-in && break; sleep 1; done
       - name: Chromium for Playwright
@@ -190,7 +190,7 @@ jobs:
       - name: Settings, with passwords made for this run
         run: |
           cp docker/.env.docker.example docker/.env.docker
-          for name in WORKSPACE_ADMIN_PASSWORD DB_PASSWORD DB_ROOT_PASSWORD; do
+          for name in RELARIC_ADMIN_PASSWORD DB_PASSWORD DB_ROOT_PASSWORD; do
             sed -i "s|^$name=.*|$name=$(openssl rand -hex 16)|" docker/.env.docker
           done
           # The runner's own mirror, next to it, rather than archive.ubuntu.com.
@@ -199,17 +199,17 @@ jobs:
         run: docker compose -f docker/docker-compose.yml --env-file docker/.env.docker up -d --build
       - name: The first start installs, and the Workspace answers
         run: |
-          for i in $(seq 1 90); do docker compose -f docker/docker-compose.yml --env-file docker/.env.docker logs --no-log-prefix workspace | grep -qE '\[init\] (ready|FATAL)' && break; sleep 5; done
-          docker compose -f docker/docker-compose.yml --env-file docker/.env.docker logs --no-log-prefix workspace | grep -E '^\[init\]|FAIL' || true
-          docker compose -f docker/docker-compose.yml --env-file docker/.env.docker logs --no-log-prefix workspace | grep -q '\[init\] ready'
+          for i in $(seq 1 90); do docker compose -f docker/docker-compose.yml --env-file docker/.env.docker logs --no-log-prefix relaric | grep -qE '\[init\] (ready|FATAL)' && break; sleep 5; done
+          docker compose -f docker/docker-compose.yml --env-file docker/.env.docker logs --no-log-prefix relaric | grep -E '^\[init\]|FAIL' || true
+          docker compose -f docker/docker-compose.yml --env-file docker/.env.docker logs --no-log-prefix relaric | grep -q '\[init\] ready'
           # [init] ready comes just before supervisord starts nginx: wait for it to answer.
           for i in $(seq 1 30); do curl -fsS -o /dev/null http://localhost:8090/up && break; sleep 2; done
           curl -fsS -o /dev/null http://localhost:8090/sign-in
           curl -fsS -o /dev/null http://localhost:8090/discover
       - name: A backup is made and its digests check
         run: |
-          docker compose -f docker/docker-compose.yml --env-file docker/.env.docker exec -T workspace bin/backup --to=/backups
-          docker compose -f docker/docker-compose.yml --env-file docker/.env.docker exec -T workspace sh -c 'cd "$(ls -1d /backups/openric-workspace-* | tail -1)" && sha256sum -c SHA256SUMS'
+          docker compose -f docker/docker-compose.yml --env-file docker/.env.docker exec -T relaric bin/backup --to=/backups
+          docker compose -f docker/docker-compose.yml --env-file docker/.env.docker exec -T relaric sh -c 'cd "$(ls -1d /backups/relaric-* | tail -1)" && sha256sum -c SHA256SUMS'
       - name: Logs, when it failed
         if: failure()
         run: docker compose -f docker/docker-compose.yml --env-file docker/.env.docker logs --tail=200

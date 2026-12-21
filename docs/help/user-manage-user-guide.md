@@ -4,7 +4,7 @@ category: Administration
 order: 10
 staff: true
 routes: accounts.*
-heratio: user-manage-user-guide.md
+adapted_from: user-manage-user-guide.md
 ---
 
 # Users

@@ -4,7 +4,7 @@ category: Administration
 order: 60
 staff: true
 routes: jurisdiction.narssa*, jurisdiction.permits*
-heratio: narssa-user-guide.md
+adapted_from: narssa-user-guide.md
 ---
 
 # Transfers to the National Archives

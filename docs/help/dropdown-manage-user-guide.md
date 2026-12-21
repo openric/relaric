@@ -4,7 +4,7 @@ category: Administration
 order: 70
 staff: true
 routes: dropdowns.*
-heratio: dropdown-manage-user-guide.md
+adapted_from: dropdown-manage-user-guide.md
 ---
 
 # Dropdown manager
@@ -45,9 +45,9 @@ A bundled term keeps its IRI, its code and its RiC-O mapping whatever an institu
 
 Every save is in the audit log.
 
-## Compared with Heratio
+## What the lists are
 
-Heratio keeps its lists in one `ahg_dropdown` table that an administrator edits for the whole installation, with a colour and an icon for each term. In RelaRiC the lists are the bundled vocabularies themselves. An institution changes them only for itself, and its own terms are concepts with IRIs of their own. Colours and icons are not carried over.
+The lists are the bundled vocabularies themselves. An institution changes them only for itself, and its own terms are concepts with IRIs of their own. Terms have no colours or icons.
 
 ## Related
 

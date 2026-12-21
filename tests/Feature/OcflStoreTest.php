@@ -96,12 +96,12 @@ class OcflStoreTest extends TestCase
         $this->assertGreaterThan($versions, count($inventory->versions));
         $this->assertContains('files/master/letter.png', array_keys($inventory->headVersion()->paths()), 'the whole object in each version');
         $this->assertSame([], $ocfl->verify($scan->iri));
-        $this->artisan('workspace:ocfl:verify')->assertSuccessful();
+        $this->artisan('relaric:ocfl:verify')->assertSuccessful();
 
         // A changed content file is found.
         $master = $scan->fresh()->file('master');
         file_put_contents(app(FileStore::class)->path($master->storage_path), 'not the letter');
-        $this->artisan('workspace:ocfl:verify')->assertFailed();
+        $this->artisan('relaric:ocfl:verify')->assertFailed();
         $this->assertNotEmpty($ocfl->verify($scan->iri));
 
         // Purged, every version goes.
@@ -133,14 +133,14 @@ class OcflStoreTest extends TestCase
         }
         $store->ocfl()->purge($scan->iri);
 
-        $this->artisan('workspace:ocfl:migrate')->assertSuccessful();
+        $this->artisan('relaric:ocfl:migrate')->assertSuccessful();
         foreach ($scan->fresh()->files as $file) {
             $this->assertStringStartsWith(StorageRoot::objectRoot($scan->iri).'/v1/content/files/', $file->storage_path);
             $this->assertSame($file->sha256, hash_file('sha256', $store->path($file->storage_path)));
         }
         $this->assertContains('files/master/letter.png', array_keys($store->ocfl()->inventory($scan->iri)->headVersion()->paths()));
         $this->assertDirectoryDoesNotExist($this->store.'/'.$institution->id, 'the old layout removed');
-        $this->artisan('workspace:ocfl:verify')->assertSuccessful();
-        $this->artisan('workspace:ocfl:migrate')->expectsOutput('0 files moved into 0 OCFL objects.')->assertSuccessful();
+        $this->artisan('relaric:ocfl:verify')->assertSuccessful();
+        $this->artisan('relaric:ocfl:migrate')->expectsOutput('0 files moved into 0 OCFL objects.')->assertSuccessful();
     }
 }

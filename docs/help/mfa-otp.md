@@ -4,7 +4,7 @@ category: Administration
 order: 40
 staff: true
 routes: two-factor.*, sign-in-settings.*
-heratio: mfa-otp.md
+adapted_from: mfa-otp.md
 ---
 
 # Two-factor sign-in and single sign-on

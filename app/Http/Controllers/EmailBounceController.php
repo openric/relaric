@@ -37,7 +37,7 @@
  * RelaRiC - ported from Heratio, app/Http/Controllers/EmailBounceController.php at commit
  * 77a0cf787 (governance/CODE_PROVENANCE.md; PSIS ahgEmailDeliveryPlugin), unchanged but for its
  * storage: the secret and the forced provider are config workspace.email_bounce_secret and
- * email_bounce_provider (WORKSPACE_EMAIL_BOUNCE_SECRET and _PROVIDER) instead of ahg_settings; a
+ * email_bounce_provider (RELARIC_EMAIL_BOUNCE_SECRET and _PROVIDER) instead of ahg_settings; a
  * bounce is an EmailBounce row with its type a concept; the hold is users.email_bounced_at, set
  * through the model so it is audited. Exempt from CSRF in routes/web.php, as Heratio's is.
  * SPDX-License-Identifier: AGPL-3.0-or-later

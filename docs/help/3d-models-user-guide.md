@@ -3,12 +3,12 @@ title: 3D models
 category: Describing
 order: 60
 routes: models.*, instantiations.show
-heratio: 3d-model-viewer-user-guide.md
+adapted_from: 3d-model-viewer-user-guide.md
 ---
 
 # 3D models
 
-A 3D model is a file of an instantiation, like a scan or a recording: upload it on the description's page as any other file. It is kept exactly as it came, with its SHA-256 and its PRONOM format. It comes from Heratio's 3D viewer.
+A 3D model is a file of an instantiation, like a scan or a recording: upload it on the description's page as any other file. It is kept exactly as it came, with its SHA-256 and its PRONOM format.
 
 ## Formats
 
@@ -45,7 +45,7 @@ On an Android phone or tablet, a model can be placed in the room in augmented re
 
 Who may change a description opens **How the model is shown, and its hotspots** under the model. Each setting left empty is as the institution's defaults say: turning by itself and how fast, the starting view and the closest and farthest, the field of view, brightness, shadow, background colour, neutral lighting, and augmented reality (on or off, on the floor or a wall, at its real size or not).
 
-The institution's defaults are under **Admin**, **3D models**, for who may manage the institution. Left empty there, each is as Heratio shows a model.
+The institution's defaults are under **Admin**, **3D models**, for who may manage the institution. Left empty there, each keeps RelaRiC's own default.
 
 ## Hotspots
 

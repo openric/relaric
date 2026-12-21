@@ -142,7 +142,7 @@ class AccessRequestTest extends TestCase
 
         $this->travel(8)->days();
         $this->actingAs($this->researcher)->get("/files/{$master->id}")->assertNotFound();
-        $this->artisan('workspace:access-requests:expire')->expectsOutputToContain('1 access requests expired.')->assertSuccessful();
+        $this->artisan('relaric:access-requests:expire')->expectsOutputToContain('1 access requests expired.')->assertSuccessful();
         $this->assertSame('expired', $request->fresh()->status->notation);
         // A new request may follow once the old one is over.
         $this->ask($this->researcher);

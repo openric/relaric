@@ -179,7 +179,7 @@ class IiifTest extends TestCase
         // Held before lengths were read, with no length in its embedded metadata: left out, until the one-off run reads it.
         $sound->files()->update(['duration_seconds' => null, 'embedded_metadata' => null]);
         $this->assertCount(1, $canvases());
-        $this->artisan('workspace:read-durations')->expectsOutputToContain('2 sound and video files given their length')->assertSuccessful();
+        $this->artisan('relaric:read-durations')->expectsOutputToContain('2 sound and video files given their length')->assertSuccessful();
         $this->assertCount(2, $canvases());
     }
 

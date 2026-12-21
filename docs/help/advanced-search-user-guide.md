@@ -2,7 +2,7 @@
 title: Search tips
 category: Search and discovery
 order: 20
-heratio: advanced-search-user-guide.md
+adapted_from: advanced-search-user-guide.md
 ---
 
 # Search tips

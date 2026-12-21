@@ -1,7 +1,7 @@
 <?php
 
 // RelaRiC - walk the log of inferences, recompute every hash and check every signature (roadmap phase 17a),
-// as workspace:audit:verify does for the audit log and Heratio's ahg-inference-receipts verifier does for its receipts.
+// as relaric:audit:verify does for the audit log and Heratio's ahg-inference-receipts verifier does for its receipts.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
@@ -12,7 +12,7 @@ use Illuminate\Console\Command;
 
 class VerifyInferences extends Command
 {
-    protected $signature = 'workspace:ai:verify';
+    protected $signature = 'relaric:ai:verify';
 
     protected $description = 'Walk the log of inferences, recompute every hash and check every signature';
 

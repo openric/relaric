@@ -4,7 +4,7 @@ category: Public site
 order: 40
 staff: true
 routes: site.landing*, landing.*, dashboards*
-heratio: landing-page-user-guide.md
+adapted_from: landing-page-user-guide.md
 ---
 
 # Landing pages and dashboards

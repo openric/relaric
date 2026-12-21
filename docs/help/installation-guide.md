@@ -35,10 +35,10 @@ Every record, person and place gets a permanent identifier that starts with the 
 Copy these lines, and put in your own address, institution, name and e-mail:
 
 ```
-sudo mkdir -p /usr/share/nginx/openric-workspace-live
-sudo chown "$USER": /usr/share/nginx/openric-workspace-live
-git clone https://github.com/openric/relaric.git /usr/share/nginx/openric-workspace-live
-cd /usr/share/nginx/openric-workspace-live
+sudo mkdir -p /usr/share/nginx/relaric
+sudo chown "$USER": /usr/share/nginx/relaric
+git clone https://github.com/openric/relaric.git /usr/share/nginx/relaric
+cd /usr/share/nginx/relaric
 sudo bin/install --domain=archives.example.org --institution="Riverside Archives" \
     --admin-name="Your Name" --admin-email=you@example.org --https
 ```

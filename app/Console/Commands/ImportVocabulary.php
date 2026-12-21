@@ -14,7 +14,7 @@ use Throwable;
 
 class ImportVocabulary extends Command
 {
-    protected $signature = 'workspace:vocabulary:import
+    protected $signature = 'relaric:vocabulary:import
         {source?* : URL or file path of a SKOS vocabulary in Turtle}
         {--configured : Import every vocabulary listed in config/workspace.php}
         {--bundled : Import RelaRiC\'s own vocabularies (resources/vocabularies)}';

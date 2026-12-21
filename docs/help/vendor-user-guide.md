@@ -4,7 +4,7 @@ category: Accessions and storage
 order: 40
 staff: true
 routes: vendors.*
-heratio: vendor-user-guide.md
+adapted_from: vendor-user-guide.md
 ---
 
 # Vendors

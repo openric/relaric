@@ -2,12 +2,12 @@
 title: ResourceSync
 category: Federation and open data
 order: 20
-heratio: open-data-resourcesync-user-guide.md
+adapted_from: open-data-resourcesync-user-guide.md
 ---
 
 # ResourceSync
 
-ResourceSync (ANSI/NISO Z39.99-2017) is a way for a harvester to keep its copy of a catalogue in step: it reads the list of everything once, then only what changed since. RelaRiC offers it at the same addresses as Heratio.
+ResourceSync (ANSI/NISO Z39.99-2017) is a way for a harvester to keep its copy of a catalogue in step: it reads the list of everything once, then only what changed since. RelaRiC offers it at the standard addresses.
 
 ## The documents
 

@@ -3,7 +3,7 @@ title: The public catalogue
 category: Search and discovery
 order: 5
 routes: discover.*
-heratio: discovery-user-guide.md
+adapted_from: discovery-user-guide.md
 ---
 
 # The public catalogue

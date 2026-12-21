@@ -192,10 +192,10 @@ class ExplorerTest extends TestCase
     {
         $csv = tempnam(sys_get_temp_dir(), 'names');
         file_put_contents($csv, "record,type,value,confidence\nFS-P01,PERSON,Isie Smuts,0.8\n{$this->second->iri},LOC,Groote Kerk,\nFS-P09,PERSON,Not here,\nFS-P02,DATE,1950,\n");
-        $this->artisan('workspace:explorer:names', ['file' => $csv, '--as' => 'editor@example.org', '--source' => 'qwen3'])
+        $this->artisan('relaric:explorer:names', ['file' => $csv, '--as' => 'editor@example.org', '--source' => 'qwen3'])
             ->expectsOutputToContain('2 names proposed, 0 already there, 2 not taken in.')->assertSuccessful();
         $this->assertSame('place', Proposal::where('value', 'Groote Kerk')->first()->kind->notation);
         $this->assertSame(0.8, (float) Proposal::where('value', 'Isie Smuts')->value('confidence'));
-        $this->artisan('workspace:explorer:names', ['file' => $csv, '--as' => 'editor@example.org'])->expectsOutputToContain('0 names proposed, 2 already there')->assertSuccessful();
+        $this->artisan('relaric:explorer:names', ['file' => $csv, '--as' => 'editor@example.org'])->expectsOutputToContain('0 names proposed, 2 already there')->assertSuccessful();
     }
 }

@@ -81,7 +81,7 @@ abstract class TestCase extends BaseTestCase
         DB::table('audit_signing_keys')->insertOrIgnore(['kid' => $key->kid(), 'public_key' => $key->publicKeyBase64()]);
     }
 
-    /** Load the Workspace's own vocabularies, as workspace:install does: loaded once a run, when the database is migrated. */
+    /** Load the Workspace's own vocabularies, as relaric:install does: loaded once a run, when the database is migrated. */
     protected function loadBundledVocabularies(): void
     {
         if (! self::$vocabulariesLoaded) {

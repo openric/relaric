@@ -131,13 +131,13 @@ class AiFoundationTest extends TestCase
 
         $inferences = app(Inferences::class);
         $this->assertSame(['intact' => true, 'rows' => 2, 'problem' => null], $inferences->verify());
-        $this->artisan('workspace:ai:verify')->assertSuccessful()->expectsOutputToContain('intact: 2 receipts');
+        $this->artisan('relaric:ai:verify')->assertSuccessful()->expectsOutputToContain('intact: 2 receipts');
         $this->assertThrows(fn () => DB::transaction(fn () => DB::table('ai_inferences')->where('id', $first->id)->update(['model' => 'other'])), QueryException::class, 'append-only');
         DB::statement('ALTER TABLE ai_inferences DISABLE TRIGGER ai_inferences_append_only');
         DB::table('ai_inferences')->where('id', $first->id)->update(['output_excerpt' => 'Something else']);
         DB::statement('ALTER TABLE ai_inferences ENABLE TRIGGER ai_inferences_append_only');
         $this->assertSame('receipt 0 does not match its hash: it was changed', $inferences->verify()['problem']);
-        $this->artisan('workspace:ai:verify')->assertFailed();
+        $this->artisan('relaric:ai:verify')->assertFailed();
     }
 
     public function test_a_page_is_read_in_strips_checked_against_tesseract_and_proposed_for_review(): void

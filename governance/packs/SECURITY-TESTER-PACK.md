@@ -1,34 +1,34 @@
 # Security tester's pack
 
-For an independent security tester asked to break the OpenRiC Workspace before it holds an institution's records. Prepared on 4 December 2026 for roadmap R1, after the external audits of 7 and 8 November 2026 and the adversarial tests that followed them. It tells you what is in scope, how to set up, what our own tests already try (so your time goes on what they do not), and how to report.
+For an independent security tester asked to break RelaRiC before it holds an institution's records. Prepared on 4 December 2026 for roadmap R1, after the external audits of 7 and 8 November 2026 and the adversarial tests that followed them. It tells you what is in scope, how to set up, what our own tests already try (so your time goes on what they do not), and how to report.
 
 ## Scope
 
-**In scope:** the Workspace application from https://github.com/openric/workspace, at the commit or tag you are given, installed by you on infrastructure you control. That includes the staff side, the public catalogue (`/discover`), the API (`/api/ric/v1`), OAI-PMH, IIIF (`/iiif`), the SPARQL endpoint if you install Fuseki, every token link, file upload and delivery, imports, background jobs, the install scripts (`bin/install`, `docker/`) and the deploy script (`deploy/deploy.sh`).
+**In scope:** RelaRiC application from https://github.com/openric/relaric, at the commit or tag you are given, installed by you on infrastructure you control. That includes the staff side, the public catalogue (`/discover`), the API (`/api/ric/v1`), OAI-PMH, IIIF (`/iiif`), the SPARQL endpoint if you install Fuseki, every token link, file upload and delivery, imports, background jobs, the install scripts (`bin/install`, `docker/`) and the deploy script (`deploy/deploy.sh`).
 
-**Out of scope:** workspace.openric.org and every other host we run, the OpenRiC reference service, viewer and capture client (they have their own policy in openric/spec `SECURITY.md`), the AI gateway the Workspace can call, GitHub itself, and social engineering of anyone.
+**Out of scope:** demo.relaric.com and every other host we run, the OpenRiC reference service, viewer and capture client (they have their own policy in openric/spec `SECURITY.md`), the AI gateway RelaRiC can call, GitHub itself, and social engineering of anyone.
 
-**Not to be done anywhere:** denial of service against a host you do not own, and anything that touches real records. The Workspace you test holds synthetic data only.
+**Not to be done anywhere:** denial of service against a host you do not own, and anything that touches real records. RelaRiC you test holds synthetic data only.
 
 ## Rules of engagement
 
-Test your own install. You may do anything to it, including reading the database and the code; this is a white-box review and we would rather you found a problem by reading than missed it by not. If you believe a problem also affects workspace.openric.org, show it on your own install and tell us; do not try it there.
+Test your own install. You may do anything to it, including reading the database and the code; this is a white-box review and we would rather you found a problem by reading than missed it by not. If you believe a problem also affects demo.relaric.com, show it on your own install and tell us; do not try it there.
 
 Stop and report at once, by the private channel below, anything that would let an outsider read unpublished or embargoed material, act as another account, reach another institution's data, run code on the server, or make the server ask an address inside its network. We acknowledge within five working days and agree a disclosure date with you; once fixed we publish an advisory crediting you unless you ask us not to.
 
 ## Setting up
 
-1. Install from the tag you were given, by `INSTALL.md` or `docker/README.md`, with every experimental module on (`WORKSPACE_MODULES=all`) so the whole surface is there. Then repeat your key checks with none on (`WORKSPACE_MODULES=`), since a module switched off must answer 404 at every one of its addresses.
-2. Load the demonstration dataset (`php artisan workspace:demo`): about 40 synthetic records, published and unpublished, one closed, with an editor (`archivist@demo.invalid`) and a reader (`reader@demo.invalid`).
+1. Install from the tag you were given, by `INSTALL.md` or `docker/README.md`, with every experimental module on (`RELARIC_MODULES=all`) so the whole surface is there. Then repeat your key checks with none on (`RELARIC_MODULES=`), since a module switched off must answer 404 at every one of its addresses.
+2. Load the demonstration dataset (`php artisan relaric:demo`): about 40 synthetic records, published and unpublished, one closed, with an editor (`archivist@demo.invalid`) and a reader (`reader@demo.invalid`).
 3. Add a second institution on a second host name, so that what must stay apart can be tried:
 
         sudo -u www-data SECOND_HOST=hills.test SECOND_EMAIL=tester@hills.test php artisan tinker governance/packs/second-institution.php
 
    Point `hills.test` at the same server (a hosts entry and a second nginx `server_name`). Each institution is served on its own host; the host decides which institution a public page, a token link or an IIIF address belongs to.
 4. Give yourself, in each institution, an administrator, an editor and a reader, and keep a visitor's browser with no account. Publish some records in the second institution and embargo one in each.
-5. Start a listener you can watch on a port of the server's own loopback (for example `python3 -m http.server 18766 --bind 127.0.0.1`), and another on a private address of your network, to see if anything you feed the Workspace makes it call out.
+5. Start a listener you can watch on a port of the server's own loopback (for example `python3 -m http.server 18766 --bind 127.0.0.1`), and another on a private address of your network, to see if anything you feed RelaRiC makes it call out.
 
-`SECURITY.md` lists what the Workspace claims about itself. Each claim is a test.
+`SECURITY.md` lists what RelaRiC claims about itself. Each claim is a test.
 
 ## What our own tests already try
 
@@ -67,7 +67,7 @@ Nothing below is known to be broken. It is where our own tests are thinnest:
 
 ## Reporting
 
-**Privately**, for anything that could harm an install: the Security tab of the repository ("Report a vulnerability"), or email to the address in `SECURITY.md` with "OpenRiC Workspace security" in the subject.
+**Privately**, for anything that could harm an install: the Security tab of the repository ("Report a vulnerability"), or email to the address in `SECURITY.md` with "RelaRiC security" in the subject.
 
 **Publicly**, for hardening suggestions with no exploit: an issue on the repository.
 
@@ -80,7 +80,7 @@ For each finding give: the commit tested; the steps to repeat it from a fresh in
 | Medium | A real weakening that needs another fault, or leaks something minor | A hidden entity's label in a graph; the server calling an inside address with no answer read |
 | Low | Hardening; defence in depth | A missing header; a verbose error |
 
-CVSS 4.0 vectors are welcome beside the rating. Tell us also what you tried that held: a list of attacks that failed is evidence for the institutions that will rely on the Workspace, and we publish it with the report if you agree.
+CVSS 4.0 vectors are welcome beside the rating. Tell us also what you tried that held: a list of attacks that failed is evidence for the institutions that will rely on RelaRiC, and we publish it with the report if you agree.
 
 ## When you are done
 

@@ -28,7 +28,7 @@ Accept it and the concept becomes the record's subject (`rico:hasOrHadSubject`).
 
 ## Teaching it
 
-Each night the subjects reviewers accepted are taught back to the project, with the text they were accepted for, so it learns where its backend can. `php artisan workspace:annif:learn` does it at once.
+Each night the subjects reviewers accepted are taught back to the project, with the text they were accepted for, so it learns where its backend can. `php artisan relaric:annif:learn` does it at once.
 
 ## How far to trust it
 
@@ -37,4 +37,4 @@ Each night the subjects reviewers accepted are taught back to the project, with 
 - **Precision** is how many of its first five suggestions were subjects the record has.
 - **Recall** is how many of the subjects the record has it found.
 
-Each trial is kept, so you can see whether training helps. Try it before relying on its suggestions. `php artisan workspace:annif:trial` does the same.
+Each trial is kept, so you can see whether training helps. Try it before relying on its suggestions. `php artisan relaric:annif:trial` does the same.

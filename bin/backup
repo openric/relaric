@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # =============================================================================
-# bin/backup - back up a Workspace whole: what a restore needs, together (roadmap phase 3)
+# bin/backup - back up RelaRiC whole: what a restore needs, together (roadmap phase 3)
 # =============================================================================
 # One folder holds:
 #   database.dump    pg_dump --format=custom of the database
@@ -18,7 +18,7 @@
 #   bin/backup                        into storage/app/backups/full/
 #   bin/backup --to=/mnt/backups      into a folder of your own
 #   bin/backup --keep=7               and keep only the newest seven there
-#   bin/backup --dir=/srv/workspace   a Workspace other than the one this script is in
+#   bin/backup --dir=/srv/relaric   an installation other than the one this script is in
 #
 # Run it as a user who can read the code's folder, storage/ and .env (the clone's owner, or root).
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
@@ -46,13 +46,13 @@ env_get() { if [ -n "${!1:-}" ]; then printf '%s\n' "${!1}"; else grep -E "^$1="
 [ -r "$DIR/.env" ] || { echo "Cannot read $DIR/.env: run as the clone's owner or root" >&2; exit 1; }
 PHP="$(command -v php8.3 || command -v php)"
 # Read through the application, as the web server's user when this is root, so nothing under storage/ becomes root's.
-WEB="${WORKSPACE_WEB_USER:-www-data}"
+WEB="${RELARIC_WEB_USER:-${WORKSPACE_WEB_USER:-www-data}}"
 as_web() { if [ "$(id -u)" -ne 0 ]; then "$@"; elif command -v gosu >/dev/null; then gosu "$WEB" "$@"; else sudo -u "$WEB" "$@"; fi; }
 # A configuration value, read by booting the application (tinker would print warnings into it).
 config() { as_web "$PHP" -r 'require $argv[1]."/vendor/autoload.php"; $a = require $argv[1]."/bootstrap/app.php"; $a->make(Illuminate\Contracts\Console\Kernel::class)->bootstrap(); echo config($argv[2]);' "$DIR" "$1"; }
 
 STAMP="$(date -u +%Y%m%dT%H%M%SZ)"
-OUT="$TO/openric-workspace-$STAMP"
+OUT="$TO/relaric-$STAMP"
 mkdir -p "$OUT"
 echo "Backing up to $OUT"
 
@@ -76,7 +76,7 @@ if [ -d "$STORE" ]; then
     tar -C "$STORE" -cf "$OUT/objects.tar" .
     echo "  objects    $(du -h "$OUT/objects.tar" | cut -f1) from $STORE"
 else
-    # A Workspace that has kept no file yet has no store: its archive is empty.
+    # An installation that has kept no file yet has no store: its archive is empty.
     tar -cf "$OUT/objects.tar" -T /dev/null
     echo "  objects    none kept yet ($STORE is not made until the first file)"
 fi
@@ -107,7 +107,7 @@ JSON
 echo "  manifest   v$(cat "$DIR/VERSION" 2>/dev/null), $RECORDS records, $FILES files, $AUDIT_ROWS audit rows"
 
 if [ "$KEEP" -gt 0 ]; then
-    # shellcheck disable=SC2012
-    ls -1d "$TO"/openric-workspace-* | sort | head -n -"$KEEP" | while read -r old; do rm -rf -- "$old"; echo "  removed    $(basename "$old")"; done
+    # openric-workspace-<time> is what a backup was called until version 1.4.5; those are older, and sort first.
+    find "$TO" -maxdepth 1 -type d \( -name 'openric-workspace-2*' -o -name 'relaric-2*' \) | sort | head -n -"$KEEP" | while read -r old; do rm -rf -- "$old"; echo "  removed    $(basename "$old")"; done
 fi
 echo "Done: $OUT"

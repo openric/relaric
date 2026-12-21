@@ -3,7 +3,7 @@ title: Provenance and custody history
 category: Describing
 order: 55
 routes: records.provenance*
-heratio: provenance-user-guide.md
+adapted_from: provenance-user-guide.md
 ---
 
 # Provenance and custody history

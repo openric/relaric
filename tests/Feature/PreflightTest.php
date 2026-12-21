@@ -30,23 +30,23 @@ class PreflightTest extends TestCase
     public function test_a_safe_configuration_passes(): void
     {
         $this->safe();
-        $this->artisan('workspace:preflight')->expectsOutputToContain('The configuration passed.')->assertSuccessful();
+        $this->artisan('relaric:preflight')->expectsOutputToContain('The configuration passed.')->assertSuccessful();
     }
 
     public function test_debug_logged_mail_and_a_public_object_store_are_refused(): void
     {
         $this->safe();
         config(['app.debug' => true, 'mail.default' => 'log', 'workspace.object_store' => public_path('objects')]);
-        $this->artisan('workspace:preflight')->expectsOutputToContain('3 of 10 checks failed: debug, mail, object-store.')->assertFailed();
+        $this->artisan('relaric:preflight')->expectsOutputToContain('3 of 10 checks failed: debug, mail, object-store.')->assertFailed();
         // A stack logs at the levels of the channels it holds.
         config(['app.debug' => false, 'mail.default' => 'smtp', 'workspace.object_store' => sys_get_temp_dir().'/objects', 'logging.channels.single.level' => 'debug']);
-        $this->artisan('workspace:preflight')->expectsOutputToContain('1 of 10 checks failed: log.')->assertFailed();
+        $this->artisan('relaric:preflight')->expectsOutputToContain('1 of 10 checks failed: log.')->assertFailed();
     }
 
     public function test_a_waived_check_is_shown_and_does_not_stop_the_release(): void
     {
         $this->safe();
         config(['mail.default' => 'log', 'workspace.preflight_waive' => 'mail']);
-        $this->artisan('workspace:preflight')->expectsOutputToContain('with mail waived')->assertSuccessful();
+        $this->artisan('relaric:preflight')->expectsOutputToContain('with mail waived')->assertSuccessful();
     }
 }

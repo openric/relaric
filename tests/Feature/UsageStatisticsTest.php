@@ -84,7 +84,7 @@ class UsageStatisticsTest extends TestCase
         $this->assertSame(0, DB::table('usage_events')->where('visitor', 'like', '%198.51%')->count());
         $this->assertFalse(collect(DB::getSchemaBuilder()->getColumnListing('usage_events'))->intersect(['ip', 'ip_address', 'user_agent', 'referer'])->isNotEmpty());
 
-        $this->artisan('workspace:usage:aggregate')->assertSuccessful();
+        $this->artisan('relaric:usage:aggregate')->assertSuccessful();
         $today = CarbonImmutable::today()->toDateString();
         $page = $this->actingAs($editor)->get('/reports/usage')->assertOk()->assertSee('Usage statistics')->assertSee('Googlebot');
         $statistics = app(UsageService::class)->statistics($institution->id, $today, $today);
@@ -102,7 +102,7 @@ class UsageStatisticsTest extends TestCase
         $this->actingAs($editor)->get('/reports/usage?from=2026-10-10&to=2026-10-01')->assertSessionHasErrors('to');
 
         // Counting again replaces the day; events past the retention period go, the counts stay.
-        $this->artisan('workspace:usage:aggregate')->assertSuccessful();
+        $this->artisan('relaric:usage:aggregate')->assertSuccessful();
         $this->assertSame(4, app(UsageService::class)->statistics($institution->id, $today, $today)['views']);
         DB::table('usage_events')->update(['occurred_at' => now()->subDays(200)]);
         Cache::put('usage-salt-'.now()->subDay()->toDateString(), 'yesterday', now()->addDay());
@@ -125,7 +125,7 @@ class UsageStatisticsTest extends TestCase
         DB::statement("INSERT INTO usage_events (id, institution_id, event_id, subject_table, subject_id, visitor, occurred_at)
             SELECT gen_random_uuid(), ?, ?, 'record_resources', gen_random_uuid(), md5(n::text) || md5(n::text), now() FROM generate_series(1, 7000) AS n", [$institution->id, $view]);
 
-        $this->artisan('workspace:usage:aggregate', ['--day' => CarbonImmutable::today()->toDateString()])->assertSuccessful();
+        $this->artisan('relaric:usage:aggregate', ['--day' => CarbonImmutable::today()->toDateString()])->assertSuccessful();
         $this->assertSame(7001, DB::table('usage_daily')->count());
     }
 }

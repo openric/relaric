@@ -156,7 +156,7 @@ class ResearchServicesTest extends TestCase
         $this->get($letterLink)->assertStatus(410)->assertSee('revoked');
         $this->get('/shared/'.str_repeat('a', 48))->assertNotFound();
         $this->travel(15)->days();
-        $this->artisan('workspace:share-links:prune')->assertSuccessful();
+        $this->artisan('relaric:share-links:prune')->assertSuccessful();
         $this->assertSame(['view', 'view', 'denied-quota', 'auto-expired'], ShareLink::where('record_resource_id', $this->draft->id)->sole()->events()->with('event')->orderBy('happened_at')->get()
             ->map(fn ($e) => $e->event->notation)->all());
         $this->actingAs($this->admin)->get(route('share-links.index'))->assertOk()->assertSee('scholar@example.org')->assertSee('Sent to the wrong person');

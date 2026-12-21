@@ -207,7 +207,7 @@ class Compliance
                 .__('severity :s, :status', ['s' => $r->severity->label($lang), 'status' => $r->status->label($lang)]).')'.($r->mitigation ? ': '.$r->mitigation : ''))->join("\n")],
             [__('5. Incidents'), $system->incidents->isEmpty() ? __('None.') : $system->incidents->map(fn ($i) => '- '.$i->created_at->toDateString().': '.$i->description
                 .($i->resolved_at ? ' ('.__('resolved :d', ['d' => $i->resolved_at->toDateString()]).')' : ''))->join("\n")],
-            [__('6. Record-keeping (Article 12)'), __('Every call is kept in RelaRiC\'s log of inferences: the service, model and version, a hash of what was sent and of what came back, the time, the account and the record concerned, each entry chained to the one before and signed (php artisan workspace:ai:verify checks the chain).')],
+            [__('6. Record-keeping (Article 12)'), __('Every call is kept in RelaRiC\'s log of inferences: the service, model and version, a hash of what was sent and of what came back, the time, the account and the record concerned, each entry chained to the one before and signed (php artisan relaric:ai:verify checks the chain).')],
         ];
     }
 

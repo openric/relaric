@@ -3,7 +3,7 @@ title: Vocabularies
 category: Describing
 order: 40
 routes: vocabularies.*
-heratio: vocabularies-skos-concept-schemes.md
+adapted_from: vocabularies-skos-concept-schemes.md
 ---
 
 # Vocabularies

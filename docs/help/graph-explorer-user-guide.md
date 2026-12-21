@@ -3,7 +3,7 @@ title: The graph explorer
 category: Federation and open data
 order: 70
 routes: discover.explore, sparql
-heratio: graph-explorer-user-guide.md
+adapted_from: graph-explorer-user-guide.md
 ---
 
 # The graph explorer

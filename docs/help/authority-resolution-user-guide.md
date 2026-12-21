@@ -4,7 +4,7 @@ category: AI assistance
 order: 30
 staff: true
 routes: authority.*
-heratio: authority-resolution-user-guide.md
+adapted_from: authority-resolution-user-guide.md
 ---
 
 # Resolving names to authority records and places
@@ -16,7 +16,7 @@ A description names people, organisations and places in passing: "a letter from 
 Every proposed person, organisation or place is a name to resolve:
 
 - **Find names with AI** on a unit of description proposes the names a model finds (see [Names, summaries and condition from AI](ai-tools-user-guide.md)). These come straight into the queue, with exactly where the model found them.
-- Names sent through the API are proposals too. The queue says how many are not in it yet, and **Bring them in** adds them (at most 200 at a time). `php artisan workspace:authority:promote` does the same for all.
+- Names sent through the API are proposals too. The queue says how many are not in it yet, and **Bring them in** adds them (at most 200 at a time). `php artisan relaric:authority:promote` does the same for all.
 
 ## What each name carries
 
@@ -53,7 +53,7 @@ As ISAAR(CPF) asks, a new authority record needs its authorised form of name, da
 
 ## Parked names
 
-**Parked names** lists them with the reason, who parked them and when. Each night RelaRiC looks for their candidates again (`php artisan workspace:authority:scan-parked`) and flags a name when a candidate has appeared that was not there before. **Take it up again** returns a name to the queue, with its candidates found afresh.
+**Parked names** lists them with the reason, who parked them and when. Each night RelaRiC looks for their candidates again (`php artisan relaric:authority:scan-parked`) and flags a name when a candidate has appeared that was not there before. **Take it up again** returns a name to the queue, with its candidates found afresh.
 
 ## Giving names to a colleague
 
@@ -64,23 +64,23 @@ Tick names in the queue, or use **Give it to** on a name's page, to give them to
 Under **Admin**, then **Resolving names**, whoever administers the institution sets the following:
 
 - **the candidates a name is given**;
-- **the words of role**: Heratio's English list with Afrikaans beside it, one a line in five kinds (kinship, witness, location, movement, other);
+- **the words of role**: an English list with Afrikaans beside it, one a line in five kinds (kinship, witness, location, movement, other);
 - **the outside authorities**: each is on or off, with its order, its calls a minute and how long its answers are kept.
 
-GeoNames needs your own registered username. All the outside authorities are off until switched on, and the name searched for is sent to them. Getty TGN, GND, ISNI and SAGNC are listed but not yet searched, as in Heratio.
+GeoNames needs your own registered username. All the outside authorities are off until switched on, and the name searched for is sent to them. Getty TGN, GND, ISNI and SAGNC are listed but not yet searched.
 
 ## On the server
 
-- `workspace:authority:rescore` finds and scores the candidates of every waiting name again.
-- `workspace:authority:export-feedback --format=jsonl` (or `conll`) writes the rejected names not yet exported, for training the named-entity model.
-- `workspace:authority:cache-clear` removes the cached answers of outside authorities.
-- `workspace:authority:status` counts the names in each state.
+- `relaric:authority:rescore` finds and scores the candidates of every waiting name again.
+- `relaric:authority:export-feedback --format=jsonl` (or `conll`) writes the rejected names not yet exported, for training the named-entity model.
+- `relaric:authority:cache-clear` removes the cached answers of outside authorities.
+- `relaric:authority:status` counts the names in each state.
 
-## Compared with Heratio
+## How names are resolved
 
-In Heratio a mention is a row of its NER table. In RelaRiC it is a proposal of the review queue, so a name sent through the API is resolved the same way and the two can never disagree. The other differences:
+A mention is a proposal of the review queue, so a name sent through the API is resolved the same way and the two can never disagree. Also:
 
 - Candidates are found by every word of a name, in any of a record's names, rather than by the whole name in the authorised form.
 - The evidence is read from the RiC description: an agent's dates, its relations to places and other agents, and its history.
-- A place's own dates count against it, where Heratio's place conflict check is a stub.
+- A place's own dates count against it.
 - Decisions are kept in the database and exported with the relations, rather than written to a separate Fuseki graph.

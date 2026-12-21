@@ -11,7 +11,7 @@ use Illuminate\Console\Command;
 
 class CreateAuditKey extends Command
 {
-    protected $signature = 'workspace:audit:create-key {--if-missing : Do nothing when a key already exists}';
+    protected $signature = 'relaric:audit:create-key {--if-missing : Do nothing when a key already exists}';
 
     protected $description = 'Create the audit signing key and register its public half';
 

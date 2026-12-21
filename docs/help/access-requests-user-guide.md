@@ -3,7 +3,7 @@ title: Access requests
 category: Rights and access
 order: 30
 routes: access-requests.*
-heratio: access-requests-user-guide.md
+adapted_from: access-requests-user-guide.md
 ---
 
 # Access requests

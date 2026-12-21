@@ -45,8 +45,8 @@ class CapacityTest extends TestCase
 
     public function test_neither_command_runs_on_a_database_that_is_not_for_capacity(): void
     {
-        $this->artisan('workspace:capacity:seed', ['--password' => 'correct horse battery staple'])->expectsOutputToContain('Refused')->assertFailed();
-        $this->artisan('workspace:capacity:probe', ['action' => 'targets'])->expectsOutputToContain('Refused')->assertFailed();
+        $this->artisan('relaric:capacity:seed', ['--password' => 'correct horse battery staple'])->expectsOutputToContain('Refused')->assertFailed();
+        $this->artisan('relaric:capacity:probe', ['action' => 'targets'])->expectsOutputToContain('Refused')->assertFailed();
         $this->assertSame(0, RecordResource::count());
     }
 
@@ -54,12 +54,12 @@ class CapacityTest extends TestCase
     {
         // Only the name is read: the test database stands in for a capacity one.
         config(['database.connections.'.config('database.default').'.database' => 'openric_workspace_test_capacity']);
-        $this->artisan('workspace:capacity:seed', ['--password' => 'correct horse battery staple', '--units' => 200, '--agents' => 30, '--places' => 10,
+        $this->artisan('relaric:capacity:seed', ['--password' => 'correct horse battery staple', '--units' => 200, '--agents' => 30, '--places' => 10,
             '--activities' => 5, '--files' => 1])->assertSuccessful();
         $this->assertSame(200, RecordResource::count());
-        $this->artisan('workspace:capacity:seed', ['--password' => 'correct horse battery staple'])->expectsOutputToContain('kept, not loaded twice')->assertFailed();
+        $this->artisan('relaric:capacity:seed', ['--password' => 'correct horse battery staple'])->expectsOutputToContain('kept, not loaded twice')->assertFailed();
 
-        $this->artisan('workspace:capacity:probe', ['action' => 'targets', '--out' => $this->out])->assertSuccessful();
+        $this->artisan('relaric:capacity:probe', ['action' => 'targets', '--out' => $this->out])->assertSuccessful();
         $targets = json_decode(file_get_contents($this->out), true);
         $this->assertSame(20, RecordResource::where('parent_id', $targets['wide_fonds'])->count(), 'the widest fonds: a tenth of the units');
         $depth = 0;
@@ -74,7 +74,7 @@ class CapacityTest extends TestCase
         $this->assertSame(10, $drafts, 'one unit in twenty left as a draft');
         $this->get('/discover/records/'.$targets['records'][0])->assertOk();
 
-        $this->artisan('workspace:capacity:probe', ['action' => 'import', '--rows' => 5])->expectsOutputToContain('commit:')->assertSuccessful();
+        $this->artisan('relaric:capacity:probe', ['action' => 'import', '--rows' => 5])->expectsOutputToContain('commit:')->assertSuccessful();
         $this->assertSame(206, RecordResource::count(), 'a file and its five items imported');
     }
 }

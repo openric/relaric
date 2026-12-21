@@ -4,7 +4,7 @@ category: Technical reference
 order: 20
 staff: true
 routes: functions-docs.*
-heratio: functions-docs-user-guide.md
+adapted_from: functions-docs-user-guide.md
 ---
 
 # Code reference
@@ -27,6 +27,6 @@ It is under **Admin**, for an account that may administer the institution.
 
 Each catalogue is read from the code itself, by PHP reflection and by reading each file's header comment. It is cached until a file it is built from changes, so a release shows its new code the first time anyone opens the page.
 
-## Compared with Heratio
+## What the catalogues cover
 
-Heratio's catalogue displays Markdown files that a KM generator writes to `/opt/ai/km` on a schedule, with JavaScript and Python catalogues as well. RelaRiC has no such generator and builds its catalogues from its own code. It adds console commands and vocabularies, and leaves out JavaScript and Python, which it hardly has.
+RelaRiC builds its catalogues from its own code, console commands and vocabularies among them. JavaScript and Python, which it hardly has, are left out.

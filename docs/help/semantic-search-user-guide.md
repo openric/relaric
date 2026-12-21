@@ -4,7 +4,7 @@ category: AI assistance
 order: 60
 staff: true
 routes: search, ai.*
-heratio: semantic-search-technical.md
+adapted_from: semantic-search-technical.md
 ---
 
 # Searching by meaning
@@ -52,8 +52,8 @@ Each leads to its published units. Only what a visitor may see is counted.
 
 ## Grounding for agents
 
-`GET /ground?q=...&max=5` in the RiC API answers with the public entities a query names. Each comes as a pack of the facts its RiC-O holds (types, label, dates, properties, relations, provenance), with a block an agent may put before its prompt so it resolves names to the archive's facts rather than guessing. This is the OpenRiC Graph-Grounding profile, after Heratio's `/api/ric/ground`.
+`GET /ground?q=...&max=5` in the RiC API answers with the public entities a query names. Each comes as a pack of the facts its RiC-O holds (types, label, dates, properties, relations, provenance), with a block an agent may put before its prompt so it resolves names to the archive's facts rather than guessing. This is the OpenRiC Graph-Grounding profile.
 
-## Compared with Heratio
+## Where the vectors are kept
 
-Heratio searches by meaning with a Qdrant collection and widens searches from a thesaurus table of its own. RelaRiC keeps the vectors in its own database (pgvector), so they obey the same rules of institution and audience as the records. Its synonyms are the SKOS labels its vocabularies already hold. Its grounding packs are read from the public RiC-O, the projection its triplestore is fed from.
+RelaRiC keeps the vectors in its own database (pgvector), so they obey the same rules of institution and audience as the records. Its synonyms are the SKOS labels its vocabularies already hold. Its grounding packs are read from the public RiC-O, the projection its triplestore is fed from.

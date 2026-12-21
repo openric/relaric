@@ -4,7 +4,7 @@ category: Administration
 order: 50
 staff: true
 routes: jobs.*, operations.*
-heratio: jobs-user-guide.md
+adapted_from: jobs-user-guide.md
 ---
 
 # Background jobs
@@ -32,7 +32,7 @@ An installation can also give its figures to Prometheus at `/metrics`, for monit
 
 **Operations, Error log** (`/operations/errors`, for the installation's operators) lists the faults RelaRiC met: an error page someone was shown, a background job or a scheduled command that failed. Each row gives when it was last seen, how many times, where (the page's route or the command), and the error; open the error to see where in the code it happened.
 
-A fault that comes back while its row is open adds to that row's count, so one recurring fault stays one row. **Resolve** it once it is fixed; if it comes back after that, it opens a new row. **Mark all read** clears the bold of unread rows, **Resolve all open** resolves every open row, and **Clear** removes those not seen for the number of days you give. Errors not seen for 90 days are removed each night (set `WORKSPACE_ERROR_LOG_DAYS` to change it).
+A fault that comes back while its row is open adds to that row's count, so one recurring fault stays one row. **Resolve** it once it is fixed; if it comes back after that, it opens a new row. **Mark all read** clears the bold of unread rows, **Resolve all open** resolves every open row, and **Clear** removes those not seen for the number of days you give. Errors not seen for 90 days are removed each night (set `RELARIC_ERROR_LOG_DAYS` to change it).
 
 The count of open errors is on **Operations**, which notes it as needing attention, and in `/metrics` as `openric_workspace_errors_open`, so a monitor can alert on it. The log keeps no query strings, addresses or browser details. The server's log file still holds every error as well.
 

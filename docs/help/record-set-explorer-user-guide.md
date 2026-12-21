@@ -3,7 +3,7 @@ title: The record set explorer
 category: Search and discovery
 order: 25
 routes: discover.explorer, explorer.settings
-heratio: collection-linking-and-explorer-user-guide.md
+adapted_from: collection-linking-and-explorer-user-guide.md
 ---
 
 # The record set explorer
@@ -48,11 +48,11 @@ The settings are kept with the set. What the explorer shows is rebuilt whenever 
 Where the names were read outside RelaRiC, by a model run elsewhere or from another system's export, an operator takes them in from a CSV as proposals for review:
 
 ```
-sudo -u www-data php artisan workspace:explorer:names names.csv --as=editor@example.org --source=qwen3
+sudo -u www-data php artisan relaric:explorer:names names.csv --as=editor@example.org --source=qwen3
 ```
 
 The CSV has the headings `record`, `type`, `value` and, optionally, `confidence`. The record is the unit's IRI, id or reference code; the type is spaCy's label (PERSON, ORG and NORP become people and organisations; GPE, LOC and FAC places; other labels are not taken in). The account named by `--as` must be allowed to describe each unit. A name the unit already has, waiting or accepted, is skipped, so a file can be taken in again. The command reports how many names were proposed, how many were already there and how many were not taken in.
 
-## The same as Heratio's
+## Its data
 
-The explorer's data has the shape of Heratio's explorer (ExplorerDataService), so a Heratio export and a RelaRiC installation explorer read alike.
+The explorer's data has the same shape in every RelaRiC installation, and in Heratio, so exports read alike.

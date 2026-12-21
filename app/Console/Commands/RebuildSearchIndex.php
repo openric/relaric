@@ -12,7 +12,7 @@ use Illuminate\Console\Command;
 
 class RebuildSearchIndex extends Command
 {
-    protected $signature = 'workspace:search:rebuild';
+    protected $signature = 'relaric:search:rebuild';
 
     protected $description = 'Index every described entity of every institution again, for full-text search';
 

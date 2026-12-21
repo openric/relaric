@@ -3,12 +3,12 @@ title: Getting started with RelaRiC
 category: Getting started
 order: 10
 routes: home
-heratio: core-user-guide.md
+adapted_from: core-user-guide.md
 ---
 
 # Getting started with RelaRiC
 
-RelaRiC is an archival description and management system built on Records in Contexts (RiC-CM 1.0.1 and the RiC-O 1.1 ontology). It does what Heratio does for an archive, from intake to the public catalogue, but every record it keeps is a RiC entity with a persistent IRI, and everything it publishes can be read as RiC-O.
+RelaRiC is an archival description and management system built on Records in Contexts (RiC-CM 1.0.1 and the RiC-O 1.1 ontology). It covers an archive's work from intake to the public catalogue, and every record it keeps is a RiC entity with a persistent IRI, and everything it publishes can be read as RiC-O.
 
 This guide is the map for a first day. The other guides go into each area. To set up RelaRiC on a server of your own, see [Installing RelaRiC](/help/article/installation-guide).
 

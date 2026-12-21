@@ -180,7 +180,7 @@
     "Authority records": "Enregistrements d'autorité",
     "Authority records dashboard": "Tableau de bord des enregistrements d'autorité",
     "Availability": "Disponibilité",
-    "BCP 47 tags, separated by commas, as Heratio's per-user translate languages. Its roles may add more.": "Tags BCP 47, séparés par des virgules, comme les langues de traduction par utilisateur de Heratio. Ses rôles peuvent en ajouter davantage.",
+    "BCP 47 tags, separated by commas. Its roles may add more.": "Tags BCP 47, séparés par des virgules. Ses rôles peuvent en ajouter davantage.",
     "Back": "Précédent",
     "Back to :name": "Retour à :name",
     "Back to the activity": "Retour à l'activité",

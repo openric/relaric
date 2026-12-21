@@ -3,7 +3,7 @@ title: EAD and finding aids
 category: Import and export
 order: 20
 routes: records.finding-aid, records.inventory
-heratio: ead-import-and-finding-aid.md
+adapted_from: ead-import-and-finding-aid.md
 ---
 
 # EAD and finding aids
