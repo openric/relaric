@@ -56,9 +56,13 @@ class DemoPages extends Command
             Do not send a security problem to GitHub's public list. Report it as the [security page](https://github.com/openric/relaric/security) of the project says.
             MD,
         'team' => <<<'MD'
-            RelaRiC is made by The Archive and Heritage Digital Commons Group, led by **Dr Johan Pieterse**, whose doctorate is in information science.
+            RelaRiC is made by The Archive and Heritage Digital Commons Group.
 
-            Archivists and developers work on it together: what a screen asks is settled by how archives work, and then written.
+            - **Dr Johan Pieterse**: director, archivist and IT specialist
+            - **Alexio Motsi**: director and preservation specialist
+            - **Renaldo Venter**: developer
+            - **Stefan du Toit**: developer
+            - **Nicolette Janssen**: trainer
 
             The work is open. You can see [every change and who made it](https://github.com/openric/relaric), and take part.
             MD,

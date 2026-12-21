@@ -42,7 +42,7 @@ class ContentSecurityPolicy
             "style-src 'self' 'unsafe-inline'", // ponytail: 1,300+ style attributes; moving them to classes is its own piece of work
             "img-src 'self' data: blob: https:", // federated and harvested thumbnails come from other institutions
             "font-src 'self' data:",
-            "connect-src 'self' https:", // IIIF manifests and image services of other institutions
+            "connect-src 'self' blob: https:", // IIIF manifests and image services of other institutions; blob: the pictures the 3D viewer unpacks from a model
             "media-src 'self' blob:",
             "worker-src 'self' blob:",
             "frame-src 'self'",

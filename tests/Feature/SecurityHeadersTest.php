@@ -26,6 +26,7 @@ class SecurityHeadersTest extends TestCase
         $this->assertFalse($page->headers->has('Content-Security-Policy-Report-Only'), 'enforced, not only reported');
         $this->assertSame(ContentSecurityPolicy::PERMISSIONS, $page->headers->get('Permissions-Policy'));
         $report = (string) $page->headers->get('Content-Security-Policy');
+        $this->assertMatchesRegularExpression('/connect-src [^;]*blob:/', $report, 'the 3D viewer reads the pictures of a model from blob: addresses; without them it is drawn white');
         $this->assertStringContainsString("object-src 'none'", $report);
         $this->assertMatchesRegularExpression("/script-src 'self' 'nonce-([A-Za-z0-9+\\/=]+)'/", $report);
         $this->assertStringContainsString('report-uri /csp-report', $report);
