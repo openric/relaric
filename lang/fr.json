@@ -2228,5 +2228,21 @@
     "Canvas": "Toile",
     "Full screen": "Plein écran",
     "Expand": "Développer",
-    "no end date": "aucune date de fin"
+    "no end date": "aucune date de fin",
+    "Validation": "Validation",
+    "Checks the file against the rules of its own format. It does not stop the import; the dry run says what becomes of each entry.": "Vérifie le fichier selon les règles de son propre format. Cela n'empêche pas l'importation ; l'essai à blanc indique ce que devient chaque entrée.",
+    "The file is valid: no problems were found.": "Le fichier est valide : aucun problème n'a été trouvé.",
+    "Checked against :standard.": "Vérifié selon :standard.",
+    "Problems found: :count.": "Problèmes trouvés : :count.",
+    "Places: :count": "Emplacements : :count",
+    "Only the first :count kinds of problem are listed.": "Seuls les :count premiers types de problème sont listés.",
+    "Checking the file. A large file can take a minute.": "Vérification du fichier. Un gros fichier peut prendre une minute.",
+    "This check runs in your browser and needs JavaScript.": "Cette vérification s'exécute dans votre navigateur et nécessite JavaScript.",
+    "No RiC entities were found in the file, so there was nothing to check.": "Aucune entité RiC n'a été trouvée dans le fichier ; il n'y avait donc rien à vérifier.",
+    "The file could not be checked: :error": "Le fichier n'a pas pu être vérifié : :error",
+    "Not a term of RiC-O 1.1": "Pas un terme de RiC-O 1.1",
+    "An entity without an identifier": "Une entité sans identifiant",
+    "Problems": "Problèmes",
+    "Recommended, but missing": "Recommandé, mais absent",
+    "Could be added, where known": "Peut être ajouté, si connu"
 }

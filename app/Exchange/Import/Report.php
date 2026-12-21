@@ -22,6 +22,9 @@ final class Report
     /** @var array<string, int> */
     public array $counts = ['relations' => 0, 'agents' => 0, 'places' => 0, 'concepts' => 0, 'values' => 0, 'files' => 0, 'containers' => 0];
 
+    /** What the file's own standard says of it, from FileCheck; null where the browser checks it (RiC-O). */
+    public ?array $check = null;
+
     /** @var array<string, bool> issues reported once per file, such as a column the import does not read */
     private array $once = [];
 
@@ -58,6 +61,6 @@ final class Report
 
     public function toArray(): array
     {
-        return ['units' => $this->units, 'issues' => $this->issues, 'counts' => $this->counts, 'actions' => $this->actions()];
+        return ['units' => $this->units, 'issues' => $this->issues, 'counts' => $this->counts, 'actions' => $this->actions(), 'check' => $this->check];
     }
 }

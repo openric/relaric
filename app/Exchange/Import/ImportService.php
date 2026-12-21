@@ -175,6 +175,7 @@ class ImportService
         $this->report = new Report;
         $this->byKey = $this->failed = $this->resolved = $this->parents = $this->deferred = [];
         $this->commit = $commit;
+        $this->report->check = app(FileCheck::class)->check($import->format, $import->content);
         try {
             $drafts = match ($import->format) {
                 'ead' => ($ead = app(EadReader::class))->read($import->content, $import->language, $this->report),

@@ -7684,5 +7684,21 @@
     "Kept for :count day.|Kept for :count days.": "Word :count dag gehou.|Word :count dae gehou.",
     "The export is no longer kept. Ask for it again from its list.": "Die uitvoer word nie meer gehou nie. Vra dit weer van sy lys af aan.",
     "Try it as a member of staff": "Probeer dit as 'n personeellid",
-    "Log in to the demonstration": "Teken by die demonstrasie aan"
+    "Log in to the demonstration": "Teken by die demonstrasie aan",
+    "Validation": "Validering",
+    "Checks the file against the rules of its own format. It does not stop the import; the dry run says what becomes of each entry.": "Toets die lêer teen die reëls van sy eie formaat. Dit keer nie die invoer nie; die proeflopie sê wat van elke inskrywing word.",
+    "The file is valid: no problems were found.": "Die lêer is geldig: geen probleme is gevind nie.",
+    "Checked against :standard.": "Getoets teen :standard.",
+    "Problems found: :count.": "Probleme gevind: :count.",
+    "Places: :count": "Plekke: :count",
+    "Only the first :count kinds of problem are listed.": "Net die eerste :count soorte probleme word gelys.",
+    "Checking the file. A large file can take a minute.": "Die lêer word getoets. 'n Groot lêer kan 'n minuut neem.",
+    "This check runs in your browser and needs JavaScript.": "Hierdie toets loop in u blaaier en benodig JavaScript.",
+    "No RiC entities were found in the file, so there was nothing to check.": "Geen RiC-entiteite is in die lêer gevind nie, dus was daar niks om te toets nie.",
+    "The file could not be checked: :error": "Die lêer kon nie getoets word nie: :error",
+    "Not a term of RiC-O 1.1": "Nie 'n term van RiC-O 1.1 nie",
+    "An entity without an identifier": "'n Entiteit sonder identifiseerder",
+    "Problems": "Probleme",
+    "Recommended, but missing": "Aanbeveel, maar ontbreek",
+    "Could be added, where known": "Kan bygevoeg word, waar bekend"
 }

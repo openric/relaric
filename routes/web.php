@@ -772,6 +772,7 @@ Route::middleware(['auth', 'active'])->group(function () {
         Route::post('/grid', [IngestController::class, 'saveGrid'])->name('grid.save');
         Route::post('/', [ImportController::class, 'store'])->name('store');
         Route::get('/{import}', [ImportController::class, 'show'])->name('show');
+        Route::get('/{import}/file', [ImportController::class, 'file'])->name('file');
         Route::post('/{import}/commit', [ImportController::class, 'commit'])->name('commit');
         // Phase 22a: mapping a spreadsheet's headings, grid entry, undo, and the import as a BagIt bag.
         Route::get('/{import}/mapping', [IngestController::class, 'mapping'])->name('mapping');

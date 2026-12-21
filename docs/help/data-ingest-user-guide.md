@@ -34,9 +34,27 @@ Importing AtoM data as a whole? Import the repositories first, then the authorit
 2. **Choices.** For archival descriptions, choose the repository that holds the top-level units, what to do with units that have no level of description (AtoM allows that; RelaRiC does not, because the level decides whether a unit is a record set, a record or a record part), whether to classify what it creates, and whether to create subjects, places, occupations and documentary forms not yet in the vocabularies.
 3. **Mapping.** Column headings the import does not know are shown for you to map to a field, or to leave out.
 4. **Dry run.** Uploading always makes a dry run: the import is made and rolled back, and its report says what each entry would become and every field that cannot be taken as given, row by row. Nothing is written.
-5. **Import.** Once you have read the report, choose **Import**. Every entry is made as a draft.
+5. **Validation.** The same page says whether the file is valid by the rules of its own format, and lists each problem with the lines it is on. See below.
+6. **Import.** Once you have read the report, choose **Import**. Every entry is made as a draft.
 
 Every import stays listed with its report, run or not.
+
+## Is the file valid?
+
+Every file is checked against its own standard when it is uploaded:
+
+| Format | Checked against |
+|---|---|
+| EAD 2002 | The published schema, or the DTD where the file has no namespace, as AtoM writes it |
+| EAD3 | The published schema, version 1.1.1 |
+| EAC-CPF | The published schema, 2010 as revised in 2018 |
+| EAC-F | The published schema, version 1.0.0 |
+| RiC-O | The rules of the OpenRiC specification and the terms of RiC-O 1.1, as at openric.org/validate |
+| CSV and spreadsheets | Its headings and rows: headings missing or given twice, rows with too many or too few cells, rows without a title or name, a `legacyId` used twice, and a `parentId` that is not in the file |
+
+A problem does not stop the import. Many files that break a rule still read well, and the dry run says what becomes of each entry. The list is useful when a field did not arrive as you expected, and for the people or the system the file came from. A valid file is a well-formed one: the check cannot say whether the description is right.
+
+RiC-O is checked in your own browser, so the result appears a moment after the page. Nothing is sent to another site.
 
 ## Matching what is there
 

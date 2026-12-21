@@ -26,6 +26,7 @@
         @if($report['counts'] ?? null){{ __($done ? ':values values; :relations relations proposed for review; :agents authority records, :places places and :concepts concepts created, linked from the entries; :containers containers made; :files files kept.' : ':values values; :relations relations would be proposed for review; :agents authority records, :places places and :concepts concepts would be created, linked from the entries; :containers containers would be made; :files files kept.', ['containers' => 0, 'files' => 0] + $report['counts']) }}@endif</p>
     @endunless
     <p><small>{{ __('Imported values are drafts until published, and the relations an import makes are proposed until someone accepts them. An empty field never removes a value already there.') }}</small></p>
+    @include('imports._check')
     @if($mayCommit && ($report['units'] ?? []) !== [])
         <form method="post" action="{{ route('imports.commit', $import) }}">@csrf<button type="submit">{{ __('Import now') }}</button></form>
     @endif

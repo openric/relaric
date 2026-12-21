@@ -30,6 +30,7 @@ abstract class TestCase extends BaseTestCase
     protected function setUpTraits()
     {
         if (! RefreshDatabaseState::$migrated && isset(($this->traitsUsedByTest ?? class_uses_recursive(static::class))[RefreshDatabase::class])) {
+            $this->refuseAWorkingDatabase();
             $this->dropTablesInBatches();
             $this->artisan('migrate:fresh', $this->migrateFreshUsing());
             $this->importBundledVocabularies();
@@ -38,6 +39,18 @@ abstract class TestCase extends BaseTestCase
         }
 
         return parent::setUpTraits();
+    }
+
+    /**
+     * A tree without its .env.testing falls back on .env, and the tests would empty the database a person works in, as
+     * happened to the development database on 21 December 2026.
+     */
+    private function refuseAWorkingDatabase(): void
+    {
+        $name = DB::connection()->getDatabaseName();
+        if (DB::getDriverName() === 'pgsql' && ! str_ends_with($name, 'test')) {
+            throw new \RuntimeException("The tests empty their database, and $name is not a test database: its name must end in test. Give one in .env.testing.");
+        }
     }
 
     /**

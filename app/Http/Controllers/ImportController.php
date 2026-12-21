@@ -26,6 +26,7 @@ use App\Rights\Clearances;
 use App\Support\Vocab;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
+use Illuminate\Http\Response;
 use Illuminate\Validation\Rule;
 use Illuminate\View\View;
 
@@ -125,6 +126,15 @@ class ImportController extends Controller
 
         return view('imports.show', ['import' => $import->load('user', 'repository', 'parent'), 'job' => $job,
             'mayCommit' => $import->committed_at === null && $import->user_id === $request->user()->id && ! $job?->active()]);
+    }
+
+    /** The file as the import reads it, for the validator that runs in the browser; sent as text, so nothing in it can run. */
+    public function file(Request $request, Import $import): Response
+    {
+        $this->own($request, $import);
+
+        return response($import->content, 200, ['Content-Type' => 'text/plain; charset=utf-8', 'X-Content-Type-Options' => 'nosniff',
+            'Content-Disposition' => 'attachment; filename="import.txt"', 'Cache-Control' => 'private, no-store']);
     }
 
     public function commit(Request $request, Import $import): RedirectResponse

@@ -268,6 +268,45 @@ class ImportTest extends TestCase
         $this->assertSame('Letters, 1902', RecordResource::where('parent_id', RecordResource::where('parent_id', $top->id)->sole()->id)->sole()->described('title', ['en']));
     }
 
+    public function test_the_file_is_checked_against_its_own_standard_and_still_imports(): void
+    {
+        $ead = fn (string $root, string $extra) => '<?xml version="1.0" encoding="UTF-8"?>'."\n".$root.'<eadheader><eadid>X</eadid><filedesc><titlestmt><titleproper>T</titleproper></titlestmt></filedesc></eadheader>'
+            ."\n".'<archdesc level="fonds"><did><unittitle>U</unittitle></did>'.$extra.'</archdesc></ead>';
+        $dtd = '<!DOCTYPE ead PUBLIC "+//ISBN 1-931666-00-8//DTD ead.dtd (Encoded Archival Description (EAD) Version 2002)//EN" "http://lcweb2.loc.gov/xmlcommon/dtds/ead2002/ead.dtd">'."\n<ead>";
+
+        // AtoM's form, without a namespace, and the schema's form.
+        $import = $this->upload($ead($dtd, ''), 'ead');
+        $this->assertSame([['EAD 2002 (DTD)'], 0], [$import->report['check']['standards'], $import->report['check']['total']]);
+        $this->get("/imports/{$import->id}")->assertOk()->assertSee('The file is valid: no problems were found.');
+        $import = $this->upload($ead($dtd, '<nonsense/>'), 'ead');
+        $this->assertStringContainsString('nonsense', $import->report['check']['problems'][0]['message']);
+        $this->assertSame(['line 4'], $import->report['check']['problems'][0]['places'], 'the lines are those of the file');
+        $this->get("/imports/{$import->id}")->assertOk()->assertSee('Problems found: 2.')->assertSee('Import now');
+        $import = $this->upload($ead('<ead xmlns="urn:isbn:1-931666-22-9">', '<nonsense/>'), 'ead');
+        $this->assertSame([['EAD 2002'], 1], [$import->report['check']['standards'], $import->report['check']['total']]);
+        $this->assertStringNotContainsString('urn:isbn', $import->report['check']['problems'][0]['message']);
+
+        // A file on the server named by the upload is never read.
+        $secret = tempnam(sys_get_temp_dir(), 'check');
+        file_put_contents($secret, 'not-for-anyone');
+        $import = $this->upload($ead('<!DOCTYPE ead [<!ENTITY y SYSTEM "file://'.$secret.'">]><ead>', '<odd><p>&y;</p></odd>'), 'ead');
+        unlink($secret);
+        $this->assertStringNotContainsString('not-for-anyone', json_encode($import->report));
+
+        $import = $this->upload("legacyId,parentId,title,title\n1,,A,B\n2,9,C\n1,,D,E,F\n", 'csv');
+        $this->assertSame(6, $import->report['check']['total']);
+        $this->assertTrue(collect($import->report['check']['problems'])->contains(fn ($p) => $p['places'] === ['row 3 (9)']), 'the parent that is not in the file');
+
+        // RiC-O is checked in the browser, from the file as the import reads it.
+        $import = $this->upload('<urn:x> a <https://www.ica.org/standards/RiC/ontology#Record> .', 'ric-o');
+        $this->assertNull($import->report['check']);
+        $this->get("/imports/{$import->id}")->assertOk()->assertSee('openric-validator');
+        $this->assertSame($import->content, $this->get("/imports/{$import->id}/file")->assertOk()->assertHeader('X-Content-Type-Options', 'nosniff')->getContent());
+        foreach (['validate-worker.js', 'openric.shacl.ttl', 'ric-o-1.1-terms.json'] as $file) {
+            $this->assertFileExists(public_path('vendor/openric-validator/0.63.0/'.$file));
+        }
+    }
+
     public function test_who_may_import_and_bad_files(): void
     {
         $reader = app(AccountService::class)->create($this->institution, 'Reader', 'reader@example.org', 'correct horse battery staple');
@@ -285,6 +324,7 @@ class ImportTest extends TestCase
         $stranger = app(AccountService::class)->create($other, 'Stranger', 'stranger@example.org', 'correct horse battery staple');
         app(AccountService::class)->grantTemplateRole($stranger, 'editor');
         $this->actingAs($stranger)->get("/imports/{$import->id}")->assertNotFound();
+        $this->actingAs($stranger)->get("/imports/{$import->id}/file")->assertNotFound();
         $this->actingAs($stranger)->post("/imports/{$import->id}/commit")->assertNotFound();
     }
 }
