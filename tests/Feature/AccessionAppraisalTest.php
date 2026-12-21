@@ -113,6 +113,9 @@ class AccessionAppraisalTest extends TestCase
         $this->actingAs($this->editor)->post("/accessions/{$accession->id}/appraisals/{$appraisal->id}", ['type' => 'archival', 'recommendation' => 'accept', 'significance' => 'high'])->assertSessionHasNoErrors();
         $this->actingAs($this->editor)->post("/accessions/{$accession->id}/intake", ['to' => 'accepted'])->assertSessionHasNoErrors();
 
+        // No currency is assumed until the institution chooses its own.
+        $this->actingAs($this->editor)->post("/accessions/{$accession->id}/valuations", ['type' => 'initial', 'monetary_value' => '10000', 'valued_on' => '2026-01-15'])->assertSessionHasErrors();
+        $this->editor->institution->update(['currency' => 'ZAR']);
         $this->actingAs($this->editor)->post("/accessions/{$accession->id}/valuations", ['type' => 'initial', 'monetary_value' => '10000', 'valued_on' => '2026-01-15', 'method' => 'market'])->assertSessionHasNoErrors();
         $this->actingAs($this->editor)->post("/accessions/{$accession->id}/valuations", ['type' => 'revaluation', 'monetary_value' => '15000.50', 'valued_on' => '2026-10-01'])->assertSessionHasNoErrors();
         $this->actingAs($this->editor)->post("/accessions/{$accession->id}/valuations", ['type' => 'initial', 'monetary_value' => 'lots'])->assertSessionHasErrors('accession');

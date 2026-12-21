@@ -328,7 +328,8 @@ class PlaceAndConceptTest extends TestCase
         $town = $this->places->create($this->institution, 'Riverside', 'en', $province);
         app(RelationService::class)->create($town, 'place', $this->fonds, [], $this->archivist);
 
-        $this->actingAs($this->archivist)->get("/places/{$province->id}/delete")->assertOk()->assertSee('It has 1 place inside it')->assertDontSee('Delete Western Cape</button>', false);
+        $this->actingAs($this->archivist)->get("/places/{$province->id}/delete")->assertOk()->assertSee('It has 1 place inside it')->assertSee('Riverside')
+            ->assertSee('<button type="button" disabled aria-describedby="delete-why">Delete Western Cape</button>', false)->assertDontSee('action="'.route('deletion.destroy', ['places', $province->id]).'"', false);
         $this->actingAs($this->archivist)->post("/places/{$province->id}/delete")->assertSessionHasErrors('delete');
         $this->actingAs($this->archivist)->get("/places/{$town->id}/delete")->assertOk()->assertSee('1 relation');
         $this->actingAs($this->contributor)->post("/places/{$town->id}/delete")->assertForbidden();
