@@ -68,7 +68,11 @@ class Shop
             $migration::seedShop($institutionId);
         }
 
-        return ShopSettings::firstOrCreate(['institution_id' => $institutionId], ['currency' => Currency::default($institutionId)]);
+        $settings = ShopSettings::firstOrCreate(['institution_id' => $institutionId], ['currency' => Currency::default($institutionId)]);
+        // Opened before the institution chose its currency: the institution's, until the shop has its own.
+        $settings->currency ??= Currency::default($institutionId);
+
+        return $settings;
     }
 
     /** Active product types with the price that applies: the repository's own, else the institution's. */

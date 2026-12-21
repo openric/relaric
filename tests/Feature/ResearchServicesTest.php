@@ -194,6 +194,8 @@ class ResearchServicesTest extends TestCase
     {
         $shop = app(Shop::class);
         $settings = $shop->settings($this->institution->id);
+        // Chosen after the shop was opened, the institution's currency still prices it.
+        $this->institution->update(['currency' => 'ZAR']);
         $settings->update(['is_enabled' => true, 'payfast_merchant_id' => '10000100', 'payfast_merchant_key' => '46f0cd694581a', 'payfast_passphrase' => 'jt7NOE43FZPn', 'payfast_sandbox' => true]);
         $low = ProductType::where(['institution_id' => $this->institution->id, 'name' => 'Digital Download - Low Resolution'])->sole();
         $free = ProductType::where(['institution_id' => $this->institution->id, 'name' => 'Research Use Only'])->sole();
