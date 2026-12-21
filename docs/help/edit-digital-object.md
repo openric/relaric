@@ -33,3 +33,7 @@ Every action on a file is a PREMIS event, with its date, outcome and agent, the 
 ## Replacing and removing
 
 A master is never replaced: a new version of a file is a new instantiation. A viewing copy can be remade or replaced, as [Uploading files](/help/article/multi-file-upload) explains. Removing an instantiation removes its files from view; the object store keeps every version until a disposal, cleared under the records management rules, purges it.
+
+## What RiC-CM records of a carrier
+
+The form also asks for the **carrier extent**, such as 3 reels, and for an **authenticity note**. On the page you can give the **representation type** (text, sound, still image), a term in your own vocabulary, and join the carrier to another: what it **was migrated into**, or a **component** of it, such as the second reel of a film.

@@ -30,7 +30,7 @@ class SparnaturalConfig
     private const LABELS = ['https://www.ica.org/standards/RiC/ontology#title', 'https://www.ica.org/standards/RiC/ontology#name', 'http://www.w3.org/2000/01/rdf-schema#label'];
 
     /** The RiC-O classes of each kind of entity a relation type joins. */
-    private const KIND_CLASSES = ['record' => ['Record', 'RecordSet', 'RecordPart'], 'agent' => ['Person', 'Family', 'CorporateBody'], 'repository' => ['CorporateBody'],
+    private const KIND_CLASSES = ['record' => ['Record', 'RecordSet', 'RecordPart'], 'record:Record|RecordPart' => ['Record', 'RecordPart'], 'agent' => ['Person', 'Family', 'CorporateBody'], 'repository' => ['CorporateBody'],
         'place' => ['Place'], 'activity' => ['Activity'], 'rule' => ['Rule'], 'instantiation' => ['Instantiation'],
         // The kinds of the relations between people and groups (membership, family, leadership, positions): without them a
         // reader could not ask who was a member of a society. Accessions, agreements and containers are not in the store.

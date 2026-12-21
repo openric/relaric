@@ -34,6 +34,12 @@
         'heading' => 'Regulates', 'types' => ['regulation'], 'section' => 'rg', 'add' => 'regulation|source', 'addLabel' => 'Add what it regulates: a unit of description, an activity, an agent or an instantiation'])
     @include('description._relations', ['subject' => $rule, 'kind' => 'rules', 'relations' => $relations, 'canUpdate' => $canUpdate,
         'heading' => 'Places', 'types' => ['place'], 'section' => 'pl', 'add' => 'place|target', 'addLabel' => 'Add a place it applies to, such as its jurisdiction'])
+    @if($rule->isMandate())
+        @include('description._relations', ['subject' => $rule, 'kind' => 'rules', 'relations' => $relations, 'canUpdate' => $canUpdate,
+            'heading' => 'Mandate type', 'types' => ['mandate-type'], 'section' => 'mt', 'add' => 'mandate-type|source', 'addLabel' => 'Add a mandate type, such as an act or a delegation'])
+    @endif
+    @include('description._relations', ['subject' => $rule, 'kind' => 'rules', 'relations' => $relations, 'canUpdate' => $canUpdate,
+        'heading' => 'Other relations', 'types' => ['authority', 'event-association', 'temporal-order'], 'section' => 'ot', 'add' => 'temporal-order|source', 'addLabel' => 'Add another relation'])
     @include('description._names', ['subject' => $rule, 'kind' => 'rules', 'canUpdate' => $canUpdate])
     @include('description._identifiers', ['subject' => $rule, 'kind' => 'rules', 'canUpdate' => $canUpdate])
 

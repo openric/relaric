@@ -125,6 +125,9 @@
     @include('description._rights', ['subject' => $instantiation, 'kind' => 'instantiations', 'canUpdate' => $canUpdate])
     @include('description._community-labels', ['subject' => $instantiation, 'kind' => 'instantiations', 'canUpdate' => $canUpdate])
     @include('description._dates', ['subject' => $instantiation, 'kind' => 'instantiations', 'heading' => 'Dates', 'canUpdate' => $canUpdate, 'choices' => $dateChoices])
+    @include('description._relations', ['subject' => $instantiation, 'kind' => 'instantiations', 'relations' => $relations, 'canUpdate' => $canUpdate,
+        'heading' => 'Representation type', 'types' => ['representation-type'], 'section' => 'rt', 'add' => 'representation-type|source', 'addLabel' => 'Add a representation type, such as text or sound'])
+    @include('description._relations', ['subject' => $instantiation, 'kind' => 'instantiations', 'relations' => $relations, 'canUpdate' => $canUpdate])
     @if(auth()->user()->mayAnywhere('read', 'storage'))
         @include('description._relations', ['subject' => $instantiation, 'kind' => 'instantiations', 'relations' => $relations->filter(fn ($r) => auth()->user()->may('read', 'storage', $r->other)), 'canUpdate' => $canUpdate,
             'heading' => 'Physical storage', 'types' => ['storage'], 'section' => 'ps', 'add' => 'storage|source', 'addLabel' => 'Add a container it is kept in'])

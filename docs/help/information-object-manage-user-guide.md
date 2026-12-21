@@ -38,12 +38,14 @@ The page follows the ISAD(G) areas, each field numbered as ISAD(G) numbers it an
 | 3.3 Content and structure | Scope and content, appraisal, accruals, system of arrangement |
 | 3.4 Conditions of access and use | Access, reproduction, languages and scripts, physical characteristics, finding aids |
 | 3.5 Allied materials | Originals, copies, related units, publications |
-| 3.6 Notes | Notes, and the archivist's note |
+| 3.6 Notes | Notes, the archivist's note, and what is known of the unit's authenticity and integrity |
 | 3.7 Description control | Rules, status, level of detail, dates of description |
 
 **Dates** are kept as RiC date ranges with what they are dates of: creation, accumulation or another. A record set's dates can be worked out from the units inside it with **Calculate dates from the units inside**.
 
 **Creators** are authority records, joined to the unit through the activity that produced or accumulated the records. See [Describing authority records](/help/article/actor-manage-user-guide).
+
+**Letters and messages.** Under **Add a relation** a unit can name who sent it, who it was addressed to, who received it and who wrote it, and the letter that answered it. A record can also be a draft of another, or have another as a constituent, such as a report with its annexure. An author, a draft and a constituent are for a record or part of one, not for a series or fonds, as RiC-O 1.1 has it. Use **is or was mainly about** for its main subject.
 
 **Names and translations.** A unit can carry other titles, and every value can be written in more than one language. See [Translating a description](/help/article/record-translation-user-guide).
 

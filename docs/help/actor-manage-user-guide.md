@@ -27,6 +27,7 @@ The page follows the ISAAR(CPF) areas, each field showing the RiC term it is rec
 - **Identity**: the kind of entity, its authorised form of name and its other names, and its identifiers.
 - **Description**: dates of existence, history, places, legal status, functions, occupations and activities, mandates, internal structure and general context.
 - **Relationships**: other agents it is joined to, such as a parent, an employer or a member of a family, each typed by its RiC-O property and with its dates.
+- **Types**: a person, family or corporate body can be joined to a demographic group, and a family to a family type. Each is a term in your own vocabulary of that kind, which you can make on the spot. A mechanism, such as a camera or a program, has its technical characteristics.
 - **Control**: rules and conventions, status, level of detail, languages and scripts, sources and maintenance notes.
 
 **Names.** An agent can have as many names as it needs, each with its type: authorised, parallel, standardised, other, historical or abbreviated, each in its language and with the dates it was used. Any published name finds the agent in a search.

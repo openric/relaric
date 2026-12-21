@@ -36,6 +36,12 @@
         'heading' => 'Units of description about it', 'types' => ['subject'], 'section' => 'su', 'add' => 'subject|target', 'addLabel' => 'Add a unit of description about it'])
     @include('description._relations', ['subject' => $place, 'kind' => 'places', 'relations' => $relations, 'canUpdate' => $canUpdate,
         'heading' => 'Containment over time', 'types' => ['place-containment'], 'section' => 'co', 'add' => null, 'addLabel' => 'Add a containment, with its dates'])
+    @include('description._relations', ['subject' => $place, 'kind' => 'places', 'relations' => $relations, 'canUpdate' => $canUpdate,
+        'heading' => 'Jurisdiction and authority', 'types' => ['jurisdiction', 'authority'], 'section' => 'ju', 'add' => 'jurisdiction|source', 'addLabel' => 'Add an agent whose jurisdiction it is or was'])
+    @include('description._relations', ['subject' => $place, 'kind' => 'places', 'relations' => $relations, 'canUpdate' => $canUpdate,
+        'heading' => 'Neighbouring and overlapping places', 'types' => ['adjacency', 'overlap'], 'section' => 'ad', 'add' => 'adjacency|source', 'addLabel' => 'Add a place next to it'])
+    @include('description._relations', ['subject' => $place, 'kind' => 'places', 'relations' => $relations, 'canUpdate' => $canUpdate,
+        'heading' => 'Other relations', 'types' => ['main-subject', 'event-association'], 'section' => 'ot', 'add' => 'main-subject|target', 'addLabel' => 'Add a unit of description mainly about it'])
     @include('description._dates', ['subject' => $place, 'kind' => 'places', 'heading' => 'Dates', 'canUpdate' => $canUpdate, 'choices' => $dateChoices])
 
 @endsection

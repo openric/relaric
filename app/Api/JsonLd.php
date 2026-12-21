@@ -63,14 +63,15 @@ class JsonLd
     /** An instantiation's values written as literals (Digital Object Linkage 3.1). */
     private const INSTANTIATION_TEXT = ['instantiation-description' => 'openricx:description', 'instantiation-production-technique' => 'rico:productionTechnique',
         'instantiation-physical-characteristics' => 'rico:physicalCharacteristicsNote', 'instantiation-quality' => 'rico:qualityOfRepresentationNote',
-        'instantiation-conditions-of-access' => 'rico:conditionsOfAccess'];
+        'instantiation-conditions-of-access' => 'rico:conditionsOfAccess', 'instantiation-carrier-extent' => 'rico:carrierExtent',
+        'instantiation-authenticity' => 'rico:authenticityNote'];
 
     /** ISAD(G) elements written as literals (mapping 7.1), by notation. */
     public const RECORD_TEXT = [
         'scope-and-content' => 'rico:scopeAndContent', 'archival-history' => 'rico:history', 'arrangement' => 'rico:structure',
         'accruals' => 'rico:accruals', 'appraisal' => 'openricx:hasAppraisalInformation', 'conditions-governing-access' => 'rico:conditionsOfAccess',
         'conditions-governing-reproduction' => 'rico:conditionsOfUse', 'note' => 'rico:generalDescription', 'archivists-note' => 'openricx:descriptiveNote',
-        'publication-note' => 'openricx:publicationInformation',
+        'publication-note' => 'openricx:publicationInformation', 'authenticity-note' => 'rico:authenticityNote', 'integrity-note' => 'rico:integrityNote',
     ];
 
     /** ISAAR(CPF) elements written as literals (mapping 7.3). */
@@ -226,6 +227,10 @@ class JsonLd
             if ($value = $this->text($agent, $notation)) {
                 $out[$property] = $value;
             }
+        }
+        // RiC-O 1.1 gives technical characteristics to a mechanism only.
+        if ($agent->typeNotation() === 'mechanism' && ($value = $this->text($agent, 'agent-technical-characteristics'))) {
+            $out['rico:technicalCharacteristics'] = $value;
         }
         // A person's birth and death are one range of existence.
         $dates = $agent->dates;
@@ -465,6 +470,10 @@ class JsonLd
         }
         if ($dates = $this->dates($activity->dates)['openricx:hasDateRangeSet'] ?? null) {
             $out['rico:isAssociatedWithDate'] = $dates;
+        }
+        // When it took place, said again by RiC-O 1.1's own property for it.
+        if ($occurred = $this->dates($activity->dates->filter(fn ($d) => $d->property->notation === 'occurrence'))['openricx:hasDateRangeSet'] ?? null) {
+            $out['rico:occurredAtDate'] = $occurred;
         }
         $out += $this->relations($activity, [], ['rico:resultsOrResultedIn', 'rico:hasOrHadParticipant', 'rico:isOrWasPerformedBy']);
         if (isset($out['rico:isOrWasPerformedBy'])) {

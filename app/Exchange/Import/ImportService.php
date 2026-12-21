@@ -1338,8 +1338,7 @@ class ImportService
     private function fits(string $kind, Model $entity, ?string $entityKind): bool
     {
         foreach (config('workspace.relation_kind_groups')[$kind] ?? [$kind] as $member) {
-            [$base, $types] = explode(':', $member, 2) + [1 => null];
-            if ($base === $entityKind && ($types === null || ($entity instanceof Agent && in_array($entity->agentType?->notation, explode('|', $types), true)))) {
+            if (strtok($member, ':') === $entityKind && EntityKinds::matches($entity, $member)) {
                 return true;
             }
         }

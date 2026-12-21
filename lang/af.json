@@ -7731,5 +7731,21 @@
     "Show thumbnails": "Wys duimnaels",
     "Feedback and favourites": "Terugvoer en gunstelinge",
     "Give feedback": "Gee terugvoer",
-    "Position of the watermark": "Posisie van die watermerk"
+    "Position of the watermark": "Posisie van die watermerk",
+    "Demographic groups": "Demografiese groepe",
+    "Add a demographic group": "Voeg 'n demografiese groep by",
+    "Family type": "Familietipe",
+    "Add a family type": "Voeg 'n familietipe by",
+    "Mandate type": "Mandaattipe",
+    "Add a mandate type, such as an act or a delegation": "Voeg 'n mandaattipe by, soos 'n wet of 'n delegasie",
+    "Other relations": "Ander verhoudings",
+    "Add another relation": "Voeg nog 'n verhouding by",
+    "Add something the event is associated with": "Voeg iets by waarmee die gebeurtenis verband hou",
+    "Jurisdiction and authority": "Jurisdiksie en gesag",
+    "Add an agent whose jurisdiction it is or was": "Voeg 'n agent by wie se jurisdiksie dit is of was",
+    "Neighbouring and overlapping places": "Aangrensende en oorvleuelende plekke",
+    "Add a place next to it": "Voeg 'n plek langs dit by",
+    "Add a unit of description mainly about it": "Voeg 'n beskrywingseenheid by wat hoofsaaklik daaroor gaan",
+    "Representation type": "Voorstellingstipe",
+    "Add a representation type, such as text or sound": "Voeg 'n voorstellingstipe by, soos teks of klank"
 }
