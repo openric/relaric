@@ -131,6 +131,9 @@ class AppServiceProvider extends ServiceProvider
             app(Webhooks::class)->flush();
         });
         // A visitor's cart joins the account's on signing in (Heratio's mergeGuestCart; phase 19a).
+        // An account signs in to its own language, whatever the last person at the device chose; from there a switch holds as it always did.
+        Event::listen(Login::class, fn (Login $login) => $login->user instanceof User && $login->user->interface_language && ! $login->user->isDemo()
+            && session(['locale' => $login->user->interface_language]));
         Event::listen(Login::class, fn (Login $login) => $login->user instanceof User && session()->has('cart_key')
             ? app(Shop::class)->merge($login->user, session('cart_key')) : null);
 

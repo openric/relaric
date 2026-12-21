@@ -39,14 +39,14 @@
             @if($newKinds !== [])
                 <label for="new_name">{{ __('Name of the new one (its authorised name)') }}</label>
                 <input id="new_name" name="new_name" value="{{ old('new_name', $query) }}" maxlength="1024">
-                <label for="new_language">{{ __('Language of the name (BCP 47)') }}</label>
-                <input id="new_language" name="new_language" value="{{ old('new_language', 'en') }}" maxlength="35">
+                <label for="new_language">{{ __('Language of the name') }}</label>
+                @include('description._language-select', ['id' => 'new_language', 'name' => 'new_language', 'value' => old('new_language', 'en'), 'optional' => true])
             @endif
             @include('description._relation-fields', ['prefix' => 'new', 'relation' => null, 'type' => $chosen['type'], 'withRole' => $chosen['role']])
             <label for="basis">{{ __('On what basis do you assert it (optional)') }}</label>
             <textarea id="basis" name="basis" rows="2" style="width: 100%; font: inherit; box-sizing: border-box">{{ old('basis') }}</textarea>
-            <label for="basis_language">{{ __('Language of the basis (BCP 47)') }}</label>
-            <input id="basis_language" name="basis_language" value="{{ old('basis_language') }}" maxlength="35" placeholder="en">
+            <label for="basis_language">{{ __('Language of the basis') }}</label>
+            @include('description._language-select', ['id' => 'basis_language', 'name' => 'basis_language', 'value' => old('basis_language'), 'optional' => true])
             <button type="submit">{{ __('Add relation') }}</button>
         </form>
         @endif

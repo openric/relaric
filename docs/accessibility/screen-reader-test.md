@@ -16,7 +16,7 @@ A second person may sit with the tester to take notes, but should not help with 
 
 ## The site
 
-Use the demonstration at **https://workspace.openric.org**. It holds synthetic records only and is put back as it was every night at 02:00 (South African time), so nothing done in the test can harm it. The sign-in page shows the demonstration account and its password; that account is an administrator.
+Use the demonstration at **https://demo.relaric.com**. It holds synthetic records only and is put back as it was every second Sunday at 06:00 (South African time), so nothing done in the test can harm it. The sign-in page shows the demonstration account and its password; that account is an administrator.
 
 ## How to record each task
 
@@ -30,7 +30,7 @@ For anything other than **Done**, write what the screen reader said (or did not 
 
 ## Part 1: the public catalogue (about 30 minutes)
 
-Start signed out, at https://workspace.openric.org/discover.
+Start signed out, at https://demo.relaric.com/discover.
 
 1. **Find your way around the home page.** Use the screen reader's list of headings and of landmarks. Is there one main heading? Are the menu, the main content and the foot of the page found as landmarks? Is there a link to skip to the content, and does it work?
 2. **Search.** Find the search box, search for `minutes`, and listen to the results. Is the number of results announced or easy to find? Can you tell one result from the next and what each is?
@@ -44,7 +44,7 @@ Start signed out, at https://workspace.openric.org/discover.
 
 ## Part 2: staff work (about 45 minutes)
 
-10. **Sign in.** Go to https://workspace.openric.org/sign-in and sign in with the demonstration account shown there. Then sign in once more with a wrong password on purpose first: is the error announced, and does it say what is wrong?
+10. **Sign in.** Go to https://demo.relaric.com/sign-in and sign in with the demonstration account shown there. Then sign in once more with a wrong password on purpose first: is the error announced, and does it say what is wrong?
 11. **The dashboard and the menu.** Find the main menu. Its groups (Describe, Storage, Import and export, Manage) open submenus. Can you open them, move through them and close them? Is it announced when a group is open?
 12. **Find a record as staff.** Use the staff search to find a record and open it.
 13. **Change a record.** Open its form, change its scope and content, and save. Is each field's name read, with its hint? Is it announced that the record was saved?

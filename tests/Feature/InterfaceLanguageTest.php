@@ -12,7 +12,9 @@ use App\Accounts\AccountService;
 use App\Models\Institution;
 use App\Models\User;
 use App\Relations\RelationTypes;
+use App\Support\InterfaceLanguages;
 use Illuminate\Foundation\Testing\RefreshDatabase;
+use Illuminate\Support\Facades\Auth;
 use Tests\TestCase;
 
 class InterfaceLanguageTest extends TestCase
@@ -182,5 +184,21 @@ class InterfaceLanguageTest extends TestCase
         }
 
         return $keys;
+    }
+
+    public function test_signing_in_opens_the_accounts_own_language_on_a_device_someone_else_used(): void
+    {
+        $this->editor->update(['interface_language' => 'af']);
+        $this->withSession(['locale' => 'en'])->withCookie('locale', 'en');
+        Auth::login($this->editor);
+        $this->assertSame('af', session('locale'));
+        // One without a choice keeps the device's.
+        $this->editor->update(['interface_language' => null]);
+        session(['locale' => 'en']);
+        Auth::login($this->editor);
+        $this->assertSame('en', session('locale'));
+        $this->get(self::SITE.'/account')->assertOk()->assertSee('Your language');
+        $this->assertSame([100, 100], [InterfaceLanguages::complete()['en'], InterfaceLanguages::complete()['af']]);
+        $this->assertLessThan(100, InterfaceLanguages::complete()['zu']);
     }
 }

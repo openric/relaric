@@ -10,8 +10,8 @@
     <form method="post" action="{{ route('agreements.update', $agreement) }}">
         @csrf
         @if($errors->any())<div class="error" role="alert">@foreach($errors->all() as $e)<p>{{ $e }}</p>@endforeach</div>@endif
-        <label for="language">{{ __('Language of these values (BCP 47)') }}</label> @include('description._ric', ['term' => 'xml:lang'])
-        <input id="language" name="language" required value="{{ old('language', $language) }}">
+        <label for="language">{{ __('Language of these values') }}</label> @include('description._ric', ['term' => 'xml:lang'])
+        @include('description._language-select', ['id' => 'language', 'name' => 'language', 'value' => old('language', $language)])
         <fieldset style="margin-top: 1.5rem; border: 1px solid var(--line); padding: 0 1rem 1rem">
             <legend><strong>{{ __('Details') }}</strong></legend>
             <label for="number">{{ __('Agreement number') }}</label> @include('description._ric', ['term' => 'rico:Identifier'])
@@ -59,8 +59,8 @@
             <label style="font-weight: normal"><input type="checkbox" name="has_financial_terms" value="1" @checked(old('has_financial_terms', $agreement->has_financial_terms)) style="width: auto"> {{ __('Has financial terms') }}</label>
             <label for="purchase_amount">{{ __('Purchase amount') }}</label> @include('description._ric', ['term' => null])
             <input id="purchase_amount" name="purchase_amount" inputmode="decimal" maxlength="20" value="{{ $value('purchase_amount') }}">
-            <label for="currency">{{ __('Currency (ISO 4217)') }}</label> @include('description._ric', ['term' => null])
-            <input id="currency" name="currency" maxlength="3" value="{{ $value('currency') }}">
+            <label for="currency">{{ __('Currency') }}</label> @include('description._ric', ['term' => null])
+            @include('description._currency-select', ['id' => 'currency', 'name' => 'currency', 'value' => $value('currency')])
         </fieldset>
         @include('description._fields', ['subject' => $agreement, 'standard' => \App\Description\Elements::AGREEMENT, 'language' => $language])
         <button type="submit">{{ __('Save') }}</button>

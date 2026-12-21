@@ -23,9 +23,13 @@ use App\Models\Workflow;
 use App\Models\WorkflowHistory;
 use App\Models\WorkflowStep;
 use App\Models\WorkflowTask;
+use App\Relations\EntityKinds;
+use App\Relations\RelationService;
 use App\Support\Vocab;
+use Illuminate\Database\Eloquent\Model;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
+use Illuminate\Support\Facades\DB;
 use Illuminate\View\View;
 use InvalidArgumentException;
 
@@ -136,6 +140,55 @@ class WorkflowController extends Controller
 
         return back()->with('status', __(':done done, :failed not done.', ['done' => $result['done'], 'failed' => count($result['failed'])]))
             ->with('failed', $result['failed']);
+    }
+
+    /** A new task: what it is about, found by name, then the workflow it goes through, who gets it, how urgent and by when. */
+    public function create(Request $request): View
+    {
+        $user = $request->user();
+        $kind = isset(WorkflowService::KINDS[$request->query('kind')]) ? (string) $request->query('kind') : 'record';
+        $q = trim((string) $request->query('q', ''));
+        $subject = $request->filled('about') ? $this->about($request, $kind, (string) $request->query('about')) : null;
+        $permission = EntityKinds::get($kind)['permission'];
+
+        return view('workflow.new', ['kind' => $kind, 'q' => $q, 'subject' => $subject,
+            'candidates' => $subject || $q === '' ? collect() : app(RelationService::class)->candidates($user, [$kind], $q)->filter(fn (Model $m) => $user->may('update', $permission, $m))->values(),
+            'workflows' => Workflow::where(['institution_id' => $user->institution_id, 'applies_to' => $kind, 'is_active' => true])->whereHas('steps', fn ($w) => $w->where('is_active', true))->orderBy('name')->get(),
+            'applicable' => $subject ? $this->workflows->applicable($subject) : null, 'manages' => $this->workflows->manages($user), 'priorities' => $this->choices('workflow-priority'),
+            'accounts' => $subject ? User::where('institution_id', $user->institution_id)->whereNull('disabled_at')->orderBy('name')->get()->filter(fn (User $u) => $u->may('update', $permission, $subject))->values() : collect()]);
+    }
+
+    /** Start the workflow and give its first task to the account chosen: both, or neither. */
+    public function store(Request $request): RedirectResponse
+    {
+        $user = $request->user();
+        $data = $request->validate(['kind' => ['required', 'in:'.implode(',', array_keys(WorkflowService::KINDS))], 'about' => ['required', 'uuid'], 'workflow' => ['required', 'uuid'],
+            'assignee' => ['nullable', 'uuid'], 'priority' => ['nullable', 'string', 'max:64'], 'due_date' => ['nullable', 'string', 'max:10'], 'comment' => ['nullable', 'string', 'max:5000']]);
+        $subject = $this->about($request, $data['kind'], $data['about']);
+        $workflow = Workflow::where('institution_id', $user->institution_id)->findOrFail($data['workflow']);
+        $assignee = ($data['assignee'] ?? null) ? User::where('institution_id', $user->institution_id)->findOrFail($data['assignee']) : null;
+        try {
+            $task = DB::transaction(function () use ($subject, $user, $workflow, $assignee, $data) {
+                $task = $this->workflows->start($subject, $user, $workflow, $data['priority'] ?? null, $data['due_date'] ?? null);
+                if ($assignee && $task->assigned_to_id !== $assignee->id) {
+                    $this->workflows->assign($task, $assignee, $user, $data['comment'] ?? null);
+                } elseif (trim((string) ($data['comment'] ?? '')) !== '') {
+                    $this->workflows->note($task, (string) $data['comment'], $user);
+                }
+
+                return $task;
+            });
+        } catch (InvalidArgumentException $e) {
+            return back()->withInput()->withErrors(['workflow' => ucfirst($e->getMessage()).'.']);
+        }
+
+        return redirect()->route('workflow.tasks.show', $task)->with('status', $assignee ? __('Task made and given to :name.', ['name' => $assignee->name]) : __('Task made; it waits in the pool.'));
+    }
+
+    /** What a new task is about: one of the institution's, that the account may change. */
+    private function about(Request $request, string $kind, string $id): Model
+    {
+        return $this->subject($request, EntityKinds::get($kind)['segment'], $id)[0];
     }
 
     /** Start a workflow for an entity; for a description, with everything inside it if asked. */

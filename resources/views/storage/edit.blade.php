@@ -8,8 +8,8 @@
     <form method="post" action="{{ route('containers.update', $container) }}">
         @csrf
         @if($errors->any())<div class="error" role="alert">@foreach($errors->all() as $e)<p>{{ $e }}</p>@endforeach</div>@endif
-        <label for="language">{{ __('Language of these values (BCP 47)') }}</label> @include('description._ric', ['term' => 'xml:lang'])
-        <input id="language" name="language" required value="{{ old('language', $language) }}">
+        <label for="language">{{ __('Language of these values') }}</label> @include('description._ric', ['term' => 'xml:lang'])
+        @include('description._language-select', ['id' => 'language', 'name' => 'language', 'value' => old('language', $language)])
         @include('storage._type-field', ['types' => $types, 'current' => $container->container_type_id])
         <label for="identifier">{{ __('Identifier') }}</label> @include('description._ric', ['term' => 'rico:Identifier'])
         <input id="identifier" name="identifier" maxlength="255" value="{{ old('identifier', $container->identifier) }}">

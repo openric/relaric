@@ -31,7 +31,7 @@
                 style="border: 2px solid #fff; border-radius: 50%; width: 1.4rem; height: 1.4rem; background: {{ $h->color }}; color: #fff; font-size: .75rem; cursor: pointer"
                 aria-describedby="{{ $viewerId }}-h{{ $i }}">{{ $i + 1 }}</button>
         @endforeach
-        <p slot="poster" style="color: #262626; padding: 1rem; margin: 0">{{ __('Loading the 3D model...') }}</p>
+        <p slot="poster" style="color: #262626; background: #fff; padding: 1rem; margin: 0">{{ __('Loading the 3D model...') }}</p>
         @if($settings['ar_enabled'])<button slot="ar-button" type="button" style="position: absolute; bottom: 1rem; left: 1rem">{{ __('View in your room') }}</button>@endif
     </model-viewer>
     @unless($embed)

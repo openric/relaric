@@ -8,6 +8,7 @@
 
 namespace App\Http\Controllers;
 
+use App\Description\Bcp47;
 use App\Models\Concept;
 use App\Models\ResearchJournal;
 use App\Models\ResearchJournalArticle;
@@ -110,6 +111,7 @@ class JournalController extends Controller
             return back()->with('status', trans_choice('{1} :count journal added or brought up to date.|[2,*] :count journals added or brought up to date.', $n, ['count' => $n]));
         }
         abort_if($journal && $journal->institution_id !== $request->user()->institution_id, 404);
+        $request->merge(['languages' => Bcp47::listed($request->input('languages'))]);
         $data = $request->validate(['title' => ['required', 'string', 'max:300'], 'issn' => ['nullable', 'string', 'max:9'], 'eissn' => ['nullable', 'string', 'max:9'],
             'max_words' => ['nullable', 'integer', 'min:1'], 'abstract_max_words' => ['nullable', 'integer', 'min:1'], 'open_access' => ['nullable', 'boolean'], 'status' => ['nullable', 'string', 'max:64'],
             'accreditation_market' => ['nullable', 'string', 'max:8'], 'homepage_url' => ['nullable', 'url', 'max:1000'], 'submission_url' => ['nullable', 'url', 'max:1000'],

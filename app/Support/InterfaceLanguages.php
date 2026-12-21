@@ -42,6 +42,18 @@ final class InterfaceLanguages
         return self::$available;
     }
 
+    /** @return array<string, int> how much of the interface each language has, in percent of the fullest translation; English is whole */
+    public static function complete(): array
+    {
+        $counts = [];
+        foreach (array_diff(self::available(), ['en']) as $tag) {
+            $counts[$tag] = count(json_decode((string) file_get_contents(lang_path("$tag.json")), true) ?: []);
+        }
+        $most = max([1, ...$counts]);
+
+        return ['en' => 100] + array_map(fn (int $count) => (int) floor(100 * $count / $most), $counts);
+    }
+
     /**
      * The languages the institution offers, in the order of available(); English always.
      *
@@ -72,9 +84,44 @@ final class InterfaceLanguages
         return mb_strtoupper(mb_substr($name, 0, 1)).mb_substr($name, 1);
     }
 
+    /** Languages archives describe that have no two-letter code: San and Khoe languages, historical ones and scripts. */
+    private const MORE = ['naq', 'xam', 'ngh', 'grc', 'enm', 'ang', 'frm', 'fro', 'gmh', 'goh', 'non', 'dum', 'syr', 'zh-Hans', 'zh-Hant', 'pt-BR'];
+
+    /** @var array<string, array{0: array<string, string>, 1: array<string, string>}> */
+    private static array $choices = [];
+
+    /**
+     * Languages to choose the language of a text from, by tag: the named ones of lang/languages.json as they call
+     * themselves, then every other language with a two-letter code and MORE, in the reader's language.
+     *
+     * @return array{0: array<string, string>, 1: array<string, string>}
+     */
+    public static function choices(): array
+    {
+        $locale = app()->getLocale();
+        if (! isset(self::$choices[$locale])) {
+            self::name('en');
+            $others = [];
+            if (class_exists(Locale::class)) {
+                $codes = array_keys(iterator_to_array(\ResourceBundle::create('en', 'ICUDATA-lang')?->get('Languages') ?? new \ArrayIterator));
+                foreach ([...array_filter($codes, fn ($tag) => strlen((string) $tag) === 2), ...self::MORE] as $tag) {
+                    $name = Locale::getDisplayName($tag, $locale);
+                    if (! isset(self::$names[$tag]) && $name !== $tag) {
+                        $others[$tag] = $name;
+                    }
+                }
+                (new \Collator($locale))->asort($others);
+            }
+            self::$choices[$locale] = [self::$names, $others];
+        }
+
+        return self::$choices[$locale];
+    }
+
     /** For tests, after a translation file is added or removed. */
     public static function flush(): void
     {
         self::$available = self::$names = null;
+        self::$choices = [];
     }
 }

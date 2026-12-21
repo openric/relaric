@@ -13,8 +13,8 @@
             @foreach($repositories as $repository)<option value="{{ $repository->id }}">{{ $repository->described('authorised-name', ['en']) }}</option>@endforeach
         </select>
         <label for="language">{{ __('Language') }}</label>
-        <input id="language" name="language" placeholder="{{ __('Each unit\'s original language') }}" aria-describedby="language-help">
-        <small id="language-help">{{ __('A BCP 47 tag such as en or af; a value not written in it is given in the language it was first written in.') }}</small>
+        @include('description._language-select', ['id' => 'language', 'name' => 'language', 'value' => '', 'optional' => true, 'empty' => __('Each unit\'s original language'), 'describedby' => 'language-help'])
+        <small id="language-help">{{ __('A value not written in the chosen language is given in the language it was first written in.') }}</small>
         <p><label><input type="checkbox" name="rows" value="every-language"> {{ __('One row for each language a unit is described in') }}</label></p>
         @if($mayDrafts)
             <p><label><input type="checkbox" name="drafts" value="1"> {{ __('Include draft records') }}</label> <small>{{ __('Only if you may see the drafts of every unit; otherwise only published values and names.') }}</small></p>

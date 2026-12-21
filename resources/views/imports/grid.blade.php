@@ -8,7 +8,7 @@
     @if($errors->any())<div class="error" role="alert">@foreach($errors->all() as $e)<p>{{ $e }}</p>@endforeach</div>@endif
     <p>{{ __('Type into the cells, or paste a block of cells copied from a spreadsheet into the first cell, with or without its heading row. The rows go through a dry run first, as an imported file does: nothing is written until you read its report and import.') }}</p>
     <form method="post" action="{{ route('imports.grid.save') }}">@csrf<input type="hidden" name="parent" value="{{ $parent->id }}">
-        <p><label for="language">{{ __('Language (BCP 47)') }}</label> <input id="language" name="language" value="{{ old('language', 'en') }}" size="6" required></p>
+        <p><label for="language">{{ __('Language') }}</label> @include('description._language-select', ['id' => 'language', 'name' => 'language', 'value' => (string) old('language', 'en')])</p>
         @php($terms = ['title' => 'rico:Title', 'identifier' => 'rico:Identifier', 'levelOfDescription' => 'rico:RecordSetType', 'eventDates' => 'rico:Date', 'extentAndMedium' => 'rico:hasExtent', 'scopeAndContent' => 'rico:scopeAndContent', 'subjectAccessPoints' => 'rico:hasOrHadSubject'])
         <table id="grid"><thead><tr>@foreach($columns as $c)<th scope="col">{{ ['title' => __('Title'), 'identifier' => __('Identifier'), 'levelOfDescription' => __('Level of description'), 'eventDates' => __('Dates'), 'extentAndMedium' => __('Extent and medium'), 'scopeAndContent' => __('Scope and content'), 'subjectAccessPoints' => __('Subjects (separate with |)')][$c] }} @include('description._ric', ['term' => $terms[$c]])</th>@endforeach<th scope="col"></th></tr></thead>
             <tbody>@foreach(old('rows', array_fill(0, 5, [])) as $n => $row)<tr>@foreach($columns as $c)<td>

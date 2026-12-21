@@ -259,7 +259,7 @@ class FileStore
     private function modelCopies(string $institutionId, string $masterPath, string $format): array
     {
         $models = app(Models3d::class);
-        $glb = $thumbnail = null;
+        $glb = null;
         try {
             $glb = $models->glb($masterPath, $format);
             if ($glb === null) {
@@ -272,20 +272,31 @@ class FileStore
                 $copies['reference'] = [...$this->keep($institutionId, $glb, $sha, 'files/reference/model.glb'), 'sha256' => $sha, 'size_bytes' => $size, 'mime_type' => self::MODEL,
                     'width' => null, 'height' => null, 'scanned_with' => null, 'scanned_at' => null];
             }
-            if ($thumbnail = $models->thumbnail($glb, self::COPIES['thumbnail'])) {
-                $sha = hash_file('sha256', $thumbnail);
-                $copies['thumbnail'] = [...$this->keep($institutionId, $thumbnail, $sha, 'files/thumbnail/thumbnail.png'), 'sha256' => $sha, 'size_bytes' => (int) filesize($thumbnail),
-                    'mime_type' => 'image/png', ...$this->dimensions($thumbnail), 'scanned_with' => null, 'scanned_at' => null];
-            }
 
-            return $copies;
+            return $copies + $this->modelThumbnail($institutionId, $glb);
         } catch (Throwable $e) {
             Log::warning('no copies made of a 3D model', ['format' => $format, 'error' => $e->getMessage()]);
 
             return [];
         } finally {
             $glb && @unlink($glb);
-            $thumbnail && @unlink($thumbnail);
+        }
+    }
+
+    /** The thumbnail Blender renders from a GLB. @return array{thumbnail?: array<string, mixed>} nothing where it cannot */
+    public function modelThumbnail(string $institutionId, string $glb): array
+    {
+        $thumbnail = app(Models3d::class)->thumbnail($glb, self::COPIES['thumbnail']);
+        if ($thumbnail === null) {
+            return [];
+        }
+        try {
+            $sha = hash_file('sha256', $thumbnail);
+
+            return ['thumbnail' => [...$this->keep($institutionId, $thumbnail, $sha, 'files/thumbnail/thumbnail.png'), 'sha256' => $sha, 'size_bytes' => (int) filesize($thumbnail),
+                'mime_type' => 'image/png', ...$this->dimensions($thumbnail), 'scanned_with' => null, 'scanned_at' => null]];
+        } finally {
+            @unlink($thumbnail);
         }
     }
 

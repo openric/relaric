@@ -30,7 +30,7 @@ Importing AtoM data as a whole? Import the repositories first, then the authorit
 
 ## The steps
 
-1. **New import.** Choose the format and the file, the language it is written in, and its **source**, such as *AtoM, Riverside, 2026*. Importing again from the same source updates what it made rather than making it twice.
+1. **New import.** Choose the format and the file, the language it is written in (from a list, the most used first), and its **source**, such as *AtoM, Riverside, 2026*. Importing again from the same source updates what it made rather than making it twice.
 2. **Choices.** For archival descriptions, choose the repository that holds the top-level units, what to do with units that have no level of description (AtoM allows that; RelaRiC does not, because the level decides whether a unit is a record set, a record or a record part), whether to classify what it creates, and whether to create subjects, places, occupations and documentary forms not yet in the vocabularies.
 3. **Mapping.** Column headings the import does not know are shown for you to map to a field, or to leave out.
 4. **Dry run.** Uploading always makes a dry run: the import is made and rolled back, and its report says what each entry would become and every field that cannot be taken as given, row by row. Nothing is written.

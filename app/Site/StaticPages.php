@@ -23,6 +23,20 @@ class StaticPages
     /** The pages Heratio serves at their own addresses, linked from the foot of every public page that has them. */
     public const NAMED = ['about', 'privacy', 'terms'];
 
+    /** The pages most institutions need, with a text to start from in resources/site-pages, in the order the footer takes them. */
+    public const STARTERS = ['about', 'contact', 'team', 'privacy', 'data-protection', 'terms', 'cookies', 'copyright', 'data-governance'];
+
+    /** @return array{title: string, content: string}|null the text to start a page from; what only the institution knows stands in [brackets] */
+    public static function starter(string $slug, Institution $institution): ?array
+    {
+        if (! in_array($slug, self::STARTERS, true)) {
+            return null;
+        }
+        [$title, $content] = explode("\n", str_replace(':institution', $institution->name, (string) file_get_contents(resource_path("site-pages/$slug.md"))), 2);
+
+        return ['title' => ltrim($title, '# '), 'content' => trim($content)];
+    }
+
     /** A slug: lower-case letters, digits and hyphens. */
     public const SLUG = '/^[a-z0-9]+(-[a-z0-9]+)*$/';
 
@@ -46,9 +60,9 @@ class StaticPages
             $page ??= StaticPage::create(['institution_id' => $institution->id, 'slug' => $slug, 'source_language' => $language, 'created_by_id' => $actor->id]);
             // A place in the footer (phase 26): a number orders the footer's links; none leaves the page out of it.
             $position = array_key_exists('footer_position', $data) ? (($data['footer_position'] ?? '') === '' || $data['footer_position'] === null ? null : (int) $data['footer_position']) : $page->footer_position;
-            // About, privacy and terms, which the footer always listed, start in it in that order; their place can be cleared later.
-            if ($new && $position === null && in_array($slug, self::NAMED, true)) {
-                $position = array_search($slug, self::NAMED, true) + 1;
+            // The pages most institutions need start in the footer, in that order; their place can be cleared later.
+            if ($new && $position === null && in_array($slug, self::STARTERS, true)) {
+                $position = array_search($slug, self::STARTERS, true) + 1;
             }
             $page->update(['slug' => $slug, 'footer_position' => $position]);
             $page->translations()->updateOrCreate(['language' => $language], ['title' => $title, 'content' => trim((string) ($data['content'] ?? '')) ?: null]);

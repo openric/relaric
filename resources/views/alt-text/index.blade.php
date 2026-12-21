@@ -9,7 +9,7 @@
     <p><strong>{{ __(':with of :total images have alternative text in :lang (:pct%).', ['with' => $coverage['with'], 'total' => $coverage['total'], 'lang' => $lang, 'pct' => $coverage['pct']]) }}</strong></p>
     <form method="get" action="{{ route('alt-text.index') }}" style="display: flex; gap: .75rem; flex-wrap: wrap; align-items: end">
         <div><label for="language" style="margin-top: 0">{{ __('Language') }}</label> @include('description._ric', ['term' => 'xml:lang'])
-            <input id="language" name="language" value="{{ $lang }}" size="8" aria-describedby="lang-hint"> <small id="lang-hint">{{ __('A BCP 47 tag, such as en or af') }}</small></div>
+            @include('description._language-select', ['id' => 'language', 'name' => 'language', 'value' => $lang, 'optional' => true])</div>
         <div><label for="show" style="margin-top: 0">{{ __('Show') }}</label> @include('description._ric', ['term' => null])
             <select id="show" name="show" style="font: inherit; padding: .5rem">
                 <option value="missing" @selected($show === 'missing')>{{ __('Images without it') }}</option>

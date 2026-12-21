@@ -40,6 +40,7 @@ use App\Models\ProvenanceEntry;
 use App\Models\ProvenanceOverview;
 use App\Models\RecordResource;
 use App\Models\User;
+use App\Support\Currency;
 use App\Support\Vocab;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Str;
@@ -242,10 +243,9 @@ final class ProvenanceService
     {
         $amount = $amount === null ? null : str_replace([' ', ','], '', $amount);
         $amount === null || preg_match('/^\d{1,13}(\.\d{1,2})?$/', $amount) || throw new InvalidArgumentException(__('give the amount as a number, such as 1500.00'));
-        $currency = $currency === null ? null : strtoupper($currency);
-        $currency === null || preg_match('/^[A-Z]{3}$/', $currency) || throw new InvalidArgumentException(__('give the currency as a three-letter code, such as ZAR'));
+        $currency = Currency::of($currency, $amount !== null);
 
-        return ["{$prefix}_price" => $amount, "{$prefix}_currency" => $amount === null ? null : ($currency ?? 'ZAR')];
+        return ["{$prefix}_price" => $amount, "{$prefix}_currency" => $amount === null ? null : $currency];
     }
 
     private function day(?string $day): ?string

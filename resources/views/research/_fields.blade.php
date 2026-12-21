@@ -3,7 +3,7 @@
 <p><label for="r-title">{{ __('Title') }}</label> <input id="r-title" name="title" maxlength="50" size="6" value="{{ old('title', $r?->title) }}">
     <label for="r-first">{{ __('First name') }}</label> <input id="r-first" name="first_name" required maxlength="100" value="{{ old('first_name', $r?->first_name) }}">
     <label for="r-last">{{ __('Surname') }}</label> <input id="r-last" name="last_name" required maxlength="100" value="{{ old('last_name', $r?->last_name) }}">
-    <label for="r-phone">{{ __('Telephone') }}</label> <input id="r-phone" name="phone" maxlength="50" value="{{ old('phone', $r?->phone) }}"></p>
+    <label for="r-phone">{{ __('Telephone') }}</label> <input id="r-phone" name="phone" maxlength="50" value="{{ old('phone', $r?->phone) }}"> <label for="r-cellphone">{{ __('Cellphone') }}</label> <input id="r-cellphone" name="cellphone" maxlength="50" value="{{ old('cellphone', $r?->cellphone) }}"></p>
 <p><label for="r-affiliation">{{ __('Affiliation') }}</label> <select id="r-affiliation" name="affiliation">@foreach($affiliations as $a)<option value="{{ $a->notation }}" @selected(old('affiliation', $r?->affiliation?->notation ?? 'independent') === $a->notation)>{{ $a->label($lang) }}</option>@endforeach</select>
     <label for="r-institution">{{ __('Institution') }}</label> <input id="r-institution" name="institution" maxlength="255" value="{{ old('institution', $r?->institution) }}">
     <label for="r-department">{{ __('Department') }}</label> <input id="r-department" name="department" maxlength="255" value="{{ old('department', $r?->department) }}">
@@ -19,4 +19,4 @@
 <p><label for="r-idtype">{{ __('Identity document') }}</label> <select id="r-idtype" name="id_type"><option value="">-</option>@foreach($idTypes as $t)<option value="{{ $t->notation }}" @selected(old('id_type', $r?->idType?->notation) === $t->notation)>{{ $t->label($lang) }}</option>@endforeach</select>
     <label for="r-idnumber">{{ __('Its number') }}</label> <input id="r-idnumber" name="id_number" maxlength="100" value="{{ old('id_number', $r?->id_number) }}">
     <label for="r-photo">{{ __('Photograph (for your reader\'s card)') }}</label> <input id="r-photo" type="file" name="photo" accept="image/*"></p>
-<p class="meta">{{ __('Your telephone and identity number are kept encrypted, and used only to admit you to the reading room.') }}</p>
+<p class="meta">{{ __('Your telephone, cellphone and identity number are kept encrypted, and used only to admit you to the reading room.') }}</p>

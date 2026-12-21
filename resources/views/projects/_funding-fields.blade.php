@@ -5,7 +5,7 @@
 <label for="{{ $x }}-type">{{ __('Kind of funder') }}</label> <select id="{{ $x }}-type" name="funder_type">@foreach($funderTypes as $c)<option value="{{ $c->notation }}" @selected(($f?->funderType->notation ?? 'other') === $c->notation)>{{ $c->label($lang) }}</option>@endforeach</select><br>
 <label for="{{ $x }}-ref">{{ __('Award reference') }}</label> <input id="{{ $x }}-ref" name="award_reference" size="20" value="{{ $f?->award_reference }}">
 <label for="{{ $x }}-amount">{{ __('Amount') }}</label> <input id="{{ $x }}-amount" name="amount" inputmode="decimal" size="14" value="{{ $f?->amount }}">
-<label for="{{ $x }}-currency">{{ __('Currency') }}</label> <select id="{{ $x }}-currency" name="currency">@foreach($currencies as $c)<option value="{{ $c->notation }}" @selected(($f?->currency->notation ?? config('workspace.currency', 'ZAR')) === $c->notation)>{{ $c->label($lang) }}</option>@endforeach</select>
+<label for="{{ $x }}-currency">{{ __('Currency') }}</label> @include('description._currency-select', ['id' => $x.'-currency', 'name' => 'currency', 'value' => $f?->currency?->notation])
 <label for="{{ $x }}-status">{{ __('Status') }}</label> <select id="{{ $x }}-status" name="status">@foreach($statuses as $c)<option value="{{ $c->notation }}" @selected(($f?->status->notation ?? 'applied') === $c->notation)>{{ $c->label($lang) }}</option>@endforeach</select><br>
 <label for="{{ $x }}-start">{{ __('From') }}</label> <input id="{{ $x }}-start" name="start_date" type="date" value="{{ $f?->start_date?->toDateString() }}">
 <label for="{{ $x }}-end">{{ __('To') }}</label> <input id="{{ $x }}-end" name="end_date" type="date" value="{{ $f?->end_date?->toDateString() }}">

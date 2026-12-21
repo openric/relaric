@@ -19,6 +19,8 @@ A workflow takes work through its steps, such as describe, review, approve, chec
 - **Overdue** (`/workflow/overdue`): tasks past their service level.
 - **Queues** and **History**: every task by queue, and every task done.
 
+**New task** (`/workflow/tasks/new`) is on every workflow page. Find what the task is about (a unit of description, an authority record, a repository or an accession you may change), then choose the workflow, who gets it, its priority, its due date and a note. The task is the workflow's first step. The step may ask for a role: someone without it cannot be given the task. Leave **Assign to** empty and it waits in the pool. Something that has a task open already cannot be given a second one.
+
 A task moves from pending to claimed, in progress, and then approved, rejected or returned for more work, or cancelled. Open one to see its subject, its step, its history and its diagram, and to decide it with a comment.
 
 ## Building a workflow

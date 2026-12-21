@@ -16,7 +16,7 @@
                     @include('description._row-actions', ['entity' => $repository])
                     <span class="meta">{{ collect([$repository->identifier, $contact ? collect([$contact->city, $contact->region, $contact->country_code])->filter()->join(', ') : null,
                         trans_choice(':count archival description|:count archival descriptions', $repository->records_count), $repository->descriptionStatus?->label(\App\Support\Vocab::languages())])->filter()->join(' · ') }}</span>
-                    @if($contact && ($contact->email || $contact->telephone || $contact->website))<span class="meta">{{ collect([$contact->email, $contact->telephone, $contact->website])->filter()->join(' · ') }}</span>@endif
+                    @if($contact && ($contact->email || $contact->telephone || $contact->cellphone || $contact->website))<span class="meta">{{ collect([$contact->email, $contact->telephone, $contact->cellphone, $contact->website])->filter()->join(' · ') }}</span>@endif
                     @if($about = $repository->described('holdings', $lang) ?: $repository->described('history', $lang))<span class="summary">{{ \Illuminate\Support\Str::limit(strip_tags($about), 260) }}</span>@endif</li>
             @endforeach
         </ul>

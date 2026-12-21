@@ -273,7 +273,7 @@ class Studios
         $values = array_map(fn ($v) => trim((string) $v) ?: null, array_intersect_key($data, array_flip(self::BRIEF)));
 
         return DB::transaction(fn () => AuditLog::actingAs($user, function () use ($user, $project, $data, $values) {
-            $brief = $project->questionBrief ?? $project->questionBrief()->create(['status_id' => $this->concept('brief-status', 'draft'), 'created_by_id' => $user->id]);
+            $brief = $project->questionBrief()->first() ?? $project->questionBrief()->create(['status_id' => $this->concept('brief-status', 'draft'), 'created_by_id' => $user->id]);
             $no = $brief->current_version + 1;
             $brief->versions()->create($values + ['version_no' => $no, 'change_reason' => trim((string) ($data['change_reason'] ?? '')) ?: ($no === 1 ? __('First version') : null),
                 'created_by_id' => $user->id, 'created_at' => now()]);

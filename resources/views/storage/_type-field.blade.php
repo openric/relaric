@@ -4,8 +4,8 @@
     <option value="">{{ __('Not set') }}</option>
     @foreach($types->groupBy(fn ($t) => $t->vocabulary->title) as $vocabulary => $inIt)
         <optgroup label="{{ $vocabulary }}">
-            @foreach($inIt as $t)<option value="{{ $t->id }}" @selected(old('type', $current) === $t->id)>{{ $t->anyLabel(['en']) }}</option>@endforeach
+            @foreach($inIt as $t)<option value="{{ $t->id }}" @selected(old('type', $current) === $t->id)>{{ $t->anyLabel(\App\Support\Vocab::languages()) }}</option>@endforeach
         </optgroup>
     @endforeach
 </select>
-<small id="type-help">{{ __('The container types (box, folder, binder, map drawer, crate, canister), and the institution\'s own, kept under') }} <a href="{{ route('vocabularies.index') }}">{{ __('Taxonomies') }}</a> {{ __('as a container-type vocabulary.') }}</small>
+<small id="type-help">@if(auth()->user()->may('manage-institution', 'institution') && ($typeList = \App\Models\Vocabulary::where('iri', \App\Models\Container::TYPES)->value('id'))){{ __('Add, rename or hide container types in the') }} <a href="{{ route('dropdowns.edit', $typeList) }}">{{ __('Dropdown manager') }}</a>.@else{{ __('An administrator adds container types in the Dropdown manager.') }}@endif</small>

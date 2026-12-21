@@ -38,7 +38,7 @@
             'heading' => __('Donor'), 'types' => ['creation'], 'section' => 'dn', 'add' => 'creation|source', 'addLabel' => 'Add the donor, in the donor role'])
         @foreach($donors as $donor)
             @php($contact = $donor->contactPoints()->orderByDesc('is_primary')->first())
-            <p style="margin: .2rem 0">{{ $donor->described('agent-authorised-name', [app()->getLocale(), 'en']) }}: {{ __('Primary contact information') }}: @if($contact){{ collect([$contact->contact_person, $contact->street_address, $contact->city, $contact->region, $contact->postal_code, $contact->country_code, $contact->telephone, $contact->email])->filter()->join(', ') }}@else{{ __('none') }}@endif
+            <p style="margin: .2rem 0">{{ $donor->described('agent-authorised-name', [app()->getLocale(), 'en']) }}: {{ __('Primary contact information') }}: @if($contact){{ collect([$contact->person(), $contact->street_address, $contact->city, $contact->region, $contact->postal_code, $contact->country_code, $contact->telephone, $contact->cellphone, $contact->email])->filter()->join(', ') }}@else{{ __('none') }}@endif
                 (<a href="{{ route('agents.show', $donor) }}">{{ __('Related donor record') }}</a>)</p>
         @endforeach
     </section>

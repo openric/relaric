@@ -43,9 +43,9 @@
     <h2>{{ __('Translation') }}</h2>
     <form method="post" action="{{ route('roles.languages', $role) }}">
         @csrf
-        <label for="languages">{{ __('Languages members may translate into (BCP 47, separated by spaces or commas)') }}</label>
-        <small id="languages-help">{{ __('Used with the Translate permission on archival descriptions.') }}</small>
-        <input id="languages" name="languages" aria-describedby="languages-help" value="{{ old('languages', implode(' ', $role->translationLanguages())) }}">
+        <label for="languages">{{ __('Languages members may translate into') }}</label>
+        <small id="languages-help">{{ __('Used with the Translate permission on archival descriptions.') }} {{ __('Hold Ctrl (Cmd on a Mac) to choose more than one.') }}</small>
+        @include('description._language-select', ['id' => 'languages', 'name' => 'languages', 'multiple' => true, 'value' => old('languages', implode(',', $role->translationLanguages())), 'describedby' => 'languages-help'])
         <button type="submit">{{ __('Save languages') }}</button>
     </form>
 

@@ -19,7 +19,7 @@
             <label for="p-title">{{ __('Title') }}</label> <input id="p-title" name="title" required size="40" value="{{ old('title', __('Data management plan')) }}">
             <label for="p-template">{{ __('Template') }}</label> <select id="p-template" name="template">@foreach($templates as $c)<option value="{{ $c->notation }}">{{ $c->label($lang) }}</option>@endforeach</select><br>
             <label for="p-funder">{{ __('Funder') }}</label> <input id="p-funder" name="funder" size="30">
-            <label for="p-lang">{{ __('Language') }}</label> <input id="p-lang" name="language" size="6" value="{{ app()->getLocale() }}">
+            <label for="p-lang">{{ __('Language') }}</label> @include('description._language-select', ['id' => 'p-lang', 'name' => 'language', 'value' => app()->getLocale(), 'optional' => true])
             <label for="p-cname">{{ __('Contact') }}</label> <input id="p-cname" name="contact_name" size="25">
             <label for="p-cmail">{{ __('Contact e-mail address') }}</label> <input id="p-cmail" name="contact_email" type="email" size="25"><br>
             <button type="submit">{{ __('Start') }}</button></form>

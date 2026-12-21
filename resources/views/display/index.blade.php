@@ -20,7 +20,7 @@
         <label for="b-sort">{{ __('Sort by') }}</label><select id="b-sort" name="sort">@foreach($sorts as $o)<option value="{{ $o->notation }}" @selected($browse['sort'] === $o->notation)>{{ $o->label(\App\Support\Vocab::languages()) }}</option>@endforeach</select>
         <label for="b-direction">{{ __('Direction') }}</label><select id="b-direction" name="direction">@foreach($directions as $o)<option value="{{ $o->notation }}" @selected($browse['direction'] === $o->notation)>{{ $o->label(\App\Support\Vocab::languages()) }}</option>@endforeach</select>
         <label for="b-per-page">{{ __('Units a page') }}</label><input id="b-per-page" name="per_page" type="number" min="10" max="200" value="{{ $browse['per_page'] }}">
-        <label><input type="hidden" name="show_thumbnails" value="0"><input type="checkbox" name="show_thumbnails" value="1" style="width: auto" @checked($browse['show_thumbnails'])> {{ __('Show images in the table and the cards') }}</label>
+        <label><input type="hidden" name="show_thumbnails" value="0"><input type="checkbox" name="show_thumbnails" value="1" style="width: auto" @checked($browse['show_thumbnails'])> {{ __('Show thumbnails') }}</label>
         <label><input type="hidden" name="allow_user_override" value="0"><input type="checkbox" name="allow_user_override" value="1" style="width: auto" @checked($browse['may_override'])> {{ __('Each account may set its own') }}</label>
         <button type="submit">{{ __('Save') }}</button></form>
 @endsection

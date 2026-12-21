@@ -35,8 +35,8 @@
                 @php($t = $h->texts->firstWhere('language', $language))
                 <form method="post" action="{{ route('models.hotspots.update', [$instantiation, $h]) }}">@csrf
                     <fieldset><legend>{{ $t ? __('In :language', ['language' => $language]) : __('In another language') }}</legend>
-                        <label for="hl-{{ $h->id }}-{{ $loop->index }}">{{ __('Language (a BCP 47 tag)') }}</label>
-                        <input id="hl-{{ $h->id }}-{{ $loop->index }}" name="language" value="{{ $t?->language }}" required maxlength="35" @if($t) readonly @endif>
+                        <label for="hl-{{ $h->id }}-{{ $loop->index }}">{{ __('Language') }}</label>
+                        @include('description._language-select', ['id' => 'hl-'.$h->id.'-'.$loop->index, 'name' => 'language', 'value' => $t?->language])
                         <label for="ht-{{ $h->id }}-{{ $loop->index }}">{{ __('Title') }}</label><input id="ht-{{ $h->id }}-{{ $loop->index }}" name="title" value="{{ $t?->title }}" required maxlength="255">
                         <label for="hd-{{ $h->id }}-{{ $loop->index }}">{{ __('Description') }}</label><textarea id="hd-{{ $h->id }}-{{ $loop->index }}" name="description" maxlength="5000">{{ $t?->description }}</textarea>
                         @include('models._hotspot-fields', ['prefix' => 'h-'.$h->id.'-'.$loop->index, 'hotspot' => $h])
@@ -54,7 +54,7 @@
     <form method="post" action="{{ route('models.hotspots.store', $instantiation) }}" id="place-hotspot">@csrf
         <p><button type="button" id="pick-point" aria-pressed="false">{{ __('Click on the model to choose the point') }}</button> <span id="picked" role="status"></span></p>
         @foreach(['position_x', 'position_y', 'position_z', 'normal_x', 'normal_y', 'normal_z'] as $c)<input type="hidden" name="{{ $c }}" id="new-{{ $c }}" value="{{ old($c) }}">@endforeach
-        <label for="new-language">{{ __('Language (a BCP 47 tag)') }}</label><input id="new-language" name="language" value="{{ old('language', app()->getLocale()) }}" required maxlength="35">
+        <label for="new-language">{{ __('Language') }}</label>@include('description._language-select', ['id' => 'new-language', 'name' => 'language', 'value' => old('language', app()->getLocale())])
         <label for="new-title">{{ __('Title') }}</label><input id="new-title" name="title" value="{{ old('title') }}" required maxlength="255">
         <label for="new-description">{{ __('Description') }}</label><textarea id="new-description" name="description" maxlength="5000">{{ old('description') }}</textarea>
         @include('models._hotspot-fields', ['prefix' => 'new', 'hotspot' => null])

@@ -25,7 +25,7 @@
         <h2>{{ __('Described through :name', ['name' => $template->name]) }}</h2>
         @if($templates->count() > 1)<form method="get">@foreach($templates as $t)@if($t->id !== $template->id)<a href="{{ route('custom-fields.entity', [$kind, $entity->id, 'template' => $t->id, 'language' => $language]) }}">{{ $t->name }}</a> @endif @endforeach</form>@endif
         <form method="post" action="{{ route('custom-fields.entity.save', [$kind, $entity->id]) }}">@csrf<input type="hidden" name="template" value="{{ $template->id }}">
-            <p><label for="language">{{ __('Language of these values (BCP 47)') }}</label> <input id="language" name="language" size="6" value="{{ $language }}"> @include('description._ric', ['term' => 'xml:lang'])</p>
+            <p><label for="language">{{ __('Language of these values') }}</label> @include('description._language-select', ['id' => 'language', 'name' => 'language', 'value' => $language, 'optional' => true]) @include('description._ric', ['term' => 'xml:lang'])</p>
             @foreach($template->fields->groupBy('section_name') as $section => $fields)
                 <fieldset>@if($section)<legend>{{ $section }}</legend>@endif
                 @foreach($fields as $f)@php($fid = 'tf'.$loop->parent->index.'-'.$loop->index)

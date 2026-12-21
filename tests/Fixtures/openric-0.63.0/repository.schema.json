@@ -66,7 +66,7 @@
       ]
     },
 
-    "rico:authorizingMandate":           { "type": ["array", "object", "string"] },
+    "rico:authorizingMandate":           { "description": "Text (ISAAR(CPF) 5.2.6, ISDIAH 5.3.3), a string or a JSON-LD value object. A rico:Mandate entity is linked by rico:authorizedBy; a node here was removed in v0.63.0.", "anyOf": [ { "type": "string" }, { "type": "object", "required": ["@value"] }, { "type": "array", "items": { "anyOf": [ { "type": "string" }, { "type": "object", "required": ["@value"] } ] } } ] },
     "openricx:hasOrHadPolicy":       { "type": ["array", "object"] },
     "openricx:hasInternalStructure": { "$ref": "#/$defs/langString" },
 
@@ -74,7 +74,7 @@
     "rico:isOrWasDescribedBy":        { "type": ["array", "object"] },
 
     "openricx:contact":              { "type": "object" },
-    "rico:conditionsOfAccess":   { "type": ["string", "object", "array"], "deprecated": true, "description": "Outside the RiC-O 1.1 domain on a repository; deprecated in v0.61.0. Use rico:isOrWasRegulatedBy to a rico:Rule." }
+    "rico:conditionsOfAccess":       { "not": {}, "description": "Removed in v0.63.0: outside the RiC-O 1.1 domain on a repository. Use rico:isOrWasRegulatedBy to a rico:Rule of type access-rule, the text in rico:generalDescription." }
   },
 
   "additionalProperties": true,

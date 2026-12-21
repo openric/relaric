@@ -8,7 +8,7 @@
         @php($languages = $concept->labels->pluck('language')->sort())
         @if($languages->count() > 1){{ __('Also in:') }} @foreach($languages->reject(fn ($l) => $l === $language) as $other)<a href="{{ route('concepts.edit', [$concept, 'language' => $other]) }}">{{ $other }}</a>@if(! $loop->last), @endif @endforeach. @endif</p>
     <form method="get" action="{{ route('concepts.edit', $concept) }}" style="display: flex; gap: .5rem; align-items: end">
-        <div><label for="other-language" style="margin-top: 0">{{ __('Add a language (BCP 47)') }}</label><input id="other-language" name="language" required pattern="[a-z]{2,3}(-[A-Za-z0-9]{2,8})*" style="max-width: 8rem"></div>
+        <div><label for="other-language" style="margin-top: 0">{{ __('Add a language') }}</label>@include('description._language-select', ['id' => 'other-language', 'name' => 'language', 'value' => '', 'skip' => $languages->all()])</div>
         <button type="submit" style="margin-top: 0">{{ __('Translate') }}</button>
     </form>
     <form method="post" action="{{ route('concepts.update', $concept) }}">

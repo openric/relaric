@@ -41,6 +41,8 @@ Once signed in, the menu at the top groups the work:
 - **Public site**: static pages, articles and landing pages.
 - **Admin**: users, roles, settings, preservation, federation and the audit log.
 
+Two tabs hang at the left edge of every page: **Favourites**, once you have signed in, and **Feedback**, for everyone. On the page of a record, Feedback is about that record. Both are also in the menu under your own initial, at the top right; what others send is under **Feedback received**. On a narrow screen both stand above the footer.
+
 A long menu opens in columns, so it always ends inside the window. Your own pages are under the round button with your initial, at the top right: **My account** (profile, jobs, favourites, access requests, orders), and, where research services are on, **My research**, **Research tools** and **Messages**, with **Log out** at the foot. What you see depends on your role. A contributor describes; an editor also publishes; an administrator runs the institution. The **Help** link opens the guide for the screen you are on, in a new tab.
 
 ## Draft, then published

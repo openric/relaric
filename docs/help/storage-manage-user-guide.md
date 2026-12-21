@@ -23,7 +23,7 @@ Each can record:
 
 ## Containers
 
-A container is a box, folder, binder, map drawer, crate or canister, of a container type from its vocabulary. **Create container** gives it:
+A container is a box, folder, binder, map drawer, crate or canister, of a container type. An administrator adds, renames or hides types under **Admin**, **Dropdown manager**, **Container Types**; the form links to it. **Create container** gives it:
 
 - its label and barcode;
 - where it is kept, a storage place;

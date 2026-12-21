@@ -9,8 +9,8 @@
     <form method="post" action="{{ route('records.update', $record) }}">
         @csrf
         @if($errors->any())<div class="error" role="alert">@foreach($errors->all() as $e)<p>{{ $e }}</p>@endforeach</div>@endif
-        <label for="language">{{ __('Language of these values (BCP 47)') }}</label> @include('description._ric', ['term' => 'xml:lang'])
-        <input id="language" name="language" required value="{{ old('language', $language) }}">
+        <label for="language">{{ __('Language of these values') }}</label> @include('description._ric', ['term' => 'xml:lang'])
+        @include('description._language-select', ['id' => 'language', 'name' => 'language', 'value' => old('language', $language)])
         <label for="identifier">{{ __('Reference code') }} (3.1.1)</label> @include('description._ric', ['term' => 'rico:Identifier'])
         <input id="identifier" name="identifier" value="{{ old('identifier', $record->identifier) }}">
         <label for="level">{{ __('Level of description') }} (3.1.4)</label> <small>{{ __('(each choice names its RiC-O class)') }}</small>

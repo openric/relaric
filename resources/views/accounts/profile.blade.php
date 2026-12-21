@@ -9,14 +9,21 @@
 
     <h2>{{ __('Your roles') }}</h2>
     @forelse($account->roles as $role)<p style="margin: .2rem 0">{{ $role->name() }}</p>@empty<p>{{ __('None of your own.') }}</p>@endforelse
+    @php($offered = \App\Support\InterfaceLanguages::offered(auth()->user()->institution))
+    @if(count($offered) > 1)
+        <h2>{{ __('Your language') }}</h2>
+        <form method="post" action="{{ route('language') }}">@csrf<input type="hidden" name="redirect_to" value="{{ route('account.profile', [], false) }}">
+            <label for="your-language">{{ __('RelaRiC opens in this language whenever you sign in') }}</label>
+            @include('description._language-select', ['id' => 'your-language', 'name' => 'lang', 'value' => auth()->user()->interface_language ?? app()->getLocale(), 'only' => $offered]) <button type="submit">{{ __('Save') }}</button></form>
+    @endif
     <h2>{{ __('Languages you may translate into') }}</h2>
     <p>{{ $languages ? implode(', ', $languages) : 'None.' }}</p>
 
     <h2>{{ __('Contact details') }}</h2>
     @if($contact && collect(\App\Models\ContactPoint::FIELDS)->contains(fn ($f) => filled($contact->$f)))
         <dl>
-            @foreach(['contact_person' => 'Contact person', 'street_address' => 'Street address', 'city' => 'City', 'region' => 'Region', 'postal_code' => 'Postal code', 'country_code' => 'Country', 'telephone' => 'Telephone', 'fax' => 'Fax', 'email' => 'Email', 'website' => 'Website'] as $field => $label)
-                @if(filled($contact->$field))<dt>{{ $label }}</dt><dd>{{ $contact->$field }}</dd>@endif
+            @foreach(['title' => 'Title', 'contact_person' => 'Contact person', 'street_address' => 'Street address', 'city' => 'City', 'region' => 'Region', 'postal_code' => 'Postal code', 'country_code' => 'Country', 'telephone' => 'Telephone', 'cellphone' => 'Cellphone', 'fax' => 'Fax', 'email' => 'Email', 'website' => 'Website'] as $field => $label)
+                @if(filled($contact->$field))<dt>{{ __($label) }}</dt><dd>{{ $contact->$field }}</dd>@endif
             @endforeach
         </dl>
     @else

@@ -111,6 +111,14 @@ class InstantiationService
     public function makeCopies(Instantiation $instantiation, ?User $actor = null): int
     {
         $master = $instantiation->file('master');
+        // A 3D model kept with its GLB but no picture, as where Blender was not there yet: the picture alone.
+        $model = $instantiation->file('reference');
+        if ($master !== null && $model?->mime_type === FileStore::MODEL && $instantiation->file('thumbnail') === null) {
+            $copies = $this->store->into($instantiation->iri)->modelThumbnail($instantiation->institution_id, $this->store->path($model->storage_path));
+            DB::transaction(fn () => AuditLog::actingAs($actor, fn () => $this->addCopies($instantiation, $master->original_name, $copies)));
+
+            return count($copies);
+        }
         if ($master === null || $instantiation->files()->whereHas('use', fn ($q) => $q->whereIn('notation', ['reference', 'thumbnail']))->exists()) {
             return 0;
         }

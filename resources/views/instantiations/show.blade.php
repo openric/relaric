@@ -108,7 +108,7 @@
                 <small id="caption-help">{{ __('A .vtt file of at most 2 MB. A track of the same language and kind replaces the one there.') }}</small>
                 <input type="file" id="caption-file" name="file" accept=".vtt,text/vtt" required aria-describedby="caption-help">
                 <label for="caption-language">{{ __('Language') }}</label>
-                <input type="text" id="caption-language" name="language" required maxlength="35" value="{{ old('language', 'en') }}">
+                @include('description._language-select', ['id' => 'caption-language', 'name' => 'language', 'value' => old('language', 'en')])
                 <label for="caption-kind">{{ __('Kind') }}</label>
                 <select id="caption-kind" name="kind">@foreach(\App\Media\Captions::KINDS as $kind)<option value="{{ $kind }}">{{ __($kind) }}</option>@endforeach</select>
                 <label for="caption-label">{{ __('Label') }}</label>

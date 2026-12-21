@@ -74,7 +74,7 @@
     },
 
     "rico:isAssociatedWithPlace":             { "type": ["array", "object"] },
-    "rico:authorizingMandate":           { "type": ["array", "object", "string"] },
+    "rico:authorizingMandate":           { "description": "Text (ISAAR(CPF) 5.2.6, ISDIAH 5.3.3), a string or a JSON-LD value object. A rico:Mandate entity is linked by rico:authorizedBy; a node here was removed in v0.63.0.", "anyOf": [ { "type": "string" }, { "type": "object", "required": ["@value"] }, { "type": "array", "items": { "anyOf": [ { "type": "string" }, { "type": "object", "required": ["@value"] } ] } } ] },
     "rico:performsOrPerformed":             { "type": ["array", "object"] },
     "openricx:hasOccupation":    { "$ref": "#/$defs/langString" },
 

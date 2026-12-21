@@ -27,7 +27,13 @@ For a home page of your own design, make a landing page the default; see [Landin
 
 ## Languages
 
-**Interface languages** are the languages people may choose for the screens of RelaRiC and the public catalogue. English is always offered; a string with no translation in a language is shown in English.
+**Interface languages** are the languages people may choose for the screens of RelaRiC and the public catalogue. English is always offered; a string with no translation in a language is shown in English. The percentage beside each language is how much of the interface it covers. English and Afrikaans are whole. The others came from the translations AtoM and Heratio already had, which cover only the words they share with RelaRiC.
+
+Each person's own choice is kept with their account, under **Profile**, **Your language**: RelaRiC opens in it whenever they sign in, on any device.
+
+## Currency
+
+The **currency** stands ready wherever an amount is given: valuations, purchases, vendors, funding and the shop. Another can be chosen for any one amount. Until the institution chooses its currency, each amount has to be given one. Amounts already kept stay in the currency they were given in.
 
 ## Images
 

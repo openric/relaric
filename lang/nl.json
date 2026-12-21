@@ -1256,7 +1256,6 @@
     "Vendor code": "Verkopercode",
     "Registration number": "Registratienummer",
     "Preferred vendor": "Voorkeur Leverancier",
-    "B-BBEE compliant": "B-BBEE-conform",
     "Bank details": "Bankgegevens",
     "Branch": "Afdeling",
     "Account number": "Accountnummer",
@@ -1673,5 +1672,7 @@
     "Full screen": "Volledig scherm",
     "Expand": "Uitvouwen",
     "no end date": "geen einddatum",
-    "Validation": "Validatie"
+    "Validation": "Validatie",
+    "Choose a language": "Kies een taal",
+    "Give feedback": "Geef feedback"
 }

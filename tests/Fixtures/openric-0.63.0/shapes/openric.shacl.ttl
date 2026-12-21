@@ -63,6 +63,7 @@
 
     sh:property [
         sh:path rico:identifier ;
+        sh:minCount 1 ;
         sh:maxCount 1 ;
         sh:or ( [ sh:datatype xsd:string ] [ sh:datatype rdf:langString ] ) ;
         sh:severity sh:Warning ;
@@ -71,6 +72,7 @@
 
     sh:property [
         sh:path rico:scopeAndContent ;
+        sh:minCount 1 ;
         sh:maxCount 1 ;
         sh:or ( [ sh:datatype xsd:string ] [ sh:datatype rdf:langString ] ) ;
         sh:severity sh:Warning ;
@@ -128,6 +130,7 @@
     sh:targetClass rico:Person ;
     sh:name "Person Validation" ;
 
+    sh:message "Person must have a name (rico:name, or rico:hasOrHadAgentName)" ;
     sh:or (
         [ sh:property [ sh:path rico:name ; sh:minCount 1 ] ]
         [ sh:property [ sh:path rico:hasOrHadAgentName ; sh:minCount 1 ] ]
@@ -145,6 +148,7 @@
     sh:targetClass rico:CorporateBody ;
     sh:name "CorporateBody Validation" ;
 
+    sh:message "Corporate body must have a name (rico:name, or rico:hasOrHadAgentName)" ;
     sh:or (
         [ sh:property [ sh:path rico:name ; sh:minCount 1 ] ]
         [ sh:property [ sh:path rico:hasOrHadAgentName ; sh:minCount 1 ] ]
@@ -162,6 +166,7 @@
     sh:targetClass rico:Family ;
     sh:name "Family Validation" ;
 
+    sh:message "Family must have a name (rico:name, or rico:hasOrHadAgentName)" ;
     sh:or (
         [ sh:property [ sh:path rico:name ; sh:minCount 1 ] ]
         [ sh:property [ sh:path rico:hasOrHadAgentName ; sh:minCount 1 ] ]
@@ -252,6 +257,7 @@
 
     sh:property [
         sh:path rico:hasActivityType ;
+        sh:minCount 1 ;
         sh:maxCount 1 ;
         sh:severity sh:Info ;
         sh:message "Activity should have an activity type"
@@ -266,6 +272,7 @@
     sh:targetClass openricx:DateRange ;
     sh:name "DateRange Validation" ;
 
+    sh:message "Date range must have a beginning date, an end date or an expressed date (rico:beginningDate, rico:endDate, rico:expressedDate)" ;
     sh:or (
         [ sh:property [ sh:path rico:beginningDate ; sh:minCount 1 ] ]
         [ sh:property [ sh:path rico:endDate ; sh:minCount 1 ] ]
@@ -298,6 +305,7 @@
     sh:name "Place Validation" ;
 
     # Accept either rico:name (shorthand) OR rico:hasOrHadPlaceName (canonical).
+    sh:message "Place must have a name (rico:name, or rico:hasOrHadPlaceName)" ;
     sh:or (
         [ sh:property [ sh:path rico:name ; sh:minCount 1 ] ]
         [ sh:property [ sh:path rico:hasOrHadPlaceName ; sh:minCount 1 ] ]
@@ -350,6 +358,7 @@
     # At least one of: carrier type, MIME type, content URL, or production
     # technique should be present — otherwise the Instantiation is a shell
     # with no way to identify what it actually carries.
+    sh:message "Instantiation must say what it is: rico:hasCarrierType, openricx:hasMimeType, rico:hasContentOfType or rico:productionTechnique" ;
     sh:or (
         [ sh:property [ sh:path rico:hasCarrierType ; sh:minCount 1 ] ]
         [ sh:property [ sh:path openricx:hasMimeType ; sh:minCount 1 ] ]
@@ -442,6 +451,7 @@
     sh:name "Function (ISDF) Validation" ;
 
     # Accept either rico:name (shorthand) OR rico:hasOrHadName (canonical)
+    sh:message "Function must have a name (rico:name, or rico:hasOrHadName)" ;
     sh:or (
         [ sh:property [ sh:path rico:name ; sh:minCount 1 ] ]
         [ sh:property [ sh:path rico:hasOrHadName ; sh:minCount 1 ] ]
@@ -483,6 +493,7 @@
     sh:targetSubjectsOf rico:hasCreator ;
     sh:name "Creator Link Validation" ;
 
+    # The agent classes Provenance and Event accepts; rico:Agent alone when the kind is not known (openric/spec#79).
     sh:property [
         sh:path rico:hasCreator ;
         sh:or (
@@ -492,8 +503,29 @@
             [ sh:class rico:Group ]
             [ sh:class rico:Position ]
             [ sh:class rico:Mechanism ]
+            [ sh:class rico:Agent ]
         ) ;
-        sh:message "Creator must be a Person, CorporateBody, or Family"
+        sh:message "Creator must be an Agent: rico:Person, rico:CorporateBody, rico:Family, rico:Group, rico:Position, rico:Mechanism or rico:Agent"
+    ] .
+
+
+:CreatorKindShape a sh:NodeShape ;
+    sh:targetObjectsOf rico:hasCreator ;
+    sh:name "Creator Kind" ;
+    sh:severity sh:Info ;
+    sh:sparql [
+        sh:message "Creator is typed only rico:Agent; give its kind (Person, CorporateBody, Family, Group or Position) where it is known" ;
+        sh:select """
+            PREFIX rico: <https://www.ica.org/standards/RiC/ontology#>
+            SELECT $this WHERE {
+                $this a rico:Agent .
+                FILTER NOT EXISTS {
+                    { $this a rico:Person } UNION { $this a rico:CorporateBody } UNION
+                    { $this a rico:Family } UNION { $this a rico:Group } UNION
+                    { $this a rico:Position } UNION { $this a rico:Mechanism }
+                }
+            }
+        """
     ] .
 
 
@@ -527,3 +559,39 @@
 # They require the full RiC-O graph to be loaded and produce false positives
 # on single-entity API responses. Load them only when validating a whole
 # triple store.
+
+# openric/spec#78: RiC-O 1.1 gives rico:hasDocumentaryFormType the domain Record or Record Part. On anything else, a Record
+# Set above all, it is outside the ontology. A Warning from v0.62.0; a Violation after the deprecation period.
+:DocumentaryFormTypeDomainShape a sh:NodeShape ;
+    sh:targetSubjectsOf rico:hasDocumentaryFormType ;
+    sh:name "Documentary form type domain" ;
+    sh:severity sh:Warning ;
+    sh:or ( [ sh:class rico:Record ] [ sh:class rico:RecordPart ] ) ;
+    sh:message "rico:hasDocumentaryFormType applies to a Record or Record Part (RiC-O 1.1 domain), not to this node" .
+
+# The three forms deprecated in v0.61.0 (the RiC-AG disposition table, D-1 to D-3), Warnings in v0.62.0, removed in v0.63.0:
+# a server that still sends one fails.
+:ConditionsOfAccessDomainShape a sh:NodeShape ;
+    sh:targetSubjectsOf rico:conditionsOfAccess ;
+    sh:name "Conditions of access domain (removed form)" ;
+    sh:severity sh:Violation ;
+    sh:or ( [ sh:class rico:Record ] [ sh:class rico:RecordSet ] [ sh:class rico:RecordPart ] [ sh:class rico:RecordResource ] [ sh:class rico:Instantiation ] ) ;
+    sh:message "rico:conditionsOfAccess applies to a Record Resource or Instantiation; on a repository use rico:isOrWasRegulatedBy a rico:Rule of type access-rule. Removed in v0.63.0 (deprecated in v0.61.0)" .
+
+:ClassificationDomainShape a sh:NodeShape ;
+    sh:targetSubjectsOf rico:classification ;
+    sh:name "Classification domain (removed form)" ;
+    sh:severity sh:Violation ;
+    sh:or ( [ sh:class rico:Record ] [ sh:class rico:RecordSet ] [ sh:class rico:RecordPart ] [ sh:class rico:RecordResource ] ) ;
+    sh:message "rico:classification applies to a Record Resource; on a function use rico:hasActivityType a rico:ActivityType. Removed in v0.63.0 (deprecated in v0.61.0)" .
+
+:AuthorizingMandateTextShape a sh:NodeShape ;
+    sh:targetSubjectsOf rico:authorizingMandate ;
+    sh:name "Authorizing mandate as text (removed form)" ;
+    sh:severity sh:Violation ;
+    sh:property [
+        sh:path rico:authorizingMandate ;
+        sh:nodeKind sh:Literal ;
+        sh:severity sh:Violation ;
+        sh:message "rico:authorizingMandate is text; link a rico:Mandate by rico:authorizedBy. A node here was removed in v0.63.0 (deprecated in v0.61.0)"
+    ] .

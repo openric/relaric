@@ -30,8 +30,8 @@
             <small id="i-sha-help">{{ __('From the scanner or the depositor. A file that does not match is refused, so damage on the way is caught.') }}</small>
             <label for="i-title">{{ __('Title (the file\'s name if left empty)') }}</label> @include('description._ric', ['term' => 'rico:title'])
             <input id="i-title" name="title" maxlength="2000">
-            <label for="i-language">{{ __('Language of the title (BCP 47)') }}</label> @include('description._ric', ['term' => 'xml:lang'])
-            <input id="i-language" name="language" value="en" required maxlength="35">
+            <label for="i-language">{{ __('Language of the title') }}</label> @include('description._ric', ['term' => 'xml:lang'])
+            @include('description._language-select', ['id' => 'i-language', 'name' => 'language', 'value' => 'en'])
             <label for="i-carrier">{{ __('Carrier type, for a carrier with no file') }}</label> @include('description._ric', ['term' => 'rico:hasCarrierType'])
             <select id="i-carrier" name="carrier_type">
                 <option value="">{{ __('Not set') }}</option>

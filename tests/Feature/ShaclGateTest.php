@@ -5,7 +5,7 @@
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 //
-// tests/Fixtures/openric-0.61.0/shapes holds the SHACL shapes of the OpenRiC specification 0.61.0 (CC BY 4.0).
+// tests/Fixtures/openric-0.63.0/shapes holds the SHACL shapes of the OpenRiC specification 0.63.0 (CC BY 4.0).
 // pySHACL checks them (PYSHACL, else pyshacl on the path). CI installs it and sets SHACL_REQUIRED, so there a missing
 // validator fails the build; elsewhere the test is skipped and says why.
 
@@ -24,6 +24,7 @@ use App\Description\PublicationService;
 use App\Description\RecordService;
 use App\Description\RepositoryService;
 use App\Description\RuleService;
+use App\Federation\SparnaturalConfig;
 use App\Models\Activity;
 use App\Models\Concept;
 use App\Models\Institution;
@@ -41,6 +42,18 @@ class ShaclGateTest extends TestCase
     private const LEVEL = 'https://workspace.openric.org/vocab/level-of-description/';
 
     private const API = '/api/ric/v1';
+
+    /** The version declared, the pinned shapes, the tests' copies and the import page's validator are of one release. */
+    public function test_the_declared_specification_is_the_one_checked_against(): void
+    {
+        $version = config('workspace.openric_spec_version');
+        $this->assertSame("shapes/openric-$version", SparnaturalConfig::SHAPES);
+        $pinned = file_get_contents(resource_path("shapes/openric-$version/openric.shacl.ttl"));
+        $this->assertSame($pinned, file_get_contents(base_path("tests/Fixtures/openric-$version/shapes/openric.shacl.ttl")));
+        $this->assertSame($pinned, file_get_contents(public_path("vendor/openric-validator/$version/openric.shacl.ttl")));
+        $this->assertStringContainsString("vendor/openric-validator/$version/", file_get_contents(resource_path('views/imports/_check.blade.php')));
+        $this->assertStringContainsString("specification v$version", file_get_contents(base_path('conformance/README.md')));
+    }
 
     private const SHAPES = ['openric', 'always-on', 'core-discovery', 'export-only', 'authority-context', 'digital-object-linkage', 'provenance-event'];
 
@@ -136,7 +149,7 @@ class ShaclGateTest extends TestCase
             file_put_contents($data, $json);
             foreach (self::SHAPES as $shapes) {
                 // A warning is advice (sh:Warning); a violation fails the gate.
-                $result = Process::run([$validator, '--allow-warnings', '-s', base_path("tests/Fixtures/openric-0.61.0/shapes/$shapes.shacl.ttl"), '-df', 'json-ld', '-sf', 'turtle', $data]);
+                $result = Process::run([$validator, '--allow-warnings', '-s', base_path("tests/Fixtures/openric-0.63.0/shapes/$shapes.shacl.ttl"), '-df', 'json-ld', '-sf', 'turtle', $data]);
                 $this->assertTrue($result->successful(), "the $what conforms to $shapes.shacl.ttl:\n".mb_substr($result->output().$result->errorOutput(), 0, 3000));
             }
             unlink($data);
@@ -150,7 +163,7 @@ class ShaclGateTest extends TestCase
             ->map(fn ($d) => collect($d)->except('@context')->all())->values()->all()];
         $data = tempnam(sys_get_temp_dir(), 'shacl').'.jsonld';
         file_put_contents($data, json_encode($graph));
-        $result = Process::run([$validator, '--allow-warnings', '-s', base_path('tests/Fixtures/openric-0.61.0/shapes/graph-traversal.shacl.ttl'), '-df', 'json-ld', '-sf', 'turtle', $data]);
+        $result = Process::run([$validator, '--allow-warnings', '-s', base_path('tests/Fixtures/openric-0.63.0/shapes/graph-traversal.shacl.ttl'), '-df', 'json-ld', '-sf', 'turtle', $data]);
         unlink($data);
         preg_match_all('/Source Shape: :(\w+)/', $result->output(), $shapes);
         $this->assertSame([], array_values(array_diff(array_unique($shapes[1]), ['OrphanedRecordShape', 'UnlinkedAgentShape', 'InstantiationLinkedFromRecordShape', 'DuplicateIdentifierShape', 'RelationConsistencyShape'])),

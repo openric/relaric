@@ -18,8 +18,8 @@
         <small id="email-help">{{ __('A password link goes to this address.') }}</small>
         @unless($own)
             <label for="translation_languages">{{ __('Languages this account may translate into, besides those of its roles') }}</label>
-            <input id="translation_languages" name="translation_languages" value="{{ old('translation_languages', implode(', ', $languages)) }}" aria-describedby="languages-help" placeholder="{{ __('af, fr') }}">
-            <small id="languages-help">{{ __('BCP 47 tags, separated by commas. Its roles may add more.') }}</small>
+            @include('description._language-select', ['id' => 'translation_languages', 'name' => 'translation_languages', 'multiple' => true, 'value' => old('translation_languages', implode(',', $languages)), 'describedby' => 'languages-help'])
+            <small id="languages-help">{{ __('Its roles may add more.') }} {{ __('Hold Ctrl (Cmd on a Mac) to choose more than one.') }}</small>
         @endunless
         <button type="submit">{{ __('Save user') }}</button>
     </form>

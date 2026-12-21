@@ -8,8 +8,8 @@
     <form method="post" action="{{ route('agents.update', $agent) }}">
         @csrf
         @if($errors->any())<div class="error" role="alert">@foreach($errors->all() as $e)<p>{{ $e }}</p>@endforeach</div>@endif
-        <label for="language">{{ __('Language of these values (BCP 47)') }}</label> @include('description._ric', ['term' => 'xml:lang'])
-        <input id="language" name="language" required value="{{ old('language', $language) }}">
+        <label for="language">{{ __('Language of these values') }}</label> @include('description._ric', ['term' => 'xml:lang'])
+        @include('description._language-select', ['id' => 'language', 'name' => 'language', 'value' => old('language', $language)])
         <label for="type">{{ __('Type of entity') }} (5.1.1)</label> <small>{{ __('(each choice names its RiC-O class)') }}</small>
         <select id="type" name="type" required style="font: inherit; padding: .5rem">
             @foreach($types as $t)<option value="{{ $t->notation }}" @selected(old('type', $agent->typeNotation()) === $t->notation)>{{ $t->label(\App\Support\Vocab::languages()) }} ({{ $t->ricTerm() }})</option>@endforeach

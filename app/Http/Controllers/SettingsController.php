@@ -15,6 +15,7 @@ namespace App\Http\Controllers;
 use App\Audit\AuditLog;
 use App\Models\Concept;
 use App\Models\Institution;
+use App\Support\Currency;
 use App\Support\InterfaceLanguages;
 use App\Support\Vocab;
 use Illuminate\Http\RedirectResponse;
@@ -45,6 +46,7 @@ class SettingsController extends Controller
             'brand_colour' => ['nullable', 'regex:/^#[0-9a-fA-F]{6}$/'],
             'footer_text' => ['nullable', 'string', 'max:2000'],
             'registration_open' => ['nullable', 'boolean'],
+            'currency' => ['nullable', 'string', Rule::in(Currency::choices()->pluck('notation'))],
             'logo' => ['nullable', 'file', 'mimes:png,jpg,jpeg,webp', 'mimetypes:image/png,image/jpeg,image/webp', 'max:1024', 'dimensions:max_width=4000,max_height=4000'],
             'remove_logo' => ['nullable', 'boolean'],
             'interface_languages' => ['nullable', 'array'],
@@ -65,6 +67,7 @@ class SettingsController extends Controller
             'brand_colour' => $blank('brand_colour') ? strtolower($blank('brand_colour')) : null, 'footer_text' => $blank('footer_text'),
             'catalogue_show_counts' => $request->has('catalogue_show_counts') ? $request->boolean('catalogue_show_counts') : $institution->catalogue_show_counts,
             'registration_open' => $request->boolean('registration_open'),
+            'currency' => $request->has('currency') ? $blank('currency') : $institution->currency,
             'interface_languages' => array_values(array_unique(['en', ...($data['interface_languages'] ?? [])]))];
         // Only where the form asked (the lenses module).
         if (array_key_exists('lens_limits', $data)) {

@@ -4,14 +4,14 @@
 @section('content')
     <p><a href="{{ route('records.index') }}">{{ __('Archival descriptions') }}</a> · <a href="{{ route('imports.index') }}">{{ __('Earlier imports') }}</a>@if($parent) · <a href="{{ route('imports.grid', ['parent' => $parent->id]) }}">{{ __('Enter rows in a grid instead') }}</a>@endif</p>
     <h1>{{ $parent ? 'Import archival descriptions into '.$parent->described('title', ['en']) : 'Import' }}</h1>
-    <p>{{ __('Uploading makes a dry run: the import is made and rolled back, and its report says what each entry would become and every field that cannot be taken as given. Nothing is written until you read the report and import.') }}</p>
+    <p>{{ __('Uploading makes a dry run: the import is made and rolled back, and its report says what each entry would become and every field that cannot be taken as given. Nothing is written until you read the report and import.') }} {{ __('Every file is also checked against the rules of its own format, and the same page lists any problem.') }}</p>
     <p>{{ __('Moving from AtoM: import the repositories first, then the authority records, then the archival descriptions, each with the same source, so the descriptions find their holders and creators.') }}</p>
     @if($errors->any())<div class="error" role="alert">@foreach($errors->all() as $e)<p>{{ $e }}</p>@endforeach</div>@endif
     <form method="post" action="{{ route('imports.store') }}" enctype="multipart/form-data">
         @csrf
         @if($parent)<input type="hidden" name="parent" value="{{ $parent->id }}">@endif
         <label for="file">{{ __('File (UTF-8, up to 20 MB)') }}</label>
-        <input id="file" type="file" name="file" required accept=".csv,.xml,.xlsx,.xls,.ods,.zip,text/csv,application/xml,text/xml,application/zip" aria-describedby="file-help">
+        <input id="file" type="file" name="file" required accept=".csv,.xml,.xlsx,.xls,.ods,.zip,.ttl,.jsonld,.json,.rdf,.nt,text/turtle,application/ld+json,application/rdf+xml,text/csv,application/xml,text/xml,application/zip" aria-describedby="file-help">
         <small id="file-help">{{ __('For a CSV import, an Excel or OpenDocument spreadsheet is read as its first sheet, and a ZIP of one CSV or spreadsheet with the files its rows name in digitalObjectPath brings those files too. Headings the import does not know are mapped before the dry run.') }}</small>
         <fieldset><legend>{{ __('Format') }}</legend>
             @foreach($formats as $format => $name)
@@ -34,8 +34,8 @@
             @foreach($levels as $level)<option value="{{ $level->notation }}" @selected(old('default_level') === $level->notation)>{{ __('Import them as :level', ['level' => mb_strtolower($level->label(\App\Support\Vocab::languages()))]) }}</option>@endforeach
         </select>
         <small id="level-help">{{ __('AtoM lets a unit have no level; RelaRiC needs one, because the level decides whether a unit is a record set, a record or a record part.') }}</small>
-        <label for="language">{{ __('Language of the file (BCP 47)') }}</label>
-        <input id="language" name="language" value="{{ old('language', 'en') }}" required maxlength="35" aria-describedby="language-help">
+        <label for="language">{{ __('Language of the file') }}</label>
+        @include('description._language-select', ['id' => 'language', 'name' => 'language', 'value' => (string) old('language', 'en'), 'describedby' => 'language-help'])
         <small id="language-help">{{ __('A CSV row\'s culture column, and an EAD3 element\'s lang, take precedence.') }}</small>
         <label for="agent_type">{{ __('Agents whose kind the file does not give') }}</label>
         <select id="agent_type" name="agent_type" aria-describedby="agent-help">

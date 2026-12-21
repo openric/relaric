@@ -49,4 +49,4 @@
     <label style="font-weight: normal"><input type="checkbox" name="inherit_to_children" value="1" @checked(old('inherit_to_children', $right?->inherit_to_children ?? true)) style="width: auto"> {{ __('Passes to the descriptions made from the accession') }}</label>
 @endif
 <label for="{{ $prefix }}-note">{{ __('Note') }}</label><textarea id="{{ $prefix }}-note" name="note" rows="2">{{ old('note', $right?->note) }}</textarea>
-<label for="{{ $prefix }}-note_language">{{ __('Language of the note (BCP 47)') }}</label><input id="{{ $prefix }}-note_language" name="note_language" size="8" value="{{ old('note_language', $right?->note_language ?? 'en') }}">
+<label for="{{ $prefix }}-note_language">{{ __('Language of the note') }}</label>@include('description._language-select', ['id' => $prefix.'-note_language', 'name' => 'note_language', 'value' => old('note_language', $right?->note_language ?? 'en'), 'optional' => true])

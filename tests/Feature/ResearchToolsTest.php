@@ -59,7 +59,7 @@ class ResearchToolsTest extends TestCase
         $this->travelTo('2026-11-02 08:00');
         $this->loadBundledVocabularies();
         app(SkosImporter::class)->import(file_get_contents(base_path('tests/Fixtures/role-type.ttl')));
-        $this->institution = Institution::create(['name' => 'Riverside Archives', 'base_iri' => 'https://archives.example.org']);
+        $this->institution = Institution::create(['name' => 'Riverside Archives', 'base_iri' => 'https://archives.example.org', 'currency' => 'ZAR']);
         app(RoleService::class)->seedDefaults($this->institution);
         $this->admin = app(AccountService::class)->create($this->institution, 'Admin', 'admin@example.org', 'correct horse battery staple');
         app(AccountService::class)->grantTemplateRole($this->admin, 'administrator');

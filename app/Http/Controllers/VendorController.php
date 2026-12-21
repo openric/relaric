@@ -42,7 +42,7 @@ class VendorController extends Controller
     public function list(Request $request): View
     {
         $q = trim((string) $request->query('q', ''));
-        $vendors = Vendor::where('institution_id', $request->user()->institution_id)->with('agent.names.nameType', 'status.labels', 'vendorType.labels', 'services.serviceType.labels')
+        $vendors = Vendor::where('institution_id', $request->user()->institution_id)->with('agent.names.nameType', 'status.labels', 'vendorType.labels', 'services.serviceType.labels')->withExists('transactions')
             ->when($request->filled('status'), fn ($w) => $w->whereHas('status', fn ($s) => $s->where('notation', $request->query('status'))))
             ->when($request->filled('type'), fn ($w) => $w->whereHas('vendorType', fn ($s) => $s->where('notation', $request->query('type'))))
             ->when($request->filled('service'), fn ($w) => $w->whereHas('services.serviceType', fn ($s) => $s->where('notation', $request->query('service'))))

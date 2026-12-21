@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # =============================================================================
-# bin/demo-reset - put the demonstration back to its baseline, undoing the day's visitors (nightly, from cron)
+# bin/demo-reset - put the demonstration back to its baseline, undoing visitors' changes (every second Sunday, from cron)
 # =============================================================================
 # On bin/restore: the database, the files and the audit chain go back to the
 # baseline bin/demo-snapshot took, and the result is verified as every restore is (the audit chain, the object store,

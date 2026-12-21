@@ -47,7 +47,9 @@ class ContactPointService
     {
         $sent = $request->validate([
             'is_primary' => ['nullable', 'boolean'],
+            'contact_type_id' => ['nullable', 'uuid', fn ($a, $v, $fail) => ContactPoint::types()->contains('id', $v) || $fail(__('Choose a contact type from the list.'))],
             'label' => ['nullable', 'string', 'max:255'],
+            'title' => ['nullable', 'string', 'max:50'],
             'contact_person' => ['nullable', 'string', 'max:255'],
             'street_address' => ['nullable', 'string', 'max:2000'],
             'city' => ['nullable', 'string', 'max:255'],
@@ -55,6 +57,7 @@ class ContactPointService
             'postal_code' => ['nullable', 'string', 'max:64'],
             'country_code' => ['nullable', 'string', 'regex:/^[A-Za-z]{2}$/'],
             'telephone' => ['nullable', 'string', 'max:64'],
+            'cellphone' => ['nullable', 'string', 'max:64'],
             'fax' => ['nullable', 'string', 'max:64'],
             'email' => ['nullable', 'email', 'max:255'],
             'website' => ['nullable', 'url:http,https', 'max:1024'],

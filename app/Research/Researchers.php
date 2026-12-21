@@ -37,7 +37,7 @@ class Researchers
     public const REMIND_DAYS = 30;
 
     /** The researcher's own fields, which they keep up; status and checks are staff's. */
-    private const OWN = ['title', 'first_name', 'last_name', 'phone', 'institution', 'department', 'position', 'student_id', 'research_interests', 'current_project',
+    private const OWN = ['title', 'first_name', 'last_name', 'phone', 'cellphone', 'institution', 'department', 'position', 'student_id', 'research_interests', 'current_project',
         'orcid_id', 'researcher_id_wos', 'scopus_id', 'isni', 'id_number'];
 
     public function __construct(private Outbox $outbox, private ResearchFiles $files) {}

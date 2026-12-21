@@ -201,7 +201,8 @@ Route::post('/language', function (Request $request) {
     if (SetLocale::supported($request, $language)) {
         session(['locale' => $language]);
         Cookie::queue('locale', $language, 60 * 24 * 365, '/', null, true, false, false, 'lax');
-        $request->user()?->update(['interface_language' => $language]);
+        // The demonstration's shared account keeps none: one visitor's language is not the next one's.
+        $request->user()?->isDemo() || $request->user()?->update(['interface_language' => $language]);
     }
     $back = (string) $request->input('redirect_to', '/');
 
@@ -1707,6 +1708,8 @@ Route::middleware(['auth', 'active'])->group(function () {
     // its tasks; working one needs update on its record; workflows and steps need Manage workflows (the controller checks).
     Route::prefix('workflow')->name('workflow.')->group(function () {
         Route::get('/', [WorkflowController::class, 'dashboard'])->name('dashboard');
+        Route::get('/tasks/new', [WorkflowController::class, 'create'])->name('tasks.create');
+        Route::post('/tasks', [WorkflowController::class, 'store'])->name('tasks.store');
         Route::get('/my-tasks', [WorkflowController::class, 'mine'])->name('mine');
         Route::get('/pool', [WorkflowController::class, 'pool'])->name('pool');
         Route::get('/team', [WorkflowController::class, 'team'])->name('team');

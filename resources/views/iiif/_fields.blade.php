@@ -2,7 +2,7 @@
 @php($c = $collection ?? null)
 <p><label for="label">{{ __('Title') }}</label> @include('description._ric', ['term' => null])<br><input id="label" name="label" required maxlength="255" size="60" value="{{ old('label', $c?->label) }}"></p>
 <p><label for="summary">{{ __('Summary') }}</label> @include('description._ric', ['term' => null])<br><textarea id="summary" name="summary" rows="3" cols="60">{{ old('summary', $c?->summary) }}</textarea></p>
-<p><label for="language">{{ __('Language of the title and summary (BCP 47)') }}</label> @include('description._ric', ['term' => null]) <input id="language" name="language" size="6" value="{{ old('language', $c?->language ?? 'en') }}">
+<p><label for="language">{{ __('Language of the title and summary') }}</label> @include('description._ric', ['term' => null]) @include('description._language-select', ['id' => 'language', 'name' => 'language', 'value' => old('language', $c?->language ?? 'en'), 'optional' => true])
     <label for="nav_date">{{ __('Date for a timeline') }}</label> @include('description._ric', ['term' => null]) <input id="nav_date" name="nav_date" type="date" value="{{ old('nav_date', $c?->nav_date?->format('Y-m-d')) }}"></p>
 <p><label for="attribution">{{ __('Attribution') }}</label> @include('description._ric', ['term' => null])<br><input id="attribution" name="attribution" maxlength="500" size="60" value="{{ old('attribution', $c?->attribution) }}"></p>
 <p><label for="behavior">{{ __('How a viewer shows it') }}</label> @include('description._ric', ['term' => null]) <select id="behavior" name="behavior"><option value="">{{ __('As the viewer chooses') }}</option>

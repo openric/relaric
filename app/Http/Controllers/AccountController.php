@@ -18,6 +18,7 @@ use App\Access\AccessControl;
 use App\Accounts\AccountException;
 use App\Accounts\AccountService;
 use App\Audit\AuditLog;
+use App\Description\Bcp47;
 use App\Description\ContactPointService;
 use App\Mail\WhatsApp;
 use App\Models\Agent;
@@ -153,6 +154,7 @@ class AccountController extends Controller
     /** Name and sign-in email (Heratio's rules: name required, at most 1,024 characters; email unique); translation languages for an administrator. */
     private function saveAccount(Request $request, User $account, bool $own): RedirectResponse
     {
+        $request->merge(['translation_languages' => Bcp47::listed($request->input('translation_languages'))]);
         $data = $request->validate([
             'name' => ['required', 'string', 'max:1024'],
             'email' => ['required', 'email', 'max:255', Rule::unique('users', 'email')->ignore($account->id)],

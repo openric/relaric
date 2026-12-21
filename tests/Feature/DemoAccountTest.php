@@ -12,10 +12,31 @@ use App\Access\RoleService;
 use App\Accounts\AccountException;
 use App\Accounts\AccountService;
 use App\Accounts\TwoFactor;
+use App\Description\RecordService;
+use App\Description\RepositoryService;
+use App\Models\Accession;
+use App\Models\Agreement;
 use App\Models\Institution;
+use App\Models\ReadingRoom;
+use App\Models\ReadingRoomBooking;
+use App\Models\ReadingRoomEquipment;
+use App\Models\ReadingRoomSeat;
+use App\Models\Repository;
+use App\Models\ResearchClaim;
+use App\Models\Researcher;
+use App\Models\ResearcherType;
+use App\Models\ResearchProject;
 use App\Models\User;
+use App\Models\Vendor;
+use App\Models\VendorTransaction;
+use App\Models\WalkInVisitor;
+use App\Models\WorkflowTask;
+use App\Site\StaticPages;
+use App\Support\Vocab;
+use App\Vocabulary\SkosImporter;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\Hash;
+use Illuminate\Support\Facades\Mail;
 use Tests\TestCase;
 
 class DemoAccountTest extends TestCase
@@ -28,10 +49,16 @@ class DemoAccountTest extends TestCase
     {
         parent::setUp();
         $this->loadBundledVocabularies();
+        app(SkosImporter::class)->import(file_get_contents(base_path('tests/Fixtures/role-type.ttl')));
         $this->institution = Institution::create(['name' => 'Riverside Archives', 'base_iri' => 'https://archives.example.org']);
         app(RoleService::class)->seedDefaults($this->institution);
         $admin = app(AccountService::class)->create($this->institution, 'Administrator', 'admin@example.org', 'correct horse battery staple');
         app(AccountService::class)->grantTemplateRole($admin, 'administrator');
+    }
+
+    private function holder(): Repository
+    {
+        return app(RepositoryService::class)->create($this->institution, 'Riverside Archives', 'en', 'RA');
     }
 
     private function demo(): void
@@ -102,5 +129,84 @@ class DemoAccountTest extends TestCase
         $this->artisan('relaric:demo:account')->assertSuccessful();
         $this->assertTrue(Hash::check('Password@123', $louise->fresh()->password));
         $this->assertNull($louise->fresh()->disabled_at);
+    }
+
+    public function test_the_example_accessions_agreements_and_vendors_go_on_a_demonstration_once(): void
+    {
+        $this->artisan('relaric:demo:collections')->expectsOutputToContain('not a demonstration')->assertFailed();
+        $this->assertSame(0, Accession::count());
+        $this->demo();
+        $this->artisan('relaric:demo:account')->assertSuccessful();
+        $louise = User::where('email', 'louise@theahg.co.za')->sole();
+        $fonds = app(RecordService::class)->create($this->institution, Vocab::BASE.'level-of-description/fonds', 'Papers', 'en', null, $this->holder(), 'P');
+        foreach (['1', '2', '3'] as $code) {
+            app(RecordService::class)->create($this->institution, Vocab::BASE.'level-of-description/item', "Item $code", 'en', $fonds, null, $code);
+        }
+        foreach ([1, 2] as $run) {
+            $this->artisan('relaric:demo:collections')->assertSuccessful();
+            $this->assertSame([5, 5, 4, 3, 3, 1], [Accession::count(), Agreement::count(), Vendor::count(), VendorTransaction::count(), WorkflowTask::where('assigned_to_id', $louise->id)->count(), WorkflowTask::whereNull('assigned_to_id')->count()]);
+        }
+        $this->actingAs($louise)->get('/accessions')->assertOk()->assertSee('Marais family letters and photographs');
+        $this->get('/agreements')->assertOk()->assertSee('DEMO-AGR-001')->assertSee('Marais, Elsabe');
+        $this->get('/workflow')->assertOk()->assertSee('Check the accession')->assertSee('href="'.route('workflow.tasks.create').'" class="button"', false);
+        $this->get('/vendors')->assertOk()->assertSee('Riverside Paper Conservation');
+        $this->get('/vendors/list')->assertOk()->assertSee('Hillcrest Bindery');
+        $this->get(route('accessions.show', Accession::orderBy('created_at')->first()))->assertOk()->assertSee('Ms Elsabe Marais')->assertSee('082 555 0110');
+        $this->get(route('vendors.show', Vendor::orderBy('created_at')->first()))->assertOk()->assertSee('Lindiwe Khumalo');
+    }
+
+    public function test_the_example_research_goes_on_a_demonstration_from_end_to_end_once_and_mails_nobody(): void
+    {
+        Mail::fake();
+        $this->demo();
+        $this->artisan('relaric:demo:account')->assertSuccessful();
+        $louise = User::where('email', 'louise@theahg.co.za')->sole();
+        $this->artisan('relaric:demo:research')->expectsOutputToContain('fewer than four')->assertFailed();
+        $fonds = app(RecordService::class)->create($this->institution, Vocab::BASE.'level-of-description/fonds', 'Riverside Choral Society records', 'en', null, $this->holder(), 'RCS');
+        foreach (range(1958, 1963) as $year) {
+            app(RecordService::class)->create($this->institution, Vocab::BASE.'level-of-description/item', "Programme for the spring concert, $year", 'en', $fonds, null, (string) $year);
+        }
+        foreach ([1, 2] as $run) {
+            $this->artisan('relaric:demo:research')->assertSuccessful();
+            $this->assertSame([2, 16, 7, 3, 3, 2, 1, 3], [ReadingRoom::count(), ReadingRoomSeat::count(), ReadingRoomEquipment::count(), ResearcherType::count(), ReadingRoomBooking::count(), WalkInVisitor::count(), ResearchProject::count(), ResearchClaim::count()]);
+        }
+        Mail::assertNothingOutgoing();
+        $this->assertSame('approved', Researcher::sole()->status->notation);
+        $this->assertSame(['completed', 'confirmed', 'pending'], ReadingRoomBooking::orderBy('booking_date')->get()->map(fn ($b) => $b->status->notation)->all());
+        $project = ResearchProject::sole();
+        $this->actingAs($louise);
+        foreach ([route('research.projects.show', $project), route('research.bookings.show', ReadingRoomBooking::orderBy('booking_date')->first()), route('reading-room.rooms.edit', ReadingRoom::where('code', 'RR1')->sole())] as $page) {
+            $this->get($page)->assertOk();
+        }
+        $this->get(route('research.projects.show', $project))->assertSee('Singing in Riverside');
+    }
+
+    public function test_the_example_pages_go_on_a_demonstration_with_nothing_left_to_fill_in(): void
+    {
+        $this->artisan('relaric:demo:pages')->expectsOutputToContain('not a demonstration')->assertFailed();
+        $this->demo();
+        $this->artisan('relaric:demo:account')->assertSuccessful();
+        $this->artisan('relaric:demo:pages')->expectsOutputToContain('Added 9 pages')->assertSuccessful();
+        $this->artisan('relaric:demo:pages')->expectsOutputToContain('Added 0 pages')->assertSuccessful();
+        foreach (StaticPages::STARTERS as $slug) {
+            $this->get("/pages/$slug")->assertOk()->assertDontSee(':institution');
+            $this->assertDoesNotMatchRegularExpression('/\[[^\]]+\](?!\()/', (string) app(StaticPages::class)->find($this->institution, $slug)->translations->first()->content, $slug);
+        }
+        $this->get('/pages/data-protection')->assertSee('GDPR')->assertSee('POPIA');
+        preg_match('~<footer class="site-footer.*?</footer>~s', $this->get('/discover')->getContent(), $footer);
+        foreach (['Research use only', 'Contact us', 'The team', 'Privacy', 'Works with', 'Sitemap', 'Powered by', '© '.now()->year.' Riverside Archives'] as $said) {
+            $this->assertStringContainsString($said, $footer[0]);
+        }
+    }
+
+    public function test_the_shared_account_keeps_no_language_of_its_own(): void
+    {
+        $this->demo();
+        $this->institution->update(['interface_languages' => ['en', 'af']]);
+        $this->artisan('relaric:demo:account')->assertSuccessful();
+        $louise = User::where('email', 'louise@theahg.co.za')->sole();
+        $this->actingAs($louise)->post('/language', ['lang' => 'af', 'redirect_to' => '/'])->assertRedirect('/');
+        $this->assertNull($louise->fresh()->interface_language);
+        $this->assertSame('af', session('locale'));
     }
 }

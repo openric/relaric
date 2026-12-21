@@ -28,6 +28,7 @@ use App\Models\Institution;
 use App\Models\Relation;
 use App\Models\Repository;
 use App\Models\User;
+use App\Support\Currency;
 use App\Support\Vocab;
 use Carbon\CarbonImmutable;
 use Illuminate\Database\Eloquent\Model;
@@ -113,10 +114,9 @@ class AgreementService
             'supersedes_id' => $this->other($agreement, $text('supersedes')),
             'has_financial_terms' => (bool) ($fields['has_financial_terms'] ?? false),
             'purchase_amount' => $this->amount($text('purchase_amount')),
-            'currency' => strtoupper($text('currency') ?? 'ZAR'),
+            'currency' => Currency::of($text('currency'), $text('purchase_amount') !== null, $agreement->institution_id),
             'is_template' => (bool) ($fields['is_template'] ?? false),
         ];
-        preg_match('/^[A-Z]{3}$/', $columns['currency']) || throw new InvalidArgumentException(__('give the currency as an ISO 4217 code, such as ZAR'));
         foreach (self::DAYS as $day) {
             $columns[$day] = $this->day($text($day));
         }

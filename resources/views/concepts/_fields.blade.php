@@ -5,8 +5,8 @@
 @php($area = 'width: 100%; font: inherit; box-sizing: border-box')
 <label for="label">{{ __('Preferred label') }}{{ $concept ? '; '.__('empty removes this language') : '' }}</label> @include('description._ric', ['term' => 'skos:prefLabel'])
 <input id="label" name="label" maxlength="1024" @unless($concept) required @endunless value="{{ old('label', $text?->pref_label) }}">
-<label for="language">{{ __('Language (BCP 47)') }}</label> @include('description._ric', ['term' => 'xml:lang'])
-<input id="language" name="language" required maxlength="35" value="{{ old('language', $language ?? 'en') }}">
+<label for="language">{{ __('Language') }}</label> @include('description._ric', ['term' => 'xml:lang'])
+@include('description._language-select', ['id' => 'language', 'name' => 'language', 'value' => old('language', $language ?? 'en')])
 <label for="alt_labels">{{ __('Use for: alternative labels, one per line') }}</label> @include('description._ric', ['term' => 'skos:altLabel'])
 <textarea id="alt_labels" name="alt_labels" rows="2" style="{{ $area }}">{{ old('alt_labels', $alts->where('is_hidden', false)->pluck('label')->join("\n")) }}</textarea>
 <label for="hidden_labels">{{ __('Hidden labels, found by search but never shown, one per line') }}</label> @include('description._ric', ['term' => 'skos:hiddenLabel'])

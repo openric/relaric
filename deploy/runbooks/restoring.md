@@ -64,10 +64,13 @@ At least each quarter, and after any change to these scripts: restore the newest
 | 9 Nov 2026 | The same, as the demonstration's baseline, after a visitor's change | The same install (`bin/demo-reset`) | Passed: the change undone, everything verified as above, the public account put back, in about 30 seconds |
 | 15 Dec 2026 | The demonstration's baseline of 14 Dec 2026 (v0.0.187: 1,038 records, 267 files, 128,973 audit rows) | A fresh Docker install of v0.0.194 with other passwords and another institution | Passed in 95 seconds: digests, database, files, keys and application key restored; migrated from v0.0.187 to v0.0.194; the audit chain intact (128,968 chained rows), 121 OCFL objects without problems, 266 files' digests good, counts as in the manifest; the catalogue answers and the administrator signs in |
 
-## The demonstration's nightly reset
+## The demonstration's reset
 
-A public demonstration (`RELARIC_DEMO_EMAIL` and `RELARIC_DEMO_PASSWORD` set, shown on the sign-in page with full administrator rights) is put back each night to a baseline:
+A public demonstration (`RELARIC_DEMO_EMAIL` and `RELARIC_DEMO_PASSWORD` set, shown on the sign-in page with full administrator rights) is put back every second Sunday to a baseline:
 
-- `bin/demo-snapshot` takes the baseline (a `bin/backup` into `storage/app/demo-baseline/`), by hand only, whenever the demonstration data is deliberately changed (a recording session, new showcase content, a release); the baseline is otherwise fixed, so every visitor's change is undone that night.
-- `bin/demo-reset`, from `deploy/cron/relaric-demo-reset` at 02:00, restores it with `bin/restore --discard` and puts the public account back (`relaric:demo:account`). It refuses on an installation that is not a demonstration, without a baseline, or with a baseline from a newer release than the code.
+- `bin/demo-snapshot` takes the baseline (a `bin/backup` into `storage/app/demo-baseline/`), by hand only, whenever the demonstration data is deliberately changed (a recording session, new showcase content, a release); the baseline is otherwise fixed, so every visitor's change is undone at the next reset.
+- `php artisan relaric:demo:collections` adds five synthetic accessions with their donors and agreements, and four vendors with work sent to three of them, and four workflow tasks (three for the public account), to a demonstration that has none; it runs once and refuses elsewhere. Take a new baseline after it.
+- `php artisan relaric:demo:research` adds two reading rooms with their seats, equipment and retrieval runs, three kinds of researcher, the public account as an approved researcher with a visit over, one confirmed and one asked for, walk-ins, and one research project from its question to its report. It runs once, sends no mail and refuses elsewhere. Take a new baseline after it.
+- `php artisan relaric:demo:pages` adds the static pages (about, contact, the team, privacy, data protection laws, terms, cookies, copyright, data governance) and the footer's notice, leaving any that are there. Take a new baseline after it.
+- `bin/demo-reset`, from `deploy/cron/relaric-demo-reset` at 06:00 on alternate Sundays, restores it with `bin/restore --discard` and puts the public account back (`relaric:demo:account`). It refuses on an installation that is not a demonstration, without a baseline, or with a baseline from a newer release than the code.
 - The public account cannot be changed, disabled or deleted, nor set up for two-factor sign-in, by anyone, so no visitor can take it from the next.

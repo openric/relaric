@@ -40,18 +40,24 @@
         <p><a href="{{ route('watermark.edit') }}">{{ __('Watermark on the reference copies of images') }}</a></p>
         <h2>{{ __('Users') }}</h2>
         <label style="font-weight: normal"><input type="hidden" name="registration_open" value="0"><input type="checkbox" name="registration_open" value="1" style="width: auto" @checked(old('registration_open', $institution->registration_open))> {{ __('Visitors may ask for an account; an administrator approves or rejects each request under Accounts') }}</label>
+        <h2>{{ __('Currency') }}</h2>
+        <label for="currency">{{ __('Currency') }}</label>
+        @include('description._currency-select', ['id' => 'currency', 'name' => 'currency', 'value' => old('currency', $institution->currency)])
+        <p><small>{{ __('Offered first wherever an amount is given: valuations, purchases, vendors, funding and the shop. Amounts already kept stay in their own currency.') }}</small></p>
         <h2>{{ __('Interface languages') }}</h2>
         <p><small>{{ __('The languages people may choose for the screens of RelaRiC and the public catalogue. English is always offered; a string with no translation in a language is shown in English.') }}</small></p>
         @php($chosen = old('interface_languages', $institution->interface_languages ?? ['en']))
         @php($available = \App\Support\InterfaceLanguages::available())
+        @php($complete = \App\Support\InterfaceLanguages::complete())
         <input type="hidden" name="interface_languages[]" value="en">
-        <label for="interface_languages">{{ __('Interface languages') }}</label>
-        <select id="interface_languages" name="interface_languages[]" multiple size="{{ min(count($available), 10) }}" aria-describedby="languages-help">
+<fieldset aria-describedby="languages-help"><legend>{{ __('Interface languages') }}</legend>
+            <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: .2rem 1rem">
             @foreach($available as $tag)
-                <option value="{{ $tag }}" lang="{{ $tag }}" @selected($tag === 'en' || in_array($tag, $chosen, true)) @disabled($tag === 'en')>{{ \App\Support\InterfaceLanguages::name($tag) }}</option>
+                <label style="font-weight: normal"><input type="checkbox" name="interface_languages[]" value="{{ $tag }}" style="width: auto" @checked($tag === 'en' || in_array($tag, $chosen, true)) @disabled($tag === 'en')> <span lang="{{ $tag }}">{{ \App\Support\InterfaceLanguages::name($tag) }}</span> ({{ $complete[$tag] }}%)</label>
             @endforeach
-        </select>
-        <small id="languages-help">{{ __('Hold Ctrl (Cmd on a Mac) to choose more than one.') }}</small>
+            </div>
+        </fieldset>
+        <small id="languages-help">{{ __('The percentage is how much of the interface is translated; the rest shows in English.') }}</small>
         @module('lenses')
         <h2>{{ __('Lenses') }}</h2>
         <p><small>{{ __('The most one run of a lens may gather. Empty: the ceiling shown. A visitor always gets less.') }}</small></p>

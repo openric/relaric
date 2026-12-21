@@ -9,7 +9,7 @@
     <label for="registration_number">{{ __('Registration number') }}</label><input id="registration_number" name="registration_number" value="{{ $v('registration_number') }}" maxlength="100">
     <label for="vat_number">{{ __('VAT number') }}</label><input id="vat_number" name="vat_number" value="{{ $v('vat_number') }}" maxlength="50">
     <label><input type="checkbox" name="is_preferred" value="1" @checked(old('is_preferred', $vendor?->is_preferred))> {{ __('Preferred vendor') }}</label>
-    <label><input type="checkbox" name="is_bbbee_compliant" value="1" @checked(old('is_bbbee_compliant', $vendor?->is_bbbee_compliant))> {{ __('B-BBEE compliant') }}</label>
+    <label><input type="checkbox" name="is_bbbee_compliant" value="1" @checked(old('is_bbbee_compliant', $vendor?->is_bbbee_compliant))> {{ __('Meets local procurement requirements') }}</label>
 </fieldset>
 <fieldset><legend>{{ __('Bank details') }}</legend>
     <small>{{ __('Kept encrypted, and never in the audit log.') }}</small>
@@ -36,7 +36,7 @@
         <details @if($own) open @endif><summary><label style="display: inline"><input type="checkbox" name="services[{{ $n }}][offered]" value="1" @checked(old("services.$n.offered", (bool) $own))> {{ $s->label($lang) }}</label></summary>
             <label for="s-{{ $n }}-h">{{ __('Hourly rate') }}</label><input id="s-{{ $n }}-h" name="services[{{ $n }}][hourly_rate]" value="{{ old("services.$n.hourly_rate", $own?->hourly_rate) }}" inputmode="decimal">
             <label for="s-{{ $n }}-f">{{ __('Fixed rate') }}</label><input id="s-{{ $n }}-f" name="services[{{ $n }}][fixed_rate]" value="{{ old("services.$n.fixed_rate", $own?->fixed_rate) }}" inputmode="decimal">
-            <label for="s-{{ $n }}-c">{{ __('Currency') }}</label><select id="s-{{ $n }}-c" name="services[{{ $n }}][currency]">@foreach($currencies as $c)<option value="{{ $c->notation }}" @selected(old("services.$n.currency", $own?->currency?->notation ?? 'ZAR') === $c->notation)>{{ $c->notation }}</option>@endforeach</select>
+            <label for="s-{{ $n }}-c">{{ __('Currency') }}</label>@include('description._currency-select', ['id' => 's-'.$n.'-c', 'name' => 'services['.$n.'][currency]', 'value' => old("services.$n.currency", $own?->currency?->notation)])
             <label><input type="checkbox" name="services[{{ $n }}][is_preferred]" value="1" @checked(old("services.$n.is_preferred", $own?->is_preferred))> {{ __('Preferred for this service') }}</label>
             <label for="s-{{ $n }}-n">{{ __('Notes') }}</label><input id="s-{{ $n }}-n" name="services[{{ $n }}][notes]" value="{{ old("services.$n.notes", $own?->notes) }}" maxlength="1000"></details>
     @endforeach

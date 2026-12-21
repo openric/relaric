@@ -28,7 +28,12 @@ class DeletionController extends Controller
     {
         $entity = $this->entity($request, $kind, $id);
 
-        return view('description.delete', ['entity' => $entity, 'kind' => $kind, 'blockers' => $this->deletion->blockers($entity),
+        $blockers = $this->deletion->blockers($entity);
+        // Each with a link, as far as the account may read it.
+        $inTheWay = $blockers ? $this->deletion->inTheWay($entity)->filter(fn (Model $m) => EntityKinds::readable($request->user(), $m))
+            ->sortBy(fn (Model $m) => mb_strtolower(EntityKinds::label($m)))->values() : collect();
+
+        return view('description.delete', ['entity' => $entity, 'kind' => $kind, 'blockers' => $blockers, 'inTheWay' => $inTheWay,
             'consequences' => $this->deletion->consequences($entity)]);
     }
 

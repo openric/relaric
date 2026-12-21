@@ -21,12 +21,12 @@
         @foreach(['quality_rating' => __('Quality'), 'reliability_rating' => __('Reliability'), 'price_rating' => __('Price')] as $f => $label)
             @if($vendor->{$f})<dt>{{ $label }}</dt><dd>{{ trans_choice(':count star|:count stars', $vendor->{$f}, ['count' => $vendor->{$f}]) }}</dd>@endif
         @endforeach
-        @if($vendor->is_preferred || $vendor->is_bbbee_compliant)<dt>{{ __('Also') }}</dt><dd>{{ collect([$vendor->is_preferred ? __('Preferred vendor') : null, $vendor->is_bbbee_compliant ? __('B-BBEE compliant') : null])->filter()->join(', ') }}</dd>@endif
+        @if($vendor->is_preferred || $vendor->is_bbbee_compliant)<dt>{{ __('Also') }}</dt><dd>{{ collect([$vendor->is_preferred ? __('Preferred vendor') : null, $vendor->is_bbbee_compliant ? __('Meets local procurement requirements') : null])->filter()->join(', ') }}</dd>@endif
         @if($vendor->bank_account_number && $canUpdate)<dt>{{ __('Bank details') }}</dt><dd>{{ $vendor->bank_name }} · {{ __('account ending :digits', ['digits' => substr($vendor->bank_account_number, -4)]) }}</dd>@endif
         @if($vendor->notes)<dt>{{ __('Notes') }}</dt><dd>{{ $vendor->notes }}</dd>@endif
     </dl>
     <h2>{{ __('Contact points') }}</h2>
-    @forelse($vendor->agent->contactPoints as $cp)<p>{{ collect([$cp->label, $cp->contact_person, $cp->telephone, $cp->email])->filter()->join(' · ') }}</p>@empty<p>{{ __('None: add them on the authority record.') }}</p>@endforelse
+    @forelse($vendor->agent->contactPoints as $cp)<p>{{ collect([$cp->heading(), $cp->person(), $cp->telephone, $cp->cellphone, $cp->email])->filter()->join(' · ') }}</p>@empty<p>{{ __('None: add them on the authority record.') }}</p>@endforelse
     <h2>{{ __('Services') }}</h2>
     <table><thead><tr><th scope="col">{{ __('Service') }} @include('description._ric', ['term' => 'rico:hasActivityType'])</th><th scope="col">{{ __('Hourly rate') }}</th><th scope="col">{{ __('Fixed rate') }}</th><th scope="col">{{ __('Notes') }}</th></tr></thead>
         <tbody>@forelse($vendor->services as $s)<tr><td>{{ $s->serviceType->label($lang) }}@if($s->is_preferred) · {{ __('preferred') }}@endif</td><td>{{ $s->hourly_rate ? $s->currency?->notation.' '.$s->hourly_rate : '' }}</td><td>{{ $s->fixed_rate ? $s->currency?->notation.' '.$s->fixed_rate : '' }}</td><td>{{ $s->notes }}</td></tr>

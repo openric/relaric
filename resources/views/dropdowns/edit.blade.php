@@ -31,7 +31,7 @@
         <h2>{{ __('Add a term of our own') }}</h2>
         <form method="post" action="{{ route('dropdowns.add', $vocabulary) }}">@csrf
             <label for="nl">{{ __('Label') }}</label><input id="nl" name="label" required maxlength="255" value="{{ old('label') }}">
-            <label for="ng">{{ __('Its language (BCP 47)') }}</label><input id="ng" name="language" value="{{ old('language', app()->getLocale()) }}" required size="6">
+            <label for="ng">{{ __('Its language') }}</label>@include('description._language-select', ['id' => 'ng', 'name' => 'language', 'value' => old('language', app()->getLocale())])
             <label for="nn">{{ __('Code') }}</label><input id="nn" name="notation" maxlength="100" value="{{ old('notation') }}" placeholder="{{ __('Made from the label when left empty') }}">
             <label for="nb">{{ __('It narrows') }}</label><select id="nb" name="broader"><option value="">{{ __('None') }}</option>@foreach($terms->where('own', false) as $t)<option value="{{ $t['concept']->id }}">{{ $t['concept']->labels->firstWhere('language', 'en')?->pref_label ?? $t['concept']->notation }}</option>@endforeach</select>
             <p class="meta">{{ __('A term that narrows a bundled one is exported as the bundled one where a standard needs it.') }}</p>

@@ -45,7 +45,7 @@ On an Android phone or tablet, a model can be placed in the room in augmented re
 
 Who may change a description opens **How the model is shown, and its hotspots** under the model. Each setting left empty is as the institution's defaults say: turning by itself and how fast, the starting view and the closest and farthest, the field of view, brightness, shadow, background colour, neutral lighting, and augmented reality (on or off, on the floor or a wall, at its real size or not).
 
-The institution's defaults are under **Admin**, **3D models**, for who may manage the institution. Left empty there, each keeps RelaRiC's own default.
+The institution's defaults are under **Admin**, **3D models**, for who may manage the institution. Left empty there, each keeps RelaRiC's own default. The background's own default is a slate grey, on which both pale and dark objects stand out.
 
 ## Hotspots
 

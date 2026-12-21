@@ -157,7 +157,7 @@ class ResearcherController extends Controller
     private function validated(Request $request): array
     {
         return $request->validate(['title' => ['nullable', 'string', 'max:50'], 'first_name' => ['required', 'string', 'max:100'], 'last_name' => ['required', 'string', 'max:100'],
-            'phone' => ['nullable', 'string', 'max:50'], 'affiliation' => ['required', 'string', 'max:64'], 'institution' => ['nullable', 'string', 'max:255'],
+            'phone' => ['nullable', 'string', 'max:50'], 'cellphone' => ['nullable', 'string', 'max:50'], 'affiliation' => ['required', 'string', 'max:64'], 'institution' => ['nullable', 'string', 'max:255'],
             'department' => ['nullable', 'string', 'max:255'], 'position' => ['nullable', 'string', 'max:255'], 'student_id' => ['nullable', 'string', 'max:100'],
             'research_interests' => ['nullable', 'string', 'max:5000'], 'current_project' => ['nullable', 'string', 'max:5000'], 'orcid_id' => ['nullable', 'string', 'max:19'],
             'researcher_id_wos' => ['nullable', 'string', 'max:100'], 'scopus_id' => ['nullable', 'string', 'max:100'], 'isni' => ['nullable', 'string', 'max:19'],

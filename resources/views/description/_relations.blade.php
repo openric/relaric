@@ -65,8 +65,8 @@
                     </fieldset>
                     <label for="{{ $section }}a{{ $loop->index }}-basis">{{ __('On what basis (optional)') }}</label> @include('description._ric', ['term' => null])
                     <textarea id="{{ $section }}a{{ $loop->index }}-basis" name="basis" rows="2" style="width: 100%; font: inherit; box-sizing: border-box"></textarea>
-                    <label for="{{ $section }}a{{ $loop->index }}-language">{{ __('Language of the basis (BCP 47)') }}</label> @include('description._ric', ['term' => 'xml:lang'])
-                    <input id="{{ $section }}a{{ $loop->index }}-language" name="basis_language" maxlength="35" placeholder="en">
+                    <label for="{{ $section }}a{{ $loop->index }}-language">{{ __('Language of the basis') }}</label> @include('description._ric', ['term' => 'xml:lang'])
+                    @include('description._language-select', ['id' => $section.'a'.$loop->index.'-language', 'name' => 'basis_language', 'value' => '', 'optional' => true])
                     <label for="{{ $section }}a{{ $loop->index }}-supersedes">{{ __('Supersedes (optional)') }}</label> @include('description._ric', ['term' => null])
                     <select id="{{ $section }}a{{ $loop->index }}-supersedes" name="supersedes" style="font: inherit; padding: .5rem">
                         <option value="">{{ __('Nothing; it stands beside the others') }}</option>

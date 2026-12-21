@@ -18,7 +18,7 @@ BATCH = 30
 env = open(os.path.join(ROOT, '.env')).read()
 KEY = re.search(r'^AI_GATEWAY_KEY=(.*)$', env, re.M).group(1).strip().strip('"')
 URL = ((re.search(r'^AI_GATEWAY_URL=(.*)$', env, re.M) or [None, 'https://ai.theahg.co.za/ai/v1'])[1]).strip().strip('"').rstrip('/') + '/ollama/api/chat'
-MODEL = os.environ.get('LANG_MODEL', 'qwen3:8b')
+MODEL = os.environ.get('LANG_MODEL', 'qwen4-35b-a3b:ud-q4km')
 DASH = re.compile('[\u2012\u2013\u2014\u2015]')
 PH = re.compile(r':[a-z_]+')
 
@@ -34,10 +34,18 @@ glossary = dict(sorted(glossary.items(), key=lambda kv: len(kv[0]))[:220])
 todo = [k for k in english if k not in have]
 print(f'{LANG}: {len(have)} translated, {len(todo)} to fill, glossary {len(glossary)}', flush=True)
 
+# What the model gets wrong without being told: an archival record is not a row of a database.
+TERMS = {
+    'de': "'record' is 'Unterlage' (plural 'Unterlagen') and never 'Datensatz'; 'finding aid' is 'Findbuch'; 'fonds' is 'Bestand'; 'authority record' is 'Normdatensatz'; 'accession' is 'Zugang'.",
+    'fr': "'record' is 'document d'archives' and never 'enregistrement'; 'finding aid' is 'instrument de recherche'; 'fonds' is 'fonds'; 'authority record' is 'notice d'autorité'; 'accession' is 'versement'.",
+    'es': "'record' is 'documento de archivo' and never 'registro'; 'finding aid' is 'instrumento de descripción'; 'fonds' is 'fondo'; 'authority record' is 'registro de autoridad'; 'accession' is 'ingreso'.",
+    'pt': "'record' is 'documento de arquivo' and never 'registo'; 'finding aid' is 'instrumento de descrição'; 'fonds' is 'fundo'; 'authority record' is 'registo de autoridade'; 'accession' is 'incorporação'.",
+    'nl': "'record' is 'archiefstuk' and never 'gegevensrecord'; 'finding aid' is 'toegang'; 'fonds' is 'archief'; 'authority record' is 'geautoriseerde beschrijving'; 'accession' is 'aanwinst'.",
+}
 RULES = (f"You translate the interface of RelaRiC, an archival records system (Records in Contexts), from English into {NAME}. "
          "These are buttons, labels, headings, help sentences and messages on its screens: 'Map' means mapping a file's columns to fields, "
          "'record' an archival record, 'description' an archival description, 'authority record' a description of a person, body or family. "
-         "Use the glossary's translations for its terms. Keep every placeholder such as :name, :count or :iri exactly. "
+         "Use the glossary's translations for its terms. " + TERMS.get(LANG, '') + " Keep every placeholder such as :name, :count or :iri exactly. "
          "A | separates singular and plural forms: translate both and keep the |. Keep acronyms (RiC, RiC-O, IRI, EAD, EAC-CPF, IIIF, DOI, OAI-PMH, CSV, PDF) unchanged. "
          "Never use a long dash. Answer with JSON only: an object mapping each given number to its translation.\n\nGlossary:\n"
          + json.dumps(glossary, ensure_ascii=False))

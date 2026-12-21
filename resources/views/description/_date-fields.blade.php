@@ -19,5 +19,5 @@
 <label for="{{ $prefix }}-expressed">{{ __('As written') }}</label> @include('description._ric', ['term' => 'rico:expressedDate'])
 <input id="{{ $prefix }}-expressed" name="expressed" value="{{ $date?->expressed }}" maxlength="500" aria-describedby="{{ $prefix }}-expressed-help">
 <small id="{{ $prefix }}-expressed-help">{{ __('The date as the description gives it, such as "early 20th century". Give a normalised date, a written form, or both.') }}</small>
-<label for="{{ $prefix }}-language">{{ __('Language of the written form (BCP 47)') }}</label> @include('description._ric', ['term' => 'xml:lang'])
-<input id="{{ $prefix }}-language" name="language" value="{{ $date?->expressed_language }}" maxlength="35" placeholder="en">
+<label for="{{ $prefix }}-language">{{ __('Language of the written form') }}</label> @include('description._ric', ['term' => 'xml:lang'])
+@include('description._language-select', ['id' => $prefix.'-language', 'name' => 'language', 'value' => $date?->expressed_language, 'optional' => true])

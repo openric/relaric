@@ -33,7 +33,7 @@ The page follows the ISAAR(CPF) areas, each field showing the RiC term it is rec
 
 **Dates** are kept as RiC date ranges: birth and death for a person, existence for any agent.
 
-**Contact points** hold addresses, telephones and e-mail for an agent that has them.
+**Contact points** hold a contact type (main office, work, home and so on), a contact person with their title, addresses, telephone, cellphone and e-mail for an agent that has them. The Dropdown manager adds contact types of your own. A cellphone number is for staff: it is not in the public catalogue, the exports or the API.
 
 ## Duplicates, merging and splitting
 

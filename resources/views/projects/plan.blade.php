@@ -12,7 +12,7 @@
             <label for="pl-title">{{ __('Title') }}</label> <input id="pl-title" name="title" required size="50" value="{{ $plan->title }}">
             <label for="pl-status">{{ __('Status') }}</label> <select id="pl-status" name="status">@foreach($statuses as $c)<option value="{{ $c->notation }}" @selected($plan->status->notation === $c->notation)>{{ $c->label($lang) }}</option>@endforeach</select><br>
             <label for="pl-funder">{{ __('Funder') }}</label> <input id="pl-funder" name="funder" size="30" value="{{ $plan->funder }}">
-            <label for="pl-lang">{{ __('Language') }}</label> <input id="pl-lang" name="language" size="6" value="{{ $plan->language }}">
+            <label for="pl-lang">{{ __('Language') }}</label> @include('description._language-select', ['id' => 'pl-lang', 'name' => 'language', 'value' => $plan->language, 'optional' => true])
             <label for="pl-cname">{{ __('Contact') }}</label> <input id="pl-cname" name="contact_name" size="25" value="{{ $plan->contact_name }}">
             <label for="pl-cmail">{{ __('Contact e-mail address') }}</label> <input id="pl-cmail" name="contact_email" type="email" size="25" value="{{ $plan->contact_email }}">
         @endif

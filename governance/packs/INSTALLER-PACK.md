@@ -63,4 +63,4 @@ Send it to the address in `SECURITY.md` if it contains a security problem, and o
 
 ## What this pack does not ask
 
-Load testing, penetration testing and the archivist's acceptance are separate packs (`SECURITY-TESTER-PACK.md`, `ARCHIVIST-PACK.md`). Do not test against demo.relaric.com; it is our demonstration and is reset every night.
+Load testing, penetration testing and the archivist's acceptance are separate packs (`SECURITY-TESTER-PACK.md`, `ARCHIVIST-PACK.md`). Do not test against demo.relaric.com; it is our demonstration and is put back every second Sunday.

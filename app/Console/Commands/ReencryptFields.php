@@ -20,7 +20,7 @@ class ReencryptFields extends Command
     protected $description = 'Encrypt every encrypted field again with the current application key, after APP_PREVIOUS_KEYS was set to the old one';
 
     /** Every encrypted column, by table: the models that cast them as encrypted. */
-    public const FIELDS = ['researchers' => ['phone', 'id_number'], 'walk_in_visitors' => ['phone', 'id_number'], 'researcher_orcid_links' => ['access_token', 'refresh_token'],
+    public const FIELDS = ['researchers' => ['phone', 'cellphone', 'id_number'], 'walk_in_visitors' => ['phone', 'id_number'], 'researcher_orcid_links' => ['access_token', 'refresh_token'],
         'research_service_settings' => ['orcid_client_secret', 'datacite_password'], 'shop_settings' => ['payfast_merchant_key', 'payfast_passphrase'], 'vendors' => ['bank_name', 'bank_branch',
             'bank_account_number', 'bank_branch_code', 'bank_account_type'], 'archivematica_settings' => ['dashboard_api_key', 'storage_api_key'],
         'sign_in_providers' => ['client_secret'], 'users' => ['two_factor_secret'], 'federation_peers' => ['api_key'], 'doi_settings' => ['events_token']];

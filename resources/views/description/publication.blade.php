@@ -25,8 +25,8 @@
                 <label><input type="radio" name="action" value="withdraw"> {{ __('Withdraw what is published') }}</label> @include('description._ric', ['term' => null])
             @endif
         </fieldset>
-        <label for="language">{{ __('In one language only (BCP 47), or leave empty for every language') }}</label> @include('description._ric', ['term' => null])
-        <input id="language" name="language" maxlength="35" style="max-width: 8rem">
+        <label for="language">{{ __('In one language only') }}</label> @include('description._ric', ['term' => null])
+        @include('description._language-select', ['id' => 'language', 'name' => 'language', 'value' => '', 'optional' => true, 'empty' => __('Every language')])
         @if($inside > 0)
             <label><input type="checkbox" name="inside" value="1"> {{ __($inside === 1 ? 'And the :count unit of description inside it' : 'And the :count units of description inside it', ['count' => $inside]) }}</label> @include('description._ric', ['term' => null])
         @endif

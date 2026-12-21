@@ -112,7 +112,7 @@
                 <label for="va-type">{{ __('Type') }}</label>{{ $select('type', $care['valuationTypes'], 'initial', false, 'va-type') }}
                 <div style="display: flex; gap: .75rem; flex-wrap: wrap">
                     <div><label for="va-amount">{{ __('Amount') }}</label><input id="va-amount" name="monetary_value" required inputmode="decimal" style="max-width: 10rem"></div>
-                    <div><label for="va-currency">{{ __('Currency') }}</label><input id="va-currency" name="currency" maxlength="3" value="ZAR" style="max-width: 5rem"></div>
+                    <div><label for="va-currency">{{ __('Currency') }}</label>@include('description._currency-select', ['id' => 'va-currency', 'name' => 'currency', 'value' => null])</div>
                     <div><label for="va-date">{{ __('Date') }}</label><input id="va-date" name="valued_on" type="date" value="{{ now()->toDateString() }}"></div>
                 </div>
                 <label for="va-method">{{ __('Method') }}</label>{{ $select('method', $care['methods'], null, true, 'va-method') }}

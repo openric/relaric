@@ -38,8 +38,8 @@
             <p><small>{{ __('Read-only and editable packages hold what the public may read and never a master. An archive holds what you may read, and is never given a link.') }}</small></p>
         </fieldset>
         <label for="oc-language">{{ __('Language') }}</label>
-        <input id="oc-language" name="language" value="{{ old('language') }}" placeholder="{{ __('Each description\'s original language') }}" aria-describedby="oc-language-help">
-        <small id="oc-language-help">{{ __('A BCP 47 tag such as en or af; a value not written in it is given in the language it was first written in.') }}</small>
+        @include('description._language-select', ['id' => 'oc-language', 'name' => 'language', 'value' => old('language'), 'optional' => true, 'empty' => __('Each description\'s original language'), 'describedby' => 'oc-language-help'])
+        <small id="oc-language-help">{{ __('A value not written in the chosen language is given in the language it was first written in.') }}</small>
         <input type="hidden" name="include_files" value="0">
         <p><label><input type="checkbox" name="include_files" value="1" @checked(old('include_files', '1') === '1')> {{ __('Include files (thumbnails and reference copies)') }}</label></p>
         @if($mayMasters)

@@ -14,6 +14,7 @@ namespace Tests\Feature;
 use App\Access\RoleService;
 use App\Accounts\AccountService;
 use App\Description\DateService;
+use App\Description\InstantiationService;
 use App\Description\PublicationService;
 use App\Description\RecordService;
 use App\Description\RepositoryService;
@@ -21,6 +22,7 @@ use App\Models\DisplayProfile;
 use App\Models\Institution;
 use App\Models\RecordResource;
 use App\Models\User;
+use App\Rights\Embargoes;
 use App\Vocabulary\SkosImporter;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Tests\TestCase;
@@ -107,6 +109,33 @@ class DisplayTest extends TestCase
         $this->actingAs($this->admin)->post(route('display.browse'), ['view' => 'table', 'sort' => 'title', 'direction' => 'ascending', 'per_page' => 10, 'allow_user_override' => 0])->assertRedirect();
         $this->actingAs($this->editor)->get(route('records.index', ['top' => 0]))->assertSee('<table>', false)->assertDontSee('How I browse');
         $this->actingAs($this->editor)->post(route('records.browse-settings'), ['view' => 'list', 'sort' => 'title', 'direction' => 'ascending', 'per_page' => 20])->assertSessionHasErrors('view');
+    }
+
+    public function test_the_browse_list_shows_thumbnails_a_fonds_from_the_units_inside_it(): void
+    {
+        $path = tempnam(sys_get_temp_dir(), 'scan');
+        imagepng(imagecreatetruecolor(60, 40), $path);
+        $scan = app(InstantiationService::class)->upload($this->letter, $path, 'letter.png', 'en', 'Scan of the letter');
+        $image = 'src="'.route('files.show', $scan->file('thumbnail')).'"';
+        $shown = fn (array $query) => substr_count($this->actingAs($this->editor)->get(route('records.index', $query))->assertOk()->getContent(), $image);
+        foreach (['list', 'table', 'cards'] as $view) {
+            $this->assertSame(1, $shown(['view' => $view]), "$view: the fonds shows its letter's");
+            $this->assertSame(2, $shown(['view' => $view, 'top' => 0]), "$view: the fonds and the letter, not the map");
+        }
+        // Not where its parts are not shown together, and not to who asks for none.
+        $this->fonds->update(['display_as_compound' => false]);
+        $this->assertSame(0, $shown([]));
+        $this->fonds->update(['display_as_compound' => true]);
+        // Nor a picture the reader may not have: the letter's, under an embargo, to who may read but not change it.
+        $reader = app(AccountService::class)->create($this->institution, 'Translator', 'translator@riverside.example.org', 'correct horse battery staple');
+        app(AccountService::class)->grantTemplateRole($reader, 'translator');
+        $seen = fn () => substr_count($this->actingAs($reader)->get(route('records.index'))->assertOk()->assertSee('Riverside Parish Council records')->getContent(), $image);
+        $this->assertSame(1, $seen());
+        $embargo = app(Embargoes::class)->impose($this->letter, ['type' => 'full', 'starts_on' => now()->toDateString()], false, $this->admin)[0];
+        $this->assertSame(0, $seen());
+        app(Embargoes::class)->lift($embargo, null, $this->admin);
+        $this->actingAs($this->editor)->post(route('records.browse-settings'), ['view' => 'list', 'sort' => 'title', 'direction' => 'ascending', 'per_page' => 20, 'show_thumbnails' => 0])->assertRedirect();
+        $this->assertSame(0, $shown([]));
     }
 
     public function test_the_browse_list_prints_and_downloads_as_filtered_and_sorted(): void

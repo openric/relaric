@@ -22,6 +22,7 @@ use App\Description\StorageService;
 use App\Models\Accession;
 use App\Models\Agent;
 use App\Models\Concept;
+use App\Models\ContactPoint;
 use App\Models\Identifier;
 use App\Models\Name;
 use App\Models\RecordResource;
@@ -89,7 +90,9 @@ class AccessionController extends Controller
             'material_start' => ['nullable', 'string', 'max:10'], 'material_end' => ['nullable', 'string', 'max:10'],
             'event' => ['array'], 'event.event_type' => ['nullable', 'string', 'max:64'], 'event.date' => ['nullable', 'string', 'max:10'], 'event.agent' => ['nullable', 'string', 'max:255'], 'event.note' => ['nullable', 'string', 'max:65535'],
             'donor' => ['nullable', 'uuid'], 'donor_name' => ['nullable', 'string', 'max:2000'], 'donor_type' => ['nullable', 'string', 'max:64'],
-            'donor_contact' => ['array'], 'donor_contact.email' => ['nullable', 'email', 'max:255'], 'donor_contact.website' => ['nullable', 'url:http,https', 'max:1024'],
+            'donor_contact' => ['array'], 'donor_contact.contact_type_id' => ['nullable', 'uuid', fn ($a, $v, $fail) => ContactPoint::types()->contains('id', $v) || $fail(__('Choose a contact type from the list.'))],
+            'donor_contact.title' => ['nullable', 'string', 'max:50'], 'donor_contact.telephone' => ['nullable', 'string', 'max:64'], 'donor_contact.cellphone' => ['nullable', 'string', 'max:64'],
+            'donor_contact.email' => ['nullable', 'email', 'max:255'], 'donor_contact.website' => ['nullable', 'url:http,https', 'max:1024'],
             'donor_contact.country_code' => ['nullable', 'string', 'regex:/^[A-Za-z]{2}$/'], 'donor_contact.latitude' => ['nullable', 'numeric', 'between:-90,90'],
             'donor_contact.longitude' => ['nullable', 'numeric', 'between:-180,180'], 'donor_contact.*' => ['nullable', 'string', 'max:5000'],
             'creators' => ['array'], 'creators.*' => ['nullable', 'uuid'], 'records' => ['array'], 'records.*' => ['nullable', 'uuid'],

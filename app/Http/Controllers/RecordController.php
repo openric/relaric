@@ -108,7 +108,7 @@ class RecordController extends Controller
         return view('records.index', ['units' => $units, 'query' => $query, 'filters' => $filters, 'levels' => $this->levels($request),
             'repositories' => $this->repositories($request), 'settings' => $settings, 'sorts' => Concept::choices(Vocab::BASE.'browse-sort/')->get(),
             'views' => Concept::choices(Vocab::BASE.'browse-view/')->get(), 'directions' => Concept::choices(Vocab::BASE.'sort-direction/')->get(),
-            'thumbnails' => $settings['show_thumbnails'] && $filters['view'] !== 'list' ? $this->firstImages($units->getCollection(), $user) : collect()]);
+            'thumbnails' => $settings['show_thumbnails'] ? $this->firstImages($units->getCollection(), $user) : collect()]);
     }
 
     /** The browse list as CSV, with a byte order mark for spreadsheets, under Heratio's GLAM export columns. */
@@ -129,13 +129,43 @@ class RecordController extends Controller
         }, 'descriptions-'.now()->format('Y-m-d-His').'.csv', ['Content-Type' => 'text/csv; charset=utf-8']);
     }
 
-    /** Each unit's first thumbnail this account may receive, for the table and the cards. @return Collection<string, DigitalFile> unit id => file */
+    /**
+     * Each unit's first thumbnail this account may receive, for the browse list; for a unit with none of its own, such as
+     * a fonds, that of a unit inside it, the nearest first, unless its parts are not shown together.
+     *
+     * @return Collection<string, DigitalFile> unit id => file
+     */
     private function firstImages(Collection $units, User $user): Collection
+    {
+        $service = app(InstantiationService::class);
+        $own = $this->ownImages($units->pluck('id'), $user);
+        $without = $units->filter(fn ($unit) => $unit->children_count > 0 && $unit->display_as_compound && ! $own->has($unit->id))->pluck('id');
+        if ($without->isEmpty()) {
+            return $own;
+        }
+        // ponytail: walks the whole tree under the page's units, and tries five files of each; keep a cover image on the unit if a tree grows too large for it.
+        $nearest = collect(DB::select('WITH RECURSIVE inside AS (SELECT id, parent_id AS root, 1 AS depth FROM record_resources WHERE parent_id = ANY(?::uuid[]) AND deleted_at IS NULL
+            UNION ALL SELECT r.id, inside.root, inside.depth + 1 FROM record_resources r JOIN inside ON r.parent_id = inside.id WHERE r.deleted_at IS NULL)
+            SELECT root, file FROM (SELECT inside.root, f.id AS file, row_number() OVER (PARTITION BY inside.root ORDER BY inside.depth, f.created_at, f.id) AS place
+            FROM inside JOIN instantiations i ON i.record_resource_id = inside.id AND i.deleted_at IS NULL JOIN digital_files f ON f.instantiation_id = i.id
+            JOIN concepts u ON u.id = f.use_id WHERE u.notation = \'thumbnail\') found WHERE place <= 5 ORDER BY root, place', ['{'.$without->join(',').'}']));
+        $files = DigitalFile::with('use', 'instantiation.availability', 'instantiation.record')->findMany($nearest->pluck('file'))->keyBy('id');
+        foreach ($nearest as $row) {
+            if (! $own->has($row->root) && $service->deliverable($user, $files[$row->file])) {
+                $own->put($row->root, $files[$row->file]);
+            }
+        }
+
+        return $own;
+    }
+
+    /** @return Collection<string, DigitalFile> unit id => its own first thumbnail this account may receive */
+    private function ownImages(Collection $ids, User $user): Collection
     {
         $service = app(InstantiationService::class);
 
         return DigitalFile::query()->whereHas('use', fn ($q) => $q->where('notation', 'thumbnail'))
-            ->whereHas('instantiation', fn ($q) => $q->whereIn('record_resource_id', $units->pluck('id'))->whereNull('deleted_at'))
+            ->whereHas('instantiation', fn ($q) => $q->whereIn('record_resource_id', $ids)->whereNull('deleted_at'))
             ->with('use', 'instantiation.availability')->orderBy('created_at')->get()->filter(fn ($file) => $service->deliverable($user, $file))
             ->unique(fn ($file) => $file->instantiation->record_resource_id)->keyBy(fn ($file) => $file->instantiation->record_resource_id);
     }

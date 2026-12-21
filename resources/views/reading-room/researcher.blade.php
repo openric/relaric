@@ -14,6 +14,7 @@
         @if($researcher->card_number)<dt>{{ __('Reader\'s card') }}</dt><dd>{{ $researcher->card_number }}</dd>@endif
         <dt>{{ __('Account') }}</dt><dd>{{ $researcher->user->name }} · {{ $researcher->user->email }}</dd>
         @if($researcher->phone)<dt>{{ __('Telephone') }}</dt><dd>{{ $researcher->phone }}</dd>@endif
+        @if($researcher->cellphone)<dt>{{ __('Cellphone') }}</dt><dd>{{ $researcher->cellphone }}</dd>@endif
         <dt>{{ __('Affiliation') }}</dt><dd>{{ $researcher->affiliation->label($lang) }}@if($researcher->institution) · {{ $researcher->institution }}@endif @if($researcher->department) · {{ $researcher->department }}@endif @if($researcher->position) · {{ $researcher->position }}@endif @if($researcher->student_id) · {{ __('student :n', ['n' => $researcher->student_id]) }}@endif</dd>
         @if($researcher->type)<dt>{{ __('Kind of researcher') }}</dt><dd>{{ $researcher->type->name }}</dd>@endif
         @if($researcher->research_interests)<dt>{{ __('Research interests') }}</dt><dd style="white-space: pre-line">{{ $researcher->research_interests }}</dd>@endif

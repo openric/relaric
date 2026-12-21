@@ -37,16 +37,17 @@ class SiteAdminController extends Controller
     public function pages(Request $request): View
     {
         return view('site.admin.pages', ['pages' => StaticPage::where('institution_id', $request->user()->institution_id)->with('translations')->orderBy('slug')->get(),
-            'named' => StaticPages::NAMED]);
+            'starters' => collect(StaticPages::STARTERS)->mapWithKeys(fn (string $s) => [$s => StaticPages::starter($s, $request->user()->institution)['title']])]);
     }
 
     public function pageForm(Request $request, ?StaticPage $page = null): View
     {
         $page && $this->own($request, $page->institution_id);
         $language = $this->language($request);
+        $starter = $page ? null : StaticPages::starter((string) $request->query('slug'), $request->user()->institution);
 
         return view('site.admin.page-form', ['page' => $page, 'language' => $language, 'text' => $page?->translations->firstWhere('language', $language),
-            'slug' => $page?->slug ?? (in_array($request->query('slug'), StaticPages::NAMED, true) ? $request->query('slug') : '')]);
+            'starter' => $starter, 'slug' => $page?->slug ?? ($starter ? $request->query('slug') : '')]);
     }
 
     public function savePage(Request $request, ?StaticPage $page = null): RedirectResponse

@@ -13,8 +13,8 @@
         </select>
         <label for="name">{{ __('Authorised form of name') }} (5.1.2)</label> @include('description._ric', ['term' => 'rico:AgentName'])
         <input id="name" name="name" required maxlength="1024" value="{{ old('name') }}">
-        <label for="language">{{ __('Language of the name (BCP 47, e.g. en, af)') }}</label> @include('description._ric', ['term' => 'xml:lang'])
-        <input id="language" name="language" required value="{{ old('language', 'en') }}">
+        <label for="language">{{ __('Language of the name') }}</label> @include('description._ric', ['term' => 'xml:lang'])
+        @include('description._language-select', ['id' => 'language', 'name' => 'language', 'value' => old('language', 'en')])
         <label for="identifier">{{ __('Identifier') }} (5.1.6, {{ __('optional') }})</label> @include('description._ric', ['term' => 'rico:Identifier'])
         <input id="identifier" name="identifier" maxlength="255" value="{{ old('identifier') }}">
         <button type="submit">{{ __('Create authority record') }}</button>

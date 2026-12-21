@@ -1,0 +1,2 @@
+{{-- RelaRiC - the type of a contact point, from the contact-type vocabulary. Needs $id, $name and $value. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+<select id="{{ $id }}" name="{{ $name }}"><option value="">{{ __('Not set') }}</option>@foreach(\App\Models\ContactPoint::types() as $t)<option value="{{ $t->id }}" @selected($value === $t->id)>{{ $t->label(\App\Support\Vocab::languages()) }}</option>@endforeach</select>

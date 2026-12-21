@@ -10,8 +10,8 @@
         @if($parent)<input type="hidden" name="parent" value="{{ $parent->id }}">@endif
         <label for="title">{{ __('Title') }} (ISAD(G) 3.1.2)</label> @include('description._ric', ['term' => 'rico:Title'])
         <input id="title" name="title" required value="{{ old('title') }}">
-        <label for="language">{{ __('Language of the title (BCP 47, e.g. en, af)') }}</label> @include('description._ric', ['term' => 'xml:lang'])
-        <input id="language" name="language" required value="{{ old('language', 'en') }}">
+        <label for="language">{{ __('Language of the title') }}</label> @include('description._ric', ['term' => 'xml:lang'])
+        @include('description._language-select', ['id' => 'language', 'name' => 'language', 'value' => old('language', 'en')])
         <label for="level">{{ __('Level of description') }} (3.1.4)</label> <small>{{ __('(each choice names its RiC-O class)') }}</small>
         <select id="level" name="level" required style="font: inherit; padding: .5rem">
             @foreach($levels as $level)<option value="{{ $level->iri }}" @selected(old('level') === $level->iri)>{{ $level->label(\App\Support\Vocab::languages()) }} ({{ $level->ricTerm() ?? 'rico:RecordResource' }})</option>@endforeach

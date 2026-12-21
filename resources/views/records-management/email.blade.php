@@ -29,7 +29,7 @@
             <p>{{ __('It becomes an item described from the message, dated when it was sent, with the message as captured as its instantiation, in its place in the file plan.') }}</p>
             <form method="post" action="{{ route('records-management.email.step', [$email, 'declare']) }}">@csrf
                 <label for="ed-parent">{{ __('Inside the record set (its persistent IRI), or at the top') }}</label> <input id="ed-parent" name="parent_iri" size="50">
-                <label for="ed-lang">{{ __('Language') }}</label> <input id="ed-lang" name="language" size="5" value="{{ app()->getLocale() }}"> <button type="submit">{{ __('Declare') }}</button></form>
+                <label for="ed-lang">{{ __('Language') }}</label> @include('description._language-select', ['id' => 'ed-lang', 'name' => 'language', 'value' => app()->getLocale(), 'optional' => true]) <button type="submit">{{ __('Declare') }}</button></form>
         @endif
     @endunless
 @endsection

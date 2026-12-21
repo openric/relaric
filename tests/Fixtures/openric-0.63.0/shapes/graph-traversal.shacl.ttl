@@ -36,15 +36,16 @@
 # Type-check shapes (property-shape style — moderately cheap)
 # ----------------------------------------------------------------------------
 
+# Records and record sets only: a place's parent is a place, by rico:isOrWasPartOf (Authority and Context 3.2).
 :RelationConsistencyShape a sh:NodeShape ;
-    sh:targetSubjectsOf rico:isOrWasPartOf ;
+    sh:targetClass rico:Record, rico:RecordSet ;
     sh:name "Hierarchy Consistency" ;
 
     sh:property [
-        sh:path rico:isOrWasPartOf ;
+        sh:path [ sh:alternativePath ( rico:isOrWasIncludedIn rico:isOrWasPartOf ) ] ;
         sh:class rico:RecordSet ;
         sh:severity sh:Warning ;
-        sh:message "Parent (isOrWasPartOf target) should be a RecordSet"
+        sh:message "Parent (rico:isOrWasIncludedIn target) should be a RecordSet"
     ] .
 
 
@@ -52,14 +53,39 @@
     sh:targetSubjectsOf rico:hasCreator ;
     sh:name "Creator Link Validation" ;
 
+    # The agent classes Provenance and Event accepts; rico:Agent alone when the kind is not known (openric/spec#79).
     sh:property [
         sh:path rico:hasCreator ;
         sh:or (
             [ sh:class rico:Person ]
             [ sh:class rico:CorporateBody ]
             [ sh:class rico:Family ]
+            [ sh:class rico:Group ]
+            [ sh:class rico:Position ]
+            [ sh:class rico:Mechanism ]
+            [ sh:class rico:Agent ]
         ) ;
-        sh:message "Creator must be a Person, CorporateBody, or Family"
+        sh:message "Creator must be an Agent: rico:Person, rico:CorporateBody, rico:Family, rico:Group, rico:Position, rico:Mechanism or rico:Agent"
+    ] .
+
+
+:CreatorKindShape a sh:NodeShape ;
+    sh:targetObjectsOf rico:hasCreator ;
+    sh:name "Creator Kind" ;
+    sh:severity sh:Info ;
+    sh:sparql [
+        sh:message "Creator is typed only rico:Agent; give its kind (Person, CorporateBody, Family, Group or Position) where it is known" ;
+        sh:select """
+            PREFIX rico: <https://www.ica.org/standards/RiC/ontology#>
+            SELECT $this WHERE {
+                $this a rico:Agent .
+                FILTER NOT EXISTS {
+                    { $this a rico:Person } UNION { $this a rico:CorporateBody } UNION
+                    { $this a rico:Family } UNION { $this a rico:Group } UNION
+                    { $this a rico:Position } UNION { $this a rico:Mechanism }
+                }
+            }
+        """
     ] .
 
 
@@ -74,6 +100,7 @@
     sh:sparql [
         sh:message "Instantiation should be linked from a Record via rico:hasOrHadInstantiation" ;
         sh:select """
+            PREFIX rico: <https://www.ica.org/standards/RiC/ontology#>
             SELECT $this WHERE {
                 $this a rico:Instantiation .
                 FILTER NOT EXISTS {
@@ -91,9 +118,14 @@
     sh:sparql [
         sh:message "Record has no parent and is not a top-level fonds" ;
         sh:select """
+            PREFIX rico: <https://www.ica.org/standards/RiC/ontology#>
             SELECT $this WHERE {
                 $this a rico:Record .
-                FILTER NOT EXISTS { $this rico:isOrWasPartOf ?parent }
+                FILTER NOT EXISTS {
+                    { $this rico:isOrWasIncludedIn ?parent } UNION
+                    { ?parent rico:includesOrIncluded $this } UNION
+                    { $this rico:isOrWasPartOf ?parent }
+                }
             }
         """
     ] .
@@ -106,16 +138,18 @@
     sh:sparql [
         sh:message "Agent is not linked to any records or activities" ;
         sh:select """
+            PREFIX rico: <https://www.ica.org/standards/RiC/ontology#>
             SELECT $this WHERE {
                 { $this a rico:Person } UNION
                 { $this a rico:CorporateBody } UNION
                 { $this a rico:Family }
+                # Linked by any RiC-O property, either way, to a record resource, an instantiation or an
+                # activity: as holder, performer or subject too (openric/spec#76).
                 FILTER NOT EXISTS {
-                    { ?record rico:hasCreator $this }
-                    UNION
-                    { ?record rico:hasAccumulator $this }
-                    UNION
-                    { ?activity rico:hasOrHadParticipant $this }
+                    { ?x ?p $this } UNION { $this ?p ?x }
+                    FILTER (STRSTARTS(STR(?p), "https://www.ica.org/standards/RiC/ontology#"))
+                    { ?x a rico:RecordSet } UNION { ?x a rico:Record } UNION { ?x a rico:RecordPart }
+                    UNION { ?x a rico:Instantiation } UNION { ?x a rico:Activity }
                 }
             }
         """
@@ -129,6 +163,7 @@
     sh:sparql [
         sh:message "Multiple records share the same identifier" ;
         sh:select """
+            PREFIX rico: <https://www.ica.org/standards/RiC/ontology#>
             SELECT $this WHERE {
                 $this rico:identifier ?id .
                 ?other rico:identifier ?id .

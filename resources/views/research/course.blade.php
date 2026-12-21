@@ -62,7 +62,7 @@
         <details><summary>{{ __('Change the course') }}</summary><form method="post" action="{{ route('research.courses.save', $course) }}">@csrf
             <label for="ce-title">{{ __('Title') }}</label> <input id="ce-title" name="title" required size="40" value="{{ $course->title }}">
             <label for="ce-status">{{ __('Status') }}</label> @include('projects._select', ['id' => 'ce-status', 'name' => 'status', 'choices' => $statuses, 'current' => $course->status->notation, 'default' => 'draft'])<br>
-            <label for="ce-aud">{{ __('Audience') }}</label> <input id="ce-aud" name="audience" size="25" value="{{ $course->audience }}"> <label for="ce-lang">{{ __('Language') }}</label> <input id="ce-lang" name="language" size="8" value="{{ $course->language }}">
+            <label for="ce-aud">{{ __('Audience') }}</label> <input id="ce-aud" name="audience" size="25" value="{{ $course->audience }}"> <label for="ce-lang">{{ __('Language') }}</label> @include('description._language-select', ['id' => 'ce-lang', 'name' => 'language', 'value' => $course->language, 'optional' => true])
             <label for="ce-pass">{{ __('Pass mark (%)') }}</label> <input id="ce-pass" name="pass_mark" type="number" min="0" max="100" style="width: 5rem" value="{{ $course->pass_mark }}"><br>
             <label for="ce-desc">{{ __('Description') }}</label><br><textarea id="ce-desc" name="description" rows="3" cols="80">{{ $course->description }}</textarea><br><button type="submit">{{ __('Save') }}</button></form>
             <form method="post" action="{{ route('research.courses.step', [$course, 'delete']) }}">@csrf<button type="submit">{{ __('Delete the course') }}</button></form></details>

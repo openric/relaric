@@ -46,17 +46,24 @@
     sh:name "RecordSet Validation" ;
     sh:description "Validates RecordSet entities (fonds, series, files)" ;
 
+    # A title, as rico:title or as rico:name, the wider property RiC-O 1.1 makes rico:title a sub-property of
+    # (29 Nov 2026: valid RiC-O written with rico:name only was refused). Servers SHOULD use rico:title.
     sh:property [
-        sh:path rico:title ;
+        sh:path [ sh:alternativePath ( rico:title rico:name ) ] ;
         sh:minCount 1 ;
-        sh:maxCount 1 ;
         sh:or ( [ sh:datatype xsd:string ] [ sh:datatype rdf:langString ] ) ;
         sh:minLength 1 ;
-        sh:message "RecordSet must have exactly one non-empty title"
+        sh:message "RecordSet must have a non-empty title (rico:title, or rico:name)"
+    ] ;
+    sh:property [
+        sh:path rico:title ;
+        sh:maxCount 1 ;
+        sh:message "RecordSet must have at most one rico:title"
     ] ;
 
     sh:property [
         sh:path rico:identifier ;
+        sh:minCount 1 ;
         sh:maxCount 1 ;
         sh:or ( [ sh:datatype xsd:string ] [ sh:datatype rdf:langString ] ) ;
         sh:severity sh:Warning ;
@@ -65,6 +72,7 @@
 
     sh:property [
         sh:path rico:scopeAndContent ;
+        sh:minCount 1 ;
         sh:maxCount 1 ;
         sh:or ( [ sh:datatype xsd:string ] [ sh:datatype rdf:langString ] ) ;
         sh:severity sh:Warning ;
@@ -72,7 +80,7 @@
     ] ;
 
     sh:property [
-        sh:path rico:isOrWasPartOf ;
+        sh:path [ sh:alternativePath ( rico:isOrWasIncludedIn rico:isOrWasPartOf ) ] ;
         sh:class rico:RecordSet ;
         sh:severity sh:Info ;
         sh:message "Parent should be a RecordSet"
@@ -91,19 +99,23 @@
     sh:name "Record Validation" ;
     sh:description "Validates Record entities (items)" ;
 
+    # A title, as rico:title or as rico:name, the wider property RiC-O 1.1 makes rico:title a sub-property of
+    # (29 Nov 2026: valid RiC-O written with rico:name only was refused). Servers SHOULD use rico:title.
     sh:property [
-        sh:path rico:title ;
+        sh:path [ sh:alternativePath ( rico:title rico:name ) ] ;
         sh:minCount 1 ;
         sh:or ( [ sh:datatype xsd:string ] [ sh:datatype rdf:langString ] ) ;
         sh:minLength 1 ;
-        sh:message "Record must have a title"
+        sh:message "Record must have a title (rico:title, or rico:name)"
     ] ;
 
+    # The parent as the mapping gives it (rico:isOrWasIncludedIn, or rico:includesOrIncluded from the parent's
+    # side); rico:isOrWasPartOf is still counted until it is deprecated (openric/spec#79).
     sh:property [
-        sh:path rico:isOrWasPartOf ;
+        sh:path [ sh:alternativePath ( rico:isOrWasIncludedIn [ sh:inversePath rico:includesOrIncluded ] rico:isOrWasPartOf ) ] ;
         sh:minCount 1 ;
         sh:severity sh:Warning ;
-        sh:message "Record should be part of a RecordSet"
+        sh:message "Record should be included in a RecordSet"
     ] .
 
 
@@ -118,6 +130,7 @@
     sh:targetClass rico:Person ;
     sh:name "Person Validation" ;
 
+    sh:message "Person must have a name (rico:name, or rico:hasOrHadAgentName)" ;
     sh:or (
         [ sh:property [ sh:path rico:name ; sh:minCount 1 ] ]
         [ sh:property [ sh:path rico:hasOrHadAgentName ; sh:minCount 1 ] ]
@@ -135,6 +148,7 @@
     sh:targetClass rico:CorporateBody ;
     sh:name "CorporateBody Validation" ;
 
+    sh:message "Corporate body must have a name (rico:name, or rico:hasOrHadAgentName)" ;
     sh:or (
         [ sh:property [ sh:path rico:name ; sh:minCount 1 ] ]
         [ sh:property [ sh:path rico:hasOrHadAgentName ; sh:minCount 1 ] ]
@@ -152,6 +166,7 @@
     sh:targetClass rico:Family ;
     sh:name "Family Validation" ;
 
+    sh:message "Family must have a name (rico:name, or rico:hasOrHadAgentName)" ;
     sh:or (
         [ sh:property [ sh:path rico:name ; sh:minCount 1 ] ]
         [ sh:property [ sh:path rico:hasOrHadAgentName ; sh:minCount 1 ] ]
@@ -194,18 +209,21 @@
     # leave cross-entity links to full-graph validation (see full-graph.shacl.ttl).
     sh:property [
         sh:path rico:resultsOrResultedIn ;
+        sh:minCount 1 ;
         sh:severity sh:Warning ;
         sh:message "Production should result in at least one record"
     ] ;
 
     sh:property [
         sh:path rico:hasOrHadParticipant ;
+        sh:minCount 1 ;
         sh:severity sh:Warning ;
         sh:message "Production should have at least one participant (creator)"
     ] ;
 
     sh:property [
         sh:path rico:isAssociatedWithDate ;
+        sh:minCount 1 ;
         sh:severity sh:Warning ;
         sh:message "Production should have an associated date"
     ] .
@@ -227,6 +245,7 @@
 
     sh:property [
         sh:path rico:resultsOrResultedIn ;
+        sh:minCount 1 ;
         sh:severity sh:Warning ;
         sh:message "Accumulation should result in at least one record"
     ] .
@@ -238,6 +257,7 @@
 
     sh:property [
         sh:path rico:hasActivityType ;
+        sh:minCount 1 ;
         sh:maxCount 1 ;
         sh:severity sh:Info ;
         sh:message "Activity should have an activity type"
@@ -252,6 +272,7 @@
     sh:targetClass openricx:DateRange ;
     sh:name "DateRange Validation" ;
 
+    sh:message "Date range must have a beginning date, an end date or an expressed date (rico:beginningDate, rico:endDate, rico:expressedDate)" ;
     sh:or (
         [ sh:property [ sh:path rico:beginningDate ; sh:minCount 1 ] ]
         [ sh:property [ sh:path rico:endDate ; sh:minCount 1 ] ]
@@ -284,6 +305,7 @@
     sh:name "Place Validation" ;
 
     # Accept either rico:name (shorthand) OR rico:hasOrHadPlaceName (canonical).
+    sh:message "Place must have a name (rico:name, or rico:hasOrHadPlaceName)" ;
     sh:or (
         [ sh:property [ sh:path rico:name ; sh:minCount 1 ] ]
         [ sh:property [ sh:path rico:hasOrHadPlaceName ; sh:minCount 1 ] ]
@@ -315,12 +337,14 @@
     sh:targetClass rico:Instantiation ;
     sh:name "Instantiation (Digital / Physical Carrier) Validation" ;
 
+    # A title, as rico:title or as rico:name, the wider property RiC-O 1.1 makes rico:title a sub-property of
+    # (29 Nov 2026: valid RiC-O written with rico:name only was refused). Servers SHOULD use rico:title.
     sh:property [
-        sh:path rico:title ;
+        sh:path [ sh:alternativePath ( rico:title rico:name ) ] ;
         sh:minCount 1 ;
         sh:or ( [ sh:datatype xsd:string ] [ sh:datatype rdf:langString ] ) ;
         sh:minLength 1 ;
-        sh:message "Instantiation must have a title"
+        sh:message "Instantiation must have a title (rico:title, or rico:name)"
     ] ;
 
     sh:property [
@@ -334,6 +358,7 @@
     # At least one of: carrier type, MIME type, content URL, or production
     # technique should be present — otherwise the Instantiation is a shell
     # with no way to identify what it actually carries.
+    sh:message "Instantiation must say what it is: rico:hasCarrierType, openricx:hasMimeType, rico:hasContentOfType or rico:productionTechnique" ;
     sh:or (
         [ sh:property [ sh:path rico:hasCarrierType ; sh:minCount 1 ] ]
         [ sh:property [ sh:path openricx:hasMimeType ; sh:minCount 1 ] ]
@@ -353,24 +378,30 @@
 # the ISDIAH-specific recommendations.
 
 :RepositoryShape a sh:NodeShape ;
-    sh:targetSubjectsOf rico:hasOrHadHolder ;
+    # The holder: the object of rico:hasOrHadHolder, or the subject of its inverse rico:isOrWasHolderOf. It had targeted the
+    # subjects of rico:hasOrHadHolder, which are records (4 Dec 2026, openric/spec#80).
+    sh:targetObjectsOf rico:hasOrHadHolder ;
+    sh:targetSubjectsOf rico:isOrWasHolderOf ;
     sh:name "Repository (ISDIAH) Recommendations" ;
-    sh:description "Custodial institutions that hold records. Applied to any subject of isOrHasCurrentCustodian." ;
+    sh:description "Custodial institutions that hold records: any object of rico:hasOrHadHolder or subject of rico:isOrWasHolderOf." ;
 
     sh:property [
         sh:path rico:identifier ;
+        sh:minCount 1 ;
         sh:severity sh:Warning ;
         sh:message "Repository should have an identifier (institution code)"
     ] ;
 
     sh:property [
         sh:path rico:history ;
+        sh:minCount 1 ;
         sh:severity sh:Info ;
         sh:message "Repository should describe its history / founding context"
     ] ;
 
     sh:property [
         sh:path rico:hasOrHadLocation ;
+        sh:minCount 1 ;
         sh:severity sh:Info ;
         sh:message "Repository should link to at least one Place"
     ] .
@@ -384,30 +415,31 @@
     sh:targetClass rico:Rule ;
     sh:name "Rule (Mandate / Legislation / Policy) Validation" ;
 
+    # A title, as rico:title or as rico:name, the wider property RiC-O 1.1 makes rico:title a sub-property of
+    # (29 Nov 2026: valid RiC-O written with rico:name only was refused). Servers SHOULD use rico:title.
+    # A rule with only a title is valid RiC-O: a missing rule type is a Warning below, never a Violation (4 Dec 2026, openric/spec#80;
+    # this shape had required a descriptive note or a rule type).
     sh:property [
-        sh:path rico:title ;
+        sh:path [ sh:alternativePath ( rico:title rico:name ) ] ;
         sh:minCount 1 ;
         sh:or ( [ sh:datatype xsd:string ] [ sh:datatype rdf:langString ] ) ;
         sh:minLength 1 ;
-        sh:message "Rule must have a title"
+        sh:message "Rule must have a title (rico:title, or rico:name)"
     ] ;
 
     sh:property [
         sh:path rico:hasOrHadRuleType ;
+        sh:minCount 1 ;
         sh:severity sh:Warning ;
         sh:message "Rule should have a rule type"
     ] ;
 
     sh:property [
         sh:path openricx:jurisdiction ;
+        sh:minCount 1 ;
         sh:severity sh:Info ;
         sh:message "Rule should specify the jurisdiction it applies to"
-    ] ;
-
-    sh:or (
-        [ sh:property [ sh:path openricx:descriptiveNote ; sh:minCount 1 ] ]
-        [ sh:property [ sh:path rico:hasOrHadRuleType ; sh:minCount 1 ] ]
-    ) .
+    ] .
 
 
 # ============================================================================
@@ -419,6 +451,7 @@
     sh:name "Function (ISDF) Validation" ;
 
     # Accept either rico:name (shorthand) OR rico:hasOrHadName (canonical)
+    sh:message "Function must have a name (rico:name, or rico:hasOrHadName)" ;
     sh:or (
         [ sh:property [ sh:path rico:name ; sh:minCount 1 ] ]
         [ sh:property [ sh:path rico:hasOrHadName ; sh:minCount 1 ] ]
@@ -426,12 +459,14 @@
 
     sh:property [
         sh:path rico:history ;
+        sh:minCount 1 ;
         sh:severity sh:Info ;
         sh:message "Function should have a history describing its origin and evolution"
     ] ;
 
     sh:property [
         sh:path rico:hasActivityType ;
+        sh:minCount 1 ;
         sh:severity sh:Info ;
         sh:message "Function should have a classification (ISDF 5.1.5), as rico:hasActivityType; rico:classification applies only to a Record Resource and is deprecated here from v0.61.0"
     ] .
@@ -441,15 +476,16 @@
 # RELATION VALIDATION
 # ============================================================================
 
+# Records and record sets only: a place's parent is a place, by rico:isOrWasPartOf (Authority and Context 3.2).
 :RelationConsistencyShape a sh:NodeShape ;
-    sh:targetSubjectsOf rico:isOrWasPartOf ;
+    sh:targetClass rico:Record, rico:RecordSet ;
     sh:name "Hierarchy Consistency" ;
 
     sh:property [
-        sh:path rico:isOrWasPartOf ;
+        sh:path [ sh:alternativePath ( rico:isOrWasIncludedIn rico:isOrWasPartOf ) ] ;
         sh:class rico:RecordSet ;
         sh:severity sh:Warning ;
-        sh:message "Parent (isOrWasPartOf target) should be a RecordSet"
+        sh:message "Parent (rico:isOrWasIncludedIn target) should be a RecordSet"
     ] .
 
 
@@ -457,14 +493,39 @@
     sh:targetSubjectsOf rico:hasCreator ;
     sh:name "Creator Link Validation" ;
 
+    # The agent classes Provenance and Event accepts; rico:Agent alone when the kind is not known (openric/spec#79).
     sh:property [
         sh:path rico:hasCreator ;
         sh:or (
             [ sh:class rico:Person ]
             [ sh:class rico:CorporateBody ]
             [ sh:class rico:Family ]
+            [ sh:class rico:Group ]
+            [ sh:class rico:Position ]
+            [ sh:class rico:Mechanism ]
+            [ sh:class rico:Agent ]
         ) ;
-        sh:message "Creator must be a Person, CorporateBody, or Family"
+        sh:message "Creator must be an Agent: rico:Person, rico:CorporateBody, rico:Family, rico:Group, rico:Position, rico:Mechanism or rico:Agent"
+    ] .
+
+
+:CreatorKindShape a sh:NodeShape ;
+    sh:targetObjectsOf rico:hasCreator ;
+    sh:name "Creator Kind" ;
+    sh:severity sh:Info ;
+    sh:sparql [
+        sh:message "Creator is typed only rico:Agent; give its kind (Person, CorporateBody, Family, Group or Position) where it is known" ;
+        sh:select """
+            PREFIX rico: <https://www.ica.org/standards/RiC/ontology#>
+            SELECT $this WHERE {
+                $this a rico:Agent .
+                FILTER NOT EXISTS {
+                    { $this a rico:Person } UNION { $this a rico:CorporateBody } UNION
+                    { $this a rico:Family } UNION { $this a rico:Group } UNION
+                    { $this a rico:Position } UNION { $this a rico:Mechanism }
+                }
+            }
+        """
     ] .
 
 
@@ -498,3 +559,39 @@
 # They require the full RiC-O graph to be loaded and produce false positives
 # on single-entity API responses. Load them only when validating a whole
 # triple store.
+
+# openric/spec#78: RiC-O 1.1 gives rico:hasDocumentaryFormType the domain Record or Record Part. On anything else, a Record
+# Set above all, it is outside the ontology. A Warning from v0.62.0; a Violation after the deprecation period.
+:DocumentaryFormTypeDomainShape a sh:NodeShape ;
+    sh:targetSubjectsOf rico:hasDocumentaryFormType ;
+    sh:name "Documentary form type domain" ;
+    sh:severity sh:Warning ;
+    sh:or ( [ sh:class rico:Record ] [ sh:class rico:RecordPart ] ) ;
+    sh:message "rico:hasDocumentaryFormType applies to a Record or Record Part (RiC-O 1.1 domain), not to this node" .
+
+# The three forms deprecated in v0.61.0 (the RiC-AG disposition table, D-1 to D-3), Warnings in v0.62.0, removed in v0.63.0:
+# a server that still sends one fails.
+:ConditionsOfAccessDomainShape a sh:NodeShape ;
+    sh:targetSubjectsOf rico:conditionsOfAccess ;
+    sh:name "Conditions of access domain (removed form)" ;
+    sh:severity sh:Violation ;
+    sh:or ( [ sh:class rico:Record ] [ sh:class rico:RecordSet ] [ sh:class rico:RecordPart ] [ sh:class rico:RecordResource ] [ sh:class rico:Instantiation ] ) ;
+    sh:message "rico:conditionsOfAccess applies to a Record Resource or Instantiation; on a repository use rico:isOrWasRegulatedBy a rico:Rule of type access-rule. Removed in v0.63.0 (deprecated in v0.61.0)" .
+
+:ClassificationDomainShape a sh:NodeShape ;
+    sh:targetSubjectsOf rico:classification ;
+    sh:name "Classification domain (removed form)" ;
+    sh:severity sh:Violation ;
+    sh:or ( [ sh:class rico:Record ] [ sh:class rico:RecordSet ] [ sh:class rico:RecordPart ] [ sh:class rico:RecordResource ] ) ;
+    sh:message "rico:classification applies to a Record Resource; on a function use rico:hasActivityType a rico:ActivityType. Removed in v0.63.0 (deprecated in v0.61.0)" .
+
+:AuthorizingMandateTextShape a sh:NodeShape ;
+    sh:targetSubjectsOf rico:authorizingMandate ;
+    sh:name "Authorizing mandate as text (removed form)" ;
+    sh:severity sh:Violation ;
+    sh:property [
+        sh:path rico:authorizingMandate ;
+        sh:nodeKind sh:Literal ;
+        sh:severity sh:Violation ;
+        sh:message "rico:authorizingMandate is text; link a rico:Mandate by rico:authorizedBy. A node here was removed in v0.63.0 (deprecated in v0.61.0)"
+    ] .

@@ -1,0 +1,72 @@
+# RelaRiC - contact types.
+# Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
+# SPDX-License-Identifier: AGPL-3.0-or-later
+#
+# What a contact point is for: an office, a reading room, a home or a postal address.
+
+@prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix v:       <https://workspace.openric.org/vocab/contact-type/> .
+
+v: a skos:ConceptScheme ;
+    dcterms:title "RelaRiC Contact Types"@en ;
+    dcterms:description "What a contact point is for: an office, a reading room, a home or a postal address."@en ;
+    dcterms:issued "2026-12-21"^^xsd:date ;
+    skos:hasTopConcept v:main-office, v:branch, v:reading-room, v:work, v:home, v:postal, v:billing, v:other .
+
+v:main-office a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Main office"@en, "Hoofkantoor"@af ;
+    skos:scopeNote "Not a RiC-O term: kept with the contact point, for the staff who use it."@en ;
+    skos:definition "The address an institution gives first."@en .
+
+v:branch a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Branch"@en, "Tak"@af ;
+    skos:scopeNote "Not a RiC-O term: kept with the contact point, for the staff who use it."@en ;
+    skos:definition "A branch or another site."@en .
+
+v:reading-room a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Reading room"@en, "Leeskamer"@af ;
+    skos:scopeNote "Not a RiC-O term: kept with the contact point, for the staff who use it."@en ;
+    skos:definition "Where readers are received."@en .
+
+v:work a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Work"@en, "Werk"@af ;
+    skos:scopeNote "Not a RiC-O term: kept with the contact point, for the staff who use it."@en ;
+    skos:definition "Where a person can be reached at work."@en .
+
+v:home a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Home"@en, "Huis"@af ;
+    skos:scopeNote "Not a RiC-O term: kept with the contact point, for the staff who use it."@en ;
+    skos:definition "Where a person can be reached at home."@en .
+
+v:postal a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Postal address"@en, "Posadres"@af ;
+    skos:scopeNote "Not a RiC-O term: kept with the contact point, for the staff who use it."@en ;
+    skos:definition "An address for post only."@en .
+
+v:billing a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Billing"@en, "Fakturering"@af ;
+    skos:scopeNote "Not a RiC-O term: kept with the contact point, for the staff who use it."@en ;
+    skos:definition "Where invoices go."@en .
+
+v:other a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Other"@en, "Ander"@af ;
+    skos:scopeNote "Not a RiC-O term: kept with the contact point, for the staff who use it."@en ;
+    skos:definition "Any other contact; its label says what it is."@en .

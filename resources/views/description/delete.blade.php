@@ -8,7 +8,11 @@
     @if($errors->any())<div class="error" role="alert">@foreach($errors->all() as $e)<p>{{ $e }}</p>@endforeach</div>@endif
     <p>{{ __('This :kind is marked deleted: it leaves every list and page, and its persistent IRI is kept, so nothing that cites it breaks. The audit log keeps everything it held.', ['kind' => __(\App\Relations\EntityKinds::noun($entity))]) }} <code>{{ $entity->iri }}</code></p>
     @if($blockers)
-        <div class="error" role="alert">@foreach($blockers as $blocker)<p>{{ $blocker }}</p>@endforeach</div>
+        <div class="error" role="alert">@foreach($blockers as $blocker)<p>{{ $blocker }}</p>@endforeach
+            @if($inTheWay->isNotEmpty())<ul>@foreach($inTheWay->take(100) as $item)<li><a href="{{ \App\Relations\EntityKinds::route($item) }}">{{ \App\Relations\EntityKinds::label($item) }}</a></li>@endforeach</ul>
+            @if($inTheWay->count() > 100)<p>{{ __('and :count more', ['count' => $inTheWay->count() - 100]) }}</p>@endif @endif
+        </div>
+        <p><button type="button" disabled aria-describedby="delete-why">{{ __('Delete :name', ['name' => $name]) }}</button> <small id="delete-why">{{ __('The button works once nothing above stands in the way.') }}</small></p>
     @else
         @if($consequences['relations'] || $consequences['evidence'])
             <p>{{ __('Removed with it:') }}

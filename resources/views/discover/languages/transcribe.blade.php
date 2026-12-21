@@ -11,8 +11,7 @@
     <form method="post" action="{{ route('discover.transcribe.store', $unit->id) }}">@csrf
         <div style="position: absolute; left: -10000px" aria-hidden="true"><label for="lt-website">Website</label><input id="lt-website" name="website" tabindex="-1" autocomplete="off"></div>
         <p><label for="lt-type">{{ __('Kind of contribution') }}</label> <select id="lt-type" name="type">@foreach($types as $t)<option value="{{ $t->notation }}" @selected(old('type') === $t->notation)>{{ $t->label($lang) }}</option>@endforeach</select>
-            <label for="lt-language">{{ __('Language') }}</label> <input id="lt-language" name="language" maxlength="35" size="6" list="lt-languages" value="{{ old('language', $language) }}">
-            <datalist id="lt-languages">@foreach($languages as $l)<option value="{{ $l['code'] }}">{{ $l['label'] }}</option>@endforeach</datalist></p>
+            <label for="lt-language">{{ __('Language') }}</label> <select id="lt-language" name="language">@unless(old('language', $language))<option value="">{{ __('Choose a language') }}</option>@endunless @foreach(array_replace(array_column($languages, 'label', 'code'), ...array_values(array_filter(\App\Support\InterfaceLanguages::choices()))) as $code => $label)<option value="{{ $code }}" @selected((string) $code === old('language', $language))>{{ $label }}</option>@endforeach</select></p>
         <p><label for="lt-body">{{ __('Your text') }}</label><br><textarea id="lt-body" name="body" required rows="10" cols="80">{{ old('body') }}</textarea></p>
         <p><label for="lt-source">{{ __('Source or attribution (optional)') }}</label> <input id="lt-source" name="source" maxlength="512" value="{{ old('source') }}"></p>
         <p><label for="lt-name">{{ __('Your name (optional)') }}</label> <input id="lt-name" name="contributor_name" maxlength="255" value="{{ old('contributor_name') }}">

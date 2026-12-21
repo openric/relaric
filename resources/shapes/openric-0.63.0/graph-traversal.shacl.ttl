@@ -53,6 +53,7 @@
     sh:targetSubjectsOf rico:hasCreator ;
     sh:name "Creator Link Validation" ;
 
+    # The agent classes Provenance and Event accepts; rico:Agent alone when the kind is not known (openric/spec#79).
     sh:property [
         sh:path rico:hasCreator ;
         sh:or (
@@ -62,8 +63,29 @@
             [ sh:class rico:Group ]
             [ sh:class rico:Position ]
             [ sh:class rico:Mechanism ]
+            [ sh:class rico:Agent ]
         ) ;
-        sh:message "Creator must be a Person, CorporateBody, or Family"
+        sh:message "Creator must be an Agent: rico:Person, rico:CorporateBody, rico:Family, rico:Group, rico:Position, rico:Mechanism or rico:Agent"
+    ] .
+
+
+:CreatorKindShape a sh:NodeShape ;
+    sh:targetObjectsOf rico:hasCreator ;
+    sh:name "Creator Kind" ;
+    sh:severity sh:Info ;
+    sh:sparql [
+        sh:message "Creator is typed only rico:Agent; give its kind (Person, CorporateBody, Family, Group or Position) where it is known" ;
+        sh:select """
+            PREFIX rico: <https://www.ica.org/standards/RiC/ontology#>
+            SELECT $this WHERE {
+                $this a rico:Agent .
+                FILTER NOT EXISTS {
+                    { $this a rico:Person } UNION { $this a rico:CorporateBody } UNION
+                    { $this a rico:Family } UNION { $this a rico:Group } UNION
+                    { $this a rico:Position } UNION { $this a rico:Mechanism }
+                }
+            }
+        """
     ] .
 
 

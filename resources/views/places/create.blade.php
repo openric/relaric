@@ -10,8 +10,8 @@
         @if($parent)<input type="hidden" name="parent" value="{{ $parent->id }}">@endif
         <label for="name">{{ __('Authorised form of name') }}</label> @include('description._ric', ['term' => 'rico:PlaceName'])
         <input id="name" name="name" required maxlength="1024" value="{{ old('name') }}">
-        <label for="language">{{ __('Language of the name (BCP 47, e.g. en, af)') }}</label> @include('description._ric', ['term' => 'xml:lang'])
-        <input id="language" name="language" required value="{{ old('language', 'en') }}">
+        <label for="language">{{ __('Language of the name') }}</label> @include('description._ric', ['term' => 'xml:lang'])
+        @include('description._language-select', ['id' => 'language', 'name' => 'language', 'value' => old('language', 'en')])
         <button type="submit">{{ __('Create place') }}</button>
     </form>
 @endsection

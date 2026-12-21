@@ -10,8 +10,8 @@
         <label for="name">{{ __('Name') }}</label> @include('description._ric', ['term' => 'rico:Name'])
         <input id="name" name="name" required maxlength="1024" value="{{ old('name') }}" aria-describedby="name-help">
         <small id="name-help">{{ __('What its label says, such as "Box 12" or "Map drawer 3".') }}</small>
-        <label for="language">{{ __('Language of the name (BCP 47, e.g. en, af)') }}</label> @include('description._ric', ['term' => 'xml:lang'])
-        <input id="language" name="language" required value="{{ old('language', 'en') }}">
+        <label for="language">{{ __('Language of the name') }}</label> @include('description._ric', ['term' => 'xml:lang'])
+        @include('description._language-select', ['id' => 'language', 'name' => 'language', 'value' => old('language', 'en')])
         @include('storage._type-field', ['types' => $types, 'current' => null])
         <label for="identifier">{{ __('Identifier') }}</label> @include('description._ric', ['term' => 'rico:Identifier'])
         <input id="identifier" name="identifier" maxlength="255" value="{{ old('identifier') }}">

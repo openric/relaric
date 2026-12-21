@@ -1,0 +1,84 @@
+# Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
+# SPDX-License-Identifier: AGPL-3.0-or-later
+#
+# OpenRiC SHACL shapes — always-on
+# ================================
+# Cross-cutting shapes that apply regardless of which conformance profile
+# a server claims. Load alongside any profile-scoped shape file.
+#
+# Shapes in this file:
+#   - DateRangeShape        — structural validation of openricx:DateRange (used
+#                             by Records, Agents, Activities, Rules, …)
+#
+# Usage (combined with a profile file):
+#   pyshacl -s always-on.shacl.ttl -s core-discovery.shacl.ttl \
+#           -d data.jsonld -f human
+
+@prefix sh:   <http://www.w3.org/ns/shacl#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+@prefix rico: <https://www.ica.org/standards/RiC/ontology#> .
+@prefix openricx: <https://openric.org/ns/ext/v1#> .
+@prefix :     <https://openric.org/shapes#> .
+
+
+:DateRangeShape a sh:NodeShape ;
+    sh:targetClass openricx:DateRange ;
+    sh:name "DateRange Validation" ;
+
+    sh:or (
+        [ sh:property [ sh:path rico:beginningDate ; sh:minCount 1 ] ]
+        [ sh:property [ sh:path rico:endDate ; sh:minCount 1 ] ]
+        [ sh:property [ sh:path rico:expressedDate ; sh:minCount 1 ] ]
+    ) ;
+
+    sh:property [
+        sh:path rico:beginningDate ;
+        sh:maxCount 1 ;
+        sh:pattern "^\\d{4}(-\\d{2}(-\\d{2})?)?$" ;
+        sh:severity sh:Warning ;
+        sh:message "Beginning date should be in ISO format (YYYY, YYYY-MM, or YYYY-MM-DD)"
+    ] ;
+
+    sh:property [
+        sh:path rico:endDate ;
+        sh:maxCount 1 ;
+        sh:pattern "^\\d{4}(-\\d{2}(-\\d{2})?)?$" ;
+        sh:severity sh:Warning ;
+        sh:message "End date should be in ISO format"
+    ] .
+
+# openric/spec#78: RiC-O 1.1 gives rico:hasDocumentaryFormType the domain Record or Record Part. On anything else, a Record
+# Set above all, it is outside the ontology. A Warning from v0.62.0; a Violation after the deprecation period.
+:DocumentaryFormTypeDomainShape a sh:NodeShape ;
+    sh:targetSubjectsOf rico:hasDocumentaryFormType ;
+    sh:name "Documentary form type domain" ;
+    sh:severity sh:Warning ;
+    sh:or ( [ sh:class rico:Record ] [ sh:class rico:RecordPart ] ) ;
+    sh:message "rico:hasDocumentaryFormType applies to a Record or Record Part (RiC-O 1.1 domain), not to this node" .
+
+# The three forms deprecated in v0.61.0 (the RiC-AG disposition table, D-1 to D-3), Warnings in v0.62.0, removed in v0.63.0:
+# a server that still sends one fails.
+:ConditionsOfAccessDomainShape a sh:NodeShape ;
+    sh:targetSubjectsOf rico:conditionsOfAccess ;
+    sh:name "Conditions of access domain (removed form)" ;
+    sh:severity sh:Violation ;
+    sh:or ( [ sh:class rico:Record ] [ sh:class rico:RecordSet ] [ sh:class rico:RecordPart ] [ sh:class rico:RecordResource ] [ sh:class rico:Instantiation ] ) ;
+    sh:message "rico:conditionsOfAccess applies to a Record Resource or Instantiation; on a repository use rico:isOrWasRegulatedBy a rico:Rule of type access-rule. Removed in v0.63.0 (deprecated in v0.61.0)" .
+
+:ClassificationDomainShape a sh:NodeShape ;
+    sh:targetSubjectsOf rico:classification ;
+    sh:name "Classification domain (removed form)" ;
+    sh:severity sh:Violation ;
+    sh:or ( [ sh:class rico:Record ] [ sh:class rico:RecordSet ] [ sh:class rico:RecordPart ] [ sh:class rico:RecordResource ] ) ;
+    sh:message "rico:classification applies to a Record Resource; on a function use rico:hasActivityType a rico:ActivityType. Removed in v0.63.0 (deprecated in v0.61.0)" .
+
+:AuthorizingMandateTextShape a sh:NodeShape ;
+    sh:targetSubjectsOf rico:authorizingMandate ;
+    sh:name "Authorizing mandate as text (removed form)" ;
+    sh:severity sh:Violation ;
+    sh:property [
+        sh:path rico:authorizingMandate ;
+        sh:nodeKind sh:Literal ;
+        sh:severity sh:Violation ;
+        sh:message "rico:authorizingMandate is text; link a rico:Mandate by rico:authorizedBy. A node here was removed in v0.63.0 (deprecated in v0.61.0)"
+    ] .

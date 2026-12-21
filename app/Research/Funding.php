@@ -24,6 +24,7 @@ use App\Models\ResearchGrantDraft;
 use App\Models\ResearchProject;
 use App\Models\ResearchTemplateSection;
 use App\Models\User;
+use App\Support\Currency;
 use App\Support\Vocab;
 use Illuminate\Support\Collection;
 use Illuminate\Support\Facades\DB;
@@ -54,9 +55,10 @@ class Funding
             throw new InvalidArgumentException(__('The end date comes before the start.'));
         }
         $dmp = ($data['dmp_id'] ?? '') ? $project->dmps()->whereKey($data['dmp_id'])->value('id') ?? throw new InvalidArgumentException(__('That plan is not of this project.')) : null;
+        $currency = Currency::of($data['currency'] ?? null, $amount !== null, $project->institution_id);
         $fields = ['title' => mb_substr(trim($data['title']), 0, 512), 'funder_name' => mb_substr(trim($data['funder_name']), 0, 512),
             'funder_type_id' => $this->concept('funder-type', (string) ($data['funder_type'] ?? 'other')), 'award_reference' => trim((string) ($data['award_reference'] ?? '')) ?: null,
-            'amount' => $amount, 'currency_id' => $this->concept('currency', strtoupper((string) ($data['currency'] ?? config('workspace.currency', 'ZAR')))),
+            'amount' => $amount, 'currency_id' => $currency === null ? null : $this->concept('currency', $currency),
             'status_id' => $this->concept('funding-status', (string) ($data['status'] ?? 'applied')), 'start_date' => $start, 'end_date' => $end,
             'notes' => trim((string) ($data['notes'] ?? '')) ?: null, 'dmp_id' => $dmp];
 
@@ -96,7 +98,7 @@ class Funding
         $totals = [];
         foreach ($records as $r) {
             if ($r->amount !== null && in_array($r->status->notation, self::AWARDED, true)) {
-                $code = $r->currency->notation;
+                $code = $r->currency?->notation ?? '';
                 $totals[$code] ??= ['cents' => 0, 'count' => 0];
                 $totals[$code] = ['cents' => $totals[$code]['cents'] + self::cents((string) $r->amount), 'count' => $totals[$code]['count'] + 1];
             }

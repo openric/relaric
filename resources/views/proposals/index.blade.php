@@ -55,7 +55,7 @@
                             @endif
                         </label>
                         @if(in_array($k, ['value', 'transcript', 'date', 'agent', 'place'], true))
-                            <label>{{ __('Language') }} <input name="language" value="{{ $p->language ?? $p->record->originalLanguage('title') }}" size="8"></label>
+                            <label>{{ __('Language') }} @include('description._language-select', ['id' => null, 'name' => 'language', 'value' => $p->language ?? $p->record->originalLanguage('title'), 'optional' => true])</label>
                         @endif
                         @if($k === 'date')
                             <label>{{ __('Normalised (EDTF, optional)') }} <input name="normalized" placeholder="{{ __('such as 1901-05-03') }}" size="16"></label>

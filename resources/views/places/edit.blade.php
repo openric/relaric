@@ -8,8 +8,8 @@
     <form method="post" action="{{ route('places.update', $place) }}">
         @csrf
         @if($errors->any())<div class="error" role="alert">@foreach($errors->all() as $e)<p>{{ $e }}</p>@endforeach</div>@endif
-        <label for="language">{{ __('Language of these values (BCP 47)') }}</label> @include('description._ric', ['term' => 'xml:lang'])
-        <input id="language" name="language" required value="{{ old('language', $language) }}">
+        <label for="language">{{ __('Language of these values') }}</label> @include('description._ric', ['term' => 'xml:lang'])
+        @include('description._language-select', ['id' => 'language', 'name' => 'language', 'value' => old('language', $language)])
         @include('description._fields', ['subject' => $place, 'standard' => \App\Description\Elements::PLACE, 'language' => $language])
         <fieldset style="margin-top: 1.5rem; border: 1px solid var(--line); padding: 0 1rem 1rem">
             <legend><strong>{{ __('Type and location') }}</strong></legend>

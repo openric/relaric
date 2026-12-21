@@ -19,6 +19,7 @@
                             <li><a href="{{ route('account.profile') }}" @if(request()->routeIs('account.profile')) aria-current="page" @endif>{{ __('Profile') }}</a></li>
                             <li><a href="{{ route('jobs.index') }}" @if(request()->routeIs('jobs.*')) aria-current="page" @endif>{{ __('Jobs') }}</a></li>
                             <li><a href="{{ route('favourites.index') }}" @if(request()->routeIs('favourites.*')) aria-current="page" @endif>{{ __('Favourites') }}</a></li>
+                            <li><a href="{{ route('feedback.create') }}" @if(request()->routeIs('feedback.create')) aria-current="page" @endif>{{ __('Give feedback') }}</a></li>
                             <li><a href="{{ route('access-requests.mine') }}" @if(request()->routeIs('access-requests.mine')) aria-current="page" @endif>{{ __('My access requests') }}</a></li>
                             @if(auth()->user()->mayAnywhere('review-access-requests', 'description'))<li><a href="{{ route('access-requests.index') }}" @if(request()->routeIs('access-requests.index')) aria-current="page" @endif>{{ __('Access requests') }}</a></li>@endif
                             <li><a href="{{ route('clearance.request') }}" @if(request()->routeIs('clearance.request')) aria-current="page" @endif>{{ __('Access to a classified record') }}</a></li>

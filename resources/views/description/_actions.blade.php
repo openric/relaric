@@ -14,11 +14,13 @@
     @if(auth()->user()->may('delete', $deletable['permission'], $subject))
         <a href="{{ route('deletion.confirm', [$deletable['segment'], $subject->getKey()]) }}" class="button-secondary button-danger">{{ __('Delete') }}</a>
     @endif
+    {{-- The languages to be had: those the description is not in yet, and for an account that may only translate, its own. --}}
+    @php($translatable = auth()->user()->may('update', $deletable['permission'], $subject) ? null : app(\App\Access\AccessControl::class)->translationLanguages(auth()->user()))
     <details class="more">
         <summary class="button-tertiary">{{ __('Translate') }}</summary>
         <ul><li style="padding: .5rem .75rem !important"><form method="get" action="{{ route($editRoute, $subject) }}">
-            <label for="translate-language" style="margin-top: 0">{{ __('Add a translation in (BCP 47, e.g. af, fr)') }}</label>
-            <input id="translate-language" name="language" required pattern="[a-z]{2,3}(-[A-Za-z0-9]{2,8})*" style="max-width: 8rem">
+            <label for="translate-language" style="margin-top: 0">{{ __('Add a translation in') }}</label>
+            @include('description._language-select', ['id' => 'translate-language', 'name' => 'language', 'value' => '', 'only' => $translatable, 'skip' => $subject->languages()])
             <button type="submit" class="button" style="margin-top: .5rem">{{ __('Translate') }}</button>
         </form></li></ul>
     </details>

@@ -33,11 +33,13 @@ The list of archival descriptions, at `/records`, shows as:
 
 - a **list**, one unit a line with its level, reference code, dates, extent and a summary of its scope;
 - a **table**, one unit a row;
-- **cards**, a tile for each unit with its first thumbnail.
+- **cards**, a tile for each unit.
+
+Each shows the unit's first thumbnail. A unit without one of its own, such as a fonds, shows the first from the units inside it, unless **View children as compound?** is No. Only a picture you may see is shown.
 
 It sorts by title, reference code, last change, earliest date or latest date, in either direction. Units without dates come last when sorting by date.
 
-On the **Display** page the institution sets the view, the sort and its direction, how many units a page (10 to 200), and whether the table and the cards show images. **Each account may set its own** lets staff override these. Untick it and every account browses as the institution does.
+On the **Display** page the institution sets the view, the sort and its direction, how many units a page (10 to 200), and whether thumbnails show. **Each account may set its own** lets staff override these. Untick it and every account browses as the institution does.
 
 Under the list, **How I browse** saves your own view, sort, direction, page size and images, and **Browse as the institution does** removes them again. The filters at the top of the page still change one list without saving anything.
 

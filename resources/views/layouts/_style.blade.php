@@ -359,6 +359,15 @@
         .site-footer ul { list-style: none; margin: 0; padding: 0; }
         .site-footer li { margin: 0 0 .45rem; }
         .site-footer-name { margin: 0 0 .4rem; font-family: var(--serif); font-weight: 600; font-size: 1.15rem; color: var(--ink); }
+        .side-tabs { display: flex; justify-content: center; gap: .6rem; padding: 0 1rem 1.2rem; }
+        .side-tabs a { background: #10373e; color: #fff !important; font-size: .8rem; font-weight: 600; letter-spacing: .02em; text-decoration: none !important; padding: .45rem .9rem; border-radius: 6px; }
+        .side-tabs a.side-tab-favourites { background: #653332; }
+        .side-tabs a:hover, .side-tabs a:focus-visible { text-decoration: underline !important; }
+        @media (min-width: 60rem) {
+            .side-tabs { position: fixed; left: 0; top: 50%; transform: translateY(-50%); z-index: 30; flex-direction: column; padding: 0; }
+            .side-tabs a { writing-mode: vertical-rl; transform: rotate(180deg); border-radius: 6px 0 0 6px; padding: .8rem .28rem; line-height: 1.2; min-width: 24px; box-shadow: -2px 0 8px rgba(0, 0, 0, .15); }
+        }
+        .site-footer-base p { margin: 0 0 .5rem; }
         .site-footer-base { max-width: 1180px; margin: 0 auto; padding: .9rem 1.4rem 1.8rem; border-top: 1px solid var(--line); font-size: .86rem; color: var(--muted); }
 
         /* The dashboard's figures, and a line of a list with its date on the right. */

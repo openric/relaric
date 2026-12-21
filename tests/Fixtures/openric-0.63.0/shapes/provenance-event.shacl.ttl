@@ -106,6 +106,7 @@
 
     sh:property [
         sh:path rico:hasOrHadParticipant ;
+        sh:minCount 1 ;
         sh:severity sh:Warning ;
         sh:message "Accumulation-typed rico:Activity SHOULD name the accumulating agent via rico:hasOrHadParticipant"
     ] .
@@ -124,6 +125,7 @@
 
     sh:property [
         sh:path rico:hasActivityType ;
+        sh:minCount 1 ;
         sh:severity sh:Warning ;
         sh:message "rico:Activity SHOULD carry an activity type so consumers can dispatch on custody / publication / reproduction etc."
     ] .
@@ -144,9 +146,12 @@
             [ sh:class rico:Person ]
             [ sh:class rico:CorporateBody ]
             [ sh:class rico:Family ]
+            [ sh:class rico:Group ]
+            [ sh:class rico:Position ]
+            [ sh:class rico:Mechanism ]
             [ sh:class rico:Agent ]
         ) ;
-        sh:message "rico:hasOrHadParticipant target MUST be a Person, CorporateBody, Family, or Agent"
+        sh:message "rico:hasOrHadParticipant target MUST be a Person, CorporateBody, Family, Group, Position, Mechanism or Agent (each RiC-O 1.1 agent class is listed, so the check does not depend on the class hierarchy being loaded)"
     ] .
 
 

@@ -28,6 +28,7 @@ use App\Models\VendorTransactionAttachment;
 use App\Models\VendorTransactionHistory;
 use App\Models\VendorTransactionItem;
 use App\Relations\EntityKinds;
+use App\Support\Currency;
 use App\Support\Vocab;
 use Carbon\CarbonImmutable;
 use Illuminate\Support\Collection;
@@ -133,8 +134,11 @@ class Vendors
             }
             $concept = $this->term('vendor-service-type', (string) $notation);
             $money = fn ($v) => ($v = trim((string) $v)) === '' ? null : (is_numeric($v) && $v >= 0 ? $v : throw new InvalidArgumentException(__('A rate is a positive amount.')));
-            VendorService::updateOrCreate(['vendor_id' => $vendor->id, 'service_type_id' => $concept->id], ['hourly_rate' => $money($rates['hourly_rate'] ?? ''),
-                'fixed_rate' => $money($rates['fixed_rate'] ?? ''), 'currency_id' => $this->term('currency', (string) ($rates['currency'] ?? 'ZAR'))->id,
+            $hourly = $money($rates['hourly_rate'] ?? '');
+            $fixed = $money($rates['fixed_rate'] ?? '');
+            $currency = Currency::of($rates['currency'] ?? null, $hourly !== null || $fixed !== null, $vendor->institution_id);
+            VendorService::updateOrCreate(['vendor_id' => $vendor->id, 'service_type_id' => $concept->id], ['hourly_rate' => $hourly,
+                'fixed_rate' => $fixed, 'currency_id' => $currency === null ? null : $this->term('currency', $currency)->id,
                 'is_preferred' => ! empty($rates['is_preferred']), 'notes' => ($n = trim((string) ($rates['notes'] ?? ''))) === '' ? null : $n]);
             $keep[] = $concept->id;
         }
@@ -211,7 +215,9 @@ class Vendors
             $out[$money] === null || (is_numeric($out[$money]) && $out[$money] >= 0) || throw new InvalidArgumentException(__('An amount is a positive number.'));
         }
 
-        return $out + ['currency_id' => $this->term('currency', (string) ($data['currency'] ?? $transaction?->currency?->notation ?? 'ZAR'))->id,
+        $currency = Currency::of($data['currency'] ?? $transaction?->currency?->notation, isset($out['estimated_cost']) || isset($out['actual_cost']) || isset($out['total_insured_value']));
+
+        return $out + ['currency_id' => $currency === null ? null : $this->term('currency', $currency)->id,
             'payment_status_id' => $this->term('vendor-payment-status', (string) ($data['payment_status'] ?? $transaction?->paymentStatus?->notation ?? 'pending'))->id,
             'insurance_arranged' => ! empty($data['insurance_arranged'])];
     }
@@ -330,6 +336,7 @@ class Vendors
         $year = VendorTransaction::where('institution_id', $institution->id)->where('request_date', '>=', now()->subMonths(12)->startOfMonth())->get();
 
         return ['vendors' => Vendor::where('institution_id', $institution->id)->count(),
+            'latest' => Vendor::where('institution_id', $institution->id)->with('agent.names.nameType', 'status.labels', 'vendorType.labels', 'services.serviceType.labels')->withExists('transactions')->latest()->limit(10)->get(),
             'byStatus' => VendorTransaction::where('institution_id', $institution->id)->select('status_id', DB::raw('count(*) as n'))->groupBy('status_id')->pluck('n', 'status_id'),
             'overdue' => $open->filter->overdue()->sortBy('expected_return_date')->values(), 'open' => $open->take(10),
             'months' => $year->groupBy(fn ($t) => $t->request_date->format('Y-m'))->sortKeys()->map(fn ($g) => ['count' => $g->count(), 'cost' => $g->sum(fn ($t) => (float) $t->actual_cost)])];

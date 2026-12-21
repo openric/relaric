@@ -5,8 +5,8 @@
 </select>
 <label for="{{ $prefix }}-value">{{ __('Name') }}</label> @include('description._ric', ['term' => 'rico:textualValue'])
 <input id="{{ $prefix }}-value" name="value" value="{{ $name?->value }}" required maxlength="2000">
-<label for="{{ $prefix }}-language">{{ __('Language (BCP 47)') }}</label> @include('description._ric', ['term' => 'xml:lang'])
-<input id="{{ $prefix }}-language" name="language" value="{{ $name?->language }}" required maxlength="35" placeholder="en">
+<label for="{{ $prefix }}-language">{{ __('Language') }}</label> @include('description._ric', ['term' => 'xml:lang'])
+@include('description._language-select', ['id' => $prefix.'-language', 'name' => 'language', 'value' => $name?->language])
 <label for="{{ $prefix }}-from">{{ __('Used from (EDTF, optional)') }}</label> @include('description._ric', ['term' => 'rico:usedFromDate'])
 <input id="{{ $prefix }}-from" name="used_from" value="{{ $from }}" maxlength="64" aria-describedby="{{ $prefix }}-used-help">
 <label for="{{ $prefix }}-to">{{ __('Used to (EDTF, optional)') }}</label> @include('description._ric', ['term' => 'rico:usedToDate'])

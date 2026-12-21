@@ -26,5 +26,5 @@
 <textarea id="{{ $prefix }}-description" name="description" rows="2" style="width: 100%; font: inherit; box-sizing: border-box">{{ $relation?->description }}</textarea>
 <label for="{{ $prefix }}-source">{{ __('Source of information (optional)') }}</label> @include('description._ric', ['term' => 'rico:relationSource'])
 <input id="{{ $prefix }}-source" name="source_of_information" value="{{ $relation?->source_of_information }}" maxlength="5000">
-<label for="{{ $prefix }}-language">{{ __('Language of the description and source (BCP 47)') }}</label> @include('description._ric', ['term' => 'xml:lang'])
-<input id="{{ $prefix }}-language" name="language" value="{{ $relation?->language }}" maxlength="35" placeholder="en">
+<label for="{{ $prefix }}-language">{{ __('Language of the description and source') }}</label> @include('description._ric', ['term' => 'xml:lang'])
+@include('description._language-select', ['id' => $prefix.'-language', 'name' => 'language', 'value' => $relation?->language, 'optional' => true])

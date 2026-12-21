@@ -14,8 +14,8 @@
         <select id="type" name="type" style="font: inherit; padding: .5rem">@foreach($types as $t)<option value="{{ $t->notation }}" @selected(old('type') === $t->notation)>{{ $t->label(\App\Support\Vocab::languages()) }}</option>@endforeach</select>
         <label for="title">{{ __('Title') }}</label> @include('description._ric', ['term' => 'rico:Title'])
         <input id="title" name="title" maxlength="2000" value="{{ old('title') }}">
-        <label for="language">{{ __('Language of the title (BCP 47, e.g. en, af)') }}</label> @include('description._ric', ['term' => 'xml:lang'])
-        <input id="language" name="language" required value="{{ old('language', 'en') }}">
+        <label for="language">{{ __('Language of the title') }}</label> @include('description._ric', ['term' => 'xml:lang'])
+        @include('description._language-select', ['id' => 'language', 'name' => 'language', 'value' => old('language', 'en')])
         <button type="submit">{{ __('Create agreement') }}</button>
     </form>
 @endsection

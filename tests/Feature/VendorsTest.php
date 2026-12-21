@@ -51,7 +51,7 @@ class VendorsTest extends TestCase
         config(['workspace.object_store' => $this->store]);
         $this->loadBundledVocabularies();
         app(SkosImporter::class)->import(file_get_contents(base_path('tests/Fixtures/role-type.ttl')));
-        $this->institution = Institution::create(['name' => 'Riverside Archives', 'base_iri' => 'https://archives.example.org']);
+        $this->institution = Institution::create(['name' => 'Riverside Archives', 'base_iri' => 'https://archives.example.org', 'currency' => 'ZAR']);
         app(RoleService::class)->seedDefaults($this->institution);
         $this->editor = app(AccountService::class)->create($this->institution, 'Editor', 'editor@example.org', 'correct horse battery staple');
         app(AccountService::class)->grantTemplateRole($this->editor, 'editor');
@@ -181,5 +181,17 @@ class VendorsTest extends TestCase
         $this->actingAs($contributor)->get(route('vendors.transaction', $work))->assertForbidden();
         $this->actingAs($contributor)->get(route('agents.show', $paper->agent))->assertOk()->assertDontSee($paper->vendor_code);
         $this->assertSame(1, VendorTransaction::count());
+    }
+
+    public function test_the_dashboard_and_the_list_offer_add_edit_and_delete(): void
+    {
+        $vendor = $this->vendor('Botha Binders');
+        foreach (['/vendors', '/vendors/list'] as $page) {
+            $this->actingAs($this->editor)->get($page)->assertOk()->assertSee('href="'.route('vendors.create').'" class="button"', false)
+                ->assertSee(route('vendors.edit', $vendor))->assertSee(route('vendors.request', $vendor));
+        }
+        $this->get('/vendors/list')->assertSee(route('vendors.destroy', $vendor));
+        $this->post(route('vendors.destroy', $vendor))->assertRedirect(route('vendors.list'));
+        $this->assertModelMissing($vendor);
     }
 }

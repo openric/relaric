@@ -323,7 +323,8 @@ class ImportTest extends TestCase
     {
         $reader = app(AccountService::class)->create($this->institution, 'Reader', 'reader@example.org', 'correct horse battery staple');
         $this->actingAs($reader)->get('/imports/new')->assertForbidden();
-        $this->actingAs($this->editor)->get('/imports/new')->assertOk()->assertSee('Upload and make a dry run');
+        $this->actingAs($this->editor)->get('/imports/new')->assertOk()->assertSee('Upload and make a dry run')
+            ->assertSee('<option value="en" selected>English (en)</option>', false)->assertSee('<option value="bg" >Bulgarian (bg)</option>', false)->assertSee('.ttl');
 
         $this->actingAs($this->editor)->post('/imports', ['file' => UploadedFile::fake()->createWithContent('a.csv', "title\n\xE9t\xE9"), 'format' => 'csv',
             'repository' => $this->holder->id, 'language' => 'en'])->assertSessionHasErrors('file');

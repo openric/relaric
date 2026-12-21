@@ -1,8 +1,10 @@
 {{-- RelaRiC - contact point form fields. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
-@php($labels = ['label' => 'Label, e.g. Reading room', 'contact_person' => 'Contact person', 'street_address' => 'Street address', 'city' => 'City', 'region' => 'Region', 'postal_code' => 'Postal code', 'country_code' => 'Country (ISO 3166-1 code, e.g. ZA)', 'telephone' => 'Telephone', 'fax' => 'Fax', 'email' => 'Email', 'website' => 'Website', 'latitude' => 'Latitude', 'longitude' => 'Longitude', 'note' => 'Note'])
+@php($labels = ['contact_type_id' => 'Contact type', 'title' => 'Title', 'cellphone' => 'Cellphone', 'label' => 'Label, e.g. Reading room', 'contact_person' => 'Contact person', 'street_address' => 'Street address', 'city' => 'City', 'region' => 'Region', 'postal_code' => 'Postal code', 'country_code' => 'Country (ISO 3166-1 code, e.g. ZA)', 'telephone' => 'Telephone', 'fax' => 'Fax', 'email' => 'Email', 'website' => 'Website', 'latitude' => 'Latitude', 'longitude' => 'Longitude', 'note' => 'Note'])
 @foreach(\App\Models\ContactPoint::FIELDS as $field)
-    <label for="{{ $prefix }}-{{ $field }}">{{ $labels[$field] }}</label> @include('description._ric', ['term' => null])
-    @if(in_array($field, ['street_address', 'note'], true))
+    <label for="{{ $prefix }}-{{ $field }}">{{ __($labels[$field]) }}</label> @include('description._ric', ['term' => null])
+    @if($field === 'contact_type_id')
+        @include('repositories._contact-type', ['id' => $prefix.'-contact_type_id', 'name' => 'contact_type_id', 'value' => $contact?->contact_type_id])
+    @elseif(in_array($field, ['street_address', 'note'], true))
         <textarea id="{{ $prefix }}-{{ $field }}" name="{{ $field }}" rows="2" style="width: 100%; font: inherit">{{ $contact?->$field }}</textarea>
     @else
         <input id="{{ $prefix }}-{{ $field }}" name="{{ $field }}" value="{{ $contact?->$field }}" @if($field === 'email') type="email" @elseif($field === 'website') type="url" @elseif(in_array($field, ['latitude', 'longitude'], true)) inputmode="decimal" @endif>

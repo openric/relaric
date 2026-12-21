@@ -30,8 +30,8 @@
             <label for="name">{{ __('Name') }}</label> @include('description._ric', ['term' => 'rico:PlaceName'])
             <input id="name" name="name" required maxlength="1024" value="{{ old('name') }}" aria-describedby="name-help">
             <small id="name-help">{{ __('Such as "Strongroom 2" or "Shelf 4".') }}</small>
-            <label for="language">{{ __('Language of the name (BCP 47)') }}</label> @include('description._ric', ['term' => 'xml:lang'])
-            <input id="language" name="language" required value="{{ old('language', 'en') }}">
+            <label for="language">{{ __('Language of the name') }}</label> @include('description._ric', ['term' => 'xml:lang'])
+            @include('description._language-select', ['id' => 'language', 'name' => 'language', 'value' => old('language', 'en')])
             <label for="type">{{ __('Storage place type') }}</label> @include('description._ric', ['term' => 'rico:hasOrHadPlaceType'])
             <select id="type" name="type" required style="font: inherit; padding: .5rem">
                 @foreach($types as $t)<option value="{{ $t->id }}" @selected(old('type') === $t->id)>{{ $t->anyLabel(['en']) }}</option>@endforeach

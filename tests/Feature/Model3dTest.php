@@ -136,7 +136,7 @@ class Model3dTest extends TestCase
     public function test_a_model_is_shown_as_its_institution_and_then_the_model_set_it(): void
     {
         $model = $this->model();
-        $this->assertSame(['0deg 75deg 105%', '#f5f5f5', 'floor'], [($s = app(ModelViews::class)->settings($model))['camera_orbit'], $s['background_color'], $s['ar_placement']]);
+        $this->assertSame(['0deg 75deg 105%', '#5b6470', 'floor'], [($s = app(ModelViews::class)->settings($model))['camera_orbit'], $s['background_color'], $s['ar_placement']]);
         $admin = app(AccountService::class)->create($this->institution, 'Admin', 'admin@museum.example.org', 'correct horse battery staple');
         app(AccountService::class)->grantTemplateRole($admin, 'administrator');
         $this->actingAs($admin)->post(route('models.defaults.save'), ['background_color' => '#10373e', 'auto_rotate' => '1'])->assertSessionHasNoErrors();

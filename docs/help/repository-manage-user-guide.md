@@ -34,7 +34,7 @@ The page follows the ISDIAH areas, numbered as ISDIAH numbers them, each field s
 | ISDIAH area | What you record |
 |---|---|
 | 5.1 Identity | Identifier, authorised and other forms of name, type |
-| 5.2 Contact | Contact points: address, telephone, e-mail, web and a contact person |
+| 5.2 Contact | Contact points: type, address, telephone, cellphone, e-mail, web and a contact person with their title |
 | 5.3 Description | History, geographical and cultural context, mandates, administrative structure, records management and collecting policies, buildings, holdings, finding aids |
 | 5.4 Access | Opening times, conditions of access, accessibility |
 | 5.5 Services | Research, reproduction and public areas |

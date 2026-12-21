@@ -25,9 +25,9 @@ use InvalidArgumentException;
 
 class ModelViews
 {
-    /** Heratio's defaults (object_3d_model and viewer_3d_settings), where neither the institution nor the model says. */
+    /** Heratio's defaults (object_3d_model and viewer_3d_settings), where neither the institution nor the model says; but its near-white background hid a pale model, and a slate shows pale and dark ones. */
     public const DEFAULTS = ['auto_rotate' => false, 'rotation_speed' => 30, 'camera_orbit' => '0deg 75deg 105%', 'min_camera_orbit' => null, 'max_camera_orbit' => null,
-        'field_of_view' => '30deg', 'exposure' => 1.0, 'shadow_intensity' => 1.0, 'shadow_softness' => 1.0, 'neutral_lighting' => true, 'background_color' => '#f5f5f5',
+        'field_of_view' => '30deg', 'exposure' => 1.0, 'shadow_intensity' => 1.0, 'shadow_softness' => 1.0, 'neutral_lighting' => true, 'background_color' => '#5b6470',
         'ar_enabled' => false, 'ar_fixed_scale' => false, 'ar_placement' => 'floor'];
 
     public const HOTSPOT_TYPES = Vocab::BASE.'hotspot-type/';

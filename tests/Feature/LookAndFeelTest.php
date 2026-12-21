@@ -78,9 +78,24 @@ class LookAndFeelTest extends TestCase
         preg_match('~<footer class="site-footer.*?</footer>~s', $this->actingAs($this->admin)->get('/')->getContent(), $footer);
         $this->assertMatchesRegularExpression('~Privacy notice.*Visiting the reading room~s', $footer[0]);
         $this->assertStringNotContainsString('Not in the footer', $footer[0]);
+        // Those most institutions need open with a text to start from.
+        $this->get(route('site.pages.create', ['slug' => 'data-protection']))->assertOk()->assertSee('GDPR, POPIA and others')->assertSee('[name and how to reach them]');
         $this->actingAs($this->admin)->post(route('site.pages.store'), ['slug' => 'x', 'title' => 'X', 'language' => 'en', 'footer_position' => 0])->assertSessionHasErrors('footer_position');
-        // About, which the footer always listed, starts in it.
+        // About starts in the footer.
         $this->actingAs($this->admin)->post(route('site.pages.store'), ['slug' => 'about', 'title' => 'About us', 'language' => 'en'])->assertRedirect();
         $this->assertSame(1, StaticPage::where('slug', 'about')->first()->footer_position);
+    }
+
+    public function test_feedback_hangs_at_the_side_of_every_page_and_favourites_for_who_is_signed_in(): void
+    {
+        $tabs = function (string $html): string {
+            preg_match('~<nav class="side-tabs.*?</nav>~s', $html, $found);
+
+            return $found[0] ?? '';
+        };
+        $visitor = $tabs($this->get('/discover')->assertOk()->getContent());
+        $this->assertStringContainsString(route('feedback.create'), $visitor);
+        $this->assertStringNotContainsString(route('favourites.index'), $visitor);
+        $this->assertStringContainsString(route('favourites.index'), $tabs($this->actingAs($this->admin)->get(route('site.pages'))->assertOk()->getContent()));
     }
 }

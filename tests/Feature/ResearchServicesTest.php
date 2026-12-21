@@ -66,7 +66,7 @@ class ResearchServicesTest extends TestCase
         config(['workspace.object_store' => $this->store]);
         $this->loadBundledVocabularies();
         app(SkosImporter::class)->import(file_get_contents(base_path('tests/Fixtures/role-type.ttl')));
-        $this->institution = Institution::create(['name' => 'Riverside Archives', 'base_iri' => 'https://archives.example.org']);
+        $this->institution = Institution::create(['name' => 'Riverside Archives', 'base_iri' => 'https://archives.example.org', 'currency' => 'ZAR']);
         app(RoleService::class)->seedDefaults($this->institution);
         foreach (['admin' => 'administrator', 'editor' => 'editor', 'reader' => 'signed-in'] as $who => $template) {
             $this->{$who} = app(AccountService::class)->create($this->institution, ucfirst($who), "$who@example.org", 'correct horse battery staple');

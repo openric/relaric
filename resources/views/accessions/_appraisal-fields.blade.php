@@ -9,7 +9,7 @@
 </select>
 <div style="display: flex; gap: .75rem; flex-wrap: wrap">
     <div><label for="{{ $p }}-value">{{ __('Monetary value') }}</label><input id="{{ $p }}-value" name="monetary_value" inputmode="decimal" style="max-width: 10rem" value="{{ $a?->monetary_value }}"></div>
-    <div><label for="{{ $p }}-currency">{{ __('Currency') }}</label><input id="{{ $p }}-currency" name="currency" maxlength="3" style="max-width: 5rem" value="{{ $a?->currency ?? 'ZAR' }}"></div>
+    <div><label for="{{ $p }}-currency">{{ __('Currency') }}</label>@include('description._currency-select', ['id' => $p.'-currency', 'name' => 'currency', 'value' => $a?->currency])</div>
     <div><label for="{{ $p }}-date">{{ __('Appraised on') }}</label><input id="{{ $p }}-date" name="appraised_on" type="date" value="{{ $a?->appraised_on?->format('Y-m-d') ?? now()->toDateString() }}"></div>
 </div>
 <label for="{{ $p }}-summary">{{ __('Summary') }}</label><textarea id="{{ $p }}-summary" name="summary" rows="2" style="width: 100%; font: inherit">{{ $a?->summary }}</textarea>

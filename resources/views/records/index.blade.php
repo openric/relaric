@@ -57,7 +57,8 @@
         @else
         <ul>
             @foreach($units as $unit)
-                <li><a href="{{ route('records.show', $unit) }}"><strong>{{ $unit->described('title', $lang) }}</strong></a>
+                <li style="display: flow-root">@if($file = $thumbnails[$unit->id] ?? null)<a href="{{ route('records.show', $unit) }}" tabindex="-1" aria-hidden="true"><img src="{{ route('files.show', $file) }}" alt="" loading="lazy" style="float: right; width: 7rem; height: 5.25rem; object-fit: cover; margin-left: 1rem; border-radius: 6px"></a>@endif
+                    <a href="{{ route('records.show', $unit) }}"><strong>{{ $unit->described('title', $lang) }}</strong></a>
                     @include('description._row-actions', ['entity' => $unit])
                     <span class="meta">{{ $meta($unit) }}</span>
                     <span class="meta">{{ collect([$unit->repository?->described('authorised-name', $lang), $unit->parent ? __('Part of :title', ['title' => $unit->parent->described('title', $lang)]) : null,
@@ -82,7 +83,7 @@
                 <label for="bs-sort">{{ __('Sort by') }}</label><select id="bs-sort" name="sort">@foreach($sorts as $o)<option value="{{ $o->notation }}" @selected($settings['sort'] === $o->notation)>{{ $o->label(\App\Support\Vocab::languages()) }}</option>@endforeach</select>
                 <label for="bs-direction">{{ __('Direction') }}</label><select id="bs-direction" name="direction">@foreach($directions as $o)<option value="{{ $o->notation }}" @selected($settings['direction'] === $o->notation)>{{ $o->label(\App\Support\Vocab::languages()) }}</option>@endforeach</select>
                 <label for="bs-per-page">{{ __('Units a page') }}</label><input id="bs-per-page" name="per_page" type="number" min="10" max="200" value="{{ $settings['per_page'] }}">
-                <label><input type="hidden" name="show_thumbnails" value="0"><input type="checkbox" name="show_thumbnails" value="1" style="width: auto" @checked($settings['show_thumbnails'])> {{ __('Show images in the table and the cards') }}</label>
+                <label><input type="hidden" name="show_thumbnails" value="0"><input type="checkbox" name="show_thumbnails" value="1" style="width: auto" @checked($settings['show_thumbnails'])> {{ __('Show thumbnails') }}</label>
                 <button type="submit">{{ __('Save as how I browse') }}</button>
                 @if($settings['own'])<button type="submit" name="reset" value="1">{{ __('Browse as the institution does') }}</button>@endif
             </form></details>

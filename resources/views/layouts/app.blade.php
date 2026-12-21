@@ -38,6 +38,7 @@
 <main id="content" tabindex="-1">
     @yield('content')
 </main>
+@include('layouts._side-tabs')
 @include('layouts._footer')
 @include('layouts._actions')
 </body>

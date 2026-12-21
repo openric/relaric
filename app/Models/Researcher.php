@@ -13,7 +13,7 @@ use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 use Illuminate\Database\Eloquent\Relations\HasMany;
 
-#[Fillable(['institution_id', 'user_id', 'title', 'first_name', 'last_name', 'phone', 'affiliation_id', 'institution', 'department', 'position', 'student_id', 'research_interests', 'current_project', 'orcid_id', 'researcher_id_wos', 'scopus_id', 'isni', 'researcher_type_id', 'id_type_id', 'id_number', 'id_verified', 'id_verified_by_id', 'id_verified_at', 'status_id', 'rejection_reason', 'approved_by_id', 'approved_at', 'expires_on', 'renewal_reminder_sent_at', 'notes', 'photo_file_id', 'card_number', 'card_issued_at'])]
+#[Fillable(['institution_id', 'user_id', 'title', 'first_name', 'last_name', 'phone', 'cellphone', 'affiliation_id', 'institution', 'department', 'position', 'student_id', 'research_interests', 'current_project', 'orcid_id', 'researcher_id_wos', 'scopus_id', 'isni', 'researcher_type_id', 'id_type_id', 'id_number', 'id_verified', 'id_verified_by_id', 'id_verified_at', 'status_id', 'rejection_reason', 'approved_by_id', 'approved_at', 'expires_on', 'renewal_reminder_sent_at', 'notes', 'photo_file_id', 'card_number', 'card_issued_at'])]
 class Researcher extends Model
 {
     use Audited, HasUuids;
@@ -22,7 +22,7 @@ class Researcher extends Model
 
     protected function casts(): array
     {
-        return ['phone' => 'encrypted', 'id_number' => 'encrypted', 'id_verified' => 'boolean', 'id_verified_at' => 'immutable_datetime', 'approved_at' => 'immutable_datetime', 'expires_on' => 'immutable_date', 'renewal_reminder_sent_at' => 'immutable_datetime', 'card_issued_at' => 'immutable_datetime'];
+        return ['phone' => 'encrypted', 'cellphone' => 'encrypted', 'id_number' => 'encrypted', 'id_verified' => 'boolean', 'id_verified_at' => 'immutable_datetime', 'approved_at' => 'immutable_datetime', 'expires_on' => 'immutable_date', 'renewal_reminder_sent_at' => 'immutable_datetime', 'card_issued_at' => 'immutable_datetime'];
     }
 
     public function user(): BelongsTo

@@ -12,7 +12,7 @@
     <form method="post" action="{{ route('federation.europeana.save') }}">@csrf
         <label for="eu-provider">{{ __('Data provider (empty: the institution\'s name)') }}</label><input id="eu-provider" name="europeana_data_provider" value="{{ $share->europeana_data_provider }}" placeholder="{{ $institution->name }}">
         <label for="eu-country">{{ __('Country') }}</label><input id="eu-country" name="europeana_country" value="{{ $share->europeana_country }}" placeholder="South Africa">
-        <label for="eu-lang">{{ __('Language (a BCP 47 tag)') }}</label><input id="eu-lang" name="europeana_language" value="{{ $share->europeana_language }}" placeholder="en">
+        <label for="eu-lang">{{ __('Language') }}</label>@include('description._language-select', ['id' => 'eu-lang', 'name' => 'europeana_language', 'value' => $share->europeana_language, 'optional' => true])
         <label for="eu-rights">{{ __('Default rights (a RightsStatements.org or Creative Commons address)') }}</label><input id="eu-rights" name="europeana_default_rights" value="{{ $share->europeana_default_rights }}" placeholder="{{ \App\Exchange\Edm::DEFAULT_RIGHTS }}">
         <button type="submit">{{ __('Save') }}</button></form>
     <form method="post" action="{{ route('federation.europeana.run') }}">@csrf

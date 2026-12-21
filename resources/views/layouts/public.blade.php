@@ -59,6 +59,7 @@
 <main id="content">
     @yield('content')
 </main>
+@include('layouts._side-tabs')
 @include('layouts._footer', ['institution' => $institution])
 @include('layouts._actions')
 </body>

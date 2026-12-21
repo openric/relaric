@@ -1,6 +1,6 @@
 # Security policy
 
-Version 1.0.0 was released on 15 December 2026. The releases before it (v0.0.x) were development releases. Every release runs as a public demonstration instance at [workspace.openric.org](https://workspace.openric.org) with a public API, so security problems in them are real and we want to hear about them.
+Version 1.0.0 was released on 15 December 2026. The releases before it (v0.0.x) were development releases. Every release runs as a public demonstration instance at [demo.relaric.com](https://demo.relaric.com) with a public API, so security problems in them are real and we want to hear about them.
 
 ## Reporting a vulnerability
 
@@ -15,7 +15,7 @@ We acknowledge reports within five working days and tell you what we intend to d
 
 ## Scope
 
-Covered: the code in this repository and the development instance at workspace.openric.org. The OpenRiC specification, the reference service, the viewer and the capture client are covered by [openric/spec SECURITY.md](https://github.com/openric/spec/blob/main/SECURITY.md).
+Covered: the code in this repository and the development instance at demo.relaric.com. The OpenRiC specification, the reference service, the viewer and the capture client are covered by [openric/spec SECURITY.md](https://github.com/openric/spec/blob/main/SECURITY.md).
 
 The development instance holds demonstration data only. Read-only checks against it are fine. Do not create, change or delete data there, do not run load or denial-of-service tests, and do not try to reach another institution's data or anything unpublished beyond what is needed to show that you can. To test writes, install RelaRiC yourself, or ask us for a disposable environment.
 

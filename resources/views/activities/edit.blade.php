@@ -8,8 +8,8 @@
     <form method="post" action="{{ route('activities.update', $activity) }}">
         @csrf
         @if($errors->any())<div class="error" role="alert">@foreach($errors->all() as $e)<p>{{ $e }}</p>@endforeach</div>@endif
-        <label for="language">{{ __('Language of these values (BCP 47)') }}</label> @include('description._ric', ['term' => 'xml:lang'])
-        <input id="language" name="language" required value="{{ old('language', $language) }}">
+        <label for="language">{{ __('Language of these values') }}</label> @include('description._ric', ['term' => 'xml:lang'])
+        @include('description._language-select', ['id' => 'language', 'name' => 'language', 'value' => old('language', $language)])
         @include('activities._type-field', ['types' => $types, 'current' => $activity->activity_type_id])
         <p><label><input type="checkbox" name="is_function" value="1" @checked(old('is_function', $activity->is_function))> {{ __('Described as a function (ISDF): a recurring business function, not an event') }}</label> @include('description._ric', ['term' => 'openricx:Function'])</p>
         @include('description._fields', ['subject' => $activity, 'standard' => \App\Description\Elements::ACTIVITY, 'language' => $language])

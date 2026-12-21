@@ -290,7 +290,8 @@ class InstantiationTest extends TestCase
         $this->actingAs($this->editor)->get("/instantiations/{$paper->id}/history")->assertOk()->assertSee('Water damage');
 
         // Deleting the unit waits for its instantiations.
-        $this->actingAs($this->editor)->get("/records/{$this->item->id}/delete")->assertSee('It has 2 instantiations; delete them first.');
+        $this->actingAs($this->editor)->get("/records/{$this->item->id}/delete")->assertSee('It has 2 instantiations; delete them first.')
+            ->assertSee('<li><a href="'.route('instantiations.show', $this->item->instantiations()->whereNull('deleted_at')->firstOrFail()).'">', false)->assertSee('The button works once nothing above stands in the way.');
         $other = app(RecordService::class)->create($this->institution, self::LEVEL.'item', 'Another', 'en', null, $this->item->repository, 'X');
         $this->assertThrows(fn () => DB::transaction(fn () => DB::table('instantiations')->where('id', $paper->id)->update(['record_resource_id' => $other->id])), QueryException::class);
 

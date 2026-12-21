@@ -24,6 +24,7 @@ use App\Models\User;
 use App\Relations\RelationService;
 use App\Retention\Declarations;
 use Illuminate\Database\Eloquent\Model;
+use Illuminate\Support\Collection;
 use Illuminate\Support\Facades\DB;
 use InvalidArgumentException;
 
@@ -58,6 +59,19 @@ class EntityDeletion
         }
 
         return $blockers;
+    }
+
+    /** @return Collection<int, Model> what stands in the way of deleting it: what is inside it or held by it, and a unit's instantiations */
+    public function inTheWay(Model $entity): Collection
+    {
+        $current = fn (string $class, string $column) => $class::where($column, $entity->getKey())->whereNull('deleted_at')->get();
+
+        return match (true) {
+            $entity instanceof RecordResource => $current(RecordResource::class, 'parent_id')->concat($current(Instantiation::class, 'record_resource_id')),
+            $entity instanceof Repository => $current(RecordResource::class, 'repository_id'),
+            $entity instanceof Place => $current(Place::class, 'parent_id'),
+            default => new Collection,
+        };
     }
 
     /** @return array{relations: int, evidence: int} what is removed with the entity */

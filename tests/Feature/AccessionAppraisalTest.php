@@ -97,6 +97,8 @@ class AccessionAppraisalTest extends TestCase
 
         $template = app(AccessionAppraisalService::class)->templates(Institution::firstOrFail())->sole();
         $this->actingAs($this->editor)->post("/accessions/{$accession->id}/appraisals", ['type' => 'archival', 'significance' => 'high', 'template' => $template->id,
+            'monetary_value' => '12 500.00', 'summary' => 'No currency'])->assertSessionHasErrors(); // no country's currency is assumed
+        $this->actingAs($this->editor)->post("/accessions/{$accession->id}/appraisals", ['type' => 'archival', 'significance' => 'high', 'template' => $template->id,
             'monetary_value' => '12 500.00', 'currency' => 'zar', 'summary' => 'Strong evidential value'])->assertSessionHasNoErrors();
         $appraisal = $accession->appraisals()->sole();
         $this->assertSame([7, 'pending', '12500.00', 'ZAR'], [$appraisal->criteria()->count(), $appraisal->recommendation->notation, $appraisal->monetary_value, $appraisal->currency]);

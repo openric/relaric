@@ -15,10 +15,13 @@ The screens are under **Manage**, **Vendors** (`/vendors`).
 
 ## Vendors
 
+**Add a vendor** is at the top of every vendor page. The dashboard shows the ten vendors added last and the **Vendors** list shows them all, each with **View**, **Edit**, **Request work** and **Delete**, as far as your account may. Deleting removes the vendor profile; the authority record stays. A vendor that has done work cannot be deleted: make it inactive instead.
+
 A vendor is a company, an individual, an institution or a government body, active, inactive, suspended or pending approval. For each, record:
 
 - its contact details and contacts;
 - the services it offers, such as conservation, restoration, framing, digitisation, photography, binding, cleaning, pest treatment, storage materials, transport, valuation, insurance, mounting, deacidification and encapsulation;
+- whether it is a preferred vendor, and whether it **meets local procurement requirements**. The second is worded for any country; an institution that works under a named scheme can put that name there with **Interface wording** (see [Translating descriptions and the interface](translation-user-guide.md));
 - its documents, such as a contract, an insurance certificate or a quote.
 
 **Services** (`/vendors/services`) lists the vendors by the service they offer.

@@ -10,8 +10,8 @@
     <form method="post" action="{{ route('accessions.store') }}">
         @csrf
         @if($errors->any())<div class="error" role="alert">@foreach($errors->all() as $e)<p>{{ $e }}</p>@endforeach</div>@endif
-        <label for="language">{{ __('Language of these values (BCP 47)') }}</label> @include('description._ric', ['term' => 'xml:lang'])
-        <input id="language" name="language" required value="{{ old('language', app()->getLocale()) }}">
+        <label for="language">{{ __('Language of these values') }}</label> @include('description._ric', ['term' => 'xml:lang'])
+        @include('description._language-select', ['id' => 'language', 'name' => 'language', 'value' => old('language', app()->getLocale())])
 
         <fieldset style="margin-top: 1.5rem; border: 1px solid var(--line); padding: 0 1rem 1rem">
             <legend><strong>{{ __('Basic info') }}</strong></legend>
@@ -47,9 +47,10 @@
             </div>
             <h3 style="font-size: 1rem">{{ __('Primary contact information') }}</h3>
             <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 0 1rem">
-                @foreach(['contact_person' => 'Contact person', 'telephone' => 'Telephone', 'fax' => 'Fax', 'email' => 'Email', 'website' => 'URL', 'street_address' => 'Street address',
+                <div><label for="dc-contact_type_id">{{ __('Contact type') }}</label>@include('repositories._contact-type', ['id' => 'dc-contact_type_id', 'name' => 'donor_contact[contact_type_id]', 'value' => old('donor_contact.contact_type_id')])</div>
+                @foreach(['title' => 'Title', 'contact_person' => 'Contact person', 'telephone' => 'Telephone', 'cellphone' => 'Cellphone', 'fax' => 'Fax', 'email' => 'Email', 'website' => 'URL', 'street_address' => 'Street address',
                     'region' => 'Region/province', 'country_code' => 'Country (two-letter code, such as ZA)', 'postal_code' => 'Postal code', 'city' => 'City', 'latitude' => 'Latitude',
-                    'longitude' => 'Longitude', 'label' => 'Contact type'] as $field => $text)
+                    'longitude' => 'Longitude'] as $field => $text)
                     <div><label for="dc-{{ $field }}">{{ __($text) }}</label><input id="dc-{{ $field }}" name="donor_contact[{{ $field }}]" value="{{ old('donor_contact.'.$field) }}"></div>
                 @endforeach
             </div>

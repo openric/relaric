@@ -1271,7 +1271,6 @@
     "Vendor code": "Anbietercode",
     "Registration number": "Registrierungsnummer",
     "Preferred vendor": "Präferierter Anbieter",
-    "B-BBEE compliant": "B-BBEE-konform",
     "Bank details": "Bankdaten",
     "Branch": "Verzweigung",
     "Account number": "Kontonummer",
@@ -1693,5 +1692,7 @@
     "Full screen": "Vollbild",
     "Expand": "Erweitern",
     "no end date": "kein Enddatum",
-    "Validation": "Validierung"
+    "Validation": "Validierung",
+    "Choose a language": "Wähle eine Sprache",
+    "Give feedback": "Feedback geben"
 }

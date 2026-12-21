@@ -5,6 +5,7 @@
     @php($lang = \App\Support\Vocab::languages())
     <h1>{{ __('Vendors') }}</h1>
     @include('vendors._nav')
+    @if($errors->any())<p class="error" role="alert">{{ $errors->first() }}</p>@endif
     @if(session('status'))<p role="status">{{ session('status') }}</p>@endif
     <form method="get" action="{{ route('vendors.list') }}" style="display: flex; gap: .75rem; flex-wrap: wrap; align-items: end">
         <div><label for="q" style="margin-top: 0">{{ __('Name, code or registration') }}</label><input id="q" name="q" value="{{ $q }}" maxlength="200"></div>
@@ -16,8 +17,5 @@
         <label><input type="checkbox" name="preferred" value="1" @checked(request()->boolean('preferred'))> {{ __('Preferred') }}</label>
         <button type="submit" style="margin-top: 0">{{ __('Search') }}</button>
     </form>
-    <table><thead><tr><th scope="col">{{ __('Vendor') }}</th><th scope="col">{{ __('Code') }}</th><th scope="col">{{ __('Type') }}</th><th scope="col">{{ __('Status') }}</th><th scope="col">{{ __('Services') }}</th></tr></thead>
-        <tbody>@forelse($vendors as $v)<tr><td><a href="{{ route('vendors.show', $v) }}">{{ \App\Relations\EntityKinds::label($v->agent) }}</a>@if($v->is_preferred) · {{ __('preferred') }}@endif</td><td>{{ $v->vendor_code }}</td>
-            <td>{{ $v->vendorType->label($lang) }}</td><td>{{ $v->status->label($lang) }}</td><td>{{ $v->services->map(fn ($s) => $s->serviceType->label($lang))->join(', ') }}</td></tr>
-        @empty<tr><td colspan="5">{{ __('No vendor matches.') }}</td></tr>@endforelse</tbody></table>
+    @include('vendors._vendors', ['none' => __('No vendor matches.')])
 @endsection

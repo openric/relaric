@@ -38,6 +38,7 @@ use App\Relations\EntityKinds;
 use App\Rights\Clearances;
 use App\Rights\CommunityProtocols;
 use App\Rights\Embargoes;
+use App\Support\Currency;
 use App\Support\Vocab;
 use Illuminate\Support\Collection;
 use Illuminate\Support\Facades\DB;
@@ -67,7 +68,7 @@ class Shop
             $migration::seedShop($institutionId);
         }
 
-        return ShopSettings::firstOrCreate(['institution_id' => $institutionId]);
+        return ShopSettings::firstOrCreate(['institution_id' => $institutionId], ['currency' => Currency::default($institutionId)]);
     }
 
     /** Active product types with the price that applies: the repository's own, else the institution's. */

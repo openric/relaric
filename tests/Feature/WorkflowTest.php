@@ -191,4 +191,26 @@ class WorkflowTest extends TestCase
         $this->actingAs($this->admin)->post("/workflow/admin/{$collection->id}/remove")->assertRedirect('/workflow/admin');
         $this->assertNull(Workflow::find($collection->id));
     }
+
+    public function test_a_new_task_is_made_and_given_to_someone(): void
+    {
+        $workflow = $this->workflow();
+        $diaries = $this->unit('BF/2');
+        $this->actingAs($this->lead)->get('/workflow')->assertOk()->assertSee('href="'.route('workflow.tasks.create').'" class="button"', false);
+        $about = route('workflow.tasks.create', ['kind' => 'record', 'about' => $diaries->id]);
+        $this->get('/workflow/tasks/new?kind=record&q=Diaries')->assertOk()->assertSee($about);
+        $this->get($about)->assertOk()->assertSee('Assign to')->assertSee('<option value="'.$workflow->id.'" selected>', false)->assertSee('<option value="'.$this->ben->id.'" >', false);
+        $fields = ['kind' => 'record', 'about' => $diaries->id, 'workflow' => $workflow->id, 'assignee' => $this->ben->id, 'priority' => 'high', 'due_date' => '2027-01-15', 'comment' => 'Before the reading room opens.'];
+        $this->post('/workflow/tasks', $fields)->assertSessionHasNoErrors()->assertRedirect();
+        $task = WorkflowTask::where('subject_id', $diaries->id)->sole();
+        $this->assertSame([$this->ben->id, $this->lead->id, 'high', '2027-01-15', 'claimed'], [$task->assigned_to_id, $task->submitted_by_id, $task->priority->notation, $task->due_date->toDateString(), $task->status->notation]);
+        // One open task at a time, and nothing is left behind when it cannot be given to the one chosen.
+        $this->post('/workflow/tasks', $fields)->assertSessionHasErrors('workflow');
+        $this->ben->update(['disabled_at' => now()]);
+        $this->post('/workflow/tasks', ['about' => $this->unit('BF/3')->id] + $fields)->assertSessionHasErrors('workflow');
+        $this->assertSame(1, WorkflowTask::count());
+        // Without an account it waits in the pool.
+        $this->post('/workflow/tasks', ['about' => $this->unit('BF/3')->id, 'assignee' => ''] + $fields)->assertSessionHasNoErrors();
+        $this->assertNull(WorkflowTask::where('subject_id', $this->unit('BF/3')->id)->sole()->assigned_to_id);
+    }
 }

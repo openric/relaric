@@ -19,7 +19,7 @@
             @endforeach
         </fieldset>
         <fieldset><legend>{{ __('Cost and payment') }}</legend>
-            <label for="currency">{{ __('Currency') }}</label><select id="currency" name="currency">@foreach($currencies as $c)<option value="{{ $c->notation }}" @selected(old('currency', $transaction?->currency?->notation ?? 'ZAR') === $c->notation)>{{ $c->notation }}</option>@endforeach</select>
+            <label for="currency">{{ __('Currency') }}</label>@include('description._currency-select', ['id' => 'currency', 'name' => 'currency', 'value' => old('currency', $transaction?->currency?->notation)])
             @foreach(['estimated_cost' => __('Estimated cost'), 'actual_cost' => __('Actual cost'), 'quote_reference' => __('Quote reference'), 'invoice_reference' => __('Invoice reference')] as $f => $label)
                 <label for="{{ $f }}">{{ $label }}</label><input id="{{ $f }}" name="{{ $f }}" value="{{ $v($f) }}" maxlength="100">
             @endforeach

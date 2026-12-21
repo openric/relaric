@@ -144,7 +144,7 @@
                         @foreach($narrowable as $key => $type)<option value="{{ $key }}" @selected(($relationType['kind'] ?? null) === $key)>{{ \App\Relations\RelationTypes::phrase($type, true) }} / {{ \App\Relations\RelationTypes::phrase($type, false) }}</option>@endforeach
                     </select>
                     <label for="rt-language">{{ __('Language') }}</label> @include('description._ric', ['term' => null])
-                    <input id="rt-language" name="language" maxlength="35" required value="{{ app()->getLocale() }}">
+                    @include('description._language-select', ['id' => 'rt-language', 'name' => 'language', 'value' => app()->getLocale()])
                     <label for="rt-forward">{{ __('How it reads') }}</label> @include('description._ric', ['term' => null])
                     <input id="rt-forward" name="forward" maxlength="255" required placeholder="{{ __('is the godparent of') }}" value="{{ $relationType['phrases'][app()->getLocale()]['forward'] ?? '' }}">
                     <label for="rt-inverse">{{ __('Converse term') }}</label> @include('description._ric', ['term' => null])

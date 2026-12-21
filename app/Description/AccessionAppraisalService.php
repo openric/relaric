@@ -24,6 +24,7 @@ use App\Models\AppraisalTemplate;
 use App\Models\Concept;
 use App\Models\Institution;
 use App\Models\User;
+use App\Support\Currency;
 use App\Support\Vocab;
 use Illuminate\Support\Collection;
 use Illuminate\Support\Facades\DB;
@@ -217,18 +218,17 @@ class AccessionAppraisalService
             'by_type' => $rows->groupBy(fn ($v) => $v->type->label($languages))->map->count()->all()];
     }
 
-    /** @return array{monetary_value: ?string, currency: string} */
+    /** @return array{monetary_value: ?string, currency: ?string} */
     private function amount(array $fields, bool $required): array
     {
         $amount = str_replace([' ', ','], '', trim((string) ($fields['monetary_value'] ?? '')));
         if ($amount === '') {
             $required && throw new InvalidArgumentException(__('give the amount'));
 
-            return ['monetary_value' => null, 'currency' => strtoupper(trim((string) ($fields['currency'] ?? ''))) ?: 'ZAR'];
+            return ['monetary_value' => null, 'currency' => Currency::of($fields['currency'] ?? null, false)];
         }
-        $currency = strtoupper(trim((string) ($fields['currency'] ?? ''))) ?: 'ZAR';
+        $currency = Currency::of($fields['currency'] ?? null, true);
         preg_match('/^\d{1,13}(\.\d{1,2})?$/', $amount) || throw new InvalidArgumentException(__('give the amount as a number, such as 1500.00'));
-        preg_match('/^[A-Z]{3}$/', $currency) || throw new InvalidArgumentException(__('give the currency as a three-letter code, such as ZAR'));
 
         return ['monetary_value' => $amount, 'currency' => $currency];
     }

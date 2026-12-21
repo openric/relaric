@@ -6,7 +6,10 @@
     <h1>{{ __('Vendors') }}</h1>
     @include('vendors._nav')
     <p>{{ __('Conservators, binders, digitisation bureaux, framers and carriers the institution sends records to, and the work sent: approved, sent, done and brought back, record by record, with their condition before and after.') }}</p>
-    <p>{{ trans_choice(':count vendor|:count vendors', $dashboard['vendors'], ['count' => $dashboard['vendors']]) }}</p>
+    @if(session('status'))<p role="status">{{ session('status') }}</p>@endif
+    <p><a href="{{ route('vendors.list') }}">{{ trans_choice(':count vendor|:count vendors', $dashboard['vendors'], ['count' => $dashboard['vendors']]) }}</a></p>
+    <h2>{{ __('Vendors added last') }}</h2>
+    @include('vendors._vendors', ['vendors' => $dashboard['latest'], 'none' => __('No vendors yet.')])
     <h2>{{ __('Work by status') }}</h2>
     <table><thead><tr><th scope="col">{{ __('Status') }}</th><th scope="col">{{ __('Transactions') }}</th></tr></thead>
         <tbody>@foreach($statuses as $s)<tr><td><a href="{{ route('vendors.transactions', ['status' => $s->notation]) }}">{{ $s->label($lang) }}</a></td><td>{{ $dashboard['byStatus'][$s->id] ?? 0 }}</td></tr>@endforeach</tbody></table>

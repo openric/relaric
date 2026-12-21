@@ -54,6 +54,7 @@
 
     sh:property [
         sh:path rico:identifier ;
+        sh:minCount 1 ;
         sh:maxCount 1 ;
         sh:or ( [ sh:datatype xsd:string ] [ sh:datatype rdf:langString ] ) ;
         sh:severity sh:Warning ;
@@ -62,6 +63,7 @@
 
     sh:property [
         sh:path rico:scopeAndContent ;
+        sh:minCount 1 ;
         sh:maxCount 1 ;
         sh:or ( [ sh:datatype xsd:string ] [ sh:datatype rdf:langString ] ) ;
         sh:severity sh:Warning ;

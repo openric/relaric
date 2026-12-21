@@ -1,8 +1,8 @@
 {{-- RelaRiC - role profile fields. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 {{-- Needs $parents, $role (or null), $language. --}}
 @php($label = $role?->labels->firstWhere('language', $language))
-<label for="language">{{ __('Language of the name (BCP 47)') }}</label>
-<input id="language" name="language" required value="{{ old('language', $language) }}">
+<label for="language">{{ __('Language of the name') }}</label>
+@include('description._language-select', ['id' => 'language', 'name' => 'language', 'value' => old('language', $language)])
 <label for="name">{{ __('Name') }}</label>
 <input id="name" name="name" required value="{{ old('name', $label?->name) }}">
 <label for="description">{{ __('Description') }}</label>

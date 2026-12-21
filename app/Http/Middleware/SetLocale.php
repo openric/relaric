@@ -49,7 +49,8 @@ class SetLocale
         //   6. Default           English
         // The account's choice sits below URL, session and cookie: those express
         // in-session intent; the account's choice is the durable default for a
-        // new device.
+        // new device. Signing in puts the account's choice in the session (the Login
+        // listener in AppServiceProvider), so it wins over the last user's cookie.
         $offered = InterfaceLanguages::offered(InterfaceLanguages::institutionFor($request));
         $supported = fn ($language) => is_string($language) && in_array($language, $offered, true);
         $language = $request->query('lang');

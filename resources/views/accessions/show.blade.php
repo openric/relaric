@@ -38,7 +38,7 @@
             @php($confidential = $accession->sourceConfidentiality->firstWhere('agent_id', $donor->id))
             <h3 style="margin-bottom: .2rem">{{ $donor->described('agent-authorised-name', [app()->getLocale(), 'en']) }}</h3>
             @php($contact = $donor->contactPoints()->orderByDesc('is_primary')->first())
-            <p style="margin: .2rem 0">{{ __('Primary contact information') }}: @if($contact){{ collect([$contact->contact_person, $contact->street_address, $contact->city, $contact->region, $contact->postal_code, $contact->country_code, $contact->telephone, $contact->email])->filter()->join(', ') }}@else{{ __('none') }}@endif
+            <p style="margin: .2rem 0">{{ __('Primary contact information') }}: @if($contact){{ collect([$contact->person(), $contact->street_address, $contact->city, $contact->region, $contact->postal_code, $contact->country_code, $contact->telephone, $contact->cellphone, $contact->email])->filter()->join(', ') }}@else{{ __('none') }}@endif
                 (<a href="{{ route('agents.show', $donor) }}">{{ __('Related donor record') }}</a>)</p>
             <p style="margin: .2rem 0">{{ __('Source confidentiality') }} (CAAIS 2.1.6): {{ $confidential?->confidentiality->label($lang) ?? __('None - may be shared') }}</p>
             @if($canUpdate)
@@ -79,8 +79,8 @@
                     <select id="d-repository" name="repository" style="font: inherit; padding: .5rem">
                         @foreach($repositories as $r)<option value="{{ $r->id }}" @selected($accession->repository_id === $r->id)>{{ $r->described('authorised-name', [app()->getLocale(), 'en']) }}</option>@endforeach
                     </select>
-                    <label for="d-language">{{ __('Language (BCP 47)') }}</label>
-                    <input id="d-language" name="language" required value="{{ app()->getLocale() }}">
+                    <label for="d-language">{{ __('Language') }}</label>
+                    @include('description._language-select', ['id' => 'd-language', 'name' => 'language', 'value' => app()->getLocale()])
                     <button type="submit">{{ __('Create archival description') }}</button>
                 </form>
             </details>
@@ -166,7 +166,7 @@
                     @foreach(['description' => 'Description', 'extent' => 'Extent', 'reason' => 'Reason'] as $field => $fieldLabel)
                         <label for="da-{{ $field }}">{{ __($fieldLabel) }}</label><textarea id="da-{{ $field }}" name="{{ $field }}" rows="2" style="width: 100%; font: inherit"></textarea>
                     @endforeach
-                    <label for="da-language">{{ __('Language (BCP 47)') }}</label><input id="da-language" name="language" required value="{{ app()->getLocale() }}">
+                    <label for="da-language">{{ __('Language') }}</label>@include('description._language-select', ['id' => 'da-language', 'name' => 'language', 'value' => app()->getLocale()])
                     <button type="submit">{{ __('Deaccession') }}</button>
                 </form>
             </details>

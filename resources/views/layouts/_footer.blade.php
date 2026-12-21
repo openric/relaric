@@ -1,4 +1,4 @@
-{{-- RelaRiC - the footer of every page, public and staff (phase 26): the institution and its own text (Settings), the static pages it gives a place in the footer (Public site, Static pages), help and accessibility, and the open data. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- RelaRiC - the footer of every page, public and staff (phase 26): the institution and its own text (Settings), the static pages it gives a place in the footer (Public site, Static pages), help and accessibility, the open data, the standards the software works with, and the version it runs. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @php($footerOf = $institution ?? \App\Models\Institution::current())
 <footer class="site-footer no-print">
     <div class="site-footer-inner">
@@ -36,5 +36,10 @@
         </div>
         <script nonce="{{ \Illuminate\Support\Facades\Vite::cspNonce() }}">(function () { var s = document.getElementById("workspace-theme"); if (s && window.workspaceTheme) { s.value = window.workspaceTheme(); s.parentNode.hidden = false; } })();</script>
     </div>
-    <p class="site-footer-base">{!! __('Described in RiC (Records in Contexts). The data is open through the :api and :oai.', ['api' => '<a href="'.e(route('api.service')).'">'.e(__('OpenRiC API')).'</a>', 'oai' => '<a href="'.e(route('api.oai')).'?verb=Identify">OAI-PMH</a>']) !!}</p>
+    <div class="site-footer-base">
+        <p>{!! __('Described in RiC (Records in Contexts). The data is open through the :api and :oai.', ['api' => '<a href="'.e(route('api.service')).'">'.e(__('OpenRiC API')).'</a>', 'oai' => '<a href="'.e(route('api.oai')).'?verb=Identify">OAI-PMH</a>']) !!}</p>
+        <p><strong>{{ __('Works with') }}:</strong> <span lang="en" translate="no">RiC-O 1.1 · ISAD(G) · ISAAR(CPF) · ISDIAH · ISDF · DACS · RAD · EAD · EAC-CPF · MODS · Dublin Core · CAAIS · METS · PREMIS · BagIt · OCFL · SKOS · JSON-LD · IIIF · OAI-PMH 2.0 · SPARQL</span></p>
+        <p>@if($footerOf)© {{ now()->year }} {{ $footerOf->name }} · @endif<a href="{{ route('help.index') }}">{{ __('Help') }}</a>@if($footerOf && ($contactPage = app(\App\Site\StaticPages::class)->find($footerOf, 'contact'))) · <a href="{{ route('site.page', 'contact') }}">{{ $contactPage->translation(\App\Support\Vocab::languages())?->title }}</a>@endif · <a href="{{ route('sitemap') }}">{{ __('Sitemap') }}</a>
+            · {!! __('Powered by :software', ['software' => '<a href="https://www.relaric.com/">RelaRiC</a> '.e(trim((string) @file_get_contents(base_path('VERSION'))))]) !!}</p>
+    </div>
 </footer>

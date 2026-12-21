@@ -317,8 +317,8 @@ class AccessionService
             }
             $contact = $donor->contactPoints()->orderByDesc('is_primary')->first();
             $sources[] = ['source_type' => null, 'source_name' => $donor->described('agent-authorised-name', $en),
-                'source_contact_information' => $contact ? $join([$contact->contact_person, $contact->street_address, $contact->city, $contact->region,
-                    $contact->postal_code, $contact->country_code, $contact->telephone, $contact->email]) : null,
+                'source_contact_information' => $contact ? $join([$contact->person(), $contact->street_address, $contact->city, $contact->region,
+                    $contact->postal_code, $contact->country_code, $contact->telephone, $contact->cellphone, $contact->email]) : null,
                 'source_role' => 'Donor', 'source_note' => null, 'source_confidentiality' => $label($confidentiality)];
         }
         $immediate = $accession->described('accession-source-of-acquisition', $en);

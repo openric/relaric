@@ -130,6 +130,7 @@ class RoleController extends Controller
     public function languages(Request $request, Role $role): RedirectResponse
     {
         $this->own($request, $role);
+        $request->merge(['languages' => Bcp47::listed($request->input('languages'))]);
         $data = $request->validate(['languages' => ['nullable', 'string', 'max:500']]);
         try {
             $this->roles->setTranslationLanguages($role, preg_split('/[\s,]+/', (string) ($data['languages'] ?? ''), -1, PREG_SPLIT_NO_EMPTY), $request->user());
