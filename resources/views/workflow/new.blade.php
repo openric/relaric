@@ -35,7 +35,7 @@
                 <select id="priority" name="priority">@foreach($priorities as $p)<option value="{{ $p->notation }}" @selected(old('priority', 'normal') === $p->notation)>{{ $p->label($lang) }}</option>@endforeach</select>
                 <label for="due_date">{{ __('Due date') }}</label><input id="due_date" name="due_date" type="date" value="{{ old('due_date') }}" style="width: auto">
                 <label for="comment">{{ __('Note or comment') }}</label><textarea id="comment" name="comment" rows="3" maxlength="5000">{{ old('comment') }}</textarea>
-                <button type="submit">{{ __('Make the task') }}</button>
+                <button type="submit">{{ __('Create the task') }}</button>
             </form>
         @endif
     @endunless

@@ -2268,7 +2268,7 @@
     "Its name or identifier": "Son nom ou son identifiant",
     "Nothing by that name that you may change.": "Rien de ce nom que vous puissiez modifier.",
     "Choose something else": "Choisir autre chose",
-    "Make the task": "Créer la tâche",
+    "Create the task": "Créer la tâche",
     "There is no active workflow for this kind yet; a task is a step of one.": "Il n'y a pas encore de flux de travail actif pour ce type ; une tâche en est une étape.",
     "Task made and given to :name.": "Tâche créée et confiée à :name.",
     "Task made; it waits in the pool.": "Tâche créée ; elle attend dans le lot commun.",

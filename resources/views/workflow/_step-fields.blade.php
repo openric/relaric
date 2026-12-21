@@ -8,7 +8,7 @@
     <div><label for="{{ $p }}-auto">{{ __('Assign automatically to') }}</label><select id="{{ $p }}-auto" name="auto_assign_user" style="font: inherit; padding: .5rem"><option value="">{{ __('Nobody') }}</option>@foreach($users as $u)<option value="{{ $u->id }}" @selected($s?->auto_assign_user_id === $u->id)>{{ $u->name }}</option>@endforeach</select></div>
     <div><label for="{{ $p }}-days">{{ __('Due after (days)') }}</label><input id="{{ $p }}-days" name="escalation_days" inputmode="numeric" value="{{ $s?->escalation_days }}"></div>
     <div><label for="{{ $p }}-esc">{{ __('Escalate to') }}</label><select id="{{ $p }}-esc" name="escalation_user" style="font: inherit; padding: .5rem"><option value="">{{ __('Nobody') }}</option>@foreach($users as $u)<option value="{{ $u->id }}" @selected($s?->escalation_user_id === $u->id)>{{ $u->name }}</option>@endforeach</select></div>
-    <div><label for="{{ $p }}-clearance">{{ __('Required clearance level (phase 18)') }}</label><input id="{{ $p }}-clearance" name="required_clearance_level" inputmode="numeric" maxlength="1" value="{{ $s?->required_clearance_level }}"></div>
+    <div><label for="{{ $p }}-clearance">{{ __('Required clearance level') }}</label><input id="{{ $p }}-clearance" name="required_clearance_level" inputmode="numeric" maxlength="1" value="{{ $s?->required_clearance_level }}"></div>
     <div><label for="{{ $p }}-template">{{ __('Notification template') }}</label><input id="{{ $p }}-template" name="notification_template" maxlength="100" value="{{ $s?->notification_template }}" placeholder="default"></div>
 </div>
 <label for="{{ $p }}-roles">{{ __('Roles that may take it') }}</label>
