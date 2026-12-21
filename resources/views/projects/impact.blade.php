@@ -32,5 +32,5 @@
         <label for="i-date">{{ __('Date') }}</label> <input id="i-date" name="detected_at" type="date">
         <label for="i-output">{{ __('Output') }}</label> <select id="i-output" name="output_id"><option value="">{{ __('The project as a whole') }}</option>@foreach($outputs as $o)<option value="{{ $o->id }}">{{ $o->title }}</option>@endforeach</select><br>
         <label for="i-detail">{{ __('Detail') }}</label><br><textarea id="i-detail" name="detail" rows="2" cols="70"></textarea><br>
-        <button type="submit">{{ __('Record') }}</button></form></details>@endif
+        <button type="submit">{{ __('Save') }}</button></form></details>@endif
 @endsection

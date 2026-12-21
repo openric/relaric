@@ -37,6 +37,6 @@
                     <label for="nm">{{ __('How') }}</label> @include('description._ric', ['term' => null]) <select id="nm" name="method">@foreach(\App\Models\Concept::choices(\App\Support\Vocab::BASE.'notification-method/')->get() as $c)<option value="{{ $c->notation }}">{{ $c->label($lang) }}</option>@endforeach</select>
                     <label for="nn">{{ __('Name') }}</label> @include('description._ric', ['term' => null]) <input id="nn" name="recipient_name"> <label for="ns">{{ __('Sent') }}</label> @include('description._ric', ['term' => null]) <input id="ns" type="datetime-local" name="sent_at"></p>
                 <p><label for="nc">{{ __('What it said') }}</label> @include('description._ric', ['term' => null])<br><textarea id="nc" name="content" rows="3" cols="70"></textarea></p>
-                <button type="submit">{{ __('Record') }}</button></form></details>
+                <button type="submit">{{ __('Save') }}</button></form></details>
         @break
 @endswitch

@@ -53,7 +53,7 @@
             <label for="inc-desc">{{ __('What happened') }}</label><textarea id="inc-desc" name="description" rows="3" required></textarea>
             <label for="inc-sev">{{ __('Severity') }}</label><select id="inc-sev" name="severity">{!! $pick('severity', $levels, 'medium') !!}</select>
             <label for="inc-risk">{{ __('The risk it bears on (optional)') }}</label><select id="inc-risk" name="risk_id"><option value="">{{ __('None') }}</option>@foreach($system->risks as $r)<option value="{{ $r->id }}">{{ \Illuminate\Support\Str::limit($r->description, 80) }}</option>@endforeach</select>
-            <button type="submit">{{ __('Record') }}</button></form></details>
+            <button type="submit">{{ __('Save') }}</button></form></details>
 
     <h2>{{ __('Technical documentation (Annex IV)') }}</h2>
     <p><a href="{{ route('ai.systems.annex', $system) }}">{{ __('Download as Markdown') }}</a></p>

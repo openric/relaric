@@ -37,7 +37,7 @@
             <p><label for="v-doctype">{{ __('Document') }}</label> <input id="v-doctype" name="document_type" size="20"> <label for="v-ref">{{ __('Its reference') }}</label> <input id="v-ref" name="document_reference" size="20">
                 <label for="v-file">{{ __('A copy') }}</label> <input id="v-file" type="file" name="document"> <label for="v-expires">{{ __('Valid until') }}</label> <input id="v-expires" type="date" name="expires_on"></p>
             <p><label for="v-reason">{{ __('Why it was not accepted') }}</label> <input id="v-reason" name="rejection_reason" size="40"> <label for="v-notes">{{ __('Notes') }}</label> <input id="v-notes" name="notes" size="40"></p>
-            <button type="submit">{{ __('Record') }}</button></form>
+            <button type="submit">{{ __('Save') }}</button></form>
     </details>
     <h2>{{ __('Bookings') }}</h2>
     @forelse($bookings as $b)<p><a href="{{ route('research.bookings.show', $b) }}">{{ $b->booking_date->format('Y-m-d') }}</a> · {{ $b->room->name }} · {{ $b->status->label($lang) }}</p>@empty<p>{{ __('None.') }}</p>@endforelse

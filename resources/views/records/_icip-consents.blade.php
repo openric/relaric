@@ -24,7 +24,7 @@
     @empty<p>{{ __('No community consent recorded.') }}</p>@endforelse
     @if($canUpdate)
         <details><summary>{{ __('Record a community\'s consent') }}</summary>
-            <form method="post" action="{{ route('records.icip-consents.store', $record) }}">@csrf @include('records._icip-consent-fields', ['c' => null, 'p' => 'icip-new'])<button type="submit">{{ __('Record') }}</button></form>
+            <form method="post" action="{{ route('records.icip-consents.store', $record) }}">@csrf @include('records._icip-consent-fields', ['c' => null, 'p' => 'icip-new'])<button type="submit">{{ __('Save') }}</button></form>
         </details>
     @endif
 </section>

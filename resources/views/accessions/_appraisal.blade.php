@@ -119,7 +119,7 @@
                 <label for="va-valuer">{{ __('Valuator') }}</label><input id="va-valuer" name="valuer" maxlength="255">
                 <label for="va-reference">{{ __('Reference document') }}</label><input id="va-reference" name="reference_document" maxlength="255">
                 <label for="va-notes">{{ __('Notes') }}</label><textarea id="va-notes" name="notes" rows="2" style="width: 100%; font: inherit"></textarea>
-                <button type="submit">{{ __('Record') }}</button>
+                <button type="submit">{{ __('Save') }}</button>
             </form>
         </details>
     @endif

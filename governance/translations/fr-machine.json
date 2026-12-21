@@ -640,5 +640,6 @@
  "Your telephone, cellphone and identity number are kept encrypted, and used only to admit you to the reading room.": "Vos numéros de téléphone, de portable et d'identité sont conservés chiffrés et ne servent qu'à vous admettre en salle de lecture.",
  "and :count more": "et :count de plus",
  "choose the currency of the amount": "choisissez la devise du montant",
- "give the currency as a three-letter ISO 4217 code, such as EUR": "donnez la devise sous forme de code ISO 4217 à trois lettres, tel que EUR"
+ "give the currency as a three-letter ISO 4217 code, such as EUR": "donnez la devise sous forme de code ISO 4217 à trois lettres, tel que EUR",
+ "Position of the watermark": "Position du filigrane"
 }

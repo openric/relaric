@@ -70,7 +70,7 @@
                 <option value="none" @selected(old('watermark', $current) === 'none')>{{ __('None') }}</option>
                 @foreach($watermarkTypes as $t)<option value="{{ $t->notation }}" @selected(old('watermark', $current) === $t->notation)>{{ $t->label(\App\Support\Vocab::languages()) }}</option>@endforeach
             </select>
-            <label for="watermark_position">{{ __('Position') }}</label>
+            <label for="watermark_position">{{ __('Position of the watermark') }}</label>
             <select id="watermark_position" name="watermark_position" style="font: inherit; padding: .5rem">
                 <option value="">{{ __('The institution\'s') }}</option>
                 @foreach($positions as $p)<option value="{{ $p->notation }}" @selected(old('watermark_position', $watermark?->watermarkPosition?->notation) === $p->notation)>{{ $p->label(\App\Support\Vocab::languages()) }}</option>@endforeach

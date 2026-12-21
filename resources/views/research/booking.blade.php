@@ -68,7 +68,7 @@
                         <label for="ho-t-{{ $m->id }}">{{ __('Hand-over') }}</label> <select id="ho-t-{{ $m->id }}" name="handoff_type">@foreach(\App\Models\Concept::choices(\App\Support\Vocab::BASE.'custody-handoff-type/')->get() as $t)<option value="{{ $t->notation }}">{{ $t->label($lang) }}</option>@endforeach</select>
                         <label for="ho-c-{{ $m->id }}">{{ __('Condition') }}</label> <select id="ho-c-{{ $m->id }}" name="condition"><option value="">-</option>@foreach(\App\Models\Concept::choices(\App\Support\Vocab::BASE.'container-condition/')->get() as $c)<option value="{{ $c->notation }}">{{ $c->label($lang) }}</option>@endforeach</select>
                         <input name="condition_notes" size="24" aria-label="{{ __('Condition notes') }}" placeholder="{{ __('Condition notes') }}">
-                        <label><input type="checkbox" name="signature_confirmed" value="1"> {{ __('Signed for') }}</label> <button type="submit">{{ __('Record') }}</button></form>
+                        <label><input type="checkbox" name="signature_confirmed" value="1"> {{ __('Signed for') }}</label> <button type="submit">{{ __('Save') }}</button></form>
                 </details>
                 <details><summary>{{ __('History') }}</summary>@foreach($m->statusChanges as $c)<p><small>{{ $c->created_at->timezone(config('workspace.timezone'))->format('Y-m-d H:i') }} · {{ $c->old_status ? __(':from to :to', ['from' => $c->old_status, 'to' => $c->new_status]) : $c->new_status }}@if($c->changedBy) · {{ $c->changedBy->name }}@endif @if($c->notes) · {{ $c->notes }}@endif</small></p>@endforeach</details>
             @endif

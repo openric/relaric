@@ -65,7 +65,7 @@
                 <form method="post" action="{{ route('reading-room.equipment.maintain', $e) }}">@csrf
                     <label for="mt-{{ $e->id }}">{{ __('Maintenance done') }}</label> <input id="mt-{{ $e->id }}" name="description" required size="40">
                     <select name="condition" aria-label="{{ __('Condition after') }}">@foreach($conditions as $c)<option value="{{ $c->notation }}" @selected($e->condition->notation === $c->notation)>{{ $c->label($lang) }}</option>@endforeach</select>
-                    <input type="date" name="next_maintenance_on" aria-label="{{ __('Next maintenance') }}"> <button type="submit">{{ __('Record') }}</button></form>
+                    <input type="date" name="next_maintenance_on" aria-label="{{ __('Next maintenance') }}"> <button type="submit">{{ __('Save') }}</button></form>
                 @foreach($e->maintenance as $m)<p><small>{{ $m->performed_at->format('Y-m-d') }} · {{ $m->description }} · {{ $m->condition_before }} to {{ $m->condition_after }}@if($m->performedBy) · {{ $m->performedBy->name }}@endif</small></p>@endforeach
             </details>
         @endforeach

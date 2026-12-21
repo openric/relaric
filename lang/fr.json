@@ -2285,5 +2285,6 @@
     "The percentage is how much of the interface is translated; the rest shows in English.": "Le pourcentage indique la part de l'interface traduite ; le reste s'affiche en anglais.",
     "Show thumbnails": "Afficher les vignettes",
     "Feedback and favourites": "Commentaires et favoris",
-    "Give feedback": "Donner un avis"
+    "Give feedback": "Donner un avis",
+    "Position of the watermark": "Position du filigrane"
 }
