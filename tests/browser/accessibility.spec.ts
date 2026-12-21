@@ -87,6 +87,20 @@ test.describe('Accessibility (WCAG 2.2 AA, automated), public pages', () => {
     expect(await moves(), 'still where less motion is asked for').toBe(false);
   });
 
+  test('names in a graph are shown as written in 3D, and an entity added to it has its icon', async ({ page }) => {
+    await page.goto(await first(page, '/discover?q=page', /\/discover\/records\//), { waitUntil: 'domcontentloaded' });
+    await page.goto((await page.locator('a[href*="/discover/graph/"]').first().getAttribute('href'))!, { waitUntil: 'load' });
+    const [label, icon] = await page.evaluate(async () => {
+      const w = window as any;
+      await new Promise((done, failed) => { const s = document.createElement('script'); s.src = '/vendor/graph/3d-force-graph.min.js'; s.nonce = (document.querySelector('script[nonce]') as HTMLScriptElement).nonce; s.onload = done; s.onerror = failed; document.head.append(s); });
+      const box = document.body.appendChild(document.createElement('div'));
+      const graph = w.OpenricViewer.init3D(box, { nodes: [{ id: 'a', label: 'a', type: 'rico:Record' }], edges: [] });
+      return [graph.nodeLabel()({ name: '1 < 2' }), w.OpenricViewer.getIcon({ type: 'rico:Record' }, '#45b7d1')];
+    });
+    expect(label).toBe('1 &lt; 2');
+    expect(icon).toMatch(/^data:image\/svg/);
+  });
+
   test('Explore the graph with a question built, and its answer, have no new critical or serious violations', async ({ page }) => {
     await page.goto('/discover/explore', { waitUntil: 'load' });
     const choice = page.locator('#sparnatural .htmlSelectUiUx.open .item-sel[tabindex="0"]');
