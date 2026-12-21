@@ -10,11 +10,12 @@
                 <button type="button" data-act="in" title="{{ __('Zoom in') }}" aria-label="{{ __('Zoom in') }}">+</button>
                 <button type="button" data-act="out" title="{{ __('Zoom out') }}" aria-label="{{ __('Zoom out') }}">&minus;</button>
                 <button type="button" data-act="fit" title="{{ __('Fit to screen') }}" aria-label="{{ __('Fit to screen') }}">&#x2922;</button>
+                <button type="button" data-act="still">{{ __('Pause') }}</button>
                 <button type="button" data-act="full" title="{{ __('Full screen') }}" aria-label="{{ __('Full screen') }}">&#x26F6;</button>
             </span>
         </p>
         <div style="position: relative">
-            <div id="graph-canvas" aria-hidden="true" style="height: min(70vh, 40rem); background: #0f2328; border: 1px solid var(--line)"></div>
+            <div id="graph-canvas" aria-hidden="true" style="height: min(70vh, 40rem); background: #06171b; border: 1px solid var(--line)"></div>
             {{-- A node's menu (17 Dec 2026, after NYPL's node actions): open its page, draw its own relations into this graph, or centre the graph on it. --}}
             <div class="graph-menu" role="menu" hidden style="position: absolute; z-index: 5; min-width: 12rem; max-width: 18rem; background: var(--bg, #fff); color: var(--fg, #1b1b1b); border: 1px solid var(--line); border-radius: 4px; box-shadow: 0 4px 14px rgba(0,0,0,.3); padding: .4rem">
                 <p class="graph-menu-title" style="margin: 0 0 .3rem; font-weight: 600; font-size: .9rem; overflow-wrap: anywhere"></p>
@@ -70,12 +71,13 @@
 
     {{-- Each graph file's address carries its date, so a browser fetches a new viewer as soon as a release brings one (18 Dec 2026). --}}
     <script src="{{ asset('vendor/graph/cytoscape.min.js').'?v='.@filemtime(public_path('vendor/graph/cytoscape.min.js')) }}"></script>
+    <script src="{{ asset('js/graph-alive.js').'?v='.@filemtime(public_path('js/graph-alive.js')) }}"></script>
     <script src="{{ asset('vendor/graph/openric-viewer.umd.js').'?v='.@filemtime(public_path('vendor/graph/openric-viewer.umd.js')) }}"></script>
     <script nonce="{{ \Illuminate\Support\Facades\Vite::cspNonce() }}">
     (function () {
         var box = document.querySelector('.graph-viewer'), canvas = document.getElementById('graph-canvas'), picture = document.getElementById('graph-picture');
         if (!box || !window.cytoscape || !window.OpenricViewer) return;
-        var data = JSON.parse(document.getElementById('graph-data').textContent), handle = null, loaded3d = null;
+        var data = JSON.parse(document.getElementById('graph-data').textContent), handle = null, loaded3d = null, alive = null, still = window.OpenricAlive ? OpenricAlive.calm() : true;
         var menu = box.querySelector('.graph-menu'), said = document.getElementById('graph-said'), pointer = { x: 40, y: 40 }, current = null, opener = null;
         var api = @json(route('api.graph'));
         // The graph page of an entity, from its public page's address: the kinds the graph is drawn for.
@@ -152,6 +154,7 @@
         };
         var show = function (mode) {
             box.querySelectorAll('button[data-mode]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.mode === mode)); });
+            if (alive) alive.destroy(); alive = null;
             if (handle && handle.destroy) handle.destroy(); else if (handle && handle._destructor) handle._destructor();
             closeMenu(); handle = null; canvas.innerHTML = '';
             canvas.hidden = mode === 'picture'; picture.hidden = mode !== 'picture';
@@ -162,6 +165,7 @@
                     handle.on('tap cxttap taphold', 'node', function (evt) { menuFor(evt.target.data(), evt.renderedPosition); });
                     handle.on('tap', function (evt) { if (evt.target === handle) closeMenu(); });
                     handle.on('pan zoom', closeMenu);
+                    if (window.OpenricAlive) { alive = OpenricAlive.on2D(handle); alive.pause(still); }
                 }
             }
             controls.hidden = mode === 'picture';
@@ -171,6 +175,7 @@
                 handle = OpenricViewer.init3D(canvas, data, { focus: data['openric:nodes'][0] && data['openric:nodes'][0].id, onNodeClick: function (node) { menuFor(node, pointer); } });
                 if (handle && handle.onNodeRightClick) handle.onNodeRightClick(function (node) { menuFor(node, pointer); });
                 if (handle && handle.onEngineStop) handle.onEngineStop(function () { handle.zoomToFit(400, 20); });
+                if (handle && window.OpenricAlive) { alive = OpenricAlive.on3D(handle, canvas); alive.pause(still); }
             }, function () { show('picture'); });
         };
         box.querySelectorAll('button[data-mode]').forEach(function (b) { b.addEventListener('click', function () { show(b.dataset.mode); }); });
@@ -178,11 +183,16 @@
         var controls = box.querySelector('.graph-controls'), full = controls.querySelector('[data-act="full"]');
         controls.addEventListener('click', function (e) {
             var act = e.target.closest('button') && e.target.closest('button').dataset.act;
+            if (act === 'still') { still = !still; stillWord(); if (alive) alive.pause(still); return; }
             if (act === 'full') { if (document.fullscreenElement) document.exitFullscreen(); else if (box.requestFullscreen) box.requestFullscreen(); return; }
             if (!handle) return;
             if (handle.zoom && (act === 'in' || act === 'out')) handle.zoom({ level: handle.zoom() * (act === 'in' ? 1.25 : 0.8), renderedPosition: { x: canvas.clientWidth / 2, y: canvas.clientHeight / 2 } });
             if (act === 'fit') { if (handle.fit) handle.fit(undefined, 24); else if (handle.zoomToFit) handle.zoomToFit(400, 20); }
         });
+        // Pause and play (WCAG 2.2.2): the light on the relations stops, and starts stopped where the reader's system asks for less motion.
+        var stillButton = controls.querySelector('[data-act="still"]');
+        var stillWord = function () { stillButton.textContent = still ? @json(__('Play')) : @json(__('Pause')); };
+        stillWord(); stillButton.hidden = !window.OpenricAlive;
         if (!box.requestFullscreen) full.hidden = true;
         document.addEventListener('fullscreenchange', function () {
             if (handle && handle.resize) { handle.resize(); handle.fit(undefined, 24); }

@@ -71,6 +71,22 @@ test.describe('Accessibility (WCAG 2.2 AA, automated), public pages', () => {
     expect(await scan(page, 'relationship graph')).toEqual([]);
   });
 
+  test('the light on a relationship graph stops with Pause, and starts stopped where less motion is asked for', async ({ page }) => {
+    await page.goto(await first(page, '/discover?q=page', /\/discover\/records\//), { waitUntil: 'domcontentloaded' });
+    const graph = (await page.locator('a[href*="/discover/graph/"]').first().getAttribute('href'))!;
+    const drawn = () => page.locator('#graph-canvas > canvas[aria-hidden]').evaluate((c: HTMLCanvasElement) => c.toDataURL());
+    const moves = async () => { const before = await drawn(); await page.waitForTimeout(400); return before !== await drawn(); };
+    await page.goto(graph, { waitUntil: 'load' });
+    await expect.poll(moves).toBe(true);
+    await page.locator('[data-act="still"]').click();
+    await page.waitForTimeout(200);
+    expect(await moves(), 'still after Pause').toBe(false);
+    await page.emulateMedia({ reducedMotion: 'reduce' });
+    await page.goto(graph, { waitUntil: 'load' });
+    await page.waitForTimeout(500);
+    expect(await moves(), 'still where less motion is asked for').toBe(false);
+  });
+
   test('Explore the graph with a question built, and its answer, have no new critical or serious violations', async ({ page }) => {
     await page.goto('/discover/explore', { waitUntil: 'load' });
     const choice = page.locator('#sparnatural .htmlSelectUiUx.open .item-sel[tabindex="0"]');

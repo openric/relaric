@@ -250,6 +250,8 @@ class DiscoverTest extends TestCase
         }
         $this->assertStringNotContainsString('Closed personnel file', $html);
         $response->assertSee('documents')->assertSee('has or had as a participant');
+        // The light on the relations can be stopped (WCAG 2.2.2).
+        $response->assertSee('js/graph-alive.js', false)->assertSee('data-act="still"', false);
 
         $document = new DOMDocument;
         @$document->loadHTML($html);
