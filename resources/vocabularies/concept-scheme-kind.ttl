@@ -13,7 +13,7 @@ v: a skos:ConceptScheme ;
     dcterms:title "RelaRiC Concept Scheme Kinds"@en ;
     dcterms:description "The kinds of vocabulary an institution keeps for its access points and types."@en ;
     dcterms:issued "2026-10-20"^^xsd:date ;
-    skos:hasTopConcept v:subject, v:occupation-type, v:place-type, v:documentary-form-type, v:legal-status, v:activity-type, v:container-type, v:storage-place-type, v:level-of-description, v:relation-type, v:rule-type .
+    skos:hasTopConcept v:subject, v:occupation-type, v:place-type, v:documentary-form-type, v:legal-status, v:activity-type, v:container-type, v:storage-place-type, v:level-of-description, v:relation-type, v:rule-type, v:demographic-group, v:family-type, v:representation-type, v:mandate-type .
 
 v:subject a skos:Concept ;
     skos:inScheme v: ;
@@ -91,3 +91,31 @@ v:rule-type a skos:Concept ;
     skos:prefLabel "Rule types"@en ;
     skos:scopeNote "Concepts exported as rico:RuleType; a rule is linked to one by rico:hasOrHadRuleType. The institution's own kinds of rule, such as a municipal by-law, beside the OpenRiC rule-type vocabulary (law, regulation, mandate, policy, custom)."@en ;
     skos:definition "Kinds of rule, such as by-law or standing order."@en .
+
+v:demographic-group a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Demographic groups"@en ;
+    skos:scopeNote "Concepts exported as rico:DemographicGroup; a person or group is linked to one by rico:hasOrHadDemographicGroup. RiC-CM RiC-A15."@en ;
+    skos:definition "Groups of people by age, community, language or another shared trait. Describe people as they describe themselves."@en .
+
+v:family-type a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Family types"@en ;
+    skos:scopeNote "Concepts exported as rico:FamilyType; a family is linked to one by rico:hasFamilyType. RiC-CM RiC-A20."@en ;
+    skos:definition "Kinds of family, such as a nuclear family, a clan or a dynasty."@en .
+
+v:representation-type a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Representation types"@en ;
+    skos:scopeNote "Concepts exported as rico:RepresentationType; an instantiation is linked to one by rico:hasRepresentationType. RiC-CM RiC-A37."@en ;
+    skos:definition "Ways an instantiation represents its content, such as text, still image, sound or braille."@en .
+
+v:mandate-type a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Mandate types"@en ;
+    skos:scopeNote "Concepts exported as rico:MandateType; a mandate is linked to one by rico:hasOrHadMandateType. RiC-CM RiC-A44."@en ;
+    skos:definition "Kinds of mandate, such as an act, a charter, a delegation or a warrant."@en .

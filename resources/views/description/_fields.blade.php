@@ -5,6 +5,7 @@
     <fieldset style="margin-top: 1.5rem; border: 1px solid var(--line); padding: 0 1rem 1rem">
         <legend><strong>{{ $area }}</strong></legend>
         @foreach($elements as $element)
+            @continue($element->notation === 'agent-technical-characteristics' && $subject->typeNotation() !== 'mechanism')
             @php($nameType = \App\Description\Elements::nameType($element->notation))
             @php($current = $subject->valuesOf($element)->where('language', $language)->pluck('value')->join("\n"))
             @php($single = $nameType === 'authorised' || in_array($element->notation, ['dates-expressed', 'extent'], true))

@@ -36,3 +36,7 @@ Each link can carry its own dates and evidence, and it shows from both ends: the
 ## What it does not do
 
 A rule describes. It does not open or close a record, and it does not start a retention period. Access is set by a record's own rights and access restrictions, and retention by the disposal schedules in records management.
+
+## Mandate type
+
+A mandate can be given a **mandate type**, such as an act, a charter or a delegation, from your own vocabulary of mandate types (`rico:hasOrHadMandateType`). Another kind of rule has no mandate type.

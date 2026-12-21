@@ -13,7 +13,7 @@ v: a skos:ConceptScheme ;
     dcterms:title "RelaRiC Relation Types"@en ;
     dcterms:description "What kind of relation connects two entities."@en ;
     dcterms:issued "2026-10-20"^^xsd:date ;
-    skos:hasTopConcept v:associated-record, v:genetic, v:sequential, v:holding, v:creation, v:accumulation, v:management, v:ownership, v:agent-hierarchical, v:agent-temporal, v:agent-control, v:agent-associated, v:subject, v:place, v:place-containment, v:family, v:child, v:descendance, v:sibling, v:spouse, v:guardianship, v:adoption, v:fostering, v:membership, v:leadership, v:position-holding, v:position-in-group, v:group-subdivision, v:knowing, v:knowing-of, v:correspondence, v:teaching, v:study-at, v:work, v:occupation, v:legal-status, v:documentary-form, v:storage, v:location, v:performance, v:participation, v:result, v:documentation, v:subevent, v:material-creator, v:accrual, v:covers, v:partly-covers, v:refers-to, v:derivation, v:mandate, v:regulation, v:premises, v:issuance, v:enforcement, v:expression, v:amendment, v:supersession, v:description .
+    skos:hasTopConcept v:associated-record, v:genetic, v:sequential, v:holding, v:creation, v:accumulation, v:management, v:ownership, v:agent-hierarchical, v:agent-temporal, v:agent-control, v:agent-associated, v:subject, v:place, v:place-containment, v:family, v:child, v:descendance, v:sibling, v:spouse, v:guardianship, v:adoption, v:fostering, v:membership, v:leadership, v:position-holding, v:position-in-group, v:group-subdivision, v:knowing, v:knowing-of, v:correspondence, v:teaching, v:study-at, v:work, v:occupation, v:legal-status, v:documentary-form, v:storage, v:location, v:performance, v:participation, v:result, v:documentation, v:subevent, v:material-creator, v:accrual, v:covers, v:partly-covers, v:refers-to, v:derivation, v:mandate, v:regulation, v:premises, v:issuance, v:enforcement, v:expression, v:amendment, v:supersession, v:description, v:constituent, v:component, v:temporal-order, v:draft, v:reply, v:migration, v:main-subject, v:provenance, v:receiver, v:collector, v:sender, v:addressee, v:authorship, v:authority, v:event-association, v:jurisdiction, v:adjacency, v:overlap, v:demographic-group, v:family-type, v:representation-type, v:mandate-type .
 
 v:associated-record a skos:Concept ;
     skos:inScheme v: ;
@@ -427,3 +427,157 @@ v:description a skos:Concept ;
     skos:prefLabel "Description"@en ;
     skos:scopeNote "Shortcut rico:describesOrDescribed, inverse rico:isOrWasDescribedBy, from a finding aid kept as a record to the record set it describes; RiC-O 1.1 has no Relation subclass for it, so its assertions go on a rico:Relation. ISAD(G) 3.4.5 as a relation (ADR 0028)."@en ;
     skos:definition "A record, such as a finding aid, describes or described another record resource."@en .
+
+v:constituent a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Constituent"@en ;
+    skos:scopeNote "Exported as a rico:WholePartRelation; shortcut rico:hasOrHadConstituent from a rico:Record or rico:RecordPart to another, inverse rico:isOrWasConstituentOf. RiC-CM RiC-R003."@en ;
+    skos:definition "A record or record part has or had another record or record part as a constituent, such as a report with its annexure."@en .
+
+v:component a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Component"@en ;
+    skos:scopeNote "Exported as a rico:WholePartRelation; shortcut rico:hasOrHadComponent, inverse rico:isOrWasComponentOf. RiC-CM RiC-R004."@en ;
+    skos:definition "An instantiation has or had another instantiation as a component, such as a film in two reels."@en .
+
+v:temporal-order a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Order in time"@en ;
+    skos:scopeNote "Exported as a rico:TemporalRelation; shortcut rico:precedesInTime, inverse rico:followsInTime. RiC-CM RiC-R009."@en ;
+    skos:definition "One thing comes before another in time, whether or not they stand in a sequence."@en .
+
+v:draft a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Draft"@en ;
+    skos:scopeNote "Exported as a rico:RecordResourceGeneticRelation; shortcut rico:isDraftOf from a rico:Record or rico:RecordPart to another, inverse rico:hasDraft. RiC-CM RiC-R011."@en ;
+    skos:definition "A record or record part is a draft of another."@en .
+
+v:reply a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Reply"@en ;
+    skos:scopeNote "Exported as a rico:RecordResourceToRecordResourceRelation; shortcut rico:hasReply, inverse rico:isReplyTo. RiC-CM RiC-R013."@en ;
+    skos:definition "A record resource, usually a letter or message, was answered by another."@en .
+
+v:migration a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Migration"@en ;
+    skos:scopeNote "Exported as a rico:MigrationRelation; shortcut rico:migratedInto, inverse rico:migratedFrom. RiC-CM RiC-R015."@en ;
+    skos:definition "An instantiation was migrated into another, such as a word processor file into PDF/A."@en .
+
+v:main-subject a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Main subject"@en ;
+    skos:scopeNote "Exported as rico:hasOrHadMainSubject, inverse rico:isOrWasMainSubjectOf. RiC-CM RiC-R020."@en ;
+    skos:definition "What a record resource is chiefly about, where its other subjects matter less."@en .
+
+v:provenance a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Provenance"@en ;
+    skos:scopeNote "Exported as a rico:OrganicProvenanceRelation; shortcut rico:hasOrganicProvenance, inverse rico:isOrganicProvenanceOf. RiC-CM RiC-R026."@en ;
+    skos:definition "A record resource or instantiation was created, accumulated, sent or received by an agent, where the source does not say which."@en .
+
+v:receiver a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Receiver"@en ;
+    skos:scopeNote "Exported as a rico:AccumulationRelation; shortcut rico:hasReceiver, inverse rico:isReceiverOf. RiC-CM RiC-R029."@en ;
+    skos:definition "The agent that received a record resource or instantiation, whether or not it was addressed to that agent."@en .
+
+v:collector a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Collector"@en ;
+    skos:scopeNote "Exported as a rico:AccumulationRelation; shortcut rico:hasCollector, inverse rico:isCollectorOf. RiC-CM RiC-R030."@en ;
+    skos:definition "The agent that gathered a record resource or instantiation into a collection."@en .
+
+v:sender a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Sender"@en ;
+    skos:scopeNote "Exported as a rico:OrganicProvenanceRelation; shortcut rico:hasSender, inverse rico:isSenderOf. RiC-CM RiC-R031."@en ;
+    skos:definition "The agent that sent a record resource or instantiation, such as a letter."@en .
+
+v:addressee a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Addressee"@en ;
+    skos:scopeNote "Exported as a rico:OrganicProvenanceRelation; shortcut rico:hasAddressee, inverse rico:isAddresseeOf. RiC-CM RiC-R032."@en ;
+    skos:definition "The agent a record resource or instantiation was addressed to."@en .
+
+v:authorship a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Author"@en ;
+    skos:scopeNote "Exported as a rico:AuthorshipRelation; shortcut rico:hasAuthor from a rico:Record, inverse rico:isAuthorOf. RiC-CM RiC-R079."@en ;
+    skos:definition "The person, group or position that wrote or is answerable for the content of a record."@en .
+
+v:authority a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Authority"@en ;
+    skos:scopeNote "Exported as a rico:AuthorityRelation; shortcut rico:hasOrHadAuthorityOver, inverse rico:isOrWasUnderAuthorityOf. RiC-CM RiC-R036."@en ;
+    skos:definition "An agent has or had authority over something, such as a place, an activity or another agent."@en .
+
+v:event-association a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Associated event"@en ;
+    skos:scopeNote "Exported as a rico:EventRelation; shortcut rico:isEventAssociatedWith, inverse rico:isAssociatedWithEvent. RiC-CM RiC-R057."@en ;
+    skos:definition "An activity or event is associated with something, where no closer relation is known."@en .
+
+v:jurisdiction a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Jurisdiction"@en ;
+    skos:scopeNote "Exported as a rico:PlaceRelation; shortcut rico:isOrWasJurisdictionOf, inverse rico:hasOrHadJurisdiction. RiC-CM RiC-R076."@en ;
+    skos:definition "A place is or was the jurisdiction of an agent."@en .
+
+v:adjacency a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Adjacent places"@en ;
+    skos:scopeNote "Exported as a rico:PlaceRelation; shortcut rico:isOrWasAdjacentTo (symmetric). RiC-CM RiC-R077."@en ;
+    skos:definition "Two places lie or lay next to one another."@en .
+
+v:overlap a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Overlapping places"@en ;
+    skos:scopeNote "Exported as a rico:PlaceRelation; shortcut rico:overlapsOrOverlapped (symmetric). RiC-CM RiC-R078."@en ;
+    skos:definition "Two places cover or covered some of the same ground."@en .
+
+v:demographic-group a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Demographic group"@en ;
+    skos:scopeNote "Exported as rico:hasOrHadDemographicGroup, inverse rico:isOrWasDemographicGroupOf. RiC-CM RiC-A15."@en ;
+    skos:definition "A person or group belongs or belonged to a demographic group."@en .
+
+v:family-type a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Family type"@en ;
+    skos:scopeNote "Exported as rico:hasFamilyType, inverse rico:isFamilyTypeOf. RiC-CM RiC-A20."@en ;
+    skos:definition "What kind of family it is."@en .
+
+v:representation-type a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Representation type"@en ;
+    skos:scopeNote "Exported as rico:hasRepresentationType, inverse rico:isRepresentationTypeOf. RiC-CM RiC-A37."@en ;
+    skos:definition "How an instantiation represents its content, such as text, sound or image."@en .
+
+v:mandate-type a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Mandate type"@en ;
+    skos:scopeNote "Exported as rico:hasOrHadMandateType, inverse rico:isOrWasMandateTypeOf. RiC-CM RiC-A44."@en ;
+    skos:definition "What kind of mandate it is."@en .

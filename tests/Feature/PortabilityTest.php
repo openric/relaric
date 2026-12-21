@@ -21,6 +21,7 @@ use App\Description\RepositoryService;
 use App\Exchange\Import\EntityDraft;
 use App\Exchange\Import\Report;
 use App\Exchange\Import\RicReader;
+use App\Models\Activity;
 use App\Models\Agent;
 use App\Models\Import;
 use App\Models\Institution;
@@ -178,6 +179,27 @@ class PortabilityTest extends TestCase
         $this->actingAs($this->editor)->post('/imports', ['file' => UploadedFile::fake()->createWithContent('bad.ttl', '<not turtle'), 'format' => 'ric-o', 'language' => 'en',
             'repository' => $this->holder->id]);
         $this->assertSame('rejected', collect(Import::where('file_name', 'bad.ttl')->sole()->report['issues'])->first()['kind'] ?? null, 'a file that is not RDF is refused whole');
+    }
+
+    public function test_what_ric_cm_1_0_1_names_comes_back_as_itself(): void
+    {
+        $this->upload(<<<TTL
+            @prefix rico: <https://www.ica.org/standards/RiC/ontology#> .
+            @prefix openric: <https://openric.org/ns/v1#> .
+            @prefix openricx: <https://openric.org/ns/ext/v1#> .
+            <https://elsewhere.example.org/record/1> a rico:Record ; rico:title "A letter"@en ; rico:identifier "L1" ; openric:localType "item" ;
+                rico:authenticityNote "Signed."@en ; rico:integrityNote "One leaf is lost."@en ;
+                rico:hasSender <{$this->clerk->iri}> ; rico:hasAddressee <{$this->council->iri}> ; rico:hasAuthor <{$this->clerk->iri}> .
+            <https://elsewhere.example.org/activity/1> a rico:Activity ; rico:name "A meeting"@en ;
+                rico:occurredAtDate [ a openricx:DateRange ; rico:normalizedDateValue "1902-05" ] ;
+                rico:isAssociatedWithDate [ a openricx:DateRange ; rico:normalizedDateValue "1902-05" ] .
+            TTL, 'letter.ttl');
+        $letter = RecordResource::whereHas('names', fn ($q) => $q->where('value', 'A letter'))->sole();
+        $this->assertSame(['Signed.', 'One leaf is lost.'], [$letter->described('authenticity-note', ['en']), $letter->described('integrity-note', ['en'])]);
+        $this->assertEqualsCanonicalizing([['sender', $this->clerk->id], ['addressee', $this->council->id], ['authorship', $this->clerk->id]],
+            Relation::where('source_id', $letter->id)->with('relationType')->get()->map(fn ($r) => [$r->relationType->notation, $r->target_id])->all());
+        $meeting = Activity::whereHas('names', fn ($q) => $q->where('value', 'A meeting'))->sole();
+        $this->assertSame([['occurrence', '1902-05']], $meeting->dates()->with('property')->get()->map(fn ($d) => [$d->property->notation, $d->normalized_value])->all(), 'said twice, read once');
     }
 
     public function test_a_repositorys_access_conditions_come_back_from_its_access_rule(): void

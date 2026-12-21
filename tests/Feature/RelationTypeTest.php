@@ -52,7 +52,7 @@ class RelationTypeTest extends TestCase
     {
         $types = RelationTypes::all(null);
         // The 44 the configuration held, the two accessions brought (material-creator, accrual) and the three agreements brought (covers, partly-covers, refers-to).
-        $this->assertCount(59, $types, 'the 49 of v0.0.75, derivation, mandate, regulation and premises (phase 23b), and issuance, enforcement, expression, amendment and supersession (step 12d), and description (step 28f)');
+        $this->assertCount(81, $types, 'the 49 of v0.0.75, derivation, mandate, regulation and premises (phase 23b), and issuance, enforcement, expression, amendment and supersession (step 12d), and description (step 28f), and the 22 RiC-CM 1.0.1 names beside them');
         $this->assertSame([['record', 'agent'], ['agreement', 'agent']], $types['creation']['pairs']);
         $this->assertTrue($types['creation']['role']);
         $this->assertSame(['subject'], $types['subject']['schemes']);

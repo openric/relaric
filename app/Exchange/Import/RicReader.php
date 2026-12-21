@@ -230,6 +230,7 @@ class RicReader
         foreach (JsonLd::AGENT_TEXT as $notation => $property) {
             $this->strings($node, $property, fn ($lang, $text) => $draft->value($lang, $notation, $text));
         }
+        $this->strings($node, 'rico:technicalCharacteristics', fn ($lang, $text) => $draft->value($lang, 'agent-technical-characteristics', $text));
         foreach ($this->ranges($node) as $range) {
             if ($range['type'] === 'existence' && $draft->type === 'person') {
                 // A person's birth and death are one range of existence.
@@ -320,7 +321,15 @@ class RicReader
         }
         // The local type repeats the type's notation.
         $this->first($node, 'openric:localType');
+        // When it took place is said twice, by its own property and the broader one: read once.
+        $occurred = $this->ranges($node, 'rico:occurredAtDate');
+        foreach ($occurred as $range) {
+            $draft->dates[] = ['property' => 'occurrence', 'normalized' => $range['normalized'], 'expressed' => $range['expressed']];
+        }
         foreach ([...$this->ranges($node), ...$this->ranges($node, 'rico:isAssociatedWithDate')] as $range) {
+            if (in_array($range, $occurred, true)) {
+                continue;
+            }
             $draft->dates[] = ['property' => $range['beginning'] !== null && $range['end'] === null ? 'beginning' : 'associated', 'normalized' => $range['normalized'], 'expressed' => $range['expressed']];
         }
         $draft->relations = $this->relationsOf($node);

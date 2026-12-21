@@ -30,6 +30,8 @@
         'heading' => 'Places', 'types' => ['place'], 'section' => 'pl', 'add' => 'place|target', 'addLabel' => 'Add a place where it took place'])
     @include('description._relations', ['subject' => $activity, 'kind' => 'activities', 'relations' => $relations, 'canUpdate' => $canUpdate,
         'heading' => 'Units of description about it', 'types' => ['subject'], 'section' => 'su', 'add' => 'subject|target', 'addLabel' => 'Add a unit of description about it'])
+    @include('description._relations', ['subject' => $activity, 'kind' => 'activities', 'relations' => $relations, 'canUpdate' => $canUpdate,
+        'heading' => 'Other relations', 'types' => ['main-subject', 'authority', 'event-association', 'temporal-order'], 'section' => 'ot', 'add' => 'event-association|source', 'addLabel' => 'Add something the event is associated with'])
     @include('description._names', ['subject' => $activity, 'kind' => 'activities', 'canUpdate' => $canUpdate])
     @include('description._identifiers', ['subject' => $activity, 'kind' => 'activities', 'canUpdate' => $canUpdate])
 

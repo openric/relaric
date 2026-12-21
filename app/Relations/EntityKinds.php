@@ -7,7 +7,8 @@
 // Code, not data: each kind is a model class, and joins here together with
 // its table in a relations migration. Where relations take only some agents,
 // A relation type's pairs (relation_type_pairs) name a kind with types after a colon, such
-// as agent:person or agent:family|corporate-body (agent-type vocabulary).
+// as agent:person or agent:family|corporate-body (agent-type vocabulary), or, for a unit of description or a rule, the
+// RiC-O classes it may be, such as record:Record|RecordPart or rule:Mandate.
 
 namespace App\Relations;
 
@@ -121,7 +122,7 @@ final class EntityKinds
         return config('workspace.relation_kind_groups.'.$kindOrGroup) ?? (isset(self::KINDS[strtok($kindOrGroup, ':')]) ? [$kindOrGroup] : []);
     }
 
-    /** Is the entity of this kind, such as agent or agent:person|family? */
+    /** Is the entity of this kind, such as agent, agent:person|family (agent types) or record:Record|RecordPart (RiC-O classes)? */
     public static function matches(Model $entity, string $spec): bool
     {
         [$kind, $types] = array_pad(explode(':', $spec, 2), 2, null);
@@ -129,7 +130,7 @@ final class EntityKinds
             return false;
         }
 
-        return $types === null || ($entity instanceof Agent && in_array($entity->typeNotation(), explode('|', $types), true));
+        return $types === null || in_array($entity instanceof Agent ? $entity->typeNotation() : substr((string) self::ricClass($entity), 5), explode('|', $types), true);
     }
 
     /** @param  list<string>  $specs */
@@ -150,7 +151,13 @@ final class EntityKinds
         [$kind, $types] = array_pad(explode(':', $spec, 2), 2, null);
         $class = self::KINDS[$kind]['class'];
         $query = $class::where('institution_id', $institutionId);
-        if ($types !== null) {
+        if ($kind === 'record' && $types !== null) {
+            $classes = array_map(fn ($t) => 'rico:'.$t, explode('|', $types));
+            $levels = Concept::whereIn('id', RecordResource::where('institution_id', $institutionId)->distinct()->select('level_id'))->with('labels')->get();
+            $query->whereIn('level_id', $levels->filter(fn (Concept $level) => in_array($level->ricTerm(), $classes, true))->pluck('id'));
+        } elseif ($kind === 'rule' && $types !== null) {
+            $query->whereHas('ruleType', fn ($q) => $q->where('iri', Rule::TYPES.'mandate'));
+        } elseif ($types !== null) {
             $query->whereHas('agentType', fn ($q) => $q->whereIn('iri', array_map(fn ($t) => Agent::TYPES.$t, explode('|', $types))));
         }
 

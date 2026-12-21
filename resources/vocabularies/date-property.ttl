@@ -13,7 +13,7 @@ v: a skos:ConceptScheme ;
     dcterms:title "RelaRiC Date Properties"@en ;
     dcterms:description "The meaning of a date for the entity it belongs to."@en ;
     dcterms:issued "2026-10-20"^^xsd:date ;
-    skos:hasTopConcept v:creation, v:accumulation, v:existence, v:birth, v:death, v:beginning, v:end, v:modification, v:relation, v:used-from, v:used-to, v:associated, v:acquisition .
+    skos:hasTopConcept v:creation, v:accumulation, v:existence, v:birth, v:death, v:beginning, v:end, v:modification, v:relation, v:used-from, v:used-to, v:associated, v:acquisition, v:occurrence .
 
 v:creation a skos:Concept ;
     skos:inScheme v: ;
@@ -105,3 +105,10 @@ v:acquisition a skos:Concept ;
     skos:prefLabel "Acquisition date"@en ;
     skos:scopeNote "Exported as rico:isAssociatedWithDate: the date an accession was accessioned (AtoM's accession date), which CAAIS carries as an event."@en ;
     skos:definition "The date the institution accessioned the material."@en .
+
+v:occurrence a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Date of occurrence"@en ;
+    skos:scopeNote "Exported as rico:occurredAtDate, and as rico:isAssociatedWithDate, the broader property. RiC-CM RiC-R084."@en ;
+    skos:definition "When the activity took place."@en .

@@ -44,6 +44,14 @@
     @endif
     @include('description._relations', ['subject' => $agent, 'kind' => 'agents', 'relations' => $relations, 'canUpdate' => $canUpdate,
         'heading' => 'Legal status (5.2.4)', 'types' => ['legal-status'], 'section' => 'ls', 'add' => 'legal-status|source', 'addLabel' => 'Add a legal status'])
+    @if(in_array($agent->typeNotation(), ['person', 'family', 'corporate-body'], true))
+        @include('description._relations', ['subject' => $agent, 'kind' => 'agents', 'relations' => $relations, 'canUpdate' => $canUpdate,
+            'heading' => 'Demographic groups', 'types' => ['demographic-group'], 'section' => 'dg', 'add' => 'demographic-group|source', 'addLabel' => 'Add a demographic group'])
+    @endif
+    @if($agent->typeNotation() === 'family')
+        @include('description._relations', ['subject' => $agent, 'kind' => 'agents', 'relations' => $relations, 'canUpdate' => $canUpdate,
+            'heading' => 'Family type', 'types' => ['family-type'], 'section' => 'ft', 'add' => 'family-type|source', 'addLabel' => 'Add a family type'])
+    @endif
     @include('description._relations', ['subject' => $agent, 'kind' => 'agents', 'relations' => $relations, 'canUpdate' => $canUpdate,
         'heading' => 'Places (5.2.3)', 'types' => ['place'], 'section' => 'pl', 'add' => 'place|target', 'addLabel' => 'Add a place'])
     @include('description._relations', ['subject' => $agent, 'kind' => 'agents', 'relations' => $relations, 'canUpdate' => $canUpdate,

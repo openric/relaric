@@ -1209,3 +1209,38 @@ v:rule-history a skos:Concept ;
     skos:prefLabel "History"@en, "Geskiedenis"@af ;
     skos:scopeNote "Exported as rico:history, which RiC-O 1.1 gives a rico:Rule. How the rule came to be made, and how it was amended, superseded or repealed (roadmap step 12d)."@en ;
     skos:definition "How the rule came about and changed."@en .
+
+v:authenticity-note a skos:Concept ;
+    skos:inScheme v: ;
+    skos:broader v:isad-g ;
+    skos:prefLabel "Authenticity note"@en ;
+    skos:scopeNote "ISAD(G) 3.6, where RiC-CM has RiC-A03; exported as rico:authenticityNote."@en ;
+    skos:definition "What is known of whether the unit is what it claims to be: seals, signatures, certified copies, doubts."@en .
+
+v:integrity-note a skos:Concept ;
+    skos:inScheme v: ;
+    skos:broader v:isad-g ;
+    skos:prefLabel "Integrity note"@en ;
+    skos:scopeNote "ISAD(G) 3.6, where RiC-CM has RiC-A24; exported as rico:integrityNote."@en ;
+    skos:definition "Whether the information is complete and unaltered, such as pages lost or text struck out."@en .
+
+v:agent-technical-characteristics a skos:Concept ;
+    skos:inScheme v: ;
+    skos:broader v:isaar-cpf ;
+    skos:prefLabel "Technical characteristics"@en ;
+    skos:scopeNote "ISAAR(CPF) 5.2, where RiC-CM has RiC-A41; exported as rico:technicalCharacteristics of a rico:Mechanism, the one kind of agent that has them."@en ;
+    skos:definition "For a mechanism, such as a camera, a sensor or a program: its make, version and settings."@en .
+
+v:instantiation-carrier-extent a skos:Concept ;
+    skos:inScheme v: ;
+    skos:broader v:instantiation ;
+    skos:prefLabel "Carrier extent"@en ;
+    skos:scopeNote "Exported as rico:carrierExtent. RiC-CM RiC-A04."@en ;
+    skos:definition "The number and size of the carriers, such as 3 reels or 24 leaves of 210 x 297 mm."@en .
+
+v:instantiation-authenticity a skos:Concept ;
+    skos:inScheme v: ;
+    skos:broader v:instantiation ;
+    skos:prefLabel "Authenticity note"@en ;
+    skos:scopeNote "Exported as rico:authenticityNote. RiC-CM RiC-A03."@en ;
+    skos:definition "What is known of whether this carrier is what it claims to be, such as a certified copy or a checked signature."@en .
