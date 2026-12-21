@@ -59,6 +59,6 @@ Filled on 21 December 2026 with `bin/lang-machine-fill`, a model reached through
 
 1. The ICA's own names for RiC's entities and attributes: Spanish from the Spanish RiC-CM 1.0.1, French and German from the labels of RiC-O 1.1 (both CC BY 4.0). They are in `governance/translations/es-ric-cm.json`, `fr-ric-o.json` and `de-ric-o.json`.
 2. AtoM's translations, made by people, under the notice above.
-3. The machine's, listed in `governance/translations/<tag>-machine.json`. They were checked for placeholders, plurals and stray characters, not read by a native speaker. A correction goes into the language's file, and the string then leaves the machine's list.
+3. The machine's, listed in `governance/translations/<tag>-machine.json`. They were checked for placeholders, plurals and stray characters; a second pass of the model then questioned the doubtful ones, and those it found wrong were corrected by hand. They have not been read by a native speaker. A correction goes into the language's file, and the string then leaves the machine's list.
 
 Not given a file yet: Kiswahili and Nepali, which have no translation of RelaRiC's English in PSIS or Heratio; Arabic, which waits for right-to-left layout; and Khoisan, a family of languages rather than one.

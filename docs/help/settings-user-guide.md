@@ -27,7 +27,7 @@ For a home page of your own design, make a landing page the default; see [Landin
 
 ## Languages
 
-**Interface languages** are the languages people may choose for the screens of RelaRiC and the public catalogue. English is always offered; a string with no translation in a language is shown in English. The percentage beside each language is how much of the interface it covers. English and Afrikaans are whole. The others came from the translations AtoM and Heratio already had, which cover only the words they share with RelaRiC.
+**Interface languages** are the languages people may choose for the screens of RelaRiC and the public catalogue. English is always offered; a string with no translation in a language is shown in English. The percentage beside each language is how much of the interface it covers. English, Afrikaans, Dutch, French, German, Portuguese and Spanish are whole; the last five were translated by machine, with the ICA's and AtoM's own terms where they exist, and have not been read by a native speaker. The others came from the translations AtoM and Heratio already had, which cover only the words they share with RelaRiC.
 
 Each person's own choice is kept with their account, under **Profile**, **Your language**: RelaRiC opens in it whenever they sign in, on any device.
 

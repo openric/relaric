@@ -59,7 +59,7 @@ While browsing, add any record to the clipboard. Open it from the menu to review
 
 ## Languages
 
-The interface is in English and Afrikaans; choose yours from the language menu. Descriptions can be written in any language, value by value, and the public sees each in the language it asks for where one exists.
+The interface is in English, Afrikaans, Dutch, French, German, Portuguese and Spanish; choose yours from the language menu. Dutch, French, German, Portuguese and Spanish were translated by machine, with the ICA's and AtoM's own terms where they exist, and have not been read by a native speaker: please report a wrong word. In those five, the names in the pick lists stay in English, because the bundled vocabularies are in English and Afrikaans. Descriptions can be written in any language, value by value, and the public sees each in the language it asks for where one exists.
 
 ## Keeping a record of everything
 
