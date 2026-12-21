@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 # RelaRiC - refresh the interface translations from the two sources a person translated: PSIS (AtoM's XLIFF,
-# apps/qubit/i18n and every plugin's i18n) first, then Heratio's lang/<lang>.json. A string either source translates
-# replaces the Workspace's own, a machine string (governance/translations/<lang>-machine.json) included, which then
-# leaves the machine list; what neither translates is kept. Afrikaans is not refreshed: Dr Johan Pieterse reviews it.
+# apps/qubit/i18n and every plugin's i18n) first, then Heratio's lang/<lang>.json. The ICA's names for RiC's terms
+# (governance/translations/<lang>-ric-*.json) stand before both. A string PSIS translates replaces RelaRiC's own, a
+# machine string (governance/translations/<lang>-machine.json) included, which then leaves the machine list; Heratio's
+# fills only what is not there. What neither translates is kept. Afrikaans is not refreshed: Dr Johan Pieterse reviews it.
 # A translation that loses a :placeholder of the English is skipped, and long dashes become hyphens.
 #
 #   bin/lang-refresh            write lang/<lang>.json and print what changed
@@ -62,7 +63,8 @@ def heratio(lang):
 english = list(json.load(open(f'{ROOT}/lang/af.json', encoding='utf-8')).keys())
 # Source strings known to be wrong, skipped until their source is corrected: Afrikaans left in Heratio's de.json (found 14
 # November 2026). ponytail: a hand list; when Heratio fixes them the entries do nothing and can go.
-WRONG = {('de', 'Your cart is empty.'), ('de', 'Clearance revoked.')}
+# AtoM's Dutch Cancel is Verwijderen, which is Delete (found 21 December 2026).
+WRONG = {('de', 'Your cart is empty.'), ('de', 'Clearance revoked.'), ('nl', 'Cancel')}
 behind = []
 print('lang     before  after  psis  heratio  kept  machine')
 for path in sorted(glob.glob(f'{ROOT}/lang/*.json')):
@@ -75,8 +77,17 @@ for path in sorted(glob.glob(f'{ROOT}/lang/*.json')):
     machine = json.load(open(track_path, encoding='utf-8')) if os.path.exists(track_path) else {}
     p, h = psis(lang), heratio(lang)
     new, count = {}, [0, 0, 0]
+    # The ICA's own names for RiC's terms, where it publishes them in the language, stand before AtoM's.
+    ica = {}
+    for file in glob.glob(f'{ROOT}/governance/translations/{lang}-ric-*.json'):
+        ica |= json.load(open(file, encoding='utf-8'))
     for k in english:
-        if k in p and keeps_placeholders(k, p[k]):
+        if k in ica:
+            new[k] = ica[k]; count[2] += 1
+        elif k in machine and old.get(k) == machine[k] and (k not in p or (lang, k) in WRONG):
+            # Made with the archive's glossary, and read over; much of Heratio's own was made by machine without one.
+            new[k] = old[k]; count[2] += 1
+        elif k in p and keeps_placeholders(k, p[k]) and (lang, k) not in WRONG:
             new[k] = DASH.sub('-', p[k]); count[0] += 1
         elif isinstance(h.get(k), str) and h[k].strip() and h[k] != k and keeps_placeholders(k, h[k]) and (lang, k) not in WRONG:
             new[k] = DASH.sub('-', h[k]); count[1] += 1
