@@ -64,7 +64,7 @@ english = list(json.load(open(f'{ROOT}/lang/af.json', encoding='utf-8')).keys())
 # Source strings known to be wrong, skipped until their source is corrected: Afrikaans left in Heratio's de.json (found 14
 # November 2026). ponytail: a hand list; when Heratio fixes them the entries do nothing and can go.
 # AtoM's Dutch Cancel is Verwijderen, which is Delete (found 21 December 2026).
-WRONG = {('de', 'Your cart is empty.'), ('de', 'Clearance revoked.'), ('nl', 'Cancel'), ('nl', 'Search'), ('pt', 'Archival description')}
+WRONG = {('de', 'Your cart is empty.'), ('de', 'Clearance revoked.'), ('nl', 'Cancel'), ('nl', 'Search'), ('de', 'Search the catalogue'), ('pt', 'Archival description')}
 behind = []
 print('lang     before  after  psis  heratio  kept  machine')
 for path in sorted(glob.glob(f'{ROOT}/lang/*.json')):
