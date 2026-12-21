@@ -12,6 +12,7 @@ use App\Description\AgentService;
 use App\Description\DateService;
 use App\Description\RecordService;
 use App\Description\RepositoryService;
+use App\Exchange\Import\FileCheck;
 use App\Models\Agent;
 use App\Models\Concept;
 use App\Models\Import;
@@ -292,6 +293,17 @@ class ImportTest extends TestCase
         $import = $this->upload($ead('<!DOCTYPE ead [<!ENTITY y SYSTEM "file://'.$secret.'">]><ead>', '<odd><p>&y;</p></odd>'), 'ead');
         unlink($secret);
         $this->assertStringNotContainsString('not-for-anyone', json_encode($import->report));
+
+        // Nor when comments hide its document type and its root: the file it names as its DTD is not opened.
+        $dtd = tempnam(sys_get_temp_dir(), 'check');
+        file_put_contents($dtd, '<!ELEMENT ead (only-the-named-file-says-this)>');
+        foreach (['<!-- <!DOCTYPE a> <ead > -->', '<!-- <!DOCTYPE a> -->'] as $decoy) {
+            foreach (['SYSTEM "file://'.$dtd.'"', '[<!ENTITY % p SYSTEM "file://'.$dtd.'"> %p;]'] as $named) {
+                $check = app(FileCheck::class)->check('ead', "<?xml version=\"1.0\"?>\n$decoy\n<!DOCTYPE ead $named>\n<ead><eadheader/></ead>");
+                $this->assertStringNotContainsString('only-the-named-file-says-this', json_encode($check));
+            }
+        }
+        unlink($dtd);
 
         $import = $this->upload("legacyId,parentId,title,title\n1,,A,B\n2,9,C\n1,,D,E,F\n", 'csv');
         $this->assertSame(6, $import->report['check']['total']);

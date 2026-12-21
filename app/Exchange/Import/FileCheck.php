@@ -68,6 +68,8 @@ final class FileCheck
         $schemas = resource_path('schemas/eas/');
         $previous = libxml_use_internal_errors(true);
         libxml_clear_errors();
+        // Whatever a file names, only the published schemas are opened while it is checked.
+        libxml_set_external_entity_loader(fn (?string $public, ?string $system) => $this->schema((string) $system));
         try {
             // Read as the import reads it: no network, and no entity replaced by a file's contents.
             $document = new DOMDocument;
@@ -106,9 +108,18 @@ final class FileCheck
 
             return $name;
         } finally {
+            libxml_set_external_entity_loader(null);
             libxml_clear_errors();
             libxml_use_internal_errors($previous);
         }
+    }
+
+    /** The path of one of the published schemas, or null for anything else, which the parser then does not open. */
+    private function schema(string $system): ?string
+    {
+        $path = realpath((string) preg_replace('#^file://#', '', $system));
+
+        return $path !== false && dirname($path) === realpath(resource_path('schemas/eas')) ? $path : null;
     }
 
     private function collect(string $where): void
