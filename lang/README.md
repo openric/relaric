@@ -37,15 +37,10 @@ The files below hold only the translations PSIS and Heratio already have for Rel
 
 | Language | Tag | Strings of 1213 |
 |---|---|---|
-| Deutsch | `de` | 222 |
-| Español | `es` | 229 |
-| Français | `fr` | 212 |
 | Oshikwanyama | `kj` | 36 |
 | isiNdebele (Northern) / Sindebele | `nd` | 36 |
-| Nederlands | `nl` | 227 |
 | isiNdebele (Southern) | `nr` | 126 |
 | Sepedi | `nso` | 232 |
-| Português | `pt` | 231 |
 | chiShona | `sn` | 36 |
 | siSwati | `ss` | 232 |
 | Sesotho | `st` | 232 |
@@ -57,5 +52,13 @@ The files below hold only the translations PSIS and Heratio already have for Rel
 | isiZulu | `zu` | 234 |
 
 : Translation files other than Afrikaans
+
+### French, German, Dutch, Spanish and Portuguese
+
+Filled on 21 December 2026 with `bin/lang-machine-fill`, a model reached through the AHG AI gateway. Three sources, in this order:
+
+1. The ICA's own names for RiC's entities and attributes: Spanish from the Spanish RiC-CM 1.0.1, French and German from the labels of RiC-O 1.1 (both CC BY 4.0). They are in `governance/translations/es-ric-cm.json`, `fr-ric-o.json` and `de-ric-o.json`.
+2. AtoM's translations, made by people, under the notice above.
+3. The machine's, listed in `governance/translations/<tag>-machine.json`. They were checked for placeholders, plurals and stray characters, not read by a native speaker. A correction goes into the language's file, and the string then leaves the machine's list.
 
 Not given a file yet: Kiswahili and Nepali, which have no translation of RelaRiC's English in PSIS or Heratio; Arabic, which waits for right-to-left layout; and Khoisan, a family of languages rather than one.
