@@ -45,7 +45,7 @@ It refuses a RelaRiC installation that already holds records unless given `--rep
 4. migrates a backup of an older release up to this one, caches, and brings the site back;
 5. verifies, and fails unless all pass: the audit chain (`relaric:audit:verify`), the object store (`relaric:ocfl:verify`), every file's digest (`relaric:fixity`), and the counts of records, files and audit rows against the manifest.
 
-On a server the superuser is reached by `sudo -u postgres`; in Docker by `PG_SUPERUSER` and `PG_SUPERPASSWORD`, which the compose file gives the container.
+On a server the superuser is reached by `sudo -u postgres`. In Docker by `PG_SUPERUSER` and `PG_SUPERPASSWORD`, which the compose file gives only the one-off `operations` container (`docker/README.md`, Back up and restore), never the running application.
 
 Afterwards, sign in, and check Admin, Operations. The settings in `.env` that are the server's own (its address, mail, paths) stay as they were; compare them with `.env.from-backup` when moving to a new server.
 

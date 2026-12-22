@@ -30,7 +30,7 @@ RUN echo 'Acquire::Retries "5";' > /etc/apt/apt.conf.d/80-retries \
 RUN apt-get update && apt-get install -y --no-install-recommends \
         ca-certificates curl git unzip acl gosu supervisor nginx postgresql-client-16 \
         php8.3-fpm php8.3-cli php8.3-pgsql php8.3-mbstring php8.3-xml php8.3-intl php8.3-curl php8.3-zip php8.3-gd php8.3-imagick \
-        imagemagick poppler-utils libimage-exiftool-perl ffmpeg ghostscript rsync fonts-dejavu-core 7zip tar \
+        imagemagick poppler-utils libimage-exiftool-perl ffmpeg ghostscript rsync fonts-dejavu-core 7zip tar clamdscan \
     && if [ "$WITH_OFFICE" = true ]; then apt-get install -y --no-install-recommends libreoffice-core libreoffice-writer libreoffice-calc libreoffice-impress; fi \
     && curl -fsSL -o /tmp/sf.deb "https://github.com/richardlehane/siegfried/releases/download/v${SIEGFRIED_VERSION}/siegfried_${SIEGFRIED_VERSION}-1_amd64.deb" \
     && echo "${SIEGFRIED_SHA256}  /tmp/sf.deb" | sha256sum -c - \
@@ -58,7 +58,9 @@ COPY docker/php.ini /etc/php/8.3/cli/conf.d/99-relaric.ini
 COPY docker/supervisord.conf /etc/supervisor/conf.d/relaric.conf
 COPY docker/init.sh /usr/local/bin/relaric-init
 COPY docker/entrypoint.sh /usr/local/bin/relaric-entrypoint
-RUN chmod +x /usr/local/bin/relaric-init /usr/local/bin/relaric-entrypoint \
+COPY docker/operations.sh /usr/local/bin/relaric-operations
+COPY docker/clamd-client.conf /etc/clamav/clamd.conf
+RUN chmod +x /usr/local/bin/relaric-init /usr/local/bin/relaric-entrypoint /usr/local/bin/relaric-operations \
     && mkdir -p /run/php /var/lib/relaric
 
 LABEL org.opencontainers.image.title="RelaRiC" \

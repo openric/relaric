@@ -5,6 +5,13 @@
 #   docker compose -f docker/docker-compose.yml --env-file docker/.env.docker up -d --build
 #   docker compose -f docker/docker-compose.yml --env-file docker/.env.docker logs -f relaric
 #
+# Restore, and a demonstration's reset, run in a separate one-off container that alone is given PostgreSQL's
+# superuser (docker/README.md, Back up and restore); the running application never holds it:
+#   docker compose -f docker/docker-compose.yml --env-file docker/.env.docker --profile operations run --rm operations bin/restore --from=/backups/<folder>
+#
+# The port is on this machine only (127.0.0.1) unless RELARIC_BIND says otherwise; put a proxy that gives TLS in front
+# for anyone else. ClamAV runs beside it with --profile scanner and RELARIC_VIRUS_SCANNER=clamdscan.
+#
 # What lasts, in volumes, across rebuilds: the database; storage/ (the object store, the audit signing key, logs);
 # and the state (.env with its application key, and the marker that RelaRiC is installed), so a rebuilt
 # container never installs over what is there. `down -v` removes them, and with them every record.
@@ -25,7 +32,7 @@ services:
     image: relaric:local
     depends_on:
       db: { condition: service_healthy }
-    environment:
+    environment: &relaric-env
       APP_URL: ${APP_URL:-http://localhost:8090}
       APP_ENV: ${APP_ENV:-production}
       DB_HOST: db
@@ -53,16 +60,40 @@ services:
       MAIL_USERNAME: ${MAIL_USERNAME:-}
       MAIL_PASSWORD: ${MAIL_PASSWORD:-}
       MAIL_FROM_ADDRESS: ${MAIL_FROM_ADDRESS:-archives@example.org}
-      # For bin/restore inside the container: PostgreSQL's superuser, which alone may make the vector extension.
-      PG_SUPERUSER: postgres
-      PG_SUPERPASSWORD: ${DB_ROOT_PASSWORD:?set DB_ROOT_PASSWORD in docker/.env.docker}
+      # Set to true on a machine for development only: the container then starts even where preflight refuses.
+      RELARIC_DEV: ${RELARIC_DEV:-false}
     ports:
-      - "${RELARIC_PORT:-8090}:80"
+      - "${RELARIC_BIND:-127.0.0.1}:${RELARIC_PORT:-8090}:80"
     volumes:
       - storage:/var/www/relaric/storage
       - state:/var/lib/relaric
       # Backups made and restored inside the container: a folder of the host's, so they outlive it.
       - ${RELARIC_BACKUPS:-./backups}:/backups
+    restart: unless-stopped
+
+  # Restore and the demonstration's reset, as a one-off container: the only one given PostgreSQL's superuser, which
+  # alone may make the vector extension. It puts the site into maintenance and back, as on a server.
+  operations:
+    image: relaric:local
+    profiles: [operations]
+    depends_on:
+      db: { condition: service_healthy }
+    entrypoint: ["relaric-operations"]
+    environment:
+      <<: *relaric-env
+      PG_SUPERUSER: postgres
+      PG_SUPERPASSWORD: ${DB_ROOT_PASSWORD:?set DB_ROOT_PASSWORD in docker/.env.docker}
+    volumes:
+      - storage:/var/www/relaric/storage
+      - state:/var/lib/relaric
+      - ${RELARIC_BACKUPS:-./backups}:/backups
+
+  # ClamAV for uploads, with --profile scanner and RELARIC_VIRUS_SCANNER=clamdscan; it fetches its signatures at start.
+  clamav:
+    image: clamav/clamav:stable
+    profiles: [scanner]
+    volumes:
+      - clamav:/var/lib/clamav
     restart: unless-stopped
 
   db:
@@ -90,3 +121,5 @@ volumes:
     name: ${RELARIC_STATE_VOLUME:-relaric-state}
   db:
     name: ${RELARIC_DB_VOLUME:-relaric-db}
+  clamav:
+    name: ${RELARIC_CLAMAV_VOLUME:-relaric-clamav}

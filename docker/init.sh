@@ -22,7 +22,7 @@ artisan() { web php artisan "$@"; }
 say() { echo "[init] $*"; }
 
 # A value from the public example is not a secret: refuse to start on one.
-for name in DB_PASSWORD RELARIC_INSTALL_PASSWORD PG_SUPERPASSWORD; do
+for name in DB_PASSWORD RELARIC_INSTALL_PASSWORD; do
     case "${!name:-}" in
         ""|CHANGEME_*) say "FATAL: $name is empty or still the example's CHANGEME_ value; set it in docker/.env.docker"; exit 1 ;;
     esac
@@ -75,12 +75,25 @@ if [ ! -f "$MARKER" ]; then
     date -u +%Y-%m-%dT%H:%M:%SZ > "$MARKER"
 fi
 
-# Preflight waives, by name, what a container without its own TLS or mail cannot have; they go in .env before the
-# configuration is cached, since preflight reads them from it.
+# Preflight waives, by name, what a trial on this machine cannot have: https and secure cookies only where APP_URL
+# is this machine itself (an address anyone else uses needs a proxy that gives TLS), and mail until SMTP is set. The
+# waivers go in .env before the configuration is cached, since preflight reads them from it.
 WAIVE=""
-case "${APP_URL:-}" in https://*) ;; *) WAIVE="https,cookies" ;; esac
+case "${APP_URL:-}" in
+    https://*) ;;
+    http://localhost|http://localhost[:/]*|http://127.0.0.1|http://127.0.0.1[:/]*) WAIVE="https,cookies" ;;
+esac
 [ "${MAIL_MAILER:-log}" = smtp ] || WAIVE="${WAIVE:+$WAIVE,}mail"
 set_env RELARIC_PREFLIGHT_WAIVE "$WAIVE"
 artisan config:cache >/dev/null && artisan route:cache >/dev/null && artisan view:cache >/dev/null
-artisan relaric:preflight || say "preflight refused the configuration above: put it right before RelaRiC holds anything"
+# A refused configuration stops the container: RelaRiC does not serve on settings preflight refuses, unless this is
+# a machine for development only (RELARIC_DEV=true).
+if ! artisan relaric:preflight; then
+    if [ "${RELARIC_DEV:-false}" = true ]; then
+        say "preflight refused the configuration above; starting anyway, as RELARIC_DEV=true (development only)"
+    else
+        say "FATAL: preflight refused the configuration above; put it right, or set APP_URL to the https address of the proxy in front"
+        exit 1
+    fi
+fi
 say "ready at ${APP_URL}"
