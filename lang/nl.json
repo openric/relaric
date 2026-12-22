@@ -7748,5 +7748,6 @@
     "Add a unit of description mainly about it": "Voeg een beschrijvingseenheid toe die voornamelijk over het gaat",
     "Representation type": "Soort weergave",
     "Add a representation type, such as text or sound": "Voeg een soort weergave toe, zoals tekst of geluid",
-    "Creation and accumulation": "Ontstaan en verzameling"
+    "Creation and accumulation": "Ontstaan en verzameling",
+    "The demonstration does not connect to :host: on the demonstration, settings that reach other servers are kept but not used.": "De demonstratie maakt geen verbinding met :host: in de demonstratie worden instellingen die andere servers bereiken bewaard maar niet gebruikt."
 }

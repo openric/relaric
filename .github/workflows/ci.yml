@@ -229,7 +229,7 @@ jobs:
           other="base64:$(openssl rand -base64 32)"
           dc --profile operations run --rm -T --entrypoint sh operations -c "sed -i 's|^APP_KEY=.*|APP_KEY=$other|' /var/lib/relaric/.env"
           dc --profile operations run --rm -T operations bin/restore --from="$(echo "$backup" | sed 's#^docker/backups#/backups#')" --replace
-          want="$(grep '^APP_KEY=' "$backup/env")"
+          want="$(dc --profile operations run --rm -T --entrypoint sh operations -c "grep ^APP_KEY= $(echo "$backup" | sed 's#^docker/backups#/backups#')/env")"
           have="$(dc --profile operations run --rm -T --entrypoint sh operations -c 'test ! -L /var/lib/relaric/.env && grep ^APP_KEY= /var/lib/relaric/.env')"
           [ "$have" = "$want" ] || { echo "the shared settings do not hold the backup's application key"; exit 1; }
           dc start relaric

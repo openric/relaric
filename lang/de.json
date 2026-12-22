@@ -7748,5 +7748,6 @@
     "Add a unit of description mainly about it": "Fügen Sie eine Unterlage hinzu, die hauptsächlich damit zu tun hat",
     "Representation type": "Darstellungsform",
     "Add a representation type, such as text or sound": "Fügen Sie eine Darstellungsform hinzu, z. B. Text oder Ton",
-    "Creation and accumulation": "Entstehung und Akkumulation"
+    "Creation and accumulation": "Entstehung und Akkumulation",
+    "The demonstration does not connect to :host: on the demonstration, settings that reach other servers are kept but not used.": "Die Demonstration verbindet sich nicht mit :host: In der Demonstration werden Einstellungen, die andere Server erreichen, gespeichert, aber nicht verwendet."
 }
