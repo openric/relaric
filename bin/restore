@@ -16,7 +16,7 @@
 #
 #   sudo bin/restore --from=/mnt/backups/relaric-20261109T180000Z
 #   sudo bin/restore --from=... --replace       onto an installation that holds records, which are put aside
-#   sudo bin/restore --from=... --discard       onto one whose records are thrown away (the demonstration's nightly
+#   sudo bin/restore --from=... --discard       onto one whose records are thrown away (the demonstration's
 #                                                reset, bin/demo-reset; refused unless it is a demonstration)
 #
 # The superuser: by default `sudo -u postgres` on this machine; in Docker, or with PostgreSQL elsewhere, set

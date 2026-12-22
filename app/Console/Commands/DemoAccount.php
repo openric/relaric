@@ -2,7 +2,7 @@
 
 // RelaRiC - the demonstration installation's public account (after Heratio's demo, whose sign-in page shows
 // its own): made, or put back, as an administrator of the first institution with the password the sign-in page shows.
-// bin/demo-reset runs it after each nightly reset; it does nothing where no demonstration account is configured.
+// bin/demo-reset runs it after each reset; it does nothing where no demonstration account is configured.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 

@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # =============================================================================
-# bin/demo-snapshot - take the demonstration's baseline: the state bin/demo-reset puts back each night
+# bin/demo-snapshot - take the demonstration's baseline: the state bin/demo-reset puts back at each reset
 # =============================================================================
 # Run it after any change the demonstration should keep: a recording session
 # (whatever it made is otherwise undone that night), new showcase content, or a release. A whole backup (bin/backup),
@@ -29,4 +29,4 @@ BASE="$DIR/storage/app/demo-baseline"
 "$DIR/bin/backup" --to="$BASE" --keep="$KEEP"
 latest="$(find "$BASE" -maxdepth 1 -type d -name 'relaric-*' | sort | tail -1)"
 ln -sfn "$latest" "$BASE/current"
-echo "The demonstration's baseline is now $(basename "$latest"); bin/demo-reset puts it back each night."
+echo "The demonstration's baseline is now $(basename "$latest"); bin/demo-reset puts it back at each reset (every second Sunday on demo.relaric.com)."
