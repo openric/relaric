@@ -94,8 +94,8 @@
         </section>
     </div>
 
-    {{-- RiC first: who created the records and who accumulated them are different relations (rico:hasCreator,
-         rico:hasAccumulator), each shown by its own phrase, with its dates and standing; the ISAD(G) exports still join
+    {{-- RiC first: who created the records and who accumulated them are different relations (rico:CreationRelation,
+         rico:AccumulationRelation), each shown by its own phrase, with its dates and standing; the ISAD(G) exports still join
          them under 3.2.1. --}}
     @include('discover._relations', ['relations' => $relations, 'view' => $view, 'heading' => __('Creation and accumulation'), 'types' => ['creation', 'accumulation']])
 
