@@ -862,7 +862,7 @@ RiC-R086,relation,intersects,rico:intersects,,,,
 ,,,rico:relationHasDate,yes,date-property,relation,Date of a relation
 ,,,rico:relationHasSource,yes,export,app/Api/JsonLd.php,written by the RiC-O export
 ,,,rico:relationHasTarget,yes,export,app/Api/JsonLd.php,written by the RiC-O export
-,,,rico:relationSource,yes,export,app/Api/JsonLd.php,written by the RiC-O export
+,,,rico:relationSource,yes,publish-gate-rule-type,relations-sourced,Every relation has a source
 ,,,rico:relationState,yes,relation-state,ongoing,Ongoing
 ,,,rico:relationState,yes,relation-state,past,Past
 ,,,rico:relationState,yes,relation-state,present,Present
