@@ -65,6 +65,8 @@ jobs:
         run: composer install --no-interaction --prefer-dist --no-progress
       - name: Application key
         run: cp .env.example .env && php artisan key:generate
+      - name: The RiC table is current
+        run: python3 bin/ric-crosswalk && git diff --exit-code docs/ric/crosswalk.csv
       - name: Code style
         run: vendor/bin/pint --test
       - name: pgvector in the test database

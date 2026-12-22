@@ -1,0 +1,4553 @@
+{
+ "version": "1.0.1",
+ "source": "https://github.com/ICA-EGAD/RiC-CM/blob/1.0.1_final/current-version/RiC-CM-1.0.1.pdf",
+ "navigator": "https://ric.openric.org/reference/ric-cm/1.0.1",
+ "licence": "RiC-CM 1.0.1, ICA Expert Group on Archival Description, CC BY 4.0",
+ "entity_count": 19,
+ "relation_count": 85,
+ "entities": [
+  {
+   "code": "RiC-E01",
+   "name": "Thing",
+   "definition": "Any idea, material thing, or event within the realm of human experience.",
+   "scope_note": "Includes all RiC-CM entities as well as any concept, material thing, or event that may be the subject of a record resource or associated with an activity. Examples of entities not explicitly addressed in RiC-CM include but are not limited to the following: abstract concepts; cultural movements, named periods and events; named things, objects, and works; legendary, mythical or fictitious figures, characters or beings.",
+   "parent": null,
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/entities/RiC-E01",
+   "ancestors": [],
+   "children": [
+    "RiC-E02",
+    "RiC-E06",
+    "RiC-E07",
+    "RiC-E14",
+    "RiC-E16",
+    "RiC-E18",
+    "RiC-E22"
+   ],
+   "attributes_declared": [
+    {
+     "code": "RiC-A43",
+     "name": "General Description"
+    },
+    {
+     "code": "RiC-A22",
+     "name": "Identifier"
+    },
+    {
+     "code": "RiC-A28",
+     "name": "Name"
+    }
+   ],
+   "attributes_inherited": [],
+   "relations_declared": [
+    "RiC-R001",
+    "RiC-R002",
+    "RiC-R008",
+    "RiC-R009",
+    "RiC-R019",
+    "RiC-R020",
+    "RiC-R021",
+    "RiC-R036",
+    "RiC-R037",
+    "RiC-R057",
+    "RiC-R058",
+    "RiC-R059",
+    "RiC-R061",
+    "RiC-R062",
+    "RiC-R063",
+    "RiC-R068",
+    "RiC-R069",
+    "RiC-R071",
+    "RiC-R073",
+    "RiC-R074",
+    "RiC-R075"
+   ],
+   "relations_inherited": []
+  },
+  {
+   "code": "RiC-E02",
+   "name": "Record Resource",
+   "definition": "Information produced or acquired and retained by an agent in the course of life or work activity.",
+   "scope_note": "Record resource is a kind of Thing (RiC-E01). Producing a record resource may imply either its initial creation or a reuse of previous existing information by combination, rearrangement, selecting, reformatting, etc. Record set, record, and record part are kinds of record resource. A record resource is evidence of the activity of an agent. More than one agent may be involved in the creation of a record resource. The role of the agent in creating the record resource may take different forms, for example, authoring of an individual record, accumulating a record set, or arranging a record set. Though a record, record set, and record part, under most circumstances, may be easily distinguished from one another, identifying the boundary of each may frequently present particular challenges. Documentary forms provide the rules governing the structure of many types of records, providing criteria for identifying a record's boundary, and identifying its essential parts. Many records, though, do not have well-established documentary forms, particularly in the case of digital records, where it may be difficult to determine whether individual elements represented in separate bitstreams are record parts, records, or record sets. For example, is photographic information represented independently in a bitstream embedded in a text document a record or a record part? Or is the same photographic information attached to an email that maintains its independent representation, a record or a record part? Information grouped for some purpose, for example, ZIP or TAR \"file compression\" for saving storage space, presents a further challenge. One file comprises multiple bitstreams subjected to techniques that remove bits that can be losslessly recovered when decompressed. Under what circumstances is such a compressed bitstream a record or a record set? Determining when an information object is a record, record set, or record part is based on perspective and judgement exercised in a particular context. In one context, the agent describing an information object may designate it a record, while another agent in a different context may designate it a record part. Both designations are supported by RiC-CM, and the significance of the difference for users of the records is ameliorated by the fact that all of the attributes and relations employed in describing record and record part are shared, as are many of the attributes and relations employed in describing a record set.",
+   "parent": "RiC-E01",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/entities/RiC-E02",
+   "ancestors": [
+    "RiC-E01"
+   ],
+   "children": [
+    "RiC-E03",
+    "RiC-E04",
+    "RiC-E05"
+   ],
+   "attributes_declared": [
+    {
+     "code": "RiC-A03",
+     "name": "Authenticity Note"
+    },
+    {
+     "code": "RiC-A07",
+     "name": "Classification"
+    },
+    {
+     "code": "RiC-A08",
+     "name": "Conditions of Access"
+    },
+    {
+     "code": "RiC-A09",
+     "name": "Conditions of Use"
+    },
+    {
+     "code": "RiC-A10",
+     "name": "Content Type"
+    },
+    {
+     "code": "RiC-A21",
+     "name": "History"
+    },
+    {
+     "code": "RiC-A24",
+     "name": "Integrity Note"
+    },
+    {
+     "code": "RiC-A25",
+     "name": "Language"
+    },
+    {
+     "code": "RiC-A26",
+     "name": "Legal Status"
+    },
+    {
+     "code": "RiC-A35",
+     "name": "Record Resource Extent"
+    },
+    {
+     "code": "RiC-A38",
+     "name": "Scope and content"
+    },
+    {
+     "code": "RiC-A39",
+     "name": "State"
+    },
+    {
+     "code": "RiC-A40",
+     "name": "Structure"
+    }
+   ],
+   "attributes_inherited": [
+    {
+     "from": "RiC-E01",
+     "from_name": "Thing",
+     "attributes": [
+      {
+       "code": "RiC-A43",
+       "name": "General Description"
+      },
+      {
+       "code": "RiC-A22",
+       "name": "Identifier"
+      },
+      {
+       "code": "RiC-A28",
+       "name": "Name"
+      }
+     ]
+    }
+   ],
+   "relations_declared": [
+    "RiC-R012",
+    "RiC-R013",
+    "RiC-R019",
+    "RiC-R020",
+    "RiC-R021",
+    "RiC-R022",
+    "RiC-R023",
+    "RiC-R025",
+    "RiC-R026",
+    "RiC-R027",
+    "RiC-R028",
+    "RiC-R029",
+    "RiC-R030",
+    "RiC-R031",
+    "RiC-R032",
+    "RiC-R033",
+    "RiC-R038",
+    "RiC-R039",
+    "RiC-R040",
+    "RiC-R064",
+    "RiC-R080"
+   ],
+   "relations_inherited": [
+    {
+     "from": "RiC-E01",
+     "from_name": "Thing",
+     "relations": [
+      "RiC-R001",
+      "RiC-R002",
+      "RiC-R008",
+      "RiC-R009",
+      "RiC-R019",
+      "RiC-R020",
+      "RiC-R021",
+      "RiC-R036",
+      "RiC-R037",
+      "RiC-R057",
+      "RiC-R058",
+      "RiC-R059",
+      "RiC-R061",
+      "RiC-R062",
+      "RiC-R063",
+      "RiC-R068",
+      "RiC-R069",
+      "RiC-R071",
+      "RiC-R073",
+      "RiC-R074",
+      "RiC-R075"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "RiC-E03",
+   "name": "Record Set",
+   "definition": "One or more records that are grouped together by an agent based on the records sharing one or more attributes or relations.",
+   "scope_note": "Record set is a kind of Record Resource (RiC-E02). The member records in a record set may physically reside together, though physical proximity is not essential. In a particular context, an agent (for example, administrator, records manager, archivist, end-user, etc.) may select the member records of a record set based on any shared attribute or attributes, or any shared relation or relations. The grouping of the records serves a purpose or purposes specific to the context of the agent. For example, all member records of a record set have been accumulated by the same agent; have the same documentary form type; or are related to and document the same activity. A record set may represent the act of classifying the records in accordance with a formal classification scheme that may be based on activity, subject, organizational structure, or other criteria; an act of archival arrangement (for example, based on common provenance); or some other selection and grouping that fulfils a particular purpose or purposes (for example, a classification that reflects or supports the purposes of a researcher). By exception, some records are brought together based on their not belonging in the context of selection to other designated groups: a 'Miscellaneous' series, for example. A record set accumulated by an agent in the course of life or work activity should be described in a manner that preserves context and evidential value. Record sets may also contain other record sets. A record set or record may simultaneously be a member of more than one record set, and over the course of its existence, a record set or record may be a member of an indeterminate number of record sets in an indeterminate number of contexts. Record sets and records contained within a record set may be ordered into a sequence based on a common property or relation, or common properties or relations (for example, alphabetical by agent or related place); chronological order by creation date; or some other criterion (for example, an imposed order by relevance).",
+   "parent": "RiC-E02",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/entities/RiC-E03",
+   "ancestors": [
+    "RiC-E02",
+    "RiC-E01"
+   ],
+   "children": [],
+   "attributes_declared": [
+    {
+     "code": "RiC-A01",
+     "name": "Accruals"
+    },
+    {
+     "code": "RiC-A17",
+     "name": "Documentary Form Type*"
+    },
+    {
+     "code": "RiC-A36",
+     "name": "Record Set Type"
+    }
+   ],
+   "attributes_inherited": [
+    {
+     "from": "RiC-E02",
+     "from_name": "Record Resource",
+     "attributes": [
+      {
+       "code": "RiC-A03",
+       "name": "Authenticity Note"
+      },
+      {
+       "code": "RiC-A07",
+       "name": "Classification"
+      },
+      {
+       "code": "RiC-A08",
+       "name": "Conditions of Access"
+      },
+      {
+       "code": "RiC-A09",
+       "name": "Conditions of Use"
+      },
+      {
+       "code": "RiC-A10",
+       "name": "Content Type"
+      },
+      {
+       "code": "RiC-A21",
+       "name": "History"
+      },
+      {
+       "code": "RiC-A24",
+       "name": "Integrity Note"
+      },
+      {
+       "code": "RiC-A25",
+       "name": "Language"
+      },
+      {
+       "code": "RiC-A26",
+       "name": "Legal Status"
+      },
+      {
+       "code": "RiC-A35",
+       "name": "Record Resource Extent"
+      },
+      {
+       "code": "RiC-A38",
+       "name": "Scope and content"
+      },
+      {
+       "code": "RiC-A39",
+       "name": "State"
+      },
+      {
+       "code": "RiC-A40",
+       "name": "Structure"
+      }
+     ]
+    },
+    {
+     "from": "RiC-E01",
+     "from_name": "Thing",
+     "attributes": [
+      {
+       "code": "RiC-A43",
+       "name": "General Description"
+      },
+      {
+       "code": "RiC-A22",
+       "name": "Identifier"
+      },
+      {
+       "code": "RiC-A28",
+       "name": "Name"
+      }
+     ]
+    }
+   ],
+   "relations_declared": [
+    "RiC-R024",
+    "RiC-R081",
+    "RiC-R082",
+    "RiC-R083"
+   ],
+   "relations_inherited": [
+    {
+     "from": "RiC-E02",
+     "from_name": "Record Resource",
+     "relations": [
+      "RiC-R012",
+      "RiC-R013",
+      "RiC-R019",
+      "RiC-R020",
+      "RiC-R021",
+      "RiC-R022",
+      "RiC-R023",
+      "RiC-R025",
+      "RiC-R026",
+      "RiC-R027",
+      "RiC-R028",
+      "RiC-R029",
+      "RiC-R030",
+      "RiC-R031",
+      "RiC-R032",
+      "RiC-R033",
+      "RiC-R038",
+      "RiC-R039",
+      "RiC-R040",
+      "RiC-R064",
+      "RiC-R080"
+     ]
+    },
+    {
+     "from": "RiC-E01",
+     "from_name": "Thing",
+     "relations": [
+      "RiC-R001",
+      "RiC-R002",
+      "RiC-R008",
+      "RiC-R009",
+      "RiC-R019",
+      "RiC-R020",
+      "RiC-R021",
+      "RiC-R036",
+      "RiC-R037",
+      "RiC-R057",
+      "RiC-R058",
+      "RiC-R059",
+      "RiC-R061",
+      "RiC-R062",
+      "RiC-R063",
+      "RiC-R068",
+      "RiC-R069",
+      "RiC-R071",
+      "RiC-R073",
+      "RiC-R074",
+      "RiC-R075"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "RiC-E04",
+   "name": "Record",
+   "definition": "Discrete information content formed and inscribed, at least once, by any method on any carrier in any persistent, recoverable form by an agent in the course of life or work activity.",
+   "scope_note": "Record is a kind of Record Resource (RiC-E02). A record may itself contain one or more records, or may consist of one or more record parts. A record must have or have had at least one instantiation. A record may have more than one instantiation. An instantiation derived from another instantiation of a record may be considered the instantiation of the same record or an instantiation of a new record, depending on the context. A record may serve a variety of purposes, though it always documents or is evidence of activity.",
+   "parent": "RiC-E02",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/entities/RiC-E04",
+   "ancestors": [
+    "RiC-E02",
+    "RiC-E01"
+   ],
+   "children": [],
+   "attributes_declared": [
+    {
+     "code": "RiC-A17",
+     "name": "Documentary Form Type"
+    }
+   ],
+   "attributes_inherited": [
+    {
+     "from": "RiC-E02",
+     "from_name": "Record Resource",
+     "attributes": [
+      {
+       "code": "RiC-A03",
+       "name": "Authenticity Note"
+      },
+      {
+       "code": "RiC-A07",
+       "name": "Classification"
+      },
+      {
+       "code": "RiC-A08",
+       "name": "Conditions of Access"
+      },
+      {
+       "code": "RiC-A09",
+       "name": "Conditions of Use"
+      },
+      {
+       "code": "RiC-A10",
+       "name": "Content Type"
+      },
+      {
+       "code": "RiC-A21",
+       "name": "History"
+      },
+      {
+       "code": "RiC-A24",
+       "name": "Integrity Note"
+      },
+      {
+       "code": "RiC-A25",
+       "name": "Language"
+      },
+      {
+       "code": "RiC-A26",
+       "name": "Legal Status"
+      },
+      {
+       "code": "RiC-A35",
+       "name": "Record Resource Extent"
+      },
+      {
+       "code": "RiC-A38",
+       "name": "Scope and content"
+      },
+      {
+       "code": "RiC-A39",
+       "name": "State"
+      },
+      {
+       "code": "RiC-A40",
+       "name": "Structure"
+      }
+     ]
+    },
+    {
+     "from": "RiC-E01",
+     "from_name": "Thing",
+     "attributes": [
+      {
+       "code": "RiC-A43",
+       "name": "General Description"
+      },
+      {
+       "code": "RiC-A22",
+       "name": "Identifier"
+      },
+      {
+       "code": "RiC-A28",
+       "name": "Name"
+      }
+     ]
+    }
+   ],
+   "relations_declared": [
+    "RiC-R003",
+    "RiC-R010",
+    "RiC-R011",
+    "RiC-R024",
+    "RiC-R079"
+   ],
+   "relations_inherited": [
+    {
+     "from": "RiC-E02",
+     "from_name": "Record Resource",
+     "relations": [
+      "RiC-R012",
+      "RiC-R013",
+      "RiC-R019",
+      "RiC-R020",
+      "RiC-R021",
+      "RiC-R022",
+      "RiC-R023",
+      "RiC-R025",
+      "RiC-R026",
+      "RiC-R027",
+      "RiC-R028",
+      "RiC-R029",
+      "RiC-R030",
+      "RiC-R031",
+      "RiC-R032",
+      "RiC-R033",
+      "RiC-R038",
+      "RiC-R039",
+      "RiC-R040",
+      "RiC-R064",
+      "RiC-R080"
+     ]
+    },
+    {
+     "from": "RiC-E01",
+     "from_name": "Thing",
+     "relations": [
+      "RiC-R001",
+      "RiC-R002",
+      "RiC-R008",
+      "RiC-R009",
+      "RiC-R019",
+      "RiC-R020",
+      "RiC-R021",
+      "RiC-R036",
+      "RiC-R037",
+      "RiC-R057",
+      "RiC-R058",
+      "RiC-R059",
+      "RiC-R061",
+      "RiC-R062",
+      "RiC-R063",
+      "RiC-R068",
+      "RiC-R069",
+      "RiC-R071",
+      "RiC-R073",
+      "RiC-R074",
+      "RiC-R075"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "RiC-E05",
+   "name": "Record Part",
+   "definition": "Component of a record with independent information content that contributes to the intellectual completeness of the record.",
+   "scope_note": "Record part is a kind of Record Resource (RiC-E02). A record part may itself have record parts.",
+   "parent": "RiC-E02",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/entities/RiC-E05",
+   "ancestors": [
+    "RiC-E02",
+    "RiC-E01"
+   ],
+   "children": [],
+   "attributes_declared": [
+    {
+     "code": "RiC-A17",
+     "name": "Documentary Form Type"
+    }
+   ],
+   "attributes_inherited": [
+    {
+     "from": "RiC-E02",
+     "from_name": "Record Resource",
+     "attributes": [
+      {
+       "code": "RiC-A03",
+       "name": "Authenticity Note"
+      },
+      {
+       "code": "RiC-A07",
+       "name": "Classification"
+      },
+      {
+       "code": "RiC-A08",
+       "name": "Conditions of Access"
+      },
+      {
+       "code": "RiC-A09",
+       "name": "Conditions of Use"
+      },
+      {
+       "code": "RiC-A10",
+       "name": "Content Type"
+      },
+      {
+       "code": "RiC-A21",
+       "name": "History"
+      },
+      {
+       "code": "RiC-A24",
+       "name": "Integrity Note"
+      },
+      {
+       "code": "RiC-A25",
+       "name": "Language"
+      },
+      {
+       "code": "RiC-A26",
+       "name": "Legal Status"
+      },
+      {
+       "code": "RiC-A35",
+       "name": "Record Resource Extent"
+      },
+      {
+       "code": "RiC-A38",
+       "name": "Scope and content"
+      },
+      {
+       "code": "RiC-A39",
+       "name": "State"
+      },
+      {
+       "code": "RiC-A40",
+       "name": "Structure"
+      }
+     ]
+    },
+    {
+     "from": "RiC-E01",
+     "from_name": "Thing",
+     "attributes": [
+      {
+       "code": "RiC-A43",
+       "name": "General Description"
+      },
+      {
+       "code": "RiC-A22",
+       "name": "Identifier"
+      },
+      {
+       "code": "RiC-A28",
+       "name": "Name"
+      }
+     ]
+    }
+   ],
+   "relations_declared": [
+    "RiC-R003",
+    "RiC-R010",
+    "RiC-R079"
+   ],
+   "relations_inherited": [
+    {
+     "from": "RiC-E02",
+     "from_name": "Record Resource",
+     "relations": [
+      "RiC-R012",
+      "RiC-R013",
+      "RiC-R019",
+      "RiC-R020",
+      "RiC-R021",
+      "RiC-R022",
+      "RiC-R023",
+      "RiC-R025",
+      "RiC-R026",
+      "RiC-R027",
+      "RiC-R028",
+      "RiC-R029",
+      "RiC-R030",
+      "RiC-R031",
+      "RiC-R032",
+      "RiC-R033",
+      "RiC-R038",
+      "RiC-R039",
+      "RiC-R040",
+      "RiC-R064",
+      "RiC-R080"
+     ]
+    },
+    {
+     "from": "RiC-E01",
+     "from_name": "Thing",
+     "relations": [
+      "RiC-R001",
+      "RiC-R002",
+      "RiC-R008",
+      "RiC-R009",
+      "RiC-R019",
+      "RiC-R020",
+      "RiC-R021",
+      "RiC-R036",
+      "RiC-R037",
+      "RiC-R057",
+      "RiC-R058",
+      "RiC-R059",
+      "RiC-R061",
+      "RiC-R062",
+      "RiC-R063",
+      "RiC-R068",
+      "RiC-R069",
+      "RiC-R071",
+      "RiC-R073",
+      "RiC-R074",
+      "RiC-R075"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "RiC-E06",
+   "name": "Instantiation",
+   "definition": "The inscription of information made by an agent on a carrier in any persistent, recoverable form as a means of communicating information through time and space.",
+   "scope_note": "Instantiation is a kind of Thing (RiC-E01). A record or record part must have been instantiated at least once, though this instantiation may no longer exist at the time of description, when, for example, evidence of its existence is present in an extant record. An instantiation might also exist at the time of description but be destroyed at a later time when, for example, a derived instantiation might become the only remaining instantiation. A record set may have an instantiation, which is to say that it is not a necessary condition. An instantiation may be derived from another instantiation. A record resource may have multiple instantiations simultaneously or over time. For example, a record printed and saved at the same time as both DOCX and PDF/A would have three concurrent instantiations, or an original record may be copied following its initial instantiation. Depending on the context, a new instantiation may represent a new record resource or the same record resource. Relative to the technique employed in deriving an instantiation from an existing instantiation, characteristics of the source instantiation may be lost or altered. Whether the derived instantiation is an instantiation of the same record resource or, because of loss or changes in characteristics, is an instantiation of a new record resource must be determined within the context by the agent that produces or uses that instantiation. For instance, a postcard representing a town map from 1874 (instantiation 1) is digitized and kept as a JPEG file (instantiation 2). The digital copy may be considered as instantiating the same record by an agent considering the information transmitted by the record (for example, the urban landscape displayed), but as a new record by an antiquarian more focused on the materiality of the carrier. Successive instantiations may change the perceivable boundaries of a record resource. For instance, a case file comprising many records may be digitized and saved as one single PDF file, which, from a management perspective, may be treated as one record. Similarly, a large record set (for example, a fonds or a series) may be maintained as one database. On the other hand, one record (main document and its annexes) may be digitized in separate files and each one may be managed as a discrete \"physical\" item. Instantiations may require mediation to communicate the information in the record resource. While a traditional record on paper can simply be read by an agent in order to understand the information, a vinyl recording, a video cassette or a digital file needs a device (mediator) to codify or decodify the information conveyed. This mediator may imply simple physical components (a turntable, for example), or a complex constellation of software and hardware elements. Instantiations are more than the mere informational content of record resource and may be the focus of preservation and physical management of records. The use of particular document types for records, such as a medieval charter, may have implications for the authenticity of the records. Hence, the way a record resource is instantiated contributes to the contextualizing of the content. Distinguishing the message conveyed (record resource) and its representations (instantiations) allows for the efficient management of their descriptions, and preservation of information about a record resource even when no instantiation of it exists or is known to exist. The relations between distinct instantiations can then be expressed wherever they coexist, and they can be related to the record resource they instantiate.",
+   "parent": "RiC-E01",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/entities/RiC-E06",
+   "ancestors": [
+    "RiC-E01"
+   ],
+   "children": [],
+   "attributes_declared": [
+    {
+     "code": "RiC-A03",
+     "name": "Authenticity Note"
+    },
+    {
+     "code": "RiC-A04",
+     "name": "Carrier Extent"
+    },
+    {
+     "code": "RiC-A05",
+     "name": "Carrier Type"
+    },
+    {
+     "code": "RiC-A08",
+     "name": "Conditions of Access"
+    },
+    {
+     "code": "RiC-A09",
+     "name": "Conditions of Use"
+    },
+    {
+     "code": "RiC-A21",
+     "name": "History"
+    },
+    {
+     "code": "RiC-A23",
+     "name": "Instantiation Extent"
+    },
+    {
+     "code": "RiC-A31",
+     "name": "Physical Characteristics Note"
+    },
+    {
+     "code": "RiC-A33",
+     "name": "Production Technique"
+    },
+    {
+     "code": "RiC-A34",
+     "name": "Quality of Representation Note"
+    },
+    {
+     "code": "RiC-A37",
+     "name": "Representation Type"
+    },
+    {
+     "code": "RiC-A40",
+     "name": "Structure"
+    }
+   ],
+   "attributes_inherited": [
+    {
+     "from": "RiC-E01",
+     "from_name": "Thing",
+     "attributes": [
+      {
+       "code": "RiC-A43",
+       "name": "General Description"
+      },
+      {
+       "code": "RiC-A22",
+       "name": "Identifier"
+      },
+      {
+       "code": "RiC-A28",
+       "name": "Name"
+      }
+     ]
+    }
+   ],
+   "relations_declared": [
+    "RiC-R004",
+    "RiC-R014",
+    "RiC-R015",
+    "RiC-R025",
+    "RiC-R026",
+    "RiC-R027",
+    "RiC-R028",
+    "RiC-R029",
+    "RiC-R030",
+    "RiC-R031",
+    "RiC-R032",
+    "RiC-R033",
+    "RiC-R034",
+    "RiC-R035",
+    "RiC-R038",
+    "RiC-R039",
+    "RiC-R040",
+    "RiC-R080"
+   ],
+   "relations_inherited": [
+    {
+     "from": "RiC-E01",
+     "from_name": "Thing",
+     "relations": [
+      "RiC-R001",
+      "RiC-R002",
+      "RiC-R008",
+      "RiC-R009",
+      "RiC-R019",
+      "RiC-R020",
+      "RiC-R021",
+      "RiC-R036",
+      "RiC-R037",
+      "RiC-R057",
+      "RiC-R058",
+      "RiC-R059",
+      "RiC-R061",
+      "RiC-R062",
+      "RiC-R063",
+      "RiC-R068",
+      "RiC-R069",
+      "RiC-R071",
+      "RiC-R073",
+      "RiC-R074",
+      "RiC-R075"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "RiC-E07",
+   "name": "Agent",
+   "definition": "A thing that performs activities in the world.",
+   "scope_note": "Agent is a kind of Thing (RiC-E01). An agent may have one or more identities; an identity is a constellation of properties or relations that together \"identify\" the agent. A person or group commonly has one identity, though each also may have one or more alternative identities. Such alternative identities may be shared by more than one person or group. Alternative identities include but are not limited to pseudonyms, heteronyms, DBA (Doing Business As), and trade identities. Agent also includes entities created by a person or group that act on behalf of the creating agent in an autonomous or semi-autonomous manner. Examples of a mechanism include software agents, robots, and space and underwater probes that generate data (records) in the course of activity assigned to and in conformance with the instructions (rules) given to them by the creating person or group.",
+   "parent": "RiC-E01",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/entities/RiC-E07",
+   "ancestors": [
+    "RiC-E01"
+   ],
+   "children": [
+    "RiC-E08",
+    "RiC-E09",
+    "RiC-E12",
+    "RiC-E13"
+   ],
+   "attributes_declared": [
+    {
+     "code": "RiC-A21",
+     "name": "History"
+    },
+    {
+     "code": "RiC-A25",
+     "name": "Language"
+    },
+    {
+     "code": "RiC-A26",
+     "name": "Legal Status"
+    }
+   ],
+   "attributes_inherited": [
+    {
+     "from": "RiC-E01",
+     "from_name": "Thing",
+     "attributes": [
+      {
+       "code": "RiC-A43",
+       "name": "General Description"
+      },
+      {
+       "code": "RiC-A22",
+       "name": "Identifier"
+      },
+      {
+       "code": "RiC-A28",
+       "name": "Name"
+      }
+     ]
+    }
+   ],
+   "relations_declared": [
+    "RiC-R016",
+    "RiC-R026",
+    "RiC-R027",
+    "RiC-R028",
+    "RiC-R029",
+    "RiC-R030",
+    "RiC-R031",
+    "RiC-R032",
+    "RiC-R036",
+    "RiC-R038",
+    "RiC-R039",
+    "RiC-R041",
+    "RiC-R044",
+    "RiC-R045",
+    "RiC-R046",
+    "RiC-R060",
+    "RiC-R065",
+    "RiC-R066",
+    "RiC-R067",
+    "RiC-R076"
+   ],
+   "relations_inherited": [
+    {
+     "from": "RiC-E01",
+     "from_name": "Thing",
+     "relations": [
+      "RiC-R001",
+      "RiC-R002",
+      "RiC-R008",
+      "RiC-R009",
+      "RiC-R019",
+      "RiC-R020",
+      "RiC-R021",
+      "RiC-R036",
+      "RiC-R037",
+      "RiC-R057",
+      "RiC-R058",
+      "RiC-R059",
+      "RiC-R061",
+      "RiC-R062",
+      "RiC-R063",
+      "RiC-R068",
+      "RiC-R069",
+      "RiC-R071",
+      "RiC-R073",
+      "RiC-R074",
+      "RiC-R075"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "RiC-E08",
+   "name": "Person",
+   "definition": "An individual human being.",
+   "scope_note": "Person is a kind of Agent (RiC-E07). Most commonly, a human being (biological person) has a single socially constructed identity or persona. Less common though not rare, one or more personae in addition to the original persona which emerges at or near birth may be associated with the human being over the course of that human being’s lifetime. Such \"alternative personae\" are most often created by the original person for specific purposes. The original persona may, in everyday discourse, be regarded as \"the real person.\" Under some circumstances, an alternative persona might eclipse or replace the original person (Mark Twain eclipsing Samuel Clemens; John Wayne eclipsing Marion Mitchell Morrison), that is, the alternative identity becomes the predominant identity. Less common is when two or more persons collaborate to create a shared persona. A persona shared by two or more persons constitutes a kind of group. Within the archival context, the description of a person commonly will focus on the original associated persona, with alternative personae noted. Exceptionally, an alternative persona may displace the original persona as the focus of the description. Under some circumstances, for example, when record resources are associated with two or more different personae of one person, describing the different personae as separate though related persons may be desirable. Alternatively, a person may change their identity over the course of their lifetime.",
+   "parent": "RiC-E07",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/entities/RiC-E08",
+   "ancestors": [
+    "RiC-E07",
+    "RiC-E01"
+   ],
+   "children": [],
+   "attributes_declared": [
+    {
+     "code": "RiC-A15",
+     "name": "Demographic Group"
+    },
+    {
+     "code": "RiC-A30",
+     "name": "Occupation Type"
+    }
+   ],
+   "attributes_inherited": [
+    {
+     "from": "RiC-E07",
+     "from_name": "Agent",
+     "attributes": [
+      {
+       "code": "RiC-A21",
+       "name": "History"
+      },
+      {
+       "code": "RiC-A25",
+       "name": "Language"
+      },
+      {
+       "code": "RiC-A26",
+       "name": "Legal Status"
+      }
+     ]
+    },
+    {
+     "from": "RiC-E01",
+     "from_name": "Thing",
+     "attributes": [
+      {
+       "code": "RiC-A43",
+       "name": "General Description"
+      },
+      {
+       "code": "RiC-A22",
+       "name": "Identifier"
+      },
+      {
+       "code": "RiC-A28",
+       "name": "Name"
+      }
+     ]
+    }
+   ],
+   "relations_declared": [
+    "RiC-R017",
+    "RiC-R018",
+    "RiC-R037",
+    "RiC-R040",
+    "RiC-R042",
+    "RiC-R047",
+    "RiC-R048",
+    "RiC-R049",
+    "RiC-R050",
+    "RiC-R051",
+    "RiC-R052",
+    "RiC-R053",
+    "RiC-R054",
+    "RiC-R055",
+    "RiC-R070",
+    "RiC-R072",
+    "RiC-R079"
+   ],
+   "relations_inherited": [
+    {
+     "from": "RiC-E07",
+     "from_name": "Agent",
+     "relations": [
+      "RiC-R016",
+      "RiC-R026",
+      "RiC-R027",
+      "RiC-R028",
+      "RiC-R029",
+      "RiC-R030",
+      "RiC-R031",
+      "RiC-R032",
+      "RiC-R036",
+      "RiC-R038",
+      "RiC-R039",
+      "RiC-R041",
+      "RiC-R044",
+      "RiC-R045",
+      "RiC-R046",
+      "RiC-R060",
+      "RiC-R065",
+      "RiC-R066",
+      "RiC-R067",
+      "RiC-R076"
+     ]
+    },
+    {
+     "from": "RiC-E01",
+     "from_name": "Thing",
+     "relations": [
+      "RiC-R001",
+      "RiC-R002",
+      "RiC-R008",
+      "RiC-R009",
+      "RiC-R019",
+      "RiC-R020",
+      "RiC-R021",
+      "RiC-R036",
+      "RiC-R037",
+      "RiC-R057",
+      "RiC-R058",
+      "RiC-R059",
+      "RiC-R061",
+      "RiC-R062",
+      "RiC-R063",
+      "RiC-R068",
+      "RiC-R069",
+      "RiC-R071",
+      "RiC-R073",
+      "RiC-R074",
+      "RiC-R075"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "RiC-E09",
+   "name": "Group",
+   "definition": "Two or more agents that act together as an agent.",
+   "scope_note": "Group is a kind of Agent (RiC-E07). A group has a socially recognized identity. Each member of the group plays a particular role or roles (that is, has a particular position) in the coordinated activity of the group. Corporate bodies and families are kinds of groups, though other kinds of groups are possible. For example, the \"electorate\" — all of the voters in a given election. Complex, large groups may be subdivided into other groups.",
+   "parent": "RiC-E07",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/entities/RiC-E09",
+   "ancestors": [
+    "RiC-E07",
+    "RiC-E01"
+   ],
+   "children": [
+    "RiC-E10",
+    "RiC-E11"
+   ],
+   "attributes_declared": [
+    {
+     "code": "RiC-A15",
+     "name": "Demographic Group"
+    }
+   ],
+   "attributes_inherited": [
+    {
+     "from": "RiC-E07",
+     "from_name": "Agent",
+     "attributes": [
+      {
+       "code": "RiC-A21",
+       "name": "History"
+      },
+      {
+       "code": "RiC-A25",
+       "name": "Language"
+      },
+      {
+       "code": "RiC-A26",
+       "name": "Legal Status"
+      }
+     ]
+    },
+    {
+     "from": "RiC-E01",
+     "from_name": "Thing",
+     "attributes": [
+      {
+       "code": "RiC-A43",
+       "name": "General Description"
+      },
+      {
+       "code": "RiC-A22",
+       "name": "Identifier"
+      },
+      {
+       "code": "RiC-A28",
+       "name": "Name"
+      }
+     ]
+    }
+   ],
+   "relations_declared": [
+    "RiC-R005",
+    "RiC-R037",
+    "RiC-R040",
+    "RiC-R042",
+    "RiC-R055",
+    "RiC-R056",
+    "RiC-R079"
+   ],
+   "relations_inherited": [
+    {
+     "from": "RiC-E07",
+     "from_name": "Agent",
+     "relations": [
+      "RiC-R016",
+      "RiC-R026",
+      "RiC-R027",
+      "RiC-R028",
+      "RiC-R029",
+      "RiC-R030",
+      "RiC-R031",
+      "RiC-R032",
+      "RiC-R036",
+      "RiC-R038",
+      "RiC-R039",
+      "RiC-R041",
+      "RiC-R044",
+      "RiC-R045",
+      "RiC-R046",
+      "RiC-R060",
+      "RiC-R065",
+      "RiC-R066",
+      "RiC-R067",
+      "RiC-R076"
+     ]
+    },
+    {
+     "from": "RiC-E01",
+     "from_name": "Thing",
+     "relations": [
+      "RiC-R001",
+      "RiC-R002",
+      "RiC-R008",
+      "RiC-R009",
+      "RiC-R019",
+      "RiC-R020",
+      "RiC-R021",
+      "RiC-R036",
+      "RiC-R037",
+      "RiC-R057",
+      "RiC-R058",
+      "RiC-R059",
+      "RiC-R061",
+      "RiC-R062",
+      "RiC-R063",
+      "RiC-R068",
+      "RiC-R069",
+      "RiC-R071",
+      "RiC-R073",
+      "RiC-R074",
+      "RiC-R075"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "RiC-E10",
+   "name": "Family",
+   "definition": "Two or more persons related by birth, or through marriage, adoption, civil union, or other social conventions that bind them together as a socially recognized familial group.",
+   "scope_note": "Family is a kind of Group (RiC-E09). \"Family\" is used here as a general term that encompasses a wide variety of familial groups. Amongst other types, familial groups include dynasty, clan, house, and tribe. Though family may be a recognized legal group in specific contexts, the term may also be used for groups that are socially recognized as families. A family may be a group of persons related either by consanguinity or affinity or cohabitation or other social conventions. In some context, a family may also be legally recognized as a corporate body. For example, certain North American peoples (Tribes) retain self-government rights and have jurisdiction over defined Tribal lands.",
+   "parent": "RiC-E09",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/entities/RiC-E10",
+   "ancestors": [
+    "RiC-E09",
+    "RiC-E07",
+    "RiC-E01"
+   ],
+   "children": [],
+   "attributes_declared": [
+    {
+     "code": "RiC-A20",
+     "name": "Family Type"
+    }
+   ],
+   "attributes_inherited": [
+    {
+     "from": "RiC-E09",
+     "from_name": "Group",
+     "attributes": [
+      {
+       "code": "RiC-A15",
+       "name": "Demographic Group"
+      }
+     ]
+    },
+    {
+     "from": "RiC-E07",
+     "from_name": "Agent",
+     "attributes": [
+      {
+       "code": "RiC-A21",
+       "name": "History"
+      },
+      {
+       "code": "RiC-A25",
+       "name": "Language"
+      },
+      {
+       "code": "RiC-A26",
+       "name": "Legal Status"
+      }
+     ]
+    },
+    {
+     "from": "RiC-E01",
+     "from_name": "Thing",
+     "attributes": [
+      {
+       "code": "RiC-A43",
+       "name": "General Description"
+      },
+      {
+       "code": "RiC-A22",
+       "name": "Identifier"
+      },
+      {
+       "code": "RiC-A28",
+       "name": "Name"
+      }
+     ]
+    }
+   ],
+   "relations_declared": [],
+   "relations_inherited": [
+    {
+     "from": "RiC-E09",
+     "from_name": "Group",
+     "relations": [
+      "RiC-R005",
+      "RiC-R037",
+      "RiC-R040",
+      "RiC-R042",
+      "RiC-R055",
+      "RiC-R056",
+      "RiC-R079"
+     ]
+    },
+    {
+     "from": "RiC-E07",
+     "from_name": "Agent",
+     "relations": [
+      "RiC-R016",
+      "RiC-R026",
+      "RiC-R027",
+      "RiC-R028",
+      "RiC-R029",
+      "RiC-R030",
+      "RiC-R031",
+      "RiC-R032",
+      "RiC-R036",
+      "RiC-R038",
+      "RiC-R039",
+      "RiC-R041",
+      "RiC-R044",
+      "RiC-R045",
+      "RiC-R046",
+      "RiC-R060",
+      "RiC-R065",
+      "RiC-R066",
+      "RiC-R067",
+      "RiC-R076"
+     ]
+    },
+    {
+     "from": "RiC-E01",
+     "from_name": "Thing",
+     "relations": [
+      "RiC-R001",
+      "RiC-R002",
+      "RiC-R008",
+      "RiC-R009",
+      "RiC-R019",
+      "RiC-R020",
+      "RiC-R021",
+      "RiC-R036",
+      "RiC-R037",
+      "RiC-R057",
+      "RiC-R058",
+      "RiC-R059",
+      "RiC-R061",
+      "RiC-R062",
+      "RiC-R063",
+      "RiC-R068",
+      "RiC-R069",
+      "RiC-R071",
+      "RiC-R073",
+      "RiC-R074",
+      "RiC-R075"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "RiC-E11",
+   "name": "Corporate Body",
+   "definition": "An organized group of persons that act together as an agent, and that has a recognized legal or social status.",
+   "scope_note": "Corporate body is a kind of Group (RiC-E09). By exception, within some legal contexts, a sole trader or sole proprietor may be recognized as a corporate body, even when the economic enterprise does not have additional members. Corporate bodies often have a mandate giving them the authority to act within their area(s) of competence. They will also usually act within a particular jurisdiction being governed by legal and other rule-based frameworks. A corporate body though may be constituted in a more informal manner and exist as an entity by virtue of its recognition as such by its members.",
+   "parent": "RiC-E09",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/entities/RiC-E11",
+   "ancestors": [
+    "RiC-E09",
+    "RiC-E07",
+    "RiC-E01"
+   ],
+   "children": [],
+   "attributes_declared": [
+    {
+     "code": "RiC-A12",
+     "name": "Corporate Body Type"
+    }
+   ],
+   "attributes_inherited": [
+    {
+     "from": "RiC-E09",
+     "from_name": "Group",
+     "attributes": [
+      {
+       "code": "RiC-A15",
+       "name": "Demographic Group"
+      }
+     ]
+    },
+    {
+     "from": "RiC-E07",
+     "from_name": "Agent",
+     "attributes": [
+      {
+       "code": "RiC-A21",
+       "name": "History"
+      },
+      {
+       "code": "RiC-A25",
+       "name": "Language"
+      },
+      {
+       "code": "RiC-A26",
+       "name": "Legal Status"
+      }
+     ]
+    },
+    {
+     "from": "RiC-E01",
+     "from_name": "Thing",
+     "attributes": [
+      {
+       "code": "RiC-A43",
+       "name": "General Description"
+      },
+      {
+       "code": "RiC-A22",
+       "name": "Identifier"
+      },
+      {
+       "code": "RiC-A28",
+       "name": "Name"
+      }
+     ]
+    }
+   ],
+   "relations_declared": [],
+   "relations_inherited": [
+    {
+     "from": "RiC-E09",
+     "from_name": "Group",
+     "relations": [
+      "RiC-R005",
+      "RiC-R037",
+      "RiC-R040",
+      "RiC-R042",
+      "RiC-R055",
+      "RiC-R056",
+      "RiC-R079"
+     ]
+    },
+    {
+     "from": "RiC-E07",
+     "from_name": "Agent",
+     "relations": [
+      "RiC-R016",
+      "RiC-R026",
+      "RiC-R027",
+      "RiC-R028",
+      "RiC-R029",
+      "RiC-R030",
+      "RiC-R031",
+      "RiC-R032",
+      "RiC-R036",
+      "RiC-R038",
+      "RiC-R039",
+      "RiC-R041",
+      "RiC-R044",
+      "RiC-R045",
+      "RiC-R046",
+      "RiC-R060",
+      "RiC-R065",
+      "RiC-R066",
+      "RiC-R067",
+      "RiC-R076"
+     ]
+    },
+    {
+     "from": "RiC-E01",
+     "from_name": "Thing",
+     "relations": [
+      "RiC-R001",
+      "RiC-R002",
+      "RiC-R008",
+      "RiC-R009",
+      "RiC-R019",
+      "RiC-R020",
+      "RiC-R021",
+      "RiC-R036",
+      "RiC-R037",
+      "RiC-R057",
+      "RiC-R058",
+      "RiC-R059",
+      "RiC-R061",
+      "RiC-R062",
+      "RiC-R063",
+      "RiC-R068",
+      "RiC-R069",
+      "RiC-R071",
+      "RiC-R073",
+      "RiC-R074",
+      "RiC-R075"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "RiC-E12",
+   "name": "Position",
+   "definition": "The functional role of a person within a group.",
+   "scope_note": "Position is a kind of Agent (RiC-07). Position is the functional role of a person within a group. Position exists independently of the person or persons that hold the position within a group. More than one person may hold a position. Position is commonly defined in a mandate, often called a position description or job description. The mandate may specify the work to be performed (activity) as well as the competencies for performing the activity. A position is often given a name. A position may be tied to a project or to a set of tasks and thus have a defined duration. 17 Available at http://www.w3.org/ns/prov#Organization <accessed 201260715>. 18 Description available at https://www.w3.org/TR/vocab-org/#class-organization <accessed 20260715. A position may change over time, as the group that establishes it changes over time. Within the records created by a corporate body, a position may be used to identify the record sets resulting from activities performed by one or more persons holding the position over time, without necessarily identifying or describing the person or persons, or identifying which records were created by each person.",
+   "parent": "RiC-E07",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/entities/RiC-E12",
+   "ancestors": [
+    "RiC-E07",
+    "RiC-E01"
+   ],
+   "children": [],
+   "attributes_declared": [],
+   "attributes_inherited": [
+    {
+     "from": "RiC-E07",
+     "from_name": "Agent",
+     "attributes": [
+      {
+       "code": "RiC-A21",
+       "name": "History"
+      },
+      {
+       "code": "RiC-A25",
+       "name": "Language"
+      },
+      {
+       "code": "RiC-A26",
+       "name": "Legal Status"
+      }
+     ]
+    },
+    {
+     "from": "RiC-E01",
+     "from_name": "Thing",
+     "attributes": [
+      {
+       "code": "RiC-A43",
+       "name": "General Description"
+      },
+      {
+       "code": "RiC-A22",
+       "name": "Identifier"
+      },
+      {
+       "code": "RiC-A28",
+       "name": "Name"
+      }
+     ]
+    }
+   ],
+   "relations_declared": [
+    "RiC-R037",
+    "RiC-R040",
+    "RiC-R054",
+    "RiC-R056",
+    "RiC-R079"
+   ],
+   "relations_inherited": [
+    {
+     "from": "RiC-E07",
+     "from_name": "Agent",
+     "relations": [
+      "RiC-R016",
+      "RiC-R026",
+      "RiC-R027",
+      "RiC-R028",
+      "RiC-R029",
+      "RiC-R030",
+      "RiC-R031",
+      "RiC-R032",
+      "RiC-R036",
+      "RiC-R038",
+      "RiC-R039",
+      "RiC-R041",
+      "RiC-R044",
+      "RiC-R045",
+      "RiC-R046",
+      "RiC-R060",
+      "RiC-R065",
+      "RiC-R066",
+      "RiC-R067",
+      "RiC-R076"
+     ]
+    },
+    {
+     "from": "RiC-E01",
+     "from_name": "Thing",
+     "relations": [
+      "RiC-R001",
+      "RiC-R002",
+      "RiC-R008",
+      "RiC-R009",
+      "RiC-R019",
+      "RiC-R020",
+      "RiC-R021",
+      "RiC-R036",
+      "RiC-R037",
+      "RiC-R057",
+      "RiC-R058",
+      "RiC-R059",
+      "RiC-R061",
+      "RiC-R062",
+      "RiC-R063",
+      "RiC-R068",
+      "RiC-R069",
+      "RiC-R071",
+      "RiC-R073",
+      "RiC-R074",
+      "RiC-R075"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "RiC-E13",
+   "name": "Mechanism",
+   "definition": "A process or system created by a person or group that performs an activity.",
+   "scope_note": "Mechanism is a kind of Agent (RiC-E07). A mechanism may have both mechanical and software components or may be exclusively software. A mechanism acts in the world producing physical or social effects and may generate or modify records. A mechanism performs activities based on rules determined by the agent that designed and created it. A mechanism has an essential, derivative relation with the designing and creating agent.",
+   "parent": "RiC-E07",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/entities/RiC-E13",
+   "ancestors": [
+    "RiC-E07",
+    "RiC-E01"
+   ],
+   "children": [],
+   "attributes_declared": [
+    {
+     "code": "RiC-A41",
+     "name": "Technical Characteristics"
+    }
+   ],
+   "attributes_inherited": [
+    {
+     "from": "RiC-E07",
+     "from_name": "Agent",
+     "attributes": [
+      {
+       "code": "RiC-A21",
+       "name": "History"
+      },
+      {
+       "code": "RiC-A25",
+       "name": "Language"
+      },
+      {
+       "code": "RiC-A26",
+       "name": "Legal Status"
+      }
+     ]
+    },
+    {
+     "from": "RiC-E01",
+     "from_name": "Thing",
+     "attributes": [
+      {
+       "code": "RiC-A43",
+       "name": "General Description"
+      },
+      {
+       "code": "RiC-A22",
+       "name": "Identifier"
+      },
+      {
+       "code": "RiC-A28",
+       "name": "Name"
+      }
+     ]
+    }
+   ],
+   "relations_declared": [],
+   "relations_inherited": [
+    {
+     "from": "RiC-E07",
+     "from_name": "Agent",
+     "relations": [
+      "RiC-R016",
+      "RiC-R026",
+      "RiC-R027",
+      "RiC-R028",
+      "RiC-R029",
+      "RiC-R030",
+      "RiC-R031",
+      "RiC-R032",
+      "RiC-R036",
+      "RiC-R038",
+      "RiC-R039",
+      "RiC-R041",
+      "RiC-R044",
+      "RiC-R045",
+      "RiC-R046",
+      "RiC-R060",
+      "RiC-R065",
+      "RiC-R066",
+      "RiC-R067",
+      "RiC-R076"
+     ]
+    },
+    {
+     "from": "RiC-E01",
+     "from_name": "Thing",
+     "relations": [
+      "RiC-R001",
+      "RiC-R002",
+      "RiC-R008",
+      "RiC-R009",
+      "RiC-R019",
+      "RiC-R020",
+      "RiC-R021",
+      "RiC-R036",
+      "RiC-R037",
+      "RiC-R057",
+      "RiC-R058",
+      "RiC-R059",
+      "RiC-R061",
+      "RiC-R062",
+      "RiC-R063",
+      "RiC-R068",
+      "RiC-R069",
+      "RiC-R071",
+      "RiC-R073",
+      "RiC-R074",
+      "RiC-R075"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "RiC-E14",
+   "name": "Event",
+   "definition": "Something that happens or occurs in time and space.",
+   "scope_note": "Event is a kind of Thing (RiC-E01). An event may be caused by nature, an agent, or a combination of nature and agent. Events have temporal and spatial boundaries. An event may actively involve some agent(s) and affect any entity. An event may be discrete, happening at a specific moment in time, or may occur over an extended period of time. Events may have events as parts, and events may precede or follow one another. Multiple agents may participate in the same event, and in different roles.",
+   "parent": "RiC-E01",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/entities/RiC-E14",
+   "ancestors": [
+    "RiC-E01"
+   ],
+   "children": [
+    "RiC-E15"
+   ],
+   "attributes_declared": [
+    {
+     "code": "RiC-A18",
+     "name": "Event Type"
+    },
+    {
+     "code": "RiC-A21",
+     "name": "History"
+    }
+   ],
+   "attributes_inherited": [
+    {
+     "from": "RiC-E01",
+     "from_name": "Thing",
+     "attributes": [
+      {
+       "code": "RiC-A43",
+       "name": "General Description"
+      },
+      {
+       "code": "RiC-A22",
+       "name": "Identifier"
+      },
+      {
+       "code": "RiC-A28",
+       "name": "Name"
+      }
+     ]
+    }
+   ],
+   "relations_declared": [
+    "RiC-R006",
+    "RiC-R057",
+    "RiC-R058",
+    "RiC-R059",
+    "RiC-R061",
+    "RiC-R084"
+   ],
+   "relations_inherited": [
+    {
+     "from": "RiC-E01",
+     "from_name": "Thing",
+     "relations": [
+      "RiC-R001",
+      "RiC-R002",
+      "RiC-R008",
+      "RiC-R009",
+      "RiC-R019",
+      "RiC-R020",
+      "RiC-R021",
+      "RiC-R036",
+      "RiC-R037",
+      "RiC-R057",
+      "RiC-R058",
+      "RiC-R059",
+      "RiC-R061",
+      "RiC-R062",
+      "RiC-R063",
+      "RiC-R068",
+      "RiC-R069",
+      "RiC-R071",
+      "RiC-R073",
+      "RiC-R074",
+      "RiC-R075"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "RiC-E15",
+   "name": "Activity",
+   "definition": "The doing of something for an agent designed purpose.",
+   "scope_note": "Activity is a kind of Event (RiC-E14). Activity is specifically used to designate the purposeful activity of an agent. Activity may be understood from two perspectives. First, it can be understood as leading to an end. The end is the purpose of the activity, or why the activity is performed. Second, it can be understood in terms of the processes that lead to achieving the end, how the end is realized through coordinated actions. Purpose and process are complementary understandings of activity. Together the two perspectives address why the activity is performed, the expected ends or outcomes; and how the activity fulfils the purpose. While activity has an intended end, it may also have unintended consequences and results, or side-effects (for example, a scientific experiment that has unexpected results). While, such unintended consequences may not be the focus of the description, they are context. In a corporate or government context an activity may also be called a \"function.\" An activity exists in a specific social and cultural context, and within that context is subject to change over time. An activity may be composed of other activities.",
+   "parent": "RiC-E14",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/entities/RiC-E15",
+   "ancestors": [
+    "RiC-E14",
+    "RiC-E01"
+   ],
+   "children": [],
+   "attributes_declared": [
+    {
+     "code": "RiC-A02",
+     "name": "Activity Type"
+    }
+   ],
+   "attributes_inherited": [
+    {
+     "from": "RiC-E14",
+     "from_name": "Event",
+     "attributes": [
+      {
+       "code": "RiC-A18",
+       "name": "Event Type"
+      },
+      {
+       "code": "RiC-A21",
+       "name": "History"
+      }
+     ]
+    },
+    {
+     "from": "RiC-E01",
+     "from_name": "Thing",
+     "attributes": [
+      {
+       "code": "RiC-A43",
+       "name": "General Description"
+      },
+      {
+       "code": "RiC-A22",
+       "name": "Identifier"
+      },
+      {
+       "code": "RiC-A28",
+       "name": "Name"
+      }
+     ]
+    }
+   ],
+   "relations_declared": [
+    "RiC-R033",
+    "RiC-R060"
+   ],
+   "relations_inherited": [
+    {
+     "from": "RiC-E14",
+     "from_name": "Event",
+     "relations": [
+      "RiC-R006",
+      "RiC-R057",
+      "RiC-R058",
+      "RiC-R059",
+      "RiC-R061",
+      "RiC-R084"
+     ]
+    },
+    {
+     "from": "RiC-E01",
+     "from_name": "Thing",
+     "relations": [
+      "RiC-R001",
+      "RiC-R002",
+      "RiC-R008",
+      "RiC-R009",
+      "RiC-R019",
+      "RiC-R020",
+      "RiC-R021",
+      "RiC-R036",
+      "RiC-R037",
+      "RiC-R057",
+      "RiC-R058",
+      "RiC-R059",
+      "RiC-R061",
+      "RiC-R062",
+      "RiC-R063",
+      "RiC-R068",
+      "RiC-R069",
+      "RiC-R071",
+      "RiC-R073",
+      "RiC-R074",
+      "RiC-R075"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "RiC-E16",
+   "name": "Rule",
+   "definition": "Conditions that govern the existence, responsibility, or authority of an agent; or the performance of an activity by an agent; or that contribute to the distinct characteristics of things created or managed by an agent.",
+   "scope_note": "Rule is a kind of Thing (RiC-E01). Rule can be related directly to agent, activity, or anything created or managed by agents, such as a record resource or instantiation. A rule may be unwritten or written or otherwise documented. Unwritten rules may include though are not limited to the following: social mores, customs, or community expectations. Written rules may include though are not limited to the following: constitutions, legislation, acts (legal), statutes, legal codes, ordinances, charters, mission statements, regulations, policies, procedures, instructions, codes of conduct or ethics, professional standards, work assignments, or work plans. The source or sources of some rules governing the existence or activity of an agent may be external (for example, expressed in elections, social mores, customs, community expectations, laws, regulations, standards, and best practice codes), while others may be expressed within the immediate context of an agent (for example, policies, or written or verbal instructions). The evidence for identifying rules may be found in their entirety in one documentary source (for example, a law or regulation) or may be found in two or more sources. Rule should not be confused with the one or more documentary sources that serve as evidence of its identity. A documentary source is a record.",
+   "parent": "RiC-E01",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/entities/RiC-E16",
+   "ancestors": [
+    "RiC-E01"
+   ],
+   "children": [
+    "RiC-E17"
+   ],
+   "attributes_declared": [
+    {
+     "code": "RiC-A21",
+     "name": "History"
+    },
+    {
+     "code": "RiC-A45",
+     "name": "Rule Type"
+    }
+   ],
+   "attributes_inherited": [
+    {
+     "from": "RiC-E01",
+     "from_name": "Thing",
+     "attributes": [
+      {
+       "code": "RiC-A43",
+       "name": "General Description"
+      },
+      {
+       "code": "RiC-A22",
+       "name": "Identifier"
+      },
+      {
+       "code": "RiC-A28",
+       "name": "Name"
+      }
+     ]
+    }
+   ],
+   "relations_declared": [
+    "RiC-R062",
+    "RiC-R063",
+    "RiC-R064",
+    "RiC-R065",
+    "RiC-R066"
+   ],
+   "relations_inherited": [
+    {
+     "from": "RiC-E01",
+     "from_name": "Thing",
+     "relations": [
+      "RiC-R001",
+      "RiC-R002",
+      "RiC-R008",
+      "RiC-R009",
+      "RiC-R019",
+      "RiC-R020",
+      "RiC-R021",
+      "RiC-R036",
+      "RiC-R037",
+      "RiC-R057",
+      "RiC-R058",
+      "RiC-R059",
+      "RiC-R061",
+      "RiC-R062",
+      "RiC-R063",
+      "RiC-R068",
+      "RiC-R069",
+      "RiC-R071",
+      "RiC-R073",
+      "RiC-R074",
+      "RiC-R075"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "RiC-E17",
+   "name": "Mandate",
+   "definition": "Delegation of responsibility or authority by an agent to another agent to perform an activity.",
+   "scope_note": "Mandate is a kind of Rule (RiC-E16). A mandate confers the responsibility or authority of an agent to perform a specified activity. In addition to assigning an activity and delegating responsibility or authority to perform the activity to an agent, a mandate commonly limits the place (jurisdiction) and date (time period) within which an agent may perform the activity (where and when). Mandates exist in a specific social and cultural context, and within that context are subject to change over time. While a mandate may be tacit, in whole or part, it may be explicitly expressed in a variety of documentary sources (for example, constitutions, legislation, (legal) acts, statutes, legal codes, ordinances, charges, charters, or mission statements). The evidence for identifying a mandate may be found in its entirety in one documentary source (for example, a law or regulation), or may be found in two or more sources. A mandate should not be confused with the one or more documentary sources that serve as evidence of its identity. A documentary source is a record.",
+   "parent": "RiC-E16",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/entities/RiC-E17",
+   "ancestors": [
+    "RiC-E16",
+    "RiC-E01"
+   ],
+   "children": [],
+   "attributes_declared": [
+    {
+     "code": "RiC-A44",
+     "name": "Mandate Type"
+    }
+   ],
+   "attributes_inherited": [
+    {
+     "from": "RiC-E16",
+     "from_name": "Rule",
+     "attributes": [
+      {
+       "code": "RiC-A21",
+       "name": "History"
+      },
+      {
+       "code": "RiC-A45",
+       "name": "Rule Type"
+      }
+     ]
+    },
+    {
+     "from": "RiC-E01",
+     "from_name": "Thing",
+     "attributes": [
+      {
+       "code": "RiC-A43",
+       "name": "General Description"
+      },
+      {
+       "code": "RiC-A22",
+       "name": "Identifier"
+      },
+      {
+       "code": "RiC-A28",
+       "name": "Name"
+      }
+     ]
+    }
+   ],
+   "relations_declared": [
+    "RiC-R067"
+   ],
+   "relations_inherited": [
+    {
+     "from": "RiC-E16",
+     "from_name": "Rule",
+     "relations": [
+      "RiC-R062",
+      "RiC-R063",
+      "RiC-R064",
+      "RiC-R065",
+      "RiC-R066"
+     ]
+    },
+    {
+     "from": "RiC-E01",
+     "from_name": "Thing",
+     "relations": [
+      "RiC-R001",
+      "RiC-R002",
+      "RiC-R008",
+      "RiC-R009",
+      "RiC-R019",
+      "RiC-R020",
+      "RiC-R021",
+      "RiC-R036",
+      "RiC-R037",
+      "RiC-R057",
+      "RiC-R058",
+      "RiC-R059",
+      "RiC-R061",
+      "RiC-R062",
+      "RiC-R063",
+      "RiC-R068",
+      "RiC-R069",
+      "RiC-R071",
+      "RiC-R073",
+      "RiC-R074",
+      "RiC-R075"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "RiC-E18",
+   "name": "Date",
+   "definition": "Chronological information associated with an entity that contributes to its identification and contextualization.",
+   "scope_note": "Date is a kind of Thing (RiC-E01). A date may be represented in natural language, based on a digital standard, or both. Digital standard dates will typically be based on ISO 8601, or Extended Date-Time Format (EDTF).",
+   "parent": "RiC-E01",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/entities/RiC-E18",
+   "ancestors": [
+    "RiC-E01"
+   ],
+   "children": [],
+   "attributes_declared": [
+    {
+     "code": "RiC-A13",
+     "name": "Date Qualifier"
+    },
+    {
+     "code": "RiC-A42",
+     "name": "Date Type"
+    },
+    {
+     "code": "RiC-A19",
+     "name": "Expressed Date"
+    },
+    {
+     "code": "RiC-A29",
+     "name": "Normalized Date"
+    }
+   ],
+   "attributes_inherited": [
+    {
+     "from": "RiC-E01",
+     "from_name": "Thing",
+     "attributes": [
+      {
+       "code": "RiC-A43",
+       "name": "General Description"
+      },
+      {
+       "code": "RiC-A22",
+       "name": "Identifier"
+      },
+      {
+       "code": "RiC-A28",
+       "name": "Name"
+      }
+     ]
+    }
+   ],
+   "relations_declared": [
+    "RiC-R068",
+    "RiC-R069",
+    "RiC-R070",
+    "RiC-R071",
+    "RiC-R072",
+    "RiC-R073",
+    "RiC-R080",
+    "RiC-R081",
+    "RiC-R082",
+    "RiC-R083",
+    "RiC-R084",
+    "RiC-R085",
+    "RiC-R086"
+   ],
+   "relations_inherited": [
+    {
+     "from": "RiC-E01",
+     "from_name": "Thing",
+     "relations": [
+      "RiC-R001",
+      "RiC-R002",
+      "RiC-R008",
+      "RiC-R009",
+      "RiC-R019",
+      "RiC-R020",
+      "RiC-R021",
+      "RiC-R036",
+      "RiC-R037",
+      "RiC-R057",
+      "RiC-R058",
+      "RiC-R059",
+      "RiC-R061",
+      "RiC-R062",
+      "RiC-R063",
+      "RiC-R068",
+      "RiC-R069",
+      "RiC-R071",
+      "RiC-R073",
+      "RiC-R074",
+      "RiC-R075"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "RiC-E22",
+   "name": "Place",
+   "definition": "Bounded, named geographic area or region.",
+   "scope_note": "Place is a kind of Thing (RiC-E01). A place may be a jurisdiction, a man-made structure, or a natural feature. A man-made structure or natural feature may also be a jurisdiction. A jurisdiction is the bounded geographic area within which an agent has the authority to perform specified activities constrained by rules. Jurisdictions, man-made structures, and natural features are historical entities. A place thus may have a beginning date and ending date and changing boundaries that result from human or natural events. A place may be systematically referenced to a location on the earth (geographic coordinates).",
+   "parent": "RiC-E01",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/entities/RiC-E22",
+   "ancestors": [
+    "RiC-E01"
+   ],
+   "children": [],
+   "attributes_declared": [
+    {
+     "code": "RiC-A11",
+     "name": "Coordinates"
+    },
+    {
+     "code": "RiC-A21",
+     "name": "History"
+    },
+    {
+     "code": "RiC-A27",
+     "name": "Location"
+    },
+    {
+     "code": "RiC-A32",
+     "name": "Place Type"
+    }
+   ],
+   "attributes_inherited": [
+    {
+     "from": "RiC-E01",
+     "from_name": "Thing",
+     "attributes": [
+      {
+       "code": "RiC-A43",
+       "name": "General Description"
+      },
+      {
+       "code": "RiC-A22",
+       "name": "Identifier"
+      },
+      {
+       "code": "RiC-A28",
+       "name": "Name"
+      }
+     ]
+    }
+   ],
+   "relations_declared": [
+    "RiC-R007",
+    "RiC-R074",
+    "RiC-R075",
+    "RiC-R076",
+    "RiC-R077",
+    "RiC-R078"
+   ],
+   "relations_inherited": [
+    {
+     "from": "RiC-E01",
+     "from_name": "Thing",
+     "relations": [
+      "RiC-R001",
+      "RiC-R002",
+      "RiC-R008",
+      "RiC-R009",
+      "RiC-R019",
+      "RiC-R020",
+      "RiC-R021",
+      "RiC-R036",
+      "RiC-R037",
+      "RiC-R057",
+      "RiC-R058",
+      "RiC-R059",
+      "RiC-R061",
+      "RiC-R062",
+      "RiC-R063",
+      "RiC-R068",
+      "RiC-R069",
+      "RiC-R071",
+      "RiC-R073",
+      "RiC-R074",
+      "RiC-R075"
+     ]
+    }
+   ]
+  }
+ ],
+ "relations": [
+  {
+   "code": "RiC-R001",
+   "name": "is related to",
+   "inverse": "Inverse relation: is related to",
+   "domain": [
+    "RiC-E01"
+   ],
+   "range": [
+    "RiC-E01"
+   ],
+   "domain_text": "Thing",
+   "range_text": "Thing",
+   "definition": "The most generic relation, is related to, connects any RiC-CM entity (thing) to any other RiC-CM entity. This relation is symmetric.",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R001",
+   "rico": [
+    {
+     "property": "rico:isRelatedTo",
+     "direction": "as named"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R002",
+   "name": "has or had part",
+   "inverse": "Inverse relation: is or was part of",
+   "domain": [
+    "RiC-E01"
+   ],
+   "range": [
+    "RiC-E01"
+   ],
+   "domain_text": "Thing",
+   "range_text": "Thing",
+   "definition": "Connects a thing to a thing that is or was a portion or division of the whole thing.",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R002",
+   "rico": [
+    {
+     "property": "rico:hasOrHadPart",
+     "direction": "as named"
+    },
+    {
+     "property": "rico:isOrWasPartOf",
+     "direction": "inverse"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R003",
+   "name": "has or had constituent",
+   "inverse": "is or was constituent of",
+   "domain": [
+    "RiC-E04",
+    "RiC-E05"
+   ],
+   "range": [
+    "RiC-E04",
+    "RiC-E05"
+   ],
+   "domain_text": "Record or Record Part",
+   "range_text": "Record or Record Part",
+   "definition": "Connects a record or record part to a record or record part that is or was a constituent of that record or record part. Scope Notes",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R003",
+   "rico": [
+    {
+     "property": "rico:hasOrHadConstituent",
+     "direction": "as named"
+    },
+    {
+     "property": "rico:isOrWasConstituentOf",
+     "direction": "inverse"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R004",
+   "name": "has or had component",
+   "inverse": "is or was component of",
+   "domain": [
+    "RiC-E06"
+   ],
+   "range": [
+    "RiC-E06"
+   ],
+   "domain_text": "Instantiation",
+   "range_text": "Instantiation",
+   "definition": "Connects an instantiation to one of its present or past component instantiations. Scope Notes",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R004",
+   "rico": [
+    {
+     "property": "rico:hasOrHadComponent",
+     "direction": "as named"
+    },
+    {
+     "property": "rico:isOrWasComponentOf",
+     "direction": "inverse"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R005",
+   "name": "has or had subdivision",
+   "inverse": "is or was subdivision of",
+   "domain": [
+    "RiC-E09"
+   ],
+   "range": [
+    "RiC-E09"
+   ],
+   "domain_text": "Group",
+   "range_text": "Group",
+   "definition": "Connects a group to one of its present or past subdivisions. Scope Notes",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R005",
+   "rico": [
+    {
+     "property": "rico:hasOrHadSubdivision",
+     "direction": "as named"
+    },
+    {
+     "property": "rico:isOrWasSubdivisionOf",
+     "direction": "inverse"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R006",
+   "name": "has or had subevent",
+   "inverse": "is or was subevent of",
+   "domain": [
+    "RiC-E14"
+   ],
+   "range": [
+    "RiC-E14"
+   ],
+   "domain_text": "Event",
+   "range_text": "Event",
+   "definition": "Connects an event to one or more of a series of events that constitute the original, broader, past or ongoing event.",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R006",
+   "rico": [
+    {
+     "property": "rico:hasOrHadSubevent",
+     "direction": "as named"
+    },
+    {
+     "property": "rico:isOrWasSubeventOf",
+     "direction": "inverse"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R007",
+   "name": "contains or contained",
+   "inverse": "is or was contained by",
+   "domain": [
+    "RiC-E22"
+   ],
+   "range": [
+    "RiC-E22"
+   ],
+   "domain_text": "Place",
+   "range_text": "Place",
+   "definition": "Connects a place to a region that is or was within it.",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R007",
+   "rico": [
+    {
+     "property": "rico:containsOrContained",
+     "direction": "as named"
+    },
+    {
+     "property": "rico:isOrWasContainedBy",
+     "direction": "inverse"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R008",
+   "name": "precedes or preceded",
+   "inverse": "follows or followed",
+   "domain": [
+    "RiC-E01"
+   ],
+   "range": [
+    "RiC-E01"
+   ],
+   "domain_text": "Thing",
+   "range_text": "Thing",
+   "definition": "Connects a thing to a thing that follows or followed it in some sequence.",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R008",
+   "rico": [
+    {
+     "property": "rico:followsOrFollowed",
+     "direction": "inverse"
+    },
+    {
+     "property": "rico:precedesOrPreceded",
+     "direction": "as named"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R009",
+   "name": "precedes in time",
+   "inverse": "follows in time",
+   "domain": [
+    "RiC-E01"
+   ],
+   "range": [
+    "RiC-E01"
+   ],
+   "domain_text": "Thing",
+   "range_text": "Thing",
+   "definition": "Connects a thing to a thing that follows it in chronological order.",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R009",
+   "rico": [
+    {
+     "property": "rico:followsInTime",
+     "direction": "inverse"
+    },
+    {
+     "property": "rico:precedesInTime",
+     "direction": "as named"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R010",
+   "name": "is original of",
+   "inverse": "has original",
+   "domain": [
+    "RiC-E04",
+    "RiC-E05"
+   ],
+   "range": [
+    "RiC-E04",
+    "RiC-E05"
+   ],
+   "domain_text": "Record or Record Part",
+   "range_text": "Record or Record Part",
+   "definition": "Connects the original version of a record to a copy or a later version. It is both a temporal and genetic relation between the two records.",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R010",
+   "rico": [
+    {
+     "property": "rico:hasOriginal",
+     "direction": "inverse"
+    },
+    {
+     "property": "rico:isOriginalOf",
+     "direction": "as named"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R011",
+   "name": "is draft of",
+   "inverse": "has draft",
+   "domain": [
+    "RiC-E04"
+   ],
+   "range": [
+    "RiC-E04"
+   ],
+   "domain_text": "Record",
+   "range_text": "Record",
+   "definition": "Connects a draft to the final version of a record.",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R011",
+   "rico": [
+    {
+     "property": "rico:isDraftOf",
+     "direction": "as named"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R012",
+   "name": "has copy",
+   "inverse": "is copy of",
+   "domain": [
+    "RiC-E02"
+   ],
+   "range": [
+    "RiC-E02"
+   ],
+   "domain_text": "Record Resource",
+   "range_text": "Record Resource",
+   "definition": "Connects a record resource to a copy of that record resource.",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R012",
+   "rico": [
+    {
+     "property": "rico:hasCopy",
+     "direction": "as named"
+    },
+    {
+     "property": "rico:isCopyOf",
+     "direction": "inverse"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R013",
+   "name": "has reply",
+   "inverse": "is reply to",
+   "domain": [
+    "RiC-E02"
+   ],
+   "range": [
+    "RiC-E02"
+   ],
+   "domain_text": "Record Resource",
+   "range_text": "Record Resource",
+   "definition": "Connects a record resource to a reply, usually in the form of correspondence. Scope Notes",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R013",
+   "rico": [
+    {
+     "property": "rico:hasReply",
+     "direction": "as named"
+    },
+    {
+     "property": "rico:isReplyTo",
+     "direction": "inverse"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R014",
+   "name": "has or had derived instantiation",
+   "inverse": "is or was derived from instantiation",
+   "domain": [
+    "RiC-E06"
+   ],
+   "range": [
+    "RiC-E06"
+   ],
+   "domain_text": "Instantiation",
+   "range_text": "Instantiation",
+   "definition": "Connects an instantiation to an instantiation that is derived from it, whether it exists or has been lost or destroyed.",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R014",
+   "rico": [
+    {
+     "property": "rico:hasOrHadDerivedInstantiation",
+     "direction": "as named"
+    },
+    {
+     "property": "rico:isOrWasDerivedFromInstantiation",
+     "direction": "inverse"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R015",
+   "name": "migrated into",
+   "inverse": "migrated from",
+   "domain": [
+    "RiC-E06"
+   ],
+   "range": [
+    "RiC-E06"
+   ],
+   "domain_text": "Instantiation",
+   "range_text": "Instantiation",
+   "definition": "Connects an instantiation to a version it has been migrated into.",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R015",
+   "rico": [
+    {
+     "property": "rico:migratedFrom",
+     "direction": "inverse"
+    },
+    {
+     "property": "rico:migratedInto",
+     "direction": "as named"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R016",
+   "name": "has successor",
+   "inverse": "is successor of",
+   "domain": [
+    "RiC-E07"
+   ],
+   "range": [
+    "RiC-E07"
+   ],
+   "domain_text": "Agent",
+   "range_text": "Agent",
+   "definition": "Connects an agent to another agent that succeeds it chronologically.",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R016",
+   "rico": [
+    {
+     "property": "rico:hasSuccessor",
+     "direction": "as named"
+    },
+    {
+     "property": "rico:isSuccessorOf",
+     "direction": "inverse"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R017",
+   "name": "has descendant",
+   "inverse": "has ancestor",
+   "domain": [
+    "RiC-E08"
+   ],
+   "range": [
+    "RiC-E08"
+   ],
+   "domain_text": "Person",
+   "range_text": "Person",
+   "definition": "Connects a person to one of their descendants.",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R017",
+   "rico": [
+    {
+     "property": "rico:hasAncestor",
+     "direction": "inverse"
+    },
+    {
+     "property": "rico:hasDescendant",
+     "direction": "as named"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R018",
+   "name": "has child",
+   "inverse": "is child of",
+   "domain": [
+    "RiC-E08"
+   ],
+   "range": [
+    "RiC-E08"
+   ],
+   "domain_text": "Person",
+   "range_text": "Person",
+   "definition": "Connects a person to one of their children. Scope Notes",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R018",
+   "rico": [
+    {
+     "property": "rico:hasChild",
+     "direction": "as named"
+    },
+    {
+     "property": "rico:isChildOf",
+     "direction": "inverse"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R019",
+   "name": "has or had subject",
+   "inverse": "is or was subject of",
+   "domain": [
+    "RiC-E02"
+   ],
+   "range": [
+    "RiC-E01"
+   ],
+   "domain_text": "Record Resource",
+   "range_text": "Thing",
+   "definition": "Connects a record resource to a thing that is or was its subject.",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R019",
+   "rico": [
+    {
+     "property": "rico:hasOrHadSubject",
+     "direction": "as named"
+    },
+    {
+     "property": "rico:isOrWasSubjectOf",
+     "direction": "inverse"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R020",
+   "name": "has or had main subject inverse relation: is or was main subject of",
+   "inverse": "",
+   "domain": [
+    "RiC-E02"
+   ],
+   "range": [
+    "RiC-E01"
+   ],
+   "domain_text": "Record Resource",
+   "range_text": "Thing",
+   "definition": "Connects a record resource to a thing that is or was its main subject.",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R020",
+   "rico": [
+    {
+     "property": "rico:hasOrHadMainSubject",
+     "direction": "as named"
+    },
+    {
+     "property": "rico:isOrWasMainSubjectOf",
+     "direction": "inverse"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R021",
+   "name": "describes or described",
+   "inverse": "is or was described by",
+   "domain": [
+    "RiC-E02"
+   ],
+   "range": [
+    "RiC-E01"
+   ],
+   "domain_text": "Record Resource",
+   "range_text": "Thing",
+   "definition": "Connects a record resource to a thing that it describes or described.",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R021",
+   "rico": [
+    {
+     "property": "rico:describesOrDescribed",
+     "direction": "as named"
+    },
+    {
+     "property": "rico:isOrWasDescribedBy",
+     "direction": "inverse"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R022",
+   "name": "is record resource associated with record resource",
+   "inverse": "is record resource associated with record resource",
+   "domain": [
+    "RiC-E02"
+   ],
+   "range": [
+    "RiC-E02"
+   ],
+   "domain_text": "Record Resource",
+   "range_text": "Record Resource",
+   "definition": "Connects two record resources. This relation is symmetric.",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R022",
+   "rico": [
+    {
+     "property": "rico:isRecordResourceAssociatedWithRecordResource",
+     "direction": "as named"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R023",
+   "name": "has genetic link to record resource",
+   "inverse": "has genetic link to record resource",
+   "domain": [
+    "RiC-E02"
+   ],
+   "range": [
+    "RiC-E02"
+   ],
+   "domain_text": "Record Resource",
+   "range_text": "Record Resource",
+   "definition": "Connects two record resources when there is a genetic link between them. Genetic in this sense is as defined by diplomatics, i.e., the process by which a record resource is developed. This relation is symmetric.",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R023",
+   "rico": [
+    {
+     "property": "rico:hasGeneticLinkToRecordResource",
+     "direction": "as named"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R024",
+   "name": "includes or included",
+   "inverse": "is or was included in",
+   "domain": [
+    "RiC-E03"
+   ],
+   "range": [
+    "RiC-E04",
+    "RiC-E03"
+   ],
+   "domain_text": "Record Set",
+   "range_text": "Record or Record Set",
+   "definition": "Connects a record set to a record or record set it aggregates or aggregated in the past.",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R024",
+   "rico": [
+    {
+     "property": "rico:includesOrIncluded",
+     "direction": "as named"
+    },
+    {
+     "property": "rico:isOrWasIncludedIn",
+     "direction": "inverse"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R025",
+   "name": "has or had instantiation inverse relation: is or was instantiation of",
+   "inverse": "",
+   "domain": [
+    "RiC-E02"
+   ],
+   "range": [
+    "RiC-E06"
+   ],
+   "domain_text": "Record Resource",
+   "range_text": "Instantiation",
+   "definition": "Connects a record resource to an instantiation, which either may exist or may have been lost or destroyed.",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R025",
+   "rico": [
+    {
+     "property": "rico:hasOrHadInstantiation",
+     "direction": "as named"
+    },
+    {
+     "property": "rico:isOrWasInstantiationOf",
+     "direction": "inverse"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R026",
+   "name": "has provenance",
+   "inverse": "is provenance of",
+   "domain": [
+    "RiC-E02",
+    "RiC-E06"
+   ],
+   "range": [
+    "RiC-E07"
+   ],
+   "domain_text": "Record Resource or Instantiation",
+   "range_text": "Agent",
+   "definition": "Connects a record resource or an instantiation to an agent that creates or accumulates the record resource or receives or sends it.",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R026",
+   "rico": [
+    {
+     "property": "rico:hasOrganicProvenance",
+     "direction": "as named"
+    },
+    {
+     "property": "rico:isOrganicProvenanceOf",
+     "direction": "inverse"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R027",
+   "name": "has creator",
+   "inverse": "is creator of",
+   "domain": [
+    "RiC-E02",
+    "RiC-E06"
+   ],
+   "range": [
+    "RiC-E07"
+   ],
+   "domain_text": "Record Resource or Instantiation",
+   "range_text": "Agent",
+   "definition": "Connects a record resource or an instantiation to the agent that is either responsible for all or some of the content of the record resource or is a contributor to the genesis or production of an instantiation.",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R027",
+   "rico": [
+    {
+     "property": "rico:hasCreator",
+     "direction": "as named"
+    },
+    {
+     "property": "rico:isCreatorOf",
+     "direction": "inverse"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R028",
+   "name": "has accumulator",
+   "inverse": "is accumulator of",
+   "domain": [
+    "RiC-E02",
+    "RiC-E06"
+   ],
+   "range": [
+    "RiC-E07"
+   ],
+   "domain_text": "Record Resource or Instantiation",
+   "range_text": "Agent",
+   "definition": "Connects a record resource or an instantiation to the agent that accumulated it, be it intentionally (collecting) or not (receiving in the course of the agent's activities). Scope Notes",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R028",
+   "rico": [
+    {
+     "property": "rico:hasAccumulator",
+     "direction": "as named"
+    },
+    {
+     "property": "rico:isAccumulatorOf",
+     "direction": "inverse"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R029",
+   "name": "has receiver",
+   "inverse": "is receiver of",
+   "domain": [
+    "RiC-E02",
+    "RiC-E06"
+   ],
+   "range": [
+    "RiC-E07"
+   ],
+   "domain_text": "Record Resource or Instantiation",
+   "range_text": "Agent",
+   "definition": "Connects a record resource or an instantiation to the agent that receives it in the course of the agent's activities. Scope Notes",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R029",
+   "rico": [
+    {
+     "property": "rico:hasReceiver",
+     "direction": "as named"
+    },
+    {
+     "property": "rico:isReceiverOf",
+     "direction": "inverse"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R030",
+   "name": "has collector",
+   "inverse": "is collector of",
+   "domain": [
+    "RiC-E02",
+    "RiC-E06"
+   ],
+   "range": [
+    "RiC-E07"
+   ],
+   "domain_text": "Record Resource or Instantiation",
+   "range_text": "Agent",
+   "definition": "Connects a record resource or an instantiation to the agent that collects it intentionally, i.e., the agent is a collector. Scope Notes",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R030",
+   "rico": [
+    {
+     "property": "rico:hasCollector",
+     "direction": "as named"
+    },
+    {
+     "property": "rico:isCollectorOf",
+     "direction": "inverse"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R031",
+   "name": "has sender",
+   "inverse": "is sender of",
+   "domain": [
+    "RiC-E02",
+    "RiC-E06"
+   ],
+   "range": [
+    "RiC-E07"
+   ],
+   "domain_text": "Record Resource or Instantiation",
+   "range_text": "Agent",
+   "definition": "Connects a record resource or an instantiation to the agent that sends it.",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R031",
+   "rico": [
+    {
+     "property": "rico:hasSender",
+     "direction": "as named"
+    },
+    {
+     "property": "rico:isSenderOf",
+     "direction": "inverse"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R032",
+   "name": "has addressee",
+   "inverse": "is addressee of",
+   "domain": [
+    "RiC-E02",
+    "RiC-E06"
+   ],
+   "range": [
+    "RiC-E07"
+   ],
+   "domain_text": "Record Resource or Instantiation",
+   "range_text": "Agent",
+   "definition": "Connects a record resource or an instantiation to the agent that it is addressed to.",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R032",
+   "rico": [
+    {
+     "property": "rico:hasAddressee",
+     "direction": "as named"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R033",
+   "name": "documents",
+   "inverse": "documented by",
+   "domain": [
+    "RiC-E02",
+    "RiC-E06"
+   ],
+   "range": [
+    "RiC-E15"
+   ],
+   "domain_text": "Record Resource or Instantiation",
+   "range_text": "Activity",
+   "definition": "Connects a record resource or an instantiation to the activity that generates the record resource or instantiation.",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R033",
+   "rico": [
+    {
+     "property": "rico:documentedBy",
+     "direction": "inverse"
+    },
+    {
+     "property": "rico:documents",
+     "direction": "as named"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R034",
+   "name": "is instantiation associated with instantiation",
+   "inverse": "is instantiation associated with instantiation",
+   "domain": [
+    "RiC-E06"
+   ],
+   "range": [
+    "RiC-E06"
+   ],
+   "domain_text": "Instantiation",
+   "range_text": "Instantiation",
+   "definition": "Connects two instantiations. This relation is symmetric.",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R034",
+   "rico": [
+    {
+     "property": "rico:isInstantiationAssociatedWithInstantiation",
+     "direction": "as named"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R035",
+   "name": "is functionally equivalent to",
+   "inverse": "is functionally equivalent to",
+   "domain": [
+    "RiC-E06"
+   ],
+   "range": [
+    "RiC-E06"
+   ],
+   "domain_text": "Instantiation",
+   "range_text": "Instantiation",
+   "definition": "Connects two instantiations which may be considered as equivalent. This relation is symmetric.",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R035",
+   "rico": [
+    {
+     "property": "rico:isFunctionallyEquivalentTo",
+     "direction": "as named"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R036",
+   "name": "has or had authority over",
+   "inverse": "is or was under authority of",
+   "domain": [
+    "RiC-E07"
+   ],
+   "range": [
+    "RiC-E01"
+   ],
+   "domain_text": "Agent",
+   "range_text": "Thing",
+   "definition": "Connects an agent to a thing over which the agent has or had some kind of authority.",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R036",
+   "rico": [
+    {
+     "property": "rico:hasOrHadAuthorityOver",
+     "direction": "as named"
+    },
+    {
+     "property": "rico:isOrWasUnderAuthorityOf",
+     "direction": "inverse"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R037",
+   "name": "is or was owner of",
+   "inverse": "has or had owner",
+   "domain": [
+    "RiC-E09",
+    "RiC-E08",
+    "RiC-E12"
+   ],
+   "range": [
+    "RiC-E01"
+   ],
+   "domain_text": "Group or Person or Position",
+   "range_text": "Thing",
+   "definition": "Connects an agent to a thing that the agent owns or owned. Scope Notes",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R037",
+   "rico": [
+    {
+     "property": "rico:hasOrHadOwner",
+     "direction": "inverse"
+    },
+    {
+     "property": "rico:isOrWasOwnerOf",
+     "direction": "as named"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R038",
+   "name": "is or was manager of",
+   "inverse": "has or had manager",
+   "domain": [
+    "RiC-E07"
+   ],
+   "range": [
+    "RiC-E02",
+    "RiC-E06"
+   ],
+   "domain_text": "Agent",
+   "range_text": "Record Resource or Instantiation",
+   "definition": "Connects an agent to a record resource or instantiation that the agent manages or managed. Scope Notes Examples",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R038",
+   "rico": [
+    {
+     "property": "rico:hasOrHadManager",
+     "direction": "inverse"
+    },
+    {
+     "property": "rico:isOrWasManagerOf",
+     "direction": "as named"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R039",
+   "name": "is or was holder of",
+   "inverse": "has or had holder",
+   "domain": [
+    "RiC-E07"
+   ],
+   "range": [
+    "RiC-E02",
+    "RiC-E06"
+   ],
+   "domain_text": "Agent",
+   "range_text": "Record Resource or Instantiation",
+   "definition": "Connects an agent to a record resource or instantiation that the agent holds. Scope Notes",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R039",
+   "rico": [
+    {
+     "property": "rico:hasOrHadHolder",
+     "direction": "inverse"
+    },
+    {
+     "property": "rico:isOrWasHolderOf",
+     "direction": "as named"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R040",
+   "name": "is or was holder of intellectual property rights of",
+   "inverse": "has or had intellectual property rights holder",
+   "domain": [
+    "RiC-E09",
+    "RiC-E08",
+    "RiC-E12"
+   ],
+   "range": [
+    "RiC-E02",
+    "RiC-E06"
+   ],
+   "domain_text": "Group, Person or Position",
+   "range_text": "Record Resource or Instantiation",
+   "definition": "Connects an agent to a record resource or instantiation in which the agent has or had some intellectual property rights. Scope Notes",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R040",
+   "rico": [
+    {
+     "property": "rico:hasOrHadIntellectualPropertyRightsHolder",
+     "direction": "inverse"
+    },
+    {
+     "property": "rico:isOrWasHolderOfIntellectualPropertyRightsOf",
+     "direction": "as named"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R041",
+   "name": "is or was controller of",
+   "inverse": "has or had controller",
+   "domain": [
+    "RiC-E07"
+   ],
+   "range": [
+    "RiC-E07"
+   ],
+   "domain_text": "Agent",
+   "range_text": "Agent",
+   "definition": "Connects an agent to another agent it controls or controlled. Scope Notes Examples",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R041",
+   "rico": [
+    {
+     "property": "rico:hasOrHadController",
+     "direction": "inverse"
+    },
+    {
+     "property": "rico:isOrWasControllerOf",
+     "direction": "as named"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R042",
+   "name": "is or was leader of",
+   "inverse": "has or had leader",
+   "domain": [
+    "RiC-E08"
+   ],
+   "range": [
+    "RiC-E09"
+   ],
+   "domain_text": "Person",
+   "range_text": "Group",
+   "definition": "Connects a person to the group the person leads or led in the past. Scope Notes",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R042",
+   "rico": [
+    {
+     "property": "rico:hasOrHadLeader",
+     "direction": "inverse"
+    },
+    {
+     "property": "rico:isOrWasLeaderOf",
+     "direction": "as named"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R044",
+   "name": "is agent associated with agent",
+   "inverse": "is agent associated with agent",
+   "domain": [
+    "RiC-E07"
+   ],
+   "range": [
+    "RiC-E07"
+   ],
+   "domain_text": "Agent",
+   "range_text": "Agent",
+   "definition": "Connects two agents. This relation is symmetric.",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R044",
+   "rico": [
+    {
+     "property": "rico:isAgentAssociatedWithAgent",
+     "direction": "as named"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R045",
+   "name": "has or had subordinate",
+   "inverse": "is or was subordinate to",
+   "domain": [
+    "RiC-E07"
+   ],
+   "range": [
+    "RiC-E07"
+   ],
+   "domain_text": "Agent",
+   "range_text": "Agent",
+   "definition": "Connects an agent to an agent that is hierarchically inferior.",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R045",
+   "rico": [
+    {
+     "property": "rico:hasOrHadSubordinate",
+     "direction": "as named"
+    },
+    {
+     "property": "rico:isOrWasSubordinateTo",
+     "direction": "inverse"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R046",
+   "name": "has or had work relation with",
+   "inverse": "has or had work relation with",
+   "domain": [
+    "RiC-E07"
+   ],
+   "range": [
+    "RiC-E07"
+   ],
+   "domain_text": "Agent",
+   "range_text": "Agent",
+   "definition": "Connects two agents that have or had some type of work relation in the course of their activities. This relation is symmetric. Scope Notes",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R046",
+   "rico": [
+    {
+     "property": "rico:hasOrHadWorkRelationWith",
+     "direction": "as named"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R047",
+   "name": "has family association with",
+   "inverse": "has family association with",
+   "domain": [
+    "RiC-E08"
+   ],
+   "range": [
+    "RiC-E08"
+   ],
+   "domain_text": "Person",
+   "range_text": "Person",
+   "definition": "Connects two persons who have some type of family link, i.e., belong to the same family. This relation is symmetric.",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R047",
+   "rico": [
+    {
+     "property": "rico:hasFamilyAssociationWith",
+     "direction": "as named"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R048",
+   "name": "has sibling",
+   "inverse": "has sibling",
+   "domain": [
+    "RiC-E08"
+   ],
+   "range": [
+    "RiC-E08"
+   ],
+   "domain_text": "Person",
+   "range_text": "Person",
+   "definition": "Connects two persons who are siblings. This relation is symmetric. Scope Notes",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R048",
+   "rico": [
+    {
+     "property": "rico:hasSibling",
+     "direction": "as named"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R049",
+   "name": "has or had spouse",
+   "inverse": "has or had spouse",
+   "domain": [
+    "RiC-E08"
+   ],
+   "range": [
+    "RiC-E08"
+   ],
+   "domain_text": "Person",
+   "range_text": "Person",
+   "definition": "Connects two persons who are or were married. This relation is symmetric. Scope Notes",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R049",
+   "rico": [
+    {
+     "property": "rico:hasOrHadSpouse",
+     "direction": "as named"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R050",
+   "name": "knows of",
+   "inverse": "known by",
+   "domain": [
+    "RiC-E08"
+   ],
+   "range": [
+    "RiC-E08"
+   ],
+   "domain_text": "Person",
+   "range_text": "Person",
+   "definition": "Connects a person to another person they have some knowledge of through time or space. Scope Notes",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R050",
+   "rico": [
+    {
+     "property": "rico:knownBy",
+     "direction": "inverse"
+    },
+    {
+     "property": "rico:knowsOf",
+     "direction": "as named"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R051",
+   "name": "knows",
+   "inverse": "knows",
+   "domain": [
+    "RiC-E08"
+   ],
+   "range": [
+    "RiC-E08"
+   ],
+   "domain_text": "Person",
+   "range_text": "Person",
+   "definition": "Connects two persons who directly know each other during their existence. This relation is symmetric.",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R051",
+   "rico": [
+    {
+     "property": "rico:knows",
+     "direction": "as named"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R052",
+   "name": "has or had correspondent",
+   "inverse": "has or had correspondent",
+   "domain": [
+    "RiC-E08"
+   ],
+   "range": [
+    "RiC-E08"
+   ],
+   "domain_text": "Person",
+   "range_text": "Person",
+   "definition": "Connects two persons who correspond or have corresponded with each other. This relation is symmetric. Scope Notes",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R052",
+   "rico": [
+    {
+     "property": "rico:hasOrHadCorrespondent",
+     "direction": "as named"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R053",
+   "name": "has or had teacher",
+   "inverse": "has or had student",
+   "domain": [
+    "RiC-E08"
+   ],
+   "range": [
+    "RiC-E08"
+   ],
+   "domain_text": "Person",
+   "range_text": "Person",
+   "definition": "Connects a person to another person who is or was their teacher. Scope Notes",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R053",
+   "rico": [
+    {
+     "property": "rico:hasOrHadStudent",
+     "direction": "inverse"
+    },
+    {
+     "property": "rico:hasOrHadTeacher",
+     "direction": "as named"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R054",
+   "name": "occupies or occupied",
+   "inverse": "is or was occupied by",
+   "domain": [
+    "RiC-E08"
+   ],
+   "range": [
+    "RiC-E12"
+   ],
+   "domain_text": "Person",
+   "range_text": "Position",
+   "definition": "Connects a person to a position they occupy or occupied. Scope Notes",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R054",
+   "rico": [
+    {
+     "property": "rico:isOrWasOccupiedBy",
+     "direction": "inverse"
+    },
+    {
+     "property": "rico:occupiesOrOccupied",
+     "direction": "as named"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R055",
+   "name": "has or had member",
+   "inverse": "is or was member of",
+   "domain": [
+    "RiC-E09"
+   ],
+   "range": [
+    "RiC-E08"
+   ],
+   "domain_text": "Group",
+   "range_text": "Person",
+   "definition": "Connects a group to a person who is or was a member of that group. Scope Notes",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R055",
+   "rico": [
+    {
+     "property": "rico:hasOrHadMember",
+     "direction": "as named"
+    },
+    {
+     "property": "rico:isOrWasMemberOf",
+     "direction": "inverse"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R056",
+   "name": "exists or existed in inverse relation: has or had position",
+   "inverse": "",
+   "domain": [
+    "RiC-E12"
+   ],
+   "range": [
+    "RiC-E09"
+   ],
+   "domain_text": "Position",
+   "range_text": "Group",
+   "definition": "Connects a position to a group in which that position exists or existed, or that is defined by that group's organizational structure. Scope Notes",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R056",
+   "rico": [
+    {
+     "property": "rico:existsOrExistedIn",
+     "direction": "as named"
+    },
+    {
+     "property": "rico:hasOrHadPosition",
+     "direction": "inverse"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R057",
+   "name": "is event associated with",
+   "inverse": "is associated with event",
+   "domain": [
+    "RiC-E14"
+   ],
+   "range": [
+    "RiC-E01"
+   ],
+   "domain_text": "Event",
+   "range_text": "Thing",
+   "definition": "Connects an event to a thing that is associated with the existence and lifecycle of the event.",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R057",
+   "rico": [
+    {
+     "property": "rico:isAssociatedWithEvent",
+     "direction": "inverse"
+    },
+    {
+     "property": "rico:isEventAssociatedWith",
+     "direction": "as named"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R058",
+   "name": "has or had participant",
+   "inverse": "is or was participant in",
+   "domain": [
+    "RiC-E14"
+   ],
+   "range": [
+    "RiC-E01"
+   ],
+   "domain_text": "Event",
+   "range_text": "Thing",
+   "definition": "Connects an event to a thing that is or was actively or passively involved in it. Scope Notes",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R058",
+   "rico": [
+    {
+     "property": "rico:hasOrHadParticipant",
+     "direction": "as named"
+    },
+    {
+     "property": "rico:isOrWasParticipantIn",
+     "direction": "inverse"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R059",
+   "name": "affects or affected",
+   "inverse": "is or was affected by",
+   "domain": [
+    "RiC-E14"
+   ],
+   "range": [
+    "RiC-E01"
+   ],
+   "domain_text": "Event",
+   "range_text": "Thing",
+   "definition": "Connects an event to a thing on which the event has or had some significant impact. Scope Notes",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R059",
+   "rico": [
+    {
+     "property": "rico:affectsOrAffected",
+     "direction": "as named"
+    },
+    {
+     "property": "rico:isOrWasAffectedBy",
+     "direction": "inverse"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R060",
+   "name": "is or was performed by",
+   "inverse": "performs or performed",
+   "domain": [
+    "RiC-E15"
+   ],
+   "range": [
+    "RiC-E07"
+   ],
+   "domain_text": "Activity",
+   "range_text": "Agent",
+   "definition": "Connects an activity to an agent that performs or performed the activity. Scope Notes",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R060",
+   "rico": [
+    {
+     "property": "rico:isOrWasPerformedBy",
+     "direction": "as named"
+    },
+    {
+     "property": "rico:performsOrPerformed",
+     "direction": "inverse"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R061",
+   "name": "results or resulted in",
+   "inverse": "results or resulted from",
+   "domain": [
+    "RiC-E14"
+   ],
+   "range": [
+    "RiC-E01"
+   ],
+   "domain_text": "Event",
+   "range_text": "Thing",
+   "definition": "Connects an event to a thing that results or resulted from the event. Scope Notes",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R061",
+   "rico": [
+    {
+     "property": "rico:resultsOrResultedFrom",
+     "direction": "inverse"
+    },
+    {
+     "property": "rico:resultsOrResultedIn",
+     "direction": "as named"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R062",
+   "name": "is rule associated with",
+   "inverse": "is associated with rule",
+   "domain": [
+    "RiC-E16"
+   ],
+   "range": [
+    "RiC-E01"
+   ],
+   "domain_text": "Rule",
+   "range_text": "Thing",
+   "definition": "Connects a rule to a thing that is associated with the rule.",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R062",
+   "rico": [
+    {
+     "property": "rico:isAssociatedWithRule",
+     "direction": "inverse"
+    },
+    {
+     "property": "rico:isRuleAssociatedWith",
+     "direction": "as named"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R063",
+   "name": "regulates or regulated",
+   "inverse": "is or was regulated by",
+   "domain": [
+    "RiC-E16"
+   ],
+   "range": [
+    "RiC-E01"
+   ],
+   "domain_text": "Rule",
+   "range_text": "Thing",
+   "definition": "Connects a rule to a thing that it regulates or regulated. Scope Notes",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R063",
+   "rico": [
+    {
+     "property": "rico:isOrWasRegulatedBy",
+     "direction": "inverse"
+    },
+    {
+     "property": "rico:regulatesOrRegulated",
+     "direction": "as named"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R064",
+   "name": "is or was expressed by",
+   "inverse": "expresses or expressed",
+   "domain": [
+    "RiC-E16"
+   ],
+   "range": [
+    "RiC-E02"
+   ],
+   "domain_text": "Rule",
+   "range_text": "Record Resource",
+   "definition": "Connects a rule to a record resource that expresses or expressed the rule. Scope Notes",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R064",
+   "rico": [
+    {
+     "property": "rico:expressesOrExpressed",
+     "direction": "inverse"
+    },
+    {
+     "property": "rico:isOrWasExpressedBy",
+     "direction": "as named"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R065",
+   "name": "issued by",
+   "inverse": "is responsible for issuing",
+   "domain": [
+    "RiC-E16"
+   ],
+   "range": [
+    "RiC-E07"
+   ],
+   "domain_text": "Rule",
+   "range_text": "Agent",
+   "definition": "Connects a rule to the agent that issued or published the rule. Scope Notes",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R065",
+   "rico": [
+    {
+     "property": "rico:isResponsibleForIssuing",
+     "direction": "inverse"
+    },
+    {
+     "property": "rico:issuedBy",
+     "direction": "as named"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R066",
+   "name": "is or was enforced by",
+   "inverse": "is or was responsible for enforcing",
+   "domain": [
+    "RiC-E16"
+   ],
+   "range": [
+    "RiC-E07"
+   ],
+   "domain_text": "Rule",
+   "range_text": "Agent",
+   "definition": "Connects a rule to an agent that enforces or enforced the rule. Scope Notes Examples",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R066",
+   "rico": [
+    {
+     "property": "rico:isOrWasEnforcedBy",
+     "direction": "as named"
+    },
+    {
+     "property": "rico:isOrWasResponsibleForEnforcing",
+     "direction": "inverse"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R067",
+   "name": "authorizes",
+   "inverse": "authorized by",
+   "domain": [
+    "RiC-E17"
+   ],
+   "range": [
+    "RiC-E07"
+   ],
+   "domain_text": "Mandate",
+   "range_text": "Agent",
+   "definition": "Connects a mandate to an agent to which the mandate gives the authority or competencies to act. Scope Notes Examples",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R067",
+   "rico": [
+    {
+     "property": "rico:authorizedBy",
+     "direction": "inverse"
+    },
+    {
+     "property": "rico:authorizes",
+     "direction": "as named"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R068",
+   "name": "is date associated with",
+   "inverse": "is associated with date",
+   "domain": [
+    "RiC-E18"
+   ],
+   "range": [
+    "RiC-E01"
+   ],
+   "domain_text": "Date",
+   "range_text": "Thing",
+   "definition": "Connects a date to a thing with whose existence and lifecycle the date is associated.",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R068",
+   "rico": [
+    {
+     "property": "rico:isAssociatedWithDate",
+     "direction": "inverse"
+    },
+    {
+     "property": "rico:isDateAssociatedWith",
+     "direction": "as named"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R069",
+   "name": "is beginning date of",
+   "inverse": "has beginning date",
+   "domain": [
+    "RiC-E18"
+   ],
+   "range": [
+    "RiC-E01"
+   ],
+   "domain_text": "Date",
+   "range_text": "Thing",
+   "definition": "Connects a date to a thing that came into existence on that date. Scope Notes",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R069",
+   "rico": [
+    {
+     "property": "rico:hasBeginningDate",
+     "direction": "inverse"
+    },
+    {
+     "property": "rico:isBeginningDateOf",
+     "direction": "as named"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R070",
+   "name": "is birth date of",
+   "inverse": "has birth date",
+   "domain": [
+    "RiC-E18"
+   ],
+   "range": [
+    "RiC-E08"
+   ],
+   "domain_text": "Date",
+   "range_text": "Person",
+   "definition": "Connects a date to a person who was born on that date. Scope Notes",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R070",
+   "rico": [
+    {
+     "property": "rico:hasBirthDate",
+     "direction": "inverse"
+    },
+    {
+     "property": "rico:isBirthDateOf",
+     "direction": "as named"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R071",
+   "name": "is end date of",
+   "inverse": "has end date",
+   "domain": [
+    "RiC-E18"
+   ],
+   "range": [
+    "RiC-E01"
+   ],
+   "domain_text": "Date",
+   "range_text": "Thing",
+   "definition": "Connects a date to a thing whose existence ended on that date. Scope Notes",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R071",
+   "rico": [
+    {
+     "property": "rico:hasEndDate",
+     "direction": "inverse"
+    },
+    {
+     "property": "rico:isEndDateOf",
+     "direction": "as named"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R072",
+   "name": "is death date of",
+   "inverse": "has death date",
+   "domain": [
+    "RiC-E18"
+   ],
+   "range": [
+    "RiC-E08"
+   ],
+   "domain_text": "Date",
+   "range_text": "Person",
+   "definition": "Connects a date to a person who died on that date. Scope Notes",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R072",
+   "rico": [
+    {
+     "property": "rico:hasDeathDate",
+     "direction": "inverse"
+    },
+    {
+     "property": "rico:isDeathDateOf",
+     "direction": "as named"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R073",
+   "name": "is modification date of",
+   "inverse": "has modification date",
+   "domain": [
+    "RiC-E18"
+   ],
+   "range": [
+    "RiC-E01"
+   ],
+   "domain_text": "Date",
+   "range_text": "Thing",
+   "definition": "Connects a date to a thing that was modified on that date. Scope Notes",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R073",
+   "rico": [
+    {
+     "property": "rico:hasModificationDate",
+     "direction": "inverse"
+    },
+    {
+     "property": "rico:isModificationDateOf",
+     "direction": "as named"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R074",
+   "name": "is place associated with inverse relation: is associated with place",
+   "inverse": "",
+   "domain": [
+    "RiC-E22"
+   ],
+   "range": [
+    "RiC-E01"
+   ],
+   "domain_text": "Place",
+   "range_text": "Thing",
+   "definition": "Connects a place to a thing with whose existence and lifecycle the place is associated.",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R074",
+   "rico": [
+    {
+     "property": "rico:isAssociatedWithPlace",
+     "direction": "inverse"
+    },
+    {
+     "property": "rico:isPlaceAssociatedWith",
+     "direction": "as named"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R075",
+   "name": "is or was location of",
+   "inverse": "has or had location",
+   "domain": [
+    "RiC-E22"
+   ],
+   "range": [
+    "RiC-E01"
+   ],
+   "domain_text": "Place",
+   "range_text": "Thing",
+   "definition": "Connects a place to a thing that is or was located in the place. Scope Notes",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R075",
+   "rico": [
+    {
+     "property": "rico:hasOrHadLocation",
+     "direction": "inverse"
+    },
+    {
+     "property": "rico:isOrWasLocationOf",
+     "direction": "as named"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R076",
+   "name": "is or was jurisdiction of",
+   "inverse": "has or had jurisdiction",
+   "domain": [
+    "RiC-E22"
+   ],
+   "range": [
+    "RiC-E07"
+   ],
+   "domain_text": "Place",
+   "range_text": "Agent",
+   "definition": "Connects a place to an agent that has or had jurisdiction over the place.",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R076",
+   "rico": [
+    {
+     "property": "rico:hasOrHadJurisdiction",
+     "direction": "inverse"
+    },
+    {
+     "property": "rico:isOrWasJurisdictionOf",
+     "direction": "as named"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R077",
+   "name": "is or was adjacent to",
+   "inverse": "is or was adjacent to",
+   "domain": [
+    "RiC-E22"
+   ],
+   "range": [
+    "RiC-E22"
+   ],
+   "domain_text": "Place",
+   "range_text": "Place",
+   "definition": "Connects two places that are or were geographically adjacent. This relation is symmetric.",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R077",
+   "rico": [
+    {
+     "property": "rico:isOrWasAdjacentTo",
+     "direction": "as named"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R078",
+   "name": "overlaps or overlapped",
+   "inverse": "overlaps or overlapped",
+   "domain": [
+    "RiC-E22"
+   ],
+   "range": [
+    "RiC-E22"
+   ],
+   "domain_text": "Place",
+   "range_text": "Place",
+   "definition": "Connects two places that geographically overlap or overlapped. This relation is symmetric.",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R078",
+   "rico": [
+    {
+     "property": "rico:overlapsOrOverlapped",
+     "direction": "as named"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R079",
+   "name": "has author",
+   "inverse": "is author of",
+   "domain": [
+    "RiC-E04",
+    "RiC-E05"
+   ],
+   "range": [
+    "RiC-E08",
+    "RiC-E09",
+    "RiC-E12"
+   ],
+   "domain_text": "Record or Record Part",
+   "range_text": "Person or Group or Position",
+   "definition": "Connects a record or record part to the group, person or position that is responsible for conceiving and formulating the information contained in the record.",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R079",
+   "rico": [
+    {
+     "property": "rico:hasAuthor",
+     "direction": "as named"
+    },
+    {
+     "property": "rico:isAuthorOf",
+     "direction": "inverse"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R080",
+   "name": "is creation date of",
+   "inverse": "has creation date",
+   "domain": [
+    "RiC-E18"
+   ],
+   "range": [
+    "RiC-E02",
+    "RiC-E06"
+   ],
+   "domain_text": "Date",
+   "range_text": "Record Resource, Instantiation",
+   "definition": "Connects a date to a record resource or instantiation that was created at this date.",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R080",
+   "rico": [
+    {
+     "property": "rico:hasCreationDate",
+     "direction": "inverse"
+    },
+    {
+     "property": "rico:isCreationDateOf",
+     "direction": "as named"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R081",
+   "name": "is or was creation date of inverse relation: has or had all members with creation",
+   "inverse": "",
+   "domain": [
+    "RiC-E18"
+   ],
+   "range": [
+    "RiC-E03"
+   ],
+   "domain_text": "Date",
+   "range_text": "Record Set",
+   "definition": "Connects a date to a record set all of whose present or past members were created at this date. Scope Notes",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R081",
+   "rico": [
+    {
+     "property": "rico:hasOrHadAllMembersWithCreationDate",
+     "direction": "inverse"
+    },
+    {
+     "property": "rico:isOrWasCreationDateOfAllMembersOf",
+     "direction": "as named"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R082",
+   "name": "is or was creation date of inverse relation: has or had some members with creation",
+   "inverse": "",
+   "domain": [
+    "RiC-E18"
+   ],
+   "range": [
+    "RiC-E03"
+   ],
+   "domain_text": "Date",
+   "range_text": "Record Set",
+   "definition": "Connects a date to a record set some of whose present or past members were created at this date. Scope Notes Examples",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R082",
+   "rico": [
+    {
+     "property": "rico:hasOrHadSomeMembersWithCreationDate",
+     "direction": "inverse"
+    },
+    {
+     "property": "rico:isOrWasCreationDateOfSomeMembersOf",
+     "direction": "as named"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R083",
+   "name": "is or was creation date of inverse relation: has or had most members with creation",
+   "inverse": "",
+   "domain": [
+    "RiC-E18"
+   ],
+   "range": [
+    "RiC-E03"
+   ],
+   "domain_text": "Date",
+   "range_text": "Record Set",
+   "definition": "Connects a date to a record set most of whose present or past members were created at this date.",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R083",
+   "rico": [
+    {
+     "property": "rico:hasOrHadMostMembersWithCreationDate",
+     "direction": "inverse"
+    },
+    {
+     "property": "rico:isOrWasCreationDateOfMostMembersOf",
+     "direction": "as named"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R084",
+   "name": "is date of occurrence of",
+   "inverse": "occurred at date",
+   "domain": [
+    "RiC-E18"
+   ],
+   "range": [
+    "RiC-E14"
+   ],
+   "domain_text": "Date",
+   "range_text": "Event",
+   "definition": "Connects a date to an event that occurred at this date. An event or activity can be recurrent, which implies that one single event can be related to several dates. Scope Notes",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R084",
+   "rico": [
+    {
+     "property": "rico:isDateOfOccurrenceOf",
+     "direction": "as named"
+    },
+    {
+     "property": "rico:occurredAtDate",
+     "direction": "inverse"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R085",
+   "name": "is within",
+   "inverse": "has within",
+   "domain": [
+    "RiC-E18"
+   ],
+   "range": [
+    "RiC-E18"
+   ],
+   "domain_text": "Date",
+   "range_text": "Date",
+   "definition": "Connects a date to a date in which it is contained. Scope Notes Examples",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R085",
+   "rico": [
+    {
+     "property": "rico:hasWithin",
+     "direction": "inverse"
+    },
+    {
+     "property": "rico:isWithin",
+     "direction": "as named"
+    }
+   ]
+  },
+  {
+   "code": "RiC-R086",
+   "name": "intersects",
+   "inverse": "intersects",
+   "domain": [
+    "RiC-E18"
+   ],
+   "range": [
+    "RiC-E18"
+   ],
+   "domain_text": "Date",
+   "range_text": "Date",
+   "definition": "Connects two dates that overlap. This relation is symmetric. Scope Notes Examples",
+   "url": "https://ric.openric.org/reference/ric-cm/1.0.1/relations/RiC-R086",
+   "rico": [
+    {
+     "property": "rico:intersects",
+     "direction": "as named"
+    }
+   ]
+  }
+ ],
+ "aliases": [
+  {
+   "alias": "has_creator",
+   "label": "Has Creator",
+   "predicate": "rico:hasCreator",
+   "ric_cm": "RiC-R027",
+   "ric_cm_name": "has creator",
+   "status": "RiC-O 1.1"
+  },
+  {
+   "alias": "has_accumulator",
+   "label": "Has Accumulator",
+   "predicate": "rico:hasAccumulator",
+   "ric_cm": "RiC-R028",
+   "ric_cm_name": "has accumulator",
+   "status": "RiC-O 1.1"
+  },
+  {
+   "alias": "has_collector",
+   "label": "Has Collector",
+   "predicate": "rico:hasCollector",
+   "ric_cm": "RiC-R030",
+   "ric_cm_name": "has collector",
+   "status": "RiC-O 1.1"
+  },
+  {
+   "alias": "has_provenance",
+   "label": "Has Provenance",
+   "predicate": "rico:hasOrganicOrFunctionalProvenance",
+   "ric_cm": null,
+   "ric_cm_name": null,
+   "status": "RiC-O 1.1 property with no RiC-CM relation"
+  },
+  {
+   "alias": "held_by",
+   "label": "Held By",
+   "predicate": "rico:hasOrHadHolder",
+   "ric_cm": "RiC-R039i",
+   "ric_cm_name": "has or had holder",
+   "status": "RiC-O 1.1"
+  },
+  {
+   "alias": "managed_by",
+   "label": "Managed By",
+   "predicate": "rico:hasOrHadManager",
+   "ric_cm": "RiC-R038i",
+   "ric_cm_name": "has or had manager",
+   "status": "RiC-O 1.1"
+  },
+  {
+   "alias": "includes",
+   "label": "Includes",
+   "predicate": "rico:includesOrIncluded",
+   "ric_cm": "RiC-R024",
+   "ric_cm_name": "includes or included",
+   "status": "RiC-O 1.1"
+  },
+  {
+   "alias": "has_part",
+   "label": "Has Part",
+   "predicate": "rico:hasOrHadPart",
+   "ric_cm": "RiC-R002",
+   "ric_cm_name": "has or had part",
+   "status": "RiC-O 1.1"
+  },
+  {
+   "alias": "is_superior_of",
+   "label": "Is Superior Of",
+   "predicate": "rico:hasOrHadSubordinate",
+   "ric_cm": "RiC-R045",
+   "ric_cm_name": "has or had subordinate",
+   "status": "RiC-O 1.1"
+  },
+  {
+   "alias": "is_successor_of",
+   "label": "Is Successor Of",
+   "predicate": "rico:isSuccessorOf",
+   "ric_cm": "RiC-R016i",
+   "ric_cm_name": "is successor of",
+   "status": "RiC-O 1.1"
+  },
+  {
+   "alias": "is_predecessor_of",
+   "label": "Is Predecessor Of",
+   "predicate": "rico:hasSuccessor",
+   "ric_cm": "RiC-R016",
+   "ric_cm_name": "has successor",
+   "status": "RiC-O 1.1"
+  },
+  {
+   "alias": "follows",
+   "label": "Follows",
+   "predicate": "rico:followsOrFollowed",
+   "ric_cm": "RiC-R008i",
+   "ric_cm_name": "follows or followed",
+   "status": "RiC-O 1.1"
+  },
+  {
+   "alias": "performs_function",
+   "label": "Performs Function",
+   "predicate": "rico:performsOrPerformed",
+   "ric_cm": "RiC-R060i",
+   "ric_cm_name": "performs or performed",
+   "status": "RiC-O 1.1"
+  },
+  {
+   "alias": "has_mandate",
+   "label": "Has Mandate",
+   "predicate": "rico:isAssociatedWithRule",
+   "ric_cm": "RiC-R062i",
+   "ric_cm_name": "is associated with rule",
+   "status": "RiC-O 1.1"
+  },
+  {
+   "alias": "is_regulated_by",
+   "label": "Is Regulated By",
+   "predicate": "rico:isOrWasRegulatedBy",
+   "ric_cm": "RiC-R063i",
+   "ric_cm_name": "is or was regulated by",
+   "status": "RiC-O 1.1"
+  },
+  {
+   "alias": "is_associated_with",
+   "label": "Is Associated With",
+   "predicate": "rico:isRelatedTo",
+   "ric_cm": "RiC-R001",
+   "ric_cm_name": "is related to",
+   "status": "RiC-O 1.1"
+  },
+  {
+   "alias": "is_equivalent_to",
+   "label": "Is Equivalent To",
+   "predicate": "rico:isEquivalentTo",
+   "ric_cm": null,
+   "ric_cm_name": null,
+   "status": "RiC-O 1.1 property with no RiC-CM relation"
+  },
+  {
+   "alias": "has_or_had_location",
+   "label": "Has/Had Location",
+   "predicate": "rico:hasOrHadLocation",
+   "ric_cm": "RiC-R075i",
+   "ric_cm_name": "has or had location",
+   "status": "RiC-O 1.1"
+  },
+  {
+   "alias": "has_or_had_subject",
+   "label": "Has/Had Subject",
+   "predicate": "rico:hasOrHadSubject",
+   "ric_cm": "RiC-R019",
+   "ric_cm_name": "has or had subject",
+   "status": "RiC-O 1.1"
+  },
+  {
+   "alias": "results_from",
+   "label": "Results From Activity",
+   "predicate": "rico:resultsOrResultedFrom",
+   "ric_cm": "RiC-R061i",
+   "ric_cm_name": "results or resulted from",
+   "status": "RiC-O 1.1"
+  },
+  {
+   "alias": "performed_by",
+   "label": "Performed By",
+   "predicate": "rico:isOrWasPerformedBy",
+   "ric_cm": "RiC-R060",
+   "ric_cm_name": "is or was performed by",
+   "status": "RiC-O 1.1"
+  },
+  {
+   "alias": "has_instantiation",
+   "label": "Has Instantiation",
+   "predicate": "rico:hasOrHadInstantiation",
+   "ric_cm": "RiC-R025",
+   "ric_cm_name": "has or had instantiation inverse relation: is or was instantiation of",
+   "status": "RiC-O 1.1"
+  },
+  {
+   "alias": "has_derived_instantiation",
+   "label": "Has Derived Instantiation",
+   "predicate": "rico:hasOrHadDerivedInstantiation",
+   "ric_cm": "RiC-R014",
+   "ric_cm_name": "has or had derived instantiation",
+   "status": "RiC-O 1.1"
+  },
+  {
+   "alias": "has_family_member",
+   "label": "Has Family Member",
+   "predicate": "rico:hasOrHadMember",
+   "ric_cm": "RiC-R055",
+   "ric_cm_name": "has or had member",
+   "status": "RiC-O 1.1"
+  },
+  {
+   "alias": "is_child_of",
+   "label": "Is Child Of",
+   "predicate": "rico:isChildOf",
+   "ric_cm": "RiC-R018i",
+   "ric_cm_name": "is child of",
+   "status": "RiC-O 1.1"
+  },
+  {
+   "alias": "is_sibling_of",
+   "label": "Is Sibling Of",
+   "predicate": "rico:hasSibling",
+   "ric_cm": "RiC-R048",
+   "ric_cm_name": "has sibling",
+   "status": "RiC-O 1.1"
+  },
+  {
+   "alias": "documents",
+   "label": "Documents",
+   "predicate": "rico:documents",
+   "ric_cm": "RiC-R033",
+   "ric_cm_name": "documents",
+   "status": "RiC-O 1.1"
+  },
+  {
+   "alias": "has_genetic_link_to",
+   "label": "Has Genetic Link To",
+   "predicate": "rico:hasGeneticLinkToRecordResource",
+   "ric_cm": "RiC-R023",
+   "ric_cm_name": "has genetic link to record resource",
+   "status": "RiC-O 1.1"
+  },
+  {
+   "alias": "is_copy_of",
+   "label": "Is Copy Of",
+   "predicate": "rico:isCopyOf",
+   "ric_cm": "RiC-R012i",
+   "ric_cm_name": "is copy of",
+   "status": "RiC-O 1.1"
+  },
+  {
+   "alias": "is_original_of",
+   "label": "Is Original Of",
+   "predicate": "rico:isOriginalOf",
+   "ric_cm": "RiC-R010",
+   "ric_cm_name": "is original of",
+   "status": "RiC-O 1.1"
+  }
+ ],
+ "notes": [
+  "RiC-CM 1.0.1 has 19 entities. Codes RiC-E19 to RiC-E21 are not used.",
+  "RiC-CM 1.0.1 has 85 relations, RiC-R001 to RiC-R086; RiC-R043 is not used.",
+  "Position (RiC-E12) gives its parent as \"RiC-07\" in its scope note; it is Agent, RiC-E07."
+ ]
+}

@@ -1,0 +1,86 @@
+#!/usr/bin/env python3
+# RelaRiC - write docs/ric/crosswalk.csv: every RiC-CM 1.0.1 entity, attribute and relation, the RiC-O 1.1 terms
+# that implement it, and the RelaRiC entity kinds, fields, relations and vocabulary terms that carry them.
+# Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later
+#
+# Sources, all in the repository: resources/ric/ric-cm-1.0.1.json (RiC-CM's entities and relations, from the OpenRiC
+# specification), resources/ric/RiC-O_1-1_list-of-*.csv (ICA-EGAD's lists of RiC-O 1.1 terms, whose column
+# rico:RiCCMCorrespondingComponent names the RiC-CM part of each), app/Relations/EntityKinds.php (entity kinds) and
+# resources/vocabularies/*.ttl (fields, relation types and other terms, whose English scope notes name the RiC-O
+# term each is kept or exported as). Run it again after any of them changes: bin/ric-crosswalk
+import csv, json, pathlib, re, sys
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+RIC = ROOT / 'resources/ric'
+TERM = re.compile(r'\b(?:rico|openricx):[A-Za-z][A-Za-z0-9_]*')
+CODE = re.compile(r'RiC-([ERA])(\d+)(i?)')
+
+# RiC-CM: entities and relations by code; attributes are named only through RiC-O's correspondences below.
+cm = json.loads((RIC / 'ric-cm-1.0.1.json').read_text())
+components = {e['code']: ('entity', e['name']) for e in cm['entities']}
+components.update({r['code']: ('relation', r['name']) for r in cm['relations']})
+
+# RiC-O 1.1: term -> the RiC-CM codes it corresponds to (an inverse relation, RiC-R027i, counts as RiC-R027).
+ric_o = {}
+for name in ('classes', 'object-properties', 'datatype-properties'):
+    with open(RIC / f'RiC-O_1-1_list-of-{name}.csv', newline='') as f:
+        rows = list(csv.reader(f))
+    col = next(i for i, h in enumerate(rows[0]) if 'RiCCMCorrespondingComponent' in h)
+    for row in rows[1:]:
+        text = row[col]
+        codes = sorted({f'RiC-{k}{int(n):03d}' if k == 'R' else f'RiC-{k}{int(n):02d}' for k, n, _ in CODE.findall(text)})
+        ric_o[row[0]] = codes
+        for code in codes:
+            if code.startswith('RiC-A') and code not in components:
+                m = re.search(re.escape(code) + r'\s*\(([^)]*?)\s*attribute\)', text)
+                if m:
+                    components[code] = ('attribute', m.group(1))
+
+# RelaRiC: entity kinds, then every vocabulary term whose scope note names RiC-O or openricx: terms.
+carriers = []
+kinds = (ROOT / 'app/Relations/EntityKinds.php').read_text()
+for key, cls in re.findall(r"'([a-z-]+)' => \[[^\n]*?'ric_class' => '([^']+)'", kinds):
+    carriers.append(('entity kind', key, key.replace('-', ' '), [cls]))
+for ttl in sorted((ROOT / 'resources/vocabularies').glob('*.ttl')):
+    text = ttl.read_text()
+    for m in re.finditer(r'^v:([A-Za-z0-9_.-]+) a skos:Concept ;(.*?)\s\.\s*$', text, re.S | re.M):
+        body = m.group(2)
+        label = re.search(r'skos:prefLabel\s+"([^"]*)"@en', body)
+        notes = ' '.join(re.findall(r'skos:(?:scopeNote|definition)\s+"((?:[^"\\]|\\.)*)"@en', body))
+        terms = list(dict.fromkeys(t for t in TERM.findall(notes) if not t.endswith('_role')))
+        if terms:
+            carriers.append((ttl.stem, m.group(1), label.group(1) if label else m.group(1), terms))
+
+# Structure the code writes itself, such as the hierarchy, instantiations, dates and coordinates: the RiC-O terms the
+# RiC-O exports emit (app/Api, app/Exchange) that no vocabulary term above names.
+named = {t for *_, terms in carriers for t in terms}
+for php in sorted([*(ROOT / 'app/Api').rglob('*.php'), *(ROOT / 'app/Exchange').rglob('*.php')]):
+    found = sorted({t for t in TERM.findall(php.read_text()) if t in ric_o and t not in named})
+    if found:
+        carriers.append(('export', str(php.relative_to(ROOT)), 'written by the RiC-O export', found))
+        named.update(found)
+
+order = {'entity': 0, 'attribute': 1, 'relation': 2}
+rows, covered = [], set()
+for vocab, notation, label, terms in carriers:
+    for term in terms:
+        codes = ric_o.get(term, [])
+        for code in codes or ['']:
+            covered.add(code)
+            kind, name = components.get(code, ('', ''))
+            rows.append([code, kind, name, term, 'yes' if term in ric_o else ('extension' if term.startswith('openricx:') else 'not in RiC-O 1.1'), vocab, notation, label])
+for code, (kind, name) in components.items():
+    if code not in covered:
+        rows.append([code, kind, name, ' '.join(t for t, c in ric_o.items() if code in c), '', '', '', ''])
+rows = sorted({tuple(r) for r in rows}, key=lambda r: (r[0] == '', order.get(r[1], 3), r[0], r[3], r[5], r[6]))
+
+out = ROOT / 'docs/ric/crosswalk.csv'
+with open(out, 'w', newline='') as f:
+    w = csv.writer(f, lineterminator='\n')
+    w.writerow(['ric_cm_code', 'ric_cm_component', 'ric_cm_name', 'ric_o_term', 'in_ric_o_1_1', 'relaric_vocabulary', 'relaric_term', 'relaric_label'])
+    w.writerows(rows)
+done = {c for c in covered if c}
+for k in ('entity', 'attribute', 'relation'):
+    total = [c for c, (kk, _) in components.items() if kk == k]
+    print(f'{k}: {len([c for c in total if c in done])} of {len(total)} carried')
+print(f'{len(rows)} rows written to {out.relative_to(ROOT)}', file=sys.stderr)

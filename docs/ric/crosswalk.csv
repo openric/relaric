@@ -1,0 +1,872 @@
+ric_cm_code,ric_cm_component,ric_cm_name,ric_o_term,in_ric_o_1_1,relaric_vocabulary,relaric_term,relaric_label
+RiC-E01,entity,Thing,rico:Thing,,,,
+RiC-E02,entity,Record Resource,rico:RecordResource,yes,concept-scheme-kind,level-of-description,Levels of description
+RiC-E02,entity,Record Resource,rico:RecordResource,yes,description-element,other-standards,Other description standards
+RiC-E03,entity,Record Set,rico:RecordSet,yes,concept-scheme-kind,level-of-description,Levels of description
+RiC-E03,entity,Record Set,rico:RecordSet,yes,level-of-description,collection,Collection
+RiC-E03,entity,Record Set,rico:RecordSet,yes,level-of-description,file,File
+RiC-E03,entity,Record Set,rico:RecordSet,yes,level-of-description,fonds,Fonds
+RiC-E03,entity,Record Set,rico:RecordSet,yes,level-of-description,record-group,Record group
+RiC-E03,entity,Record Set,rico:RecordSet,yes,level-of-description,series,Series
+RiC-E03,entity,Record Set,rico:RecordSet,yes,level-of-description,subfonds,Subfonds
+RiC-E03,entity,Record Set,rico:RecordSet,yes,level-of-description,subseries,Subseries
+RiC-E03,entity,Record Set,rico:RecordSet,yes,relation-type,documentary-form,Documentary form type
+RiC-E04,entity,Record,rico:Record,yes,concept-scheme-kind,level-of-description,Levels of description
+RiC-E04,entity,Record,rico:Record,yes,description-element,agent-description-dates,"Dates of creation, revision or deletion"
+RiC-E04,entity,Record,rico:Record,yes,description-element,agent-institution-identifiers,Institution identifiers
+RiC-E04,entity,Record,rico:Record,yes,description-element,agent-languages-scripts,Languages and scripts
+RiC-E04,entity,Record,rico:Record,yes,description-element,agent-maintenance-notes,Maintenance notes
+RiC-E04,entity,Record,rico:Record,yes,description-element,agent-rules-conventions,Rules or conventions
+RiC-E04,entity,Record,rico:Record,yes,description-element,agent-sources,Sources
+RiC-E04,entity,Record,rico:Record,yes,description-element,agreement,Donor agreement
+RiC-E04,entity,Record,rico:Record,yes,entity kind,with,with
+RiC-E04,entity,Record,rico:Record,yes,level-of-description,item,Item
+RiC-E04,entity,Record,rico:Record,yes,relation-type,authorship,Author
+RiC-E04,entity,Record,rico:Record,yes,relation-type,constituent,Constituent
+RiC-E04,entity,Record,rico:Record,yes,relation-type,covers,Coverage by an agreement
+RiC-E04,entity,Record,rico:Record,yes,relation-type,documentary-form,Documentary form type
+RiC-E04,entity,Record,rico:Record,yes,relation-type,draft,Draft
+RiC-E04,entity,Record,rico:Record,yes,relation-type,partly-covers,Partial coverage by an agreement
+RiC-E05,entity,Record Part,rico:RecordPart,yes,concept-scheme-kind,level-of-description,Levels of description
+RiC-E05,entity,Record Part,rico:RecordPart,yes,level-of-description,part,Part
+RiC-E05,entity,Record Part,rico:RecordPart,yes,relation-type,constituent,Constituent
+RiC-E05,entity,Record Part,rico:RecordPart,yes,relation-type,documentary-form,Documentary form type
+RiC-E05,entity,Record Part,rico:RecordPart,yes,relation-type,draft,Draft
+RiC-E06,entity,Instantiation,rico:Instantiation,yes,description-element,instantiation,Instantiation
+RiC-E06,entity,Instantiation,rico:Instantiation,yes,entity kind,with,with
+RiC-E06,entity,Instantiation,rico:Instantiation,yes,file-use,access,Access copy
+RiC-E06,entity,Instantiation,rico:Instantiation,yes,file-use,master,Master
+RiC-E06,entity,Instantiation,rico:Instantiation,yes,file-use,preservation,Preservation master
+RiC-E06,entity,Instantiation,rico:Instantiation,yes,file-use,reference,Reference copy
+RiC-E06,entity,Instantiation,rico:Instantiation,yes,file-use,thumbnail,Thumbnail
+RiC-E07,entity,Agent,rico:Agent,yes,relation-type,legal-status,Legal status
+RiC-E08,entity,Person,rico:Person,yes,agent-type,person,Person
+RiC-E08,entity,Person,rico:Person,yes,relation-type,occupation,Occupation
+RiC-E09,entity,Group,rico:Group,yes,agent-type,corporate-body,Corporate body
+RiC-E09,entity,Group,rico:Group,yes,agent-type,family,Family
+RiC-E10,entity,Family,rico:Family,yes,agent-type,family,Family
+RiC-E11,entity,Corporate Body,rico:CorporateBody,yes,agent-type,corporate-body,Corporate body
+RiC-E11,entity,Corporate Body,rico:CorporateBody,yes,description-element,authorised-name,Authorised form of name
+RiC-E11,entity,Corporate Body,rico:CorporateBody,yes,entity kind,with,with
+RiC-E12,entity,Position,rico:Position,yes,agent-type,position,Position
+RiC-E13,entity,Mechanism,rico:Mechanism,yes,agent-type,mechanism,Mechanism
+RiC-E13,entity,Mechanism,rico:Mechanism,yes,description-element,agent-technical-characteristics,Technical characteristics
+RiC-E14,entity,Event,rico:Event,,,,
+RiC-E15,entity,Activity,rico:Activity,yes,description-element,accession,Accession
+RiC-E15,entity,Activity,rico:Activity,yes,description-element,activity,Activity
+RiC-E15,entity,Activity,rico:Activity,yes,entity kind,with,with
+RiC-E15,entity,Activity,rico:Activity,yes,provenance-transfer-type,accessioning,Accessioning
+RiC-E15,entity,Activity,rico:Activity,yes,provenance-transfer-type,auction,Auction Sale
+RiC-E15,entity,Activity,rico:Activity,yes,provenance-transfer-type,bequest,Bequest
+RiC-E15,entity,Activity,rico:Activity,yes,provenance-transfer-type,commission,Commission
+RiC-E15,entity,Activity,rico:Activity,yes,provenance-transfer-type,confiscation,Confiscation
+RiC-E15,entity,Activity,rico:Activity,yes,provenance-transfer-type,creation,Creation
+RiC-E15,entity,Activity,rico:Activity,yes,provenance-transfer-type,deaccessioning,Deaccessioning
+RiC-E15,entity,Activity,rico:Activity,yes,provenance-transfer-type,deposit,Deposit
+RiC-E15,entity,Activity,rico:Activity,yes,provenance-transfer-type,descent,By Descent
+RiC-E15,entity,Activity,rico:Activity,yes,provenance-transfer-type,destruction,Destruction
+RiC-E15,entity,Activity,rico:Activity,yes,provenance-transfer-type,discovery,Discovery
+RiC-E15,entity,Activity,rico:Activity,yes,provenance-transfer-type,donation,Donation
+RiC-E15,entity,Activity,rico:Activity,yes,provenance-transfer-type,excavation,Excavation
+RiC-E15,entity,Activity,rico:Activity,yes,provenance-transfer-type,exchange,Exchange
+RiC-E15,entity,Activity,rico:Activity,yes,provenance-transfer-type,found,Found/Discovery
+RiC-E15,entity,Activity,rico:Activity,yes,provenance-transfer-type,gift,Gift
+RiC-E15,entity,Activity,rico:Activity,yes,provenance-transfer-type,inheritance,Inheritance
+RiC-E15,entity,Activity,rico:Activity,yes,provenance-transfer-type,loan-out,Loan Out
+RiC-E15,entity,Activity,rico:Activity,yes,provenance-transfer-type,loan-return,Loan Return
+RiC-E15,entity,Activity,rico:Activity,yes,provenance-transfer-type,other,Other
+RiC-E15,entity,Activity,rico:Activity,yes,provenance-transfer-type,purchase,Purchase
+RiC-E15,entity,Activity,rico:Activity,yes,provenance-transfer-type,recovery,Recovery
+RiC-E15,entity,Activity,rico:Activity,yes,provenance-transfer-type,repatriation,Repatriation
+RiC-E15,entity,Activity,rico:Activity,yes,provenance-transfer-type,restitution,Restitution
+RiC-E15,entity,Activity,rico:Activity,yes,provenance-transfer-type,sale,Sale
+RiC-E15,entity,Activity,rico:Activity,yes,provenance-transfer-type,theft,Theft
+RiC-E15,entity,Activity,rico:Activity,yes,provenance-transfer-type,transfer,Transfer
+RiC-E15,entity,Activity,rico:Activity,yes,provenance-transfer-type,unknown,Unknown
+RiC-E15,entity,Activity,rico:Activity,yes,provenance-transfer-type,withdrawal,Withdrawal
+RiC-E16,entity,Rule,rico:Rule,yes,copyright-status,copyrighted,In copyright
+RiC-E16,entity,Rule,rico:Rule,yes,copyright-status,public-domain,Public domain
+RiC-E16,entity,Rule,rico:Rule,yes,copyright-status,unknown,Unknown
+RiC-E16,entity,Rule,rico:Rule,yes,description-element,activity-legislation,Legislation
+RiC-E16,entity,Rule,rico:Rule,yes,description-element,activity-rules-conventions,Rules and/or conventions used
+RiC-E16,entity,Rule,rico:Rule,yes,description-element,agent-rules-conventions,Rules or conventions
+RiC-E16,entity,Rule,rico:Rule,yes,description-element,rule,Rule
+RiC-E16,entity,Rule,rico:Rule,yes,description-element,rule-history,History
+RiC-E16,entity,Rule,rico:Rule,yes,description-element,rules-conventions,Rules and conventions
+RiC-E16,entity,Rule,rico:Rule,yes,description-element,rules-or-conventions,Rules or conventions
+RiC-E16,entity,Rule,rico:Rule,yes,entity kind,with,with
+RiC-E16,entity,Rule,rico:Rule,yes,label-applier,community,The community
+RiC-E16,entity,Rule,rico:Rule,yes,label-applier,institution,The institution
+RiC-E16,entity,Rule,rico:Rule,yes,rights-access,closed,Closed
+RiC-E16,entity,Rule,rico:Rule,yes,rights-access,conditional,Conditional
+RiC-E16,entity,Rule,rico:Rule,yes,rights-access,open,Open
+RiC-E16,entity,Rule,rico:Rule,yes,rights-access,partial,Partial
+RiC-E16,entity,Rule,rico:Rule,yes,rights-access,restricted,Restricted
+RiC-E16,entity,Rule,rico:Rule,yes,rights-act,delete,Delete
+RiC-E16,entity,Rule,rico:Rule,yes,rights-act,disseminate,Disseminate
+RiC-E16,entity,Rule,rico:Rule,yes,rights-act,migrate,Migrate
+RiC-E16,entity,Rule,rico:Rule,yes,rights-act,modify,Modify
+RiC-E16,entity,Rule,rico:Rule,yes,rights-act,print,Print
+RiC-E16,entity,Rule,rico:Rule,yes,rights-act,publish,Publish
+RiC-E16,entity,Rule,rico:Rule,yes,rights-act,render,Display
+RiC-E16,entity,Rule,rico:Rule,yes,rights-act,replicate,Replicate
+RiC-E16,entity,Rule,rico:Rule,yes,rights-act,use,Use
+RiC-E16,entity,Rule,rico:Rule,yes,rights-basis,copyright,Copyright
+RiC-E16,entity,Rule,rico:Rule,yes,rights-basis,donor,Donor agreement
+RiC-E16,entity,Rule,rico:Rule,yes,rights-basis,licence,Licence
+RiC-E16,entity,Rule,rico:Rule,yes,rights-basis,other,Other
+RiC-E16,entity,Rule,rico:Rule,yes,rights-basis,policy,Policy
+RiC-E16,entity,Rule,rico:Rule,yes,rights-basis,statute,Statute
+RiC-E16,entity,Rule,rico:Rule,yes,rights-restriction,allow,Allowed
+RiC-E16,entity,Rule,rico:Rule,yes,rights-restriction,conditional,Allowed on conditions
+RiC-E16,entity,Rule,rico:Rule,yes,rights-restriction,disallow,Not allowed
+RiC-E17,entity,Mandate,rico:Mandate,yes,description-element,rule,Rule
+RiC-E17,entity,Mandate,rico:Mandate,yes,relation-type,mandate,Mandate
+RiC-E18,entity,Date,rico:Date,yes,description-element,agent-dates-of-existence,Dates of existence
+RiC-E18,entity,Date,rico:Date,yes,description-element,agent-description-dates,"Dates of creation, revision or deletion"
+RiC-E18,entity,Date,rico:Date,yes,description-element,dates-expressed,Dates as written
+RiC-E18,entity,Date,rico:Date,yes,description-element,dates-of-descriptions,Dates of descriptions
+RiC-E18,entity,Date,rico:Date,yes,description-element,description-dates,"Dates of creation, revision or deletion"
+RiC-E18,entity,Date,rico:beginningDate,yes,export,app/Api/JsonLd.php,written by the RiC-O export
+RiC-E18,entity,Date,rico:creationDate,yes,export,app/Api/JsonLd.php,written by the RiC-O export
+RiC-E18,entity,Date,rico:date,yes,export,app/Api/JsonLd.php,written by the RiC-O export
+RiC-E18,entity,Date,rico:endDate,yes,export,app/Api/JsonLd.php,written by the RiC-O export
+RiC-E18,entity,Date,rico:lastModificationDate,yes,export,app/Api/JsonLd.php,written by the RiC-O export
+RiC-E18,entity,Date,rico:usedFromDate,yes,date-property,used-from,Used from
+RiC-E18,entity,Date,rico:usedFromDate,yes,name-type,historical,Historical form of name
+RiC-E18,entity,Date,rico:usedToDate,yes,date-property,used-to,Used to
+RiC-E18,entity,Date,rico:usedToDate,yes,name-type,historical,Historical form of name
+RiC-E22,entity,Place,rico:Place,yes,description-element,agent-places,Places
+RiC-E22,entity,Place,rico:Place,yes,description-element,buildings,Buildings
+RiC-E22,entity,Place,rico:Place,yes,description-element,place,Place
+RiC-E22,entity,Place,rico:Place,yes,description-element,place-history,History
+RiC-E22,entity,Place,rico:Place,yes,entity kind,with,with
+RiC-A01,attribute,Accruals,rico:accruals,yes,description-element,accruals,Accruals
+RiC-A02,attribute,Activity Type,rico:ActivityType,yes,concept-scheme-kind,activity-type,Activity types
+RiC-A02,attribute,Activity Type,rico:ActivityType,yes,provenance-transfer-type,accessioning,Accessioning
+RiC-A02,attribute,Activity Type,rico:ActivityType,yes,provenance-transfer-type,auction,Auction Sale
+RiC-A02,attribute,Activity Type,rico:ActivityType,yes,provenance-transfer-type,bequest,Bequest
+RiC-A02,attribute,Activity Type,rico:ActivityType,yes,provenance-transfer-type,commission,Commission
+RiC-A02,attribute,Activity Type,rico:ActivityType,yes,provenance-transfer-type,confiscation,Confiscation
+RiC-A02,attribute,Activity Type,rico:ActivityType,yes,provenance-transfer-type,creation,Creation
+RiC-A02,attribute,Activity Type,rico:ActivityType,yes,provenance-transfer-type,deaccessioning,Deaccessioning
+RiC-A02,attribute,Activity Type,rico:ActivityType,yes,provenance-transfer-type,deposit,Deposit
+RiC-A02,attribute,Activity Type,rico:ActivityType,yes,provenance-transfer-type,descent,By Descent
+RiC-A02,attribute,Activity Type,rico:ActivityType,yes,provenance-transfer-type,discovery,Discovery
+RiC-A02,attribute,Activity Type,rico:ActivityType,yes,provenance-transfer-type,donation,Donation
+RiC-A02,attribute,Activity Type,rico:ActivityType,yes,provenance-transfer-type,excavation,Excavation
+RiC-A02,attribute,Activity Type,rico:ActivityType,yes,provenance-transfer-type,exchange,Exchange
+RiC-A02,attribute,Activity Type,rico:ActivityType,yes,provenance-transfer-type,found,Found/Discovery
+RiC-A02,attribute,Activity Type,rico:ActivityType,yes,provenance-transfer-type,gift,Gift
+RiC-A02,attribute,Activity Type,rico:ActivityType,yes,provenance-transfer-type,inheritance,Inheritance
+RiC-A02,attribute,Activity Type,rico:ActivityType,yes,provenance-transfer-type,loan-out,Loan Out
+RiC-A02,attribute,Activity Type,rico:ActivityType,yes,provenance-transfer-type,loan-return,Loan Return
+RiC-A02,attribute,Activity Type,rico:ActivityType,yes,provenance-transfer-type,other,Other
+RiC-A02,attribute,Activity Type,rico:ActivityType,yes,provenance-transfer-type,purchase,Purchase
+RiC-A02,attribute,Activity Type,rico:ActivityType,yes,provenance-transfer-type,recovery,Recovery
+RiC-A02,attribute,Activity Type,rico:ActivityType,yes,provenance-transfer-type,repatriation,Repatriation
+RiC-A02,attribute,Activity Type,rico:ActivityType,yes,provenance-transfer-type,restitution,Restitution
+RiC-A02,attribute,Activity Type,rico:ActivityType,yes,provenance-transfer-type,sale,Sale
+RiC-A02,attribute,Activity Type,rico:ActivityType,yes,provenance-transfer-type,theft,Theft
+RiC-A02,attribute,Activity Type,rico:ActivityType,yes,provenance-transfer-type,transfer,Transfer
+RiC-A02,attribute,Activity Type,rico:ActivityType,yes,provenance-transfer-type,unknown,Unknown
+RiC-A02,attribute,Activity Type,rico:ActivityType,yes,provenance-transfer-type,withdrawal,Withdrawal
+RiC-A03,attribute,Authenticity Note,rico:authenticityNote,yes,description-element,authenticity-note,Authenticity note
+RiC-A03,attribute,Authenticity Note,rico:authenticityNote,yes,description-element,instantiation-authenticity,Authenticity note
+RiC-A04,attribute,Carrier Extent,rico:carrierExtent,yes,description-element,instantiation-carrier-extent,Carrier extent
+RiC-A05,attribute,Carrier Type,rico:CarrierType,yes,carrier-type,digital-file,Digital file
+RiC-A05,attribute,Carrier Type,rico:CarrierType,yes,carrier-type,magnetic-tape,Magnetic tape
+RiC-A05,attribute,Carrier Type,rico:CarrierType,yes,carrier-type,microform,Microform
+RiC-A05,attribute,Carrier Type,rico:CarrierType,yes,carrier-type,motion-picture-film,Motion picture film
+RiC-A05,attribute,Carrier Type,rico:CarrierType,yes,carrier-type,optical-disc,Optical disc
+RiC-A05,attribute,Carrier Type,rico:CarrierType,yes,carrier-type,paper,Paper
+RiC-A05,attribute,Carrier Type,rico:CarrierType,yes,carrier-type,parchment,Parchment
+RiC-A05,attribute,Carrier Type,rico:CarrierType,yes,carrier-type,photographic-negative,Photographic negative
+RiC-A05,attribute,Carrier Type,rico:CarrierType,yes,carrier-type,photographic-print,Photographic print
+RiC-A07,attribute,Classification,rico:classification,yes,export,app/Api/JsonLd.php,written by the RiC-O export
+RiC-A08,attribute,Conditions of Access,rico:conditionsOfAccess,yes,description-element,access-conditions,Conditions and requirements for access
+RiC-A08,attribute,Conditions of Access,rico:conditionsOfAccess,yes,description-element,conditions-governing-access,Conditions governing access
+RiC-A08,attribute,Conditions of Access,rico:conditionsOfAccess,yes,description-element,instantiation-conditions-of-access,Conditions of access
+RiC-A08,attribute,Conditions of Access,rico:conditionsOfAccess,yes,file-availability,lost,Lost
+RiC-A08,attribute,Conditions of Access,rico:conditionsOfAccess,yes,file-availability,on-request,On request
+RiC-A08,attribute,Conditions of Access,rico:conditionsOfAccess,yes,file-availability,online,Online
+RiC-A08,attribute,Conditions of Access,rico:conditionsOfAccess,yes,file-availability,withdrawn,Withdrawn
+RiC-A09,attribute,Conditions of Use,rico:conditionsOfUse,yes,description-element,conditions-governing-reproduction,Conditions governing reproduction
+RiC-A09,attribute,Conditions of Use,rico:conditionsOfUse,yes,description-element,instantiation-rights,Rights and conditions of use
+RiC-A10,attribute,Content Type,rico:ContentType,,,,
+RiC-A11,attribute,Coordinates,rico:Coordinates,yes,export,app/Api/JsonLd.php,written by the RiC-O export
+RiC-A12,attribute,Corporate Body Type,rico:CorporateBodyType,,,,
+RiC-A13,attribute,Date Qualifier,rico:dateQualifier,yes,date-qualifier,after,After
+RiC-A13,attribute,Date Qualifier,rico:dateQualifier,yes,date-qualifier,before,Before
+RiC-A13,attribute,Date Qualifier,rico:dateQualifier,yes,date-qualifier,circa,Circa
+RiC-A13,attribute,Date Qualifier,rico:dateQualifier,yes,date-qualifier,probably,Probably
+RiC-A15,attribute,Demographic Group,rico:DemographicGroup,yes,concept-scheme-kind,demographic-group,Demographic groups
+RiC-A17,attribute,Documentary Form Type,rico:DocumentaryFormType,yes,agreement-type,access-agreement,Access Agreement
+RiC-A17,attribute,Documentary Form Type,rico:DocumentaryFormType,yes,agreement-type,bequest,Bequest
+RiC-A17,attribute,Documentary Form Type,rico:DocumentaryFormType,yes,agreement-type,collaboration-agreement,Collaboration Agreement
+RiC-A17,attribute,Documentary Form Type,rico:DocumentaryFormType,yes,agreement-type,custody-agreement,Custody Agreement
+RiC-A17,attribute,Documentary Form Type,rico:DocumentaryFormType,yes,agreement-type,deed-of-deposit,Deed of Deposit
+RiC-A17,attribute,Documentary Form Type,rico:DocumentaryFormType,yes,agreement-type,deed-of-donation,Deed of Donation
+RiC-A17,attribute,Documentary Form Type,rico:DocumentaryFormType,yes,agreement-type,deed-of-gift,Deed of Gift
+RiC-A17,attribute,Documentary Form Type,rico:DocumentaryFormType,yes,agreement-type,licence-agreement,Licence Agreement
+RiC-A17,attribute,Documentary Form Type,rico:DocumentaryFormType,yes,agreement-type,loan-agreement,Loan Agreement
+RiC-A17,attribute,Documentary Form Type,rico:DocumentaryFormType,yes,agreement-type,mou,Memorandum of Understanding
+RiC-A17,attribute,Documentary Form Type,rico:DocumentaryFormType,yes,agreement-type,purchase-agreement,Purchase Agreement
+RiC-A17,attribute,Documentary Form Type,rico:DocumentaryFormType,yes,agreement-type,reproduction-agreement,Reproduction Agreement
+RiC-A17,attribute,Documentary Form Type,rico:DocumentaryFormType,yes,agreement-type,sla,Service Level Agreement
+RiC-A17,attribute,Documentary Form Type,rico:DocumentaryFormType,yes,agreement-type,transfer-agreement,Transfer Agreement
+RiC-A17,attribute,Documentary Form Type,rico:DocumentaryFormType,yes,concept-scheme-kind,documentary-form-type,Documentary form types
+RiC-A17,attribute,Documentary Form Type,rico:DocumentaryFormType,yes,record-documentary-form,authority-record,Authority record
+RiC-A17,attribute,Documentary Form Type,rico:DocumentaryFormType,yes,relation-type,documentary-form,Documentary form type
+RiC-A18,attribute,Event Type,rico:EventType,,,,
+RiC-A19,attribute,Expressed Date,rico:expressedDate,yes,description-element,agent-dates-of-existence,Dates of existence
+RiC-A19,attribute,Expressed Date,rico:expressedDate,yes,description-element,agent-description-dates,"Dates of creation, revision or deletion"
+RiC-A19,attribute,Expressed Date,rico:expressedDate,yes,description-element,dates-expressed,Dates as written
+RiC-A19,attribute,Expressed Date,rico:expressedDate,yes,description-element,dates-of-descriptions,Dates of descriptions
+RiC-A19,attribute,Expressed Date,rico:expressedDate,yes,description-element,description-dates,"Dates of creation, revision or deletion"
+RiC-A20,attribute,Family Type,rico:FamilyType,yes,concept-scheme-kind,family-type,Family types
+RiC-A21,attribute,History,rico:history,yes,description-element,acquisition,Immediate source of acquisition or transfer
+RiC-A21,attribute,History,rico:history,yes,description-element,activity-history,History
+RiC-A21,attribute,History,rico:history,yes,description-element,agent-history,History
+RiC-A21,attribute,History,rico:history,yes,description-element,archival-history,Archival history
+RiC-A21,attribute,History,rico:history,yes,description-element,creator-history,Administrative or biographical history
+RiC-A21,attribute,History,rico:history,yes,description-element,history,History
+RiC-A21,attribute,History,rico:history,yes,description-element,place-history,History
+RiC-A21,attribute,History,rico:history,yes,description-element,rule-history,History
+RiC-A22,attribute,Identifier,rico:Identifier,yes,identifier-type,barcode,Barcode
+RiC-A22,attribute,Identifier,rico:Identifier,yes,identifier-type,doi,DOI
+RiC-A22,attribute,Identifier,rico:Identifier,yes,identifier-type,gazetteer,Gazetteer identifier
+RiC-A22,attribute,Identifier,rico:Identifier,yes,identifier-type,isil,ISIL
+RiC-A22,attribute,Identifier,rico:Identifier,yes,identifier-type,isni,ISNI
+RiC-A22,attribute,Identifier,rico:Identifier,yes,identifier-type,local,Local identifier
+RiC-A22,attribute,Identifier,rico:Identifier,yes,identifier-type,orcid,ORCID iD
+RiC-A22,attribute,Identifier,rico:Identifier,yes,identifier-type,other,Other identifier
+RiC-A22,attribute,Identifier,rico:Identifier,yes,identifier-type,previous,Previous identifier
+RiC-A22,attribute,Identifier,rico:Identifier,yes,identifier-type,ror,ROR ID
+RiC-A22,attribute,Identifier,rico:identifier,yes,export,app/Api/JsonLd.php,written by the RiC-O export
+RiC-A23,attribute,Instantiation Extent,rico:InstantiationExtent,yes,export,app/Api/JsonLd.php,written by the RiC-O export
+RiC-A24,attribute,Integrity Note,rico:integrityNote,yes,description-element,integrity-note,Integrity note
+RiC-A25,attribute,Language,rico:Language,yes,description-element,agent-languages-scripts,Languages and scripts
+RiC-A25,attribute,Language,rico:Language,yes,description-element,languages-of-material,Language/scripts of material
+RiC-A26,attribute,Legal Status,rico:LegalStatus,yes,concept-scheme-kind,legal-status,Legal statuses
+RiC-A26,attribute,Legal Status,rico:LegalStatus,yes,relation-type,legal-status,Legal status
+RiC-A27,attribute,Location,rico:location,yes,description-element,place-location,Location
+RiC-A28,attribute,Name,rico:AgentName,yes,description-element,agent-authorised-name,Authorised form(s) of name
+RiC-A28,attribute,Name,rico:AgentName,yes,description-element,agent-other-name,Other forms of name
+RiC-A28,attribute,Name,rico:AgentName,yes,description-element,agent-parallel-name,Parallel forms of name
+RiC-A28,attribute,Name,rico:AgentName,yes,description-element,agent-standardised-name,Standardised forms of name according to other rules
+RiC-A28,attribute,Name,rico:AgentName,yes,description-element,authorised-name,Authorised form of name
+RiC-A28,attribute,Name,rico:AgentName,yes,description-element,other-name,Other form of name
+RiC-A28,attribute,Name,rico:AgentName,yes,description-element,parallel-name,Parallel form of name
+RiC-A28,attribute,Name,rico:Name,yes,description-element,accession-title,Title
+RiC-A28,attribute,Name,rico:Name,yes,description-element,activity-name,Authorised name
+RiC-A28,attribute,Name,rico:Name,yes,description-element,activity-other-name,Other forms of name
+RiC-A28,attribute,Name,rico:Name,yes,description-element,activity-parallel-name,Parallel forms of name
+RiC-A28,attribute,Name,rico:Name,yes,description-element,container-name,Name
+RiC-A28,attribute,Name,rico:Name,yes,description-element,container-other-name,Other name
+RiC-A28,attribute,Name,rico:Name,yes,description-element,rule-name,Authorised name
+RiC-A28,attribute,Name,rico:Name,yes,description-element,rule-other-name,Other forms of name
+RiC-A28,attribute,Name,rico:Name,yes,description-element,rule-parallel-name,Parallel forms of name
+RiC-A28,attribute,Name,rico:PlaceName,yes,description-element,place-name,Authorised name
+RiC-A28,attribute,Name,rico:PlaceName,yes,description-element,place-other-name,Other name
+RiC-A28,attribute,Name,rico:PlaceName,yes,description-element,place-parallel-name,Parallel name
+RiC-A28,attribute,Name,rico:Title,yes,description-element,agreement-title,Title
+RiC-A28,attribute,Name,rico:Title,yes,description-element,alternate-title,Alternate title
+RiC-A28,attribute,Name,rico:Title,yes,description-element,instantiation-title,Title
+RiC-A28,attribute,Name,rico:Title,yes,description-element,title,Title
+RiC-A28,attribute,Name,rico:Title,yes,name-type,authorised,Authorised form of name
+RiC-A28,attribute,Name,rico:name,yes,description-element,rule-name,Authorised name
+RiC-A28,attribute,Name,rico:title,yes,description-element,instantiation-title,Title
+RiC-A29,attribute,Normalized Date,rico:normalizedDateValue,yes,export,app/Api/JsonLd.php,written by the RiC-O export
+RiC-A30,attribute,Occupation Type,rico:OccupationType,yes,concept-scheme-kind,occupation-type,Occupation types
+RiC-A30,attribute,Occupation Type,rico:OccupationType,yes,relation-type,occupation,Occupation
+RiC-A31,attribute,Physical Characteristics Note,rico:physicalCharacteristicsNote,yes,description-element,instantiation-physical-characteristics,Physical characteristics
+RiC-A31,attribute,Physical Characteristics Note,rico:physicalCharacteristicsNote,yes,description-element,physical-characteristics,Physical characteristics and technical requirements
+RiC-A32,attribute,Place Type,rico:PlaceType,yes,concept-scheme-kind,place-type,Place types
+RiC-A32,attribute,Place Type,rico:PlaceType,yes,concept-scheme-kind,storage-place-type,Storage place types
+RiC-A32,attribute,Place Type,rico:PlaceType,yes,storage-place-type,aisle,Aisle
+RiC-A32,attribute,Place Type,rico:PlaceType,yes,storage-place-type,bay,Bay
+RiC-A32,attribute,Place Type,rico:PlaceType,yes,storage-place-type,building,Building
+RiC-A32,attribute,Place Type,rico:PlaceType,yes,storage-place-type,floor,Floor
+RiC-A32,attribute,Place Type,rico:PlaceType,yes,storage-place-type,rack,Rack
+RiC-A32,attribute,Place Type,rico:PlaceType,yes,storage-place-type,room,Room
+RiC-A32,attribute,Place Type,rico:PlaceType,yes,storage-place-type,shelf,Shelf
+RiC-A32,attribute,Place Type,rico:PlaceType,yes,storage-place-type,strongroom,Strongroom
+RiC-A33,attribute,Production Technique,rico:productionTechnique,yes,description-element,instantiation-production-technique,Production technique
+RiC-A34,attribute,Quality of Representation Note,rico:qualityOfRepresentationNote,yes,description-element,instantiation-quality,Quality of representation
+RiC-A35,attribute,Record Resource extent,rico:RecordResourceExtent,yes,description-element,extent,Extent and medium
+RiC-A36,attribute,Record Set Type,rico:RecordSetType,,,,
+RiC-A37,attribute,Representation Type,rico:RepresentationType,yes,concept-scheme-kind,representation-type,Representation types
+RiC-A38,attribute,Scope and Content,rico:scopeAndContent,yes,description-element,agreement-scope,Scope of the material
+RiC-A38,attribute,Scope and Content,rico:scopeAndContent,yes,description-element,scope-and-content,Scope and content
+RiC-A39,attribute,State,rico:RecordState,,,,
+RiC-A40,attribute,Structure,rico:structure,yes,description-element,arrangement,System of arrangement
+RiC-A41,attribute,Technical Characteristics,rico:technicalCharacteristics,yes,description-element,agent-technical-characteristics,Technical characteristics
+RiC-A42,attribute,Date Type,rico:DateType,,,,
+RiC-A43,attribute,General Description,rico:generalDescription,yes,description-element,accession-appraisal,"Appraisal, destruction and scheduling"
+RiC-A43,attribute,General Description,rico:generalDescription,yes,description-element,accession-archival-history,Archival/Custodial history
+RiC-A43,attribute,General Description,rico:generalDescription,yes,description-element,accession-location-information,Location information
+RiC-A43,attribute,General Description,rico:generalDescription,yes,description-element,accession-physical-characteristics,Physical condition
+RiC-A43,attribute,General Description,rico:generalDescription,yes,description-element,accession-processing-notes,Processing notes
+RiC-A43,attribute,General Description,rico:generalDescription,yes,description-element,accession-received-extent-units,Received extent units
+RiC-A43,attribute,General Description,rico:generalDescription,yes,description-element,accession-rules-or-conventions,Rules or conventions
+RiC-A43,attribute,General Description,rico:generalDescription,yes,description-element,accession-scope-and-content,Scope and content
+RiC-A43,attribute,General Description,rico:generalDescription,yes,description-element,accession-source-of-acquisition,Immediate source of acquisition
+RiC-A43,attribute,General Description,rico:generalDescription,yes,description-element,activity-classification,Classification
+RiC-A43,attribute,General Description,rico:generalDescription,yes,description-element,activity-description,Description
+RiC-A43,attribute,General Description,rico:generalDescription,yes,description-element,activity-description-dates,"Dates of creation, revision or deletion"
+RiC-A43,attribute,General Description,rico:generalDescription,yes,description-element,activity-institution-identifier,Institution identifiers
+RiC-A43,attribute,General Description,rico:generalDescription,yes,description-element,activity-languages,Language(s)
+RiC-A43,attribute,General Description,rico:generalDescription,yes,description-element,activity-maintenance-notes,Maintenance notes
+RiC-A43,attribute,General Description,rico:generalDescription,yes,description-element,activity-scripts,Script(s)
+RiC-A43,attribute,General Description,rico:generalDescription,yes,description-element,agent-languages,Language(s)
+RiC-A43,attribute,General Description,rico:generalDescription,yes,description-element,agent-scripts,Script(s)
+RiC-A43,attribute,General Description,rico:generalDescription,yes,description-element,agreement-attribution,Attribution text
+RiC-A43,attribute,General Description,rico:generalDescription,yes,description-element,agreement-conditions,Conditions
+RiC-A43,attribute,General Description,rico:generalDescription,yes,description-element,agreement-description,Description
+RiC-A43,attribute,General Description,rico:generalDescription,yes,description-element,agreement-donor-contact,Donor contact information
+RiC-A43,attribute,General Description,rico:generalDescription,yes,description-element,agreement-extent,Extent statement
+RiC-A43,attribute,General Description,rico:generalDescription,yes,description-element,agreement-general-terms,General terms
+RiC-A43,attribute,General Description,rico:generalDescription,yes,description-element,agreement-institution-contact,Institution contact information
+RiC-A43,attribute,General Description,rico:generalDescription,yes,description-element,agreement-internal-notes,Internal notes
+RiC-A43,attribute,General Description,rico:generalDescription,yes,description-element,agreement-legal-representative-contact,Legal representative contact
+RiC-A43,attribute,General Description,rico:generalDescription,yes,description-element,agreement-payment-terms,Payment terms
+RiC-A43,attribute,General Description,rico:generalDescription,yes,description-element,agreement-restrictions,Restrictions
+RiC-A43,attribute,General Description,rico:generalDescription,yes,description-element,agreement-special-conditions,Special conditions
+RiC-A43,attribute,General Description,rico:generalDescription,yes,description-element,agreement-termination-reason,Termination reason
+RiC-A43,attribute,General Description,rico:generalDescription,yes,description-element,container-description,Description
+RiC-A43,attribute,General Description,rico:generalDescription,yes,description-element,description-sources,Sources
+RiC-A43,attribute,General Description,rico:generalDescription,yes,description-element,edition,Edition
+RiC-A43,attribute,General Description,rico:generalDescription,yes,description-element,edition-statement-of-responsibility,Statements of responsibility relating to the edition
+RiC-A43,attribute,General Description,rico:generalDescription,yes,description-element,geographic-subregion,Geographic subregion
+RiC-A43,attribute,General Description,rico:generalDescription,yes,description-element,instantiation-description,Description
+RiC-A43,attribute,General Description,rico:generalDescription,yes,description-element,institution-identifier,Institution identifier
+RiC-A43,attribute,General Description,rico:generalDescription,yes,description-element,issuing-jurisdiction-and-denomination,Issuing jurisdiction and denomination (philatelic)
+RiC-A43,attribute,General Description,rico:generalDescription,yes,description-element,languages-of-description,Language(s) of description
+RiC-A43,attribute,General Description,rico:generalDescription,yes,description-element,maintenance-notes,Maintenance notes
+RiC-A43,attribute,General Description,rico:generalDescription,yes,description-element,note,Note
+RiC-A43,attribute,General Description,rico:generalDescription,yes,description-element,note-on-publishers-series,Note on publisher's series
+RiC-A43,attribute,General Description,rico:generalDescription,yes,description-element,numbering-within-publishers-series,Numbering within publisher's series
+RiC-A43,attribute,General Description,rico:generalDescription,yes,description-element,other-title-information,Other title information
+RiC-A43,attribute,General Description,rico:generalDescription,yes,description-element,other-title-information-of-publishers-series,Other title information of publisher's series
+RiC-A43,attribute,General Description,rico:generalDescription,yes,description-element,parallel-titles-of-publishers-series,Parallel titles of publisher's series
+RiC-A43,attribute,General Description,rico:generalDescription,yes,description-element,place-description,Description
+RiC-A43,attribute,General Description,rico:generalDescription,yes,description-element,publisher,Publisher
+RiC-A43,attribute,General Description,rico:generalDescription,yes,description-element,repository-institution-identifier,Institution identifier
+RiC-A43,attribute,General Description,rico:generalDescription,yes,description-element,repository-languages,Language(s)
+RiC-A43,attribute,General Description,rico:generalDescription,yes,description-element,repository-scripts,Script(s)
+RiC-A43,attribute,General Description,rico:generalDescription,yes,description-element,rule-description,Description
+RiC-A43,attribute,General Description,rico:generalDescription,yes,description-element,rule-sources,Sources
+RiC-A43,attribute,General Description,rico:generalDescription,yes,description-element,scripts-of-description,Script(s) of description
+RiC-A43,attribute,General Description,rico:generalDescription,yes,description-element,scripts-of-material-codes,Script(s) of material
+RiC-A43,attribute,General Description,rico:generalDescription,yes,description-element,standard-number,Standard number
+RiC-A43,attribute,General Description,rico:generalDescription,yes,description-element,statement-of-coordinates,Statement of coordinates (cartographic)
+RiC-A43,attribute,General Description,rico:generalDescription,yes,description-element,statement-of-projection,Statement of projection (cartographic)
+RiC-A43,attribute,General Description,rico:generalDescription,yes,description-element,statement-of-responsibility-of-publishers-series,Statement of responsibility relating to publisher's series
+RiC-A43,attribute,General Description,rico:generalDescription,yes,description-element,statement-of-scale-architectural,Statement of scale (architectural)
+RiC-A43,attribute,General Description,rico:generalDescription,yes,description-element,statement-of-scale-cartographic,Statement of scale (cartographic)
+RiC-A43,attribute,General Description,rico:generalDescription,yes,description-element,technical-access,Technical access
+RiC-A43,attribute,General Description,rico:generalDescription,yes,description-element,thematic-area,Thematic area
+RiC-A43,attribute,General Description,rico:generalDescription,yes,description-element,title-proper-of-publishers-series,Title proper of publisher's series
+RiC-A43,attribute,General Description,rico:generalDescription,yes,description-element,title-statement-of-responsibility,Statements of responsibility
+RiC-A44,attribute,Mandate Type,rico:MandateType,yes,concept-scheme-kind,mandate-type,Mandate types
+RiC-A45,attribute,Rule Type,rico:RuleType,yes,concept-scheme-kind,rule-type,Rule types
+RiC-A45,attribute,Rule Type,rico:RuleType,yes,rights-basis,copyright,Copyright
+RiC-A45,attribute,Rule Type,rico:RuleType,yes,rights-basis,donor,Donor agreement
+RiC-A45,attribute,Rule Type,rico:RuleType,yes,rights-basis,licence,Licence
+RiC-A45,attribute,Rule Type,rico:RuleType,yes,rights-basis,other,Other
+RiC-A45,attribute,Rule Type,rico:RuleType,yes,rights-basis,policy,Policy
+RiC-A45,attribute,Rule Type,rico:RuleType,yes,rights-basis,statute,Statute
+RiC-R001,relation,is related to,rico:isRelatedTo,yes,relation-type,accrual,Accrual
+RiC-R001,relation,is related to,rico:isRelatedTo,yes,relation-type,material-creator,Creator of accessioned material
+RiC-R002,relation,has or had part,rico:WholePartRelation,yes,relation-type,component,Component
+RiC-R002,relation,has or had part,rico:WholePartRelation,yes,relation-type,constituent,Constituent
+RiC-R002,relation,has or had part,rico:isOrWasPartOf,yes,export,app/Api/JsonLd.php,written by the RiC-O export
+RiC-R003,relation,has or had constituent,rico:hasOrHadConstituent,yes,relation-type,constituent,Constituent
+RiC-R003,relation,has or had constituent,rico:isOrWasConstituentOf,yes,relation-type,constituent,Constituent
+RiC-R004,relation,has or had component,rico:hasOrHadComponent,yes,relation-type,component,Component
+RiC-R004,relation,has or had component,rico:isOrWasComponentOf,yes,relation-type,component,Component
+RiC-R005,relation,has or had subdivision,rico:GroupSubdivisionRelation,yes,relation-type,group-subdivision,Subdivision
+RiC-R005,relation,has or had subdivision,rico:hasOrHadSubdivision,yes,relation-type,group-subdivision,Subdivision
+RiC-R005,relation,has or had subdivision,rico:isOrWasSubdivisionOf,yes,relation-type,group-subdivision,Subdivision
+RiC-R006,relation,has or had subevent,rico:hasOrHadSubevent,yes,relation-type,subevent,Part of an activity
+RiC-R006,relation,has or had subevent,rico:isOrWasSubeventOf,yes,relation-type,subevent,Part of an activity
+RiC-R007,relation,contains or contained,rico:containsOrContained,yes,relation-type,place-containment,Place containment
+RiC-R007,relation,contains or contained,rico:isOrWasContainedBy,yes,relation-type,place-containment,Place containment
+RiC-R008,relation,precedes or preceded,rico:SequentialRelation,yes,relation-type,sequential,Sequence
+RiC-R008,relation,precedes or preceded,rico:followsOrFollowed,yes,relation-type,sequential,Sequence
+RiC-R008,relation,precedes or preceded,rico:precedesOrPreceded,yes,relation-type,sequential,Sequence
+RiC-R009,relation,precedes in time,rico:TemporalRelation,yes,relation-type,temporal-order,Order in time
+RiC-R009,relation,precedes in time,rico:followsInTime,yes,relation-type,temporal-order,Order in time
+RiC-R009,relation,precedes in time,rico:precedesInTime,yes,relation-type,temporal-order,Order in time
+RiC-R010,relation,is original of,rico:hasOriginal,yes,description-element,location-of-originals,Existence and location of originals
+RiC-R011,relation,is draft of,rico:isDraftOf,yes,relation-type,draft,Draft
+RiC-R012,relation,has copy,rico:hasCopy,yes,description-element,location-of-copies,Existence and location of copies
+RiC-R013,relation,has reply,rico:hasReply,yes,relation-type,reply,Reply
+RiC-R013,relation,has reply,rico:isReplyTo,yes,relation-type,reply,Reply
+RiC-R014,relation,has or had derived instantiation,rico:DerivationRelation,yes,relation-type,derivation,Derivation
+RiC-R014,relation,has or had derived instantiation,rico:hasOrHadDerivedInstantiation,yes,relation-type,derivation,Derivation
+RiC-R014,relation,has or had derived instantiation,rico:isOrWasDerivedFromInstantiation,yes,file-use,access,Access copy
+RiC-R014,relation,has or had derived instantiation,rico:isOrWasDerivedFromInstantiation,yes,file-use,preservation,Preservation master
+RiC-R014,relation,has or had derived instantiation,rico:isOrWasDerivedFromInstantiation,yes,file-use,reference,Reference copy
+RiC-R014,relation,has or had derived instantiation,rico:isOrWasDerivedFromInstantiation,yes,file-use,thumbnail,Thumbnail
+RiC-R014,relation,has or had derived instantiation,rico:isOrWasDerivedFromInstantiation,yes,relation-type,derivation,Derivation
+RiC-R015,relation,migrated into,rico:MigrationRelation,yes,relation-type,migration,Migration
+RiC-R015,relation,migrated into,rico:migratedFrom,yes,relation-type,migration,Migration
+RiC-R015,relation,migrated into,rico:migratedInto,yes,relation-type,migration,Migration
+RiC-R016,relation,has successor,rico:AgentTemporalRelation,yes,relation-type,agent-temporal,Succession (agents)
+RiC-R016,relation,has successor,rico:isSuccessorOf,yes,relation-type,agent-temporal,Succession (agents)
+RiC-R017,relation,has descendant,rico:DescendanceRelation,yes,relation-type,descendance,Descendance
+RiC-R017,relation,has descendant,rico:hasAncestor,yes,relation-type,descendance,Descendance
+RiC-R017,relation,has descendant,rico:hasDescendant,yes,relation-type,descendance,Descendance
+RiC-R018,relation,has child,rico:ChildRelation,yes,relation-type,adoption,Adoption
+RiC-R018,relation,has child,rico:ChildRelation,yes,relation-type,child,Child
+RiC-R018,relation,has child,rico:hasChild,yes,relation-type,adoption,Adoption
+RiC-R018,relation,has child,rico:hasChild,yes,relation-type,child,Child
+RiC-R018,relation,has child,rico:isChildOf,yes,relation-type,child,Child
+RiC-R019,relation,has or had subject,rico:hasOrHadSubject,yes,concept-scheme-kind,subject,Subjects
+RiC-R019,relation,has or had subject,rico:hasOrHadSubject,yes,proposal-kind,subject,Subject
+RiC-R019,relation,has or had subject,rico:hasOrHadSubject,yes,relation-type,covers,Coverage by an agreement
+RiC-R019,relation,has or had subject,rico:hasOrHadSubject,yes,relation-type,partly-covers,Partial coverage by an agreement
+RiC-R019,relation,has or had subject,rico:hasOrHadSubject,yes,relation-type,subject,Subject
+RiC-R020,relation,has or had main subject inverse relation: is or was main subject of,rico:hasOrHadMainSubject,yes,relation-type,main-subject,Main subject
+RiC-R020,relation,has or had main subject inverse relation: is or was main subject of,rico:isOrWasMainSubjectOf,yes,relation-type,main-subject,Main subject
+RiC-R021,relation,describes or described,rico:describesOrDescribed,yes,relation-type,description,Description
+RiC-R021,relation,describes or described,rico:isOrWasDescribedBy,yes,description-element,finding-aids,"Finding aids, guides and publications"
+RiC-R021,relation,describes or described,rico:isOrWasDescribedBy,yes,description-element,finding-aids-note,Finding aids
+RiC-R021,relation,describes or described,rico:isOrWasDescribedBy,yes,relation-type,description,Description
+RiC-R022,relation,is record resource associated with record resource,rico:RecordResourceToRecordResourceRelation,yes,relation-type,associated-record,Associated record resources
+RiC-R022,relation,is record resource associated with record resource,rico:RecordResourceToRecordResourceRelation,yes,relation-type,refers-to,Reference from an agreement
+RiC-R022,relation,is record resource associated with record resource,rico:RecordResourceToRecordResourceRelation,yes,relation-type,reply,Reply
+RiC-R022,relation,is record resource associated with record resource,rico:isRecordResourceAssociatedWithRecordResource,yes,description-element,related-units,Related units of description
+RiC-R022,relation,is record resource associated with record resource,rico:isRecordResourceAssociatedWithRecordResource,yes,relation-type,associated-record,Associated record resources
+RiC-R022,relation,is record resource associated with record resource,rico:isRecordResourceAssociatedWithRecordResource,yes,relation-type,refers-to,Reference from an agreement
+RiC-R023,relation,has genetic link to record resource,rico:RecordResourceGeneticRelation,yes,relation-type,draft,Draft
+RiC-R023,relation,has genetic link to record resource,rico:RecordResourceGeneticRelation,yes,relation-type,genetic,Genetic link
+RiC-R023,relation,has genetic link to record resource,rico:hasGeneticLinkToRecordResource,yes,relation-type,genetic,Genetic link
+RiC-R024,relation,includes or included,rico:includesOrIncluded,yes,export,app/Api/JsonLd.php,written by the RiC-O export
+RiC-R024,relation,includes or included,rico:isOrWasIncludedIn,yes,export,app/Api/JsonLd.php,written by the RiC-O export
+RiC-R025,relation,has or had instantiation inverse relation: is or was instantiation of,rico:hasOrHadInstantiation,yes,export,app/Api/JsonLd.php,written by the RiC-O export
+RiC-R025,relation,has or had instantiation inverse relation: is or was instantiation of,rico:isOrWasInstantiationOf,yes,export,app/Api/JsonLd.php,written by the RiC-O export
+RiC-R026,relation,has provenance,rico:OrganicProvenanceRelation,yes,relation-type,addressee,Addressee
+RiC-R026,relation,has provenance,rico:OrganicProvenanceRelation,yes,relation-type,provenance,Provenance
+RiC-R026,relation,has provenance,rico:OrganicProvenanceRelation,yes,relation-type,sender,Sender
+RiC-R026,relation,has provenance,rico:hasOrganicProvenance,yes,relation-type,provenance,Provenance
+RiC-R026,relation,has provenance,rico:isOrganicProvenanceOf,yes,relation-type,provenance,Provenance
+RiC-R027,relation,has creator,rico:CreationRelation,yes,relation-type,creation,Creation
+RiC-R027,relation,has creator,rico:hasCreator,yes,description-element,creator-history,Administrative or biographical history
+RiC-R027,relation,has creator,rico:hasCreator,yes,relation-type,creation,Creation
+RiC-R027,relation,has creator,rico:isCreatorOf,yes,relation-type,creation,Creation
+RiC-R028,relation,has accumulator,rico:AccumulationRelation,yes,relation-type,accumulation,Accumulation
+RiC-R028,relation,has accumulator,rico:AccumulationRelation,yes,relation-type,collector,Collector
+RiC-R028,relation,has accumulator,rico:AccumulationRelation,yes,relation-type,receiver,Receiver
+RiC-R028,relation,has accumulator,rico:hasAccumulator,yes,relation-type,accumulation,Accumulation
+RiC-R028,relation,has accumulator,rico:isAccumulatorOf,yes,relation-type,accumulation,Accumulation
+RiC-R029,relation,has receiver,rico:hasReceiver,yes,relation-type,receiver,Receiver
+RiC-R029,relation,has receiver,rico:isReceiverOf,yes,relation-type,receiver,Receiver
+RiC-R030,relation,has collector,rico:hasCollector,yes,relation-type,collector,Collector
+RiC-R030,relation,has collector,rico:isCollectorOf,yes,relation-type,collector,Collector
+RiC-R031,relation,has sender,rico:hasSender,yes,relation-type,sender,Sender
+RiC-R031,relation,has sender,rico:isSenderOf,yes,relation-type,sender,Sender
+RiC-R032,relation,has addressee,rico:hasAddressee,yes,relation-type,addressee,Addressee
+RiC-R033,relation,documents,rico:ActivityDocumentationRelation,yes,relation-type,documentation,Documentation
+RiC-R033,relation,documents,rico:documentedBy,yes,relation-type,documentation,Documentation
+RiC-R033,relation,documents,rico:documents,yes,relation-type,documentation,Documentation
+RiC-R034,relation,is instantiation associated with instantiation,rico:isInstantiationAssociatedWithInstantiation,,,,
+RiC-R035,relation,is functionally equivalent to,rico:FunctionalEquivalenceRelation rico:isFunctionallyEquivalentTo,,,,
+RiC-R036,relation,has or had authority over,rico:AuthorityRelation,yes,relation-type,authority,Authority
+RiC-R036,relation,has or had authority over,rico:hasOrHadAuthorityOver,yes,relation-type,authority,Authority
+RiC-R036,relation,has or had authority over,rico:isOrWasUnderAuthorityOf,yes,relation-type,authority,Authority
+RiC-R037,relation,is or was owner of,rico:OwnershipRelation,yes,relation-type,ownership,Ownership
+RiC-R037,relation,is or was owner of,rico:hasOrHadOwner,yes,relation-type,ownership,Ownership
+RiC-R037,relation,is or was owner of,rico:isOrWasOwnerOf,yes,relation-type,ownership,Ownership
+RiC-R038,relation,is or was manager of,rico:ManagementRelation,yes,relation-type,management,Management
+RiC-R038,relation,is or was manager of,rico:hasOrHadManager,yes,relation-type,management,Management
+RiC-R038,relation,is or was manager of,rico:isOrWasManagerOf,yes,relation-type,management,Management
+RiC-R039,relation,is or was holder of,rico:RecordResourceHoldingRelation,yes,relation-type,holding,Holding
+RiC-R039,relation,is or was holder of,rico:hasOrHadHolder,yes,description-element,agent-institution-identifiers,Institution identifiers
+RiC-R039,relation,is or was holder of,rico:hasOrHadHolder,yes,relation-type,holding,Holding
+RiC-R039,relation,is or was holder of,rico:isOrWasHolderOf,yes,description-element,holdings,Archival and other holdings
+RiC-R039,relation,is or was holder of,rico:isOrWasHolderOf,yes,relation-type,holding,Holding
+RiC-R040,relation,is or was holder of intellectual property rights of,rico:hasOrHadIntellectualPropertyRightsHolder,yes,export,app/Api/JsonLd.php,written by the RiC-O export
+RiC-R041,relation,is or was controller of,rico:AgentControlRelation,yes,relation-type,agent-control,Control (agents)
+RiC-R041,relation,is or was controller of,rico:hasOrHadController,yes,relation-type,agent-control,Control (agents)
+RiC-R041,relation,is or was controller of,rico:isOrWasControllerOf,yes,relation-type,agent-control,Control (agents)
+RiC-R042,relation,is or was leader of,rico:LeadershipRelation,yes,relation-type,leadership,Leadership
+RiC-R042,relation,is or was leader of,rico:hasOrHadLeader,yes,relation-type,leadership,Leadership
+RiC-R042,relation,is or was leader of,rico:isOrWasLeaderOf,yes,relation-type,leadership,Leadership
+RiC-R044,relation,is agent associated with agent,rico:AgentToAgentRelation,yes,relation-type,agent-associated,Associated agents
+RiC-R044,relation,is agent associated with agent,rico:isAgentAssociatedWithAgent,yes,relation-type,agent-associated,Associated agents
+RiC-R045,relation,has or had subordinate,rico:AgentHierarchicalRelation,yes,relation-type,agent-hierarchical,Hierarchical (agents)
+RiC-R045,relation,has or had subordinate,rico:hasOrHadSubordinate,yes,relation-type,agent-hierarchical,Hierarchical (agents)
+RiC-R045,relation,has or had subordinate,rico:isOrWasSubordinateTo,yes,relation-type,agent-hierarchical,Hierarchical (agents)
+RiC-R046,relation,has or had work relation with,rico:WorkRelation,yes,relation-type,work,Work relation
+RiC-R046,relation,has or had work relation with,rico:hasOrHadWorkRelationWith,yes,relation-type,work,Work relation
+RiC-R047,relation,has family association with,rico:FamilyRelation,yes,relation-type,family,Family association
+RiC-R047,relation,has family association with,rico:FamilyRelation,yes,relation-type,fostering,Fostering
+RiC-R047,relation,has family association with,rico:FamilyRelation,yes,relation-type,guardianship,Guardianship
+RiC-R047,relation,has family association with,rico:hasFamilyAssociationWith,yes,relation-type,family,Family association
+RiC-R047,relation,has family association with,rico:hasFamilyAssociationWith,yes,relation-type,fostering,Fostering
+RiC-R047,relation,has family association with,rico:hasFamilyAssociationWith,yes,relation-type,guardianship,Guardianship
+RiC-R048,relation,has sibling,rico:SiblingRelation,yes,relation-type,sibling,Siblings
+RiC-R048,relation,has sibling,rico:hasSibling,yes,relation-type,sibling,Siblings
+RiC-R049,relation,has or had spouse,rico:SpouseRelation,yes,relation-type,spouse,Spouses
+RiC-R049,relation,has or had spouse,rico:hasOrHadSpouse,yes,relation-type,spouse,Spouses
+RiC-R050,relation,knows of,rico:KnowingOfRelation,yes,relation-type,knowing-of,Knowing of
+RiC-R050,relation,knows of,rico:knownBy,yes,relation-type,knowing-of,Knowing of
+RiC-R050,relation,knows of,rico:knowsOf,yes,relation-type,knowing-of,Knowing of
+RiC-R051,relation,knows,rico:KnowingRelation,yes,relation-type,knowing,Acquaintance
+RiC-R051,relation,knows,rico:knows,yes,relation-type,knowing,Acquaintance
+RiC-R052,relation,has or had correspondent,rico:CorrespondenceRelation,yes,relation-type,correspondence,Correspondence
+RiC-R052,relation,has or had correspondent,rico:hasOrHadCorrespondent,yes,relation-type,correspondence,Correspondence
+RiC-R053,relation,has or had teacher,rico:TeachingRelation,yes,relation-type,teaching,Teaching
+RiC-R053,relation,has or had teacher,rico:hasOrHadStudent,yes,relation-type,teaching,Teaching
+RiC-R053,relation,has or had teacher,rico:hasOrHadTeacher,yes,relation-type,teaching,Teaching
+RiC-R054,relation,occupies or occupied,rico:PositionHoldingRelation,yes,relation-type,position-holding,Position holding
+RiC-R054,relation,occupies or occupied,rico:isOrWasOccupiedBy,yes,relation-type,position-holding,Position holding
+RiC-R054,relation,occupies or occupied,rico:occupiesOrOccupied,yes,relation-type,position-holding,Position holding
+RiC-R055,relation,has or had member,rico:MembershipRelation,yes,relation-type,membership,Membership
+RiC-R055,relation,has or had member,rico:hasOrHadMember,yes,relation-type,membership,Membership
+RiC-R055,relation,has or had member,rico:isOrWasMemberOf,yes,relation-type,membership,Membership
+RiC-R056,relation,exists or existed in inverse relation: has or had position,rico:PositionToGroupRelation,yes,relation-type,position-in-group,Position in a group
+RiC-R056,relation,exists or existed in inverse relation: has or had position,rico:existsOrExistedIn,yes,relation-type,position-in-group,Position in a group
+RiC-R056,relation,exists or existed in inverse relation: has or had position,rico:hasOrHadPosition,yes,relation-type,position-in-group,Position in a group
+RiC-R057,relation,is event associated with,rico:EventRelation,yes,relation-type,event-association,Associated event
+RiC-R057,relation,is event associated with,rico:isAssociatedWithEvent,yes,relation-type,event-association,Associated event
+RiC-R057,relation,is event associated with,rico:isEventAssociatedWith,yes,relation-type,event-association,Associated event
+RiC-R058,relation,has or had participant,rico:hasOrHadParticipant,yes,relation-type,participation,Participation
+RiC-R058,relation,has or had participant,rico:isOrWasParticipantIn,yes,relation-type,participation,Participation
+RiC-R059,relation,affects or affected,rico:affectsOrAffected,yes,provenance-transfer-type,accessioning,Accessioning
+RiC-R059,relation,affects or affected,rico:affectsOrAffected,yes,provenance-transfer-type,auction,Auction Sale
+RiC-R059,relation,affects or affected,rico:affectsOrAffected,yes,provenance-transfer-type,bequest,Bequest
+RiC-R059,relation,affects or affected,rico:affectsOrAffected,yes,provenance-transfer-type,commission,Commission
+RiC-R059,relation,affects or affected,rico:affectsOrAffected,yes,provenance-transfer-type,confiscation,Confiscation
+RiC-R059,relation,affects or affected,rico:affectsOrAffected,yes,provenance-transfer-type,creation,Creation
+RiC-R059,relation,affects or affected,rico:affectsOrAffected,yes,provenance-transfer-type,deaccessioning,Deaccessioning
+RiC-R059,relation,affects or affected,rico:affectsOrAffected,yes,provenance-transfer-type,deposit,Deposit
+RiC-R059,relation,affects or affected,rico:affectsOrAffected,yes,provenance-transfer-type,descent,By Descent
+RiC-R059,relation,affects or affected,rico:affectsOrAffected,yes,provenance-transfer-type,discovery,Discovery
+RiC-R059,relation,affects or affected,rico:affectsOrAffected,yes,provenance-transfer-type,donation,Donation
+RiC-R059,relation,affects or affected,rico:affectsOrAffected,yes,provenance-transfer-type,excavation,Excavation
+RiC-R059,relation,affects or affected,rico:affectsOrAffected,yes,provenance-transfer-type,exchange,Exchange
+RiC-R059,relation,affects or affected,rico:affectsOrAffected,yes,provenance-transfer-type,found,Found/Discovery
+RiC-R059,relation,affects or affected,rico:affectsOrAffected,yes,provenance-transfer-type,gift,Gift
+RiC-R059,relation,affects or affected,rico:affectsOrAffected,yes,provenance-transfer-type,inheritance,Inheritance
+RiC-R059,relation,affects or affected,rico:affectsOrAffected,yes,provenance-transfer-type,loan-out,Loan Out
+RiC-R059,relation,affects or affected,rico:affectsOrAffected,yes,provenance-transfer-type,loan-return,Loan Return
+RiC-R059,relation,affects or affected,rico:affectsOrAffected,yes,provenance-transfer-type,other,Other
+RiC-R059,relation,affects or affected,rico:affectsOrAffected,yes,provenance-transfer-type,purchase,Purchase
+RiC-R059,relation,affects or affected,rico:affectsOrAffected,yes,provenance-transfer-type,recovery,Recovery
+RiC-R059,relation,affects or affected,rico:affectsOrAffected,yes,provenance-transfer-type,repatriation,Repatriation
+RiC-R059,relation,affects or affected,rico:affectsOrAffected,yes,provenance-transfer-type,restitution,Restitution
+RiC-R059,relation,affects or affected,rico:affectsOrAffected,yes,provenance-transfer-type,sale,Sale
+RiC-R059,relation,affects or affected,rico:affectsOrAffected,yes,provenance-transfer-type,theft,Theft
+RiC-R059,relation,affects or affected,rico:affectsOrAffected,yes,provenance-transfer-type,transfer,Transfer
+RiC-R059,relation,affects or affected,rico:affectsOrAffected,yes,provenance-transfer-type,unknown,Unknown
+RiC-R059,relation,affects or affected,rico:affectsOrAffected,yes,provenance-transfer-type,withdrawal,Withdrawal
+RiC-R059,relation,affects or affected,rico:isOrWasAffectedBy,yes,export,app/Api/JsonLd.php,written by the RiC-O export
+RiC-R060,relation,is or was performed by,rico:PerformanceRelation,yes,relation-type,performance,Performance
+RiC-R060,relation,is or was performed by,rico:isOrWasPerformedBy,yes,relation-type,performance,Performance
+RiC-R060,relation,is or was performed by,rico:performsOrPerformed,yes,relation-type,performance,Performance
+RiC-R061,relation,results or resulted in,rico:resultsOrResultedFrom,yes,relation-type,result,Result
+RiC-R061,relation,results or resulted in,rico:resultsOrResultedIn,yes,relation-type,result,Result
+RiC-R062,relation,is rule associated with,rico:RuleRelation,yes,relation-type,amendment,Amendment
+RiC-R062,relation,is rule associated with,rico:RuleRelation,yes,relation-type,enforcement,Enforcement
+RiC-R062,relation,is rule associated with,rico:RuleRelation,yes,relation-type,expression,Expression
+RiC-R062,relation,is rule associated with,rico:RuleRelation,yes,relation-type,issuance,Issuance
+RiC-R062,relation,is rule associated with,rico:RuleRelation,yes,relation-type,supersession,Supersession
+RiC-R062,relation,is rule associated with,rico:isAssociatedWithRule,yes,export,app/Api/JsonLd.php,written by the RiC-O export
+RiC-R062,relation,is rule associated with,rico:isRuleAssociatedWith,yes,relation-type,amendment,Amendment
+RiC-R062,relation,is rule associated with,rico:isRuleAssociatedWith,yes,relation-type,supersession,Supersession
+RiC-R063,relation,regulates or regulated,rico:isOrWasRegulatedBy,yes,description-element,activity-legislation,Legislation
+RiC-R063,relation,regulates or regulated,rico:isOrWasRegulatedBy,yes,description-element,activity-rules-conventions,Rules and/or conventions used
+RiC-R063,relation,regulates or regulated,rico:isOrWasRegulatedBy,yes,description-element,agent-rules-conventions,Rules or conventions
+RiC-R063,relation,regulates or regulated,rico:isOrWasRegulatedBy,yes,description-element,rules-conventions,Rules and conventions
+RiC-R063,relation,regulates or regulated,rico:isOrWasRegulatedBy,yes,description-element,rules-or-conventions,Rules or conventions
+RiC-R063,relation,regulates or regulated,rico:isOrWasRegulatedBy,yes,relation-type,regulation,Regulation
+RiC-R063,relation,regulates or regulated,rico:regulatesOrRegulated,yes,relation-type,regulation,Regulation
+RiC-R064,relation,is or was expressed by,rico:expressesOrExpressed,yes,relation-type,expression,Expression
+RiC-R064,relation,is or was expressed by,rico:isOrWasExpressedBy,yes,relation-type,expression,Expression
+RiC-R065,relation,issued by,rico:isResponsibleForIssuing,yes,relation-type,issuance,Issuance
+RiC-R065,relation,issued by,rico:issuedBy,yes,relation-type,issuance,Issuance
+RiC-R066,relation,is or was enforced by,rico:isOrWasEnforcedBy,yes,relation-type,enforcement,Enforcement
+RiC-R066,relation,is or was enforced by,rico:isOrWasResponsibleForEnforcing,yes,relation-type,enforcement,Enforcement
+RiC-R067,relation,authorizes,rico:MandateRelation,yes,relation-type,mandate,Mandate
+RiC-R067,relation,authorizes,rico:authorizedBy,yes,relation-type,mandate,Mandate
+RiC-R067,relation,authorizes,rico:authorizes,yes,relation-type,mandate,Mandate
+RiC-R068,relation,is date associated with,rico:isAssociatedWithDate,yes,date-property,acquisition,Acquisition date
+RiC-R068,relation,is date associated with,rico:isAssociatedWithDate,yes,date-property,associated,Associated date
+RiC-R068,relation,is date associated with,rico:isAssociatedWithDate,yes,date-property,occurrence,Date of occurrence
+RiC-R069,relation,is beginning date of,rico:hasBeginningDate,yes,date-property,beginning,Beginning
+RiC-R070,relation,is birth date of,rico:hasBirthDate,yes,date-property,birth,Date of birth
+RiC-R071,relation,is end date of,rico:hasEndDate,yes,date-property,end,End
+RiC-R072,relation,is death date of,rico:hasDeathDate,yes,date-property,death,Date of death
+RiC-R073,relation,is modification date of,rico:hasModificationDate,yes,date-property,modification,Date of modification
+RiC-R073,relation,is modification date of,rico:hasModificationDate,yes,description-element,agent-description-dates,"Dates of creation, revision or deletion"
+RiC-R073,relation,is modification date of,rico:hasModificationDate,yes,description-element,dates-of-descriptions,Dates of descriptions
+RiC-R073,relation,is modification date of,rico:hasModificationDate,yes,description-element,description-dates,"Dates of creation, revision or deletion"
+RiC-R074,relation,is place associated with inverse relation: is associated with place,rico:PlaceRelation,yes,description-element,agent-places,Places
+RiC-R074,relation,is place associated with inverse relation: is associated with place,rico:PlaceRelation,yes,relation-type,adjacency,Adjacent places
+RiC-R074,relation,is place associated with inverse relation: is associated with place,rico:PlaceRelation,yes,relation-type,jurisdiction,Jurisdiction
+RiC-R074,relation,is place associated with inverse relation: is associated with place,rico:PlaceRelation,yes,relation-type,overlap,Overlapping places
+RiC-R074,relation,is place associated with inverse relation: is associated with place,rico:PlaceRelation,yes,relation-type,place,Place
+RiC-R074,relation,is place associated with inverse relation: is associated with place,rico:isAssociatedWithPlace,yes,relation-type,place,Place
+RiC-R074,relation,is place associated with inverse relation: is associated with place,rico:isPlaceAssociatedWith,yes,relation-type,place,Place
+RiC-R075,relation,is or was location of,rico:hasOrHadLocation,yes,description-element,buildings,Buildings
+RiC-R075,relation,is or was location of,rico:hasOrHadLocation,yes,relation-type,location,Storage location
+RiC-R075,relation,is or was location of,rico:hasOrHadLocation,yes,relation-type,premises,Premises
+RiC-R075,relation,is or was location of,rico:isOrWasLocationOf,yes,relation-type,location,Storage location
+RiC-R075,relation,is or was location of,rico:isOrWasLocationOf,yes,relation-type,premises,Premises
+RiC-R076,relation,is or was jurisdiction of,rico:hasOrHadJurisdiction,yes,relation-type,jurisdiction,Jurisdiction
+RiC-R076,relation,is or was jurisdiction of,rico:isOrWasJurisdictionOf,yes,relation-type,jurisdiction,Jurisdiction
+RiC-R077,relation,is or was adjacent to,rico:isOrWasAdjacentTo,yes,relation-type,adjacency,Adjacent places
+RiC-R078,relation,overlaps or overlapped,rico:overlapsOrOverlapped,yes,relation-type,overlap,Overlapping places
+RiC-R079,relation,has author,rico:AuthorshipRelation,yes,relation-type,authorship,Author
+RiC-R079,relation,has author,rico:hasAuthor,yes,relation-type,authorship,Author
+RiC-R079,relation,has author,rico:isAuthorOf,yes,relation-type,authorship,Author
+RiC-R080,relation,is creation date of,rico:hasCreationDate,yes,date-property,creation,Date of creation
+RiC-R081,relation,is or was creation date of inverse relation: has or had all members with creation,rico:hasOrHadAllMembersWithCreationDate rico:isOrWasCreationDateOfAllMembersOf rico:allMembersWithCreationDate,,,,
+RiC-R082,relation,is or was creation date of inverse relation: has or had some members with creation,rico:hasOrHadSomeMembersWithCreationDate rico:isOrWasCreationDateOfSomeMembersOf rico:someMembersWithCreationDate,,,,
+RiC-R083,relation,is or was creation date of inverse relation: has or had most members with creation,rico:hasOrHadMostMembersWithCreationDate rico:isOrWasCreationDateOfMostMembersOf rico:mostMembersWithCreationDate,,,,
+RiC-R084,relation,is date of occurrence of,rico:occurredAtDate,yes,date-property,occurrence,Date of occurrence
+RiC-R085,relation,is within,rico:hasWithin rico:isWithin,,,,
+RiC-R086,relation,intersects,rico:intersects,,,,
+,,,openricx:Container,extension,description-element,container,Container
+,,,openricx:Container,extension,entity kind,with,with
+,,,openricx:ContainerType,extension,concept-scheme-kind,container-type,Container types
+,,,openricx:ContainerType,extension,container-type,binder,Binder
+,,,openricx:ContainerType,extension,container-type,box,Box
+,,,openricx:ContainerType,extension,container-type,canister,Canister
+,,,openricx:ContainerType,extension,container-type,crate,Crate
+,,,openricx:ContainerType,extension,container-type,folder,Folder
+,,,openricx:ContainerType,extension,container-type,map-drawer,Map drawer
+,,,openricx:Occupation,extension,description-element,agent-functions,"Functions, occupations and activities"
+,,,openricx:Occupation,extension,relation-type,occupation,Occupation
+,,,openricx:accessibility,extension,description-element,accessibility,Accessibility
+,,,openricx:alternativeText,extension,description-element,instantiation-alt-text,Alternative text
+,,,openricx:amendsOrAmended,extension,relation-type,amendment,Amendment
+,,,openricx:assertionStatus,extension,assertion-kind,inferred,Inferred
+,,,openricx:descriptiveNote,extension,description-element,activity-sources,Sources
+,,,openricx:descriptiveNote,extension,description-element,archivists-note,Archivist's note
+,,,openricx:descriptiveNote,extension,description-element,sources-of-description,Sources
+,,,openricx:generalContext,extension,description-element,agent-general-context,General context
+,,,openricx:generalContext,extension,description-element,geocultural-context,Geographical and cultural context
+,,,openricx:hasAdoptedChild,extension,relation-type,adoption,Adoption
+,,,openricx:hasAppraisalInformation,extension,description-element,appraisal,"Appraisal, destruction and scheduling"
+,,,openricx:hasChecksum,extension,file-use,master,Master
+,,,openricx:hasContainerType,extension,concept-scheme-kind,container-type,Container types
+,,,openricx:hasContainerType,extension,container-type,box,Box
+,,,openricx:hasDateOfExistence,extension,date-property,existence,Dates of existence
+,,,openricx:hasFosterChild,extension,relation-type,fostering,Fostering
+,,,openricx:hasInternalStructure,extension,description-element,administrative-structure,Administrative structure
+,,,openricx:hasInternalStructure,extension,description-element,agent-internal-structure,Internal structures or genealogy
+,,,openricx:hasNameType,extension,name-type,abbreviated,Abbreviated form of name
+,,,openricx:hasNameType,extension,name-type,authorised,Authorised form of name
+,,,openricx:hasNameType,extension,name-type,historical,Historical form of name
+,,,openricx:hasNameType,extension,name-type,other,Other form of name
+,,,openricx:hasNameType,extension,name-type,parallel,Parallel form of name
+,,,openricx:hasNameType,extension,name-type,standardised,Standardised form of name by other rules
+,,,openricx:hasOrHadPolicy,extension,description-element,records-policies,Records management and collecting policies
+,,,openricx:hasRuleStatus,extension,rule-status,amended,"In force, amended"
+,,,openricx:hasRuleStatus,extension,rule-status,draft,Draft
+,,,openricx:hasRuleStatus,extension,rule-status,in-force,In force
+,,,openricx:hasRuleStatus,extension,rule-status,repealed,Repealed
+,,,openricx:isOrWasAdoptedChildOf,extension,relation-type,adoption,Adoption
+,,,openricx:isOrWasAmendedBy,extension,relation-type,amendment,Amendment
+,,,openricx:isOrWasFosterChildOf,extension,relation-type,fostering,Fostering
+,,,openricx:isOrWasGuardianOf,extension,relation-type,guardianship,Guardianship
+,,,openricx:isOrWasStoredIn,extension,relation-type,storage,Storage
+,,,openricx:isOrWasSupersededBy,extension,relation-type,supersession,Supersession
+,,,openricx:isOrWasUnderGuardianshipOf,extension,relation-type,guardianship,Guardianship
+,,,openricx:openingHours,extension,description-element,opening-times,Opening times
+,,,openricx:publicationInformation,extension,description-element,publication-note,Publication note
+,,,openricx:relationHasAgentRole,extension,relation-type,participation,Participation
+,,,openricx:storesOrStored,extension,relation-type,storage,Storage
+,,,openricx:streetAddress,extension,description-element,place-location,Location
+,,,openricx:supersedesOrSuperseded,extension,relation-type,supersession,Supersession
+,,,openricx:transcript,extension,description-element,instantiation-transcript,Transcript
+,,,rico:Concept,yes,concept-scheme-kind,subject,Subjects
+,,,rico:Proxy,yes,export,app/Api/JsonLd.php,written by the RiC-O export
+,,,rico:Relation,yes,concept-scheme-kind,relation-type,Relation types
+,,,rico:Relation,yes,relation-type,covers,Coverage by an agreement
+,,,rico:Relation,yes,relation-type,description,Description
+,,,rico:Relation,yes,relation-type,legal-status,Legal status
+,,,rico:Relation,yes,relation-type,location,Storage location
+,,,rico:Relation,yes,relation-type,participation,Participation
+,,,rico:Relation,yes,relation-type,partly-covers,Partial coverage by an agreement
+,,,rico:Relation,yes,relation-type,place-containment,Place containment
+,,,rico:Relation,yes,relation-type,premises,Premises
+,,,rico:Relation,yes,relation-type,regulation,Regulation
+,,,rico:Relation,yes,relation-type,result,Result
+,,,rico:Relation,yes,relation-type,storage,Storage
+,,,rico:Relation,yes,relation-type,subevent,Part of an activity
+,,,rico:Relation,yes,relation-type,subject,Subject
+,,,rico:StudyAtRelation,yes,relation-type,study-at,Study
+,,,rico:UnitOfMeasurement,yes,capacity-unit,boxes,Boxes
+,,,rico:UnitOfMeasurement,yes,capacity-unit,files,Files
+,,,rico:UnitOfMeasurement,yes,capacity-unit,folders,Folders
+,,,rico:UnitOfMeasurement,yes,capacity-unit,items,Items
+,,,rico:UnitOfMeasurement,yes,capacity-unit,linear-metres,Linear metres
+,,,rico:UnitOfMeasurement,yes,capacity-unit,volumes,Volumes
+,,,rico:altitude,yes,export,app/Api/JsonLd.php,written by the RiC-O export
+,,,rico:authorizingMandate,yes,description-element,agent-mandates,Mandates or sources of authority
+,,,rico:authorizingMandate,yes,description-element,mandates,Mandates or sources of authority
+,,,rico:creationWithRole,yes,relation-type,creation,Creation
+,,,rico:directlyFollowsInSequence,yes,export,app/Api/JsonLd.php,written by the RiC-O export
+,,,rico:directlyIncludes,yes,export,app/Api/JsonLd.php,written by the RiC-O export
+,,,rico:directlyPrecedesInSequence,yes,export,app/Api/JsonLd.php,written by the RiC-O export
+,,,rico:hasAccumulationDate,yes,date-property,accumulation,Date of accumulation
+,,,rico:hasActivityType,yes,concept-scheme-kind,activity-type,Activity types
+,,,rico:hasCarrierType,yes,carrier-type,digital-file,Digital file
+,,,rico:hasCarrierType,yes,carrier-type,magnetic-tape,Magnetic tape
+,,,rico:hasCarrierType,yes,carrier-type,microform,Microform
+,,,rico:hasCarrierType,yes,carrier-type,motion-picture-film,Motion picture film
+,,,rico:hasCarrierType,yes,carrier-type,optical-disc,Optical disc
+,,,rico:hasCarrierType,yes,carrier-type,paper,Paper
+,,,rico:hasCarrierType,yes,carrier-type,parchment,Parchment
+,,,rico:hasCarrierType,yes,carrier-type,photographic-negative,Photographic negative
+,,,rico:hasCarrierType,yes,carrier-type,photographic-print,Photographic print
+,,,rico:hasDateType,yes,export,app/Api/JsonLd.php,written by the RiC-O export
+,,,rico:hasDocumentaryFormType,yes,agreement-type,access-agreement,Access Agreement
+,,,rico:hasDocumentaryFormType,yes,agreement-type,bequest,Bequest
+,,,rico:hasDocumentaryFormType,yes,agreement-type,collaboration-agreement,Collaboration Agreement
+,,,rico:hasDocumentaryFormType,yes,agreement-type,custody-agreement,Custody Agreement
+,,,rico:hasDocumentaryFormType,yes,agreement-type,deed-of-deposit,Deed of Deposit
+,,,rico:hasDocumentaryFormType,yes,agreement-type,deed-of-donation,Deed of Donation
+,,,rico:hasDocumentaryFormType,yes,agreement-type,deed-of-gift,Deed of Gift
+,,,rico:hasDocumentaryFormType,yes,agreement-type,licence-agreement,Licence Agreement
+,,,rico:hasDocumentaryFormType,yes,agreement-type,loan-agreement,Loan Agreement
+,,,rico:hasDocumentaryFormType,yes,agreement-type,mou,Memorandum of Understanding
+,,,rico:hasDocumentaryFormType,yes,agreement-type,purchase-agreement,Purchase Agreement
+,,,rico:hasDocumentaryFormType,yes,agreement-type,reproduction-agreement,Reproduction Agreement
+,,,rico:hasDocumentaryFormType,yes,agreement-type,sla,Service Level Agreement
+,,,rico:hasDocumentaryFormType,yes,agreement-type,transfer-agreement,Transfer Agreement
+,,,rico:hasDocumentaryFormType,yes,concept-scheme-kind,documentary-form-type,Documentary form types
+,,,rico:hasDocumentaryFormType,yes,relation-type,documentary-form,Documentary form type
+,,,rico:hasDraft,yes,relation-type,draft,Draft
+,,,rico:hasExtent,yes,description-element,extent,Extent and medium
+,,,rico:hasExtentType,yes,export,app/Api/JsonLd.php,written by the RiC-O export
+,,,rico:hasFamilyType,yes,concept-scheme-kind,family-type,Family types
+,,,rico:hasFamilyType,yes,relation-type,family-type,Family type
+,,,rico:hasIdentifierType,yes,identifier-type,barcode,Barcode
+,,,rico:hasIdentifierType,yes,identifier-type,doi,DOI
+,,,rico:hasIdentifierType,yes,identifier-type,gazetteer,Gazetteer identifier
+,,,rico:hasIdentifierType,yes,identifier-type,isil,ISIL
+,,,rico:hasIdentifierType,yes,identifier-type,isni,ISNI
+,,,rico:hasIdentifierType,yes,identifier-type,local,Local identifier
+,,,rico:hasIdentifierType,yes,identifier-type,orcid,ORCID iD
+,,,rico:hasIdentifierType,yes,identifier-type,other,Other identifier
+,,,rico:hasIdentifierType,yes,identifier-type,previous,Previous identifier
+,,,rico:hasIdentifierType,yes,identifier-type,ror,ROR ID
+,,,rico:hasOrHadAgentName,yes,export,app/Api/JsonLd.php,written by the RiC-O export
+,,,rico:hasOrHadAnalogueInstantiation,yes,export,app/Api/JsonLd.php,written by the RiC-O export
+,,,rico:hasOrHadCoordinates,yes,export,app/Api/JsonLd.php,written by the RiC-O export
+,,,rico:hasOrHadCorporateBodyType,yes,repository-type,aboriginal,Aboriginal
+,,,rico:hasOrHadCorporateBodyType,yes,repository-type,community,Community
+,,,rico:hasOrHadCorporateBodyType,yes,repository-type,educational,Educational
+,,,rico:hasOrHadCorporateBodyType,yes,repository-type,international,International
+,,,rico:hasOrHadCorporateBodyType,yes,repository-type,medical,Medical
+,,,rico:hasOrHadCorporateBodyType,yes,repository-type,military,Military
+,,,rico:hasOrHadCorporateBodyType,yes,repository-type,municipal,Municipal
+,,,rico:hasOrHadCorporateBodyType,yes,repository-type,national,National
+,,,rico:hasOrHadCorporateBodyType,yes,repository-type,private,Private
+,,,rico:hasOrHadCorporateBodyType,yes,repository-type,provincial-state,Provincial/state
+,,,rico:hasOrHadCorporateBodyType,yes,repository-type,regional,Regional
+,,,rico:hasOrHadCorporateBodyType,yes,repository-type,religious,Religious
+,,,rico:hasOrHadCorporateBodyType,yes,repository-type,university,University
+,,,rico:hasOrHadDemographicGroup,yes,concept-scheme-kind,demographic-group,Demographic groups
+,,,rico:hasOrHadDemographicGroup,yes,relation-type,demographic-group,Demographic group
+,,,rico:hasOrHadDigitalInstantiation,yes,export,app/Api/JsonLd.php,written by the RiC-O export
+,,,rico:hasOrHadIdentifier,yes,export,app/Api/JsonLd.php,written by the RiC-O export
+,,,rico:hasOrHadLanguage,yes,description-element,agent-languages-scripts,Languages and scripts
+,,,rico:hasOrHadLanguage,yes,description-element,languages-of-material,Language/scripts of material
+,,,rico:hasOrHadLanguage,yes,description-element,languages-of-material-codes,Language(s) of material
+,,,rico:hasOrHadLegalStatus,yes,concept-scheme-kind,legal-status,Legal statuses
+,,,rico:hasOrHadLegalStatus,yes,description-element,agent-legal-status,Legal status
+,,,rico:hasOrHadLegalStatus,yes,relation-type,legal-status,Legal status
+,,,rico:hasOrHadMandateType,yes,concept-scheme-kind,mandate-type,Mandate types
+,,,rico:hasOrHadMandateType,yes,relation-type,mandate-type,Mandate type
+,,,rico:hasOrHadName,yes,description-element,accession-title,Title
+,,,rico:hasOrHadName,yes,description-element,activity-name,Authorised name
+,,,rico:hasOrHadName,yes,description-element,container-name,Name
+,,,rico:hasOrHadName,yes,description-element,rule-name,Authorised name
+,,,rico:hasOrHadOccupationOfType,yes,concept-scheme-kind,occupation-type,Occupation types
+,,,rico:hasOrHadOccupationOfType,yes,description-element,agent-functions,"Functions, occupations and activities"
+,,,rico:hasOrHadOccupationOfType,yes,relation-type,occupation,Occupation
+,,,rico:hasOrHadPlaceName,yes,description-element,place-name,Authorised name
+,,,rico:hasOrHadPlaceType,yes,concept-scheme-kind,place-type,Place types
+,,,rico:hasOrHadPlaceType,yes,concept-scheme-kind,storage-place-type,Storage place types
+,,,rico:hasOrHadPlaceType,yes,storage-place-type,building,Building
+,,,rico:hasOrHadRuleType,yes,concept-scheme-kind,rule-type,Rule types
+,,,rico:hasOrHadRuleType,yes,rights-basis,copyright,Copyright
+,,,rico:hasOrHadRuleType,yes,rights-basis,donor,Donor agreement
+,,,rico:hasOrHadRuleType,yes,rights-basis,licence,Licence
+,,,rico:hasOrHadRuleType,yes,rights-basis,other,Other
+,,,rico:hasOrHadRuleType,yes,rights-basis,policy,Policy
+,,,rico:hasOrHadRuleType,yes,rights-basis,statute,Statute
+,,,rico:hasOrHadSomeMembersWithDocumentaryFormType,yes,relation-type,documentary-form,Documentary form type
+,,,rico:hasOrHadTitle,yes,description-element,agreement-title,Title
+,,,rico:hasOrHadTitle,yes,description-element,alternate-title,Alternate title
+,,,rico:hasRecordSetType,yes,concept-scheme-kind,level-of-description,Levels of description
+,,,rico:hasRecordState,yes,export,app/Api/JsonLd.php,written by the RiC-O export
+,,,rico:hasRepresentationType,yes,concept-scheme-kind,representation-type,Representation types
+,,,rico:hasRepresentationType,yes,relation-type,representation-type,Representation type
+,,,rico:hasSuccessor,yes,relation-type,agent-temporal,Succession (agents)
+,,,rico:hasUnitOfMeasurement,yes,export,app/Api/JsonLd.php,written by the RiC-O export
+,,,rico:includesProxy,yes,export,app/Api/JsonLd.php,written by the RiC-O export
+,,,rico:isAddresseeOf,yes,relation-type,addressee,Addressee
+,,,rico:isDirectlyIncludedIn,yes,export,app/Api/JsonLd.php,written by the RiC-O export
+,,,rico:isDocumentaryFormTypeOf,yes,relation-type,documentary-form,Documentary form type
+,,,rico:isEvidencedBy,yes,export,app/Api/JsonLd.php,written by the RiC-O export
+,,,rico:isFamilyTypeOf,yes,relation-type,family-type,Family type
+,,,rico:isOrWasAnalogueInstantiationOf,yes,export,app/Api/JsonLd.php,written by the RiC-O export
+,,,rico:isOrWasAttendedByStudent,yes,relation-type,study-at,Study
+,,,rico:isOrWasDemographicGroupOf,yes,relation-type,demographic-group,Demographic group
+,,,rico:isOrWasDigitalInstantiationOf,yes,export,app/Api/JsonLd.php,written by the RiC-O export
+,,,rico:isOrWasMandateTypeOf,yes,relation-type,mandate-type,Mandate type
+,,,rico:isOrWasSubjectOf,yes,relation-type,covers,Coverage by an agreement
+,,,rico:isOrWasSubjectOf,yes,relation-type,partly-covers,Partial coverage by an agreement
+,,,rico:isOrWasSubjectOf,yes,relation-type,subject,Subject
+,,,rico:isRepresentationTypeOf,yes,relation-type,representation-type,Representation type
+,,,rico:latitude,yes,export,app/Api/JsonLd.php,written by the RiC-O export
+,,,rico:longitude,yes,export,app/Api/JsonLd.php,written by the RiC-O export
+,,,rico:note,yes,description-element,agent-functions,"Functions, occupations and activities"
+,,,rico:note,yes,description-element,agent-institution-identifiers,Institution identifiers
+,,,rico:note,yes,description-element,agent-languages-scripts,Languages and scripts
+,,,rico:note,yes,description-element,agent-legal-status,Legal status
+,,,rico:note,yes,description-element,agent-maintenance-notes,Maintenance notes
+,,,rico:note,yes,description-element,agent-places,Places
+,,,rico:note,yes,description-element,agent-sources,Sources
+,,,rico:note,yes,description-element,buildings,Buildings
+,,,rico:note,yes,description-element,container-access,Who may open it
+,,,rico:note,yes,description-element,container-location-as-written,Location as written
+,,,rico:note,yes,description-element,container-note,Note
+,,,rico:note,yes,description-element,finding-aids,"Finding aids, guides and publications"
+,,,rico:note,yes,description-element,finding-aids-note,Finding aids
+,,,rico:note,yes,description-element,holdings,Archival and other holdings
+,,,rico:note,yes,description-element,languages-of-material,Language/scripts of material
+,,,rico:note,yes,description-element,location-of-copies,Existence and location of copies
+,,,rico:note,yes,description-element,location-of-originals,Existence and location of originals
+,,,rico:note,yes,description-element,public-areas,Public areas
+,,,rico:note,yes,description-element,related-units,Related units of description
+,,,rico:note,yes,description-element,reproduction-services,Reproduction services
+,,,rico:note,yes,description-element,research-services,Research services
+,,,rico:proxyDirectlyPrecedesProxyInSequence,yes,export,app/Api/JsonLd.php,written by the RiC-O export
+,,,rico:proxyFor,yes,export,app/Api/JsonLd.php,written by the RiC-O export
+,,,rico:proxyIn,yes,export,app/Api/JsonLd.php,written by the RiC-O export
+,,,rico:quantity,yes,export,app/Api/JsonLd.php,written by the RiC-O export
+,,,rico:recordResourceSourceOfInformation,yes,export,app/Api/JsonLd.php,written by the RiC-O export
+,,,rico:relationCertainty,yes,relation-certainty,certain,Certain
+,,,rico:relationCertainty,yes,relation-certainty,possible,Possible
+,,,rico:relationCertainty,yes,relation-certainty,probable,Probable
+,,,rico:relationHasDate,yes,date-property,relation,Date of a relation
+,,,rico:relationHasSource,yes,export,app/Api/JsonLd.php,written by the RiC-O export
+,,,rico:relationHasTarget,yes,export,app/Api/JsonLd.php,written by the RiC-O export
+,,,rico:relationSource,yes,export,app/Api/JsonLd.php,written by the RiC-O export
+,,,rico:relationState,yes,relation-state,ongoing,Ongoing
+,,,rico:relationState,yes,relation-state,past,Past
+,,,rico:relationState,yes,relation-state,present,Present
+,,,rico:relationState,yes,relation-state,unknown,Unknown
+,,,rico:studiesOrStudiedAt,yes,relation-type,study-at,Study
+,,,rico:textualValue,yes,description-element,extent,Extent and medium
+,,,rico:thingIsSourceOfRelation,yes,export,app/Api/JsonLd.php,written by the RiC-O export
