@@ -143,7 +143,10 @@ class DiscoverTest extends TestCase
     {
         $collector = app(AgentService::class)->create(Institution::sole(), 'person', 'Naidoo, Priya', 'en');
         app(RelationService::class)->create($this->item, 'accumulation', $collector, [], $this->editor);
-        app(PublicationService::class)->apply($collector, 'publish', null, false, $this->editor);
+        // Added after the record was published, the relation is a draft until the record is published again.
+        foreach ([$collector, $this->item] as $entity) {
+            app(PublicationService::class)->apply($entity, 'publish', null, false, $this->editor);
+        }
 
         $this->get(route('discover.record', $this->item->id))->assertOk()->assertDontSee('Creator(s)')
             ->assertSeeInOrder(['Creation and accumulation', 'Was created by', 'Botha, Jan (parish clerk)', 'rico:CreationRelation', 'Was accumulated by', 'Naidoo, Priya', 'rico:AccumulationRelation'], false);
