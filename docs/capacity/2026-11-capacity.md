@@ -177,6 +177,46 @@ No request failed (0 of 1,851 at 25 users). The runs go 1, 10 and 25 users in tu
 
 Every job finished and none ran short of memory. The pages are faster than in November; the exports to EAD, the import and the search rebuild are slower, by 1.5 to 2.4 times. Their code paths were not found to have changed in ways that explain it: a 100-row import, profiled, spends its time as it did, about 100 queries a row through the services the screens use. On 11 November the same jobs were already 40 to 70 per cent slower than on 9 November on a busier host, so part of the difference is the host. A 1,000-row import still finishes in about three minutes, and the search rebuild in 17 minutes; neither runs in a web request. To be looked at after V1.0 if an institution's first migration is larger than an overnight job allows.
 
+## Again on 22 December 2026 (RelaRiC 1.8.4)
+
+The same dataset again, migrated to 1.8.4 (main at 2c30c9f, which adds only setup and wording changes), with the imports of earlier runs; the search index now holds 116,606 entities. The accounts were given a new password; nothing else was changed. It ran at 10:58 to 11:36 local time on the same host, which was busier than on 15 December: a load average of about 6 at the start, 15 at the end of the page runs and 7 at the end of the jobs. Median / 95th percentile in milliseconds:
+
+| Page | 1 user | 10 users | 25 users | 25 users, 15 Dec |
+| --- | --- | --- | --- | --- |
+| Catalogue home | 2,310 / 3,870 | 2,200 / 2,430 | 2,030 / 2,370 | 2,038 / 2,249 |
+| Public record | 1,760 / 3,440 | 1,530 / 1,650 | 1,500 / 1,620 | 1,485 / 1,609 |
+| Deepest public record | 1,900 / 1,980 | 1,850 / 1,940 | 1,880 / 2,080 | 1,824 / 1,932 |
+| Public search | 843 / 1,980 | 535 / 713 | 508 / 612 | 518 / 653 |
+| Public tree of the widest fonds | 287 / 371 | 287 / 342 | 257 / 308 | 262 / 341 |
+| Public authority record | 295 / 351 | 188 / 317 | 148 / 198 | 162 / 255 |
+| OAI-PMH list | 2,880 / 3,070 | 2,830 / 3,040 | 2,900 / 3,240 | 2,796 / 2,962 |
+| Dashboard | 416 / 548 | 344 / 453 | 292 / 351 | 301 / 418 |
+| Record form | 263 / 483 | 275 / 393 | 223 / 292 | 226 / 333 |
+| Saving a record | 243 / 353 | 246 / 373 | 206 / 251 | 210 / 333 |
+| Staff search | 763 / 1,780 | 664 / 831 | 609 / 726 | 621 / 819 |
+| Staff authority record | 455 / 2,010 | 426 / 712 | 321 / 401 | 307 / 467 |
+| Staff tree of the widest fonds | 799 / 1,200 | 808 / 921 | 747 / 842 | 759 / 900 |
+| Staff record | 1,270 / 2,060 | 1,260 / 1,570 | 986 / 1,180 | 930 / 1,271 |
+
+: Pages at 100,000 units, 22 December 2026
+
+No request failed (0 of 147, 708 and 1,846). The pages are where they were on 15 December, within a few per cent at 25 users. k6's own thresholds (95th percentile under 1 second with 1 and 10 users, under 2.5 seconds with 25) were crossed, by the same pages as before: the catalogue home, the public records and the OAI-PMH list, which take 1.5 to 3 seconds at any load.
+
+| Job | 22 Dec | 15 Dec | Peak memory |
+| --- | --- | --- | --- |
+| EAD 2002 of the fonds of 10,000 items | 49 s | 68 s | |
+| EAD3 of the same | 38 s | 62 s | |
+| RiC-O JSON-LD of the same | 11 s | 12 s | |
+| RiC-O Turtle of the same | 27 s | 28 s | |
+| Import of 1,000 rows: dry run, then commit | 79 s and 76 s | 113 s and 80 s | 30 MB |
+| Rebuilding the search index (116,606 entities) | 1,051 s | 1,025 s | 109 MB |
+| Verifying the audit chain (575,634 rows) | 293 s | 272 s | 86 MB |
+| Verifying the object store (300 objects, no problems) | 7 s | 6 s | 84 MB |
+
+: Background work at 100,000 units, 22 December 2026
+
+Every job finished, none ran short of memory, and the audit chain was intact. The EAD exports and the import dry run were faster than on 15 December and the rest about the same; with the host's other load varying this much, a difference of this size is not evidence of a change in RelaRiC.
+
 ## Not measured
 
 - The Fuseki rebuild for SPARQL, which is off in the capacity Workspace.
