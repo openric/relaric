@@ -96,4 +96,4 @@ Ask the tester, and write down the answers in their words:
 
 ## Afterwards
 
-Send the record sheet to Dr Johan Pieterse. Each **Not done** is fixed before V1.0 or named in the release notes and the accessibility statement as a known limitation; each **Done with trouble** is weighed the same way. The result is recorded in the V1.0 plan, and the accessibility help and statement are changed to say that a person using a screen reader has reviewed the Workspace, with when, and with which screen reader.
+Send the record sheet to Dr Johan Pieterse. Each **Not done** is fixed before the next release or named in the release notes and the accessibility statement as a known limitation; each **Done with trouble** is weighed the same way. The result is recorded in the V1.0 plan, and the accessibility help and statement are changed to say that a person using a screen reader has reviewed the Workspace, with when, and with which screen reader.
