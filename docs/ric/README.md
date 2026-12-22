@@ -48,6 +48,5 @@ On 22 December 2026 the script found nothing in RelaRiC for these parts of RiC-C
 - RiC-R085 is within
 - RiC-R086 intersects
 
-: RiC-CM parts with no carrier found
 
 Some may be carried in a way the script cannot see, such as a RiC-O term built in code rather than written out; the list is a starting point for a check, not a verdict.
