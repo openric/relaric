@@ -30,14 +30,18 @@ namespace App\Description;
 
 use App\Audit\AuditLog;
 use App\Models\Concept;
+use App\Models\DescriptionValue;
 use App\Models\DigitalFile;
 use App\Models\Institution;
+use App\Models\Name;
 use App\Models\PublishGateResult;
 use App\Models\PublishGateRule;
 use App\Models\RecordResource;
+use App\Models\Relation;
 use App\Models\Repository;
 use App\Models\User;
 use App\Models\WorkflowTask;
+use App\Relations\RelationService;
 use App\Rights\RightsService;
 use App\Support\Vocab;
 use Illuminate\Support\Collection;
@@ -183,6 +187,12 @@ final class PublishGateService
             // IIIF ready (phase 14a): a file a manifest can paint, an image a browser shows, or sound or video.
             'iiif-ready' => DigitalFile::whereIn('instantiation_id', $record->instantiations()->whereNull('deleted_at')->select('id'))
                 ->where(fn ($q) => $q->whereIn('mime_type', ['image/jpeg', 'image/png', 'image/gif', 'image/webp'])->orWhere('mime_type', 'like', 'audio/%')->orWhere('mime_type', 'like', 'video/%'))->exists(),
+            // The review step and sourced relations, which an outside review of 1.8.1 asked for as publication policy.
+            'reviewed' => ! collect([DescriptionValue::class, Name::class])->contains(fn (string $class) => $class::whereIn('state_id', Concept::where('iri', Vocab::valueState('draft'))->select('id'))
+                ->where(fn ($q) => $q->where(['subject_table' => 'record_resources', 'subject_id' => $record->id])
+                    ->orWhere(fn ($q) => $q->where('subject_table', 'instantiations')->whereIn('subject_id', $record->instantiations()->whereNull('deleted_at')->select('id'))))->exists()),
+            'relations-sourced' => app(RelationService::class)->of($record)->filter(fn (Relation $r) => $r->standing() !== 'rejected')
+                ->every(fn (Relation $r) => trim((string) $r->source_of_information) !== '' || $r->evidence()->exists()),
             // ponytail: security clearance comes with phase 18; its rule passes until then.
             'security-cleared' => true,
             default => true,

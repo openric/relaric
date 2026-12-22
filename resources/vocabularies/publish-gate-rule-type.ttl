@@ -77,3 +77,15 @@ v:iiif-ready a skos:Concept ;
     skos:prefLabel "IIIF Ready"@en, "IIIF-gereed"@af ;
     skos:scopeNote "Not a RiC-O term: kept with the workflow, as Heratio's ahg-workflow keeps it."@en ;
     skos:definition "Ready for IIIF; it passes until IIIF comes with phase 14."@en .
+v:reviewed a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Reviewed before publishing"@en, "Hersien voor publikasie"@af ;
+    skos:scopeNote "Not a RiC-O term: kept with the workflow. A blocker of this type means a draft is never published straight away: someone reviews it first."@en ;
+    skos:definition "No value or name of the description, or of its instantiations, is still a draft: each has been reviewed (or was published before)."@en .
+v:relations-sourced a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Every relation has a source"@en, "Elke verwantskap het 'n bron"@af ;
+    skos:scopeNote "Not a RiC-O term: kept with the workflow. The source is exported with the relation as rico:relationSource, its evidence with it."@en ;
+    skos:definition "Each relation of the description that is not rejected names its source of information or carries evidence."@en .
