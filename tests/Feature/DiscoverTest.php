@@ -143,13 +143,10 @@ class DiscoverTest extends TestCase
     {
         $collector = app(AgentService::class)->create(Institution::sole(), 'person', 'Naidoo, Priya', 'en');
         app(RelationService::class)->create($this->item, 'accumulation', $collector, [], $this->editor);
-        // Added after the record was published, the relation is a draft until the record is published again.
-        foreach ([$collector, $this->item] as $entity) {
-            app(PublicationService::class)->apply($entity, 'publish', null, false, $this->editor);
-        }
+        app(PublicationService::class)->apply($collector, 'publish', null, false, $this->editor);
 
         $this->get(route('discover.record', $this->item->id))->assertOk()->assertDontSee('Creator(s)')
-            ->assertSeeInOrder(['Creation and accumulation', 'Was created by', 'Botha, Jan (parish clerk)', 'rico:CreationRelation', 'Was accumulated by', 'Naidoo, Priya', 'rico:AccumulationRelation'], false);
+            ->assertSeeInOrder(['Creation and accumulation', 'Was accumulated by', 'Naidoo, Priya', 'rico:AccumulationRelation', 'Was created by', 'Botha, Jan (parish clerk)', 'rico:CreationRelation'], false);
     }
 
     public function test_a_long_value_starts_shortened_with_more_to_show_all_of_it_and_a_short_one_does_not(): void
