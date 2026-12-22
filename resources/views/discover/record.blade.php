@@ -94,11 +94,10 @@
         </section>
     </div>
 
-    @php($creators = $view->creators($unit))
-    @if($creators->isNotEmpty())
-        <h2>{{ __('Creator(s)') }}</h2>
-        <ul>@foreach($creators as $relation)<li>@php($url = \App\Discovery\Links::page($relation->other))@if($url)<a href="{{ $url }}">{{ $view->label($relation->other) }}</a>@else{{ $view->label($relation->other) }}@endif @include('description._ric', ['term' => $relation->ricTerm()])</li>@endforeach</ul>
-    @endif
+    {{-- RiC first: who created the records and who accumulated them are different relations (rico:hasCreator,
+         rico:hasAccumulator), each shown by its own phrase, with its dates and standing; the ISAD(G) exports still join
+         them under 3.2.1. --}}
+    @include('discover._relations', ['relations' => $relations, 'view' => $view, 'heading' => __('Creation and accumulation'), 'types' => ['creation', 'accumulation']])
 
     @include('discover._values', ['subject' => $unit, 'standard' => \App\Description\Elements::ISAD_G, 'view' => $view, 'display' => $display, 'profile' => $profile])
     @include('discover._relations', ['relations' => $relations, 'view' => $view, 'heading' => __('Access points'), 'types' => ['subject', 'place']])

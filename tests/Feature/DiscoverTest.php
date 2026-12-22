@@ -139,6 +139,16 @@ class DiscoverTest extends TestCase
         $this->get(route('discover.file', $this->scan->file('reference')))->assertNotFound();
     }
 
+    public function test_a_record_shows_who_created_it_apart_from_who_accumulated_it_as_ric_has_them(): void
+    {
+        $collector = app(AgentService::class)->create(Institution::sole(), 'person', 'Naidoo, Priya', 'en');
+        app(RelationService::class)->create($this->item, 'accumulation', $collector, [], $this->editor);
+        app(PublicationService::class)->apply($collector, 'publish', null, false, $this->editor);
+
+        $this->get(route('discover.record', $this->item->id))->assertOk()->assertDontSee('Creator(s)')
+            ->assertSeeInOrder(['Creation and accumulation', 'Was created by', 'Botha, Jan (parish clerk)', 'rico:hasCreator', 'Was accumulated by', 'Naidoo, Priya', 'rico:hasAccumulator'], false);
+    }
+
     public function test_a_long_value_starts_shortened_with_more_to_show_all_of_it_and_a_short_one_does_not(): void
     {
         $long = "Technical Metadata:\n\n".implode("\n", array_map(fn ($i) => "Tag $i: value $i", range(1, 20)))."\nThe last line.";
