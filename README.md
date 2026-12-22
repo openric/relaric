@@ -4,7 +4,7 @@ Formerly OpenRiC Workspace: renamed in version 1.4.0, December 2026. The website
 
 An archival management application built on the International Council on Archives' Records in Contexts (RiC-CM 1.0.1, RiC-O 1.1), for an archive starting a digital environment of its own. Laravel 13 on PHP 8.3, with PostgreSQL 16 ([ADR 0002](architecture/adr/0002-laravel-and-postgresql.md)).
 
-**Status: version 1.10.1, released 22 December 2026.** What was checked before version 1.0.0 is in the [V1.0 plan](docs/plans/2026-12-15-v1.0.md). Two outside assessments in November 2026 found it ready for demonstrations and pilot preparation. Each release is tagged, tested and deployed to the demonstration at **[demo.relaric.com](https://demo.relaric.com/discover)**, which holds a seeded test dataset, is put back every second Sunday and takes no real records. An archive that uses it for its own records installs its own copy (`bin/install`) and keeps tested backups of it, apart from the server.
+**Status: version 1.10.2, released 22 December 2026.** What was checked before version 1.0.0 is in the [V1.0 plan](docs/plans/2026-12-15-v1.0.md). Two outside assessments in November 2026 found it ready for demonstrations and pilot preparation. Each release is tagged, tested and deployed to the demonstration at **[demo.relaric.com](https://demo.relaric.com/discover)**, which holds a seeded test dataset, is put back every second Sunday and takes no real records. An archive that uses it for its own records installs its own copy (`bin/install`) and keeps tested backups of it, apart from the server.
 
 ## What it does
 
