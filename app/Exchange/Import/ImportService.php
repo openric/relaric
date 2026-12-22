@@ -1105,6 +1105,8 @@ class ImportService
                     : ($d->normalized_value === $date['normalized'] || ($bounds !== null && [$d->earliest?->format('Y-m-d'), $d->latest?->format('Y-m-d')] === $bounds)))
                 // A date with no written form is exported with its EDTF as the text; that text is not a new written form.
                 && ($date['expressed'] === null || $d->expressed === $date['expressed'] || ($d->expressed === null && in_array($date['expressed'], [$d->normalized_value, ...$written], true))));
+            // A range with only a written form that the unit already has as its dates as written is that text, not a new date.
+            $same = $same || ($date['normalized'] === null && in_array($date['expressed'], $written, true));
             if ($same || $this->competingDate($draft, $unit, $date)) {
                 continue;
             }

@@ -872,6 +872,11 @@ class JsonLd
             ], fn ($v) => $v !== null);
         }
 
+        // Dates as written with no structured date still travel, as a range with only its written form (the spec's shapes allow it).
+        if ($ranges === [] && $written !== null) {
+            $ranges[] = ['@type' => 'openricx:DateRange', 'rico:expressedDate' => $written];
+        }
+
         return $ranges === [] ? [] : ['openricx:hasDateRangeSet' => $ranges];
     }
 

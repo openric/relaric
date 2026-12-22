@@ -242,4 +242,20 @@ class PortabilityTest extends TestCase
         $this->assertTrue(version_compare($versions[0], $feed['dataset_version'], '<='), 'no change from a later release than this one');
         $this->assertFileExists(base_path('conformance/governance-pin.md'));
     }
+
+    public function test_dates_as_written_with_no_structured_date_are_exported_and_read_back_unchanged(): void
+    {
+        $series = RecordResource::where('parent_id', $this->fonds->id)->firstOrFail();
+        $item = app(RecordService::class)->create($this->institution, self::LEVEL.'item', 'Verification matrix', 'es', $series, null, 'E02');
+        app(RecordService::class)->describe($item, ['dates-expressed' => '10 de octubre de 2025'], 'es');
+        app(PublicationService::class)->apply($item, 'publish', null, false, $this->editor);
+
+        $turtle = $this->get(self::API."/records/{$item->id}/export?format=ttl")->assertOk()->getContent();
+        $this->assertStringContainsString('"10 de octubre de 2025"@es', $turtle, 'the page shows it, so the export carries it');
+
+        $import = $this->upload($turtle, 'item.ttl');
+        $this->assertSame(0, $import->report['actions']['created'] + $import->report['actions']['updated'], 'reads back unchanged');
+        $this->assertSame([], collect($import->report['issues'])->where('kind', '!=', 'note')->values()->all());
+        $this->assertSame(0, $item->dates()->count(), 'the written form did not become a second, structured date');
+    }
 }
