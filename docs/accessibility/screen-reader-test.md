@@ -1,4 +1,4 @@
-# Screen reader test of the OpenRiC Workspace
+# Screen reader test of RelaRiC
 
 Check 5 of the [V1.0 plan](../plans/2026-12-15-v1.0.md). The automated checks (axe-core, the keyboard walk, reflow) find about a third of accessibility problems. This test asks a person to do the main tasks with a screen reader and to say where they got stuck. It takes about an hour and a half.
 
@@ -52,7 +52,7 @@ Start signed out, at https://demo.relaric.com/discover.
 15. **Add a unit.** On a series or file, use **Add a unit inside** to make a new unit with a title and a level, and save it. Choosing the level from its list: is the list announced and easy to use?
 16. **Publish.** Publish the new unit. Is it clear whether it is published, and is the change announced?
 17. **Move a unit.** Move the new unit under another parent with **Move** (not by dragging). Is the choice of parent usable, and is the result announced?
-18. **Upload a file.** On the new unit, upload a small file (any picture or PDF). The file dialog is the computer's own; note only what happens on the Workspace's page before and after it. Is it announced when the upload has finished, or failed?
+18. **Upload a file.** On the new unit, upload a small file (any picture or PDF). The file dialog is the computer's own; note only what happens on the RelaRiC page before and after it. Is it announced when the upload has finished, or failed?
 19. **Explore the graph.** From the menu, open **Explore the graph** and build a question by choosing a kind of thing and a link (for example, records created by a person). Are the choices announced, and can the answer be read?
 20. **Sign out.** Is it clear that you are signed out?
 
