@@ -59,16 +59,27 @@ echo "Backing up to $OUT"
 # The database first. The password goes in the environment, never on the command line.
 export PGPASSWORD="$(env_get DB_PASSWORD)"
 DB_ARGS=(-h "$(env_get DB_HOST)" -p "$(env_get DB_PORT)" -U "$(env_get DB_USERNAME)" -d "$(env_get DB_DATABASE)")
-pg_dump --format=custom --no-owner "${DB_ARGS[@]}" -f "$OUT/database.dump"
-echo "  database   $(du -h "$OUT/database.dump" | cut -f1)"
-MIGRATIONS="$(psql -tA "${DB_ARGS[@]}" -c 'SELECT count(*) FROM migrations')"
-AUDIT_ROWS="$(psql -tA "${DB_ARGS[@]}" -c 'SELECT count(*) FROM audit_log')"
-AUDIT_LAST="$(psql -tA "${DB_ARGS[@]}" -c 'SELECT entry_hash FROM audit_log WHERE seq IS NOT NULL ORDER BY seq DESC LIMIT 1')"
-RECORDS="$(psql -tA "${DB_ARGS[@]}" -c 'SELECT count(*) FROM record_resources')"
-FILES="$(psql -tA "${DB_ARGS[@]}" -c 'SELECT count(*) FROM digital_files')"
+# One snapshot for the dump and the manifest's counts: a session holds a read-only transaction open and exports it,
+# pg_dump reads that snapshot, and the counts are taken in the same transaction. Rows written meanwhile are in
+# neither, so a busy site gives a manifest that matches its dump.
+coproc SNAPSHOT { psql -qtAX "${DB_ARGS[@]}" 2>&1; }
+ask() { printf '%s\n' "$1" >&"${SNAPSHOT[1]}"; read -r -t 60 answer <&"${SNAPSHOT[0]}" || { echo "backup: no answer from PostgreSQL to: $1" >&2; exit 1; }; printf '%s' "$answer"; }
+printf 'BEGIN ISOLATION LEVEL REPEATABLE READ READ ONLY;\n' >&"${SNAPSHOT[1]}"
+SNAP="$(ask 'SELECT pg_export_snapshot();')"
+[[ "$SNAP" =~ ^[0-9A-F-]+$ ]] || { echo "backup: could not export a snapshot: $SNAP" >&2; exit 1; }
+pg_dump --format=custom --no-owner --snapshot="$SNAP" "${DB_ARGS[@]}" -f "$OUT/database.dump"
+echo "  database   $(du -h "$OUT/database.dump" | cut -f1), snapshot $SNAP"
+MIGRATIONS="$(ask 'SELECT count(*) FROM migrations;')"
+AUDIT_ROWS="$(ask 'SELECT count(*) FROM audit_log;')"
+AUDIT_LAST="$(ask "SELECT coalesce((SELECT entry_hash FROM audit_log WHERE seq IS NOT NULL ORDER BY seq DESC LIMIT 1), '');")"
+RECORDS="$(ask 'SELECT count(*) FROM record_resources;')"
+FILES="$(ask 'SELECT count(*) FROM digital_files;')"
+printf 'COMMIT;\n\\q\n' >&"${SNAPSHOT[1]}"
+wait "$SNAPSHOT_PID" 2>/dev/null || true
 unset PGPASSWORD
 
-# Then the object store, the keys and the branding, each as the folder it is.
+# Then the object store, the keys and the branding, each as the folder it is. The store only ever gains files, so archived
+# after the snapshot it holds every file the dump refers to, and perhaps a few more.
 STORE="$(config workspace.object_store)"
 # Unset, it is storage/app/objects, as FileStore has it.
 STORE="${STORE:-$DIR/storage/app/objects}"

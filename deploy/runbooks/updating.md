@@ -15,7 +15,7 @@ From the live directory, as the owner of the live tree:
     cd /usr/share/nginx/relaric
     ./deploy/deploy.sh vX.Y.Z
 
-The script backs up the database first (the last ten dumps are kept in `storage/app/backups/`), puts the site in maintenance mode, checks out the tag, installs dependencies, runs the migrations, caches configuration, routes and views, runs `relaric:preflight`, brings the site back and checks that it answers. It ends with "Deployed vX.Y.Z (was vA.B.C)" and the audit chain's state.
+The script backs up the database first (the last ten dumps are kept in `storage/app/backups/`), puts the site in maintenance mode, checks out the tag, installs dependencies, runs the migrations, caches configuration, routes and views, runs `relaric:preflight`, then checks, while the site is still in maintenance mode, that the new release answers (through a maintenance bypass made for this deploy), refuses private files and has an intact audit chain. Only then does it bring the site back. It ends with "Deployed vX.Y.Z (was vA.B.C)" and the audit chain's state.
 
 Migrations that load vocabularies or grant new permissions to the default roles run inside the deploy; nothing else is needed for them.
 

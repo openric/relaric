@@ -15,7 +15,8 @@
 # release already live) and verified by GitHub, is the same tag object here and there,
 # and every CI job passed on its exact commit with none failing after. What was checked
 # is kept as the release's evidence in storage/app/releases/{tag}.md. The database is backed up before
-# migrations run. If a step fails, the site is left in maintenance mode and the
+# migrations run. The site reopens only after the checks pass, which reach the new release through a maintenance bypass.
+# If a step fails, the site is left in maintenance mode and the
 # rollback command is printed.
 #
 # Two stages. Stage 1 (this copy, whatever release is live) checks the tag, backs
@@ -43,10 +44,12 @@ if [[ $EUID -eq 0 ]]; then
   OWNER_HOME=$(getent passwd "$OWNER" | cut -d: -f6)
   owner() { runuser -u "$OWNER" -- env HOME="$OWNER_HOME" "$@"; }
   artisan() { runuser -u www-data -- /usr/bin/php "$LIVE/artisan" "$@"; }
+  webphp() { runuser -u www-data -- /usr/bin/php "$@"; }
 else
   [[ $(id -un) == "$OWNER" ]] || fail "run as root or as $OWNER, the owner of $LIVE"
   owner() { "$@"; }
   artisan() { sudo -u www-data /usr/bin/php "$LIVE/artisan" "$@"; }
+  webphp() { sudo -u www-data /usr/bin/php "$@"; }
 fi
 
 on_error() {
@@ -143,23 +146,35 @@ artisan relaric:preflight
 evidence "- Migrations, vocabularies, caches and the preflight check passed"
 # A worker that outlives a release (the files worker, deploy/systemd) takes the new code once its job is done.
 artisan queue:restart
-artisan up
 trap - ERR
 
-echo "== 6. Checks"
+echo "== 6. Checks, while the site is still in maintenance mode"
+# The checks reach the new release through Laravel's maintenance bypass: a secret made for this deploy, written into the
+# maintenance file, exchanged for a cookie. Readers still see the maintenance page until every check has passed.
+JAR=$(mktemp)
+DOWN="$LIVE/storage/framework/down"
+if [[ -f $DOWN ]]; then
+  BYPASS=$(openssl rand -hex 16)
+  webphp -r '$f = $argv[1]; $d = json_decode(file_get_contents($f), true); $d["secret"] = $argv[2]; file_put_contents($f, json_encode($d, JSON_PRETTY_PRINT));' "$DOWN" "$BYPASS"
+  curl -s -o /dev/null -c "$JAR" "$URL/$BYPASS"
+fi
+still_down() { rm -f "$JAR"; fail "$* The site is still in maintenance mode: roll back with deploy/deploy.sh $PREVIOUS, or bring it up as it is with: cd $LIVE && sudo -u www-data php artisan up"; }
 for path in /sign-in /vocab/permission/; do
-  code=$(curl -s -o /dev/null -w '%{http_code}' "$URL$path")
-  [[ $code == 200 ]] || fail "$path answered $code after deploying $TAG; roll back with deploy/deploy.sh $PREVIOUS"
+  code=$(curl -s -b "$JAR" -o /dev/null -w '%{http_code}' "$URL$path")
+  [[ $code == 200 ]] || still_down "$path answered $code after deploying $TAG."
   echo "$path 200"
 done
 # Files that must never be served.
 for path in /.env /composer.json /composer.lock /storage/logs/laravel.log /vendor/autoload.php /artisan; do
-  code=$(curl -s -o /dev/null -w '%{http_code}' "$URL$path")
-  [[ $code == 403 || $code == 404 ]] || fail "$path answered $code after deploying $TAG; it must not be served"
+  code=$(curl -s -b "$JAR" -o /dev/null -w '%{http_code}' "$URL$path")
+  [[ $code == 403 || $code == 404 ]] || still_down "$path answered $code after deploying $TAG; it must not be served."
 done
 echo "private files refused"
 evidence "- /sign-in and /vocab/permission/ answer 200; private files are refused"
-AUDIT=$(artisan relaric:audit:verify)
+AUDIT=$(artisan relaric:audit:verify) || still_down "the audit chain does not verify: $AUDIT"
 echo "$AUDIT"
-evidence "- $AUDIT" "- Finished: $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+rm -f "$JAR"
+# Only a release that passed every check is opened to readers.
+artisan up
+evidence "- $AUDIT" "- Opened to readers after the checks" "- Finished: $(date -u +%Y-%m-%dT%H:%M:%SZ)"
 echo "Deployed $TAG (was $PREVIOUS). Evidence: ${EVIDENCE:-none}"

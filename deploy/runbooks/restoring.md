@@ -13,7 +13,7 @@ A backup is tested only when it has been restored. This runbook is the routine f
 | `keys.tar` | `storage/keys`: the audit signing key. Without it nothing can be changed, and federation peers no longer recognise the server |
 | `branding.tar` | The institution's logo and banner, when there are any |
 | `env` | `.env`, with the application key that encrypts the passwords and secrets stored in the database |
-| `manifest.json` | The release, the database's migrations, the audit chain's last hash, and the counts of records, files and audit rows |
+| `manifest.json` | The release, the database's migrations, the audit chain's last hash, and the counts of records, files and audit rows, taken in the same database snapshot as `database.dump`, so a backup made while the site is in use still matches its manifest |
 | `SHA256SUMS` | The digest of each file |
 
 The database is dumped first and the object store archived after it. OCFL only ever adds, so every file the dump refers to is in the archive.
@@ -42,8 +42,8 @@ It refuses a RelaRiC installation that already holds records unless given `--rep
 1. checks every file of the backup against `SHA256SUMS`, before it touches anything;
 2. takes the site down and makes the database afresh as PostgreSQL's superuser, with pgvector, pg_trgm and unaccent, then restores the dump owned by RelaRiC's own role;
 3. puts back the object store, the signing key and the branding, and takes the backup's application key into `.env` (the whole of the backup's `.env` is left beside it as `.env.from-backup`, to compare);
-4. migrates a backup of an older release up to this one, caches, and brings the site back;
-5. verifies, and fails unless all pass: the audit chain (`relaric:audit:verify`), the object store (`relaric:ocfl:verify`), every file's digest (`relaric:fixity`), and the counts of records, files and audit rows against the manifest.
+4. migrates a backup of an older release up to this one, and caches;
+5. verifies, and fails unless all pass: the audit chain (`relaric:audit:verify`), the object store (`relaric:ocfl:verify`), every file's digest (`relaric:fixity`), and the counts of records, files and audit rows against the manifest. Only then is the site brought back; a restore that fails stays in maintenance mode.
 
 On a server the superuser is reached by `sudo -u postgres`. In Docker by `PG_SUPERUSER` and `PG_SUPERPASSWORD`, which the compose file gives only the one-off `operations` container (`docker/README.md`, Back up and restore), never the running application.
 
