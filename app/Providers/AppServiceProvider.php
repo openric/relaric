@@ -27,6 +27,7 @@ use App\Privacy\Redaction;
 use App\Research\Shop;
 use App\Rights\Embargoes;
 use App\Search\SearchIndex;
+use App\Support\DemoOutbound;
 use App\Support\Modules;
 use App\Support\Vocab;
 use App\Translation\OverlayLoader;
@@ -41,6 +42,7 @@ use Illuminate\Support\Facades\Blade;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Event;
 use Illuminate\Support\Facades\Gate;
+use Illuminate\Support\Facades\Http;
 use Illuminate\Support\Facades\Queue;
 use Illuminate\Support\Facades\RateLimiter;
 use Illuminate\Support\ServiceProvider;
@@ -61,6 +63,8 @@ class AppServiceProvider extends ServiceProvider
 
     public function boot(): void
     {
+        // A demonstration reaches only the fixed services, never an address typed into a setting (App\Support\DemoOutbound).
+        Http::globalRequestMiddleware(fn ($request) => DemoOutbound::check($request));
         // @module('name') ... @endmodule: shown only where the installation offers that experimental module (MODULES.md).
         Blade::if('module', fn (string $module) => Modules::on($module));
         // The search index follows what entities say (ADR 0009): a change to a name, a value, an identifier or a date,

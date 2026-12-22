@@ -46,7 +46,7 @@ It checks the backup's digests first, refuses a RelaRiC installation that alread
 
 ## A public demonstration
 
-Set `RELARIC_DEMO_EMAIL` and `RELARIC_DEMO_PASSWORD` (at least 12 characters) in `docker/.env.docker`: the catalogue's home page and the sign-in page show them, and `dc exec relaric gosu www-data php artisan relaric:demo:account` makes that account an administrator. It cannot be changed, disabled or deleted, so no visitor can take it from the next. Take the baseline with `dc exec relaric gosu www-data bin/demo-snapshot`, and run `dc --profile operations run --rm operations bin/demo-reset` from the host's cron, as often as you choose (demo.relaric.com: every second Sunday), to put everything back to it. Never on an installation that holds real records: both refuse unless `RELARIC_DEMO_EMAIL` is set.
+Set `RELARIC_DEMO_EMAIL` and `RELARIC_DEMO_PASSWORD` (at least 12 characters) in `docker/.env.docker`: the catalogue's home page and the sign-in page show them, and `dc exec relaric gosu www-data php artisan relaric:demo:account` makes that account an administrator. It cannot be changed, disabled or deleted, so no visitor can take it from the next. Take the baseline with `dc exec relaric gosu www-data bin/demo-snapshot`, and run `dc --profile operations run --rm operations bin/demo-reset` from the host's cron, as often as you choose (demo.relaric.com: every second Sunday), to put everything back to it. Never on an installation that holds real records: both refuse unless `RELARIC_DEMO_EMAIL` is set. On a demonstration RelaRiC contacts only the fixed services its code names, never an address typed into a setting.
 
 ## Updating
 

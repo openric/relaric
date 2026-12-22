@@ -52,6 +52,7 @@ use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\Hash;
 use Illuminate\Support\Facades\Http;
 use Illuminate\Support\Facades\Mail;
+use RuntimeException;
 use Tests\TestCase;
 
 class DemoAccountTest extends TestCase
@@ -257,5 +258,24 @@ class DemoAccountTest extends TestCase
         }
         $this->get('/federation/loans')->assertSee('Hillcrest Municipal Archives');
         $this->get('/webhooks')->assertSee('switched off');
+    }
+
+    public function test_a_demonstration_reaches_only_the_fixed_services_and_never_an_address_typed_into_a_setting(): void
+    {
+        Http::fake(['*' => Http::response('ok')]);
+        config(['workspace.demo_account.email' => '']);
+        $this->assertSame('ok', Http::get('https://hooks.example.org/relaric')->body(), 'a real installation is not held back');
+
+        config(['workspace.demo_account.email' => 'demo@relaric.com', 'workspace.sparql.url' => 'http://127.0.0.1:3030/relaric']);
+        $this->assertSame('ok', Http::get('https://www.wikidata.org/w/api.php')->body());
+        $this->assertSame('ok', Http::post('http://127.0.0.1:3030/relaric/query', ['q' => 'ASK {}'])->body());
+        foreach (['https://hooks.example.org/relaric', 'https://archivematica.example.org/api/v2/', 'http://10.0.0.5/'] as $typed) {
+            try {
+                Http::get($typed);
+                $this->fail("$typed was reached");
+            } catch (RuntimeException $e) {
+                $this->assertStringContainsString('The demonstration does not connect to', $e->getMessage());
+            }
+        }
     }
 }
