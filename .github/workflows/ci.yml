@@ -220,10 +220,19 @@ jobs:
           dc exec -T relaric php-fpm8.3 -tt 2>&1 | grep -E 'clear_env|env\[' | tee /dev/stderr > fpm-env.txt
           grep -q 'clear_env = yes' fpm-env.txt && [ "$(grep -c 'env\[' fpm-env.txt)" -eq 1 ] && grep -q 'env\[PATH\]' fpm-env.txt
           dc port relaric 80 | tee /dev/stderr | grep -qx '127.0.0.1:8090'
-      - name: A restore runs in the one-off operations container, and the site answers after it
+      - name: A restore runs in the one-off operations container, puts the backup's key in the shared settings, and the site answers after it
         run: |
           dc() { docker compose -f docker/docker-compose.yml --env-file docker/.env.docker "$@"; }
-          dc --profile operations run --rm -T operations bin/restore --from="$(ls -1d docker/backups/relaric-* | tail -1 | sed 's#^docker/backups#/backups#')" --replace
+          backup="$(ls -1d docker/backups/relaric-* | tail -1)"
+          dc stop relaric
+          # As on another installation: a different application key, which the restore must replace with the backup's.
+          other="base64:$(openssl rand -base64 32)"
+          dc --profile operations run --rm -T --entrypoint sh operations -c "sed -i 's|^APP_KEY=.*|APP_KEY=$other|' /var/lib/relaric/.env"
+          dc --profile operations run --rm -T operations bin/restore --from="$(echo "$backup" | sed 's#^docker/backups#/backups#')" --replace
+          want="$(grep '^APP_KEY=' "$backup/env")"
+          have="$(dc --profile operations run --rm -T --entrypoint sh operations -c 'test ! -L /var/lib/relaric/.env && grep ^APP_KEY= /var/lib/relaric/.env')"
+          [ "$have" = "$want" ] || { echo "the shared settings do not hold the backup's application key"; exit 1; }
+          dc start relaric
           for i in $(seq 1 30); do curl -fsS -o /dev/null http://localhost:8090/up && break; sleep 2; done
           curl -fsS -o /dev/null http://localhost:8090/discover
       - name: Settings preflight refuses stop the container (an http address anyone else would use)

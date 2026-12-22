@@ -36,9 +36,11 @@ A rebuilt or recreated container keeps all four, so it never installs over what 
 
 writes `docker/backups/relaric-<time>/`: the database, the object store, the audit signing key, `.env` and the branding, with their digests. Copy it off the machine. To restore one, onto this stack or a new one:
 
+    dc stop relaric
     dc --profile operations run --rm operations bin/restore --from=/backups/relaric-<time>
+    dc start relaric
 
-The restore runs in a one-off `operations` container, the only one given PostgreSQL's superuser (`DB_ROOT_PASSWORD`), which alone may make the vector extension; the running `relaric` container never holds it. The container is removed when the restore ends.
+The restore runs in a one-off `operations` container, the only one given PostgreSQL's superuser (`DB_ROOT_PASSWORD`), which alone may make the vector extension; the running `relaric` container never holds it. The container is removed when the restore ends. Stop `relaric` first, so that no scheduled job or queue worker runs while the database is replaced; starting it again afterwards reads the restored settings, the backup's application key among them, afresh. The site comes back only once the restore verifies; one that fails stays in maintenance mode.
 
 It checks the backup's digests first, refuses a RelaRiC installation that already holds records unless given `--replace`, and fails unless the audit chain, the object store and every file's digest verify afterwards. A backup from a server installed with `bin/install` restores here, and the other way round. `deploy/runbooks/restoring.md` is the whole routine, with the drill.
 

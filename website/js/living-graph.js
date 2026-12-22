@@ -66,6 +66,7 @@
       s.dot.setAttribute('cx', x); s.dot.setAttribute('cy', y); s.dot.setAttribute('opacity', o);
       s.halo.setAttribute('cx', x); s.halo.setAttribute('cy', y); s.halo.setAttribute('opacity', (o * 0.8).toFixed(3));
     });
+    if (!running) return; // the still first frame draws once and schedules nothing
     if (!paused && seen) requestAnimationFrame(frame); else { running = false; last = 0; }
   };
   var running = false;

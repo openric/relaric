@@ -10,9 +10,9 @@
 #   4. puts the object store, the audit signing key and the branding back, keeping what was there beside them as
 #      *.before-restore-<time>; takes the backup's application key into .env (the stored secrets are encrypted with
 #      it) and keeps the backup's whole .env beside it as .env.from-backup;
-#   5. migrates (a backup of an older release is brought up to this one), caches, and brings the site back;
+#   5. migrates (a backup of an older release is brought up to this one), and caches;
 #   6. verifies, and fails unless all three pass: the audit chain (relaric:audit:verify), the object store
-#      (relaric:ocfl:verify) and every kept file's digest (relaric:fixity); and the counts match the manifest.
+#      (relaric:ocfl:verify) and every kept file's digest (relaric:fixity); and the counts match the manifest. Only then is the site brought back; a restore that fails stays in maintenance mode.
 #
 #   sudo bin/restore --from=/mnt/backups/relaric-20261109T180000Z
 #   sudo bin/restore --from=... --replace       onto an installation that holds records, which are put aside
@@ -146,18 +146,16 @@ cp "$FROM/env" "$DIR/.env.from-backup"
 for key in APP_KEY APP_PREVIOUS_KEYS; do
     value="$(env_get "$key" "$FROM/env" || true)"
     [ -n "$value" ] || continue
-    if grep -qE "^$key=" "$DIR/.env"; then sed -i -E "s|^$key=.*|$key=$value|" "$DIR/.env"; else printf '%s=%s\n' "$key" "$value" >> "$DIR/.env"; fi
+    if grep -qE "^$key=" "$DIR/.env"; then sed -i --follow-symlinks -E "s|^$key=.*|$key=$value|" "$DIR/.env"; else printf '%s=%s\n' "$key" "$value" >> "$DIR/.env"; fi
 done
 ok "the backup's application key is in .env; its whole .env is beside it as .env.from-backup"
 
 # =============================================================================
-say "5/6 Migrate and come back"
+say "5/6 Migrate"
 artisan config:clear >/dev/null
 artisan migrate --force --no-interaction
 artisan config:cache >/dev/null && artisan route:cache >/dev/null && artisan view:cache >/dev/null
 artisan queue:restart >/dev/null 2>&1 || true
-artisan up >/dev/null
-ok "up, at v$(cat "$DIR/VERSION")"
 
 # =============================================================================
 say "6/6 Verify"
@@ -175,5 +173,8 @@ for check in "records:SELECT count(*) FROM record_resources" "files:SELECT count
     else FAILED=1; echo "    $name: $have here, $want in the backup"; fi
 done
 unset PGPASSWORD
-[ "$FAILED" -eq 0 ] || die "the restore does not verify: see above. The backup is unchanged."
+[ "$FAILED" -eq 0 ] || die "the restore does not verify: see above. The site stays in maintenance mode; the backup is unchanged."
+# Only a verified restore is opened to readers.
+artisan up >/dev/null
+ok "up, at v$(cat "$DIR/VERSION")"
 printf '\n    Restored and verified: %s\n' "$FROM"
