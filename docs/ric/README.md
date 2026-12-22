@@ -53,5 +53,5 @@ Some may be carried in a way the script cannot see, such as a RiC-O term built i
 
 ## Deliberate choices
 
-- **Authorship (RiC-R079).** RiC-CM 1.0.1 gives "has author" the domain Record or Record Part; RiC-O 1.1 gives `rico:hasAuthor` the domain `rico:Record` only. RelaRiC follows RiC-O, so that what it exports is valid RiC-O: an authorship relation starts from a unit of the Record class. A unit at a Record Part level takes authorship through the record it is part of. If a later RiC-O widens the domain, RelaRiC widens with it.
+- **Authorship (RiC-R079).** RiC-CM 1.0.1 gives "has author" the domain Record or Record Part; RiC-O 1.1 gives `rico:hasAuthor` the domain `rico:Record` only. RelaRiC follows RiC-O, so that what it exports is valid RiC-O: an authorship relation starts from a unit of the Record class. If a later RiC-O widens the domain, RelaRiC widens with it.
 - **Date to date (RiC-R085 is within, RiC-R086 intersects).** RelaRiC keeps a date as a value of the entity it dates, not as an entity related to other dates, so these two have no carrier.
