@@ -16,11 +16,24 @@ use App\Description\RecordService;
 use App\Description\RepositoryService;
 use App\Models\Accession;
 use App\Models\Agreement;
+use App\Models\ArchivematicaJob;
+use App\Models\Article;
+use App\Models\EndangeredItem;
+use App\Models\FederationLoanRequest;
+use App\Models\FederationPeer;
 use App\Models\Institution;
+use App\Models\IntakeFile;
+use App\Models\LandingPage;
+use App\Models\OfflineCatalogue;
+use App\Models\Order;
+use App\Models\OrderItem;
 use App\Models\ReadingRoom;
 use App\Models\ReadingRoomBooking;
 use App\Models\ReadingRoomEquipment;
 use App\Models\ReadingRoomSeat;
+use App\Models\RecordDoi;
+use App\Models\RepatriationClaim;
+use App\Models\RepatriationMessage;
 use App\Models\Repository;
 use App\Models\ResearchClaim;
 use App\Models\Researcher;
@@ -30,12 +43,14 @@ use App\Models\User;
 use App\Models\Vendor;
 use App\Models\VendorTransaction;
 use App\Models\WalkInVisitor;
+use App\Models\Webhook;
 use App\Models\WorkflowTask;
 use App\Site\StaticPages;
 use App\Support\Vocab;
 use App\Vocabulary\SkosImporter;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\Hash;
+use Illuminate\Support\Facades\Http;
 use Illuminate\Support\Facades\Mail;
 use Tests\TestCase;
 
@@ -208,5 +223,39 @@ class DemoAccountTest extends TestCase
         $this->actingAs($louise)->post('/language', ['lang' => 'af', 'redirect_to' => '/'])->assertRedirect('/');
         $this->assertNull($louise->fresh()->interface_language);
         $this->assertSame('af', session('locale'));
+    }
+
+    public function test_the_module_examples_go_on_a_demonstration_once_reach_nothing_outside_and_fill_every_module_page(): void
+    {
+        Mail::fake();
+        Http::fake();
+        $this->artisan('relaric:demo:modules')->expectsOutputToContain('not a demonstration')->assertFailed();
+        $this->demo();
+        $this->artisan('relaric:demo:account')->assertSuccessful();
+        $louise = User::where('email', 'louise@theahg.co.za')->sole();
+        $this->artisan('relaric:demo:modules')->expectsOutputToContain('fewer than eight')->assertFailed();
+        $fonds = app(RecordService::class)->create($this->institution, Vocab::BASE.'level-of-description/fonds', 'Riverside Choral Society records', 'en', null, $this->holder(), 'RCS');
+        foreach (range(1955, 1963) as $year) {
+            app(RecordService::class)->create($this->institution, Vocab::BASE.'level-of-description/item', "Programme for the spring concert, $year", 'en', $fonds, null, (string) $year);
+        }
+        foreach ([1, 2] as $run) {
+            $this->artisan('relaric:demo:modules')->assertSuccessful();
+            $this->assertSame([2, 2, 3, 2, 3, 1, 2, 3, 2, 4, 2, 1, 1, 1],
+                [RepatriationClaim::count(), RepatriationMessage::count(), EndangeredItem::count(), Order::count(), OrderItem::count(), FederationPeer::count(),
+                    FederationLoanRequest::count(), ArchivematicaJob::count(), RecordDoi::count(), IntakeFile::count(), Article::count(), Webhook::count(),
+                    OfflineCatalogue::count(), LandingPage::where('owner_id', $louise->id)->count()]);
+        }
+        Mail::assertNothingOutgoing();
+        Http::assertNothingSent();
+        $this->assertFalse(Webhook::sole()->is_active);
+        $this->assertFalse((bool) FederationPeer::sole()->is_active);
+        $this->assertTrue(RecordDoi::get()->every(fn ($d) => $d->test && str_starts_with($d->doi, '10.5072/') && $d->state->notation === 'draft'));
+        $this->assertSame(['complete', 'failed'], ArchivematicaJob::get()->map(fn ($j) => $j->status->notation)->unique()->sort()->values()->all());
+        $this->actingAs($louise);
+        foreach (['/repatriation', '/heritage/at-risk', '/discover/research-leads', '/shop/orders', '/federation/loans', '/archivematica', '/intake', '/webhooks', '/site/articles', '/dashboards'] as $page) {
+            $this->get($page)->assertOk();
+        }
+        $this->get('/federation/loans')->assertSee('Hillcrest Municipal Archives');
+        $this->get('/webhooks')->assertSee('switched off');
     }
 }
