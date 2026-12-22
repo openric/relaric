@@ -10,6 +10,8 @@ namespace Tests\Feature;
 
 use App\Access\RoleService;
 use App\Accounts\AccountService;
+use App\Description\AgentService;
+use App\Description\PublicationService;
 use App\Description\PublishGateService;
 use App\Description\RecordService;
 use App\Description\RepositoryService;
@@ -23,6 +25,7 @@ use App\Models\User;
 use App\Models\Workflow;
 use App\Models\WorkflowQueue;
 use App\Models\WorkflowTask;
+use App\Relations\RelationService;
 use App\Support\Vocab;
 use App\Vocabulary\SkosImporter;
 use Carbon\CarbonImmutable;
@@ -180,5 +183,31 @@ class WorkflowServiceLevelTest extends TestCase
         $this->actingAs($this->lead)->post("/workflow/tasks/{$task->id}/decide", ['decision' => 'approved'])->assertSessionHasNoErrors();
         $publish($this->lead)->assertSessionHasNoErrors();
         $this->actingAs($this->admin)->get('/workflow/admin/'.Workflow::sole()->id.'/diagram')->assertOk()->assertSee('1. Check');
+    }
+
+    public function test_publication_policy_a_draft_is_reviewed_first_and_every_relation_names_its_source(): void
+    {
+        $gates = app(PublishGateService::class);
+        $gates->rules($this->admin->institution_id);
+        foreach (['reviewed' => 'Review it before it is published', 'relations-sourced' => 'Give every relation its source'] as $type => $message) {
+            $this->actingAs($this->admin)->post('/workflow/admin/gates', ['name' => $message, 'rule_type' => $type, 'severity' => 'blocker', 'error_message' => $message, 'is_active' => '1'])
+                ->assertSessionHasNoErrors();
+        }
+        $publish = fn () => $this->actingAs($this->lead)->post("/records/{$this->record->id}/publication", ['action' => 'publish']);
+
+        // Its title is a draft: refused until someone reviews it.
+        $publish()->assertSessionHasErrors(['publication' => 'Not published: Review it before it is published.']);
+        app(PublicationService::class)->apply($this->record, 'review', null, false, $this->lead);
+        $publish()->assertSessionHasNoErrors();
+
+        // A relation with no source holds the next publication back, until it names one.
+        $donor = app(AgentService::class)->create(Institution::sole(), 'person', 'Botha, Jan', 'en');
+        $relation = app(RelationService::class)->create($this->record, 'creation', $donor, [], $this->lead);
+        app(RecordService::class)->describe($this->record, ['scope-and-content' => 'Letters and deeds.'], 'en', $this->lead);
+        app(PublicationService::class)->apply($this->record, 'review', null, false, $this->lead);
+        $publish()->assertSessionHasErrors(['publication' => 'Not published: Give every relation its source.']);
+        $relation->update(['source_of_information' => 'Deed of gift, 1990', 'language' => 'en']);
+        $publish()->assertSessionHasNoErrors();
+        $this->assertSame('passed', collect($gates->evaluate($this->record->fresh()))->firstWhere('name', 'Give every relation its source')['status']);
     }
 }

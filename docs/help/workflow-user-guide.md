@@ -38,6 +38,13 @@ A task moves from pending to claimed, in progress, and then approved, rejected o
 
 **Publish gates** (`/workflow/admin/gates`) are checks a unit must pass before it can be published, such as a title, a level, dates, a creator, or a rights statement. A unit that fails a gate cannot be published until it passes, unless someone with the authority publishes it anyway, which is recorded in the audit log. A unit's **Publish readiness** lists the gates it fails.
 
+Two kinds of rule set a publication policy:
+
+- **Reviewed before publishing:** a unit whose values or names are still drafts is not published until someone reviews them (**Mark drafts as reviewed** on the unit's publication page). Publishing straight from a draft is then no longer possible.
+- **Every relation has a source:** a unit is not published while one of its relations (not a rejected one) names no source of information and carries no evidence. Give the source on the relation's form.
+
+Add either under **Add a rule**, choose its type, and make it a blocker to refuse publishing or a warning to publish with a warning.
+
 ## Proposals
 
 Changes proposed through the API or by a model come in as proposals, reviewed under **Proposals** before they touch a description.
