@@ -20,7 +20,7 @@ Each published unit of description has a page with:
 
 - its description, area by area, in the visitor's language where there is one;
 - where it sits in its hierarchy, with the units above and inside it;
-- its creators and other access points, each linking to its own page;
+- who created the records and who accumulated them, each shown apart by its own relation, and its other access points, each linking to its own page;
 - its digital copies, in the viewer that suits each;
 - **Cite as**, the record ready to cite in the common styles;
 - **Ask for access** where some of its files are kept back;
