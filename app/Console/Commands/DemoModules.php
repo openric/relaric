@@ -15,6 +15,7 @@ namespace App\Console\Commands;
 use App\Exchange\OfflineCatalogue\Builder;
 use App\Federation\Loans;
 use App\Federation\UnionCatalogue;
+use App\Files\FileStore;
 use App\Files\ModelViews;
 use App\Heritage\Endangered;
 use App\Iiif\CuratedCollections;
@@ -234,7 +235,7 @@ class DemoModules extends Command
 
     private function threeD(User $user, Institution $institution): void
     {
-        $file = DigitalFile::where('institution_id', $institution->id)->whereNotNull('model_properties')->orderBy('id')->first();
+        $file = DigitalFile::where(['institution_id' => $institution->id, 'mime_type' => FileStore::MODEL])->orderBy('id')->first();
         if ($file === null) {
             return;
         }
