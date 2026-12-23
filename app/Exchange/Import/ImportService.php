@@ -81,11 +81,12 @@ class ImportService
     public const FORMATS = ['csv' => 'Archival descriptions: CSV (AtoM ISAD(G) columns)', 'ead' => 'Archival descriptions: EAD 2002 or EAD3',
         'authority-csv' => 'Authority records: CSV (AtoM ISAAR(CPF) columns)', 'repository-csv' => 'Repositories: CSV (AtoM ISDIAH columns)',
         'eac-cpf' => 'Authority records: EAC-CPF (one file, or a ZIP of files)', 'eac-f' => 'Activities: EAC-F (one file, or a ZIP of files)',
-        'ric-o' => 'RiC-O: JSON-LD, Turtle or RDF/XML (records, with the authority records and repositories the file describes)'];
+        'ric-o' => 'RiC-O: JSON-LD, Turtle or RDF/XML (records, with the authority records and repositories the file describes)',
+        'dublin-core' => 'Archival descriptions: Dublin Core (oai_dc, simple or qualified DC XML, or a CSV of Dublin Core columns), through the OpenRiC crosswalk'];
 
     /** The table each format's entries become. */
     public const TABLES = ['csv' => 'record_resources', 'ead' => 'record_resources', 'authority-csv' => 'agents', 'repository-csv' => 'repositories',
-        'eac-cpf' => 'agents', 'eac-f' => 'activities', 'ric-o' => 'record_resources'];
+        'eac-cpf' => 'agents', 'eac-f' => 'activities', 'ric-o' => 'record_resources', 'dublin-core' => 'record_resources'];
 
     /** The permission kind that governs each table's entries. */
     private const PERMISSIONS = ['record_resources' => 'description', 'agents' => 'authority', 'repositories' => 'repository', 'activities' => 'authority',
@@ -184,6 +185,7 @@ class ImportService
                 'eac-cpf' => app(EacCpfReader::class)->read($import->content, $import->language, $this->report),
                 'eac-f' => app(EacFReader::class)->read($import->content, $import->language, $this->report),
                 'ric-o' => app(RicReader::class)->read($import->content, $import->language, $this->report),
+                'dublin-core' => app(DublinCoreReader::class)->read($import->content, $import->language, $this->report),
                 default => app(CsvReader::class)->read($import->content, $import->language, $this->report),
             };
         } catch (InvalidArgumentException $e) {

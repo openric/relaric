@@ -23,6 +23,7 @@ The screens are under **Import and export**, **Imports** (`/imports`).
 | EAC-CPF, one file or a ZIP of files | Authority records |
 | EAC-F, one file or a ZIP of files | Activities |
 | RiC-O in JSON-LD, Turtle or RDF/XML | Records, with the authority records and repositories the file describes |
+| Dublin Core: oai_dc (one record or an OAI-PMH answer), simple or qualified DC XML, or a CSV of Dublin Core columns | Archival descriptions, each element read through the OpenRiC crosswalk |
 
 A CSV import also reads an Excel or OpenDocument spreadsheet, as its first sheet, and a ZIP holding one CSV or spreadsheet together with the files its rows name in `digitalObjectPath`, which come in as the records' digital copies. A file may be up to 20 MB, in UTF-8.
 
@@ -50,11 +51,26 @@ Every file is checked against its own standard when it is uploaded:
 | EAC-CPF | The published schema, 2010 as revised in 2018 |
 | EAC-F | The published schema, version 1.0.0 |
 | RiC-O | The rules of the OpenRiC specification and the terms of RiC-O 1.1, as at openric.org/validate |
+| Dublin Core | oai_dc against the OAI schema; other XML against the DCMI schema for qualified Dublin Core; a CSV for headings that are Dublin Core terms |
 | CSV and spreadsheets | Its headings and rows: headings missing or given twice, rows with too many or too few cells, rows without a title or name, a `legacyId` used twice, and a `parentId` that is not in the file |
 
 A problem does not stop the import. Many files that break a rule still read well, and the dry run says what becomes of each entry. The list is useful when a field did not arrive as you expected, and for the people or the system the file came from. A valid file is a well-formed one: the check cannot say whether the description is right.
 
 RiC-O is checked in your own browser, so the result appears a moment after the page. Nothing is sent to another site.
+
+## Dublin Core
+
+Dublin Core says less than ISAD(G), and in other words, so it is read through the OpenRiC crosswalk from Dublin Core to RiC-O, the copy published with specification 0.64.0. The crosswalk says for each Dublin Core term how near it comes to a RiC-O property: a close match, or a broader, narrower or only related one.
+
+- A close match RelaRiC holds is read as it stands: `title` as the title, `creator` as a creator, `subject` as a subject, `description` as the general note, `date` and `created` as dates, `identifier` as the identifier, `extent` as the extent, `provenance` as the archival history, `accessRights` as the conditions governing access.
+- A broader, narrower or related match is read only where RelaRiC holds its target, and the report says which statement was used and that the meaning differs: `coverage` becomes a subject, `spatial` a place, `rights` the conditions governing reproduction. Check those values after the import.
+- A term RelaRiC has no place for, such as `publisher`, `type` or `format`, is kept with its term in the general note (for example *dcterms:publisher: Riverside Archives*), and the report says so. Nothing in the file is lost without the report saying where it went.
+
+The report lists, for every Dublin Core term in the file, the crosswalk statement it was read by. In a CSV, the headings may be written `title`, `dc:title`, `dc.title` or `dcterms:title`, with several values in one cell divided by `|`; other columns are not read, and the report names them.
+
+Dublin Core does not say what kind of agent a creator is, so choose the **agent type** when you import, or creators who are not yet authority records are left out (the report lists them). A record with an `identifier` keeps it as its reference code, and importing it again from the same source updates it; a record without one is matched only when it is read again unchanged.
+
+An oai_dc file RelaRiC wrote itself, from its OAI-PMH feed, reads back in the same way. Dublin Core carries no hierarchy, so every record comes in at the top level unless `isPartOf` gives the address of a unit already here.
 
 ## Matching what is there
 

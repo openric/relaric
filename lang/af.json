@@ -7832,5 +7832,16 @@
     "Clear graph": "Maak grafiek skoon",
     "View in finding aid": "Bekyk in vindhulp",
     "Add :name": "Voeg :name by",
-    "The graph is empty.": "Die grafiek is leeg."
+    "The graph is empty.": "Die grafiek is leeg.",
+    "The file holds no Dublin Core: no element of dc: or dcterms:, and no column named by a Dublin Core term.": "Die lêer bevat geen Dublin Core nie: geen element van dc: of dcterms: nie, en geen kolom wat na 'n Dublin Core-term genoem is nie.",
+    "The file is not well-formed XML.": "Die lêer is nie goed gevormde XML nie.",
+    "This column is not a Dublin Core term, so it was not read.": "Hierdie kolom is nie 'n Dublin Core-term nie, en is dus nie gelees nie.",
+    "The record has no title.": "Die rekord het geen titel nie.",
+    "Read by the OpenRiC crosswalk (specification :spec): :statement.": "Gelees deur die OpenRiC-oorgangstabel (spesifikasie :spec): :statement.",
+    "Read by the OpenRiC crosswalk (specification :spec): :statement. It is a :match match, not a close one, so the meaning differs: check these values.": "Gelees deur die OpenRiC-oorgangstabel (spesifikasie :spec): :statement. Dit is 'n :match ooreenkoms, nie 'n noue een nie, dus verskil die betekenis: gaan hierdie waardes na.",
+    "broad": "breë",
+    "narrow": "noue",
+    "related": "verwante",
+    "This is not a Dublin Core term the crosswalk knows; its values are kept in the general note.": "Dit is nie 'n Dublin Core-term wat die oorgangstabel ken nie; sy waardes word in die algemene nota gehou.",
+    "RelaRiC holds none of what the crosswalk maps this term to (:targets); its values are kept in the general note.": "RelaRiC hou niks van waarna die oorgangstabel hierdie term koppel nie (:targets); sy waardes word in die algemene nota gehou."
 }

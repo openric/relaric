@@ -1,0 +1,59 @@
+# OpenRiC - a draft crosswalk from DCMI Metadata Terms (dcterms) to RiC-O 1.1, as SKOS mapping statements.
+# DRAFT, not part of the OpenRiC specification. Every RiC-O term is checked against the RiC-O 1.1 term lists.
+# The mapping properties are used between properties (punning): a reasoner that applies the SKOS
+# domains will take each term to be a skos:Concept as well. Notes on each row: dcterms-rico.md.
+# SPDX-License-Identifier: CC-BY-4.0
+
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rico: <https://www.ica.org/standards/RiC/ontology#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+dcterms:title skos:closeMatch rico:title .
+dcterms:alternative skos:relatedMatch rico:hasOrHadTitle .
+dcterms:creator skos:closeMatch rico:hasCreator .
+dcterms:publisher skos:closeMatch rico:hasPublisher .
+dcterms:subject skos:closeMatch rico:hasOrHadSubject .
+dcterms:description skos:closeMatch rico:generalDescription .
+dcterms:description skos:narrowMatch rico:scopeAndContent .
+dcterms:abstract skos:closeMatch rico:scopeAndContent .
+dcterms:tableOfContents skos:relatedMatch rico:structure .
+dcterms:date skos:closeMatch rico:date .
+dcterms:created skos:closeMatch rico:hasCreationDate .
+dcterms:modified skos:closeMatch rico:hasModificationDate .
+dcterms:issued skos:closeMatch rico:hasPublicationDate .
+dcterms:valid skos:broadMatch rico:isAssociatedWithDate .
+dcterms:available skos:broadMatch rico:isAssociatedWithDate .
+dcterms:dateAccepted skos:broadMatch rico:isAssociatedWithDate .
+dcterms:dateCopyrighted skos:broadMatch rico:isAssociatedWithDate .
+dcterms:dateSubmitted skos:broadMatch rico:isAssociatedWithDate .
+dcterms:type skos:closeMatch rico:hasContentOfType .
+dcterms:type skos:relatedMatch rico:hasDocumentaryFormType .
+dcterms:type skos:relatedMatch rico:hasRecordSetType .
+dcterms:format skos:relatedMatch rico:hasRepresentationType .
+dcterms:format skos:relatedMatch rico:hasCarrierType .
+dcterms:extent skos:closeMatch rico:hasExtent .
+dcterms:medium skos:closeMatch rico:hasCarrierType .
+dcterms:identifier skos:closeMatch rico:identifier .
+dcterms:language skos:closeMatch rico:hasOrHadLanguage .
+dcterms:relation skos:closeMatch rico:isRelatedTo .
+dcterms:relation skos:narrowMatch rico:isRecordResourceAssociatedWithRecordResource .
+dcterms:isPartOf skos:closeMatch rico:isOrWasIncludedIn .
+dcterms:hasPart skos:closeMatch rico:includesOrIncluded .
+dcterms:isVersionOf skos:relatedMatch rico:isCopyOf .
+dcterms:hasVersion skos:relatedMatch rico:hasCopy .
+dcterms:isFormatOf skos:relatedMatch rico:isOrWasInstantiationOf .
+dcterms:hasFormat skos:relatedMatch rico:hasOrHadInstantiation .
+dcterms:replaces skos:relatedMatch rico:followsOrFollowed .
+dcterms:isReplacedBy skos:relatedMatch rico:precedesOrPreceded .
+dcterms:conformsTo skos:relatedMatch rico:isOrWasRegulatedBy .
+dcterms:coverage skos:relatedMatch rico:hasOrHadSubject .
+dcterms:spatial skos:relatedMatch rico:hasOrHadSubject .
+dcterms:spatial skos:relatedMatch rico:isAssociatedWithPlace .
+dcterms:temporal skos:relatedMatch rico:hasOrHadSubject .
+dcterms:rights skos:relatedMatch rico:conditionsOfUse .
+dcterms:accessRights skos:closeMatch rico:conditionsOfAccess .
+dcterms:license skos:relatedMatch rico:isOrWasRegulatedBy .
+dcterms:provenance skos:closeMatch rico:history .
+dcterms:accrualMethod skos:relatedMatch rico:accruals .
+dcterms:accrualPeriodicity skos:relatedMatch rico:accruals .
+dcterms:accrualPolicy skos:relatedMatch rico:accruals .

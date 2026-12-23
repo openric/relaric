@@ -3,6 +3,7 @@
 // RelaRiC - checks the file of an import against its own standard: EAD, EAC-CPF and EAC-F against their published
 // schemas (resources/schemas/eas), a spreadsheet against the shape its columns ask for. It informs and never refuses:
 // the readers take many files that break a rule, and the dry run says what becomes of each entry.
+// Dublin Core against OAI's oai_dc.xsd or DCMI's qualified DC schemas (copied beside the others, imports made local).
 // RiC-O is checked in the browser, by the validator of openric.org (resources/views/imports/_check.blade.php).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
@@ -35,6 +36,7 @@ final class FileCheck
         $this->total = 0;
         $standards = match ($format) {
             'ead' => [$this->xml($content, 'ead', '')],
+            'dublin-core' => [$this->dublinCore($content)],
             'eac-cpf', 'eac-f' => $this->files($content, $format),
             'csv' => [$this->table($content, 'title', 'AtoM ISAD(G) CSV')],
             'authority-csv' => [$this->table($content, 'authorizedFormOfName', 'AtoM ISAAR(CPF) CSV')],
@@ -107,6 +109,61 @@ final class FileCheck
             $this->collect($where);
 
             return $name;
+        } finally {
+            libxml_set_external_entity_loader(null);
+            libxml_clear_errors();
+            libxml_use_internal_errors($previous);
+        }
+    }
+
+    /**
+     * Dublin Core (openric/relaric#29): each oai_dc record against OAI's oai_dc.xsd, and each record of other XML against
+     * DCMI's qualified DC container, which takes the elements of dc: and dcterms:. A CSV is checked for Dublin Core headings.
+     */
+    private function dublinCore(string $content): string
+    {
+        if (! str_starts_with(ltrim($content), '<')) {
+            $header = str_getcsv(strtok(preg_replace('/^\xEF\xBB\xBF/', '', $content) ?: '', "\r\n") ?: '', ',', '"', '');
+            $terms = array_filter($header, fn ($h) => isset(DublinCoreReader::crosswalk()[(string) preg_replace('/^(dcterms|dc)[:.]/i', '', trim((string) $h))]));
+            if ($terms === []) {
+                $this->add('No heading is a Dublin Core term', 'row 1');
+            }
+
+            return 'Dublin Core terms (CSV headings)';
+        }
+        $schemas = resource_path('schemas/eas/');
+        $previous = libxml_use_internal_errors(true);
+        libxml_set_external_entity_loader(fn (?string $public, ?string $system) => $this->schema((string) $system));
+        try {
+            $document = new DOMDocument;
+            if (! $document->loadXML($content, LIBXML_NONET)) {
+                $this->collect('');
+
+                return 'Dublin Core';
+            }
+            $oai = false;
+            foreach (DublinCoreReader::recordElements($document) as $n => $record) {
+                libxml_clear_errors();
+                $one = new DOMDocument;
+                if ($record->namespaceURI === DublinCoreReader::OAI_DC) {
+                    $oai = true;
+                    $one->appendChild($one->importNode($record, true));
+                    $one->schemaValidate($schemas.'oai_dc.xsd');
+                } else {
+                    $box = $one->appendChild($one->createElement('qualifieddc'));
+                    foreach ($record->childNodes as $child) {
+                        if ($child instanceof \DOMElement && in_array($child->namespaceURI, [DublinCoreReader::DC, DublinCoreReader::DCTERMS], true)) {
+                            $box->appendChild($one->importNode($child, true));
+                        }
+                    }
+                    $one->schemaValidate($schemas.'qualifieddc.xsd');
+                }
+                foreach (libxml_get_errors() as $error) {
+                    $this->add(rtrim(preg_replace('/\{[^{}\s]*\}/', '', trim($error->message)), '.'), 'record '.($n + 1).', line '.$record->getLineNo());
+                }
+            }
+
+            return $oai ? 'Dublin Core (oai_dc, OAI-PMH 2.0)' : 'Dublin Core (DCMI qualified DC)';
         } finally {
             libxml_set_external_entity_loader(null);
             libxml_clear_errors();
