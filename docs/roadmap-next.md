@@ -1,6 +1,6 @@
 # RelaRiC: the 1.10 line and the road to 2.0.0
 
-**Status: proposed on 23 December 2026, awaiting Dr Johan Pieterse's approval.** Nothing here is built, and the `next` branch is not created, until he approves it. Once approved, the features listed under "In scope" may be built on `next` without a separate approval for each; anything not listed still needs his yes.
+**Status: approved by Dr Johan Pieterse on 23 December 2026, with `3d` kept as Preview.** The features listed under "In scope" may be built on `next` without a separate approval for each; anything not listed still needs his yes.
 
 This follows his decision of 23 December 2026: stop at the current version, keep `main` as the stable line, and do all new work on a branch `next` that is released at the end of March 2027 as RelaRiC 2.0.0.
 
@@ -30,7 +30,7 @@ Nothing shipped in 1.10 is removed. RelaRiC already has the switch this needs: `
 
 **Preview (off by default, switched on per installation).** The modules `MODULES.md` calls experimental, named in `RELARIC_MODULES`: `research`, `repatriation`, `heritage`, `scholarship`, `federation`, `archivematica`, `sword`, `dois`, `3d`, `offline-catalogues`, `webhooks`, `intake`, `dashboards`, `articles`, `lenses` and `iiif-extras`. With them, the modules that have their own switch: AI (off until the installation has a gateway key and the institution turns it on), SPARQL and Sparnatural, single sign-on and WhatsApp staff notices. The proposal is to rename "Experimental" to "Preview" in `MODULES.md` and the admin screens, a wording change on `main`.
 
-**Deprecated (to be removed in 2.0, with notice).** Proposed: `shop` (orders, the cart and PayFast). Taking payment is not an archive's work, and `MODULES.md` already says so. It stays available as Preview until 2.0.0; from the first 1.10 release after approval its admin page and `MODULES.md` say it will be removed in 2.0.0. Whether `3d` should also go, given that museum objects belong to Heratio, is a decision for Dr Pieterse; this proposal keeps it as Preview.
+**Deprecated (to be removed in 2.0, with notice).** Proposed: `shop` (orders, the cart and PayFast). Taking payment is not an archive's work, and `MODULES.md` already says so. It stays available as Preview until 2.0.0; from the first 1.10 release after approval its admin page and `MODULES.md` say it will be removed in 2.0.0. `3d` is not deprecated: it stays as Preview, and every object view (images, documents, audio and video, 3D) stays as it is (Dr Pieterse, 23 December 2026).
 
 The rule "anything an installation already uses stays on" holds: no institution runs RelaRiC yet, only the demonstration (which runs with every module on, on synthetic data). If an institution installs 1.10 before 2.0.0 and uses `shop`, its removal is reconsidered.
 
@@ -104,4 +104,4 @@ Changes to RelaRiC's own files, made on `next` (or on `main` where they guard `m
 
 ## 5. What approval covers
 
-Approving this plan approves: creating `next`; building the items under "In scope" on it; the tooling changes in section 4; the Preview wording; and marking `shop` Deprecated. It does not approve releasing 2.0.0 (that is approved when it is ready), removing `3d`, any item not listed, or any change to shared workbench tooling.
+Approving this plan approves: creating `next`; building the items under "In scope" on it; the tooling changes in section 4; the Preview wording; and marking `shop` Deprecated. It does not approve releasing 2.0.0 (that is approved when it is ready), any item not listed, or any change to shared workbench tooling. `3d` is kept.

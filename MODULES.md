@@ -3,7 +3,7 @@
 What an installation offers, module by module, for a first institutional deployment. Made on 9 November 2026 after the external audit of 8 November (finding F08), which asked for each release to say what is supported, what is experimental and what is off, and for what is not supported to be off unless chosen.
 
 - **Supported**: the archives work V1.0 is for (ROADMAP.md, Releases): accession, arrangement, description, authorities, digital objects, controlled publication, import and export, monitoring. Always on. Under test in every release, and part of what an outside archivist and security tester are asked to sign off.
-- **Experimental**: built and tested, but beyond V1.0, or depending on an outside service or on demand not yet shown. **Off unless the installation names it** in `RELARIC_MODULES` (comma-separated, or `all`). An experimental module that is off is not there: its addresses answer 404, and it leaves the menus and the pages that link to it (`App\Support\Modules`, `App\Http\Middleware\RequireModule`).
+- **Preview** (called Experimental before 23 December 2026): built and tested, but beyond V1.0, or depending on an outside service or on demand not yet shown. **Off unless the installation names it** in `RELARIC_MODULES` (comma-separated, or `all`). An experimental module that is off is not there: its addresses answer 404, and it leaves the menus and the pages that link to it (`App\Support\Modules`, `App\Http\Middleware\RequireModule`).
 - **Own switch**: modules that were already off until something is given, a key, an address or a choice. They keep their own switch.
 
 Turning an experimental module off hides it; it never deletes what was made with it. Its scheduled commands still run and find nothing new to do. The test suite and the accessibility check run with `all`.
@@ -22,7 +22,7 @@ Turning an experimental module off hides it; it never deletes what was made with
 | Preservation | The object store (OCFL), fixity, PREMIS events, file formats, packages |
 | Administration | Accounts, roles, sign-in settings and two-factor, email, the audit log, operations and monitoring (`/metrics`), display, the dropdown manager, own fields and form templates, label templates, settings |
 
-## Experimental, off unless named
+## Preview, off unless named
 
 An address of a module that is not offered answers 404, as if it did not exist. Which module an address belongs to is decided by its route's name (`app/Support/Modules.php`); every route has a name, and one without is not offered at all. `ModulesTest` checks that every experimental address answers 404 with no module offered, and that no controller serves two modules, or a module and the supported core, unless that split has been reviewed.
 
@@ -45,6 +45,16 @@ An address of a module that is not offered answers 404, as if it did not exist. 
 | `articles` | Articles, their attachments and comments on the public site (phase 20) | Public comments need moderation |
 | `lenses` | Contextual lenses: chosen relations followed from a starting point, limited to a period or a place where asked, the result kept, shown as a graph, table, inventory, timeline or map, and frozen to be cited (phase 28) | Recent; for a pilot, not yet used by an institution |
 | `iiif-extras` | IIIF collections, saved viewer layouts and IIIF validation (phase 14) | Beyond the manifest and viewer, which are supported |
+
+## Deprecated
+
+A deprecated module still works as a Preview module, and is removed in the release named here (docs/roadmap-next.md, approved by Dr Johan Pieterse on 23 December 2026).
+
+| `RELARIC_MODULES` name | Removed in | Why |
+|---|---|---|
+| `shop` | 2.0.0 (end of March 2027) | Taking payment is not an archive's work |
+
+Every object view (images, documents, audio and video, 3D) stays as it is; `3d` remains a Preview module.
 
 ## Own switch
 

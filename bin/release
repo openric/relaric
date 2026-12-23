@@ -52,6 +52,9 @@ fi
 [ -z "$(git status --porcelain)" ] || { echo "Commit or set aside the uncommitted changes first."; exit 1; }
 printf '%s' "$subject" | grep -q "^v$v " || { echo "HEAD ($sha) is not v$v"; exit 1; }
 [ "$(git show "$sha:VERSION" | tr -d '[:space:]')" = "$v" ] || { echo "VERSION in $sha is not $v"; exit 1; }
+# The 1.10 line (docs/roadmap-next.md, approved 23 Dec 2026): main releases 1.x until Dr Pieterse approves 2.0.0, so work on
+# next cannot reach the demonstration by an early merge. RELARIC_ALLOW_MAJOR=2 is set only for the approved 2.0.0 release.
+[ "${v%%.*}" = 1 ] || [ "${v%%.*}" = "${RELARIC_ALLOW_MAJOR:-}" ] || { echo "RELEASE REFUSED: main releases 1.x until 2.0.0 is approved (docs/roadmap-next.md)."; exit 1; }
 ! git rev-parse -q --verify "refs/tags/v$v" > /dev/null || { echo "v$v is already tagged"; exit 1; }
 [ -z "$note" ] || [ -f "$note" ] || { echo "No KM note at $note"; exit 1; }
 
