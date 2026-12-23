@@ -6,7 +6,7 @@
     <p><a href="{{ $root['url'] }}">{{ __('Back to :name', ['name' => $root['label']]) }}</a>@if($kind === 'records' && \App\Models\RecordResource::where('parent_id', $entity->getKey())->whereNull('deleted_at')->exists()) · <a href="{{ route('discover.explorer', $entity->getKey()) }}">{{ __('Explore the people, places and events in it') }}</a>@endif @auth @module('lenses') · <a href="{{ route('lenses.create', ['seed' => [$entity->getAttribute('iri')]]) }}">{{ __('Make a lens from here') }}</a>@endmodule @endauth</p>
     <h1 id="graph-title">{{ __('Relationships of :name', ['name' => $root['label']]) }}</h1>
     <p>@if($depth === 1){{ __('One step out') }} · <a href="{{ route('discover.graph', [$kind, $entity->getKey(), 'depth' => 2]) }}">{{ __('Two steps out') }}</a>@else<a href="{{ route('discover.graph', [$kind, $entity->getKey()]) }}">{{ __('One step out') }}</a> · {{ __('Two steps out') }} @endif
-        · <a href="#as-a-list">{{ __('The graph as a list') }}</a></p>
+        · <a href="#as-a-list">{{ __('The graph as a list') }}</a> · <a href="{{ route('discover.graph.canvas') }}">{{ __('Build a graph') }}</a></p>
     <p id="graph-desc" class="meta">{{ __(':nodes entities and :edges relationships, each typed by its RiC-O class. Every entity opens its own description.', ['nodes' => count($graph->nodes), 'edges' => count($graph->edges)]) }}
         @if($graph->truncated) {{ __('Not every relationship is drawn: the list below says which entities are shown.') }}@endif</p>
     @include('discover._graph-drawing')

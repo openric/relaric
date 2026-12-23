@@ -51,7 +51,7 @@ export async function signIn(page: Page, email = 'archivist@demo.invalid') {
 
 test.describe('Accessibility (WCAG 2.2 AA, automated), public pages', () => {
   for (const [name, url] of [['catalogue', '/discover'], ['search', '/discover?q=minutes'], ['sign-in', '/sign-in'], ['accessibility statement', '/accessibility-statement'],
-    ['explore the graph', '/discover/explore']]) {
+    ['explore the graph', '/discover/explore'], ['build a graph', '/discover/graph']]) {
     test(`${name} has no new critical or serious violations`, async ({ page }) => {
       await page.goto(url, { waitUntil: 'domcontentloaded' });
       expect(await scan(page, name)).toEqual([]);
@@ -229,7 +229,7 @@ test.describe('Accessibility (WCAG 2.2 AA, automated), staff pages', () => {
 test.describe('Reflow at 320 pixels, public pages', () => {
   test.use({ viewport: { width: 320, height: 640 } });
   for (const [name, url] of [['catalogue', '/discover'], ['search', '/discover?q=minutes'], ['sign-in', '/sign-in'],
-    ['accessibility statement', '/accessibility-statement'], ['explore the graph', '/discover/explore'], ['ways in', '/discover/ways-in']]) {
+    ['accessibility statement', '/accessibility-statement'], ['explore the graph', '/discover/explore'], ['ways in', '/discover/ways-in'], ['build a graph', '/discover/graph']]) {
     test(`${name} does not scroll sideways`, async ({ page }) => {
       await page.goto(url, { waitUntil: 'load' });
       const width = await page.evaluate(() => document.documentElement.scrollWidth);

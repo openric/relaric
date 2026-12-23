@@ -235,6 +235,14 @@ class DiscoverController extends Controller
     }
 
     /** The relationship graph around an entity, one or two steps out, drawn and as a list. */
+    /** An empty graph that the reader fills by finding and adding entities, each with what it relates to (item 19). */
+    public function canvas(Request $request): View
+    {
+        $catalogue = $this->catalogue($request);
+
+        return view('discover.graph-canvas', ['graph' => new Graph($catalogue->view, app(RelationService::class)), 'institution' => $catalogue->institution]);
+    }
+
     public function graph(Request $request, string $kind, string $id): View
     {
         $catalogue = $this->catalogue($request);

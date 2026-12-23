@@ -2,6 +2,16 @@
 {{-- Needs $graph (App\Discovery\Graph), and on the page a heading with the id graph-title and a description with the id graph-desc. --}}
     {{-- The interactive viewer (@openric/viewer, as on openric.org): 2D, or 3D on request; the drawing below stays for a browser without JavaScript. --}}
     <div class="graph-viewer" hidden>
+        @if(! empty($canvas))
+            {{-- A graph of one's own (after-the-freeze item 19, after NYPL's terms graph): find people, organisations, titles and repositories, add each with what it relates to, and clear it to start again. --}}
+            <form class="graph-find" role="search" style="display: flex; flex-wrap: wrap; gap: .5rem; align-items: end; margin: 0 0 .5rem">
+                <span><label for="graph-find-q">{{ __('Find a person, organisation, title or repository') }}</label>
+                <input type="search" id="graph-find-q" autocomplete="off" maxlength="200" style="min-width: 16rem"></span>
+                <button type="submit">{{ __('Find') }}</button>
+                <button type="button" class="button-secondary" data-act="clear">{{ __('Clear graph') }}</button>
+            </form>
+            <ul class="graph-found" aria-live="polite" style="list-style: none; padding: 0; margin: 0 0 .5rem; display: flex; flex-wrap: wrap; gap: .4rem"></ul>
+        @endif
         <p role="group" aria-label="{{ __('View') }}" style="margin: 0 0 .5rem">
             <button type="button" data-mode="2d" aria-pressed="true">2D</button>
             <button type="button" data-mode="3d" aria-pressed="false">3D</button>
@@ -22,6 +32,7 @@
                 <button type="button" role="menuitem" data-item="open" class="button-tertiary" style="display: block; width: 100%; text-align: left">{{ __('Open') }}</button>
                 <button type="button" role="menuitem" data-item="expand" class="button-tertiary" style="display: block; width: 100%; text-align: left">{{ __('Expand') }}</button>
                 <button type="button" role="menuitem" data-item="centre" class="button-tertiary" style="display: block; width: 100%; text-align: left">{{ __('Centre here') }}</button>
+                <button type="button" role="menuitem" data-item="aid" class="button-tertiary" style="display: block; width: 100%; text-align: left">{{ __('View in finding aid') }}</button>
                 <p class="graph-menu-none meta" style="margin: .2rem 0 0" hidden>{{ __('This entity has no page of its own.') }}</p>
             </div>
         </div>
@@ -92,22 +103,29 @@
             menu.querySelector('[data-item="open"]').hidden = !url;
             menu.querySelector('[data-item="expand"]').hidden = !url;
             menu.querySelector('[data-item="centre"]').hidden = !graphOf(url);
+            menu.querySelector('[data-item="aid"]').hidden = !(url && node.type === 'rico:RecordSet');
             menu.querySelector('.graph-menu-none').hidden = !!url;
             menu.hidden = false;
             var x = Math.min(Math.max((at && at.x) || 0, 0) + 12, canvas.clientWidth - menu.offsetWidth - 4), y = Math.min(Math.max((at && at.y) || 0, 0) + 12, canvas.clientHeight - menu.offsetHeight - 4);
             menu.style.left = Math.max(x, 4) + 'px'; menu.style.top = Math.max(y, 4) + 'px';
             var first = menu.querySelector('button:not([hidden])'); if (first) first.focus();
         };
-        // Expand: the entity's own relations, one step out, from the OpenRiC API, drawn into this graph around it.
+        // Expand: the entity's own relations, one step out, from the OpenRiC API, drawn into this graph around it. On a
+        // canvas of one's own an entity found is added the same way, around the middle when the graph is empty.
         var expand = function (node) {
             var said_ = function (t) { said.textContent = t; };
             fetch(api + '?depth=1&uri=' + encodeURIComponent(node.id), { headers: { Accept: 'application/ld+json' } })
                 .then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); })
                 .then(function (g) {
                     var nodes = g['openric:nodes'] || [], edges = g['openric:edges'] || [], have = {}, added = 0;
+                    if (keyFor) keyFor(nodes);
+                    // Kept in the page's data too, so a change to 3D or back draws what was added.
+                    var known = {}; data['openric:nodes'].forEach(function (n) { known[n.id] = true; });
+                    nodes.forEach(function (n) { if (!known[n.id]) data['openric:nodes'].push(n); });
+                    data['openric:edges'] = data['openric:edges'].concat(edges.filter(function (e) { return !data['openric:edges'].some(function (d) { return d.source === e.source && d.target === e.target; }); }));
                     if (handle && handle.add) {
                         handle.nodes().forEach(function (n) { have[n.id()] = true; });
-                        var centre = handle.getElementById(node.id).position(), fresh = nodes.filter(function (n) { return !have[n.id]; });
+                        var at = handle.getElementById(node.id), centre = at.length ? at.position() : { x: 0, y: 0 }, fresh = nodes.filter(function (n) { return !have[n.id]; });
                         var els = fresh.map(function (n, i) {
                             var a = 2 * Math.PI * i / Math.max(fresh.length, 1);
                             return { group: 'nodes', data: { id: n.id, label: String(n.label || '').substring(0, 30), type: n.type, colour: OpenricViewer.getColour(n), shape: OpenricViewer.getShape(n), icon: OpenricViewer.getIcon ? OpenricViewer.getIcon(n, OpenricViewer.getColour(n)) : null, size: 34, atomUrl: n.atomUrl || null },
@@ -133,6 +151,7 @@
             if (item === 'open') open(node);
             if (item === 'expand') expand(node);
             if (item === 'centre') window.location.href = graphOf(node.atomUrl);
+            if (item === 'aid') window.location.href = node.atomUrl + '#inside';
         });
         menu.addEventListener('keydown', function (e) {
             if (e.key === 'Escape') { e.preventDefault(); closeMenu(); canvas.focus && canvas.focus(); }
@@ -214,16 +233,40 @@
         };
         // The key, from the viewer's own shapes and colours for the classes on this graph.
         var key = document.getElementById('graph-key'), seen = {};
-        data['openric:nodes'].forEach(function (n) {
+        var keyFor = function (nodes) { nodes.forEach(function (n) {
             var name = String(n.type || '').replace(/^.*:/, '') + (n.shape || '');
             if (seen[name]) return; seen[name] = true;
             var item = document.createElement('span'); item.style.whiteSpace = 'nowrap'; item.style.marginRight = '1rem';
             item.appendChild(mark(OpenricViewer.getShape ? OpenricViewer.getShape(n) : 'ellipse', OpenricViewer.getColour(n)));
             item.appendChild(document.createTextNode(n.shape === 'octagon' ? n.type + ' ' + @json(__('(holder)')) : n.type)); key.appendChild(item);
-        });
+        }); };
+        keyFor(data['openric:nodes']);
         if (data['openric:edges'].some(function (e) { return e.style === 'dashed'; })) {
             var line = document.createElement('span'); line.style.whiteSpace = 'nowrap';
             line.appendChild(mark('dashed', 'currentColor')); line.appendChild(document.createTextNode(@json(__('shares a creator, holder, place or date')))); key.appendChild(line);
+        }
+        // A canvas of one's own: find by name through the OpenRiC API, add what is chosen, clear it all.
+        var find = box.querySelector('.graph-find'), found = box.querySelector('.graph-found');
+        if (find) {
+            find.addEventListener('submit', function (e) {
+                e.preventDefault();
+                var q = document.getElementById('graph-find-q').value.trim(); found.textContent = '';
+                if (q.length < 2) return;
+                fetch(@json(route('api.autocomplete')) + '?q=' + encodeURIComponent(q), { headers: { Accept: 'application/json' } }).then(function (r) { return r.ok ? r.json() : []; }).then(function (items) {
+                    if (!items.length) { var none = document.createElement('li'); none.textContent = @json(__('Nothing found for ":query".')).replace(':query', q); found.appendChild(none); return; }
+                    items.slice(0, 10).forEach(function (it) {
+                        var li = document.createElement('li'), b = document.createElement('button');
+                        b.type = 'button'; b.className = 'button-tertiary'; b.textContent = @json(__('Add :name')).replace(':name', it.label);
+                        b.addEventListener('click', function () { expand({ id: it.id, label: it.label }); li.remove(); });
+                        li.appendChild(b); found.appendChild(li);
+                    });
+                });
+            });
+            find.querySelector('[data-act="clear"]').addEventListener('click', function () {
+                if (handle && handle.elements) handle.elements().remove(); else if (handle && handle.graphData) handle.graphData({ nodes: [], links: [] });
+                data['openric:nodes'] = []; data['openric:edges'] = [];
+                key.textContent = ''; seen = {}; found.textContent = ''; said.textContent = @json(__('The graph is empty.'));
+            });
         }
         box.hidden = false;
         show('2d');

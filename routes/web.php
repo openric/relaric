@@ -348,6 +348,8 @@ Route::middleware(ServeDiscovery::class)->prefix('discover')->name('discover.')-
     // The same result as Linked Data in the lens terms of specification v0.64.0 (28h): ?format=jsonld, ttl or rdf.
     Route::get('/lenses/cited/{id}/export', [LensController::class, 'publicCitedExport'])->whereUuid('id')->middleware('throttle:30,1')->name('lenses.cited.export');
     Route::get('/lenses/cited/{id}/citation', [LensController::class, 'publicCitation'])->whereUuid('id')->middleware('throttle:60,1')->name('lenses.cited.citation');
+    // A graph of one's own, built by finding and adding (after-the-freeze item 19).
+    Route::get('/graph', [DiscoverController::class, 'canvas'])->name('graph.canvas');
     Route::get('/graph/{kind}/{id}', [DiscoverController::class, 'graph'])->where('kind', 'records|agents|repositories|places|activities|rules')->name('graph');
     Route::get('/files/{file}', [DiscoverController::class, 'file'])->name('file');
     Route::get('/captions/{track}', [DiscoverController::class, 'caption'])->whereUuid('track')->name('caption');

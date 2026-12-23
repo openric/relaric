@@ -158,3 +158,23 @@ test('a cell of the grid is edited with no mouse', async ({ page }) => {
   await expect(page.locator('#grid-status')).toHaveText('Saved.');
   expect(await page.evaluate(() => document.activeElement?.getAttribute('role')), 'the focus returns to the cell').toBe('gridcell');
 });
+
+// After-the-freeze item 19: a graph of one's own is built and cleared from the keyboard.
+test('a graph of one\'s own is built and cleared with no mouse', async ({ page }) => {
+  await page.goto('/discover?q=page', { waitUntil: 'domcontentloaded' });
+  const title = ((await page.locator('a[href*="/discover/records/"]').first().textContent()) || '').trim();
+  expect(title.length, 'a record to look for').toBeGreaterThan(3);
+  await page.goto('/discover/graph', { waitUntil: 'load' });
+  await tabTo(page, (el) => el.id === 'graph-find-q');
+  await page.keyboard.type(title.slice(0, 4));
+  await page.keyboard.press('Enter');
+  const add = page.locator('.graph-found button').first();
+  await add.waitFor();
+  await add.focus();
+  await page.keyboard.press('Enter');
+  await expect(page.locator('#graph-said')).toHaveText(/Added|already drawn/);
+  expect(await page.locator('#graph-key span').count(), 'the key names what was added').toBeGreaterThan(0);
+  await page.locator('[data-act="clear"]').focus();
+  await page.keyboard.press('Enter');
+  await expect(page.locator('#graph-said')).toHaveText('The graph is empty.');
+});

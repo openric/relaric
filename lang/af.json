@@ -7823,5 +7823,14 @@
     "The file is not a lens definition in JSON.": "Die lêer is nie 'n lensdefinisie in JSON nie.",
     "Read from :file. Nothing is kept until you save it, and nothing comes with it but the definition: it will be yours, and private.": "Gelees uit :file. Niks word gehou totdat u dit stoor nie, en niks kom saam behalwe die definisie nie: dit sal u s'n wees, en privaat.",
     "It was made for another catalogue: :catalogue.": "Dit is vir 'n ander katalogus gemaak: :catalogue.",
-    ":seeds of its :all starting points and :places of its places are not in this catalogue, or you may not read them, and are left out. Choose others before you save it.": ":seeds van sy :all beginpunte en :places van sy plekke is nie in hierdie katalogus nie, of u mag hulle nie lees nie, en is weggelaat. Kies ander voordat u dit stoor."
+    ":seeds of its :all starting points and :places of its places are not in this catalogue, or you may not read them, and are left out. Choose others before you save it.": ":seeds van sy :all beginpunte en :places van sy plekke is nie in hierdie katalogus nie, of u mag hulle nie lees nie, en is weggelaat. Kies ander voordat u dit stoor.",
+    "Build a graph": "Bou 'n grafiek",
+    "Add people, organisations and titles to one graph, and see how they connect": "Voeg persone, organisasies en titels by een grafiek en sien hoe hulle verbind",
+    "Find a person, an organisation, a title or a repository and add it: it comes with what it is related to. Add more, open any entity's menu to expand it, open its page or, for a record set, view it in its finding aid, and clear the graph to start again. Only what the public may see is drawn.": "Vind 'n persoon, 'n organisasie, 'n titel of 'n bewaarplek en voeg dit by: dit kom saam met dit waaraan dit verwant is. Voeg meer by, maak enige entiteit se kieslys oop om dit uit te brei, sy bladsy oop te maak of, vir 'n rekordstel, dit in sy vindhulp te bekyk, en maak die grafiek skoon om weer te begin. Slegs wat die publiek mag sien, word geteken.",
+    "This page needs JavaScript. Every description also has a graph of its own: See it in the relationship graph, on its page.": "Hierdie bladsy het JavaScript nodig. Elke beskrywing het ook sy eie grafiek: Sien dit in die verwantskapsgrafiek, op sy bladsy.",
+    "Find a person, organisation, title or repository": "Vind 'n persoon, organisasie, titel of bewaarplek",
+    "Clear graph": "Maak grafiek skoon",
+    "View in finding aid": "Bekyk in vindhulp",
+    "Add :name": "Voeg :name by",
+    "The graph is empty.": "Die grafiek is leeg."
 }

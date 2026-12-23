@@ -249,6 +249,18 @@ class DiscoverTest extends TestCase
             ->assertDontSee('Unpublished vestry minutes')->assertDontSee('Closed personnel file')->assertDontSee('Letter of 3 May 1902');
     }
 
+    /** After-the-freeze item 19: a graph of one's own, filled by finding and adding through the OpenRiC API. */
+    public function test_a_reader_builds_a_graph_of_their_own(): void
+    {
+        $this->get(route('discover.graph.canvas'))->assertOk()->assertSee('Build a graph')->assertSee('Find a person, organisation, title or repository')
+            ->assertSee('Clear graph')->assertSee('View in finding aid')->assertSee(str_replace('/', '\/', route('api.autocomplete')), false)->assertSee(str_replace('/', '\/', route('api.graph')), false)
+            ->assertSee('"openric:nodes":[]', false);
+        $this->get("/discover/graph/records/{$this->item->id}")->assertOk()->assertSee(route('discover.graph.canvas'), false);
+        $this->get(route('discover.ways-in'))->assertOk()->assertSee(route('discover.graph.canvas'), false);
+        // A record set's finding aid is its list of what is inside it.
+        $this->assertStringContainsString('<h2 id="inside">', $this->get(route('discover.record', $this->fonds->id))->assertOk()->getContent());
+    }
+
     public function test_step_10_the_graph_reaches_the_clerk_and_the_marriage_and_every_node_opens_its_page(): void
     {
         $this->get(route('discover.record', $this->item->id))->assertOk()
