@@ -17,7 +17,8 @@ Updated with each piece of work. **Done** items are built and tested on `relaric
 | Contextual lens exports with the lens terms of specification v0.64.0 (28h) | February | In progress | `relaric-2` |
 | Next step of contextual discovery (28i) | February | Outstanding | |
 | Graph ideas for the explorer (after-the-freeze item 19) | February | Outstanding | |
-| Dublin Core and Mimsy XG import through the dcterms crosswalk (#28) | February | Waiting for a real Mimsy XG export | |
+| Standard Dublin Core import through the dcterms crosswalk (#29) | February | Outstanding | |
+| Mimsy XG import, on top of the Dublin Core import (#28) | February | Waiting for a real Mimsy XG export | |
 | A review path for the five languages translated by machine in 1.8.0 | Not dated | Outstanding | |
 | The assistant over large collections (after-the-freeze item 9) | March, only if finished by 1 March | Outstanding | |
 | Removal of `shop` | 2.0.0 | Outstanding | |
@@ -68,7 +69,7 @@ The world plan's advice stands: a week of evidence is worth more than a week of 
 |---|---|---|
 | Late December 2026 | Approval of this plan. Then `relaric-2` is created from `main`, its `VERSION` set to 2.0.0-dev, and the tooling of section 4 put in. | `relaric-2` exists, CI passes on it, and the merge-forward check runs |
 | January 2027 | Working with the tree and the grid: drag and drop in the arrangement tree (roadmap 25b) and bulk editing in the grid, after Heratio's (25c). Show what is recorded but never shown (after-the-freeze item 10): where a requested record now stands, and who classified it, marked it endangered, gave its disposal class or deprecated it. The Deprecated notice for `shop`. | Each with its tests and help, on `relaric-2`, CI green |
-| February 2027 | Import from Dublin Core and from Mimsy XG through the OpenRiC dcterms crosswalk (#28), once a real Mimsy XG export is in hand. Contextual lenses: their exports with the lens terms of specification v0.64.0 (the rest of 28h) and the next step of contextual discovery (28i). Graph ideas for the explorer (after-the-freeze item 19). | Each with its tests and help; the lens exports pass the specification's shapes |
+| February 2027 | Import of standard Dublin Core through the OpenRiC dcterms crosswalk (#29), then Mimsy XG on top of it (#28), once a real Mimsy XG export is in hand. Contextual lenses: their exports with the lens terms of specification v0.64.0 (the rest of 28h) and the next step of contextual discovery (28i). Graph ideas for the explorer (after-the-freeze item 19). | Each with its tests and help; the lens exports pass the specification's shapes |
 | March 2027 | No new features after 1 March. The assistant over large collections (after-the-freeze item 9) only if it is finished by then. Proof for 2.0.0: the full suite, the specification's probe at its current version, a timed restore, a capacity measurement, a security pass over everything new since 1.10, the automated accessibility scan, the upgrade from 1.10 to 2.0.0 run on a copy of the demonstration, and the help brought up to date. Release at the end of the month. | 2.0.0 released, with a conformance report, and the demonstration upgraded |
 
 : Monthly objectives for relaric-2
@@ -78,7 +79,7 @@ The world plan's advice stands: a week of evidence is worth more than a week of 
 - Roadmap 25b (tree drag and drop) and 25c (grid bulk editing).
 - After-the-freeze items 9 (assistant over large collections, only if finished by 1 March), 10 (recorded but never shown) and 19 (explorer graph ideas), from the list in openric/service `docs/plans/2026-11-29-after-the-freeze.md`.
 - Phase 28: the lens exports of 28h with the specification's lens terms, and 28i.
-- #28: Dublin Core and Mimsy XG import through the dcterms crosswalk.
+- #29: standard Dublin Core import through the dcterms crosswalk; then #28: Mimsy XG import, built on #29.
 - The Deprecated notice for `shop`, and its removal in 2.0.0.
 - A review path for the five languages translated by machine in 1.8.0, so a native reader can correct them.
 
@@ -96,7 +97,7 @@ RelaRiC also moves when the RiC programme releases something: support for RiC-O 
 |---|---|
 | Too much: the list is wide for one quarter | March takes no new features; anything not done by 1 March moves past 2.0.0 rather than delaying it |
 | `main` and `relaric-2` drift apart | The merge-forward rule of section 3, checked by CI on `relaric-2` |
-| No Mimsy XG export arrives in time | #28 is built against Dublin Core first; the Mimsy mapping follows the export, or moves past 2.0.0 |
+| No Mimsy XG export arrives in time | The Dublin Core import (#29) is built first; the Mimsy mapping follows the export, or moves past 2.0.0 |
 | Evidence one release behind | March is for proof, and 2.0.0 ships with its own conformance report, restore time and capacity figures |
 | No outside proof: no outside installer, archivist or security tester is on record | Approaching outside people is Dr Pieterse's to do; the installer and tester packs are ready |
 | The test suite is long (16 to 26 minutes on GitHub) and only one run may go at a time on this host | GitHub runs the full suite on every push; local runs are of the classes a change touches |
