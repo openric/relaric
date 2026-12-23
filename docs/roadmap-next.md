@@ -1,0 +1,107 @@
+# RelaRiC: the 1.10 line and the road to 2.0.0
+
+**Status: proposed on 23 December 2026, awaiting Dr Johan Pieterse's approval.** Nothing here is built, and the `next` branch is not created, until he approves it. Once approved, the features listed under "In scope" may be built on `next` without a separate approval for each; anything not listed still needs his yes.
+
+This follows his decision of 23 December 2026: stop at the current version, keep `main` as the stable line, and do all new work on a branch `next` that is released at the end of March 2027 as RelaRiC 2.0.0.
+
+## 1. The 1.10 line
+
+The feature line stops at 1.10.3. `main` stays the stable line that the demonstration and any installation run, and takes only defect, security, hardening and conformance fixes, under the existing freeze gate. The first of these is already out: 1.10.4 (23 December 2026, conformance) declares OpenRiC specification v0.64.0, after the specification's probe passed 76 checks with none failed.
+
+### Stable, Preview, Deprecated
+
+Nothing shipped in 1.10 is removed. RelaRiC already has the switch this needs: `app/Support/Modules.php` and `MODULES.md`, made after the external audit of 8 November 2026 (finding F08). A module that is off answers 404 and leaves the menus; turning it off never deletes what was made with it.
+
+**Stable (always on).** The work V1.0 is for, as `MODULES.md` lists it under Supported:
+
+| Area | What it covers |
+|---|---|
+| Description | Record sets, records and record parts with their tree, versions, dates, identifiers, names and relations; authority records; activities and functions; rules and mandates; places; repositories; instantiations and their files |
+| Management | Accessions, donors and agreements; vendors; containers and storage; condition reports; rights; embargoes; records management (file plan, retention and disposal); duplicates; alternative text; the review queue |
+| Workflow | Tasks, pools, queues, publish gates and the publication rules of 1.10.0 |
+| Import and export | EAD 2002, EAD3, EAC-CPF, EAC-F, CSV, Dublin Core (export), MODS, METS, PREMIS, RiC-O; spreadsheets with column mapping; every import checked against its own standard |
+| Reports | Overview, data quality, usage statistics, the report builder |
+| Public catalogue | Search, records, authority records, places, activities, the ways in, OAI-PMH and the OpenRiC API, ResourceSync, sitemaps, static and landing pages, the accessibility statement |
+| Privacy and jurisdiction | Privacy, security clearance, and the jurisdiction packs an institution chooses |
+| Preservation | The object store (OCFL), fixity, PREMIS events, file formats, packages |
+| Administration | Accounts, roles, sign-in and two-factor, email, the audit log, operations and monitoring, display, dropdowns, own fields and form templates, labels, settings |
+
+: Stable modules of 1.10
+
+**Preview (off by default, switched on per installation).** The modules `MODULES.md` calls experimental, named in `RELARIC_MODULES`: `research`, `repatriation`, `heritage`, `scholarship`, `federation`, `archivematica`, `sword`, `dois`, `3d`, `offline-catalogues`, `webhooks`, `intake`, `dashboards`, `articles`, `lenses` and `iiif-extras`. With them, the modules that have their own switch: AI (off until the installation has a gateway key and the institution turns it on), SPARQL and Sparnatural, single sign-on and WhatsApp staff notices. The proposal is to rename "Experimental" to "Preview" in `MODULES.md` and the admin screens, a wording change on `main`.
+
+**Deprecated (to be removed in 2.0, with notice).** Proposed: `shop` (orders, the cart and PayFast). Taking payment is not an archive's work, and `MODULES.md` already says so. It stays available as Preview until 2.0.0; from the first 1.10 release after approval its admin page and `MODULES.md` say it will be removed in 2.0.0. Whether `3d` should also go, given that museum objects belong to Heratio, is a decision for Dr Pieterse; this proposal keeps it as Preview.
+
+The rule "anything an installation already uses stays on" holds: no institution runs RelaRiC yet, only the demonstration (which runs with every module on, on synthetic data). If an institution installs 1.10 before 2.0.0 and uses `shop`, its removal is reconsidered.
+
+### Future (2.0)
+
+What `next` builds is listed in section 2. Beyond it, and not in 2.0.0: the rest of phase 21 (GLAM domains, parked on 9 November 2026), the Heratio migration check (phase 4, parked on 27 October 2026), a marketplace, and C2PA.
+
+## 2. The road to 2.0.0, January to March 2027
+
+The world plan's advice stands: a week of evidence is worth more than a week of features. Each month therefore pairs features with proof, and March is for proof only.
+
+| Month | Objectives | Done when |
+|---|---|---|
+| Late December 2026 | Approval of this plan. Then `next` is created from `main`, its `VERSION` set to 2.0.0-dev, and the tooling of section 4 put in. | `next` exists, CI passes on it, and the merge-forward check runs |
+| January 2027 | Working with the tree and the grid: drag and drop in the arrangement tree (roadmap 25b) and bulk editing in the grid, after Heratio's (25c). Show what is recorded but never shown (after-the-freeze item 10): where a requested record now stands, and who classified it, marked it endangered, gave its disposal class or deprecated it. The Deprecated notice for `shop`. | Each with its tests and help, on `next`, CI green |
+| February 2027 | Import from Dublin Core and from Mimsy XG through the OpenRiC dcterms crosswalk (#28), once a real Mimsy XG export is in hand. Contextual lenses: their exports with the lens terms of specification v0.64.0 (the rest of 28h) and the next step of contextual discovery (28i). Graph ideas for the explorer (after-the-freeze item 19). | Each with its tests and help; the lens exports pass the specification's shapes |
+| March 2027 | No new features after 1 March. The assistant over large collections (after-the-freeze item 9) only if it is finished by then. Proof for 2.0.0: the full suite, the specification's probe at its current version, a timed restore, a capacity measurement, a security pass over everything new since 1.10, the automated accessibility scan, the upgrade from 1.10 to 2.0.0 run on a copy of the demonstration, and the help brought up to date. Release at the end of the month. | 2.0.0 released, with a conformance report, and the demonstration upgraded |
+
+: Monthly objectives for next
+
+### In scope
+
+- Roadmap 25b (tree drag and drop) and 25c (grid bulk editing).
+- After-the-freeze items 9 (assistant over large collections, only if finished by 1 March), 10 (recorded but never shown) and 19 (explorer graph ideas), from the list in openric/service `docs/plans/2026-11-29-after-the-freeze.md`.
+- Phase 28: the lens exports of 28h with the specification's lens terms, and 28i.
+- #28: Dublin Core and Mimsy XG import through the dcterms crosswalk.
+- The Deprecated notice for `shop`, and its removal in 2.0.0.
+- A review path for the five languages translated by machine in 1.8.0, so a native reader can correct them.
+
+### Mimsy XG: whom it serves
+
+Mimsy XG is a museum collections system, and Axiell ends its support on 31 December 2026. Its museum users, and their objects, are Heratio's market, not RelaRiC's. RelaRiC's share is the archives some of those institutions keep in Mimsy XG beside their objects: an institution that wants a dedicated, RiC-native archival system for those holdings when it leaves Mimsy XG. The import therefore takes archival records, and reports objects as left out, naming them so they can go to a museum system. Whether Mimsy XG exports carry Dublin Core, and how they mark archives apart from objects, is the first thing #28 must find out.
+
+### Kept on main, not on next
+
+RelaRiC also moves when the RiC programme releases something: support for RiC-O 1.2 (its activity-type and language terms) is conformance work on `main` when 1.2 is published, and is merged forward. The same holds for any new OpenRiC specification release. #25 (the screen reader test of the main tasks) stays on `main`.
+
+### Risks
+
+| Risk | What reduces it |
+|---|---|
+| Too much: the list is wide for one quarter | March takes no new features; anything not done by 1 March moves past 2.0.0 rather than delaying it |
+| `main` and `next` drift apart | The merge-forward rule of section 3, checked by CI on `next` |
+| No Mimsy XG export arrives in time | #28 is built against Dublin Core first; the Mimsy mapping follows the export, or moves past 2.0.0 |
+| Evidence one release behind | March is for proof, and 2.0.0 ships with its own conformance report, restore time and capacity figures |
+| No outside proof: no outside installer, archivist or security tester is on record | Approaching outside people is Dr Pieterse's to do; the installer and tester packs are ready |
+| The test suite is long (16 to 26 minutes on GitHub) and only one run may go at a time on this host | GitHub runs the full suite on every push; local runs are of the classes a change touches |
+| RiC-O 1.2 is released mid-quarter | Done on `main` as conformance work and merged forward, as for any fix |
+
+: Risks to 2.0.0
+
+## 3. Merging main into next
+
+- **Every commit on `main` is merged into `next` the same day**, once `main`'s CI has passed: `git merge main` on `next`, never a rebase or a cherry-pick, so the history shows each fix arriving.
+- **`next` is never merged into `main` before 2.0.0.** Nothing from `next` reaches the demonstration or an institution before then.
+- **Conflicts are settled on `next`.** When a fix on `main` touches code `next` has changed, the fix is redone there in the merge commit, with its test.
+- **Migrations keep their order.** A migration added on `main` keeps its date, so it runs before `next`'s newer migrations on an upgrade.
+- **CI on `next` fails when `main` has a commit `next` lacks**, so a missed merge is seen within a day.
+- **At 2.0.0** `main` is merged into `next` a last time, then `next` into `main` as a fast forward, and 2.0.0 is released from `main`. A branch `release-1.10` is kept from the last 1.10 tag for any installation still on 1.10, for security fixes only, until the end of June 2027.
+
+## 4. Tooling
+
+Changes to RelaRiC's own files, made on `next` (or on `main` where they guard `main`) once this plan is approved:
+
+- **CI:** a job on `next` that fails when `origin/main` is not an ancestor of `next` (section 3).
+- **`bin/release`:** it already releases only from `main`. It gains a refusal of any `VERSION` whose major number is not 1 until 2.0.0 is approved, so `next` cannot reach the demonstration by an early merge.
+- **`MODULES.md` and `app/Support/Modules.php`:** "Experimental" becomes "Preview", and a list of Deprecated modules with the release that removes them, shown on their admin pages.
+- **`VERSION` on `next`:** 2.0.0-dev, so a build of `next` can never be taken for a release.
+
+**Shared workbench tooling: no change proposed.** `release-freeze-check` gates releases, and `next` makes none before 2.0.0, so it needs no branch awareness now. For 2.0.0 the freeze is lifted for that one release, as for any feature release under the freeze. If that is not wanted, a branch-aware check is a change to shared tooling and needs Dr Pieterse's yes first.
+
+## 5. What approval covers
+
+Approving this plan approves: creating `next`; building the items under "In scope" on it; the tooling changes in section 4; the Preview wording; and marking `shop` Deprecated. It does not approve releasing 2.0.0 (that is approved when it is ready), removing `3d`, any item not listed, or any change to shared workbench tooling.
