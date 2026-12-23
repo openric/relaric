@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="website/img/relaric-logo-horizontal-dark-background.svg">
+    <img src="website/img/relaric-logo-horizontal.svg" alt="RelaRiC" width="420">
+  </picture>
+</p>
+
 # RelaRiC
 
 Formerly OpenRiC Workspace: renamed in version 1.4.0, December 2026. The website is [www.relaric.com](https://www.relaric.com/). Identifiers the demonstration published under workspace.openric.org keep working there.
