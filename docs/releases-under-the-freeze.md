@@ -19,7 +19,8 @@ This page lists each RelaRiC release since 1.5.0 with its kind and, for a featur
 | 1.10.1 | 22 Dec 2026 | hardening | Restore and the demonstration's outgoing connections | Not needed |
 | 1.10.2 | 22 Dec 2026 | hardening | Deploy and backup checks | Not needed |
 | 1.10.3 | 22 Dec 2026 | defect | Dates as written kept in the RiC-O export | Not needed |
+| 1.10.4 | 23 Dec 2026 | conformance | Declares OpenRiC specification v0.64.0 | Not needed |
 
 : RelaRiC releases from 1.5.0, their kind and approval
 
-The demonstration runs 1.10.3. This was read on 23 December 2026 from the live installation's `VERSION` file, and checked after release with the three Learn examples the 1.10.3 fix was for. Each release writes its own evidence of what was deployed to its GitHub release.
+The demonstration runs 1.10.4. This was read on 23 December 2026 from the live installation's `VERSION` file and its service description, which declares specification v0.64.0. Each release writes its own evidence of what was deployed to its GitHub release.
