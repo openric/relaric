@@ -1,0 +1,25 @@
+# Releases under the feature freeze, from 1.5.0
+
+This page lists each RelaRiC release since 1.5.0 with its kind and, for a feature, the approval it was released under. Under the feature freeze, defect, security, hardening and conformance releases go out on the usual checks. A feature release needs Dr Johan Pieterse's own yes for that release. The kind is the one `bin/release` recorded (in the release's KM note and on its GitHub release).
+
+| Release | Date | Kind | What | Approval |
+|---|---|---|---|---|
+| 1.5.0 | 21 Dec 2026 | feature | Every import is checked against its own standard | Exception approved by Dr Pieterse |
+| 1.5.1 | 21 Dec 2026 | security | The file check opens only the published schemas | Not needed |
+| 1.6.0 | 21 Dec 2026 | feature | A shop opened before the institution chose its currency uses the institution's | Released while the freeze lift of 18 December stood; the freeze came back later that day |
+| 1.6.1 | 21 Dec 2026 | defect | 3D models show their colours | Not needed |
+| 1.7.0 | 21 Dec 2026 | conformance | The attributes and relations RiC-CM 1.0.1 names | Accepted by Dr Pieterse after the release; the freeze was put back then |
+| 1.8.0 | 21 Dec 2026 | feature | Five more languages, moving relationship graphs | Exception approved by Dr Pieterse, confirmed on 22 December |
+| 1.8.1 | 21 Dec 2026 | security | Graph labels in 3D shown as plain text | Not needed |
+| 1.8.2 | 22 Dec 2026 | security | league/commonmark past an advisory | Not needed |
+| 1.8.3 | 22 Dec 2026 | feature | Example data for every optional module on the demonstration | Freeze lifted for it by Dr Pieterse |
+| 1.8.4 | 22 Dec 2026 | security | Docker install hardening | Not needed |
+| 1.9.0 | 22 Dec 2026 | feature | The RiC-first public record page; logo; a page for institutions | Freeze lifted for it by Dr Pieterse |
+| 1.10.0 | 22 Dec 2026 | feature | Publication rules and the RiC table | Freeze lifted for it by Dr Pieterse, who ran the release |
+| 1.10.1 | 22 Dec 2026 | hardening | Restore and the demonstration's outgoing connections | Not needed |
+| 1.10.2 | 22 Dec 2026 | hardening | Deploy and backup checks | Not needed |
+| 1.10.3 | 22 Dec 2026 | defect | Dates as written kept in the RiC-O export | Not needed |
+
+: RelaRiC releases from 1.5.0, their kind and approval
+
+The demonstration runs 1.10.3. This was read on 23 December 2026 from the live installation's `VERSION` file, and checked after release with the three Learn examples the 1.10.3 fix was for. Each release writes its own evidence of what was deployed to its GitHub release.

@@ -1,8 +1,9 @@
 <?php
 
 // RelaRiC - an imported file never makes the server read a file of its own: a document type or entity that names a
-// local file is not opened, by the check of the file against its standard or by the reader that imports it, whatever
-// trick hides the document type; and an entity that multiplies itself is stopped.
+// local file is not opened, and one that names a network address is never connected to, by the check of the file
+// against its standard or by the reader that imports it, whatever trick hides the document type (a comment, a
+// processing instruction or a second document type before it); and an entity that multiplies itself is stopped.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
@@ -34,6 +35,9 @@ class ImportEntitiesTest extends TestCase
             'a document type hidden behind a comment' => $ead("<!-- <!DOCTYPE x> <ead> -->\n<!DOCTYPE ead SYSTEM \"file://$dir/outside.dtd\">", '&t;'),
             'a parameter entity in the internal subset' => $ead("<!DOCTYPE ead [\n<!ENTITY % s SYSTEM \"file://$dir/secret.txt\">\n%s;\n]>"),
             'an external entity in the text' => $ead("<!-- <!DOCTYPE x> -->\n<!DOCTYPE ead [<!ENTITY t SYSTEM \"file://$dir/secret.txt\">]>", '&t;'),
+            'a processing instruction before the document type' => $ead("<?skip <!DOCTYPE x> <ead> ?>\n<!DOCTYPE ead SYSTEM \"file://$dir/outside.dtd\">", '&t;'),
+            'a second document type before the real one' => $ead("<!DOCTYPE x>\n<!DOCTYPE ead SYSTEM \"file://$dir/outside.dtd\">", '&t;'),
+            'a document type whose subset hides a closing bracket in a comment' => $ead("<!DOCTYPE ead [\n<!-- ]> -->\n<!ENTITY % s SYSTEM \"file://$dir/secret.txt\">\n%s;\n]>"),
         ];
         try {
             foreach ($files as $what => $content) {
@@ -50,6 +54,33 @@ class ImportEntitiesTest extends TestCase
         } finally {
             array_map('unlink', glob("$dir/*"));
             rmdir($dir);
+        }
+    }
+
+    public function test_a_file_that_names_a_network_address_never_makes_a_connection(): void
+    {
+        // A listening socket nobody accepts on: a connection the parser made would still wait in its queue.
+        $server = stream_socket_server('tcp://127.0.0.1:0', $errno, $error);
+        $this->assertNotFalse($server, $error);
+        $url = 'http://'.stream_socket_get_name($server, false).'/x';
+        $ead = fn (string $doctype, string $id = 'x') => "<?xml version=\"1.0\"?>\n$doctype\n".sprintf(self::EAD, $id);
+        $files = [
+            'its own document type' => $ead("<!DOCTYPE ead SYSTEM \"$url\">", '&t;'),
+            'a document type hidden behind a processing instruction' => $ead("<?skip <!DOCTYPE x> ?>\n<!DOCTYPE ead SYSTEM \"$url\">", '&t;'),
+            'a parameter entity in the internal subset' => $ead("<!DOCTYPE ead [\n<!ENTITY % s SYSTEM \"$url\">\n%s;\n]>"),
+            'an external entity in the text' => $ead("<!DOCTYPE ead [<!ENTITY t SYSTEM \"$url\">]>", '&t;'),
+        ];
+        try {
+            foreach ($files as $what => $content) {
+                app(FileCheck::class)->check('ead', $content);
+                try {
+                    app(EadReader::class)->read($content, 'en', new Report);
+                } catch (Throwable) {
+                }
+                $this->assertFalse(@stream_socket_accept($server, 0), "no connection, $what");
+            }
+        } finally {
+            fclose($server);
         }
     }
 
