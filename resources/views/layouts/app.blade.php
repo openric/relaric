@@ -36,6 +36,9 @@
     </div>
 </header>
 <main id="content" tabindex="-1">
+    @foreach(\App\Support\Modules::deprecatedAt(request()->route()?->getName()) as $module => $release)
+        <p class="notice-deprecated" role="note"><strong>{{ __('Deprecated') }}:</strong> {{ __('The :module module will be removed in RelaRiC :release. It works until then; plan to take its work elsewhere before you upgrade. MODULES.md gives the reason.', ['module' => $module, 'release' => $release]) }}</p>
+    @endforeach
     @yield('content')
 </main>
 @include('layouts._side-tabs')

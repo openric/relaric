@@ -7749,5 +7749,6 @@
     "Representation type": "Voorstellingstipe",
     "Add a representation type, such as text or sound": "Voeg 'n voorstellingstipe by, soos teks of klank",
     "Creation and accumulation": "Skepping en versameling",
-    "The demonstration does not connect to :host: on the demonstration, settings that reach other servers are kept but not used.": "Die demonstrasie koppel nie aan :host nie: op die demonstrasie word instellings wat ander bedieners bereik, bewaar maar nie gebruik nie."
+    "The demonstration does not connect to :host: on the demonstration, settings that reach other servers are kept but not used.": "Die demonstrasie koppel nie aan :host nie: op die demonstrasie word instellings wat ander bedieners bereik, bewaar maar nie gebruik nie.",
+    "The :module module will be removed in RelaRiC :release. It works until then; plan to take its work elsewhere before you upgrade. MODULES.md gives the reason.": "Die :module-module word in RelaRiC :release verwyder. Dit werk tot dan; beplan om sy werk elders te doen voordat jy opgradeer. MODULES.md gee die rede."
 }

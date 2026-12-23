@@ -79,6 +79,20 @@ class ModulesTest extends TestCase
         $this->get(route('discover.record', $this->record))->assertSee(route('discover.transcribe', $this->record));
     }
 
+    public function test_a_deprecated_module_says_on_its_admin_pages_which_release_removes_it(): void
+    {
+        config(['workspace.modules' => 'shop']);
+        $notice = 'The shop module will be removed in RelaRiC 2.0.0.';
+        $this->actingAs($this->admin)->get(route('shop.orders'))->assertOk()->assertSee($notice);
+        $this->actingAs($this->admin)->get(route('shop.settings'))->assertOk()->assertSee($notice);
+        $this->actingAs($this->admin)->get(route('shop.orders.mine'))->assertOk()->assertDontSee($notice);
+        $this->actingAs($this->admin)->get(route('records.index'))->assertOk()->assertDontSee($notice);
+        // MODULES.md and the code name the same modules and releases.
+        foreach (Modules::DEPRECATED as $module => $d) {
+            $this->assertMatchesRegularExpression('/^\| `'.$module.'` \| '.preg_quote($d['removed_in'], '/').' /m', file_get_contents(base_path('MODULES.md')));
+        }
+    }
+
     public function test_the_research_and_account_menus_come_in_sections_and_a_section_with_nothing_offered_is_left_out(): void
     {
         config(['workspace.modules' => 'all']);
