@@ -10,7 +10,7 @@
 // it; and a second catalogue with the same names, to show the first never reaches it.
 //
 // Made as the application makes records, through its own services. Never on a real installation: only into a
-// database whose name ends in _dev, _devtest, _capacity or _cdkr, and only once. Every name and record is made up.
+// database whose name ends in _dev, _devtest, _test, _capacity or _cdkr, and only once. Every name and record is made up.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
@@ -54,7 +54,7 @@ class CdkrFixture extends Command
 
     public const SECOND = 'https://hillcrest-college.example.org';
 
-    private const SAFE = ['_dev', '_devtest', '_capacity', '_cdkr'];
+    private const SAFE = ['_dev', '_devtest', '_test', '_capacity', '_cdkr'];
 
     private const LEVEL = Vocab::BASE.'level-of-description/';
 
