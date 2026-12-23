@@ -4,6 +4,25 @@
 
 This follows his decision of 23 December 2026: stop at the current version, keep `main` as the stable line, and do all new work on a branch `relaric-2` (called `next` until 23 December 2026) that is released at the end of March 2027 as RelaRiC 2.0.0.
 
+## Progress
+
+Updated with each piece of work. **Done** items are built and tested on `relaric-2` and reach installations with 2.0.0, unless a release is named. Last updated 23 December 2026.
+
+| Item | Planned | Status | Where |
+| --- | --- | --- | --- |
+| Drag and drop in the arrangement tree, with a keyboard Move on every unit (roadmap 25b) | January | Done | `relaric-2` |
+| Bulk editing in a grid: cells edited by keyboard; find and replace, set, rename, sort; preview and undo (roadmap 25c) | January | Done | `relaric-2` |
+| Show what is recorded but never shown: where a requested record stands; who classified it, marked it endangered, gave its disposal class or withdrew it (after-the-freeze item 10, as named here) | January | Done | `relaric-2` |
+| Deprecated notice for `shop` | January | Done | Released in 1.10.5 |
+| Contextual lens exports with the lens terms of specification v0.64.0 (28h) | February | In progress | `relaric-2` |
+| Next step of contextual discovery (28i) | February | Outstanding | |
+| Graph ideas for the explorer (after-the-freeze item 19) | February | Outstanding | |
+| Dublin Core and Mimsy XG import through the dcterms crosswalk (#28) | February | Waiting for a real Mimsy XG export | |
+| A review path for the five languages translated by machine in 1.8.0 | Not dated | Outstanding | |
+| The assistant over large collections (after-the-freeze item 9) | March, only if finished by 1 March | Outstanding | |
+| Removal of `shop` | 2.0.0 | Outstanding | |
+| Proof for 2.0.0 and its release | March | Outstanding | |
+
 ## 1. The 1.10 line
 
 The feature line stops at 1.10.3. `main` stays the stable line that the demonstration and any installation run, and takes only defect, security, hardening and conformance fixes, under the existing freeze gate. The first of these is already out: 1.10.4 (23 December 2026, conformance) declares OpenRiC specification v0.64.0, after the specification's probe passed 76 checks with none failed.
