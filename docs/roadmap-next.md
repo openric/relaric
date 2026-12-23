@@ -105,6 +105,10 @@ Changes to RelaRiC's own files, made on `next` (or on `main` where they guard `m
 
 **Shared workbench tooling: no change proposed.** `release-freeze-check` gates releases, and `next` makes none before 2.0.0, so it needs no branch awareness now. For 2.0.0 the freeze is lifted for that one release, as for any feature release under the freeze. If that is not wanted, a branch-aware check is a change to shared tooling and needs Dr Pieterse's yes first.
 
-## 5. What approval covers
+## 5. Wishes
+
+Anyone can ask for something RelaRiC does not do yet with the **Wish** form on GitHub ([new wish](https://github.com/openric/relaric/issues/new?template=wish.yml)); it lands on the [wish list](https://github.com/openric/relaric/issues?q=is%3Aopen+label%3Awishlist), labelled `wishlist`, where others can add their support. Wishes are sorted against this roadmap: one that is already in scope is linked to its item and built on `next`; one that is not stays on the list until Dr Pieterse adds it to a roadmap. A wish is never a promise or a date.
+
+## 6. What approval covers
 
 Approving this plan approves: creating `next`; building the items under "In scope" on it; the tooling changes in section 4; the Preview wording; and marking `shop` Deprecated. It does not approve releasing 2.0.0 (that is approved when it is ready), any item not listed, or any change to shared workbench tooling. `3d` is kept.
