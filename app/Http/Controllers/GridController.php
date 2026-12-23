@@ -8,6 +8,7 @@ namespace App\Http\Controllers;
 
 use App\Description\Bcp47;
 use App\Description\GridService;
+use App\Models\BulkEdit;
 use App\Models\RecordResource;
 use App\Relations\EntityKinds;
 use Illuminate\Http\JsonResponse;
@@ -85,11 +86,13 @@ class GridController extends Controller
         return redirect($back)->with('status', $status)->with('bulk', $id);
     }
 
-    public function undo(Request $request, string $bulk): RedirectResponse
+    public function undo(Request $request, BulkEdit $bulk): RedirectResponse
     {
-        abort_unless(Str::isUuid($bulk), 404);
+        // Another institution's bulk edit is not found; an account that may change no description undoes nothing.
+        abort_unless($bulk->institution_id === $request->user()->institution_id, 404);
+        abort_unless($request->user()->mayAnywhere('update', 'description'), 403);
         try {
-            [$back, $kept] = $this->grid->undo($request->user(), $bulk);
+            [$back, $kept] = $this->grid->undo($request->user(), $bulk->id);
         } catch (InvalidArgumentException $e) {
             return back()->withErrors(['bulk' => $e->getMessage()]);
         }

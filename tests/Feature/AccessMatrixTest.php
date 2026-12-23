@@ -54,6 +54,7 @@ use App\Language\Corpus;
 use App\Models\AiIncident;
 use App\Models\AiModel;
 use App\Models\AiRisk;
+use App\Models\BulkEdit;
 use App\Models\CaptionTrack;
 use App\Models\ChatConversation;
 use App\Models\Concept;
@@ -258,6 +259,8 @@ class AccessMatrixTest extends TestCase
             app(PublicationService::class)->apply($entity, 'publish', null, false, $admin);
         }
         $this->objects += ['Repository' => $holder, 'RecordResource' => $letter, 'User' => $admin, 'Institution' => $institution];
+        // Roadmap 25c: a bulk edit from the grid, which only its own institution may undo.
+        $make('bulk edit', fn () => BulkEdit::create(['institution_id' => $institution->id, 'user_id' => $admin->id, 'operation' => 'set', 'summary' => 'Set Extent (en) to "1 volume"']));
         $image = new Imagick;
         $image->newImage(60, 40, new ImagickPixel('#d8c9a3'));
         $image->setImageFormat('png');

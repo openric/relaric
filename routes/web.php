@@ -498,7 +498,7 @@ Route::middleware(['auth', 'active'])->group(function () {
         Route::get('/grid', [GridController::class, 'show'])->name('grid');
         Route::post('/grid/cell', [GridController::class, 'cell'])->name('grid.cell');
         Route::post('/grid/bulk', [GridController::class, 'bulk'])->name('grid.bulk');
-        Route::post('/grid/bulk/{bulk}/undo', [GridController::class, 'undo'])->name('grid.undo');
+        Route::post('/grid/bulk/{bulk}/undo', [GridController::class, 'undo'])->whereUuid('bulk')->name('grid.undo');
         Route::post('/browse-settings', [RecordController::class, 'browseSettings'])->name('browse-settings');
         Route::get('/{record}/translate', [TranslationController::class, 'form'])->name('translate')->whereUuid('record');
         Route::post('/{record}/translate', [TranslationController::class, 'start'])->name('translate.start')->whereUuid('record');
