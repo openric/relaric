@@ -6,7 +6,7 @@ This follows his decision of 23 December 2026: stop at the current version, keep
 
 ## Progress
 
-Each item links to its issue on GitHub, which holds its requirements; the badge shows whether the issue is open or closed now. Updated with each piece of work. **Done** items are built and tested on `relaric-2` and reach installations with 2.0.0, unless a release is named. Last updated 23 December 2026.
+Each item links to its issue on GitHub, which holds its requirements; the badge shows whether the issue is open or closed now. Updated with each piece of work. **Done** items are built and tested on `relaric-2` and reach installations with 2.0.0, unless a release is named. Last updated 23 December 2026, evening.
 
 | Item | Issue on GitHub (open or closed) | Planned | Status | Where |
 | --- | --- | --- | --- | --- |
@@ -14,10 +14,10 @@ Each item links to its issue on GitHub, which holds its requirements; the badge 
 | Bulk editing in a grid: cells edited by keyboard; find and replace, set, rename, sort; preview and undo (roadmap 25c) | [#31 ![issue 31: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/31)](https://github.com/openric/relaric/issues/31) | January | Done | `relaric-2` |
 | Show what is recorded but never shown: where a requested record stands; who classified it, marked it endangered, gave its disposal class or withdrew it (after-the-freeze item 10, as named here) | [#32 ![issue 32: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/32)](https://github.com/openric/relaric/issues/32) | January | Done | `relaric-2` |
 | Deprecated notice for `shop` | [#33 ![issue 33: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/33)](https://github.com/openric/relaric/issues/33) | January | Done | Released in 1.10.5 |
-| Contextual lens exports with the lens terms of specification v0.64.0 (28h) | [#34 ![issue 34: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/34)](https://github.com/openric/relaric/issues/34) | February | In progress | `relaric-2` |
-| Next step of contextual discovery (28i) | [#35 ![issue 35: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/35)](https://github.com/openric/relaric/issues/35) | February | Outstanding | |
-| Graph ideas for the explorer (after-the-freeze item 19) | [#36 ![issue 36: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/36)](https://github.com/openric/relaric/issues/36) | February | Outstanding | |
-| Standard Dublin Core import through the dcterms crosswalk | [#29 ![issue 29: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/29)](https://github.com/openric/relaric/issues/29) | February | Outstanding | |
+| Contextual lens exports with the lens terms of specification v0.64.0 (28h) | [#34 ![issue 34: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/34)](https://github.com/openric/relaric/issues/34) | February | Done | `relaric-2` |
+| Next step of contextual discovery (28i) | [#35 ![issue 35: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/35)](https://github.com/openric/relaric/issues/35) | February | Done, but for the load run on the capacity database | `relaric-2` |
+| Graph ideas for the explorer (after-the-freeze item 19) | [#36 ![issue 36: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/36)](https://github.com/openric/relaric/issues/36) | February | Done | `relaric-2` |
+| Standard Dublin Core import through the dcterms crosswalk | [#29 ![issue 29: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/29)](https://github.com/openric/relaric/issues/29) | February | In progress | |
 | Mimsy XG import, on top of the Dublin Core import | [#28 ![issue 28: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/28)](https://github.com/openric/relaric/issues/28) | February | Waiting for a real Mimsy XG export | |
 | Passkeys and security keys (WebAuthn) as a second factor | [#41 ![issue 41: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/41)](https://github.com/openric/relaric/issues/41) | Not dated | Outstanding | |
 | A review path for the five languages translated by machine in 1.8.0 | [#37 ![issue 37: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/37)](https://github.com/openric/relaric/issues/37) | Not dated | Outstanding | |
