@@ -6,23 +6,23 @@ This follows his decision of 23 December 2026: stop at the current version, keep
 
 ## Progress
 
-Updated with each piece of work. **Done** items are built and tested on `relaric-2` and reach installations with 2.0.0, unless a release is named. Last updated 23 December 2026.
+Each item links to its issue, which holds its requirements. Updated with each piece of work. **Done** items are built and tested on `relaric-2` and reach installations with 2.0.0, unless a release is named. Last updated 23 December 2026.
 
-| Item | Planned | Status | Where |
-| --- | --- | --- | --- |
-| Drag and drop in the arrangement tree, with a keyboard Move on every unit (roadmap 25b) | January | Done | `relaric-2` |
-| Bulk editing in a grid: cells edited by keyboard; find and replace, set, rename, sort; preview and undo (roadmap 25c) | January | Done | `relaric-2` |
-| Show what is recorded but never shown: where a requested record stands; who classified it, marked it endangered, gave its disposal class or withdrew it (after-the-freeze item 10, as named here) | January | Done | `relaric-2` |
-| Deprecated notice for `shop` | January | Done | Released in 1.10.5 |
-| Contextual lens exports with the lens terms of specification v0.64.0 (28h) | February | In progress | `relaric-2` |
-| Next step of contextual discovery (28i) | February | Outstanding | |
-| Graph ideas for the explorer (after-the-freeze item 19) | February | Outstanding | |
-| Standard Dublin Core import through the dcterms crosswalk (#29) | February | Outstanding | |
-| Mimsy XG import, on top of the Dublin Core import (#28) | February | Waiting for a real Mimsy XG export | |
-| A review path for the five languages translated by machine in 1.8.0 | Not dated | Outstanding | |
-| The assistant over large collections (after-the-freeze item 9) | March, only if finished by 1 March | Outstanding | |
-| Removal of `shop` | 2.0.0 | Outstanding | |
-| Proof for 2.0.0 and its release | March | Outstanding | |
+| Item | Issue | Planned | Status | Where |
+| --- | --- | --- | --- | --- |
+| Drag and drop in the arrangement tree, with a keyboard Move on every unit (roadmap 25b) | [#30](https://github.com/openric/relaric/issues/30) | January | Done | `relaric-2` |
+| Bulk editing in a grid: cells edited by keyboard; find and replace, set, rename, sort; preview and undo (roadmap 25c) | [#31](https://github.com/openric/relaric/issues/31) | January | Done | `relaric-2` |
+| Show what is recorded but never shown: where a requested record stands; who classified it, marked it endangered, gave its disposal class or withdrew it (after-the-freeze item 10, as named here) | [#32](https://github.com/openric/relaric/issues/32) | January | Done | `relaric-2` |
+| Deprecated notice for `shop` | [#33](https://github.com/openric/relaric/issues/33) | January | Done | Released in 1.10.5 |
+| Contextual lens exports with the lens terms of specification v0.64.0 (28h) | [#34](https://github.com/openric/relaric/issues/34) | February | In progress | `relaric-2` |
+| Next step of contextual discovery (28i) | [#35](https://github.com/openric/relaric/issues/35) | February | Outstanding | |
+| Graph ideas for the explorer (after-the-freeze item 19) | [#36](https://github.com/openric/relaric/issues/36) | February | Outstanding | |
+| Standard Dublin Core import through the dcterms crosswalk | [#29](https://github.com/openric/relaric/issues/29) | February | Outstanding | |
+| Mimsy XG import, on top of the Dublin Core import | [#28](https://github.com/openric/relaric/issues/28) | February | Waiting for a real Mimsy XG export | |
+| A review path for the five languages translated by machine in 1.8.0 | [#37](https://github.com/openric/relaric/issues/37) | Not dated | Outstanding | |
+| The assistant over large collections (after-the-freeze item 9) | [#38](https://github.com/openric/relaric/issues/38) | March, only if finished by 1 March | Outstanding | |
+| Removal of `shop` | [#39](https://github.com/openric/relaric/issues/39) | 2.0.0 | Outstanding | |
+| Proof for 2.0.0 and its release | [#40](https://github.com/openric/relaric/issues/40) | March | Outstanding | |
 
 ## 1. The 1.10 line
 
