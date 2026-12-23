@@ -6,6 +6,7 @@
     @php($was = fn (string $key, array $now) => (array) (session()->hasOldInput() ? old($key, []) : $now))
     <h1>{{ $lens ? __('Revise the lens :title', ['title' => $lens->title]) : __('Make a lens') }}</h1>
     @if($errors->any())<div class="error" role="alert">@foreach($errors->all() as $e)<p>{{ $e }}</p>@endforeach</div>@endif
+    @foreach($notes as $note)<p role="status">{{ $note }}</p>@endforeach
     <form method="post" action="{{ $lens ? route('lenses.update', $lens) : route('lenses.store') }}">
         @csrf
         @if($lens)<input type="hidden" name="revision" value="{{ old('revision', $lens->current_revision) }}">@endif

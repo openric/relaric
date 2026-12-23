@@ -102,6 +102,14 @@ Once a lens is shared, anyone who may publish descriptions can revise it, take i
 
 Saving a change makes a new revision; earlier ones are kept. If someone else revised the lens while you had it open, yours is refused and you are asked to open it again.
 
+## Exchanging a lens
+
+**Download the definition (JSON)** on a lens you keep gives its rules as a file. Someone else, here or at another archive, imports it under **Lenses**, **Import a lens definition**: choose the file and a purpose. The file is checked like a new lens, and if it is not a lens or breaks a rule, it is refused with the reason.
+
+If it passes, it opens in the lens form, filled in, and nothing is saved until you save it. Only the rules come across. Who kept it, its address and who it was shared with stay behind; once saved, it is yours and private. A lens made for another catalogue names starting points and places that are not here: those you may not read here are left out, the form says how many, and you choose others before saving.
+
 ## For administrators
 
 **Admin, Settings, Lenses** lowers how many entities and relations one run may gather and how long it may take. The ceiling is 1,000 entities, 5,000 relations and 30 seconds, and a visitor always gets less: 300, 1,000 and 10.
+
+**A test corpus.** For trying lenses out, `php artisan relaric:cdkr-fixture --password=...` loads the synthetic corpus S1 of the OpenRiC contextual discovery methodology: a made-up university archive in two catalogues, with the cases a lens must get right (two people of one name, a reorganised department, a changed place name, competing claims, a cycle, restricted units in the middle of a path, and a result frozen and then embargoed). It runs only on a database whose name ends in `_dev`, `_devtest`, `_capacity` or `_cdkr`, never on a real one, and only once.

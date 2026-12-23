@@ -12,6 +12,17 @@
                 @if($definition = $p->labels->firstWhere('language', app()->getLocale())?->definition ?? $p->labels->firstWhere('language', 'en')?->definition)<span class="meta">{{ $definition }}</span>@endif</li>
         @endforeach
     </ul>
+    @if($errors->any())<div class="error" role="alert">@foreach($errors->all() as $e)<p>{{ $e }}</p>@endforeach</div>@endif
+    <form method="post" action="{{ route('lenses.import') }}" enctype="multipart/form-data">
+        @csrf
+        <h3>{{ __('Import a lens definition') }}</h3>
+        <p class="meta">{{ __('A lens downloaded as JSON, from here or from another catalogue. It is checked like a new lens and opened in the form to be looked over before it is saved.') }}</p>
+        <label for="import-file">{{ __('File (JSON)') }}</label>
+        <input type="file" id="import-file" name="file" accept=".json,application/json" required>
+        <label for="import-purpose">{{ __('Purpose') }}</label>
+        <select id="import-purpose" name="purpose">@foreach($purposes as $p)<option value="{{ $p->notation }}" @selected($p->notation === 'research')>{{ $p->label(\App\Support\Vocab::languages()) }}</option>@endforeach</select>
+        <button type="submit" class="button-secondary">{{ __('Import') }}</button>
+    </form>
     <h2>{{ __('Your lenses and those shared with you') }}</h2>
     @if($lenses->isEmpty())<p>{{ __('None yet.') }}</p>@else
     <table>

@@ -7816,5 +7816,12 @@
     "Sorted children by identifier": "Onderliggende eenhede volgens identifiseerder gesorteer",
     "the unit it should stand beside is not under that parent": "die eenheid waarlangs dit moet staan, is nie onder daardie ouer nie",
     "The :module module will be removed in RelaRiC :release. It works until then; plan to take its work elsewhere before you upgrade. MODULES.md gives the reason.": "Die :module-module word in RelaRiC :release verwyder. Dit werk tot dan; beplan om sy werk elders te doen voordat jy opgradeer. MODULES.md gee die rede.",
-    "As Linked Data:": "As gekoppelde data:"
+    "As Linked Data:": "As gekoppelde data:",
+    "Import a lens definition": "Voer 'n lensdefinisie in",
+    "A lens downloaded as JSON, from here or from another catalogue. It is checked like a new lens and opened in the form to be looked over before it is saved.": "'n Lens wat as JSON afgelaai is, van hier of uit 'n ander katalogus. Dit word soos 'n nuwe lens nagegaan en in die vorm oopgemaak om deurgekyk te word voordat dit gestoor word.",
+    "File (JSON)": "Lêer (JSON)",
+    "The file is not a lens definition in JSON.": "Die lêer is nie 'n lensdefinisie in JSON nie.",
+    "Read from :file. Nothing is kept until you save it, and nothing comes with it but the definition: it will be yours, and private.": "Gelees uit :file. Niks word gehou totdat u dit stoor nie, en niks kom saam behalwe die definisie nie: dit sal u s'n wees, en privaat.",
+    "It was made for another catalogue: :catalogue.": "Dit is vir 'n ander katalogus gemaak: :catalogue.",
+    ":seeds of its :all starting points and :places of its places are not in this catalogue, or you may not read them, and are left out. Choose others before you save it.": ":seeds van sy :all beginpunte en :places van sy plekke is nie in hierdie katalogus nie, of u mag hulle nie lees nie, en is weggelaat. Kies ander voordat u dit stoor."
 }

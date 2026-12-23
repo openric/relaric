@@ -64,6 +64,47 @@ class LensController extends Controller
         return $this->form($request, $definition, $preset ?? 'research', null);
     }
 
+    /**
+     * A lens definition from a JSON file, perhaps from another catalogue (28i): checked like a new lens and opened in the
+     * form to be looked over and saved. It carries no rights: no identifier, keeper or sharing comes with it, and what
+     * it starts from or names must be in this catalogue and readable by the one who imports it.
+     */
+    public function import(Request $request): View|RedirectResponse
+    {
+        $request->validate(['file' => ['required', 'file', 'max:256'], 'purpose' => ['required', 'string', 'max:40']]);
+        $purpose = in_array($request->input('purpose'), Vocab::notations('lens-purpose'), true) ? $request->input('purpose') : 'research';
+        $data = json_decode((string) file_get_contents($request->file('file')->getRealPath()), true);
+        if (! is_array($data) || array_is_list($data)) {
+            return back()->withErrors(['file' => __('The file is not a lens definition in JSON.')]);
+        }
+        $institution = $request->user()->institution;
+        $elsewhere = array_values(array_diff((array) ($data['catalogues'] ?? []), [$institution->base_iri]));
+        $data['catalogues'] = [$institution->base_iri];
+        try {
+            $definition = LensDefinition::parse($data, $institution)->data;
+        } catch (LensError $e) {
+            return back()->withErrors(['file' => $e->getMessage()]);
+        }
+        $reader = new LensReader($institution, $request->user());
+        $here = fn (array $iris) => array_values(array_intersect($iris, array_keys($reader->byIri($iris))));
+        $seeds = $here($definition['seeds']);
+        $places = $here($definition['spatial']['places'] ?? []);
+        $notes = [__('Read from :file. Nothing is kept until you save it, and nothing comes with it but the definition: it will be yours, and private.', ['file' => $request->file('file')->getClientOriginalName()])];
+        if ($elsewhere !== []) {
+            $notes[] = __('It was made for another catalogue: :catalogue.', ['catalogue' => implode(', ', $elsewhere)]);
+        }
+        if (count($seeds) !== count($definition['seeds']) || isset($definition['spatial']) && count($places) !== count($definition['spatial']['places'])) {
+            $notes[] = __(':seeds of its :all starting points and :places of its places are not in this catalogue, or you may not read them, and are left out. Choose others before you save it.',
+                ['seeds' => count($definition['seeds']) - count($seeds), 'all' => count($definition['seeds']), 'places' => count($definition['spatial']['places'] ?? []) - count($places)]);
+        }
+        $definition['seeds'] = $seeds;
+        if (isset($definition['spatial'])) {
+            $definition['spatial']['places'] = $places;
+        }
+
+        return $this->form($request, $definition, $purpose, null, $notes);
+    }
+
     public function edit(Request $request, Lens $lens): View
     {
         $this->mine($request, $lens);
@@ -408,7 +449,7 @@ class LensController extends Controller
             'direction' => $words('lens-direction', [$definition['direction']])[0] ?? '', 'kinds' => $words('assertion-kind', $definition['assertionKinds']), 'statuses' => $words('review-status', $definition['reviewStatuses'])];
     }
 
-    private function form(Request $request, array $definition, string $purpose, ?Lens $lens): View
+    private function form(Request $request, array $definition, string $purpose, ?Lens $lens, array $notes = []): View
     {
         $user = $request->user();
         $reader = new LensReader($user->institution, $user);
@@ -430,7 +471,7 @@ class LensController extends Controller
             'kinds' => $this->choices('assertion-kind'), 'statuses' => $this->choices('review-status'), 'query' => $query,
             'seeds' => array_map($name, $reader->byIri($chosen)), 'found' => $found->reject(fn ($e) => in_array($e->getAttribute('iri'), $chosen, true))->mapWithKeys(fn ($e) => [$e->getAttribute('iri') => $name($e)])->all(),
             'predicates' => collect(LensDefinition::predicates($user->institution_id))->map(fn ($p) => $p['phrase'])->sort()->all(),
-            'ceiling' => LensDefinition::kept(['limits' => []])->limits($user->institution, false)]);
+            'ceiling' => LensDefinition::kept(['limits' => []])->limits($user->institution, false), 'notes' => $notes]);
     }
 
     private function keep(Request $request, ?Lens $lens): RedirectResponse

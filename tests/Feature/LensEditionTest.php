@@ -32,6 +32,7 @@ use App\Support\Vocab;
 use App\Vocabulary\SkosImporter;
 use Illuminate\Database\QueryException;
 use Illuminate\Foundation\Testing\RefreshDatabase;
+use Illuminate\Http\UploadedFile;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Process;
 use Tests\TestCase;
@@ -302,5 +303,31 @@ class LensEditionTest extends TestCase
             $result = Process::run([$validator, '--allow-warnings', '-s', base_path("tests/Fixtures/openric-0.64.0/shapes/$shapes.shacl.ttl"), '-df', 'json-ld', '-sf', 'turtle', $data]);
             $this->assertTrue($result->successful(), "the lens export conforms to $shapes.shacl.ttl:\n".mb_substr($result->output().$result->errorOutput(), 0, 3000));
         }
+    }
+
+    /** Roadmap 28i: a lens definition imported from JSON is checked like a new lens and carries no rights. */
+    public function test_a_lens_definition_is_imported_from_json_and_carries_no_rights(): void
+    {
+        $lens = $this->lens('public');
+        $json = $this->actingAs($this->editor)->get(route('lenses.definition', $lens))->assertOk()->getContent();
+        $upload = fn (string $content) => $this->actingAs($this->reader)->post(route('lenses.import'), ['file' => UploadedFile::fake()->createWithContent('lens.json', $content), 'purpose' => 'research']);
+
+        // From this catalogue: opened in the form, filled in, nothing saved yet.
+        $count = Lens::count();
+        $upload($json)->assertOk()->assertSee('The council and its records')->assertSee('Read from lens.json')->assertSee(route('lenses.store'), false)->assertDontSee('another catalogue');
+        $this->assertSame($count, Lens::count());
+
+        // From another catalogue: its starting points are left out and named, and its keeper, identifier and sharing never come.
+        $foreign = json_decode($json, true);
+        $foreign['catalogues'] = ['https://elsewhere.example.org'];
+        $foreign['seeds'] = ['https://elsewhere.example.org/agent/0198f0c2-0000-7000-8000-000000000001', $this->council->iri];
+        $upload(json_encode($foreign))->assertOk()->assertSee('It was made for another catalogue: https://elsewhere.example.org.')
+            ->assertSee('1 of its 2 starting points and 0 of its places are not in this catalogue')->assertDontSee('elsewhere.example.org/agent/', false);
+
+        // Not a lens, or not a valid one: refused with the reason.
+        $this->from(route('lenses.index'));
+        $upload('[1, 2]')->assertRedirect(route('lenses.index'))->assertSessionHasErrors(['file' => 'The file is not a lens definition in JSON.']);
+        $upload(json_encode(['schemaVersion' => '1', 'title' => 'x', 'colour' => 'red']))->assertSessionHasErrors(['file' => 'A lens has no field colour.']);
+        $this->get(route('lenses.index'))->assertSee('Import a lens definition');
     }
 }

@@ -559,6 +559,7 @@ Route::middleware(['auth', 'active'])->group(function () {
         Route::get('/', [LensController::class, 'index'])->name('index');
         Route::get('/new', [LensController::class, 'create'])->name('create');
         Route::post('/', [LensController::class, 'store'])->middleware('throttle:30,1')->name('store');
+        Route::post('/import', [LensController::class, 'import'])->middleware('throttle:30,1')->name('import');
         Route::get('/{lens}', [LensController::class, 'show'])->name('show');
         Route::get('/{lens}/edit', [LensController::class, 'edit'])->name('edit');
         Route::post('/{lens}', [LensController::class, 'update'])->middleware('throttle:30,1')->name('update');
