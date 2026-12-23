@@ -299,10 +299,12 @@ class PublicCatalogueSqlTest extends TestCase
     public function test_a_long_list_is_counted_and_paged_in_the_database(): void
     {
         $fonds = $this->unit('Open fonds', level: 'fonds');
+        $items = [];
         foreach (range(1, 6) as $n) {
-            $this->unit("Item $n", $fonds);
+            $items[$n] = $this->unit("Item $n", $fonds);
         }
-        $this->embargo(RecordResource::where('parent_id', $fonds->id)->firstOrFail(), 'full');
+        // A named item: an unordered first() could be Item 3, which the search below must find (CI, 23 December 2026).
+        $this->embargo($items[1], 'full');
         $catalogue = new PublicCatalogue($this->institution);
 
         $this->assertSame(6, $catalogue->query('records')->count());
