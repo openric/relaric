@@ -33,6 +33,7 @@
                 <li>@include('clipboard._button', ['type' => 'records', 'id' => $record->id, 'inMenu' => true])</li>
                 <li>@include('favourites._button', ['entity' => $record, 'inMenu' => true])</li>
                 <li><a href="{{ route('records.tree', $record) }}">{{ __('Hierarchy') }}</a></li>
+                <li><a href="{{ route('records.grid', ['scope' => 'fonds', 'fonds' => $record->id]) }}">{{ __('Edit in a grid') }}</a></li>
                 <li><a href="{{ route('records.inventory', $record) }}">{{ __('Inventory') }}</a></li>
                 <li><a href="{{ route('records.finding-aid', $record) }}">{{ __('Finding aid') }}</a></li>
                 <li><a href="{{ route('records.print', $record) }}">{{ __('Print view') }}</a></li>

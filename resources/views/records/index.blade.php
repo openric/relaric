@@ -40,7 +40,7 @@
     @if($units->isEmpty())
         <p>{{ __($query !== '' ? 'No unit of description matches.' : 'No archival descriptions yet.') }}</p>
     @else
-        <p class="meta">{{ __(':count found.', ['count' => $units->total()]) }} <a href="{{ request()->fullUrlWithQuery(['format' => 'print', 'page' => null]) }}">{{ __('Print this list') }}</a> · <a href="{{ request()->fullUrlWithQuery(['format' => 'csv', 'page' => null]) }}">{{ __('Download this list as CSV') }}</a></p>
+        <p class="meta">{{ __(':count found.', ['count' => $units->total()]) }} <a href="{{ request()->fullUrlWithQuery(['format' => 'print', 'page' => null]) }}">{{ __('Print this list') }}</a> · <a href="{{ request()->fullUrlWithQuery(['format' => 'csv', 'page' => null]) }}">{{ __('Download this list as CSV') }}</a>@if(trim((string) request('q')) !== '') · <a href="{{ route('records.grid', ['scope' => 'search', 'q' => request('q')]) }}">{{ __('Edit these in a grid') }}</a>@endif</p>
         @php($meta = fn ($unit) => collect([$unit->level->label(\App\Support\Vocab::languages()), $unit->referenceCode(), $unit->described('dates-expressed', $lang) ?: $unit->dates->map->display()->filter()->join('; '), $unit->described('extent', $lang)])->filter()->join(' · '))
         @if($filters['view'] === 'table')
             <table><thead><tr>@if($thumbnails->isNotEmpty())<th scope="col">{{ __('Image') }}</th>@endif<th scope="col">{{ __('Title') }}</th><th scope="col">{{ __('Reference code') }}</th><th scope="col">{{ __('Level') }}</th><th scope="col">{{ __('Dates') }}</th><th scope="col">{{ __('Repository') }}</th></tr></thead><tbody>

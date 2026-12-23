@@ -15,7 +15,8 @@ class ReleaseControlTest extends TestCase
 {
     public function test_the_deploy_requires_every_job_of_the_workflow(): void
     {
-        preg_match_all('/^  [a-z-]+:\n    name: (.+)$/m', file_get_contents(base_path('.github/workflows/ci.yml')), $jobs);
+        // A job that runs only on a major-version branch (docs/roadmap-2.md) never runs for main, so the deploy cannot require it.
+        preg_match_all('/^  [a-z-]+:\n    name: (.+)\n(?!    if: github\.ref == \'refs\/heads\/relaric-[0-9]+\')/m', file_get_contents(base_path('.github/workflows/ci.yml')), $jobs);
         $this->assertCount(5, $jobs[1], 'the workflow\'s jobs');
         preg_match('/^REQUIRED_CHECKS=\((.+)\)$/m', file_get_contents(base_path('deploy/deploy.sh')), $line);
         preg_match_all('/"([^"]+)"/', $line[1] ?? '', $required);

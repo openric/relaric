@@ -120,3 +120,41 @@ test('a question is asked in Explore the graph with no mouse', async ({ page }) 
   await page.keyboard.press('Enter');
   await expect(page.locator('#explore-status')).toHaveText(/\d|Nothing/);
 });
+
+/** Sign in as the demonstration archivist by keyboard. */
+async function signIn(page: Page) {
+  await page.goto('/sign-in', { waitUntil: 'domcontentloaded' });
+  await tabTo(page, (el) => el.getAttribute('name') === 'email');
+  await page.keyboard.type('archivist@demo.invalid');
+  await tabTo(page, (el) => el.getAttribute('name') === 'password');
+  await page.keyboard.type(PASSWORD);
+  await enter(page);
+}
+
+// Roadmap 25b: every unit in the staff tree has a Move link, so no move needs dragging (WCAG 2.2 SC 2.5.7).
+test('a unit in the hierarchy is moved with no dragging', async ({ page }) => {
+  await signIn(page);
+  await page.goto('/records', { waitUntil: 'domcontentloaded' });
+  const record = await page.locator('main a[href*="/records/"]').evaluateAll((links) => links.map((a) => a.getAttribute('href') || '').find((h) => /\/records\/[0-9a-f-]{36}$/.test(h)));
+  await page.goto(record!, { waitUntil: 'domcontentloaded' });
+  await tabTo(page, (el) => el.classList.contains('tree-move'));
+  await enter(page);
+  expect(page.url(), 'the Move form opens').toMatch(/\/records\/[0-9a-f-]{36}\/move$/);
+});
+
+// Roadmap 25c: the grid as the ARIA grid pattern sets out - into it with Tab, along it with the arrows, a cell edited
+// with Enter and saved with Enter, with no mouse.
+test('a cell of the grid is edited with no mouse', async ({ page }) => {
+  await signIn(page);
+  await page.goto('/records/grid?scope=search&q=minutes&columns[]=identifier&columns[]=extent', { waitUntil: 'domcontentloaded' });
+  await tabTo(page, (el) => el.getAttribute('role') === 'gridcell');
+  await page.keyboard.press('ArrowRight');
+  expect(await page.evaluate(() => document.activeElement?.getAttribute('data-field')), 'the arrow moves along the row').toBe('extent');
+  await page.keyboard.press('Enter');
+  expect(await page.evaluate(() => document.activeElement?.tagName), 'Enter opens the cell').toBe('TEXTAREA');
+  await page.keyboard.press('Control+A');
+  await page.keyboard.type('2 volumes');
+  await page.keyboard.press('Enter');
+  await expect(page.locator('#grid-status')).toHaveText('Saved.');
+  expect(await page.evaluate(() => document.activeElement?.getAttribute('role')), 'the focus returns to the cell').toBe('gridcell');
+});

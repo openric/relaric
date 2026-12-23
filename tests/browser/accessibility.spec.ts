@@ -144,7 +144,9 @@ test.describe('Accessibility (WCAG 2.2 AA, automated), staff pages', () => {
     ['export', '/records/export'], ['offline catalogues', '/offline-catalogues'], ['search', '/search?q=minutes'],
     // openric/workspace#16: the staff areas the scan left out.
     ['accessions', '/accessions'], ['new accession', '/accessions/new'], ['settings', '/settings'], ['watermark settings', '/settings/watermark'],
-    ['dropdowns', '/admin/dropdowns'], ['reading room desk', '/reading-room/desk'], ['researchers', '/reading-room/researchers']]) {
+    ['dropdowns', '/admin/dropdowns'], ['reading room desk', '/reading-room/desk'], ['researchers', '/reading-room/researchers'],
+    // Roadmap 25c: the grid over a search.
+    ['grid', '/records/grid?scope=search&q=minutes']]) {
     test(`staff ${name} has no new critical or serious violations`, async ({ page }) => {
       await page.goto(url, { waitUntil: 'domcontentloaded' });
       expect(await scan(page, `staff ${name}`)).toEqual([]);

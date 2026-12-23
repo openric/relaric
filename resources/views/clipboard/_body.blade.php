@@ -23,6 +23,7 @@
     <p>
         <form method="post" action="{{ route('clipboard.save') }}" style="display: inline">@csrf<button type="submit">{{ __('Save the clipboard') }}</button></form>
         <a href="{{ route('clipboard.export') }}" style="margin: 0 1rem">{{ __('Export as CSV') }}</a>
+        @auth @if($rows->firstWhere('type', 'records'))<a href="{{ route('records.grid', ['scope' => 'clipboard']) }}" style="margin-right: 1rem">{{ __('Edit its descriptions in a grid') }}</a>@endif @endauth
         <form method="post" action="{{ route('clipboard.clear') }}" style="display: inline">@csrf<button type="submit" aria-pressed="false">{{ __('Empty the clipboard') }}</button></form>
     </p>
 @endif

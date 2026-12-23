@@ -53,6 +53,7 @@ use App\Http\Controllers\FederationController;
 use App\Http\Controllers\FeedbackController;
 use App\Http\Controllers\FormatController;
 use App\Http\Controllers\FunctionsDocsController;
+use App\Http\Controllers\GridController;
 use App\Http\Controllers\HelpController;
 use App\Http\Controllers\HeritageController;
 use App\Http\Controllers\HistoryController;
@@ -490,6 +491,11 @@ Route::middleware(['auth', 'active'])->group(function () {
         Route::get('/', [RecordController::class, 'index'])->name('index');
         Route::get('/new', [RecordController::class, 'create'])->name('create');
         Route::get('/export', [ExportController::class, 'everything'])->name('export-all');
+        // The grid and its bulk edits (roadmap 25c).
+        Route::get('/grid', [GridController::class, 'show'])->name('grid');
+        Route::post('/grid/cell', [GridController::class, 'cell'])->name('grid.cell');
+        Route::post('/grid/bulk', [GridController::class, 'bulk'])->name('grid.bulk');
+        Route::post('/grid/bulk/{bulk}/undo', [GridController::class, 'undo'])->name('grid.undo');
         Route::post('/browse-settings', [RecordController::class, 'browseSettings'])->name('browse-settings');
         Route::get('/{record}/translate', [TranslationController::class, 'form'])->name('translate')->whereUuid('record');
         Route::post('/{record}/translate', [TranslationController::class, 'start'])->name('translate.start')->whereUuid('record');
