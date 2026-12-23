@@ -142,6 +142,7 @@
         /* Messages: openric.org's callouts. */
         [role="status"] { padding: .75rem 1rem; background: var(--ok-bg); color: var(--ok); border-left: 3px solid var(--oric-live); border-radius: 0 var(--radius) var(--radius) 0; }
         .error { color: var(--error); }
+        .notice-deprecated { border: 1px solid var(--line); border-left: 4px solid var(--accent); padding: .6rem 1rem; margin: 0 0 1rem; }
         div.error[role="alert"], p.error[role="alert"] { padding: .75rem 1rem; background: var(--error-bg); border-left: 3px solid var(--oric-danger); border-radius: 0 var(--radius) var(--radius) 0; }
         div.error[role="alert"] p { margin: .2rem 0; }
 
