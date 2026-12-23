@@ -7,7 +7,7 @@
 //
 // Reads oai_dc (one record, or an OAI-PMH answer of many), any XML whose records are elements holding dc: or dcterms:
 // elements (simple or qualified Dublin Core), and a CSV whose headings are Dublin Core terms (title, dc:title, dc.title,
-// dcterms:title), several values in one cell divided by |. The fifteen elements of dc: are read as the dcterms: terms
+// dcterms:title), several values in one cell divided by |; or a ZIP of such files. The fifteen elements of dc: are read as the dcterms: terms
 // of the same name, as DCMI defines them.
 //
 // The crosswalk is a pinned copy (resources/crosswalks), named by the specification release it came with. For each
@@ -55,7 +55,12 @@ final class DublinCoreReader
     public function read(string $content, string $language, Report $report): array
     {
         $this->report = $report;
-        $records = str_starts_with(ltrim($content), '<') ? $this->xmlRecords($content) : $this->csvRecords($content);
+        $records = [];
+        foreach (self::files($content) as [$where, $file]) {
+            foreach (str_starts_with(ltrim($file), '<') ? $this->xmlRecords($file) : $this->csvRecords($file) as [$location, $values]) {
+                $records[] = [$where.$location, $values];
+            }
+        }
         if ($records === []) {
             throw new InvalidArgumentException(__('The file holds no Dublin Core: no element of dc: or dcterms:, and no column named by a Dublin Core term.'));
         }
@@ -65,6 +70,20 @@ final class DublinCoreReader
         }
 
         return $drafts;
+    }
+
+    /**
+     * The files of an import: one, or those of a ZIP, which the upload keeps as a JSON list of names and contents.
+     *
+     * @return list<array{0: string, 1: string}> the place to name in the report, and the file
+     */
+    public static function files(string $content): array
+    {
+        if (! str_starts_with(ltrim($content), '[')) {
+            return [['', $content]];
+        }
+
+        return array_map(fn (array $file) => [$file['name'].', ', (string) $file['content']], json_decode($content, true, 512, JSON_THROW_ON_ERROR));
     }
 
     /** @return array<string, list<array{match: string, target: string}>> */

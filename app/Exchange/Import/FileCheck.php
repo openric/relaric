@@ -36,7 +36,7 @@ final class FileCheck
         $this->total = 0;
         $standards = match ($format) {
             'ead' => [$this->xml($content, 'ead', '')],
-            'dublin-core' => [$this->dublinCore($content)],
+            'dublin-core' => array_map(fn (array $file) => $this->dublinCore($file[1], $file[0]), DublinCoreReader::files($content)),
             'eac-cpf', 'eac-f' => $this->files($content, $format),
             'csv' => [$this->table($content, 'title', 'AtoM ISAD(G) CSV')],
             'authority-csv' => [$this->table($content, 'authorizedFormOfName', 'AtoM ISAAR(CPF) CSV')],
@@ -120,13 +120,13 @@ final class FileCheck
      * Dublin Core (openric/relaric#29): each oai_dc record against OAI's oai_dc.xsd, and each record of other XML against
      * DCMI's qualified DC container, which takes the elements of dc: and dcterms:. A CSV is checked for Dublin Core headings.
      */
-    private function dublinCore(string $content): string
+    private function dublinCore(string $content, string $where): string
     {
         if (! str_starts_with(ltrim($content), '<')) {
             $header = str_getcsv(strtok(preg_replace('/^\xEF\xBB\xBF/', '', $content) ?: '', "\r\n") ?: '', ',', '"', '');
             $terms = array_filter($header, fn ($h) => isset(DublinCoreReader::crosswalk()[(string) preg_replace('/^(dcterms|dc)[:.]/i', '', trim((string) $h))]));
             if ($terms === []) {
-                $this->add('No heading is a Dublin Core term', 'row 1');
+                $this->add('No heading is a Dublin Core term', $where.'row 1');
             }
 
             return 'Dublin Core terms (CSV headings)';
@@ -137,7 +137,7 @@ final class FileCheck
         try {
             $document = new DOMDocument;
             if (! $document->loadXML($content, LIBXML_NONET)) {
-                $this->collect('');
+                $this->collect($where);
 
                 return 'Dublin Core';
             }
@@ -159,7 +159,7 @@ final class FileCheck
                     $one->schemaValidate($schemas.'qualifieddc.xsd');
                 }
                 foreach (libxml_get_errors() as $error) {
-                    $this->add(rtrim(preg_replace('/\{[^{}\s]*\}/', '', trim($error->message)), '.'), 'record '.($n + 1).', line '.$record->getLineNo());
+                    $this->add(rtrim(preg_replace('/\{[^{}\s]*\}/', '', trim($error->message)), '.'), $where.'record '.($n + 1).', line '.$record->getLineNo());
                 }
             }
 

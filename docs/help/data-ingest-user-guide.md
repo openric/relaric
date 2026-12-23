@@ -23,7 +23,7 @@ The screens are under **Import and export**, **Imports** (`/imports`).
 | EAC-CPF, one file or a ZIP of files | Authority records |
 | EAC-F, one file or a ZIP of files | Activities |
 | RiC-O in JSON-LD, Turtle or RDF/XML | Records, with the authority records and repositories the file describes |
-| Dublin Core: oai_dc (one record or an OAI-PMH answer), simple or qualified DC XML, or a CSV of Dublin Core columns | Archival descriptions, each element read through the OpenRiC crosswalk |
+| Dublin Core: oai_dc (one record or an OAI-PMH answer), simple or qualified DC XML, one file or a ZIP of files, or a CSV of Dublin Core columns | Archival descriptions, each element read through the OpenRiC crosswalk |
 
 A CSV import also reads an Excel or OpenDocument spreadsheet, as its first sheet, and a ZIP holding one CSV or spreadsheet together with the files its rows name in `digitalObjectPath`, which come in as the records' digital copies. A file may be up to 20 MB, in UTF-8.
 

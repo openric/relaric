@@ -87,8 +87,8 @@ class ImportController extends Controller
         } else {
             $content = (string) file_get_contents($request->file('file')->getRealPath());
         }
-        // EAC-CPF and EAC-F come one record to a file: a ZIP of them is kept as the list of its XML files (phase 11a).
-        if (in_array($data['format'], ['eac-cpf', 'eac-f'], true) && str_starts_with($content, "PK\x03\x04")) {
+        // EAC-CPF and EAC-F come one record to a file, and Dublin Core often does: a ZIP of them is kept as the list of its XML files (phase 11a, #29).
+        if (in_array($data['format'], ['eac-cpf', 'eac-f', 'dublin-core'], true) && str_starts_with($content, "PK\x03\x04")) {
             try {
                 $content = ImportService::unzip($request->file('file')->getRealPath());
             } catch (\InvalidArgumentException $e) {

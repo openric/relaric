@@ -123,6 +123,24 @@ class DublinCoreImportTest extends TestCase
         $this->assertSame(2, RecordResource::where('institution_id', $this->institution->id)->count());
     }
 
+    public function test_a_zip_of_dublin_core_files(): void
+    {
+        $path = tempnam(sys_get_temp_dir(), 'dc');
+        $zip = new \ZipArchive;
+        $zip->open($path, \ZipArchive::OVERWRITE);
+        foreach (['Diaries', 'Ledgers'] as $title) {
+            $zip->addFromString(strtolower($title).'.xml', '<oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/"><dc:title>'.$title.'</dc:title><dc:identifier>'.$title.'-1</dc:identifier></oai_dc:dc>');
+        }
+        $zip->addFromString('readme.txt', 'not read');
+        $zip->close();
+        $import = $this->import('records.zip', (string) file_get_contents($path));
+        unlink($path);
+        $this->assertSame(0, $import->report['check']['total']);
+        $this->get(route('records.show', $this->unit('Diaries')))->assertOk()->assertSee('Diaries-1');
+        $this->get(route('records.show', $this->unit('Ledgers')))->assertOk()->assertSee('Ledgers-1');
+        $this->get(route('imports.show', $import))->assertSee('diaries.xml, record 1');
+    }
+
     public function test_relarics_own_oai_dc_is_read_back(): void
     {
         $records = app(RecordService::class);
