@@ -24,7 +24,7 @@
     <script nonce="{{ \Illuminate\Support\Facades\Vite::cspNonce() }}">
     (() => {
         const words = {{ \Illuminate\Support\Js::from([
-            'against' => __('Checked against :standard.', ['standard' => 'OpenRiC 0.63.0, RiC-O 1.1']), 'valid' => __('The file is valid: no problems were found.'),
+            'against' => __('Checked against :standard.', ['standard' => 'OpenRiC 0.64.0, RiC-O 1.1']), 'valid' => __('The file is valid: no problems were found.'),
             'found' => __('Problems found: :count.'), 'none' => __('No RiC entities were found in the file, so there was nothing to check.'), 'failed' => __('The file could not be checked: :error'),
             'unknown' => __('Not a term of RiC-O 1.1'), 'places' => __('Places: :count'), 'unnamed' => __('An entity without an identifier'),
             'Violation' => __('Problems'), 'Warning' => __('Recommended, but missing'), 'Info' => __('Could be added, where known'),
@@ -61,7 +61,7 @@
                 list(words[severity], kinds);
             }
         };
-        const worker = new Worker({{ \Illuminate\Support\Js::from(asset('vendor/openric-validator/0.63.0/validate-worker.js')) }});
+        const worker = new Worker({{ \Illuminate\Support\Js::from(asset('vendor/openric-validator/0.64.0/validate-worker.js')) }});
         worker.onmessage = ({ data }) => { data.error ? failed(data.error) : show(data.report); worker.terminate(); };
         worker.onerror = () => failed('');
         fetch({{ \Illuminate\Support\Js::from(route('imports.file', $import)) }}, { credentials: 'same-origin' }).then(answer => { if (!answer.ok) throw new Error(answer.status); return answer.text(); })

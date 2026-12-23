@@ -9,7 +9,7 @@ return [
 
     // The OpenRiC specification release this build implements (ADR 0003, rule 1;
     // conformance/README.md). Raised only together with the conformance matrix.
-    'openric_spec_version' => '0.63.0',
+    'openric_spec_version' => '0.64.0',
 
     // The most authority records or activities an export of them all writes while the person waits; more are written by
     // a background job (App\Exchange\ContextPackage).

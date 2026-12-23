@@ -315,7 +315,7 @@ class ImportTest extends TestCase
         $this->get("/imports/{$import->id}")->assertOk()->assertSee('openric-validator');
         $this->assertSame($import->content, $this->get("/imports/{$import->id}/file")->assertOk()->assertHeader('X-Content-Type-Options', 'nosniff')->getContent());
         foreach (['validate-worker.js', 'openric.shacl.ttl', 'ric-o-1.1-terms.json'] as $file) {
-            $this->assertFileExists(public_path('vendor/openric-validator/0.63.0/'.$file));
+            $this->assertFileExists(public_path('vendor/openric-validator/0.64.0/'.$file));
         }
     }
 

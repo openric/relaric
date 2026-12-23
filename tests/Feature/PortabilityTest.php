@@ -222,7 +222,7 @@ class PortabilityTest extends TestCase
     public function test_the_dataset_descriptor_and_the_change_feed(): void
     {
         $response = $this->get(self::API.'/dataset')->assertOk();
-        $result = (new Validator)->validate(json_decode($response->getContent()), file_get_contents(base_path('tests/Fixtures/openric-0.63.0/dataset.schema.json')));
+        $result = (new Validator)->validate(json_decode($response->getContent()), file_get_contents(base_path('tests/Fixtures/openric-0.64.0/dataset.schema.json')));
         $this->assertTrue($result->isValid(), json_encode($result->isValid() ? [] : (new ErrorFormatter)->format($result->error())));
         $dataset = $response->json();
         $this->assertSame(['application/ld+json', 'application/ld+json', 'text/turtle', 'application/rdf+xml', 'application/xml'], array_column($dataset['dcat:distribution'], 'dcat:mediaType'));
@@ -234,7 +234,7 @@ class PortabilityTest extends TestCase
 
         $feed = $this->get(self::API.'/changelog')->assertOk()->json();
         $this->assertSame(['dataset_version', 'openric_spec_version', 'pinned_standards', 'governance_pin', 'deprecated_entities', 'changes'], array_keys($feed));
-        $this->assertSame('0.63.0', $feed['openric_spec_version']);
+        $this->assertSame('0.64.0', $feed['openric_spec_version']);
         $versions = array_column($feed['changes'], 'version');
         $newestFirst = $versions;
         usort($newestFirst, fn ($a, $b) => version_compare($b, $a));
