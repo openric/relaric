@@ -48,7 +48,7 @@ An address of a module that is not offered answers 404, as if it did not exist. 
 
 ## Deprecated
 
-A deprecated module still works as a Preview module, and is removed in the release named here (docs/roadmap-next.md, approved by Dr Johan Pieterse on 23 December 2026).
+A deprecated module still works as a Preview module, and is removed in the release named here (docs/roadmap-2.md, approved by Dr Johan Pieterse on 23 December 2026).
 
 | `RELARIC_MODULES` name | Removed in | Why |
 |---|---|---|

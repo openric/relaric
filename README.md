@@ -48,7 +48,7 @@ AGPL-3.0-or-later; see [LICENSE](LICENSE). Third-party code that comes with Hera
 
 ## Wishes
 
-Something RelaRiC does not do yet? Ask with the [Wish form](https://github.com/openric/relaric/issues/new?template=wish.yml). Every wish goes on the [wish list](https://github.com/openric/relaric/issues?q=is%3Aopen+label%3Awishlist), where others can add their support, and is sorted against the [roadmap](docs/roadmap-next.md). A fault is a plain issue; a security problem goes by [SECURITY.md](SECURITY.md).
+Something RelaRiC does not do yet? Ask with the [Wish form](https://github.com/openric/relaric/issues/new?template=wish.yml). Every wish goes on the [wish list](https://github.com/openric/relaric/issues?q=is%3Aopen+label%3Awishlist), where others can add their support, and is sorted against the [roadmap](docs/roadmap-2.md). A fault is a plain issue; a security problem goes by [SECURITY.md](SECURITY.md).
 
 ## Contact
 
