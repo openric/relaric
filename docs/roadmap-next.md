@@ -36,7 +36,10 @@ The rule "anything an installation already uses stays on" holds: no institution 
 
 ### Future (2.0)
 
-What `next` builds is listed in section 2. Beyond it, and not in 2.0.0: the rest of phase 21 (GLAM domains, parked on 9 November 2026), the Heratio migration check (phase 4, parked on 27 October 2026), a marketplace, and C2PA.
+What `next` builds is listed in section 2. Beyond it, and not in 2.0.0:
+
+- **GLAM and DAM, in releases after 2.0.0** (Dr Johan Pieterse, 23 December 2026). The gallery, library, museum and digital asset management parts are to be added in later releases, copied from Heratio as the archives functions were, each on RiC with its own module switch. This takes up the rest of phase 21 (parked on 9 November 2026). Each GLAM or DAM release gets its own plan and approval.
+- The Heratio migration check (phase 4, parked on 27 October 2026), a marketplace, and C2PA.
 
 ## 2. The road to 2.0.0, January to March 2027
 
@@ -62,7 +65,7 @@ The world plan's advice stands: a week of evidence is worth more than a week of 
 
 ### Mimsy XG: whom it serves
 
-Mimsy XG is a museum collections system, and Axiell ends its support on 31 December 2026. Its museum users, and their objects, are Heratio's market, not RelaRiC's. RelaRiC's share is the archives some of those institutions keep in Mimsy XG beside their objects: an institution that wants a dedicated, RiC-native archival system for those holdings when it leaves Mimsy XG. The import therefore takes archival records, and reports objects as left out, naming them so they can go to a museum system. Whether Mimsy XG exports carry Dublin Core, and how they mark archives apart from objects, is the first thing #28 must find out.
+Mimsy XG is a museum collections system, and Axiell ends its support on 31 December 2026. Its museum users, and their objects, are Heratio's market today. RelaRiC's share in 2.0.0 is the archives some of those institutions keep in Mimsy XG beside their objects: an institution that wants a dedicated, RiC-native archival system for those holdings when it leaves Mimsy XG. The 2.0.0 import therefore takes archival records, and reports objects as left out, naming them. When the museum part comes in a release after 2.0.0, the same import is extended to take the objects. Whether Mimsy XG exports carry Dublin Core, and how they mark archives apart from objects, is the first thing #28 must find out.
 
 ### Kept on main, not on next
 
