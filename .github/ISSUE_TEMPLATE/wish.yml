@@ -7,7 +7,7 @@ body:
     attributes:
       value: |
         Thank you. Every wish lands on the [wish list](https://github.com/openric/relaric/issues?q=is%3Aopen+label%3Awishlist), where anyone can add a thumbs-up reaction to show they want it too.
-        Wishes are read and sorted against the [roadmap](https://github.com/openric/relaric/blob/main/docs/roadmap-next.md). One that fits is planned into a release; one that does not stays on the list. Nothing here is a promise or a date.
+        Wishes are read and sorted against the [roadmap](https://github.com/openric/relaric/blob/main/docs/roadmap-2.md). One that fits is planned into a release; one that does not stays on the list. Nothing here is a promise or a date.
         A fault in something RelaRiC already does is a bug, not a wish: use a plain issue. A security problem goes by [SECURITY.md](https://github.com/openric/relaric/blob/main/SECURITY.md), never here.
         Please leave out names of people and anything confidential: this repository is public.
   - type: textarea

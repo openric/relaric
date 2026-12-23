@@ -1,8 +1,8 @@
 # RelaRiC: the 1.10 line and the road to 2.0.0
 
-**Status: approved by Dr Johan Pieterse on 23 December 2026, with `3d` kept as Preview.** The features listed under "In scope" may be built on `next` without a separate approval for each; anything not listed still needs his yes.
+**Status: approved by Dr Johan Pieterse on 23 December 2026, with `3d` kept as Preview.** The features listed under "In scope" may be built on `relaric-2` without a separate approval for each; anything not listed still needs his yes.
 
-This follows his decision of 23 December 2026: stop at the current version, keep `main` as the stable line, and do all new work on a branch `next` that is released at the end of March 2027 as RelaRiC 2.0.0.
+This follows his decision of 23 December 2026: stop at the current version, keep `main` as the stable line, and do all new work on a branch `relaric-2` (called `next` until 23 December 2026) that is released at the end of March 2027 as RelaRiC 2.0.0.
 
 ## 1. The 1.10 line
 
@@ -36,7 +36,7 @@ The rule "anything an installation already uses stays on" holds: no institution 
 
 ### Future (2.0)
 
-What `next` builds is listed in section 2. Beyond it, and not in 2.0.0:
+What `relaric-2` builds is listed in section 2. Beyond it, and not in 2.0.0:
 
 - **GLAM and DAM, in releases after 2.0.0** (Dr Johan Pieterse, 23 December 2026). The gallery, library, museum and digital asset management parts are to be added in later releases, copied from Heratio as the archives functions were, each on RiC with its own module switch. This takes up the rest of phase 21 (parked on 9 November 2026). Each GLAM or DAM release gets its own plan and approval.
 - The Heratio migration check (phase 4, parked on 27 October 2026), a marketplace, and C2PA.
@@ -47,12 +47,12 @@ The world plan's advice stands: a week of evidence is worth more than a week of 
 
 | Month | Objectives | Done when |
 |---|---|---|
-| Late December 2026 | Approval of this plan. Then `next` is created from `main`, its `VERSION` set to 2.0.0-dev, and the tooling of section 4 put in. | `next` exists, CI passes on it, and the merge-forward check runs |
-| January 2027 | Working with the tree and the grid: drag and drop in the arrangement tree (roadmap 25b) and bulk editing in the grid, after Heratio's (25c). Show what is recorded but never shown (after-the-freeze item 10): where a requested record now stands, and who classified it, marked it endangered, gave its disposal class or deprecated it. The Deprecated notice for `shop`. | Each with its tests and help, on `next`, CI green |
+| Late December 2026 | Approval of this plan. Then `relaric-2` is created from `main`, its `VERSION` set to 2.0.0-dev, and the tooling of section 4 put in. | `relaric-2` exists, CI passes on it, and the merge-forward check runs |
+| January 2027 | Working with the tree and the grid: drag and drop in the arrangement tree (roadmap 25b) and bulk editing in the grid, after Heratio's (25c). Show what is recorded but never shown (after-the-freeze item 10): where a requested record now stands, and who classified it, marked it endangered, gave its disposal class or deprecated it. The Deprecated notice for `shop`. | Each with its tests and help, on `relaric-2`, CI green |
 | February 2027 | Import from Dublin Core and from Mimsy XG through the OpenRiC dcterms crosswalk (#28), once a real Mimsy XG export is in hand. Contextual lenses: their exports with the lens terms of specification v0.64.0 (the rest of 28h) and the next step of contextual discovery (28i). Graph ideas for the explorer (after-the-freeze item 19). | Each with its tests and help; the lens exports pass the specification's shapes |
 | March 2027 | No new features after 1 March. The assistant over large collections (after-the-freeze item 9) only if it is finished by then. Proof for 2.0.0: the full suite, the specification's probe at its current version, a timed restore, a capacity measurement, a security pass over everything new since 1.10, the automated accessibility scan, the upgrade from 1.10 to 2.0.0 run on a copy of the demonstration, and the help brought up to date. Release at the end of the month. | 2.0.0 released, with a conformance report, and the demonstration upgraded |
 
-: Monthly objectives for next
+: Monthly objectives for relaric-2
 
 ### In scope
 
@@ -67,7 +67,7 @@ The world plan's advice stands: a week of evidence is worth more than a week of 
 
 Mimsy XG is a museum collections system, and Axiell ends its support on 31 December 2026. Its museum users, and their objects, are Heratio's market today. RelaRiC's share in 2.0.0 is the archives some of those institutions keep in Mimsy XG beside their objects: an institution that wants a dedicated, RiC-native archival system for those holdings when it leaves Mimsy XG. The 2.0.0 import therefore takes archival records, and reports objects as left out, naming them. When the museum part comes in a release after 2.0.0, the same import is extended to take the objects. Whether Mimsy XG exports carry Dublin Core, and how they mark archives apart from objects, is the first thing #28 must find out.
 
-### Kept on main, not on next
+### Kept on main, not on relaric-2
 
 RelaRiC also moves when the RiC programme releases something: support for RiC-O 1.2 (its activity-type and language terms) is conformance work on `main` when 1.2 is published, and is merged forward. The same holds for any new OpenRiC specification release. #25 (the screen reader test of the main tasks) stays on `main`.
 
@@ -76,7 +76,7 @@ RelaRiC also moves when the RiC programme releases something: support for RiC-O 
 | Risk | What reduces it |
 |---|---|
 | Too much: the list is wide for one quarter | March takes no new features; anything not done by 1 March moves past 2.0.0 rather than delaying it |
-| `main` and `next` drift apart | The merge-forward rule of section 3, checked by CI on `next` |
+| `main` and `relaric-2` drift apart | The merge-forward rule of section 3, checked by CI on `relaric-2` |
 | No Mimsy XG export arrives in time | #28 is built against Dublin Core first; the Mimsy mapping follows the export, or moves past 2.0.0 |
 | Evidence one release behind | March is for proof, and 2.0.0 ships with its own conformance report, restore time and capacity figures |
 | No outside proof: no outside installer, archivist or security tester is on record | Approaching outside people is Dr Pieterse's to do; the installer and tester packs are ready |
@@ -85,30 +85,39 @@ RelaRiC also moves when the RiC programme releases something: support for RiC-O 
 
 : Risks to 2.0.0
 
-## 3. Merging main into next
+## 3. Merging main into relaric-2
 
-- **Every commit on `main` is merged into `next` the same day**, once `main`'s CI has passed: `git merge main` on `next`, never a rebase or a cherry-pick, so the history shows each fix arriving.
-- **`next` is never merged into `main` before 2.0.0.** Nothing from `next` reaches the demonstration or an institution before then.
-- **Conflicts are settled on `next`.** When a fix on `main` touches code `next` has changed, the fix is redone there in the merge commit, with its test.
-- **Migrations keep their order.** A migration added on `main` keeps its date, so it runs before `next`'s newer migrations on an upgrade.
-- **CI on `next` fails when `main` has a commit `next` lacks**, so a missed merge is seen within a day.
-- **At 2.0.0** `main` is merged into `next` a last time, then `next` into `main` as a fast forward, and 2.0.0 is released from `main`. A branch `release-1.10` is kept from the last 1.10 tag for any installation still on 1.10, for security fixes only, until the end of June 2027.
+- **Every commit on `main` is merged into `relaric-2` the same day**, once `main`'s CI has passed: `git merge main` on `relaric-2`, never a rebase or a cherry-pick, so the history shows each fix arriving.
+- **`relaric-2` is never merged into `main` before 2.0.0.** Nothing from `relaric-2` reaches the demonstration or an institution before then.
+- **Conflicts are settled on `relaric-2`.** When a fix on `main` touches code `relaric-2` has changed, the fix is redone there in the merge commit, with its test.
+- **Migrations keep their order.** A migration added on `main` keeps its date, so it runs before `relaric-2`'s newer migrations on an upgrade.
+- **CI on `relaric-2` fails when `main` has a commit `relaric-2` lacks**, so a missed merge is seen within a day.
+- **At 2.0.0** `main` is merged into `relaric-2` a last time, then `relaric-2` into `main` as a fast forward, and 2.0.0 is released from `main`. A branch `release-1.10` is kept from the last 1.10 tag for any installation still on 1.10, for security fixes only, until the end of June 2027.
 
 ## 4. Tooling
 
-Changes to RelaRiC's own files, made on `next` (or on `main` where they guard `main`) once this plan is approved:
+Changes to RelaRiC's own files, made on `relaric-2` (or on `main` where they guard `main`) once this plan is approved:
 
-- **CI:** a job on `next` that fails when `origin/main` is not an ancestor of `next` (section 3).
-- **`bin/release`:** it already releases only from `main`. It gains a refusal of any `VERSION` whose major number is not 1 until 2.0.0 is approved, so `next` cannot reach the demonstration by an early merge.
+- **CI:** a job on `relaric-2` that fails when `origin/main` is not an ancestor of `relaric-2` (section 3).
+- **`bin/release`:** it already releases only from `main`. It gains a refusal of any `VERSION` whose major number is not 1 until 2.0.0 is approved, so `relaric-2` cannot reach the demonstration by an early merge.
 - **`MODULES.md` and `app/Support/Modules.php`:** "Experimental" becomes "Preview", and a list of Deprecated modules with the release that removes them, shown on their admin pages.
-- **`VERSION` on `next`:** 2.0.0-dev, so a build of `next` can never be taken for a release.
+- **`VERSION` on `relaric-2`:** 2.0.0-dev, so a build of `relaric-2` can never be taken for a release.
 
-**Shared workbench tooling: no change proposed.** `release-freeze-check` gates releases, and `next` makes none before 2.0.0, so it needs no branch awareness now. For 2.0.0 the freeze is lifted for that one release, as for any feature release under the freeze. If that is not wanted, a branch-aware check is a change to shared tooling and needs Dr Pieterse's yes first.
+**Shared workbench tooling: no change proposed.** `release-freeze-check` gates releases, and `relaric-2` makes none before 2.0.0, so it needs no branch awareness now. For 2.0.0 the freeze is lifted for that one release, as for any feature release under the freeze. If that is not wanted, a branch-aware check is a change to shared tooling and needs Dr Pieterse's yes first.
 
-## 5. Wishes
+## 5. Fewer major versions
 
-Anyone can ask for something RelaRiC does not do yet with the **Wish** form on GitHub ([new wish](https://github.com/openric/relaric/issues/new?template=wish.yml)); it lands on the [wish list](https://github.com/openric/relaric/issues?q=is%3Aopen+label%3Awishlist), labelled `wishlist`, where others can add their support. Wishes are sorted against this roadmap: one that is already in scope is linked to its item and built on `next`; one that is not stays on the list until Dr Pieterse adds it to a roadmap. A wish is never a promise or a date.
+Dr Pieterse decided on 23 December 2026 that RelaRiC should have fewer major versions in future.
 
-## 6. What approval covers
+- **A major version only when something is taken away or stops working as before:** a module removed (as `shop` is in 2.0.0), a change to the API or the import and export formats that breaks existing use, or a database change that cannot be undone. New features never make a major version by themselves.
+- **New features after 2.0.0 come in minor releases** (2.1, 2.2 and so on), switched off as Preview until they are ready. GLAM and DAM therefore arrive in 2.x, not as 3.0.0.
+- **Removals are gathered:** each is announced as Deprecated at least one minor release ahead, and they are made together, so a major version comes rarely, at most once a year.
+- **Branches on GitHub:** only `main` and the branch of the major version in progress, named for the product and that version (`relaric-2` now, `relaric-3` only when one is approved). Work in progress lives in local branches or pull requests and is deleted once merged. Older branches were kept on 23 December 2026 under `refs/archive/`, which GitHub does not list. After 2.0.0 is released, `relaric-2` is deleted.
 
-Approving this plan approves: creating `next`; building the items under "In scope" on it; the tooling changes in section 4; the Preview wording; and marking `shop` Deprecated. It does not approve releasing 2.0.0 (that is approved when it is ready), any item not listed, or any change to shared workbench tooling. `3d` is kept.
+## 6. Wishes
+
+Anyone can ask for something RelaRiC does not do yet with the **Wish** form on GitHub ([new wish](https://github.com/openric/relaric/issues/new?template=wish.yml)); it lands on the [wish list](https://github.com/openric/relaric/issues?q=is%3Aopen+label%3Awishlist), labelled `wishlist`, where others can add their support. Wishes are sorted against this roadmap: one that is already in scope is linked to its item and built on `relaric-2`; one that is not stays on the list until Dr Pieterse adds it to a roadmap. A wish is never a promise or a date.
+
+## 7. What approval covers
+
+Approving this plan approves: creating `relaric-2`; building the items under "In scope" on it; the tooling changes in section 4; the Preview wording; and marking `shop` Deprecated. It does not approve releasing 2.0.0 (that is approved when it is ready), any item not listed, or any change to shared workbench tooling. `3d` is kept.
