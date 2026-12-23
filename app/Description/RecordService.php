@@ -207,6 +207,39 @@ class RecordService
         ])));
     }
 
+    /**
+     * Put a unit at a place in the arrangement (roadmap 25b, after Heratio's TreeviewService::moveAfter): under $parent (the
+     * top level when null), right after $after, right before $before, else last. A change of parent goes through move(), so its
+     * refusals hold (another institution, a classification left behind, and the database's refusal of a loop); then the
+     * new siblings are numbered so the unit stands where it was put. One transaction, audited as the acting account.
+     */
+    public function place(RecordResource $record, ?RecordResource $parent, ?RecordResource $after = null, ?RecordResource $before = null, ?User $actor = null): void
+    {
+        $beside = $after ?? $before;
+        if ($beside !== null && ($beside->id === $record->id || $beside->parent_id !== $parent?->id || $beside->institution_id !== $record->institution_id)) {
+            throw new InvalidArgumentException(__('the unit it should stand beside is not under that parent'));
+        }
+        DB::transaction(fn () => AuditLog::actingAs($actor, function () use ($record, $parent, $after, $beside, $actor) {
+            if ($record->parent_id !== $parent?->id) {
+                $this->move($record, $parent, $actor);
+                $record->refresh();
+            }
+            if ($beside === null) {
+                return; // last, where move() put it; or unchanged when the parent was already this one
+            }
+            $siblings = RecordResource::where('institution_id', $record->institution_id)->where('parent_id', $record->parent_id)
+                ->whereNull('deleted_at')->where('id', '!=', $record->id)->orderBy('position')->orderBy('id')->lockForUpdate()->get()->values();
+            $at = $siblings->search(fn ($s) => $s->id === $beside->id) + ($after !== null ? 1 : 0);
+            $order = $siblings->all();
+            array_splice($order, $at, 0, [$record]);
+            foreach ($order as $i => $unit) {
+                if ($unit->position !== $i) {
+                    $unit->update(['position' => $i]);
+                }
+            }
+        }));
+    }
+
     /** Swap with the sibling before (-1) or after (+1). */
     public function reorder(RecordResource $record, int $direction, ?User $actor = null): void
     {

@@ -470,6 +470,29 @@ class RecordController extends Controller
         return redirect()->route('records.show', $record)->with('status', __('Moved; its persistent IRI is unchanged.'));
     }
 
+    /**
+     * Drag and drop in the staff tree (roadmap 25b): under `parent` (none for the top level), after `after` or before `before`, else last.
+     * The same rights as the Move form: change the unit, and add descriptions where it lands. Answers JSON to the tree.
+     */
+    public function place(Request $request, RecordResource $record): JsonResponse
+    {
+        $this->own($request, $record, 'update');
+        $data = $request->validate(['parent' => ['nullable', 'uuid'], 'after' => ['nullable', 'uuid'], 'before' => ['nullable', 'uuid', 'prohibits:after']]);
+        $parent = isset($data['parent']) ? $this->find($request, $data['parent']) : null;
+        $after = isset($data['after']) ? $this->find($request, $data['after']) : null;
+        $before = isset($data['before']) ? $this->find($request, $data['before']) : null;
+        abort_unless($request->user()->may('create', 'description', $parent ?? $record->repository), 403);
+        try {
+            $this->records->place($record, $parent, $after, $before, $request->user());
+        } catch (QueryException $e) {
+            return response()->json(['message' => __('It cannot move under itself or one of its own descendants.')], 422);
+        } catch (InvalidArgumentException $e) {
+            return response()->json(['message' => Str::ucfirst($e->getMessage()).'.'], 422);
+        }
+
+        return response()->json(['message' => __('Moved; its persistent IRI is unchanged.')]);
+    }
+
     public function reorder(Request $request, RecordResource $record): RedirectResponse
     {
         $this->own($request, $record, 'update');

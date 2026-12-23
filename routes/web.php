@@ -500,6 +500,7 @@ Route::middleware(['auth', 'active'])->group(function () {
         Route::get('/{record}/move', [RecordController::class, 'moveForm'])->name('move-form');
         Route::post('/{record}/move', [RecordController::class, 'move'])->name('move');
         Route::post('/{record}/reorder', [RecordController::class, 'reorder'])->name('reorder');
+        Route::post('/{record}/place', [RecordController::class, 'place'])->name('place');
         // In record sets besides its parent (rico:Proxy; roadmap phase 24).
         Route::post('/{record}/memberships', [RecordMembershipController::class, 'store'])->name('memberships.store');
         Route::post('/memberships/{membership}/{step}', [RecordMembershipController::class, 'step'])->whereUuid('membership')->whereIn('step', ['up', 'down', 'remove'])->name('memberships.step');

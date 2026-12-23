@@ -2,13 +2,19 @@
 {{-- Needs $tree (TreeService::window) and $branch (route name of the branch endpoint: records.tree-branch or discover.record.tree). Branches open with buttons
      that say whether they are open (aria-expanded); their units load as they open, a page at a time, as Heratio's do. --}}
 @php
-    $nodeHtml = function (array $node, bool $current = false, string $inner = '', bool $open = false) use ($branch) {
+    // Staff tree (roadmap 25b): a unit can be dragged onto another, or above or below it, and each has a Move link that
+    // needs no dragging (WCAG 2.2 success criterion 2.5.7). The server decides what is allowed; the public tree has neither.
+    $staff = $branch === 'records.tree-branch';
+    $nodeHtml = function (array $node, bool $current = false, string $inner = '', bool $open = false) use ($branch, $staff) {
         $toggle = $node['hasChildren']
             ? '<button type="button" class="tree-toggle" aria-expanded="'.($open ? 'true' : 'false').'" data-branch="'.e(route($branch, $node['id'])).'" aria-label="'.e(__($open ? 'Close :name' : 'Open :name', ['name' => $node['title']])).'"></button>'
             : '<span class="tree-leaf" aria-hidden="true"></span>';
         $link = $current ? '<strong aria-current="page">'.e($node['title']).'</strong>' : '<a href="'.e($node['url']).'">'.e($node['title']).'</a>';
 
-        return '<li>'.$toggle.$link.($node['meta'] !== '' ? ' <small>'.e($node['meta']).'</small>' : '').($inner !== '' ? '<ul'.($open ? '' : ' hidden').' data-loaded="1">'.$inner.'</ul>' : '').'</li>';
+        $attrs = $staff ? ' data-id="'.e($node['id']).'" data-parent="'.e((string) $node['parent']).'" draggable="true"' : '';
+        $move = $staff ? ' <a class="tree-move" href="'.e(route('records.move-form', $node['id'])).'">'.e(__('Move')).'<span class="visually-hidden"> '.e($node['title']).'</span></a>' : '';
+
+        return '<li'.$attrs.'>'.$toggle.$link.($node['meta'] !== '' ? ' <small>'.e($node['meta']).'</small>' : '').$move.($inner !== '' ? '<ul'.($open ? '' : ' hidden').' data-loaded="1">'.$inner.'</ul>' : '').'</li>';
     };
     $more = fn (string $parentId, int $offset) => '<li class="tree-more"><button type="button" data-branch="'.e(route($branch, $parentId)).'" data-offset="'.$offset.'">'.e(__('More')).'</button></li>';
     // From the current unit up: its children (or the units either side of it), then each unit above wrapping what is below.
@@ -20,6 +26,10 @@
     foreach (array_reverse($tree['ancestors']) as $ancestor) {
         $level = $nodeHtml($ancestor, false, $level, true);
     }
+    $treeText = ['open' => __('Open :name'), 'close' => __('Close :name'), 'more' => __('More'), 'staff' => $staff, 'move' => __('Move'),
+        'moveForm' => $staff ? route('records.move-form', '__ID__') : '', 'place' => $staff ? route('records.place', '__ID__') : '', 'token' => $staff ? csrf_token() : '',
+        'under' => __('Move “:unit” under “:target”?'), 'above' => __('Move “:unit” above “:target”?'), 'below' => __('Move “:unit” below “:target”?'),
+        'failed' => __('It could not be moved.')];
 @endphp
 <nav class="tree" aria-label="{{ __('Hierarchy') }}">
     <details class="tree-panel" open>
@@ -50,10 +60,16 @@
         .tree-toggle::before { content: ""; display: block; width: .4rem; height: .4rem; margin: .3rem auto; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(-45deg); transition: transform .15s; }
         .tree-toggle[aria-expanded="true"]::before { transform: rotate(45deg); }
         .tree-toggle:hover { background: none; color: var(--accent); box-shadow: none; }
+        .tree li[draggable="true"] > a:first-of-type, .tree li[draggable="true"] > strong { cursor: grab; }
+        .tree-move { font-size: .75rem; margin-left: .3rem; opacity: 0; }
+        .tree li:hover > .tree-move, .tree-move:focus { opacity: 1; }
+        .tree .drop-under > a:first-of-type, .tree .drop-under > strong { outline: 2px dashed var(--accent); outline-offset: 2px; }
+        .tree .drop-above { box-shadow: 0 -2px 0 var(--accent); }
+        .tree .drop-below { box-shadow: 0 2px 0 var(--accent); }
         .tree-more button { margin: 0; padding: .1rem .6rem; font-size: .8rem; background: var(--bg); color: var(--link); border: 1px solid var(--line); box-shadow: none; }
     </style>
     <script nonce="{{ \Illuminate\Support\Facades\Vite::cspNonce() }}">
-        var treeText = @json(['open' => __('Open :name'), 'close' => __('Close :name'), 'more' => __('More')]);
+        var treeText = @json($treeText);
         // The panel stays as the reader left it, where the browser keeps such a choice.
         document.querySelectorAll('.tree-panel').forEach(panel => {
             try { if (localStorage.getItem('workspace.tree') === 'closed') panel.open = false; } catch (e) {}
@@ -62,8 +78,10 @@
         // Heratio's lazy treeview: a branch's units load when it is first opened, "More" brings the next page.
         (function () {
             const esc = s => String(s).replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
-            const li = n => '<li>' + (n.hasChildren ? '<button type="button" class="tree-toggle" aria-expanded="false" data-branch="' + esc(n.branch) + '" aria-label="' + esc(treeText.open.replace(':name', n.title)) + '"></button>' : '<span class="tree-leaf" aria-hidden="true"></span>')
-                + '<a href="' + esc(n.url) + '">' + esc(n.title) + '</a>' + (n.meta ? ' <small>' + esc(n.meta) + '</small>' : '') + '</li>';
+            const staff = treeText.staff;
+            const li = n => '<li' + (staff ? ' data-id="' + esc(n.id) + '" data-parent="' + esc(n.parent || '') + '" draggable="true"' : '') + '>' + (n.hasChildren ? '<button type="button" class="tree-toggle" aria-expanded="false" data-branch="' + esc(n.branch) + '" aria-label="' + esc(treeText.open.replace(':name', n.title)) + '"></button>' : '<span class="tree-leaf" aria-hidden="true"></span>')
+                + '<a href="' + esc(n.url) + '">' + esc(n.title) + '</a>' + (n.meta ? ' <small>' + esc(n.meta) + '</small>' : '')
+                + (staff ? ' <a class="tree-move" href="' + esc(treeText.moveForm.replace('__ID__', n.id)) + '">' + esc(treeText.move) + '<span class="visually-hidden"> ' + esc(n.title) + '</span></a>' : '') + '</li>';
             async function load(url, offset) {
                 const r = await fetch(url + (url.includes('?') ? '&' : '?') + 'offset=' + offset, {headers: {Accept: 'application/json'}, credentials: 'same-origin'});
                 return r.ok ? r.json() : {items: [], more: false};
@@ -91,6 +109,53 @@
                     holder.insertAdjacentHTML('beforebegin', render(await load(more.dataset.branch, offset), more.dataset.branch, offset));
                     holder.remove();
                 }
+            });
+            if (!staff) return;
+            // Drag and drop (roadmap 25b): the upper third of a unit's line puts the dragged unit above it, the lower third
+            // below it, the middle inside it, last. Every drop is confirmed, then saved through the same rules as Move.
+            let dragged = null;
+            const title = item => item.querySelector(':scope > a, :scope > strong')?.textContent || '';
+            const zone = (item, e) => {
+                const row = item.querySelector(':scope > a, :scope > strong').getBoundingClientRect();
+                const y = (e.clientY - row.top) / Math.max(row.height, 1);
+                return y < 0.3 ? 'above' : (y > 0.7 ? 'below' : 'under');
+            };
+            const clear = () => document.querySelectorAll('.tree .drop-above, .tree .drop-below, .tree .drop-under').forEach(el => el.classList.remove('drop-above', 'drop-below', 'drop-under'));
+            document.addEventListener('dragstart', e => {
+                const item = e.target.closest && e.target.closest('.tree li[data-id]');
+                if (!item) return;
+                dragged = item;
+                e.dataTransfer.effectAllowed = 'move';
+                e.dataTransfer.setData('text/plain', item.dataset.id);
+            });
+            document.addEventListener('dragend', () => { dragged = null; clear(); });
+            document.addEventListener('dragover', e => {
+                const item = e.target.closest && e.target.closest('.tree li[data-id]');
+                if (!dragged || !item || dragged === item || dragged.contains(item)) return;
+                e.preventDefault();
+                clear();
+                item.classList.add('drop-' + zone(item, e));
+            });
+            document.addEventListener('drop', async e => {
+                const item = e.target.closest && e.target.closest('.tree li[data-id]');
+                if (!dragged || !item || dragged === item || dragged.contains(item)) return;
+                e.preventDefault();
+                const where = zone(item, e);
+                const unit = dragged;
+                clear();
+                dragged = null;
+                if (!confirm(treeText[where].replace(':unit', title(unit)).replace(':target', title(item)))) return;
+                const body = new FormData();
+                body.append('_token', treeText.token);
+                if (where === 'under') body.append('parent', item.dataset.id);
+                else {
+                    if (item.dataset.parent) body.append('parent', item.dataset.parent);
+                    body.append(where === 'above' ? 'before' : 'after', item.dataset.id);
+                }
+                const r = await fetch(treeText.place.replace('__ID__', unit.dataset.id), {method: 'POST', body, headers: {Accept: 'application/json'}, credentials: 'same-origin'});
+                const answer = await r.json().catch(() => ({}));
+                if (r.ok) location.reload();
+                else alert(answer.message || treeText.failed);
             });
         })();
     </script>

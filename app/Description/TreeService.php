@@ -74,11 +74,12 @@ class TreeService
         return ['items' => $page->map(fn ($c) => $this->node($c))->values()->all(), 'more' => $more];
     }
 
-    /** @return array{id: string, title: string, meta: string, url: string, hasChildren: bool} */
+    /** @return array{id: string, parent: ?string, title: string, meta: string, url: string, hasChildren: bool} */
     public function node(RecordResource $unit): array
     {
         return [
             'id' => $unit->id,
+            'parent' => $unit->parent_id,
             'title' => (string) ($this->public ? $this->public->view->label($unit) : $unit->described('title', [app()->getLocale(), 'en'])) ?: '[Untitled]',
             'meta' => collect([$unit->level?->label(['en', 'und']), $unit->identifier])->filter()->join(', '),
             'url' => $this->public ? route('discover.record', $unit->id) : route('records.show', $unit),

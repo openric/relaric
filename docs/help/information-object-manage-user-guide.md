@@ -16,6 +16,8 @@ The screens are under **Describe**, **Archival descriptions** (`/records`).
 
 Units sit inside one another: a fonds holds series, a series holds files, a file holds items. Each unit names the one above it, and the hierarchy panel on a unit's page shows where it sits, with the units above and inside it. To arrange a unit elsewhere use **Move**; its whole branch moves with it.
 
+In the hierarchy panel you can also drag a unit with the mouse. Drop it on the upper part of another unit's line to put it just above that unit, on the lower part to put it just below, or on the middle to put it inside that unit, last. A dashed outline or a line shows where it will go, and RelaRiC asks you to confirm before anything changes. A drop follows the same rules as **Move**: you need the right to change the unit and to add descriptions where it lands, a unit cannot go inside itself or its own branch or into another institution, and the move is recorded in the audit log. Every unit in the panel also has a **Move** link, shown when you point at it or reach it with the keyboard, so nothing needs dragging.
+
 A unit can also be included in another record set without moving it, with **Put it in another record set as well**. Its reference code, holder and what it inherits still come from where it is arranged; the other set simply lists it too, as RiC allows (`rico:isOrWasIncludedIn`).
 
 ## Making a unit
