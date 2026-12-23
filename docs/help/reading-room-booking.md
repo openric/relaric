@@ -28,6 +28,8 @@ A booking is pending until the staff confirm it; you are told by e-mail. It can 
 - **check a researcher in** on arrival, giving them a seat, and **out** when they leave;
 - issue records to them and take them back.
 
+On a booking and in the retrieval queues, each requested record shows where it is: in storage, in transit or in the reading room. It follows the steps you record: a record marked retrieved is in transit, one delivered or in use is in the reading room, and one returned is back in storage.
+
 **Retrieval queues** (`/reading-room/queues`) list what must be fetched from the strongroom for each booking, in shelf order, with **retrieval slips** to print and send with the person fetching them.
 
 **Reading rooms** (`/reading-room/rooms`) defines each room: its opening hours, its seats and their types, such as a microfilm reader or a large-format table, and its rules.

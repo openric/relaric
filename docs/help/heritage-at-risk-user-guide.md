@@ -20,7 +20,7 @@ Heritage can be lost before anyone records it: to conflict, a changing climate, 
 - a **capture status**: flagged, capture in progress, captured, or unflagged;
 - a factual **reason**. State what is known and leave out speculation.
 
-A description has one flag. Flagging it again changes that flag.
+A description has one flag. Flagging it again changes that flag. The panel on the description shows who first marked it endangered and when, and when the flag was last changed.
 
 ## The worklist
 

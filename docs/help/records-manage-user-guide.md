@@ -23,7 +23,7 @@ A **retention schedule** (`/retention`) is issued by an authority, such as the N
 
 A **disposal class** within it says how long records are kept, from when (the end of their creation, the end of their accumulation, their assignment, or an event), and what happens then: destroy, transfer, retain permanently, or review.
 
-Assign a class to a unit of description from its **Retention** panel, or let a classification rule do it.
+Assign a class to a unit of description from its **Retention** panel, or let a classification rule do it. The panel shows who gave the unit its class and when it was last given.
 
 ## Classification rules
 

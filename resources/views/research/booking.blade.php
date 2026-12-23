@@ -40,7 +40,7 @@
     @forelse($booking->materials as $m)
         <section style="border-top: 1px solid var(--line); padding: .4rem 0">
             <p><strong>{{ \App\Relations\EntityKinds::label($m->record, $lang) }}</strong>@if($code = $m->record->referenceCode()) <span class="meta">{{ $code }}</span>@endif ·
-                {{ $m->status->label($lang) }} · {{ $m->priority->label($lang) }}
+                {{ $m->status->label($lang) }}@if($m->locationCurrent) · {{ __('where it is: :place', ['place' => $m->locationCurrent->label($lang)]) }}@endif · {{ $m->priority->label($lang) }}
                 @if($m->retrieval_scheduled_for) · {{ __('fetched in the run of :time', ['time' => $m->retrieval_scheduled_for->timezone(config('workspace.timezone'))->format('Y-m-d H:i')]) }}@endif
                 @if($m->unavailable_reason)<br>{{ __('Unavailable: :reason', ['reason' => $m->unavailable_reason]) }}@endif
                 @if($staff && ($m->location_code || $m->box_number || $m->shelf_location))<br><small>{{ collect([$m->location_code, $m->shelf_location, $m->box_number ? __('box :n', ['n' => $m->box_number]) : null, $m->folder_number ? __('folder :n', ['n' => $m->folder_number]) : null])->filter()->join(' · ') }}</small>@endif

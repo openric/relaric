@@ -471,6 +471,9 @@ Route::middleware(['auth', 'active'])->group(function () {
     Route::get('/audit', [AuditLogController::class, 'index'])
         ->middleware('can:'.Vocab::permission('view-audit-log'))
         ->name('audit');
+    Route::get('/withdrawn', [AuditLogController::class, 'withdrawn'])
+        ->middleware('can:'.Vocab::permission('view-audit-log'))
+        ->name('withdrawn');
 
     Route::middleware('access:read,repository')->prefix('repositories')->name('repositories.')->group(function () {
         Route::get('/', [RepositoryController::class, 'index'])->name('index');

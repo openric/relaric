@@ -33,7 +33,7 @@ Choose an account, its level and its compartments, and grant it, with an end dat
 
 ## Classifying a record
 
-On a unit of description, choose its level and its compartments. Where the level asks for one, give the justification. **Declassify** takes it off again, with a note.
+On a unit of description, choose its level and its compartments. Where the level asks for one, give the justification. **Declassify** takes it off again, with a note. The panel shows who classified the record and when; for a unit that takes its classification from a unit above it, that is who classified that unit.
 
 ## What classification does
 

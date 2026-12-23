@@ -8,6 +8,7 @@
     @error('clearance')<p class="error" role="alert">{{ $message }}</p>@enderror
     <p>@if($effective){{ $effective->level->name }}@if($effective->record_resource_id !== $record->id) <span class="meta">({{ __('from :record', ['record' => $effective->record?->iri]) }})</span>@endif
         @if($effective->declassify_on) · {{ __('declassified on :date', ['date' => $effective->declassify_on->format('Y-m-d')]) }}@endif @if($effective->handling_instructions)<br>{{ $effective->handling_instructions }}@endif
+        <br><span class="meta">{{ __('Classified by :name on :date', ['name' => $effective->classifiedBy?->name ?? __('an account since removed'), 'date' => $effective->classified_at->timezone(config('workspace.timezone'))->format('Y-m-d H:i')]) }}</span>
         @else{{ __('Not classified') }}@endif</p>
     <details><summary>{{ __('Classify') }}</summary><form method="post" action="{{ route('records.classification', $record) }}">@csrf
         <label for="cl-level">{{ __('Level') }}</label> @include('description._ric', ['term' => null]) <select id="cl-level" name="level_id">@foreach($levels->where('level', '>', 0) as $l)<option value="{{ $l->id }}">{{ $l->level }} {{ $l->name }}</option>@endforeach</select>

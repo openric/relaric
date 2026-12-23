@@ -115,7 +115,7 @@ class HeritageAtRiskTest extends TestCase
         $this->assertSame([$this->reel->id, $this->mask->id], $worklist->pluck('record_resource_id')->all());
         $this->assertSame([1005, 100], $worklist->map(fn ($i) => Endangered::score($i->urgency->notation, $i->risk->notation, $i->captureStatus->notation))->all());
         $this->actingAs($this->editor)->get(route('heritage.at-risk'))->assertOk()->assertSee('Nitrate film reel')->assertDontSee('Let federation peers push');
-        $this->actingAs($this->editor)->get(route('records.show', $this->reel))->assertSee('Nitrate base is decomposing.');
+        $this->actingAs($this->editor)->get(route('records.show', $this->reel))->assertSee('Nitrate base is decomposing.')->assertSee('Marked endangered by '.$this->editor->name);
 
         $this->actingAs($this->editor)->post(route('heritage.capture-status', EndangeredItem::where('record_resource_id', $this->mask->id)->sole()), ['capture_status' => 'captured'])->assertRedirect();
         $this->assertSame([$this->reel->id], app(Endangered::class)->priorityList($this->institution)->pluck('record_resource_id')->all());

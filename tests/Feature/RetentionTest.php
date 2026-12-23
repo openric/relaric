@@ -132,6 +132,7 @@ class RetentionTest extends TestCase
         $this->actingAs($this->people['administrator'])->post(route('retention.schedules.approve', $this->class->schedule), ['approved_by' => 'Dr Johan Pieterse, Records Manager'])->assertSessionHasNoErrors();
         $this->actingAs($this->people['initiator'])->post(route('records.retention.assign', $this->file), ['disposal_class_id' => $this->class->id])->assertSessionHasNoErrors();
         $assignment = RecordDisposalClass::sole();
+        $this->actingAs($this->people['initiator'])->get(route('records.show', $this->file))->assertSee('Disposal class given by '.$this->people['initiator']->name);
         $this->assertSame(['1995-12-31', '2005-12-31'], [$assignment->retention_starts_on->format('Y-m-d'), $assignment->disposal_due_on->format('Y-m-d')], 'ten years from the end of creation');
         $this->actingAs($this->people['initiator'])->post(route('records.retention.assign', $this->file), ['override' => '1', 'override_due_on' => '2030-01-01'])->assertSessionHasErrors('retention');
 

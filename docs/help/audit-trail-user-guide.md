@@ -17,6 +17,8 @@ Every change in RelaRiC is written to the audit log: what was changed, from what
 
 A record's own **History** shows its changes alone, and **Versions** on a unit of description shows how it read at each one.
 
+**Withdrawn** (`/withdrawn`, for the same people) is the register of everything deleted or merged: a description, authority record, repository, activity, place or rule. Each entry gives when it went, what it was and its persistent IRI, who withdrew it, the reason, and what replaces it. That IRI still answers, as withdrawn: the public sees the date, the reason and the successor, never who withdrew it. An entity the public never saw shows as *(never public)*, since the register keeps only what the public could see of it.
+
 ## Tamper evidence
 
 Each row of the log is signed with the institution's audit key (Ed25519) and chained to the row before it, by a hash of that row. Altering, removing or inserting a row after the fact breaks the chain, and the break shows where it happened. Every release checks the chain after deploying, and `php artisan relaric:audit:verify` checks it at any time.

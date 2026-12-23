@@ -1,6 +1,6 @@
 {{-- RelaRiC - a record's retention and disposal (roadmap phase 13b, ADR 0015), after Heratio's record retention panel: its disposal class and due date, reviews, disposals; give a class, another date, schedule a review, start a disposal. Needs: $record. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @php($lang = \App\Support\Vocab::languages())
-@php($assignment = \App\Models\RecordDisposalClass::where('record_resource_id', $record->id)->with('disposalClass.schedule', 'disposalClass.action')->first())
+@php($assignment = \App\Models\RecordDisposalClass::where('record_resource_id', $record->id)->with('disposalClass.schedule', 'disposalClass.action', 'assignedBy')->first())
 @php($classes = \App\Models\DisposalClass::whereHas('schedule', fn ($q) => $q->where('institution_id', $record->institution_id)->whereHas('status', fn ($q) => $q->where('iri', \App\Support\Vocab::BASE.'retention-schedule-status/approved')))->where('is_active', true)->with('schedule')->orderBy('reference')->get())
 @php($disposals = \App\Models\DisposalAction::where('record_resource_id', $record->id)->with('action', 'status')->orderByDesc('initiated_at')->get())
 @php($reviews = \App\Models\RetentionReview::where('record_resource_id', $record->id)->with('decision')->orderByDesc('due_on')->get())
@@ -11,7 +11,8 @@
         <p>{{ __('Disposal class') }}: <strong>{{ $assignment->disposalClass->reference }} {{ $assignment->disposalClass->title }}</strong> ({{ $assignment->disposalClass->schedule->reference }} v{{ $assignment->disposalClass->schedule->version }}) ·
             {{ __('then') }}: {{ $assignment->disposalClass->action->label($lang) }} ·
             @php($due = $assignment->override_due_on ?? $assignment->disposal_due_on)
-            {{ __('Due') }}: {{ $due?->format('Y-m-d') ?? __('no date') }}@if($assignment->override_reason) <span class="meta">({{ $assignment->override_reason }})</span>@endif</p>
+            {{ __('Due') }}: {{ $due?->format('Y-m-d') ?? __('no date') }}@if($assignment->override_reason) <span class="meta">({{ $assignment->override_reason }})</span>@endif
+            <br><span class="meta">{{ __('Disposal class given by :name on :date', ['name' => $assignment->assignedBy?->name ?? __('an account since removed'), 'date' => $assignment->updated_at->timezone(config('workspace.timezone'))->format('Y-m-d')]) }}</span></p>
     @else<p>{{ __('No disposal class.') }}</p>@endif
     <details><summary>{{ __('Give it a disposal class') }}</summary>
         <form method="post" action="{{ route('records.retention.assign', $record) }}">@csrf

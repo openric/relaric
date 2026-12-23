@@ -171,6 +171,7 @@ class ReadingRoomTest extends TestCase
         }
         $this->actingAs($this->admin)->post(route('reading-room.requests.step', [$letter, 'status']), ['status' => 'requested'])->assertSessionHasErrors('research');
         $this->assertSame('reading-room', $letter->fresh()->locationCurrent->notation);
+        $this->actingAs($this->admin)->get(route('research.bookings.show', $booking))->assertSee('where it is: In the reading room');
 
         $this->actingAs($this->admin)->post(route('reading-room.bookings.step', [$booking, 'check-in']))->assertSessionHasNoErrors();
         $this->assertSame('A1', $booking->fresh()->seat->seat_number, 'the first free seat');

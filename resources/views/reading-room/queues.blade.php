@@ -15,7 +15,7 @@
             <tbody>@foreach($requests as $r)<tr><td><input type="checkbox" name="ids[]" value="{{ $r->id }}" checked aria-label="{{ __('Choose :title', ['title' => \App\Relations\EntityKinds::label($r->record, $lang)]) }}"></td>
                 <td><a href="{{ route('research.bookings.show', $r->booking) }}">{{ \App\Relations\EntityKinds::label($r->record, $lang) }}</a>@if($code = $r->record->referenceCode()) <span class="meta">{{ $code }}</span>@endif</td>
                 <td>{{ collect([$r->location_code, $r->shelf_location, $r->box_number])->filter()->join(' · ') }}</td><td>{{ $r->booking->booking_date->format('Y-m-d') }} {{ substr($r->booking->start_time, 0, 5) }} · {{ $r->booking->room->name }}</td>
-                <td>{{ $r->retrieval_scheduled_for?->format('H:i') }}</td><td>{{ $r->priority->label($lang) }}</td><td>{{ $r->status->label($lang) }}@if($r->call_slip_printed_at) · {{ __('slip printed') }}@endif</td></tr>@endforeach</tbody></table>
+                <td>{{ $r->retrieval_scheduled_for?->format('H:i') }}</td><td>{{ $r->priority->label($lang) }}</td><td>{{ $r->status->label($lang) }}@if($r->locationCurrent) · {{ __('where it is: :place', ['place' => $r->locationCurrent->label($lang)]) }}@endif@if($r->call_slip_printed_at) · {{ __('slip printed') }}@endif</td></tr>@endforeach</tbody></table>
             <button type="submit">{{ __('Print call slips') }}</button></form>
         @endif
     @endif

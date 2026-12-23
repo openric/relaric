@@ -64,6 +64,8 @@ class GovernanceTest extends TestCase
         $new = $this->fonds('Council minutes');
         $this->actingAs($this->administrator)->post("/records/{$old->id}/delete", ['reason' => 'Described again as one fonds.', 'replaced_by' => $new->iri])
             ->assertRedirect()->assertSessionHasNoErrors();
+        $this->actingAs($this->administrator)->get(route('withdrawn'))->assertOk()->assertSee('Council minutes, first catalogue')
+            ->assertSee('Described again as one fonds.')->assertSee($this->administrator->name);
         auth()->logout();
 
         $body = $this->get(self::API."/records/{$old->id}")->assertStatus(410)->assertHeader('Content-Type', 'application/ld+json')->json();

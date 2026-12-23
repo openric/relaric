@@ -6,6 +6,7 @@
 
 namespace App\Http\Controllers;
 
+use App\Models\Deprecation;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\DB;
 use Illuminate\View\View;
@@ -24,5 +25,13 @@ class AuditLogController extends Controller
             ->paginate(50);
 
         return view('audit.index', ['rows' => $rows]);
+    }
+
+    /** The register of withdrawn entities (deprecations), with who withdrew each and why (after-the-freeze item 10). */
+    public function withdrawn(Request $request): View
+    {
+        $rows = Deprecation::where('institution_id', $request->user()->institution_id)->with('deprecatedBy')->orderByDesc('deprecated_at')->paginate(50);
+
+        return view('audit.withdrawn', ['rows' => $rows]);
     }
 }

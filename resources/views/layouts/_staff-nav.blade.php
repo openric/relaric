@@ -122,6 +122,7 @@
                 'sign-in-settings.index' => [__('Sign-in settings'), $may('manage-accounts'), 'sign-in-settings.*'],
                 'roles.index' => [__('Roles'), $may('manage-roles'), 'roles.*'],
                 'audit' => [__('Audit log'), $may('view-audit-log'), 'audit'],
+                'withdrawn' => [__('Withdrawn'), $may('view-audit-log'), 'withdrawn'],
                 'search.statistics' => [__('Search statistics'), $may('view-audit-log'), 'search.statistics'],
                 'intake.index' => [__('Intake'), $may('manage-institution'), 'intake.*'],
                 'operations.index' => [__('Operations'), $may('manage-institution'), 'operations.*|fixity.*'],

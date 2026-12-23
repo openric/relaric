@@ -110,6 +110,8 @@ class SecurityClearanceTest extends TestCase
             ->assertSessionHasErrors(['clearance' => 'Give the justification this level requires.']);
         $this->actingAs($officer)->post(route('records.classification', $this->fonds), ['level_id' => $this->level('CONFIDENTIAL')->id, 'justification' => 'Defence plans',
             'handling_instructions' => 'Read in the strongroom only'])->assertSessionHasNoErrors();
+        // After-the-freeze item 10: who classified it is shown, not only recorded.
+        $this->actingAs($officer)->get(route('records.show', $this->fonds))->assertOk()->assertSee('Classified by '.$officer->name);
 
         // The public: not the fonds, not the letter inside it, not its file, not in search.
         $this->assertFalse($this->publicSees($this->fonds));
