@@ -68,6 +68,12 @@ A result is checked each time you open it. If something in it was withdrawn, emb
 
 **About this result** gives its identifier and a checksum, and the manifest can be downloaded. That shows whether the kept result is intact. It is not a copy of the catalogue as it stood.
 
+## As Linked Data
+
+Beside the manifest, a result and a frozen result can be downloaded as Linked Data: **JSON-LD**, **Turtle** or **RDF/XML**. The file uses the lens terms of the OpenRiC specification (v0.64.0): the lens, its run and its result, which entities it selected and which it kept only as context, and each statement it followed with where it comes from (documented, inferred or unknown) and where people stand on it (accepted, disputed, not yet reviewed or rejected).
+
+It holds addresses (IRIs) only, never a copy of a description, and the lens is not run again to make it. A statement the lens followed is reported, not asserted as fact, so an inferred or disputed relation stays marked as such. Being selected by a lens never makes a record part of a record set. The file is read under the same rights as the result: a frozen result shared with the public can be downloaded by anyone, and a withdrawn one cannot.
+
 ## Freezing a result to cite it
 
 A result under **Your runs** is yours, and it goes when the lens goes. To cite one, open it and choose **Freeze this result to cite it**. Give it a title, say who made it as it should be cited (*Surname, Given name*), and choose who may see it. It then has an address of its own that stays, even when the lens is revised or deleted or the account is closed.

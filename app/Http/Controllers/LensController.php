@@ -6,11 +6,13 @@
 
 namespace App\Http\Controllers;
 
+use App\Api\Rdf;
 use App\Audit\Crypto\JcsEncoder;
 use App\Discovery\Lens\Editions;
 use App\Discovery\Lens\LensDefinition;
 use App\Discovery\Lens\LensError;
 use App\Discovery\Lens\Lenses;
+use App\Discovery\Lens\LensRdf;
 use App\Discovery\Lens\LensReader;
 use App\Discovery\Lens\LensView;
 use App\Models\Concept;
@@ -144,6 +146,51 @@ class LensController extends Controller
         $this->visible($request, $execution->lens);
 
         return $this->download($execution, $request->user(), 'lens-result-'.$execution->id);
+    }
+
+    /** The result as Linked Data in the lens terms of specification v0.64.0 (28h), under the same check as its manifest. */
+    public function export(Request $request, LensExecution $execution): Response
+    {
+        $this->own($request, $execution);
+        $this->visible($request, $execution->lens);
+
+        return $this->linked($request, $execution, null, $request->user(), route('lenses.manifest', $execution), 'lens-result-'.$execution->id);
+    }
+
+    public function citedExport(Request $request, LensEdition $edition): Response
+    {
+        $edition = $this->reachable($request, $edition);
+        abort_if($edition->withdrawn_at !== null, 410);
+
+        return $this->linked($request, $edition->readBy($request->user()), $edition, $request->user(), route('lenses.cited.manifest', $edition), 'lens-result-'.$edition->id);
+    }
+
+    public function publicCitedExport(Request $request, string $id): Response
+    {
+        $edition = $this->published($request, $id);
+        abort_if($edition->withdrawn_at !== null, 410);
+
+        return $this->linked($request, $edition->readBy(null), $edition, null, route('discover.lenses.cited.manifest', $edition->id), 'lens-result-'.$edition->id);
+    }
+
+    private function linked(Request $request, LensExecution $execution, ?LensEdition $edition, ?User $user, string $manifestUrl, string $name): Response
+    {
+        [$format, $type, $extension] = match ((string) $request->query('format', 'jsonld')) {
+            'jsonld' => ['jsonld', 'application/ld+json', 'jsonld'],
+            'ttl' => ['turtle', 'text/turtle; charset=utf-8', 'ttl'],
+            'rdf' => ['rdfxml', 'application/rdf+xml; charset=utf-8', 'rdf'],
+            default => abort(404),
+        };
+        try {
+            $view = new LensView($execution, $user);
+        } catch (LensError $e) {
+            abort($e->reason === LensError::POLICY_CHANGED ? 409 : 404, $e->getMessage());
+        }
+        $document = LensRdf::document($view->execution, $edition, $manifestUrl);
+        $body = $format === 'jsonld' ? json_encode($document, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT) : Rdf::serialise($document, $format);
+
+        return response($body, 200, ['Content-Type' => $type, 'Cache-Control' => 'private, no-store', 'X-Content-Type-Options' => 'nosniff',
+            'Content-Disposition' => 'attachment; filename="'.$name.'.'.$extension.'"']);
     }
 
     private function download(LensExecution $execution, ?User $user, string $name): Response

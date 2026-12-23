@@ -15,6 +15,7 @@ use App\Description\RepositoryService;
 use App\Discovery\Lens\Editions;
 use App\Discovery\Lens\LensDefinition;
 use App\Discovery\Lens\Lenses;
+use App\Discovery\Lens\LensRdf;
 use App\Models\Agent;
 use App\Models\Institution;
 use App\Models\LensDefinition as Lens;
@@ -32,6 +33,7 @@ use App\Vocabulary\SkosImporter;
 use Illuminate\Database\QueryException;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\DB;
+use Illuminate\Support\Facades\Process;
 use Tests\TestCase;
 
 class LensEditionTest extends TestCase
@@ -247,5 +249,58 @@ class LensEditionTest extends TestCase
         $pack = app(ReplicationPack::class)->assemble($this->editor, $project);
         $this->assertArrayNotHasKey('lens-results.json', $pack['files']);
         $this->assertCount(1, array_filter($pack['omitted'], fn ($o) => str_contains($o, $edition->iri)));
+    }
+
+    /** Roadmap 28h: the result as Linked Data in the lens terms of specification v0.64.0, built from its manifest. */
+    public function test_a_frozen_result_is_exported_in_the_lens_terms_of_the_specification(): void
+    {
+        $edition = $this->frozen('public');
+        $url = self::SITE.'/discover/lenses/cited/'.$edition->id.'/export';
+        $graph = collect($this->get($url)->assertOk()->assertHeader('Content-Type', 'application/ld+json')->json('@graph'));
+        $lens = $graph->firstWhere('@type', 'openricx:Lens');
+        $run = $graph->firstWhere('@type', 'openricx:LensExecution');
+        $result = $graph->firstWhere('@type', 'openricx:LensResult');
+        $this->assertSame([$edition->lens->iri, $lens['@id'], $edition->iri], [$edition->manifest['definition']['id'], $run['prov:used']['@id'], $result['@id']]);
+        $this->assertSame($run['@id'], $result['prov:wasGeneratedBy']['@id']);
+        $this->assertSame('1', $run['openricx:lensRevision']['@value']);
+        $this->assertContains(['@id' => $this->minutes->iri], $result['openricx:selects']);
+        $this->assertSame(['Records of the council', 'Steyn, Anna'], [$result['dcterms:title'], $result['dcterms:creator']]);
+        // A version 1 definition has no published grammar, so none is named; selection is never membership of a record set.
+        $this->assertArrayNotHasKey('openricx:definitionGrammar', $lens);
+        $this->assertStringNotContainsString('rico:includesOrIncluded', $this->get($url)->getContent());
+        // Each statement followed is reported, not asserted, with where it comes from and where people stand on it.
+        $statement = $graph->firstWhere('@type', 'rdf:Statement');
+        $this->assertSame([LensDefinition::iri('rico:hasCreator'), 'https://openric.org/vocab/lens-assertion-kind/documented', 'https://openric.org/vocab/lens-review-status/accepted'],
+            [$statement['rdf:predicate']['@id'], $statement['openricx:assertionKind']['@id'], $statement['openricx:reviewStatus']['@id']]);
+        $this->assertStringContainsString('/relation/', $statement['prov:wasDerivedFrom']['@id']);
+        $this->assertStringContainsString('openricx:LensResult', $this->get($url.'?format=ttl')->assertOk()->assertHeader('Content-Type', 'text/turtle; charset=utf-8')->getContent());
+        $this->assertStringContainsString('LensResult', $this->get($url.'?format=rdf')->assertOk()->getContent());
+        $this->get($url.'?format=csv')->assertNotFound();
+        // A version 2 definition names the grammar the specification publishes.
+        $scoped = $edition->readBy(null);
+        $scoped->revision->definition = ['schemaVersion' => LensDefinition::VERSION_SCOPED] + $scoped->revision->definition;
+        $this->assertSame('https://openric.org/schemas/lens-definition-2.schema.json', LensRdf::document($scoped, $edition, $url)['@graph'][0]['openricx:definitionGrammar']['@id']);
+
+        // Under the same rights as the result: not to the public once it is private, and a withdrawn one is gone.
+        $mine = $this->frozen();
+        $this->get(self::SITE.'/discover/lenses/cited/'.$mine->id.'/export')->assertNotFound();
+        $this->actingAs($this->editor)->get(route('lenses.cited.export', $mine))->assertOk();
+        $this->get(route('lenses.export', app(Lenses::class)->run($this->lens(), $this->editor)))->assertOk()->assertJsonPath('@graph.2.@type', 'openricx:LensResult');
+        $this->actingAs($this->reader)->get(route('lenses.cited.export', $mine))->assertNotFound();
+        $this->actingAs($this->editor)->post(route('lenses.cited.withdraw', $edition), ['reason' => 'Wrong lens.']);
+        auth()->logout();
+        $this->get($url)->assertStatus(410);
+
+        // It conforms to the pinned OpenRiC shapes, as every other export does (ShaclGateTest).
+        $validator = (string) (getenv('PYSHACL') ?: 'pyshacl');
+        if (! Process::run([$validator, '--version'])->successful()) {
+            getenv('SHACL_REQUIRED') ? $this->fail("pySHACL ($validator) is not installed, and CI requires it") : $this->markTestSkipped("pySHACL ($validator) is not installed");
+        }
+        $data = tempnam(sys_get_temp_dir(), 'shacl').'.jsonld';
+        file_put_contents($data, json_encode(LensRdf::document($edition->readBy(null), $edition, $url)));
+        foreach (['openric', 'always-on', 'core-discovery', 'export-only'] as $shapes) {
+            $result = Process::run([$validator, '--allow-warnings', '-s', base_path("tests/Fixtures/openric-0.64.0/shapes/$shapes.shacl.ttl"), '-df', 'json-ld', '-sf', 'turtle', $data]);
+            $this->assertTrue($result->successful(), "the lens export conforms to $shapes.shacl.ttl:\n".mb_substr($result->output().$result->errorOutput(), 0, 3000));
+        }
     }
 }

@@ -19,7 +19,8 @@
         <dt>{{ __('Frozen') }}</dt><dd>{{ $moment($edition->created_at) }}</dd>
         @if($at === 'lenses.')<dt>{{ __('Who may see it') }}</dt><dd>{{ $edition->sharing->label($lang) }}</dd>@endif
     </dl>
-    @if($shown)<p><a href="{{ route($at.'cited.manifest', $edition->id) }}">{{ __('Download the manifest (JSON)') }}</a></p>@endif
+    @if($shown)<p><a href="{{ route($at.'cited.manifest', $edition->id) }}">{{ __('Download the manifest (JSON)') }}</a>.
+        {{ __('As Linked Data:') }} <a href="{{ route($at.'cited.export', $edition->id) }}">JSON-LD</a>, <a href="{{ route($at.'cited.export', [$edition->id, 'format' => 'ttl']) }}">Turtle</a>, <a href="{{ route($at.'cited.export', [$edition->id, 'format' => 'rdf']) }}">RDF/XML</a></p>@endif
     @if($at === 'lenses.')<p class="meta">{{ __('To put this result in a research project\'s replication pack, give its persistent IRI as the data of an analysis result.') }}</p>@endif
     @if($manages)
         @php($public = $edition->sharing->notation === 'public')

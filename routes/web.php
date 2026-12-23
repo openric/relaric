@@ -345,6 +345,8 @@ Route::middleware(ServeDiscovery::class)->prefix('discover')->name('discover.')-
     // A result frozen to be cited (phase 28h, ADR 0027).
     Route::get('/lenses/cited/{id}', [LensController::class, 'publicCited'])->whereUuid('id')->middleware('throttle:30,1')->name('lenses.cited');
     Route::get('/lenses/cited/{id}/manifest.json', [LensController::class, 'publicCitedManifest'])->whereUuid('id')->middleware('throttle:30,1')->name('lenses.cited.manifest');
+    // The same result as Linked Data in the lens terms of specification v0.64.0 (28h): ?format=jsonld, ttl or rdf.
+    Route::get('/lenses/cited/{id}/export', [LensController::class, 'publicCitedExport'])->whereUuid('id')->middleware('throttle:30,1')->name('lenses.cited.export');
     Route::get('/lenses/cited/{id}/citation', [LensController::class, 'publicCitation'])->whereUuid('id')->middleware('throttle:60,1')->name('lenses.cited.citation');
     Route::get('/graph/{kind}/{id}', [DiscoverController::class, 'graph'])->where('kind', 'records|agents|repositories|places|activities|rules')->name('graph');
     Route::get('/files/{file}', [DiscoverController::class, 'file'])->name('file');
@@ -566,12 +568,14 @@ Route::middleware(['auth', 'active'])->group(function () {
         Route::get('/{lens}/definition.json', [LensController::class, 'definition'])->name('definition');
         Route::get('/results/{execution}', [LensController::class, 'result'])->name('result');
         Route::get('/results/{execution}/manifest.json', [LensController::class, 'manifest'])->name('manifest');
+        Route::get('/results/{execution}/export', [LensController::class, 'export'])->name('export');
         Route::post('/results/{execution}/cancel', [LensController::class, 'cancel'])->name('cancel');
         // A result frozen to be cited (phase 28h, ADR 0027); App\Discovery\Lens\Editions decides.
         Route::post('/results/{execution}/freeze', [LensController::class, 'freeze'])->middleware('throttle:20,1')->name('freeze');
         Route::post('/{lens}/freeze-public', [LensController::class, 'freezePublic'])->middleware('throttle:20,1')->name('freeze-public');
         Route::get('/cited/{edition}', [LensController::class, 'cited'])->name('cited');
         Route::get('/cited/{edition}/manifest.json', [LensController::class, 'citedManifest'])->name('cited.manifest');
+        Route::get('/cited/{edition}/export', [LensController::class, 'citedExport'])->name('cited.export');
         Route::get('/cited/{edition}/citation', [LensController::class, 'citation'])->name('cited.citation');
         Route::post('/cited/{edition}/share', [LensController::class, 'shareCited'])->name('cited.share');
         Route::post('/cited/{edition}/withdraw', [LensController::class, 'withdraw'])->name('cited.withdraw');

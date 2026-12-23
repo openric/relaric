@@ -7815,5 +7815,6 @@
     "Renamed :field (:language) by the pattern \":pattern\"": ":field (:language) hernoem volgens die patroon \":pattern\"",
     "Sorted children by identifier": "Onderliggende eenhede volgens identifiseerder gesorteer",
     "the unit it should stand beside is not under that parent": "die eenheid waarlangs dit moet staan, is nie onder daardie ouer nie",
-    "The :module module will be removed in RelaRiC :release. It works until then; plan to take its work elsewhere before you upgrade. MODULES.md gives the reason.": "Die :module-module word in RelaRiC :release verwyder. Dit werk tot dan; beplan om sy werk elders te doen voordat jy opgradeer. MODULES.md gee die rede."
+    "The :module module will be removed in RelaRiC :release. It works until then; plan to take its work elsewhere before you upgrade. MODULES.md gives the reason.": "Die :module-module word in RelaRiC :release verwyder. Dit werk tot dan; beplan om sy werk elders te doen voordat jy opgradeer. MODULES.md gee die rede.",
+    "As Linked Data:": "As gekoppelde data:"
 }
