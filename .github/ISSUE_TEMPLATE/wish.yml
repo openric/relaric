@@ -1,0 +1,59 @@
+name: Wish
+description: Ask for something RelaRiC does not do yet. Wishes are read and sorted, not promised.
+title: "Wish: "
+labels: ["wishlist"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Every wish lands on the [wish list](https://github.com/openric/relaric/issues?q=is%3Aopen+label%3Awishlist), where anyone can add a 👍 to show they want it too.
+        Wishes are read and sorted against the [roadmap](https://github.com/openric/relaric/blob/main/docs/roadmap-next.md). One that fits is planned into a release; one that does not stays on the list. Nothing here is a promise or a date.
+        A fault in something RelaRiC already does is a bug, not a wish: use a plain issue. A security problem goes by [SECURITY.md](https://github.com/openric/relaric/blob/main/SECURITY.md), never here.
+        Please leave out names of people and anything confidential: this repository is public.
+  - type: textarea
+    id: need
+    attributes:
+      label: What do you need to do?
+      description: The task, in your own words, as an archivist or records manager would describe it.
+      placeholder: When we accession a transfer, we need to ...
+    validations:
+      required: true
+  - type: textarea
+    id: today
+    attributes:
+      label: How do you do it today?
+      description: In RelaRiC, in another system, or by hand. What gets in the way?
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Description and arrangement
+        - Authorities, places and relations
+        - Accessions, donors and agreements
+        - Records management and retention
+        - Digital objects and preservation
+        - Import and export
+        - Public catalogue and access
+        - Search and discovery
+        - Reports
+        - Administration, accounts and security
+        - Records in Contexts (RiC-CM, RiC-O)
+        - Gallery, library, museum or digital assets
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: standard
+    attributes:
+      label: Standard or rule behind it
+      description: An ISAD(G), ISAAR(CPF), RiC-CM or RiC-O element, a law, or your institution's policy, if one applies.
+  - type: dropdown
+    id: who
+    attributes:
+      label: Who is asking?
+      options:
+        - An institution using or considering RelaRiC
+        - An archivist or records manager
+        - A developer or integrator
+        - Someone else
