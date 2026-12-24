@@ -17,7 +17,6 @@
     <a href="{{ route('discover.graph', ['records', $unit->id]) }}" class="button-secondary">{{ __('See it in the relationship graph') }}</a>
     @if($display->allows($profile, 'clipboard'))@include('clipboard._button', ['type' => 'records', 'id' => $unit->id])@endif
     @if($display->allows($profile, 'favourites'))@include('favourites._button', ['entity' => $unit])@endif
-    @if($display->allows($profile, 'order') && \App\Support\Modules::on('shop'))@include('shop._add', ['unit' => $unit])@endif
     @if($display->allows($profile, 'cite'))<a href="{{ route('cite', $unit->id) }}" class="button-tertiary">{{ __('Cite') }}</a>@endif
     {{-- Learners missed the RiC-O line at the foot of the page (17 Dec 2026); it stays there too, with JSON-LD and RDF/XML. --}}
     <a href="{{ route('api.export', [$unit->id, 'format' => 'ttl']) }}" class="button-tertiary" download>{{ __('Download as RiC-O (Turtle)') }}</a>

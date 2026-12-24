@@ -19,7 +19,6 @@ final class Modules
         'repatriation' => ['repatriation.*', 'discover.repatriation*'],
         'heritage' => ['heritage.*', 'discover.at-risk*', 'discover.displaced*'],
         'scholarship' => ['scholarship.*', 'discover.research-leads*', 'languages.*', 'discover.languages*', 'discover.transcribe*'],
-        'shop' => ['shop.*'],
         'federation' => ['federation.*', 'discover.federated*', 'discover.union*'],
         'archivematica' => ['archivematica.*'],
         'sword' => ['sword.*'],
@@ -37,9 +36,9 @@ final class Modules
 
     /**
      * Deprecated modules (docs/roadmap-2.md): each still works as a Preview module, and its admin pages say in which
-     * release it is removed, so an installation that uses it has notice.
+     * release it is removed, so an installation that uses it has notice. None now: the shop, the first, went in 2.0.0.
      */
-    public const DEPRECATED = ['shop' => ['removed_in' => '2.0.0', 'admin' => ['shop.orders', 'shop.settings']]];
+    public const DEPRECATED = [];
 
     /** @return array<string, string> the deprecated modules whose admin page this route is, and the release that removes each */
     public static function deprecatedAt(?string $routeName): array

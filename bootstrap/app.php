@@ -41,10 +41,9 @@ return Application::configure(basePath: dirname(__DIR__))
         // never a sign-in redirect or 429, which would show the address exists (ModulesTest, after the outside source
         // review of 4 December 2026).
         $middleware->prependToPriorityList(AuthenticatesRequests::class, RequireModule::class);
-        // PayFast's notification comes from PayFast, with no CSRF token; the shop verifies it (roadmap phase 19a). A SWORD
-        // deposit comes from Archivematica, signed in with an API key on each request (phase 15d).
+        // A SWORD deposit comes from Archivematica, signed in with an API key on each request (phase 15d).
         // A SPARQL query is posted from anywhere, as the protocol allows; it reads only published data (phase 16e).
-        $middleware->validateCsrfTokens(except: ['shop/payfast/notify', 'sword/*', 'sparql', 'api/ric/v1/sparql']);
+        $middleware->validateCsrfTokens(except: ['sword/*', 'sparql', 'api/ric/v1/sparql']);
     })
     ->withExceptions(function (Exceptions $exceptions): void {
         // Every reported fault also goes to the error log the operators read (openric/workspace#21); the log file keeps it too.

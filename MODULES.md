@@ -32,7 +32,6 @@ An address of a module that is not offered answers 404, as if it did not exist. 
 | `repatriation` | Repatriation claims, their dialogue, the public register and lodging (phase 17d2) | Needs an institution's policy before a claim is accepted publicly |
 | `heritage` | Heritage at risk and displaced heritage (phase 17d3) | Network registers that depend on federation peers |
 | `scholarship` | Discoveries, research leads, the languages of the collection, community transcriptions and translations (phase 17d4) | Public contributions need moderation an institution must staff |
-| `shop` | Orders, the cart, PayFast (phase 19a) | Taking payment is not an archive's core work |
 | `federation` | Federation peers, federated and union search, harvesting (phase 16) | Depends on other installations |
 | `archivematica` | The Archivematica connection (phase 15) | Depends on an outside Archivematica |
 | `sword` | SWORD deposit (phase 15d) | Used only with Archivematica |
@@ -48,11 +47,13 @@ An address of a module that is not offered answers 404, as if it did not exist. 
 
 ## Deprecated
 
-A deprecated module still works as a Preview module, and is removed in the release named here (docs/roadmap-2.md, approved by Dr Johan Pieterse on 23 December 2026).
+A deprecated module still works as a Preview module, and is removed in the release named here (docs/roadmap-2.md, approved by Dr Johan Pieterse on 23 December 2026). None is deprecated now.
+
+## Removed
 
 | `RELARIC_MODULES` name | Removed in | Why |
 |---|---|---|
-| `shop` | 2.0.0 (end of March 2027) | Taking payment is not an archive's work |
+| `shop` | 2.0.0 | Taking payment is not an archive's work. The upgrade keeps past orders in a file: docs/help/upgrading-to-2.md |
 
 Every object view (images, documents, audio and video, 3D) stays as it is; `3d` remains a Preview module.
 

@@ -43,7 +43,7 @@
         <h2>{{ __('Currency') }}</h2>
         <label for="currency">{{ __('Currency') }}</label>
         @include('description._currency-select', ['id' => 'currency', 'name' => 'currency', 'value' => old('currency', $institution->currency)])
-        <p><small>{{ __('Offered first wherever an amount is given: valuations, purchases, vendors, funding and the shop. Amounts already kept stay in their own currency.') }}</small></p>
+        <p><small>{{ __('Offered first wherever an amount is given: valuations, purchases, vendors, funding and reproductions. Amounts already kept stay in their own currency.') }}</small></p>
         <h2>{{ __('Interface languages') }}</h2>
         <p><small>{{ __('The languages people may choose for the screens of RelaRiC and the public catalogue. English is always offered; a string with no translation in a language is shown in English.') }}</small></p>
         @php($chosen = old('interface_languages', $institution->interface_languages ?? ['en']))

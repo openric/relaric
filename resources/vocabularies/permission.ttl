@@ -80,8 +80,9 @@ v:manage-privacy a skos:Concept ;
 v:manage-shop a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
+    owl:deprecated true ;
     skos:prefLabel "Manage shop"@en, "Bestuur winkel"@af ;
-    skos:scopeNote "Administrative; Heratio's e-commerce administration (ahg-cart, admin only)."@en ;
+    skos:scopeNote "Administrative; Heratio's e-commerce administration (ahg-cart, admin only). Deprecated in RelaRiC 2.0.0, which removed the shop module."@en ;
     skos:definition "Set up the shop, its products and prices and PayFast, and handle its orders."@en .
 
 v:manage-reading-room a skos:Concept ;

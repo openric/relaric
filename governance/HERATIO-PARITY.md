@@ -33,7 +33,7 @@ Scope and size are from the G1 audit (`g1-heratio-packages-74239a1.csv`).
 | `ahg-biblio-bf` | 3060 | out: GLAM sector | Out of scope | 21 | none |  |
 | `ahg-biblio-frbr` | 2006 | out: GLAM sector | Out of scope | 21 | none |  |
 | `ahg-c2pa` | 17272 | V0.1 candidate | Planned | 17 (last) | `ahgC2paPlugin` | Moved to phase 17 with the AI services its manifests describe, on Dr Johan Pieterse's choice 1B of 3 November 2026 (ADR 0020) |
-| `ahg-cart` | 2166 | later: V1.0+ | Covered | 19a | `ahgCartPlugin` | The cart, the shop with PayFast, orders and paid downloads; with the shop closed, requests to publish (ADR 0017). Not Stripe, which Heratio never charges with |
+| `ahg-cart` | 2166 | later: V1.0+ | Not carried | 19a | `ahgCartPlugin` | Removed in RelaRiC 2.0.0 (#39): taking payment is not an archive's work; 1.x had the cart, the shop with PayFast, orders and paid downloads; with the shop closed, requests to publish (ADR 0017). Not Stripe, which Heratio never charges with |
 | `ahg-cdpa` | 2774 | later: jurisdiction | Covered | 18e | `ahgCDPAPlugin` | The Cyber and Data Protection Act as a jurisdiction of the privacy registers, with data controller licences and the Data Protection Officer's certificate and form DP2, from v0.0.101 (ADR 0016); a pack switched on in the settings |
 | `ahg-condition` | 1690 | later: V1.0+ | Covered |  | `ahgConditionPlugin` | Dated condition reports on a unit or an instantiation, with damage, photographs, advice, what is due for a check and what is at risk, for staff only, from v0.0.193 (openric/workspace#20, ADR 0030); not the Spectrum checks and templates (museum procedures), drawing on photographs or comparing them |
 | `ahg-core` | 60173 | V0.1 candidate | Covered |  | `ahgAccessibilityPlugin`, `ahgCorePlugin` | Framework, not a function: the Workspace has its own (Laravel, PostgreSQL); its alternative text for images, with the worklist, is the instantiation's alternative-text element (v0.0.64) |
@@ -1053,7 +1053,7 @@ Added with 19a.
 
 ### Cart and shop (`ahg-cart`)
 
-Added with 19a.
+Added with 19a. **Removed in RelaRiC 2.0.0** (openric/relaric#39): taking payment is not an archive's work. The table below is kept as the record of what 1.x had.
 
 | Heratio field | Workspace | Status |
 |---|---|---|

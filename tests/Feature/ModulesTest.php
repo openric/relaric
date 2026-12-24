@@ -51,12 +51,11 @@ class ModulesTest extends TestCase
     {
         config(['workspace.modules' => '']);
         $this->assertSame([], Modules::enabled());
-        $this->actingAs($this->admin)->get(route('shop.orders'))->assertNotFound();
         $this->actingAs($this->admin)->get(route('reading-room.desk'))->assertNotFound();
         $this->actingAs($this->admin)->get(route('webhooks.index'))->assertNotFound();
         $this->get(route('discover.research-leads'))->assertNotFound();
 
-        $this->actingAs($this->admin)->get(route('records.index'))->assertOk()->assertDontSee(route('reading-room.desk'))->assertDontSee(route('shop.orders'))
+        $this->actingAs($this->admin)->get(route('records.index'))->assertOk()->assertDontSee(route('reading-room.desk'))->assertDontSee(route('webhooks.index'))
             ->assertSee(route('accessions.index'));
         $this->actingAs($this->admin)->get(route('records.show', $this->record))->assertOk()->assertDontSee(route('research.studio', ['records', $this->record]))->assertDontSee(route('research.rights-policies', $this->record));
         $this->get(route('discover.record', $this->record))->assertOk()->assertDontSee(route('discover.transcribe', $this->record));
@@ -65,9 +64,9 @@ class ModulesTest extends TestCase
 
     public function test_a_module_named_or_all_is_offered(): void
     {
-        config(['workspace.modules' => 'shop, Webhooks']);
-        $this->assertSame(['shop', 'webhooks'], Modules::enabled());
-        $this->actingAs($this->admin)->get(route('shop.orders'))->assertOk();
+        config(['workspace.modules' => 'lenses, Webhooks']);
+        $this->assertSame(['webhooks', 'lenses'], Modules::enabled());
+        $this->actingAs($this->admin)->get(route('webhooks.index'))->assertOk();
         $this->actingAs($this->admin)->get(route('reading-room.desk'))->assertNotFound();
 
         config(['workspace.modules' => 'dois']);
@@ -79,25 +78,23 @@ class ModulesTest extends TestCase
         $this->get(route('discover.record', $this->record))->assertSee(route('discover.transcribe', $this->record));
     }
 
-    public function test_a_deprecated_module_says_on_its_admin_pages_which_release_removes_it(): void
+    public function test_the_shop_removed_in_2_0_0_is_no_module_and_its_name_is_ignored(): void
     {
         config(['workspace.modules' => 'shop']);
-        $notice = 'The shop module will be removed in RelaRiC 2.0.0.';
-        $this->actingAs($this->admin)->get(route('shop.orders'))->assertOk()->assertSee($notice);
-        $this->actingAs($this->admin)->get(route('shop.settings'))->assertOk()->assertSee($notice);
-        $this->actingAs($this->admin)->get(route('shop.orders.mine'))->assertOk()->assertDontSee($notice);
-        $this->actingAs($this->admin)->get(route('records.index'))->assertOk()->assertDontSee($notice);
-        // MODULES.md and the code name the same modules and releases.
-        foreach (Modules::DEPRECATED as $module => $d) {
-            $this->assertMatchesRegularExpression('/^\| `'.$module.'` \| '.preg_quote($d['removed_in'], '/').' /m', file_get_contents(base_path('MODULES.md')));
-        }
+        $this->assertSame([], Modules::enabled());
+        $this->assertSame([], Modules::DEPRECATED);
+        $this->assertFalse(Route::has('shop.cart'));
+        $this->get('/cart')->assertNotFound();
+        $this->actingAs($this->admin)->get(route('records.index'))->assertOk()->assertDontSee('Shop settings')->assertDontSee('/cart');
+        // MODULES.md records it as removed, with the release.
+        $this->assertMatchesRegularExpression('/^## Removed\n(.|\n)*^\| `shop` \| 2\.0\.0 \|/m', file_get_contents(base_path('MODULES.md')));
     }
 
     public function test_the_research_and_account_menus_come_in_sections_and_a_section_with_nothing_offered_is_left_out(): void
     {
         config(['workspace.modules' => 'all']);
         $this->actingAs($this->admin)->get(route('records.index'))->assertOk()
-            ->assertSeeInOrder(['id="menu-research-reading-room"', route('reading-room.desk'), 'id="menu-research-shop"', route('shop.orders')], false)
+            ->assertSeeInOrder(['id="menu-research-reading-room"', route('reading-room.desk'), 'id="menu-research-access-and-heritage"'], false)->assertDontSee('id="menu-research-shop"', false)
             ->assertSee('class="menu-panel wide"', false)
             ->assertSeeInOrder(['<ul class="wide">', 'id="account-my-account"', route('account.profile'), 'id="account-my-research"', route('research.profile'), 'id="account-messages"'], false);
 

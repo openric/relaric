@@ -28,6 +28,7 @@ use App\Models\ReproductionRequest;
 use App\Models\ReproductionStatusChange;
 use App\Models\User;
 use App\Relations\EntityKinds;
+use App\Support\Currency;
 use App\Support\Vocab;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Str;
@@ -58,14 +59,13 @@ class Reproductions
         if (in_array($data['delivery_method'] ?? 'download', ['post', 'courier'], true) && trim((string) ($data['delivery_address'] ?? '')) === '') {
             throw new InvalidArgumentException(__('Give the address to send them to.'));
         }
-        $settings = app(Shop::class)->settings($user->institution_id);
 
-        return DB::transaction(fn () => AuditLog::actingAs($user, function () use ($user, $researcher, $data, $delivery, $settings) {
+        return DB::transaction(fn () => AuditLog::actingAs($user, function () use ($user, $researcher, $data, $delivery) {
             $year = now(config('workspace.timezone'))->format('Y');
             $n = ReproductionRequest::where('institution_id', $user->institution_id)->where('reference', 'like', "REP-$year-%")->lockForUpdate()->get(['id'])->count() + 1;
             $request = ReproductionRequest::create(['institution_id' => $user->institution_id, 'researcher_id' => $researcher->id, 'reference' => sprintf('REP-%s-%05d', $year, $n),
                 'purpose' => $this->text($data, 'purpose'), 'intended_use' => $this->text($data, 'intended_use'), 'publication_details' => $this->text($data, 'publication_details'),
-                'status_id' => $this->concept('reproduction-status', 'draft'), 'currency' => $settings->currency, 'delivery_method_id' => $delivery,
+                'status_id' => $this->concept('reproduction-status', 'draft'), 'currency' => Currency::default($user->institution_id), 'delivery_method_id' => $delivery,
                 'delivery_address' => $this->text($data, 'delivery_address'), 'delivery_email' => $this->text($data, 'delivery_email') ?? $user->email, 'notes' => $this->text($data, 'notes')]);
             $this->log($request, null, 'draft', $user, null);
 

@@ -24,7 +24,6 @@ use App\Models\RicDate;
 use App\Models\User;
 use App\Preservation\PreservationEvents;
 use App\Privacy\Redaction;
-use App\Research\Shop;
 use App\Rights\Embargoes;
 use App\Search\SearchIndex;
 use App\Support\DemoOutbound;
@@ -151,9 +150,6 @@ class AppServiceProvider extends ServiceProvider
                 session(['locale' => $login->user->interface_language]);
             }
         });
-        // A visitor's cart joins the account's on signing in (Heratio's mergeGuestCart; phase 19a).
-        Event::listen(Login::class, fn (Login $login) => $login->user instanceof User && session()->has('cart_key')
-            ? app(Shop::class)->merge($login->user, session('cart_key')) : null);
 
         // Every message sent is logged (roadmap phase 7; Heratio's EventServiceProvider wiring of EmailAuditListener).
         Event::listen(MessageSending::class, [EmailAuditListener::class, 'handleMessageSending']);

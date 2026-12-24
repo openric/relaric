@@ -33,7 +33,7 @@ Each person's own choice is kept with their account, under **Profile**, **Your l
 
 ## Currency
 
-The **currency** stands ready wherever an amount is given: valuations, purchases, vendors, funding and the shop. Another can be chosen for any one amount. Until the institution chooses its currency, each amount has to be given one. Amounts already kept stay in the currency they were given in.
+The **currency** stands ready wherever an amount is given: valuations, purchases, vendors, funding and reproductions. Another can be chosen for any one amount. Until the institution chooses its currency, each amount has to be given one. Amounts already kept stay in the currency they were given in.
 
 ## Images
 

@@ -25,8 +25,6 @@ use App\Models\Institution;
 use App\Models\IntakeFile;
 use App\Models\LandingPage;
 use App\Models\OfflineCatalogue;
-use App\Models\Order;
-use App\Models\OrderItem;
 use App\Models\ReadingRoom;
 use App\Models\ReadingRoomBooking;
 use App\Models\ReadingRoomEquipment;
@@ -241,8 +239,8 @@ class DemoAccountTest extends TestCase
         }
         foreach ([1, 2] as $run) {
             $this->artisan('relaric:demo:modules')->assertSuccessful();
-            $this->assertSame([2, 2, 3, 2, 3, 1, 2, 3, 2, 4, 2, 1, 1, 1],
-                [RepatriationClaim::count(), RepatriationMessage::count(), EndangeredItem::count(), Order::count(), OrderItem::count(), FederationPeer::count(),
+            $this->assertSame([2, 2, 3, 1, 2, 3, 2, 4, 2, 1, 1, 1],
+                [RepatriationClaim::count(), RepatriationMessage::count(), EndangeredItem::count(), FederationPeer::count(),
                     FederationLoanRequest::count(), ArchivematicaJob::count(), RecordDoi::count(), IntakeFile::count(), Article::count(), Webhook::count(),
                     OfflineCatalogue::count(), LandingPage::where('owner_id', $louise->id)->count()]);
         }
@@ -253,7 +251,7 @@ class DemoAccountTest extends TestCase
         $this->assertTrue(RecordDoi::get()->every(fn ($d) => $d->test && str_starts_with($d->doi, '10.5072/') && $d->state->notation === 'draft'));
         $this->assertSame(['complete', 'failed'], ArchivematicaJob::get()->map(fn ($j) => $j->status->notation)->unique()->sort()->values()->all());
         $this->actingAs($louise);
-        foreach (['/repatriation', '/heritage/at-risk', '/discover/research-leads', '/shop/orders', '/federation/loans', '/archivematica', '/intake', '/webhooks', '/site/articles', '/dashboards'] as $page) {
+        foreach (['/repatriation', '/heritage/at-risk', '/discover/research-leads', '/federation/loans', '/archivematica', '/intake', '/webhooks', '/site/articles', '/dashboards'] as $page) {
             $this->get($page)->assertOk();
         }
         $this->get('/federation/loans')->assertSee('Hillcrest Municipal Archives');

@@ -7695,7 +7695,6 @@
     "Choose a currency": "Kies 'n geldeenheid",
     "choose the currency of the amount": "kies die geldeenheid van die bedrag",
     "give the currency as a three-letter ISO 4217 code, such as EUR": "gee die geldeenheid as 'n ISO 4217-kode van drie letters, soos EUR",
-    "Offered first wherever an amount is given: valuations, purchases, vendors, funding and the shop. Amounts already kept stay in their own currency.": "Word eerste aangebied waar 'n bedrag gegee word: waardasies, aankope, verskaffers, befondsing en die winkel. Bedrae wat reeds bewaar is, bly in hulle eie geldeenheid.",
     "The button works once nothing above stands in the way.": "Die knoppie werk sodra niks hierbo meer in die pad staan nie.",
     "and :count more": "en nog :count",
     "Cellphone": "Selfoon",
@@ -7879,5 +7878,6 @@
     "Your institution requires a second factor: set up another passkey or an authenticator app before removing the last one.": "Jou instelling vereis 'n tweede faktor: stel nog 'n wagwoordsleutel of 'n verifikasie-app op voordat jy die laaste een verwyder.",
     "The passkey took too long, or was asked for elsewhere: try again.": "Die wagwoordsleutel het te lank geneem, of is elders gevra: probeer weer.",
     "The passkey was asked for by another address.": "Die wagwoordsleutel is deur 'n ander adres gevra.",
-    "The browser sent no passkey.": "Die blaaier het geen wagwoordsleutel gestuur nie."
+    "The browser sent no passkey.": "Die blaaier het geen wagwoordsleutel gestuur nie.",
+    "Offered first wherever an amount is given: valuations, purchases, vendors, funding and reproductions. Amounts already kept stay in their own currency.": "Word eerste aangebied waar 'n bedrag gegee word: waardasies, aankope, verskaffers, befondsing en reproduksies. Bedrae wat reeds bewaar is, bly in hulle eie geldeenheid."
 }

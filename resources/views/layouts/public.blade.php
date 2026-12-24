@@ -50,7 +50,7 @@
     <div class="band-links">
         {{-- The catalogue's assistant, where the institution offers it (phase 17f). --}}
         @if($institution && app(\App\Ai\Gateway::class)->available($institution->id) && app(\App\Ai\Gateway::class)->settings($institution->id)->chatbot_public)<a href="{{ route('discover.ask') }}">{{ __('Ask the catalogue') }}</a>@endif
-        @guest<a href="{{ route('clipboard.index') }}">{{ __('Clipboard') }} ({{ app(\App\Clipboard\ClipboardService::class)->count() }})</a>@module('shop')<a href="{{ route('shop.cart') }}">{{ __('Cart') }} ({{ app(\App\Research\Shop::class)->count(null) }})</a>@endmodule<a href="{{ route('sign-in') }}">{{ __('Log in') }}</a>@endguest
+        @guest<a href="{{ route('clipboard.index') }}">{{ __('Clipboard') }} ({{ app(\App\Clipboard\ClipboardService::class)->count() }})</a><a href="{{ route('sign-in') }}">{{ __('Log in') }}</a>@endguest
         @include('layouts._account')
         @include('layouts._language')
     </div>

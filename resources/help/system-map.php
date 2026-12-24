@@ -67,6 +67,6 @@ return [
     ['label' => 'Research', 'sub' => 'The reading room and researchers', 'help' => 'researcher-user-guide', 'children' => [
         ['label' => 'Researchers and bookings', 'sub' => 'Registered, booked, retrieved', 'help' => 'reading-room-booking'],
         ['label' => 'Research projects', 'sub' => 'Collections, notes, claims and outputs', 'help' => 'research-user-guide'],
-        ['label' => 'Reproductions and the shop', 'sub' => 'Copies asked for and paid for', 'help' => 'reproduction-requests'],
+        ['label' => 'Reproductions', 'sub' => 'Copies asked for and paid for', 'help' => 'reproduction-requests'],
     ]],
 ];

@@ -1,11 +1,11 @@
 <?php
 
 // RelaRiC - example data for the optional modules a demonstration runs, so none of their pages opens empty: repatriation
-// claims with their dialogue, heritage at risk, discoveries and research leads, orders, a federation member, a peer and
+// claims with their dialogue, heritage at risk, discoveries and research leads, a federation member, a peer and
 // a loan, Archivematica transfers, DOIs, an offline catalogue, a webhook, intake history, articles, a curated IIIF
 // collection, 3D settings and hotspots, and a personal dashboard. Every person, body and number is invented and marked
 // synthetic. Nothing reaches outside: the webhook and the peer are switched off, the DOIs are drafts under the DataCite
-// test prefix, the transfers and orders are history only, and no mail leaves. Only on a demonstration (RELARIC_DEMO_EMAIL
+// test prefix, the transfers are history only, and no mail leaves. Only on a demonstration (RELARIC_DEMO_EMAIL
 // set), and once: all of it or none.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
@@ -33,16 +33,12 @@ use App\Models\Institution;
 use App\Models\IntakeFile;
 use App\Models\ModelSetting;
 use App\Models\OfflineCatalogue;
-use App\Models\Order;
-use App\Models\OrderItem;
-use App\Models\ProductType;
 use App\Models\RecordDoi;
 use App\Models\RecordResource;
 use App\Models\User;
 use App\Relations\EntityKinds;
 use App\Repatriation\Claims;
 use App\Repatriation\Dialogue;
-use App\Research\Shop;
 use App\Scholarship\ResearchLeads;
 use App\Scholarship\Scholarship;
 use App\Site\Articles;
@@ -102,7 +98,6 @@ class DemoModules extends Command
         DB::transaction(function () use ($user, $institution, $records) {
             $this->repatriation($user, $records);
             $this->heritage($user, $records);
-            $this->shop($user, $institution, $records);
             $this->federation($user, $institution, $records);
             $this->preservation($user, $institution, $records);
             $this->site($user, $institution, $records);
@@ -151,25 +146,6 @@ class DemoModules extends Command
             app(Scholarship::class)->persist($record, $user);
         }
         app(ResearchLeads::class)->generate($institution, 5, false, $user);
-    }
-
-    private function shop(User $user, Institution $institution, Collection $records): void
-    {
-        app(Shop::class)->settings($institution->id);
-        $types = ProductType::where('institution_id', $institution->id)->orderBy('position')->get();
-        foreach ([['20261201', 'completed', 'Naledi Khumalo (synthetic)', [[5, 0, 1, '150.00'], [6, 1, 2, '45.00']], -20],
-            ['20261215', 'pending', 'Pieter Swart (synthetic)', [[7, 0, 1, '150.00']], -6]] as $n => [$day, $status, $name, $lines, $ago]) {
-            $subtotal = array_sum(array_map(fn ($l) => $l[2] * (float) $l[3], $lines));
-            $order = Order::create(['institution_id' => $institution->id, 'reference' => sprintf('ORD-%s-%04d', $day, $n + 1), 'user_id' => $user->id,
-                'status_id' => $this->concept('order-status', $status), 'subtotal' => $subtotal, 'vat_amount' => round($subtotal * 0.15, 2), 'total' => round($subtotal * 1.15, 2),
-                'currency' => 'ZAR', 'customer_name' => $name, 'customer_email' => 'order'.($n + 1).'@demo.invalid', 'notes' => 'An example order; no payment was made.',
-                'completed_at' => $status === 'completed' ? now()->addDays($ago + 2) : null, 'created_at' => now()->addDays($ago)]);
-            foreach ($lines as [$i, $type, $quantity, $price]) {
-                $product = $types[$type] ?? $types->first();
-                OrderItem::create(['order_id' => $order->id, 'record_resource_id' => $records[$i]->id, 'record_title' => EntityKinds::label($records[$i]),
-                    'product_type_id' => $product?->id, 'product_name' => $product?->name ?? 'Digital copy', 'quantity' => $quantity, 'unit_price' => $price, 'line_total' => $quantity * (float) $price]);
-            }
-        }
     }
 
     private function federation(User $user, Institution $institution, Collection $records): void

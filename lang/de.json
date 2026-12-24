@@ -7696,7 +7696,7 @@
     "Choose a currency": "Währung auswählen",
     "choose the currency of the amount": "Wählen Sie die Währung des Betrags",
     "give the currency as a three-letter ISO 4217 code, such as EUR": "Geben Sie die Währung als Drei-Buchstaben-Code nach ISO 4217 an, z. B. EUR",
-    "Offered first wherever an amount is given: valuations, purchases, vendors, funding and the shop. Amounts already kept stay in their own currency.": "Zuerst wird überall dort eine Währung angeboten, wo ein Betrag angegeben wird: Bewertungen, Einkäufe, Anbieter, Förderungen und der Shop. Bereits gespeicherte Beträge behalten ihre eigene Währung.",
+    "Offered first wherever an amount is given: valuations, purchases, vendors, funding and reproductions. Amounts already kept stay in their own currency.": "Zuerst wird überall dort eine Währung angeboten, wo ein Betrag angegeben wird: Bewertungen, Einkäufe, Anbieter, Förderungen und Reproduktionen. Bereits gespeicherte Beträge behalten ihre eigene Währung.",
     "The button works once nothing above stands in the way.": "Die Schaltfläche funktioniert, sobald nichts oben im Weg steht.",
     "and :count more": "und :count weitere",
     "Cellphone": "Mobiltelefon",

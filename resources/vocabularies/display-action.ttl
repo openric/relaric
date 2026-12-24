@@ -4,6 +4,7 @@
 #
 # What a reader may do from a unit's public page under a display profile (Heratio's display_profile.available_actions).
 
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
@@ -32,9 +33,10 @@ v:favourites a skos:Concept ;
 v:order a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
+    owl:deprecated true ;
     skos:prefLabel "Order a copy"@en, "Bestel 'n kopie"@af ;
     skos:scopeNote "Not a RiC-O term: how RelaRiC shows a description to the public under a display profile, as Heratio's ahg-display does; not exported."@en ;
-    skos:definition "Order a reproduction from the shop, where the institution sells them."@en .
+    skos:definition "Order a reproduction from the shop, where the institution sells them. Deprecated in RelaRiC 2.0.0, which removed the shop module."@en .
 
 v:cite a skos:Concept ;
     skos:inScheme v: ;

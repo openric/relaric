@@ -123,7 +123,6 @@ use App\Http\Controllers\SearchController;
 use App\Http\Controllers\SessionController;
 use App\Http\Controllers\SettingsController;
 use App\Http\Controllers\ShareLinkController;
-use App\Http\Controllers\ShopController;
 use App\Http\Controllers\SignOnController;
 use App\Http\Controllers\SiteAdminController;
 use App\Http\Controllers\SiteController;
@@ -382,16 +381,6 @@ Route::get('/shared/reports/{token}', [ReportBuilderController::class, 'shared']
 Route::post('/webhooks/email/bounce', [EmailBounceController::class, 'receive'])->withoutMiddleware(PreventRequestForgery::class)
     ->middleware('throttle:120,1')->name('email.bounce');
 
-// The cart (roadmap phase 19a, ADR 0017): for anyone; a visitor's is kept by session. PayFast's notification comes from
-// PayFast, so it carries no CSRF token (bootstrap/app.php); it is trusted only once verified (App\Research\Shop).
-Route::middleware('throttle:120,1')->prefix('cart')->name('shop.cart')->whereUuid(['record', 'item'])->group(function () {
-    Route::get('/', [ShopController::class, 'cart']);
-    Route::post('/add/{record}', [ShopController::class, 'add'])->name('.add');
-    Route::post('/items/{item}', [ShopController::class, 'change'])->name('.change');
-    Route::post('/items/{item}/remove', [ShopController::class, 'remove'])->name('.remove');
-    Route::post('/clear', [ShopController::class, 'clear'])->name('.clear');
-});
-Route::post('/shop/payfast/notify', [ShopController::class, 'notify'])->middleware('throttle:60,1')->name('shop.payfast.notify');
 // SWORD 1.3 deposit, as AtoM's qtSwordPlugin answers it, for Archivematica's DIP upload (roadmap phase 15d); HTTP Basic with an API key.
 Route::middleware('throttle:60,1')->prefix('sword')->name('sword.')->whereUuid('record')->group(function () {
     Route::get('/servicedocument', [SwordController::class, 'serviceDocument'])->name('service-root');
@@ -1114,21 +1103,6 @@ Route::middleware(['auth', 'active'])->group(function () {
     Route::get('/access-requests/new', [AccessRequestController::class, 'newRequest'])->name('access-requests.new');
     Route::post('/access-requests', [AccessRequestController::class, 'storeGeneral'])->name('access-requests.store-general');
     Route::get('/access-requests/mine', [AccessRequestController::class, 'mine'])->name('access-requests.mine');
-    // Checkout, one's orders and downloads; the orders and settings of the shop for who may manage it (phase 19a).
-    Route::get('/cart/checkout', [ShopController::class, 'checkoutForm'])->name('shop.checkout');
-    Route::post('/cart/checkout', [ShopController::class, 'checkout'])->name('shop.checkout.store');
-    Route::prefix('shop')->name('shop.')->whereUuid(['order', 'type', 'file'])->group(function () {
-        Route::get('/my-orders', [ShopController::class, 'myOrders'])->name('orders.mine');
-        Route::get('/orders', [ShopController::class, 'orders'])->name('orders');
-        Route::get('/orders/{order}', [ShopController::class, 'order'])->name('orders.show');
-        Route::post('/orders/{order}/pay', [ShopController::class, 'pay'])->name('orders.pay');
-        Route::post('/orders/{order}/status', [ShopController::class, 'setStatus'])->name('orders.status');
-        Route::get('/download/{token}/{file}', [ShopController::class, 'download'])->where('token', '[0-9a-f]{64}')->name('download');
-        Route::get('/settings', [ShopController::class, 'settings'])->name('settings');
-        Route::post('/settings', [ShopController::class, 'saveSettings'])->name('settings.save');
-        Route::post('/settings/products', [ShopController::class, 'saveProduct'])->name('settings.products.store');
-        Route::post('/settings/products/{type}', [ShopController::class, 'saveProduct'])->name('settings.products.update');
-    });
     // A researcher's own pages (roadmap phase 19b, ADR 0017): registration, booking the reading room, requests.
     Route::prefix('research')->name('research.')->whereUuid(['booking', 'material', 'equipment', 'file'])->group(function () {
         Route::get('/', [ResearcherController::class, 'profile'])->name('profile');

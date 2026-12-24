@@ -101,10 +101,6 @@
                     'heritage.displaced' => [__('Displaced heritage'), $may('manage-repatriation'), 'heritage.displaced'],
                     'heritage.at-risk' => [__('Heritage at risk'), $user->mayAnywhere('update', 'description'), 'heritage.at-risk|heritage.flag|heritage.inbound'],
                 ],
-                'Shop' => [
-                    'shop.orders' => [__('Orders'), $may('manage-shop'), 'shop.orders*'],
-                    'shop.settings' => [__('Shop settings'), $may('manage-shop'), 'shop.settings*'],
-                ],
             ],
             // The institution's own pages on its public site, and each user's dashboards (roadmap phase 20a).
             'Public site' => [

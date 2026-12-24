@@ -279,7 +279,7 @@ Schedule it (cron, as the clone's owner), and copy each backup off the server: t
 
 ## Optional parts
 
-- Experimental modules (research services, repatriation, the shop, federation, DOIs and the others in `MODULES.md`) are off until named in `RELARIC_MODULES`. Name only what the institution has decided to take on.
+- Experimental modules (research services, repatriation, federation, DOIs and the others in `MODULES.md`) are off until named in `RELARIC_MODULES`. Name only what the institution has decided to take on.
 - Single sign-on and two-factor sign-in: Admin, Sign-in settings (`deploy/README.md`, "Single sign-on and two-factor sign-in").
 - Archivematica: Admin, Archivematica, set by an operator. Its transfer source must be a folder both Archivematica and this server can reach. Its DIP upload to RelaRiC uses SWORD at `https://archives.example.org/sword/servicedocument`, signed in with an account's e-mail address and an API key with the write scope.
 - Replication: Admin, Preservation, Replication. A target on another server needs an SSH key `www-data` can read, and the server's host key accepted once.

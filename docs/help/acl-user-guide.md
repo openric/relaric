@@ -40,7 +40,7 @@ A permission can apply to all of a kind, or to part of it: one repository, or on
 
 ## Administrative permissions
 
-Some permissions are of the institution rather than of a kind of record: administer the institution, manage accounts, manage roles, view the audit log, manage workflows, manage privacy, manage the shop, manage the reading room, and review submissions. Give them to the people who do that work.
+Some permissions are of the institution rather than of a kind of record: administer the institution, manage accounts, manage roles, view the audit log, manage workflows, manage privacy, manage the reading room, and review submissions. Give them to the people who do that work.
 
 ## Checking
 

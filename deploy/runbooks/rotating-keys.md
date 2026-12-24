@@ -8,7 +8,7 @@ Every artisan command below runs as `www-data` from the live directory:
 
 ## The application key (`APP_KEY`)
 
-It encrypts sessions, cookies and these fields: researchers' and walk-in visitors' telephone and identity numbers, ORCID tokens, the ORCID client secret and DataCite password, the PayFast merchant key and passphrase, and vendors' bank details. Laravel reads values encrypted with an earlier key when that key is listed in `APP_PREVIOUS_KEYS`.
+It encrypts sessions, cookies and these fields: researchers' and walk-in visitors' telephone and identity numbers, ORCID tokens, the ORCID client secret and DataCite password, and vendors' bank details. Laravel reads values encrypted with an earlier key when that key is listed in `APP_PREVIOUS_KEYS`.
 
 1. Make a new key without writing it anywhere: `php artisan key:generate --show`.
 2. In `.env`, move the current `APP_KEY` into `APP_PREVIOUS_KEYS` (comma-separated if there are earlier ones) and set `APP_KEY` to the new key.

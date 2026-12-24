@@ -1,8 +1,8 @@
 <?php
 
 // RelaRiC - research services, part 19a (roadmap phase 19, ADR 0017): favourites and their folders and
-// exports, share links that never open more than their issuer may read, feedback from visitors, and the cart and
-// the shop with PayFast's notification trusted only once verified.
+// exports, share links that never open more than their issuer may read, and feedback from visitors. The cart and the shop
+// were removed in RelaRiC 2.0.0 (#39; tests/Feature/ShopRemovalTest.php).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
@@ -14,23 +14,16 @@ use App\Description\InstantiationService;
 use App\Description\PublicationService;
 use App\Description\RecordService;
 use App\Description\RepositoryService;
-use App\Models\AccessRequest;
-use App\Models\CartItem;
 use App\Models\Favourite;
 use App\Models\FavouriteFolder;
 use App\Models\Feedback;
 use App\Models\Instantiation;
 use App\Models\Institution;
-use App\Models\Order;
-use App\Models\Payment;
-use App\Models\ProductType;
 use App\Models\RecordResource;
 use App\Models\ShareLink;
 use App\Models\User;
-use App\Research\Shop;
 use App\Vocabulary\SkosImporter;
 use Illuminate\Foundation\Testing\RefreshDatabase;
-use Illuminate\Support\Facades\Http;
 use Imagick;
 use ImagickPixel;
 use Tests\TestCase;
@@ -176,70 +169,5 @@ class ResearchServicesTest extends TestCase
         $this->actingAs($this->editor)->get(route('feedback.index'))->assertOk()->assertSee('Wrong date');
         $this->actingAs($this->editor)->post(route('feedback.update', $entry), ['status' => 'completed', 'staff_notes' => 'Date corrected.'])->assertSessionHasNoErrors();
         $this->assertSame(['completed', $this->editor->id], [$entry->fresh()->status->notation, $entry->fresh()->completed_by_id]);
-    }
-
-    public function test_with_the_shop_closed_the_cart_asks_for_each_record(): void
-    {
-        $this->post(route('shop.cart.add', $this->draft->id))->assertSessionHasErrors('cart');
-        $this->assertSame(0, CartItem::count(), 'a visitor cannot put what the public may not read into the cart');
-        $this->actingAs($this->reader)->post(route('shop.cart.add', $this->letter->id))->assertSessionHasNoErrors();
-        $this->actingAs($this->reader)->post(route('shop.checkout.store'), [])->assertSessionHasErrors('cart');
-        $this->actingAs($this->reader)->post(route('shop.checkout.store'), ['planned_use' => 'A book on the parish.'])->assertRedirect(route('access-requests.mine'));
-        $request = AccessRequest::sole();
-        $this->assertSame(['publish', $this->letter->id, 'A book on the parish.'], [$request->requestType->notation, $request->record_resource_id, $request->reason]);
-        $this->assertSame(0, CartItem::count());
-    }
-
-    public function test_an_order_is_priced_paid_through_payfast_and_downloaded(): void
-    {
-        $shop = app(Shop::class);
-        $settings = $shop->settings($this->institution->id);
-        // Chosen after the shop was opened, the institution's currency still prices it.
-        $this->institution->update(['currency' => 'ZAR']);
-        $settings->update(['is_enabled' => true, 'payfast_merchant_id' => '10000100', 'payfast_merchant_key' => '46f0cd694581a', 'payfast_passphrase' => 'jt7NOE43FZPn', 'payfast_sandbox' => true]);
-        $low = ProductType::where(['institution_id' => $this->institution->id, 'name' => 'Digital Download - Low Resolution'])->sole();
-        $free = ProductType::where(['institution_id' => $this->institution->id, 'name' => 'Research Use Only'])->sole();
-
-        // A visitor's cart joins the account on signing in.
-        $this->post(route('shop.cart.add', $this->letter->id), ['product_type_id' => $low->id, 'quantity' => 2])->assertSessionHasNoErrors();
-        $this->assertSame(1, CartItem::whereNotNull('session_id')->count());
-        $this->post(route('sign-in'), ['email' => 'reader@example.org', 'password' => 'correct horse battery staple'])->assertRedirect();
-        $this->assertSame([1, $this->reader->id], [CartItem::count(), CartItem::sole()->user_id]);
-
-        $this->actingAs($this->reader)->get(route('shop.cart'))->assertOk()->assertSee('ZAR 100.00')->assertSee('including VAT of ZAR 13.04 (15%)');
-        $this->actingAs($this->reader)->post(route('shop.checkout.store'), ['customer_name' => 'Rita Reader', 'customer_email' => 'reader@example.org'])->assertRedirect();
-        $order = Order::sole();
-        $this->assertMatchesRegularExpression('/^ORD-\d{8}-0001$/', $order->reference);
-        $this->assertSame(['pending', '100.00', '13.04'], [$order->status->notation, $order->total, $order->vat_amount]);
-        $redirect = $this->actingAs($this->reader)->post(route('shop.orders.pay', $order))->headers->get('Location');
-        $this->assertStringStartsWith('https://sandbox.payfast.co.za/eng/process?merchant_id=10000100', $redirect);
-
-        // PayFast's notification: forged, then the wrong amount, then true.
-        Http::fake(['sandbox.payfast.co.za/eng/query/validate' => Http::response('VALID')]);
-        $itn = ['m_payment_id' => $order->reference, 'pf_payment_id' => '1089250', 'payment_status' => 'COMPLETE', 'amount_gross' => '100.00', 'merchant_id' => '10000100'];
-        $this->post(route('shop.payfast.notify'), $itn + ['signature' => 'forged'])->assertOk();
-        $wrong = ['amount_gross' => '1.00'] + $itn;
-        $this->post(route('shop.payfast.notify'), $wrong + ['signature' => Shop::sign($wrong, 'jt7NOE43FZPn')])->assertOk();
-        $this->assertSame('pending', $order->fresh()->status->notation);
-        $this->assertSame(['signature', 'amount'], Payment::orderBy('created_at')->pluck('refused_because')->all());
-        $this->post(route('shop.payfast.notify'), $itn + ['signature' => Shop::sign($itn, 'jt7NOE43FZPn')])->assertOk();
-        $this->assertSame(['paid', '1089250'], [$order->fresh()->status->notation, $order->fresh()->payment_reference]);
-
-        // The paid download: the reference copy, a few times, for the buyer only.
-        $item = $order->items()->sole();
-        $token = $shop->downloadToken($item);
-        $this->actingAs($this->editor)->get(route('shop.download', [$token, $this->scan->file('reference')->id]))->assertNotFound();
-        $this->actingAs($this->reader)->get(route('shop.download', [$token, $this->scan->file('reference')->id]))->assertOk();
-        $this->actingAs($this->reader)->get(route('shop.download', [$token, $this->scan->file('master')->id]))->assertNotFound();
-        $this->actingAs($this->reader)->get(route('shop.orders.show', $order))->assertOk()->assertSee('letter-reference.jpg');
-
-        // A free order is paid at once.
-        $this->actingAs($this->reader)->post(route('shop.cart.add', $this->letter->id), ['product_type_id' => $free->id]);
-        $this->actingAs($this->reader)->post(route('shop.checkout.store'), ['customer_name' => 'Rita Reader', 'customer_email' => 'reader@example.org']);
-        $this->assertSame('paid', Order::orderByDesc('reference')->first()->status->notation);
-        $this->actingAs($this->reader)->get(route('shop.orders'))->assertForbidden();
-        $this->actingAs($this->admin)->get(route('shop.orders'))->assertOk()->assertSee($order->reference);
-        $this->actingAs($this->admin)->post(route('shop.orders.status', $order), ['status' => 'completed'])->assertSessionHasNoErrors();
-        $this->actingAs($this->admin)->post(route('shop.orders.status', $order), ['status' => 'pending'])->assertSessionHasErrors('cart');
     }
 }
