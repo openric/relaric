@@ -21,8 +21,8 @@ Each item links to its issue on GitHub, which holds its requirements; the badge 
 | Mimsy XG import, on top of the Dublin Core import | [#28 ![issue 28: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/28)](https://github.com/openric/relaric/issues/28) | Waiting for a real Mimsy XG export | |
 | Passkeys and security keys (WebAuthn) as a second factor | [#41 ![issue 41: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/41)](https://github.com/openric/relaric/issues/41) | Done | `relaric-2` |
 | A review path for the five languages translated by machine in 1.8.0 | [#37 ![issue 37: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/37)](https://github.com/openric/relaric/issues/37) | Done | `relaric-2` |
-| The assistant over large collections (after-the-freeze item 9) | [#38 ![issue 38: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/38)](https://github.com/openric/relaric/issues/38) | Outstanding | |
-| Removal of `shop` | [#39 ![issue 39: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/39)](https://github.com/openric/relaric/issues/39) | Outstanding | |
+| The assistant over large collections (after-the-freeze item 9) | [#38 ![issue 38: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/38)](https://github.com/openric/relaric/issues/38) | Done | `relaric-2` |
+| Removal of `shop` | [#39 ![issue 39: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/39)](https://github.com/openric/relaric/issues/39) | Done | `relaric-2` |
 | Proof for 2.0.0 and its release | [#40 ![issue 40: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/40)](https://github.com/openric/relaric/issues/40) | Outstanding | |
 
 ## 1. The 1.10 line
