@@ -60,6 +60,11 @@ The rule "anything an installation already uses stays on" holds: no institution 
 What `relaric-2` builds is listed in section 2. Beyond it, and not in 2.0.0:
 
 - **GLAM and DAM, in releases after 2.0.0** (Dr Johan Pieterse, 23 December 2026). The gallery, library, museum and digital asset management parts are to be added in later releases, copied from Heratio as the archives functions were, each on RiC with its own module switch. This takes up the rest of phase 21 (parked on 9 November 2026). Each GLAM or DAM release gets its own plan and approval.
+  One issue each, label [future](https://github.com/openric/relaric/labels/future), one part per release:
+  - Library [#42 ![issue 42: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/42)](https://github.com/openric/relaric/issues/42)
+  - Museum, with a CIDOC CRM export [#43 ![issue 43: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/43)](https://github.com/openric/relaric/issues/43)
+  - Gallery [#44 ![issue 44: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/44)](https://github.com/openric/relaric/issues/44)
+  - Digital asset management [#45 ![issue 45: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/45)](https://github.com/openric/relaric/issues/45)
 - The Heratio migration check (phase 4, parked on 27 October 2026), a marketplace, and C2PA.
 
 ## 2. The road to 2.0.0, January to March 2027
