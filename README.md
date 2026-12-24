@@ -34,7 +34,7 @@ RelaRiC 2.0.0 is planned for the end of March 2027. New work is built on the `re
 | Removal of `shop` | [#39 ![issue 39: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/39)](https://github.com/openric/relaric/issues/39) | Outstanding | |
 | Proof for 2.0.0 and its release | [#40 ![issue 40: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/40)](https://github.com/openric/relaric/issues/40) | Outstanding | |
 
-After 2.0.0, the gallery, library, museum and digital asset management parts follow one at a time, copied from Heratio onto RiC, each with its own plan and approval: see the issues labelled [future](https://github.com/openric/relaric/labels/future).
+After 2.0.0, the digital asset management, gallery, library and museum parts follow one per minor release, two months apart: DAM in 2.1.0 (May 2027), gallery in 2.2.0 (July), library in 2.3.0 (September) and museum in 2.4.0 (November), each copied from Heratio onto RiC with its own plan and approval. See the [milestones](https://github.com/openric/relaric/milestones) and the issues labelled [future](https://github.com/openric/relaric/labels/future).
 
 ## What it does
 
