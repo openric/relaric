@@ -7879,5 +7879,14 @@
     "The passkey took too long, or was asked for elsewhere: try again.": "Die wagwoordsleutel het te lank geneem, of is elders gevra: probeer weer.",
     "The passkey was asked for by another address.": "Die wagwoordsleutel is deur 'n ander adres gevra.",
     "The browser sent no passkey.": "Die blaaier het geen wagwoordsleutel gestuur nie.",
-    "Offered first wherever an amount is given: valuations, purchases, vendors, funding and reproductions. Amounts already kept stay in their own currency.": "Word eerste aangebied waar 'n bedrag gegee word: waardasies, aankope, verskaffers, befondsing en reproduksies. Bedrae wat reeds bewaar is, bly in hulle eie geldeenheid."
+    "Offered first wherever an amount is given: valuations, purchases, vendors, funding and reproductions. Amounts already kept stay in their own currency.": "Word eerste aangebied waar 'n bedrag gegee word: waardasies, aankope, verskaffers, befondsing en reproduksies. Bedrae wat reeds bewaar is, bly in hulle eie geldeenheid.",
+    "See all of them in the search": "Sien hulle almal in die soektog",
+    "Also searched as: :names.": "Ook gesoek as: :names.",
+    "and :n more dated events": "en nog :n gedateerde gebeurtenisse",
+    "Relations of :name in the catalogue": "Verhoudings van :name in die katalogus",
+    ":record, page :page": ":record, bladsy :page",
+    ":n relations recorded in the catalogue": ":n verhoudings in die katalogus aangeteken",
+    "From :records of :total matching record.|From :records of :total matching records.": "Uit :records van :total ooreenstemmende rekord.|Uit :records van :total ooreenstemmende rekords.",
+    ":name: :n relation in the catalogue|:name: :n relations in the catalogue": ":name: :n verhouding in die katalogus|:name: :n verhoudings in die katalogus",
+    ":n relation has no date.|:n relations have no date.": ":n verhouding het geen datum nie.|:n verhoudings het geen datum nie."
 }

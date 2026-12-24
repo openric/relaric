@@ -15,6 +15,27 @@
                 <p class="meta" style="margin: .5rem 0 0">{{ __('Sources') }}</p>
                 <ol style="margin: .2rem 0 0">@foreach($m->sources as $s)<li>@if($s['url'])<a href="{{ $s['url'] }}">{{ $s['label'] }}</a>@else{{ $s['label'] }}@endif</li>@endforeach</ol>
             @endif
+            @if($assistant && isset($m->facts['coverage']))
+                @php($c = $m->facts['coverage'])
+                {{-- How much there is (#38): the records given against all the search finds, and the whole search. --}}
+                <p class="meta" style="margin: .5rem 0 0">{{ trans_choice('From :records of :total matching record.|From :records of :total matching records.', $c['total'], ['records' => $c['records'], 'total' => $c['total']]) }}
+                    @if($c['url'] && $c['total'] > 0)<a href="{{ $c['url'] }}">{{ __('See all of them in the search') }}</a>@endif
+                    @if($c['names'] !== []){{ __('Also searched as: :names.', ['names' => implode('; ', $c['names'])]) }}@endif</p>
+            @endif
+            @if($assistant && ! empty($m->facts['graphs']))
+                @foreach($m->facts['graphs'] as $g)
+                    {{-- From the catalogue's relations, not from the model: every relation counted, every dated event linked. --}}
+                    <details style="margin-top: .4rem"><summary>{{ trans_choice(':name: :n relation in the catalogue|:name: :n relations in the catalogue', $g['total'], ['name' => $g['label'], 'n' => $g['total']]) }}</summary>
+                        <ul style="margin: .2rem 0 0">@foreach($g['counts'] as $phrase => $n)<li>{{ $phrase }}: {{ $n }}</li>@endforeach</ul>
+                        @if($g['events'] !== [])
+                            <p class="meta" style="margin: .4rem 0 0">{{ __('Timeline') }}</p>
+                            <ol style="margin: .2rem 0 0">@foreach($g['events'] as $e)<li>{{ $e['when'] }} - {{ $e['what'] }} - @if($e['url'])<a href="{{ $e['url'] }}">{{ $e['label'] }}</a>@else{{ $e['label'] }}@endif</li>@endforeach</ol>
+                            @if($g['more'] > 0)<p class="meta">{{ __('and :n more dated events', ['n' => $g['more']]) }}</p>@endif
+                        @endif
+                        @if($g['undated'] > 0)<p class="meta">{{ trans_choice(':n relation has no date.|:n relations have no date.', $g['undated'], ['n' => $g['undated']]) }}</p>@endif
+                    </details>
+                @endforeach
+            @endif
             @if($assistant && isset($m->guardrail['grounded']) && ! $m->guardrail['grounded'])
                 <p role="note" style="margin: .4rem 0 0"><strong>{{ __('Check this answer:') }}</strong> {{ __('much of it is not found in the sources above.') }}</p>
             @endif

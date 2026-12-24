@@ -8,7 +8,9 @@
 // never called; the register, risks, incidents, models, Annex IV and attestations; old conversations are deleted. From
 // AHG-AIIA-003 (27 November 2026): a word held only in a draft or a closed unit reaches no model; a question that tries
 // to change the assistant is refused; the public assistant stops at its daily cap; the public page warns what masking misses;
-// a new institution's conversations are kept the configured days, 90 unless set.
+// a new institution's conversations are kept the configured days, 90 unless set. Over a large collection (#38): an answer
+// says how many records match and links to the search; an authority record named by a historical name is searched by its
+// others too; pages are read as passages cited to their page; its relations are counted and dated from the catalogue.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
@@ -20,7 +22,9 @@ use App\Ai\AiUnavailable;
 use App\Ai\Chatbot;
 use App\Ai\Compliance;
 use App\Ai\Gateway;
+use App\Description\AgentService;
 use App\Description\InstantiationService;
+use App\Description\NameService;
 use App\Description\PublicationService;
 use App\Description\RecordService;
 use App\Description\RepositoryService;
@@ -34,6 +38,7 @@ use App\Models\ChatMessage;
 use App\Models\Institution;
 use App\Models\RecordResource;
 use App\Models\User;
+use App\Relations\RelationService;
 use App\Rights\Embargoes;
 use App\Search\SearchIndex;
 use App\Vocabulary\SkosImporter;
@@ -168,6 +173,48 @@ class ChatbotAndComplianceTest extends TestCase
         $this->post(route('discover.ask.restart'));
         $this->post(route('discover.ask.store'), ['question' => 'What minutes did the council keep?'])->assertRedirect();
         $this->assertStringContainsString('Minutes of the Riverside council', json_encode(end($this->sent)));
+    }
+
+    public function test_over_a_large_collection_an_answer_counts_reads_passages_and_takes_names_and_relations_from_the_catalogue(): void
+    {
+        $this->offer();
+        $society = app(AgentService::class)->create($this->institution, 'corporate-body', 'Riverside Choral Society', 'en', null, $this->admin);
+        app(NameService::class)->add($society, ['type' => 'historical', 'value' => 'Riverside Singers', 'language' => 'en'], $this->admin);
+        $programmes = app(RecordService::class)->create($this->institution, self::LEVEL.'item', 'Riverside Choral Society concert programmes', 'en', $this->minutes, null, 'RPC/5');
+        app(RelationService::class)->create($programmes, 'creation', $society, ['from' => '1955', 'to' => '1963'], $this->admin);
+        $pages = app(InstantiationService::class);
+        $front = $pages->create($programmes, 'Programme, front', 'en', null, 'online', $this->admin);
+        $pages->describe($front, ['instantiation-transcript' => 'Spring concert. Tickets two shillings at the door.'], 'en', $this->admin);
+        $inside = $pages->create($programmes, 'Programme, inside', 'en', null, 'online', $this->admin);
+        $pages->describe($inside, ['instantiation-transcript' => str_repeat('A list of the patrons of the society. ', 40)."\n\nPart two: Handel, Messiah, choruses sung by the full choir."], 'en', $this->admin);
+        foreach ([$society->fresh(), $programmes, $front, $inside] as $entity) {
+            app(PublicationService::class)->apply($entity, 'publish', null, false, $this->admin);
+        }
+        app(SearchIndex::class)->flush();
+
+        // Asked by its historical name, the society is searched by its present one, and its programmes are found.
+        $this->post(route('discover.ask.store'), ['question' => 'Did the Riverside Singers perform Handel\'s Messiah?'])->assertRedirect();
+        $sent = json_encode($this->sent[0], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE);
+        $this->assertStringContainsString("COUNTS: The catalogue's search finds", $sent);
+        $this->assertStringContainsString('Riverside Choral Society concert programmes, page 2', $sent, 'a passage is cited to its page');
+        $this->assertStringContainsString('Handel, Messiah', $sent);
+        $this->assertStringNotContainsString('Tickets two shillings', $sent, 'only the passage that holds the question\'s words');
+        $this->assertStringContainsString('Relations of Riverside Choral Society in the catalogue', $sent);
+
+        $answer = ChatMessage::whereHas('role', fn ($q) => $q->where('notation', 'assistant'))->sole();
+        $coverage = $answer->facts['coverage'];
+        $this->assertSame(['Riverside Choral Society'], $coverage['names']);
+        $this->assertGreaterThanOrEqual(1, $coverage['total']);
+        $this->assertGreaterThanOrEqual(1, $coverage['records']);
+        $this->assertContains(route('discover.record', $programmes->id), array_column($answer->sources, 'url'));
+        $this->assertStringStartsWith(route('discover.home'), $coverage['url']);
+        $graph = $answer->facts['graphs'][0];
+        $this->assertSame([1, 'Riverside Choral Society'], [$graph['total'], $graph['label']]);
+        $this->assertSame(route('discover.record', $programmes->id), $graph['events'][0]['url'], 'every dated event links to its description');
+        $this->assertStringContainsString('1955', $graph['events'][0]['when']);
+
+        $this->get(route('discover.ask'))->assertOk()->assertSee('From '.$coverage['records'].' of '.$coverage['total'])->assertSee('See all of them in the search')
+            ->assertSee('Also searched as: Riverside Choral Society.')->assertSee('Riverside Choral Society: 1 relation in the catalogue');
     }
 
     public function test_staff_ask_over_drafts_they_may_see(): void

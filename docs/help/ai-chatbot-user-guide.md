@@ -28,6 +28,17 @@ The assistant answers questions about the collection in plain words, from the ca
 
 The sources are listed under each answer, numbered as the answer cites them.
 
+## Over a large collection
+
+An assistant sees only a few records at a time, so in a large collection it says how much it has seen, and the catalogue itself, not the model, gives anything that has to be complete.
+
+- **How many.** Under each answer: "From 6 of 312 matching records", with **See all of them in the search**, which opens the same search on the search page. The model is told the catalogue's count too, and asked to give it, not the number of its sources, when someone asks how many there are.
+- **Passages, cited to their page.** For each record found, RelaRiC reads the transcripts of its pages that you may have (up to 200 pages a record) and gives the model the passages with the most of the question's words, each listed as its own source: "Concert programmes, page 2". A word counts by its first six letters, so *conducted* finds *Conductor*. Where no passage holds any of the words, the first passage is given.
+- **Other and historical names.** When the question names an authority record, by its authorised name or any other name you may see (a parallel, other, historical or abbreviated form), RelaRiC searches for every one of its names as well. Under the answer: "Also searched as: Riverside Choral Society."
+- **Relations, counted and dated.** Where the catalogue records relations of that authority record, every one you may read is counted by how it relates ("Creator of: 14"), with a timeline of their dates, earliest first, each line linked to the description it comes from. This list comes straight from the catalogue and is the same whatever the model writes. It is also given to the model as a source it can cite.
+
+Nothing here changes what anyone may read: drafts, embargoes, classified records and withheld page text are left out exactly as they are everywhere else.
+
 ## When an answer is wrong
 
 Under each answer is **Report this answer as wrong**, with room to say what is wrong. A flagged answer goes to **Flagged answers** in the staff menu, where anyone who may review proposals reads the question, the answer, its sources and the note, and records whether the answer was right or wrong. Three answers found wrong within 30 days raise an incident on the assistant in the AI register, by the nightly monitor (see [AI register and compliance](ai-compliance-user-guide.md)).

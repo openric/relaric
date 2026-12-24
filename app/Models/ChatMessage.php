@@ -11,7 +11,7 @@ use Illuminate\Database\Eloquent\Concerns\HasUuids;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 
-#[Fillable(['conversation_id', 'role_id', 'content', 'sources', 'inference_id', 'guardrail', 'flagged_at', 'flag_note', 'review_id', 'reviewed_by_id', 'reviewed_at', 'created_at'])]
+#[Fillable(['conversation_id', 'role_id', 'content', 'sources', 'facts', 'inference_id', 'guardrail', 'flagged_at', 'flag_note', 'review_id', 'reviewed_by_id', 'reviewed_at', 'created_at'])]
 class ChatMessage extends Model
 {
     use HasUuids;
@@ -20,7 +20,7 @@ class ChatMessage extends Model
 
     protected function casts(): array
     {
-        return ['sources' => 'array', 'guardrail' => 'array', 'flagged_at' => 'immutable_datetime', 'reviewed_at' => 'immutable_datetime', 'created_at' => 'immutable_datetime'];
+        return ['sources' => 'array', 'facts' => 'array', 'guardrail' => 'array', 'flagged_at' => 'immutable_datetime', 'reviewed_at' => 'immutable_datetime', 'created_at' => 'immutable_datetime'];
     }
 
     public function conversation(): BelongsTo

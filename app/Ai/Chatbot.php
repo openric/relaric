@@ -11,6 +11,10 @@
 // Changed from Heratio: retrieval is the Workspace's own (search by meaning on pgvector, the grounding packs), not
 // Qdrant; the readers' access rules decide what may be a source; Heratio's library skills (renewals, interlibrary loans)
 // and its WhatsApp channel are not copied; the help guides stand in for its preservation-knowledge corpus.
+// Over a large collection (#38): each answer keeps how many records the search finds and how many it was given, with a
+// link to the whole search; pages are read as passages, each cited to its page; an authority record the question names
+// is searched by its other and historical names too; and its relations come from the catalogue, counted and dated
+// (CollectionFacts), not from the model.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
@@ -40,10 +44,12 @@ class Chatbot
     /** Sources given to the model, and turns of the conversation it is reminded of (Heratio's maxContext and history). */
     public const SOURCES = 6;
 
-    /** Of a record's pages, how many, and how much of each, an answer is given (#12). */
-    private const PAGES = 5;
+    /** Of a record's pages, how many are read for passages, how long a passage is, and how many of a record are given (#12, #38). */
+    private const PAGES = 200;
 
-    private const PAGE_CHARACTERS = 1500;
+    private const PASSAGE_CHARACTERS = 900;
+
+    private const PASSAGES = 2;
 
     public const HISTORY = 6;
 
@@ -84,7 +90,26 @@ TXT;
             return $this->say($conversation, 'assistant', __('I can only answer questions about the collection from its records. Ask about the records, their creators, places or dates.'), [], null, ['pii_masked' => $piiMasked, 'refused' => $refused]);
         }
 
-        $sources = $conversation->public ? $this->publicSources($institution, $masked) : $this->staffSources($institution, $user, $masked);
+        // The authority records the question names, by any name the reader may see, are searched by all their names (#38).
+        $facts = CollectionFacts::for($institution, $user, $conversation->public);
+        $named = $facts->named($masked);
+        $names = collect($named)->flatMap(fn ($n) => [$n['named'], ...$n['others']])->unique(fn ($n) => mb_strtolower($n))->values()->all();
+        $public = $conversation->public || ! ($user?->mayAnywhere('view-draft', 'description') ?? false);
+        $found = $this->find($institution, $masked, $public, self::SOURCES * 3, ['mode' => 'both'] + ($conversation->public ? [] : ['user' => $user]), $names);
+        $sources = $conversation->public ? $this->publicSources($institution, $found['results'], $masked) : $this->staffSources($user, $found['results'], $masked);
+        $records = count(array_filter($sources, fn ($s) => $s['record'] ?? false));
+        if (! $conversation->public) {
+            $sources = [...$sources, ...$this->help($masked)];
+        }
+        // Where the catalogue records relations of a named authority record: all of them, counted and dated.
+        $graphs = array_values(array_filter(array_map(fn ($n) => $facts->graph($n['agent']), $named), fn ($g) => $g['total'] > 0));
+        foreach ($graphs as $graph) {
+            $sources[] = ['label' => __('Relations of :name in the catalogue', ['name' => $graph['label']]), 'url' => $graph['url'], 'text' => CollectionFacts::asText($graph)];
+        }
+        $coverage = ['total' => $found['total'], 'records' => $records, 'url' => $found['terms'] === '' ? null
+            : route($conversation->public ? 'discover.home' : 'search', ['q' => $found['terms']]),
+            'names' => array_values(array_filter($names, fn ($n) => mb_stripos($masked, $n) === false))];
+        $kept = ['coverage' => $coverage, 'graphs' => $graphs];
         if ($sources === []) {
             return $this->say($conversation, 'assistant', __('I could not find anything in the catalogue about that. Try other words, or the search.'), [], null, ['pii_masked' => $piiMasked, 'sources' => 0]);
         }
@@ -96,8 +121,9 @@ TXT;
             return $this->say($conversation, 'assistant', __('The assistant has answered as many questions as it may today. Try again tomorrow, or use the search.'), [], null, ['pii_masked' => $piiMasked, 'daily_cap' => true]);
         }
         $model = $settings->chat_model ?: (string) config('workspace.ai.chat_model');
-        $system = trim($settings->chatbot_instructions ?: self::RULES)."\n\nSOURCES:\n".collect($sources)
-            ->map(fn ($s, $i) => '['.($i + 1).'] '.$s['label']."\n    ".Str::limit($s['text'], 900))->join("\n");
+        $system = trim($settings->chatbot_instructions ?: self::RULES)."\n\nCOUNTS: ".sprintf("The catalogue's search finds %d matching records; %d of them are among the sources. When asked how many there are, give the catalogue's figures, never the number of sources.", $coverage['total'], $records)
+            ."\n\nSOURCES:\n".collect($sources)
+                ->map(fn ($s, $i) => '['.($i + 1).'] '.$s['label']."\n    ".Str::limit($s['text'], 900))->join("\n");
         $turns = $history->map(fn (ChatMessage $m) => ['role' => $m->role->notation === 'assistant' ? 'assistant' : 'user', 'content' => Str::limit($m->content, 400)])->all();
         $call = $this->gateway->call($institution, 'chatbot', 'ollama/api/chat',
             ['model' => $model, 'stream' => false, 'think' => false, 'options' => ['temperature' => 0.2],
@@ -108,7 +134,7 @@ TXT;
         $grounding = $this->guardrails->grounding($answer, array_map(fn ($s) => $s['label'].' '.$s['text'], $sources));
 
         return $this->say($conversation, 'assistant', $answer, array_map(fn ($s) => ['label' => $s['label'], 'url' => $s['url']], $sources),
-            $call['inference']->id, ['pii_masked' => $piiMasked, 'sources' => count($sources)] + ($grounding ?? []));
+            $call['inference']->id, ['pii_masked' => $piiMasked, 'sources' => count($sources)] + ($grounding ?? []), $kept);
     }
 
     /** A reader's flag on an answer, for the review queue. */
@@ -136,59 +162,106 @@ TXT;
         return $deleted;
     }
 
-    /** @return list<array{label: string, url: ?string, text: string}> the public entities the question names, as their grounding packs */
-    private function publicSources(Institution $institution, string $question): array
+    /**
+     * The public entities the search found, as their grounding packs, each record followed by the passages of its pages
+     * that hold the question's words, cited to the page (#12, #38).
+     *
+     * @return list<array{label: string, url: ?string, text: string}>
+     */
+    private function publicSources(Institution $institution, array $results, string $question): array
     {
         $catalogue = new PublicCatalogue($institution);
         $grounding = new Grounding($catalogue);
         $sources = [];
-        foreach ($this->withEntities($this->find($institution, $question, true, self::SOURCES * 3, ['mode' => 'both'])) as $hit) {
-            if (count($sources) >= self::SOURCES) {
+        $records = 0;
+        foreach ($this->withEntities($results) as $hit) {
+            if ($records >= self::SOURCES) {
                 break;
             }
             if ($pack = $grounding->groundEntity($hit['table'], $hit['id'])) {
-                $pages = ($hit['entity'] ?? null) instanceof RecordResource ? $this->pages($hit['entity'], null, fn (Instantiation $i) => $catalogue->view->values($i, 'instantiation-transcript')->pluck('value')) : '';
-                $sources[] = ['label' => (string) ($pack['label'] ?? $hit['title'] ?? $pack['iri']), 'url' => isset($hit['entity']) ? Links::page($hit['entity']) : null,
-                    'text' => trim($grounding->groundingText([$pack]).$pages)];
+                $label = (string) ($pack['label'] ?? $hit['title'] ?? $pack['iri']);
+                $url = isset($hit['entity']) ? Links::page($hit['entity']) : null;
+                $sources[] = ['label' => $label, 'url' => $url, 'text' => trim($grounding->groundingText([$pack])), 'record' => true];
+                $records++;
+                if (($hit['entity'] ?? null) instanceof RecordResource) {
+                    array_push($sources, ...$this->passages($hit['entity'], null, fn (Instantiation $i) => $catalogue->view->values($i, 'instantiation-transcript')->pluck('value'), $question, $label, $url));
+                }
             }
         }
 
         return $sources;
     }
 
-    /** @return list<array{label: string, url: ?string, text: string}> what the search finds that the account may read, and the help guides */
-    private function staffSources(Institution $institution, ?User $user, string $question): array
+    /** @return list<array{label: string, url: ?string, text: string}> what the search found that the account may read, with the passages of its pages */
+    private function staffSources(?User $user, array $results, string $question): array
     {
-        // Drafts only for an account that may see drafts somewhere, as the staff search does; each hit is then checked against what it may read.
-        $public = ! ($user?->mayAnywhere('view-draft', 'description') ?? false);
-        $hits = $this->withEntities($this->find($institution, $question, $public, self::SOURCES * 2, ['mode' => 'both', 'user' => $user]));
-        $sources = collect($hits)->filter(fn ($hit) => $hit['entity'] !== null && $user !== null && EntityKinds::readable($user, $hit['entity']))->take(self::SOURCES - 2)
-            ->map(fn ($hit) => ['label' => (string) ($hit['title'] ?: EntityKinds::label($hit['entity'])), 'url' => EntityKinds::route($hit['entity']),
-                'text' => trim(strip_tags((string) $hit['snippet']).($hit['entity'] instanceof RecordResource
-                    ? $this->pages($hit['entity'], $user, fn (Instantiation $i) => collect([$i->described('instantiation-transcript', Vocab::languages())])->filter()) : ''))])->values()->all();
-        // The help guides, for how to do something in the Workspace: the question's words, any of them.
-        $words = implode(' or ', $this->words($question));
-        foreach ($words === '' ? [] : app(HelpLibrary::class)->search($words, true, 2)['articles'] as $article) {
-            $sources[] = ['label' => __('Help: :title', ['title' => $article->title]), 'url' => route('help.article', $article->slug), 'text' => trim(strip_tags((string) $article->snippet))];
+        $sources = [];
+        foreach (collect($this->withEntities($results))->filter(fn ($hit) => $hit['entity'] !== null && $user !== null && EntityKinds::readable($user, $hit['entity']))->take(self::SOURCES - 2) as $hit) {
+            $label = (string) ($hit['title'] ?: EntityKinds::label($hit['entity']));
+            $url = EntityKinds::route($hit['entity']);
+            $sources[] = ['label' => $label, 'url' => $url, 'text' => trim(strip_tags((string) $hit['snippet'])), 'record' => true];
+            if ($hit['entity'] instanceof RecordResource) {
+                array_push($sources, ...$this->passages($hit['entity'], $user, fn (Instantiation $i) => collect([$i->described('instantiation-transcript', Vocab::languages())])->filter(), $question, $label, $url));
+            }
         }
 
         return $sources;
     }
 
+    /** @return list<array{label: string, url: ?string, text: string}> the help guides, for how to do something in RelaRiC: the question's words, any of them */
+    private function help(string $question): array
+    {
+        $words = implode(' or ', $this->words($question));
+
+        return collect($words === '' ? [] : app(HelpLibrary::class)->search($words, true, 2)['articles'])
+            ->map(fn ($article) => ['label' => __('Help: :title', ['title' => $article->title]), 'url' => route('help.article', $article->slug), 'text' => trim(strip_tags((string) $article->snippet))])->values()->all();
+    }
+
     /**
-     * The text of a record's pages the account (or the public, with none) may have, as InstantiationService::textDeliverable()
-     * decides it, each page cut to PAGE_CHARACTERS: an archive's answer is often in a transcript, not in its description (#12).
+     * The passages of a record's pages that hold most of the question's words, each its own source cited to its page, as
+     * InstantiationService::textDeliverable() lets the reader (or the public, with none) have the text: an archive's
+     * answer is often in a transcript, not in its description (#12), and in a long one only a passage of it (#38). A word
+     * counts by its first six letters, so "conducted" finds "Conductor". Where no passage holds any of them, the first.
      *
      * @param  callable(Instantiation): Collection<int, string>  $texts  the transcripts of a page this reader may see
+     * @return list<array{label: string, url: ?string, text: string}>
      */
-    private function pages(RecordResource $unit, ?User $user, callable $texts): string
+    private function passages(RecordResource $unit, ?User $user, callable $texts, string $question, string $label, ?string $url): array
     {
         $service = app(InstantiationService::class);
-        $pages = $unit->instantiations()->whereNull('deleted_at')->orderBy('position')->orderBy('id')->limit(self::PAGES)->get()
-            ->filter(fn (Instantiation $i) => $service->textDeliverable($user, $i))
-            ->flatMap(fn (Instantiation $i) => $texts($i))->map(fn ($t) => Str::limit(trim((string) $t), self::PAGE_CHARACTERS))->filter();
+        $stems = array_map(fn ($w) => mb_substr($w, 0, 6), $this->words($question));
+        $found = [];
+        foreach ($unit->instantiations()->whereNull('deleted_at')->orderBy('position')->orderBy('id')->limit(self::PAGES)->get()->values() as $n => $page) {
+            if (! $service->textDeliverable($user, $page)) {
+                continue;
+            }
+            foreach ($texts($page) as $text) {
+                foreach ($this->chunks((string) $text) as $chunk) {
+                    $found[] = ['hits' => count(array_filter($stems, fn ($s) => mb_stripos($chunk, $s) !== false)), 'page' => $n + 1, 'text' => $chunk];
+                }
+            }
+        }
+        $matched = array_values(array_filter($found, fn ($f) => $f['hits'] > 0));
+        usort($matched, fn ($a, $b) => [$b['hits'], $a['page']] <=> [$a['hits'], $b['page']]);
 
-        return $pages->isEmpty() ? '' : "\n  Text of its pages:\n  ".$pages->implode("\n  ---\n  ");
+        return array_map(fn ($f) => ['label' => __(':record, page :page', ['record' => $label, 'page' => $f['page']]), 'url' => $url, 'text' => $f['text']],
+            array_slice($matched ?: $found, 0, self::PASSAGES));
+    }
+
+    /** @return list<string> a text in passages of about PASSAGE_CHARACTERS, its paragraphs kept whole where they fit */
+    private function chunks(string $text): array
+    {
+        $chunks = [''];
+        foreach (preg_split('/\R\s*\R|(?<=[.!?])\s+/u', trim($text)) ?: [] as $part) {
+            $last = array_key_last($chunks);
+            if ($chunks[$last] !== '' && mb_strlen($chunks[$last]) + mb_strlen($part) > self::PASSAGE_CHARACTERS) {
+                $chunks[] = '';
+                $last++;
+            }
+            $chunks[$last] = trim($chunks[$last].' '.$part);
+        }
+
+        return array_values(array_filter(array_map(fn ($c) => Str::limit($c, self::PASSAGE_CHARACTERS), $chunks), fn ($c) => $c !== ''));
     }
 
     /**
@@ -197,15 +270,26 @@ TXT;
      * society (#13); any of them (websearch syntax) only when all find nothing, so "what minutes did the council
      * keep" still finds what holds minutes or the council.
      *
-     * @return list<array> the search's results
+     * @return array{total: int, results: list<array>, terms: string} how many the search finds, the first of them, and what was searched
      */
-    private function find(Institution $institution, string $question, bool $public, int $limit, array $options): array
+    private function find(Institution $institution, string $question, bool $public, int $limit, array $options, array $names = []): array
     {
         $words = $this->words($question);
-        $search = fn (string $terms) => $terms === '' ? [] : app(SearchService::class)->search($institution, $terms, $public, [], 1, $limit, $options)['results'];
-        $all = $search(implode(' ', $words));
+        $search = fn (string $terms) => $terms === '' ? ['total' => 0, 'results' => [], 'terms' => '']
+            : ['terms' => $terms] + app(SearchService::class)->search($institution, $terms, $public, [], 1, $limit, $options);
+        $found = $search(implode(' ', $words));
+        if ($found['results'] === [] && count($words) >= 2) {
+            $found = $search(implode(' or ', $words));
+        }
+        // An authority record the question names: what holds any of its names, the larger search counted (#38).
+        if ($names !== []) {
+            $byName = $search(implode(' or ', array_map(fn ($n) => '"'.str_replace('"', '', $n).'"', $names)));
+            [$first, $then] = $byName['total'] > $found['total'] ? [$byName, $found] : [$found, $byName];
+            $results = collect([...$first['results'], ...$then['results']])->unique(fn ($r) => $r['table'].':'.$r['id'])->take($limit)->values()->all();
+            $found = ['total' => $first['total'], 'results' => $results, 'terms' => $first['terms']];
+        }
 
-        return $all !== [] || count($words) < 2 ? $all : $search(implode(' or ', $words));
+        return ['total' => (int) $found['total'], 'results' => $found['results'], 'terms' => $found['terms']];
     }
 
     /** @return list<string> the words of a question a search is made of */
@@ -229,11 +313,11 @@ TXT;
         return array_map(fn ($row) => $row + ['entity' => $entities->get($row['id'])], $rows);
     }
 
-    private function say(ChatConversation $conversation, string $role, string $content, array $sources = [], ?string $inferenceId = null, ?array $guardrail = null): ChatMessage
+    private function say(ChatConversation $conversation, string $role, string $content, array $sources = [], ?string $inferenceId = null, ?array $guardrail = null, ?array $facts = null): ChatMessage
     {
         $conversation->update(['last_message_at' => now()]);
 
         return $conversation->messages()->create(['role_id' => Concept::where('iri', Vocab::BASE.'chat-role/'.$role)->value('id'), 'content' => $content,
-            'sources' => $sources ?: null, 'inference_id' => $inferenceId, 'guardrail' => $guardrail, 'created_at' => now()]);
+            'sources' => $sources ?: null, 'facts' => $facts, 'inference_id' => $inferenceId, 'guardrail' => $guardrail, 'created_at' => now()]);
     }
 }
