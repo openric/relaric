@@ -65,9 +65,9 @@ What `relaric-2` builds is listed in section 2. Beyond it, and not in 2.0.0:
   | Release | Part | Issue | Planned |
   | --- | --- | --- | --- |
   | 2.1.0 | Digital asset management | [#45 ![issue 45: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/45)](https://github.com/openric/relaric/issues/45) | End of May 2027 |
-  | 2.2.0 | Gallery | [#44 ![issue 44: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/44)](https://github.com/openric/relaric/issues/44) | End of July 2027 |
-  | 2.3.0 | Library | [#42 ![issue 42: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/42)](https://github.com/openric/relaric/issues/42) | End of September 2027 |
-  | 2.4.0 | Museum, with a CIDOC CRM export | [#43 ![issue 43: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/43)](https://github.com/openric/relaric/issues/43) | End of November 2027 |
+  | 2.2.0 | Museum, with a CIDOC CRM export | [#43 ![issue 43: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/43)](https://github.com/openric/relaric/issues/43) | End of July 2027 |
+  | 2.3.0 | Gallery | [#44 ![issue 44: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/44)](https://github.com/openric/relaric/issues/44) | End of September 2027 |
+  | 2.4.0 | Library | [#42 ![issue 42: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/42)](https://github.com/openric/relaric/issues/42) | End of November 2027 |
 
 - The Heratio migration check (phase 4, parked on 27 October 2026), a marketplace, and C2PA.
 
