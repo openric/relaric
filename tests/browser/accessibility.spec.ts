@@ -265,7 +265,7 @@ test.describe('Passkeys and security keys (#41)', () => {
     expect(await scan(page, 'two-factor sign-in')).toEqual([]);
     await page.locator('#passkey-name').fill('Virtual key');
     await Promise.all([page.waitForURL(/\/account\/two-factor$/), page.getByRole('button', { name: 'Add a passkey or security key' }).click()]);
-    await expect(page.getByRole('cell', { name: 'Virtual key' })).toBeVisible();
+    await expect(page.getByRole('cell', { name: 'Virtual key', exact: true })).toBeVisible();
 
     await page.context().clearCookies(); // signed out: the session goes with its cookie
     await signInAt();
@@ -276,6 +276,6 @@ test.describe('Passkeys and security keys (#41)', () => {
 
     await page.goto(base + '/account/two-factor', { waitUntil: 'domcontentloaded' });
     await Promise.all([page.waitForLoadState('domcontentloaded'), page.getByRole('button', { name: 'Remove Virtual key' }).click()]);
-    await expect(page.getByRole('cell', { name: 'Virtual key' })).toHaveCount(0);
+    await expect(page.getByRole('cell', { name: 'Virtual key', exact: true })).toHaveCount(0);
   });
 });
