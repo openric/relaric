@@ -99,8 +99,8 @@ class CapacityProbe extends Command
         foreach ($definitions as $title => [$seed, $predicates, $depth]) {
             $definition = ['schemaVersion' => LensDefinition::VERSION, 'title' => $title, 'purpose' => 'Capacity test (CDKR S3)', 'seeds' => [$seed], 'predicates' => $predicates,
                 'direction' => 'both', 'depth' => $depth, 'assertionKinds' => ['documented', 'inferred', 'unknown'], 'reviewStatuses' => ['accepted', 'disputed', 'unreviewed']];
-            $existing = $lenses->visible($archivist->institution, $archivist)->where('title', $title)->first();
-            $lens = $lenses->save($archivist, $definition, 'research', $existing, $existing?->current()->revision);
+            // A later run measures the same lenses again, as they were saved the first time.
+            $lens = $lenses->visible($archivist->institution, $archivist)->where('title', $title)->first() ?? $lenses->save($archivist, $definition, 'research');
             $this->line("== $title (depth $depth)");
             for ($i = 1; $i <= max(1, (int) $this->option('times')); $i++) {
                 $started = hrtime(true);
