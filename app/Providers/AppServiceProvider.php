@@ -35,6 +35,7 @@ use App\Versions\Versions;
 use App\Webhooks\Webhooks;
 use Illuminate\Auth\Events\Login;
 use Illuminate\Cache\RateLimiting\Limit;
+use Illuminate\Database\Events\ConnectionEstablished;
 use Illuminate\Http\Request;
 use Illuminate\Mail\Events\MessageSending;
 use Illuminate\Mail\Events\MessageSent;
@@ -63,6 +64,15 @@ class AppServiceProvider extends ServiceProvider
 
     public function boot(): void
     {
+        // PostgreSQL compiles a query to machine code (JIT) when its estimated cost is high. The visibility rules' recursive
+        // part makes the planner expect millions of rows, so each short query paid about 1.4 s of compiling for 5 ms of
+        // work (a lens over the capacity dataset ran 42 s, past its 30 s limit, 24 December 2026). RelaRiC's queries are
+        // short, so JIT is off for its own connections; other users of the server keep their setting.
+        Event::listen(ConnectionEstablished::class, function (ConnectionEstablished $event) {
+            if ($event->connection->getDriverName() === 'pgsql') {
+                $event->connection->statement('SET jit = off');
+            }
+        });
         // A demonstration reaches only the fixed services, never an address typed into a setting (App\Support\DemoOutbound).
         Http::globalRequestMiddleware(fn ($request) => DemoOutbound::check($request));
         // @module('name') ... @endmodule: shown only where the installation offers that experimental module (MODULES.md).
