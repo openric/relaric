@@ -21,6 +21,7 @@ use App\Models\Proposal;
 use App\Models\RecordResource;
 use App\Models\User;
 use App\Proposals\ReviewService;
+use App\Translation\InterfaceStrings;
 use App\Vocabulary\SkosImporter;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Http\Client\Request as ClientRequest;
@@ -105,6 +106,35 @@ class TranslationTest extends TestCase
         $this->actingAs($this->admin)->post(route('translation.save'), ['locale' => 'af', 'key' => 'Archival descriptions', 'value' => ''])->assertRedirect();
         $this->assertSame('Argiefbeskrywings', $this->wording($this->admin, 'af', 'Archival descriptions'), 'back to RelaRiC\'s');
         $this->actingAs($this->admin)->post(route('translation.save'), ['locale' => 'af', 'key' => 'No such string in RelaRiC', 'value' => 'x'])->assertSessionHasErrors('value');
+    }
+
+    public function test_a_reader_reviews_the_machine_translations_and_the_review_is_kept(): void
+    {
+        $strings = app(InterfaceStrings::class);
+        $machine = $strings->machine('fr');
+        $this->assertNotEmpty($machine, 'French was filled by machine in 1.8.0');
+        // Two plain strings: a form trims what it sends, so a key with spaces around it is not one a reader can pick.
+        [$first, $second] = array_slice(array_values(array_filter(array_keys($machine), fn ($k) => trim($k) === $k && in_array($k, $strings->keys(), true))), 0, 2);
+        $total = count($machine);
+        $this->actingAs($this->translator)->get(route('translation.strings', ['locale' => 'fr', 'unreviewed' => 1]))->assertOk()
+            ->assertSee($total.' of the '.$total.' strings translated by machine')->assertSee('Machine translation, not reviewed')->assertSee('Correct as it stands');
+
+        // A reader confirms one as it stands, and the institution's administrator corrects another.
+        $this->actingAs($this->translator)->post(route('translation.confirm'), ['locale' => 'fr', 'key' => $first])->assertRedirect()->assertSessionHasNoErrors();
+        $this->actingAs($this->admin)->post(route('translation.save'), ['locale' => 'fr', 'key' => $second, 'value' => 'Une meilleure formulation'])->assertRedirect();
+        $this->assertCount($total - 2, $strings->unreviewed($this->institution->id, 'fr'));
+        $this->assertSame($this->translator->id, DB::table('interface_string_reviews')->sole()->reviewed_by_id);
+        $this->assertSame(1, DB::table('audit_log')->where('after->confirmed', true)->count());
+        [, $otherAdmin] = $this->institution('Hillside Archives', 'hillside');
+        $this->assertCount($total, $strings->unreviewed($otherAdmin->institution_id, 'fr'), 'each institution reviews for itself');
+
+        $export = $this->actingAs($this->admin)->get(route('translation.review-export', ['locale' => 'fr']))->assertOk()->json();
+        $this->assertSame(['language' => 'fr', 'machine' => $total, 'unreviewed' => $total - 2, 'corrected' => [$second => 'Une meilleure formulation'], 'confirmed' => [$first]], $export);
+        $this->actingAs($this->admin)->get(route('settings.edit'))->assertOk()->assertSee('partly by machine, not reviewed');
+
+        // Only the machine's strings are confirmed; Afrikaans was written by hand.
+        $this->actingAs($this->translator)->post(route('translation.confirm'), ['locale' => 'af', 'key' => 'Archival descriptions'])->assertSessionHasErrors('value');
+        $this->assertSame([], $strings->machine('af'));
     }
 
     public function test_a_machine_suggestion_is_offered_for_a_string(): void

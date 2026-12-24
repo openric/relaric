@@ -36,6 +36,17 @@ An element that already has a value in the language translated into is left alon
 
 The institution's wording is shown only to its own staff and on its own public catalogue. Another institution on the same installation keeps RelaRiC's wording, or its own.
 
+## Reviewing the machine translations
+
+French, German, Dutch, Spanish and Portuguese were translated by machine in RelaRiC 1.8.0, where neither the ICA's own terms nor AtoM's translators had a wording. Those strings have not been read by a native speaker, and RelaRiC says so:
+
+- under **Settings**, Interface languages, each such language shows *partly by machine, not reviewed* until every one of its machine strings is reviewed here;
+- on **Interface wording**, choose the language and tick **Machine translations not yet reviewed**. The page says how many are left, and each string is marked *Machine translation, not reviewed*.
+
+For each string, a reader who knows the language either chooses **Correct as it stands**, or writes a better wording and chooses **Save** (an administrator) or **Propose** (a translator, whose wording waits for the administrator, as any change does). Both are kept, with who made them, and both are in the audit trail. A confirmed string is marked *Machine translation, confirmed*. If RelaRiC later ships a different wording for a confirmed string, it counts as unreviewed again.
+
+The review belongs to the institution, as its wording does: another institution on the same RelaRiC sees its own count. **Download the review** gives the institution's corrections and confirmations for the language as a file. Send it to the RelaRiC project (github.com/openric/relaric), so the corrections go into RelaRiC's own translation and reach every institution with a release.
+
 ## Drafts and interface strings
 
 - **Drafts.** Machine translations are proposals, so they are reviewed in the same queue as every other proposal and each names its receipt.

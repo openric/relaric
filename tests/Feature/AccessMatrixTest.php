@@ -82,6 +82,7 @@ use App\Models\NormalisationRule;
 use App\Models\OfflineCatalogue;
 use App\Models\OfflineCatalogueShare;
 use App\Models\Package;
+use App\Models\Passkey;
 use App\Models\Proposal;
 use App\Models\ReadingRoom;
 use App\Models\ReadingRoomSeat;
@@ -455,6 +456,8 @@ class AccessMatrixTest extends TestCase
         // Phase 12b: an identity provider.
         $make('sign-in provider', fn () => SignInProvider::create(['institution_id' => $institution->id, 'label' => 'Staff', 'issuer_url' => 'https://idp.example.org',
             'client_id' => 'workspace', 'client_secret' => 'secret', 'scopes' => ['openid'], 'match_id' => Concept::where('iri', Vocab::BASE.'sign-in-match/subject')->value('id')]));
+        // openric/relaric#41: a passkey of the other institution's administrator.
+        $make('passkey', fn () => Passkey::create(['user_id' => $admin->id, 'name' => 'Office key', 'credential_id' => 'matrix-credential', 'public_key' => 'none', 'relying_party' => 'localhost']));
         // Phase 12a: a fixity schedule, a run of it and a failure it found.
         $make('fixity', function () use ($institution, $admin) {
             $schedule = app(Fixity::class)->saveSchedule($institution, ['name' => 'Weekly', 'scope' => 'all', 'frequency' => 'weekly', 'is_enabled' => 1], $admin);

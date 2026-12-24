@@ -3,7 +3,7 @@ title: Two-factor sign-in and single sign-on
 category: Administration
 order: 40
 staff: true
-routes: two-factor.*, sign-in-settings.*
+routes: two-factor.*, passkeys.*, sign-in-settings.*
 adapted_from: mfa-otp.md
 ---
 
@@ -17,7 +17,19 @@ A password can be guessed or stolen. Two-factor sign-in asks, after the password
 
 **Signing in.** After your password, type the code your app shows. A code works for a short while and only once.
 
-**Lost phone and codes.** An administrator can turn two-factor sign-in off for your account; you set it up again at your next sign-in if it is required.
+**Lost phone and codes.** An administrator can turn two-factor sign-in off for your account, which also removes its passkeys; you set it up again at your next sign-in if it is required.
+
+## Passkeys and security keys
+
+A passkey on your phone or computer (Windows Hello, Touch ID, an Android or iPhone passkey), or a security key you plug in or tap, such as a YubiKey, can be your second factor instead of the app's codes, or as well as them.
+
+**Adding one.** Under **Two-factor sign-in**, give it a name you will recognise, such as *Office YubiKey*, and choose **Add a passkey or security key**; then do what your browser or key asks. You may add several, for example a key for the office and your phone. If it is your first second factor, you get **recovery codes** as with the app: keep them safe.
+
+**Signing in.** After your password, choose **Use a passkey or security key** and touch the key or unlock the device. The code box is still there if you would rather use the app or a recovery code.
+
+**Removing one.** Each passkey is listed with when it was added and last used; **Remove** takes it away. If your institution requires a second factor, the last one cannot be removed until you have added another passkey or set up the app.
+
+RelaRiC keeps only each passkey's public key and its identifier, which cannot sign anyone in on their own. A passkey works on the address where it was added: one added at your institution's RelaRiC address does not work at another. Every passkey added, used or removed is in the audit trail. Signing in through your institution's own sign-in uses that sign-in's second factor, not these.
 
 ## The institution's policy
 

@@ -65,7 +65,8 @@ class TranslationController extends Controller
         $institution = $request->user()->institution_id;
 
         return view('translation.strings', ['locale' => $locale, 'locales' => $locales, 'q' => (string) $request->query('q'), 'missing' => $request->boolean('missing'),
-            'rows' => $this->strings->matrix($institution, $locale, $request->query('q'), $request->boolean('missing'), max(1, (int) $request->query('page', 1))),
+            'unreviewedOnly' => $request->boolean('unreviewed'), 'machine' => count($this->strings->machine($locale)), 'unreviewed' => count($this->strings->unreviewed($institution, $locale)),
+            'rows' => $this->strings->matrix($institution, $locale, $request->query('q'), $request->boolean('missing'), max(1, (int) $request->query('page', 1)), 50, $request->boolean('unreviewed')),
             'pending' => $this->strings->pending($institution), 'admin' => $this->admin($request), 'suggest' => $this->gateway->available($institution)]);
     }
 
@@ -81,6 +82,29 @@ class TranslationController extends Controller
         }
 
         return back()->with('status', $this->admin($request) ? __('Saved.') : __('Proposed, for whoever administers the institution to accept.'));
+    }
+
+    /** A reader confirms a machine translation as it stands (openric/relaric#37); a correction is saved or proposed as any wording. */
+    public function confirm(Request $request): RedirectResponse
+    {
+        $data = $request->validate(['locale' => ['required', 'string', 'max:35'], 'key' => ['required', 'string']]);
+        try {
+            $this->strings->confirm($request->user(), $data['locale'], $data['key']);
+        } catch (InvalidArgumentException $e) {
+            return back()->withErrors(['value' => $e->getMessage()]);
+        }
+
+        return back()->with('status', __('Confirmed as it stands.'));
+    }
+
+    /** The readers' corrections and confirmations of a language's machine translations, to be taken into RelaRiC's own file. */
+    public function reviewExport(Request $request): JsonResponse
+    {
+        $locale = (string) $request->query('locale');
+        abort_unless(in_array($locale, $this->strings->locales(), true), 404);
+
+        return response()->json($this->strings->reviewExport($request->user()->institution_id, $locale), 200, ['Content-Disposition' => 'attachment; filename="relaric-'.$locale.'-review.json"'],
+            JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
     }
 
     public function review(Request $request, InterfaceStringChange $change, string $decision): RedirectResponse

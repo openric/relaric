@@ -70,7 +70,9 @@ class SignOnController extends Controller
 
     public function challenge(Request $request): View|RedirectResponse
     {
-        return $this->pending($request) ? view('auth.two-factor-challenge') : redirect()->route('sign-in');
+        $user = $this->pending($request);
+
+        return $user ? view('auth.two-factor-challenge', ['passkey' => $user->passkeys()->where('relying_party', $request->getHost())->exists()]) : redirect()->route('sign-in');
     }
 
     /** The code from the app, or a recovery code: then the account is signed in. */

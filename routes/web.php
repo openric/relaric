@@ -133,6 +133,7 @@ use App\Http\Controllers\SubmissionController;
 use App\Http\Controllers\SwordController;
 use App\Http\Controllers\TeachingController;
 use App\Http\Controllers\TranslationController;
+use App\Http\Controllers\PasskeyController;
 use App\Http\Controllers\TwoFactorController;
 use App\Http\Controllers\VendorController;
 use App\Http\Controllers\VersionController;
@@ -449,6 +450,9 @@ Route::middleware('guest')->group(function () {
     Route::get('/sign-in/provider/{provider}/callback', [SignOnController::class, 'callback'])->whereUuid('provider')->middleware('throttle:sign-in')->name('sso.callback');
     Route::get('/sign-in/two-factor', [SignOnController::class, 'challenge'])->name('two-factor.challenge');
     Route::post('/sign-in/two-factor', [SignOnController::class, 'verify'])->middleware('throttle:sign-in')->name('two-factor.verify');
+    // A passkey or security key as the second factor (openric/relaric#41).
+    Route::post('/sign-in/two-factor/passkey/options', [PasskeyController::class, 'signInOptions'])->middleware('throttle:sign-in')->name('two-factor.passkey.options');
+    Route::post('/sign-in/two-factor/passkey', [PasskeyController::class, 'signIn'])->middleware('throttle:sign-in')->name('two-factor.passkey');
 });
 
 Route::middleware(['auth', 'active'])->group(function () {
@@ -472,6 +476,9 @@ Route::middleware(['auth', 'active'])->group(function () {
     Route::post('/account/two-factor/confirm', [TwoFactorController::class, 'confirm'])->middleware('throttle:sign-in')->name('two-factor.confirm');
     Route::post('/account/two-factor/recovery-codes', [TwoFactorController::class, 'regenerate'])->middleware('throttle:sign-in')->name('two-factor.regenerate');
     Route::post('/account/two-factor/off', [TwoFactorController::class, 'disable'])->middleware('throttle:sign-in')->name('two-factor.disable');
+    Route::post('/account/passkeys/options', [PasskeyController::class, 'registrationOptions'])->middleware('throttle:sign-in')->name('passkeys.options');
+    Route::post('/account/passkeys', [PasskeyController::class, 'register'])->middleware('throttle:sign-in')->name('passkeys.register');
+    Route::post('/account/passkeys/{passkey}/remove', [PasskeyController::class, 'remove'])->whereUuid('passkey')->name('passkeys.remove');
     Route::get('/audit', [AuditLogController::class, 'index'])
         ->middleware('can:'.Vocab::permission('view-audit-log'))
         ->name('audit');
@@ -753,6 +760,8 @@ Route::middleware(['auth', 'active'])->group(function () {
         Route::get('/', [TranslationController::class, 'strings'])->name('strings');
         Route::post('/', [TranslationController::class, 'save'])->name('save');
         Route::get('/history', [TranslationController::class, 'history'])->name('history');
+        Route::post('/confirm', [TranslationController::class, 'confirm'])->name('confirm');
+        Route::get('/review-export', [TranslationController::class, 'reviewExport'])->name('review-export');
         Route::get('/suggest', [TranslationController::class, 'suggest'])->name('suggest');
         Route::post('/changes/{change}/{decision}', [TranslationController::class, 'review'])->name('review')->whereUuid('change')->where('decision', 'accept|reject');
     });

@@ -49,15 +49,16 @@
         @php($chosen = old('interface_languages', $institution->interface_languages ?? ['en']))
         @php($available = \App\Support\InterfaceLanguages::available())
         @php($complete = \App\Support\InterfaceLanguages::complete())
+        @php($machine = collect($available)->mapWithKeys(fn ($tag) => [$tag => count(app(\App\Translation\InterfaceStrings::class)->unreviewed($institution->id, $tag))]))
         <input type="hidden" name="interface_languages[]" value="en">
 <fieldset aria-describedby="languages-help"><legend>{{ __('Interface languages') }}</legend>
             <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: .2rem 1rem">
             @foreach($available as $tag)
-                <label style="font-weight: normal"><input type="checkbox" name="interface_languages[]" value="{{ $tag }}" style="width: auto" @checked($tag === 'en' || in_array($tag, $chosen, true)) @disabled($tag === 'en')> <span lang="{{ $tag }}">{{ \App\Support\InterfaceLanguages::name($tag) }}</span> ({{ $complete[$tag] }}%)</label>
+                <label style="font-weight: normal"><input type="checkbox" name="interface_languages[]" value="{{ $tag }}" style="width: auto" @checked($tag === 'en' || in_array($tag, $chosen, true)) @disabled($tag === 'en')> <span lang="{{ $tag }}">{{ \App\Support\InterfaceLanguages::name($tag) }}</span> ({{ $complete[$tag] }}%@if($machine[$tag] ?? 0), {{ __('partly by machine, not reviewed') }}@endif)</label>
             @endforeach
             </div>
         </fieldset>
-        <small id="languages-help">{{ __('The percentage is how much of the interface is translated; the rest shows in English.') }}</small>
+        <small id="languages-help">{{ __('The percentage is how much of the interface is translated; the rest shows in English.') }} {{ __('Strings translated by machine and not yet reviewed are reviewed under Interface wording.') }}</small>
         @module('lenses')
         <h2>{{ __('Lenses') }}</h2>
         <p><small>{{ __('The most one run of a lens may gather. Empty: the ceiling shown. A visitor always gets less.') }}</small></p>

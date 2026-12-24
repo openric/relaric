@@ -241,3 +241,41 @@ test.describe('Reflow at 320 pixels, public pages', () => {
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(320);
   });
 });
+
+// openric/relaric#41: a passkey registered and used as the second factor, with Chromium's virtual authenticator, and the
+// two pages it adds scanned. As reader@demo.invalid, whom no other test signs in as, and removed again at the end. A
+// passkey needs a host name rather than an address (WebAuthn's relying party), so the pages are opened at localhost.
+test.describe('Passkeys and security keys (#41)', () => {
+  test.describe.configure({ mode: 'serial' });
+  test('a passkey is registered, signs in as the second factor, and is removed', async ({ page, baseURL }) => {
+    const base = (baseURL || 'http://127.0.0.1:8000').replace('127.0.0.1', 'localhost');
+    const cdp = await page.context().newCDPSession(page);
+    await cdp.send('WebAuthn.enable');
+    await cdp.send('WebAuthn.addVirtualAuthenticator', { options: { protocol: 'ctap2', transport: 'internal', hasResidentKey: true, hasUserVerification: true, isUserVerified: true, automaticPresenceSimulation: true } });
+    const signInAt = async () => {
+      await page.goto(base + '/sign-in', { waitUntil: 'domcontentloaded' });
+      await page.locator('input[name="email"]').fill('reader@demo.invalid');
+      await page.locator('input[name="password"]').fill(PASSWORD);
+      await page.locator('main button[type="submit"]').first().click();
+      await page.waitForLoadState('domcontentloaded');
+    };
+
+    await signInAt();
+    await page.goto(base + '/account/two-factor', { waitUntil: 'domcontentloaded' });
+    expect(await scan(page, 'two-factor sign-in')).toEqual([]);
+    await page.locator('#passkey-name').fill('Virtual key');
+    await Promise.all([page.waitForURL(/\/account\/two-factor$/), page.getByRole('button', { name: 'Add a passkey or security key' }).click()]);
+    await expect(page.getByRole('cell', { name: 'Virtual key' })).toBeVisible();
+
+    await page.context().clearCookies(); // signed out: the session goes with its cookie
+    await signInAt();
+    await expect(page).toHaveURL(/\/sign-in\/two-factor$/);
+    expect(await scan(page, 'two-factor challenge')).toEqual([]);
+    await Promise.all([page.waitForURL((url) => !url.pathname.startsWith('/sign-in')), page.getByRole('button', { name: 'Use a passkey or security key' }).click()]);
+    expect(await page.locator('form[action$="/sign-out"]').count(), 'signed in with the passkey').toBeGreaterThan(0);
+
+    await page.goto(base + '/account/two-factor', { waitUntil: 'domcontentloaded' });
+    await Promise.all([page.waitForLoadState('domcontentloaded'), page.getByRole('button', { name: 'Remove Virtual key' }).click()]);
+    await expect(page.getByRole('cell', { name: 'Virtual key' })).toHaveCount(0);
+  });
+});

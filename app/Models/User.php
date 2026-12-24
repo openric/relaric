@@ -57,6 +57,12 @@ class User extends Authenticatable implements HasLocalePreference
     }
 
     /** The provider identities it signs in with (phase 12b). */
+    /** Passkeys and security keys, a second factor of sign-in (openric/relaric#41). */
+    public function passkeys(): HasMany
+    {
+        return $this->hasMany(Passkey::class);
+    }
+
     public function identities(): HasMany
     {
         return $this->hasMany(UserIdentity::class);

@@ -18,6 +18,7 @@
         "jumbojett/openid-connect-php": "^1.0",
         "laravel/framework": "^13.17",
         "laravel/tinker": "^3.0",
+        "lbuchs/webauthn": "^2.2",
         "ml/json-ld": "^1.2",
         "opis/json-schema": "^2.4",
         "phpoffice/phpspreadsheet": "^5.10",

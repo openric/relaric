@@ -7,6 +7,9 @@
 // change a string at once; and the history of every string. The wording is the institution's alone.
 // Changed from Heratio: per institution rather than per installation; the change's status is the assertion-status
 // vocabulary (proposed, accepted, rejected); English is reworded too, as a string's key is its English.
+// Machine translations (openric/relaric#37): the strings governance/translations/<tag>-machine.json lists, while the
+// shipped string is still the machine's, are unreviewed until a reader of the institution confirms one as it stands or
+// gives it the institution's own wording; both are kept, and both can be downloaded to be taken into lang/<tag>.json.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
@@ -45,6 +48,62 @@ class InterfaceStrings
         return $locale === 'en' || ! is_readable($path) ? [] : (array) json_decode((string) file_get_contents($path), true);
     }
 
+    /** @return array<string, string> the shipped strings that are still the machine's, by key */
+    public function machine(string $locale): array
+    {
+        $path = base_path("governance/translations/$locale-machine.json");
+        if (! is_readable($path)) {
+            return [];
+        }
+        $shipped = $this->shipped($locale);
+
+        return array_filter((array) json_decode((string) file_get_contents($path), true), fn ($value, $key) => ($shipped[$key] ?? null) === $value, ARRAY_FILTER_USE_BOTH);
+    }
+
+    /** @return list<string> the machine's strings the institution has neither confirmed as they stand nor worded itself */
+    public function unreviewed(string $institutionId, string $locale): array
+    {
+        $own = $this->own($institutionId, $locale);
+        $confirmed = $this->confirmed($institutionId, $locale);
+
+        return array_keys(array_filter($this->machine($locale), fn ($value, $key) => ! isset($own[$key]) && ($confirmed[$key] ?? null) !== $value, ARRAY_FILTER_USE_BOTH));
+    }
+
+    /** @return array<string, string> the strings a reader confirmed, as they were when confirmed */
+    public function confirmed(string $institutionId, string $locale): array
+    {
+        return DB::table('interface_string_reviews')->where(['institution_id' => $institutionId, 'locale' => $locale])->pluck('confirmed', 'key')->all();
+    }
+
+    /** A reader confirms that the machine's string reads correctly as it stands. */
+    public function confirm(User $user, string $locale, string $key): void
+    {
+        $this->guard($locale, $key);
+        $machine = $this->machine($locale)[$key] ?? throw new InvalidArgumentException(__('That string is not a machine translation.'));
+        DB::transaction(fn () => AuditLog::actingAs($user, function () use ($user, $locale, $key, $machine) {
+            DB::table('interface_string_reviews')->upsert([['id' => (string) Str::uuid7(), 'institution_id' => $user->institution_id, 'locale' => $locale, 'key' => $key,
+                'confirmed' => $machine, 'reviewed_by_id' => $user->id, 'reviewed_at' => now()]], ['institution_id', 'locale', 'key'], ['confirmed', 'reviewed_by_id', 'reviewed_at']);
+            AuditLog::record(Vocab::action('update'), $user->institution, null, ['interface_string' => $key, 'locale' => $locale, 'confirmed' => true], $user, $user->institution_id);
+        }));
+    }
+
+    /**
+     * What the institution's readers made of the machine's strings, to be taken into lang/<tag>.json: each correction,
+     * and each string confirmed as it stands.
+     *
+     * @return array{language: string, machine: int, unreviewed: int, corrected: array<string, string>, confirmed: list<string>}
+     */
+    public function reviewExport(string $institutionId, string $locale): array
+    {
+        $machine = $this->machine($locale);
+        $own = $this->own($institutionId, $locale);
+        $confirmed = $this->confirmed($institutionId, $locale);
+
+        return ['language' => $locale, 'machine' => count($machine), 'unreviewed' => count($this->unreviewed($institutionId, $locale)),
+            'corrected' => array_intersect_key($own, $machine),
+            'confirmed' => array_keys(array_filter($machine, fn ($value, $key) => ! isset($own[$key]) && ($confirmed[$key] ?? null) === $value, ARRAY_FILTER_USE_BOTH))];
+    }
+
     /** @return array<string, string> the institution's own wording in a language */
     public function own(string $institutionId, string $locale): array
     {
@@ -52,21 +111,25 @@ class InterfaceStrings
     }
 
     /**
-     * A page of strings with their shipped and own wording, those missing in the language or containing the words.
+     * A page of strings with their shipped and own wording, those missing in the language, the machine's not yet reviewed, or containing the words.
      *
-     * @return LengthAwarePaginator<array{key: string, shipped: ?string, own: ?string, pending: int}>
+     * @return LengthAwarePaginator<array{key: string, shipped: ?string, own: ?string, pending: int, machine: bool, unreviewed: bool}>
      */
-    public function matrix(string $institutionId, string $locale, ?string $contains, bool $missingOnly, int $page, int $perPage = 50): LengthAwarePaginator
+    public function matrix(string $institutionId, string $locale, ?string $contains, bool $missingOnly, int $page, int $perPage = 50, bool $unreviewedOnly = false): LengthAwarePaginator
     {
         $this->guard($locale);
         [$shipped, $own] = [$this->shipped($locale), $this->own($institutionId, $locale)];
+        $unreviewed = array_flip($this->unreviewed($institutionId, $locale));
+        $machine = $this->machine($locale);
         $needle = mb_strtolower(trim((string) $contains));
         $keys = collect($this->keys())->filter(fn ($k) => $needle === '' || str_contains(mb_strtolower($k), $needle) || str_contains(mb_strtolower($shipped[$k] ?? ''), $needle)
             || str_contains(mb_strtolower($own[$k] ?? ''), $needle))
-            ->filter(fn ($k) => ! $missingOnly || ($locale !== 'en' && ($shipped[$k] ?? '') === '' && ($own[$k] ?? '') === ''))->values();
+            ->filter(fn ($k) => ! $missingOnly || ($locale !== 'en' && ($shipped[$k] ?? '') === '' && ($own[$k] ?? '') === ''))
+            ->filter(fn ($k) => ! $unreviewedOnly || isset($unreviewed[$k]))->values();
         $pending = DB::table('interface_string_changes')->where(['institution_id' => $institutionId, 'locale' => $locale, 'status_id' => $this->status('proposed')])
             ->selectRaw('key, count(*) AS n')->groupBy('key')->pluck('n', 'key');
-        $rows = $keys->slice(($page - 1) * $perPage, $perPage)->map(fn ($k) => ['key' => $k, 'shipped' => $shipped[$k] ?? null, 'own' => $own[$k] ?? null, 'pending' => (int) ($pending[$k] ?? 0)])->values();
+        $rows = $keys->slice(($page - 1) * $perPage, $perPage)->map(fn ($k) => ['key' => $k, 'shipped' => $shipped[$k] ?? null, 'own' => $own[$k] ?? null, 'pending' => (int) ($pending[$k] ?? 0),
+            'machine' => isset($machine[$k]), 'unreviewed' => isset($unreviewed[$k])])->values();
 
         return new LengthAwarePaginator($rows, $keys->count(), $perPage, $page, ['path' => request()->url(), 'query' => request()->query()]);
     }

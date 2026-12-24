@@ -28,7 +28,7 @@ class TwoFactorController extends Controller
     {
         $user = $request->user();
 
-        return view('account.two-factor', ['enabled' => $this->twoFactor->enabled($user), 'required' => $this->twoFactor->required($user),
+        return view('account.two-factor', ['enabled' => $this->twoFactor->appCodes($user), 'required' => $this->twoFactor->required($user), 'passkeys' => $user->passkeys()->orderBy('created_at')->get(),
             'setup' => session('two_factor_setup'), 'codes' => session('recovery_codes'), 'left' => count($user->two_factor_recovery_codes ?? [])]);
     }
 
@@ -72,7 +72,7 @@ class TwoFactorController extends Controller
     public function reset(Request $request, User $account): RedirectResponse
     {
         abort_unless($account->institution_id === $request->user()->institution_id, 404);
-        $this->twoFactor->disable($account, $request->user());
+        $this->twoFactor->disable($account, $request->user(), true);
 
         return back()->with('status', __('Two-factor sign-in was turned off for :name, who sets it up again at the next sign-in if it is required.', ['name' => $account->name]));
     }

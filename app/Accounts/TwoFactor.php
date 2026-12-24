@@ -9,7 +9,7 @@
 // Changed from Heratio: the codes are RFC 6238 (TOTP: HMAC-SHA1, 30-second steps, six digits) worked here rather
 // than through Google2FA; a code is never accepted twice, as RFC 6238 5.2 asks; recovery codes are kept only as
 // SHA-256 hashes; and a sign-in through the institution's own identity provider is left to that provider's second
-// factor. WebAuthn and codes by email are not carried in 12b.
+// factor. Codes by email are not carried; passkeys and security keys came with openric/relaric#41 (App\Accounts\Passkeys).
 
 namespace App\Accounts;
 
@@ -73,7 +73,14 @@ class TwoFactor
         return $codes;
     }
 
+    /** A second factor in force: the codes of an app, or a passkey or security key (openric/relaric#41). */
     public function enabled(User $user): bool
+    {
+        return $this->appCodes($user) || $user->passkeys()->exists();
+    }
+
+    /** The codes of an authenticator app in force. */
+    public function appCodes(User $user): bool
     {
         return $user->two_factor_confirmed_at !== null && $user->two_factor_secret !== null;
     }
@@ -107,10 +114,20 @@ class TwoFactor
         return $codes;
     }
 
-    /** Turn it off: by the account with a current code, or by an administrator for an account that lost its phone. */
-    public function disable(User $user, User $actor): void
+    /**
+     * Turn the app's codes off: by the account with a current code, or by an administrator for an account that lost its
+     * phone, who removes its passkeys as well. The recovery codes go when no second factor is left.
+     */
+    public function disable(User $user, User $actor, bool $passkeysToo = false): void
     {
-        AuditLog::actingAs($actor, fn () => $user->forceFill(['two_factor_secret' => null, 'two_factor_confirmed_at' => null, 'two_factor_recovery_codes' => null, 'two_factor_last_step' => null])->save());
+        AuditLog::actingAs($actor, function () use ($user, $actor, $passkeysToo) {
+            if ($passkeysToo && $user->passkeys()->exists()) {
+                $user->passkeys()->delete();
+                AuditLog::record(Vocab::action('delete'), $user, ['passkeys' => 'all'], null, $actor, $user->institution_id);
+            }
+            $user->forceFill(['two_factor_secret' => null, 'two_factor_confirmed_at' => null, 'two_factor_last_step' => null]
+                + ($user->passkeys()->exists() ? [] : ['two_factor_recovery_codes' => null]))->save();
+        });
     }
 
     /** Must this account have two-factor sign-in, under its institution's policy? */
