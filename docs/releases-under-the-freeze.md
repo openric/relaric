@@ -25,4 +25,4 @@ This page lists each RelaRiC release since 1.5.0 with its kind and, for a featur
 
 : RelaRiC releases from 1.5.0, their kind and approval
 
-The demonstration runs 1.10.5. This was read on 23 December 2026 from the live installation's `VERSION` file, after the release deployed. Each release writes its own evidence of what was deployed to its GitHub release.
+The demonstration runs 1.10.6. This was read on 24 December 2026 from the live installation's `VERSION` file, after the release deployed. Each release writes its own evidence of what was deployed to its GitHub release.
