@@ -127,7 +127,8 @@ class PublicAccessMatrixTest extends TestCase
             }
             $probe = $this->getJson(self::SITE.'/iiif/auth/probe/'.$this->files[$which]->id)->json('status');
             $this->assertNotSame(200, $probe, "$which: the IIIF probe offers the file");
-            $this->post(self::SITE.'/cart/add/'.$record->id)->assertSessionHasErrors();
+            // The cart that once took any record went with the shop in 2.0.0 (#39): nothing answers there now.
+            $this->assertContains($this->post(self::SITE.'/cart/add/'.$record->id)->getStatusCode(), [404, 405]);
         }
         // The published letter's own file is delivered, so the refusals above are not a broken route.
         $this->get(self::SITE.'/discover/records/'.$this->letter->id)->assertOk();
