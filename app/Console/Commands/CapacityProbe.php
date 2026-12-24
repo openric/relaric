@@ -2,14 +2,16 @@
 
 // RelaRiC - the capacity test's helpers (roadmap R1 hardening): the addresses k6 visits, chosen from the
 // capacity dataset (the widest fonds, the deepest unit, published units and authority records, units staff may change,
-// search words), and a spreadsheet import of so many rows, timed, through the import the screens use. Only in a database
-// whose name ends in _capacity.
+// search words), a spreadsheet import of so many rows, timed, through the import the screens use, and contextual lenses run
+// over the whole dataset (tier S3 of the CDKR methodology, openric/relaric#35). Only in a database whose name ends in _capacity.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
 namespace App\Console\Commands;
 
 use App\Api\PublicCatalogue;
+use App\Discovery\Lens\LensDefinition;
+use App\Discovery\Lens\Lenses;
 use App\Exchange\Import\ImportService;
 use App\Models\Agent;
 use App\Models\Import;
@@ -22,9 +24,10 @@ use Illuminate\Support\Facades\DB;
 class CapacityProbe extends Command
 {
     protected $signature = 'relaric:capacity:probe
-        {action : targets (write the addresses k6 visits as JSON) or import (time a spreadsheet import)}
+        {action : targets (write the addresses k6 visits as JSON), import (time a spreadsheet import) or lenses (time lens runs)}
         {--out= : Where targets are written}
-        {--rows=1000 : Rows in the spreadsheet import}';
+        {--rows=1000 : Rows in the spreadsheet import}
+        {--times=3 : Runs of each lens}';
 
     protected $description = 'The capacity test\'s helpers: the targets k6 visits, and a timed spreadsheet import';
 
@@ -40,7 +43,8 @@ class CapacityProbe extends Command
         return match ($this->argument('action')) {
             'targets' => $this->targets(),
             'import' => $this->import(),
-            default => tap(self::INVALID, fn () => $this->error('The action is targets or import.')),
+            'lenses' => $this->lenses(),
+            default => tap(self::INVALID, fn () => $this->error('The action is targets, import or lenses.')),
         };
     }
 
@@ -67,6 +71,47 @@ class CapacityProbe extends Command
             return self::FAILURE;
         }
         file_put_contents((string) ($this->option('out') ?: 'php://stdout'), json_encode($targets, JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES)."\n");
+
+        return self::SUCCESS;
+    }
+
+    /**
+     * Contextual lenses over the whole dataset, as the archivist: down the widest fonds and out to its creators, and out
+     * from one authority record through what it made and what is about it. Each is run so many times, to the institution's
+     * limits (config workspace.lenses), and timed with what it gathered, why it stopped, and the size of its manifest. The lenses stay, named "Capacity:", so a later run is measured on the same definitions.
+     */
+    private function lenses(): int
+    {
+        $archivist = User::where('email', 'archivist@capacity.invalid')->first();
+        $wide = RecordResource::whereKey(DB::table('identifiers')->where(['subject_table' => 'record_resources', 'value' => 'CAP-W'])->value('subject_id'))->first();
+        $agent = Agent::whereIn('id', DB::table('relations')->where('target_table', 'agents')->select('target_id'))->orderBy('id')->first();
+        if (! $archivist || ! $wide || ! $agent) {
+            $this->error('The capacity dataset is not loaded: run relaric:capacity:seed first.');
+
+            return self::FAILURE;
+        }
+        $lenses = app(Lenses::class);
+        $definitions = [
+            'Capacity: the widest fonds, down and out to its creators' => [$wide->iri, [LensDefinition::INCLUDED_IN, LensDefinition::iri('rico:hasCreator')], 3],
+            'Capacity: one authority record, what it made and what is about it' => [$agent->iri, [LensDefinition::iri('rico:hasCreator'), LensDefinition::iri('rico:hasOrHadSubject')], 2],
+        ];
+        $this->line('Limits: '.json_encode(config('workspace.lenses.ceiling')).'; units '.RecordResource::count().', relations '.DB::table('relations')->count());
+        foreach ($definitions as $title => [$seed, $predicates, $depth]) {
+            $definition = ['schemaVersion' => LensDefinition::VERSION, 'title' => $title, 'purpose' => 'Capacity test (CDKR S3)', 'seeds' => [$seed], 'predicates' => $predicates,
+                'direction' => 'both', 'depth' => $depth, 'assertionKinds' => ['documented', 'inferred', 'unknown'], 'reviewStatuses' => ['accepted', 'disputed', 'unreviewed']];
+            $existing = $lenses->visible($archivist->institution, $archivist)->where('title', $title)->first();
+            $lens = $lenses->save($archivist, $definition, 'research', $existing, $existing?->current()->revision);
+            $this->line("== $title (depth $depth)");
+            for ($i = 1; $i <= max(1, (int) $this->option('times')); $i++) {
+                $started = hrtime(true);
+                $execution = $lenses->run($lens->refresh(), $archivist);
+                $seconds = (hrtime(true) - $started) / 1e9;
+                $manifest = $execution->result?->manifest;
+                $this->line(sprintf('run %d: %s in %.2f s, peak %d MB; %d selected, %d context, %d assertions; stopped by %s; manifest %d bytes',
+                    $i, $execution->status->notation, $seconds, memory_get_peak_usage(true) >> 20, count($manifest['selected'] ?? []), count($manifest['contextOnly'] ?? []),
+                    count($manifest['assertions'] ?? []), json_encode($manifest['stoppedBy'] ?? null), strlen(json_encode($manifest ?? []))));
+            }
+        }
 
         return self::SUCCESS;
     }

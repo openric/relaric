@@ -9,6 +9,7 @@
 #   bin/capacity seed PASSWORD     load the synthetic archive (php artisan relaric:capacity:seed)
 #   bin/capacity pages PASSWORD    the pages, with 1, 10 and 25 users at once (k6), against 32 PHP workers
 #   bin/capacity jobs PASSWORD     the heavy jobs, timed, with their peak memory
+#   bin/capacity lenses PASSWORD   contextual lenses over the whole dataset, three runs each, timed (CDKR tier S3)
 #
 # Never while a deploy or the test suite runs: they share PostgreSQL's lock table (see INSTALL.md).
 # The database needs the vector extension, made once by PostgreSQL's superuser:
@@ -110,6 +111,10 @@ case "${1:-}" in
       /usr/bin/time -f "%e s, peak %M KB" "${PHP[@]}" artisan $job 2>&1 | tail -4 | tee -a "$RESULTS/jobs.txt"
     done
     ;;
+  lenses)
+    password "${2:-}"
+    "${PHP[@]}" artisan relaric:capacity:probe lenses 2>&1 | tee "$RESULTS/lenses.txt"
+    ;;
   *)
-    sed -n '2,14p' "$0"; exit 2 ;;
+    sed -n '2,15p' "$0"; exit 2 ;;
 esac

@@ -224,4 +224,4 @@ Every job finished, none ran short of memory, and the audit chain was intact. Th
 
 ## How to run it again
 
-`bin/capacity setup` (once), `bin/capacity seed <password>` (once; it is kept), then `bin/capacity pages <password>` and `bin/capacity jobs <password>`. Results land in `storage/capacity/results/<date>/`. `bin/capacity reset empty-it` empties the database, and refuses any database whose name does not end in `_capacity`.
+`bin/capacity setup` (once), `bin/capacity seed <password>` (once; it is kept), then `bin/capacity pages <password>` and `bin/capacity jobs <password>`, and for contextual lenses (CDKR tier S3, issue 35) `bin/capacity lenses <password>`. Results land in `storage/capacity/results/<date>/`. `bin/capacity reset empty-it` empties the database, and refuses any database whose name does not end in `_capacity`.
