@@ -114,6 +114,18 @@ class ApiTest extends TestCase
         $this->assertSame('application/json', $this->getJson(self::API.'/health')->headers->get('Content-Type'));
     }
 
+    public function test_a_holding_relation_is_a_holder_beside_the_repository(): void
+    {
+        // #51: a body that holds the unit by a holding relation was dropped when the unit also had a repository.
+        $office = app(AgentService::class)->create($this->institution, 'corporate-body', 'County Record Office', 'en');
+        app(PublicationService::class)->apply($office, 'publish', null, false, $this->editor);
+        app(RelationService::class)->create($office, 'holding', $this->fonds, [], $this->editor);
+
+        $record = $this->valid($this->getJson(self::API."/records/{$this->fonds->id}")->assertOk(), 'record');
+        $this->assertSame([$this->holder->iri, $office->iri], array_column($record['rico:hasOrHadHolder'], '@id'));
+        $this->assertSame(['@id' => $office->iri, '@type' => 'rico:CorporateBody', 'rico:name' => ['@value' => 'County Record Office', '@language' => 'en']], $record['rico:hasOrHadHolder'][1]);
+    }
+
     public function test_a_record_in_ric_o_with_only_what_is_published(): void
     {
         $record = $this->valid($this->getJson(self::API."/records/{$this->fonds->id}")->assertOk(), 'record');
