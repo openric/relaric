@@ -205,7 +205,15 @@ class JsonLd
                 'rico:proxyFor' => ['@id' => $m->record->iri], 'rico:proxyIn' => ['@id' => $unit->iri],
                 'rico:proxyDirectlyPrecedesProxyInSequence' => isset($proxies[$i + 1]) ? ['@id' => $proxies[$i + 1]->iri] : null]))->all();
         }
-        $out += $this->relations($unit, ['rico:hasCreator', 'rico:hasOrHadHolder']);
+        // Creators above are the creation relations, so they are not written twice. A holder above is the unit's repository,
+        // and a holding relation may name another body: both are holders, the same one written once (#51).
+        $related = $this->relations($unit, ['rico:hasCreator'], ['rico:hasOrHadHolder']);
+        if (isset($related['rico:hasOrHadHolder'], $out['rico:hasOrHadHolder'])) {
+            $holders = collect([$out['rico:hasOrHadHolder'], ...$related['rico:hasOrHadHolder']])->unique('@id')->values()->all();
+            $out['rico:hasOrHadHolder'] = count($holders) === 1 ? $holders[0] : $holders;
+            unset($related['rico:hasOrHadHolder']);
+        }
+        $out += $related;
         // Its images, sound and video as a IIIF manifest, for the public (ADR 0014): RiC describes, IIIF presents.
         if ($this->view->user === null && (new Presentation(new PublicCatalogue(Institution::findOrFail($unit->institution_id))))->hasManifest($unit)) {
             $out['rdfs:seeAlso'] = ['@id' => route('iiif.manifest', $unit->id)];
