@@ -9,10 +9,12 @@ namespace App\Http\Controllers\Api;
 
 use App\Api\Problem;
 use App\Api\PublicCatalogue;
+use App\Audit\AuditLog;
 use App\Http\Controllers\Controller;
 use App\Models\RecordResource;
 use App\Proposals\ProposalException;
 use App\Proposals\ProposalService;
+use App\Support\Vocab;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
 
@@ -40,6 +42,9 @@ class ProposalController extends Controller
         try {
             $result = $this->proposals->propose($record, $user, $request->attributes->get('api_key'), $request->json()->all());
         } catch (ProposalException $e) {
+            // Refused whole and rolled back: the signed row is the only trace (ADR 0031). The payload is not kept.
+            AuditLog::record(Vocab::action('refuse'), $record, null, ['proposal_refused' => $e->getMessage(), 'api_key' => $request->attributes->get('api_key')?->getKey()], $user, $institution->id);
+
             return Problem::response($request, 400, $e->getMessage());
         }
 

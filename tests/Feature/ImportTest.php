@@ -23,6 +23,7 @@ use App\Models\Relation;
 use App\Models\Repository;
 use App\Models\User;
 use App\Relations\RelationService;
+use App\Support\Vocab;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Http\UploadedFile;
 use Illuminate\Support\Facades\DB;
@@ -165,7 +166,7 @@ class ImportTest extends TestCase
         $agent = app(AgentService::class)->create($this->institution, 'person', 'Doe, Jane', 'en');
         app(RelationService::class)->create($fonds, 'creation', $agent, [], $this->editor);
         app(RelationService::class)->create($series, 'associated-record', $part, [], $this->editor);
-        $audit = DB::table('audit_log')->count();
+        $audit = $this->auditedChanges();
 
         foreach (['ead', 'ead3'] as $format) {
             $xml = $this->actingAs($this->editor)->get("/records/{$fonds->id}/export/$format?drafts=1")->getContent();
@@ -174,7 +175,7 @@ class ImportTest extends TestCase
             $this->assertSame([], collect($import->report['issues'])->where('kind', '!=', 'note')->values()->all(), "$format: every field read");
         }
         $this->assertSame([3, 1, 2], [RecordResource::count(), Agent::count(), Relation::count()]);
-        $this->assertSame($audit, DB::table('audit_log')->count(), 'nothing was written');
+        $this->assertSame($audit, $this->auditedChanges(), 'nothing was written');
 
         $xml = str_replace('<p>Two.</p>', '<p>Two, changed.</p>', $this->actingAs($this->editor)->get("/records/{$fonds->id}/export/ead?drafts=1")->getContent());
         $this->assertEquals(['created' => 0, 'updated' => 1, 'unchanged' => 2, 'rejected' => 0], $this->commit($this->upload($xml, 'ead'))->report['actions']);
@@ -330,6 +331,7 @@ class ImportTest extends TestCase
             'repository' => $this->holder->id, 'language' => 'en'])->assertSessionHasErrors('file');
         $import = $this->upload('<html>not a finding aid</html>', 'ead');
         $this->assertSame('rejected', $import->report['issues'][0]['kind']);
+        $this->assertTrue(json_decode((string) DB::table('audit_log')->where('action_id', Concept::where('iri', Vocab::action('refuse'))->value('id'))->where('subject_id', $import->id)->sole()->after, true)['import_report']['whole_file_refused']);
         $this->actingAs($this->editor)->get("/imports/{$import->id}")->assertOk()->assertDontSee('Import now');
 
         $other = Institution::create(['name' => 'Elsewhere', 'base_iri' => 'https://elsewhere.example.org']);

@@ -18,6 +18,7 @@ use App\Description\RepositoryService;
 use App\Description\WorkflowService;
 use App\Description\WorkflowSlaService;
 use App\Mail\WorkflowTaskMail;
+use App\Models\Concept;
 use App\Models\Institution;
 use App\Models\PublishGateRule;
 use App\Models\RecordResource;
@@ -165,6 +166,10 @@ class WorkflowServiceLevelTest extends TestCase
             ->assertSessionHasErrors('workflow');
 
         $publish($this->lead)->assertSessionHasErrors(['publication' => 'Not published: Access conditions must be defined before publishing.']);
+        // The refusal leaves a signed row naming the gate that held (ADR 0031).
+        $refusal = json_decode((string) DB::table('audit_log')->where('action_id', Concept::where('iri', Vocab::action('refuse'))->value('id'))->where('subject_id', $this->record->id)->sole()->after, true);
+        $this->assertSame(['Access conditions must be defined before publishing'], $refusal['publish_gates_failed']);
+        $this->assertSame([PublishGateRule::where('name', 'Access conditions set')->value('id')], $refusal['rules']);
         $this->actingAs($this->lead)->get("/records/{$this->record->id}/publish-readiness")->assertOk()->assertSee('Not ready: 1 blocker(s).')
             ->assertSee('Failed: Access conditions set')->assertSee('Warning: Scope and content not empty')->assertSee('Papers of the Botha family');
         // The lead may not override; the administrator may, and the audit log says so.

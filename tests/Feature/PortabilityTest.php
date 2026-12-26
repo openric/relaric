@@ -34,7 +34,6 @@ use App\Models\User;
 use App\Relations\RelationService;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Http\UploadedFile;
-use Illuminate\Support\Facades\DB;
 use Opis\JsonSchema\Errors\ErrorFormatter;
 use Opis\JsonSchema\Validator;
 use Tests\TestCase;
@@ -116,7 +115,7 @@ class PortabilityTest extends TestCase
 
     public function test_a_record_exported_as_json_ld_turtle_or_rdf_xml_reads_back_and_writes_nothing(): void
     {
-        $audit = DB::table('audit_log')->count();
+        $audit = $this->auditedChanges();
         $counts = fn () => [RecordResource::count(), Agent::count(), Repository::count(), Relation::count(), Name::count()];
         $before = $counts();
         foreach (['jsonld' => 'fonds.jsonld', 'ttl' => 'fonds.ttl', 'rdf' => 'fonds.rdf'] as $format => $name) {
@@ -127,7 +126,7 @@ class PortabilityTest extends TestCase
             $this->assertTrue($import->report['reconciliation']['holds'] ?? true, "$format reconciles");
         }
         $this->assertSame($before, $counts());
-        $this->assertSame($audit, DB::table('audit_log')->count(), 'nothing was written');
+        $this->assertSame($audit, $this->auditedChanges(), 'nothing was written');
     }
 
     public function test_the_same_graph_under_another_iri_is_a_new_record_with_its_title_identifier_description_dates_and_creators(): void

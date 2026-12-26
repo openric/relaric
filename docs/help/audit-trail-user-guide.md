@@ -9,11 +9,21 @@ adapted_from: audit-trail-user-guide.md
 
 # The audit log
 
-Every change in RelaRiC is written to the audit log: what was changed, from what to what, by whom, from where and when. So is every sign-in. The log cannot be edited or deleted, by anyone, through RelaRiC.
+Every change in RelaRiC is written to the audit log: what was changed, from what to what, by whom, from where and when. So is every sign-in, and every refusal described below. The log cannot be edited or deleted, by anyone, through RelaRiC.
 
 ## Reading it
 
 **Audit log** (`/audit`, for those who may view it) lists every change and sign-in in the institution, newest first, with the action, the record, who did it (or *the system*, for a scheduled job), their address, and the time in UTC.
+
+## Refusals
+
+A refusal changes nothing, so it would otherwise leave no trace. These are written to the log with the action **Refuse**:
+
+- a publication a publish gate held, with the gate's message and rule;
+- an import that refused units or the whole file. Every import run, refused or not, writes a row with its counts and a fingerprint (SHA-256) of its report, so the stored report can be shown to be unaltered;
+- a proposal the API refused, with the reason and the API key, but not what was proposed.
+
+A denied access or clearance request is in the log too, as a change of the request's status, with the reviewer and the reason. A refused read of a withheld record is deliberately not logged: a register of what researchers tried to see would itself be personal information.
 
 A record's own **History** shows its changes alone, and **Versions** on a unit of description shows how it read at each one.
 

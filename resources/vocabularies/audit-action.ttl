@@ -13,7 +13,7 @@ v: a skos:ConceptScheme ;
     dcterms:title "RelaRiC Audit Actions"@en ;
     dcterms:description "Kinds of event recorded in the append-only audit log."@en ;
     dcterms:issued "2026-10-19"^^xsd:date ;
-    skos:hasTopConcept v:create, v:update, v:sign-in, v:sign-in-failed, v:sign-out, v:grant-role, v:revoke-role, v:install, v:issue-password-link, v:set-password, v:delete .
+    skos:hasTopConcept v:create, v:update, v:sign-in, v:sign-in-failed, v:sign-out, v:grant-role, v:revoke-role, v:install, v:issue-password-link, v:set-password, v:delete, v:refuse .
 
 v:create a skos:Concept ;
     skos:inScheme v: ;
@@ -80,3 +80,9 @@ v:delete a skos:Concept ;
     skos:topConceptOf v: ;
     skos:prefLabel "Delete"@en ;
     skos:definition "A record was removed; the audit row keeps what it held."@en .
+
+v:refuse a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Refuse"@en ;
+    skos:definition "RelaRiC refused something asked of it: a publication a publish gate held, units of an import that failed validation, or a proposal the API refused. The row says what was refused and why, so a refusal leaves a signed trace although nothing changed."@en .

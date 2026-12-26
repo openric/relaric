@@ -19,6 +19,12 @@ use Illuminate\Support\Facades\DB;
 
 abstract class TestCase extends BaseTestCase
 {
+    /** Audit rows about anything but an import: every import run writes a row of its own (ADR 0031), which is not a change to the records. */
+    protected function auditedChanges(): int
+    {
+        return DB::table('audit_log')->where(fn ($q) => $q->whereNull('subject_table')->orWhere('subject_table', '!=', 'imports'))->count();
+    }
+
     /** Whether this run's test database was given the bundled vocabularies when it was migrated. */
     private static bool $vocabulariesLoaded = false;
 
