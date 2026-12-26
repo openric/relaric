@@ -27,6 +27,8 @@ use App\Models\Relation;
 use App\Models\User;
 use App\Relations\RelationService;
 use App\Support\Vocab;
+use Illuminate\Support\Carbon;
+use Illuminate\Support\Collection;
 use Illuminate\Support\Facades\DB;
 use InvalidArgumentException;
 
@@ -34,16 +36,21 @@ class AccessionIntakeService
 {
     /** PSIS's TRANSITIONS: from => the statuses it may go to. */
     public const TRANSITIONS = [
-        'draft' => ['submitted'],
-        'submitted' => ['under-review', 'returned'],
-        'under-review' => ['accepted', 'rejected', 'returned'],
-        'returned' => ['submitted'],
+        'draft' => ['submitted', 'withdrawn'],
+        'submitted' => ['under-review', 'returned', 'withdrawn'],
+        'under-review' => ['accepted', 'rejected', 'returned', 'referred', 'withdrawn'],
+        'returned' => ['submitted', 'withdrawn'],
         'accepted' => [],
         'rejected' => [],
+        'referred' => [],
+        'withdrawn' => [],
     ];
 
+    /** The outcomes an offer can end in, for the report of offers (roadmap 2.0, #58). */
+    public const OUTCOMES = ['accepted', 'rejected', 'referred', 'withdrawn', 'returned'];
+
     /** The timeline event each status is reached by. */
-    private const EVENTS = ['submitted' => 'submitted', 'under-review' => 'reviewed', 'accepted' => 'accepted', 'rejected' => 'rejected', 'returned' => 'returned'];
+    private const EVENTS = ['submitted' => 'submitted', 'under-review' => 'reviewed', 'accepted' => 'accepted', 'rejected' => 'rejected', 'returned' => 'returned', 'referred' => 'referred', 'withdrawn' => 'withdrawn'];
 
     /** Heratio's seeded "Standard Intake" template, given to an institution that has none. */
     public const STANDARD = ['name' => 'Standard Intake', 'description' => 'Default checklist for archival accessions', 'items' => ['Donor agreement signed',
@@ -73,7 +80,7 @@ class AccessionIntakeService
     /**
      * Move the accession on: submit, review, accept, reject (with a reason) or return for revision (with notes).
      */
-    public function transition(Accession $accession, string $to, ?string $text, User $actor): void
+    public function transition(Accession $accession, string $to, ?string $text, User $actor, ?string $referredTo = null): void
     {
         $from = $accession->intakeStatus->notation;
         in_array($to, self::TRANSITIONS[$from] ?? [], true)
@@ -84,6 +91,9 @@ class AccessionIntakeService
             throw new InvalidArgumentException(__('it cannot be accepted yet: :blockers', ['blockers' => implode('; ', $blockers)]));
         }
         $to !== 'rejected' || $text !== null || throw new InvalidArgumentException(__('give the reason it is rejected'));
+        $to !== 'referred' || $text !== null || throw new InvalidArgumentException(__('give the reason it is referred'));
+        $referredTo = ($r = trim((string) $referredTo)) === '' ? null : mb_substr($r, 0, 500);
+        $to !== 'referred' || $referredTo !== null || throw new InvalidArgumentException(__('name the repository it is referred to'));
         $values = ['intake_status_id' => $this->term('intake-status', $to)->id] + match ($to) {
             'submitted' => ['submitted_at' => now()],
             'accepted' => ['accepted_at' => now()],
@@ -97,10 +107,13 @@ class AccessionIntakeService
             'accepted' => __('Accession accepted'),
             'rejected' => __('Accession rejected: :reason', ['reason' => $text]),
             'returned' => __('Returned for revision: :notes', ['notes' => $text ?? '']),
+            'referred' => __('Referred to :repository: :reason', ['repository' => $referredTo, 'reason' => $text]),
+            'withdrawn' => $text === null ? __('Offer withdrawn') : __('Offer withdrawn: :reason', ['reason' => $text]),
         };
-        DB::transaction(fn () => AuditLog::actingAs($actor, function () use ($accession, $values, $to, $actor, $description) {
+        $metadata = in_array($to, ['referred', 'withdrawn'], true) ? array_filter(['reason' => $text, 'referred_to' => $referredTo]) : null;
+        DB::transaction(fn () => AuditLog::actingAs($actor, function () use ($accession, $values, $to, $actor, $description, $metadata) {
             $accession->update($values);
-            $this->record($accession, self::EVENTS[$to], $actor, $description);
+            $this->record($accession, self::EVENTS[$to], $actor, $description, $metadata ?: null);
         }));
     }
 
@@ -300,5 +313,33 @@ class AccessionIntakeService
     {
         return Concept::choices(Vocab::BASE.$vocabulary.'/')->where('notation', $notation)->first()
             ?? throw new InvalidArgumentException(__(':value is not in the list', ['value' => $notation]));
+    }
+
+    /**
+     * Offers by outcome over a period, with the reason and who decided, for the report of offers (roadmap 2.0, #58).
+     * The date of an outcome is the time it was reached on the timeline; a donor or reason narrows the list.
+     *
+     * @return Collection<int, array<string, mixed>>
+     */
+    public function offers(string $institutionId, ?string $outcome, ?string $from, ?string $to, ?string $donor, ?string $reason): Collection
+    {
+        $outcomes = $outcome !== null && in_array($outcome, self::OUTCOMES, true) ? [$outcome] : self::OUTCOMES;
+        $events = AccessionTimelineEvent::where('institution_id', $institutionId)
+            ->whereHas('eventType', fn ($q) => $q->whereIn('iri', array_map(fn ($o) => Vocab::BASE.'timeline-event/'.self::EVENTS[$o], $outcomes)))
+            ->when($from, fn ($q) => $q->where('occurred_at', '>=', $from))
+            ->when($to, fn ($q) => $q->where('occurred_at', '<', Carbon::parse($to)->addDay()))
+            ->whereHas('accession', fn ($q) => $q->whereNull('deleted_at'))
+            ->with('eventType', 'actor', 'accession')->orderByDesc('occurred_at')->limit(5000)->get();
+
+        return $events->map(function (AccessionTimelineEvent $e) {
+            $accession = $e->accession;
+            $outcome = array_search($e->eventType->notation, self::EVENTS, true);
+
+            return ['accession' => $accession, 'outcome' => $outcome, 'outcome_label' => $e->eventType->label(Vocab::languages()), 'date' => $e->occurred_at,
+                'reason' => $e->metadata['reason'] ?? ($outcome === 'rejected' ? $accession->rejection_reason : ($outcome === 'returned' ? $accession->intake_notes : null)),
+                'referred_to' => $e->metadata['referred_to'] ?? null, 'decided_by' => $e->actor?->name,
+                'donors' => app(AccessionService::class)->donors($accession)->map(fn ($d) => $d->described('agent-authorised-name', Vocab::languages()))->filter()->implode('; ')];
+        })->filter(fn ($row) => ($donor === null || $donor === '' || mb_stripos($row['donors'], $donor) !== false)
+            && ($reason === null || $reason === '' || mb_stripos((string) $row['reason'], $reason) !== false))->values();
     }
 }

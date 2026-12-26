@@ -241,6 +241,20 @@ class AccessionController extends Controller
             .($inherited > 0 ? ' '.trans_choice('It inherited :count right from the accession.|It inherited :count rights from the accession.', $inherited, ['count' => $inherited]) : ''));
     }
 
+    /** POST /accessions/{accession}/provenance: offer its custodial history and source to the descriptions made from it (roadmap 2.0, #55). */
+    public function offerProvenance(Request $request, Accession $accession): RedirectResponse
+    {
+        $this->own($request, $accession, 'update');
+        $offered = 0;
+        foreach ($this->accessions->describedRecords($accession) as $record) {
+            if ($request->user()->may('update', 'description', $record)) {
+                $offered += $this->accessions->proposeProvenance($accession, $record, $request->user());
+            }
+        }
+
+        return redirect()->route('accessions.show', $accession)->with('status', trans_choice('{0} Nothing new to offer: its descriptions have this provenance, or it is waiting in the review queue.|{1} :count proposal is waiting in the review queue.|[2,*] :count proposals are waiting in the review queue.', $offered, ['count' => $offered]));
+    }
+
     /** Heratio's donor browse: the authority records that took part in an accession as its donor. */
     public function donors(Request $request): View
     {

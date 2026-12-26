@@ -59,3 +59,31 @@ v:abbreviated a skos:Concept ;
     skos:prefLabel "Abbreviated form of name"@en, "Afgekorte vorm van naam"@af ;
     skos:scopeNote "ISAAR(CPF) 5.1.5, ISDIAH 5.1.4, as one of the other forms; Croatia's eArhiv keeps it as its own type. Exported wherever other forms are, and in EAC-CPF as its localType. Proposed export: openricx:hasNameType (openric/spec#64)."@en ;
     skos:definition "A shortened form of the name, such as an acronym or initials."@en .
+
+v:official a skos:Concept ;
+    skos:inScheme v: ;
+    skos:broader v:other ;
+    skos:prefLabel "Official form of name"@en, "Amptelike vorm van naam"@af ;
+    skos:scopeNote "ISAAR(CPF) 5.1.5, ISDIAH 5.1.4, as one of the other forms; added for place names (Heratio parity, relaric#56), and open to any entity. Exported wherever other forms are; its dates of use go on rico:usedFromDate and rico:usedToDate. Proposed export: openricx:hasNameType (openric/spec#64)."@en ;
+    skos:definition "The name an authority has made official, such as a gazetted place name."@en .
+
+v:local a skos:Concept ;
+    skos:inScheme v: ;
+    skos:broader v:other ;
+    skos:prefLabel "Local form of name"@en, "Plaaslike vorm van naam"@af ;
+    skos:scopeNote "ISAAR(CPF) 5.1.5, ISDIAH 5.1.4, as one of the other forms; added for place names (Heratio parity, relaric#56), and open to any entity. Exported wherever other forms are; its dates of use go on rico:usedFromDate and rico:usedToDate. Proposed export: openricx:hasNameType (openric/spec#64)."@en ;
+    skos:definition "The name used locally, where it differs from the official one."@en .
+
+v:colonial a skos:Concept ;
+    skos:inScheme v: ;
+    skos:broader v:other ;
+    skos:prefLabel "Colonial form of name"@en, "Koloniale vorm van naam"@af ;
+    skos:scopeNote "ISAAR(CPF) 5.1.5, ISDIAH 5.1.4, as one of the other forms; added for place names (Heratio parity, relaric#56), and open to any entity. Exported wherever other forms are; its dates of use go on rico:usedFromDate and rico:usedToDate. Proposed export: openricx:hasNameType (openric/spec#64)."@en ;
+    skos:definition "A name given or used under colonial rule."@en .
+
+v:indigenous a skos:Concept ;
+    skos:inScheme v: ;
+    skos:broader v:other ;
+    skos:prefLabel "Indigenous form of name"@en, "Inheemse vorm van naam"@af ;
+    skos:scopeNote "ISAAR(CPF) 5.1.5, ISDIAH 5.1.4, as one of the other forms; added for place names (Heratio parity, relaric#56), and open to any entity. Exported wherever other forms are; its dates of use go on rico:usedFromDate and rico:usedToDate. Proposed export: openricx:hasNameType (openric/spec#64)."@en ;
+    skos:definition "The name in an Indigenous language, or given by the Indigenous people of the place."@en .

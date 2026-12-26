@@ -72,7 +72,7 @@
                 <summary>{{ __('Create an archival description from this accession') }}</summary>
                 <form method="post" action="{{ route('accessions.description', $accession) }}">
                     @csrf
-                    <small>{{ __('It takes the accession title (or number), the number as its reference code and the scope and content.') }}</small>
+                    <small>{{ __('It takes the accession title (or number), the number as its reference code and the scope and content. Its archival history (3.2.3) and immediate source of acquisition (3.2.4) are proposed from the accession, for you to accept, edit or decline in the review queue.') }}</small>
                     <label for="d-level">{{ __('Level of description') }}</label>
                     <select id="d-level" name="level" style="font: inherit; padding: .5rem">@foreach($levels as $level)<option value="{{ $level->iri }}" @selected($level->notation === 'fonds')>{{ $level->label($lang) }}</option>@endforeach</select>
                     <label for="d-repository">{{ __('Repository') }}</label>
@@ -84,6 +84,10 @@
                     <button type="submit">{{ __('Create archival description') }}</button>
                 </form>
             </details>
+        @endif
+        @if($canUpdate)
+            <form method="post" action="{{ route('accessions.provenance', $accession) }}">@csrf<button type="submit">{{ __('Offer its provenance to the descriptions made from it') }}</button>
+                <small>{{ __('Its custodial history and source are proposed as 3.2.3 and 3.2.4 of each linked description, never written into them. A change here is offered again by itself.') }}</small></form>
         @endif
     </section>
 

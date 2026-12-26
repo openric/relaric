@@ -32,6 +32,14 @@
         'heading' => 'Units of description about it', 'types' => ['subject'], 'section' => 'su', 'add' => 'subject|target', 'addLabel' => 'Add a unit of description about it'])
     @include('description._relations', ['subject' => $activity, 'kind' => 'activities', 'relations' => $relations, 'canUpdate' => $canUpdate,
         'heading' => 'Other relations', 'types' => ['main-subject', 'authority', 'event-association', 'temporal-order'], 'section' => 'ot', 'add' => 'event-association|source', 'addLabel' => 'Add something the event is associated with'])
+    @php($planNodes = \App\Models\FilePlanNode::where('activity_id', $activity->id)->with('disposalClass', 'nodeType')->withCount('placements')->orderBy('code')->get())
+    @if($planNodes->isNotEmpty())
+        <h2 id="file-plan">{{ __('In the file plan') }} @include('description._ric', ['term' => 'rico:documents'])</h2>
+        <p>{{ __('This function is the file plan class below: records placed there document it, and its retention follows the class.') }}</p>
+        <ul>@foreach($planNodes as $n)<li><a href="{{ route('records-management.node', $n) }}">{{ $n->code }} {{ $n->title }}</a> ({{ $n->nodeType->label(\App\Support\Vocab::languages()) }}):
+            {{ trans_choice('{0} no records placed|{1} :count record placed|[2,*] :count records placed', $n->placements_count, ['count' => $n->placements_count]) }}@if($n->disposalClass); {{ __('retention: :class', ['class' => trim($n->disposalClass->reference.' '.$n->disposalClass->title)]) }}@elseif($n->retention_period); {{ __('retention: :period', ['period' => $n->retention_period]) }}@endif</li>@endforeach</ul>
+    @endif
+
     @include('description._names', ['subject' => $activity, 'kind' => 'activities', 'canUpdate' => $canUpdate])
     @include('description._identifiers', ['subject' => $activity, 'kind' => 'activities', 'canUpdate' => $canUpdate])
 

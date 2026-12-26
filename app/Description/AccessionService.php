@@ -30,6 +30,7 @@ use App\Models\RecordResource;
 use App\Models\Relation;
 use App\Models\Repository;
 use App\Models\User;
+use App\Proposals\ProposalService;
 use App\Relations\RelationService;
 use App\Rights\RightsService;
 use App\Support\Vocab;
@@ -132,6 +133,7 @@ class AccessionService
                 $record = RecordResource::where('institution_id', $institution->id)->whereNull('deleted_at')->find($key)
                     ?? throw new InvalidArgumentException(__('the archival description is one of the institution\'s'));
                 $this->relations->create($accession, 'result', $record, [], $actor);
+                $this->proposeProvenance($accession, $record, $actor);
             }
 
             return $accession;
@@ -142,6 +144,58 @@ class AccessionService
     public function describe(Accession $accession, array $values, string $language, ?User $actor = null): void
     {
         $this->descriptions->describe($accession, Elements::ACCESSION, $values, $language, null, $actor);
+        // A change to its custodial history or source is offered again to the descriptions made from it, never written
+        // into them: the waiting proposal is the sign that their provenance text may be out of date (#55).
+        if ($actor && array_intersect(array_keys($values), ['accession-archival-history', 'accession-source-of-acquisition']) !== []) {
+            foreach ($this->describedRecords($accession) as $record) {
+                $this->proposeProvenance($accession, $record, $actor);
+            }
+        }
+    }
+
+    /** The descriptions that resulted from the accession (rico:resultsOrResultedIn). */
+    public function describedRecords(Accession $accession): Collection
+    {
+        return RecordResource::whereNull('deleted_at')->whereIn('id', Relation::where('source_table', 'accessions')->where('source_id', $accession->id)
+            ->where('target_table', 'record_resources')->whereHas('relationType', fn ($q) => $q->where('iri', Vocab::BASE.'relation-type/result'))->select('target_id'))->get();
+    }
+
+    /**
+     * Offer the description its archival history (ISAD(G) 3.2.3) from the accession's custodial history (CAAIS 2.2), and
+     * its immediate source of acquisition (3.2.4) from the accession's source of material (CAAIS 2.1) and acquisition
+     * method (CAAIS 1.5), as proposals the archivist accepts, edits or declines in the review queue (roadmap 2.0, #55).
+     * Nothing is written into the description. A text it already has, or that is already waiting, is not offered again.
+     * Returns how many were offered.
+     */
+    public function proposeProvenance(Accession $accession, RecordResource $record, User $actor): int
+    {
+        $languages = [$record->originalLanguage('title'), 'en', 'und'];
+        $accession->loadMissing('acquisitionType.labels', 'dates.property');
+        $sources = $this->donors($accession)->map(fn (Agent $donor) => $donor->described('agent-authorised-name', $languages))->filter()->values()->all();
+        if ($sources === [] && ($immediate = $accession->described('accession-source-of-acquisition', $languages)) !== null) {
+            $sources = [$immediate];
+        }
+        $acquired = $accession->dates->first(fn ($d) => $d->property->notation === 'acquisition')?->display();
+        $source = implode(' ', array_filter([
+            $sources === [] ? null : __('Source: :sources.', ['sources' => implode('; ', $sources)]),
+            $accession->acquisitionType ? __('Method of acquisition: :method.', ['method' => $accession->acquisitionType->label($languages)]) : null,
+            __('Accession :number', ['number' => $accession->number()]).($acquired ? ', '.$acquired : '').'.',
+        ]));
+        $offer = array_filter([
+            'archival-history' => $accession->described('accession-archival-history', $languages),
+            'acquisition' => $sources === [] && ! $accession->acquisitionType ? null : $source,
+        ], fn ($text, $element) => $text !== null && $text !== '' && $record->described($element, $languages) !== $text, ARRAY_FILTER_USE_BOTH);
+        if ($offer === []) {
+            return 0;
+        }
+        $fields = [];
+        foreach ($offer as $element => $text) {
+            $fields[] = ['field' => $element, 'text' => $text, 'evidence' => __('Accession :number (CAAIS :elements)', ['number' => $accession->number(),
+                'elements' => $element === 'archival-history' ? '2.2' : '2.1, 1.5'])];
+        }
+        $result = app(ProposalService::class)->propose($record, $actor, null, ['source' => 'accession', 'fields' => $fields]);
+
+        return (int) ($result['body']['fields_queued'] ?? count($fields));
     }
 
     /**
@@ -266,6 +320,7 @@ class AccessionService
                 app(RightsService::class)->inherit($accession, $record, $actor);
             }
             app(ProvenanceService::class)->fromAccession($accession, $record, $actor);
+            $this->proposeProvenance($accession, $record, $actor);
 
             return $record;
         });

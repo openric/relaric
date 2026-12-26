@@ -29,6 +29,24 @@
     @endunless
     @include('description._view', ['subject' => $agent, 'standard' => \App\Description\Elements::ISAAR_CPF, 'drafts' => auth()->user()->may('update', 'authority', $agent)])
 
+    @if($canUpdate && auth()->user()->may('create', 'authority'))
+        @php($mandates = \App\Models\Rule::where('institution_id', $agent->institution_id)->whereNull('deleted_at')->whereHas('ruleType', fn ($q) => $q->where('iri', \App\Models\Rule::TYPES.'mandate'))->get()->sortBy(fn ($r) => mb_strtolower(\App\Relations\EntityKinds::label($r)))->values())
+        @php($mandateText = $agent->described('agent-mandates', \App\Support\Vocab::languages()))
+        <details id="link-mandate"><summary>{{ __('Link a mandate (5.2.6)') }}</summary>
+            <p>{{ __('Make the mandate a linked entity (rico:Mandate, rico:authorizes) as well as text. The text above stays as it is.') }}</p>
+            @error('mandate')<div class="error" role="alert"><p>{{ $message }}</p></div>@enderror
+            <form method="post" action="{{ route('rules.mandate-for', $agent->id) }}">@csrf
+                @if($mandates->isNotEmpty())
+                    <label for="mandate-rule">{{ __('An existing mandate') }}</label>
+                    <select id="mandate-rule" name="rule"><option value="">{{ __('None: name a new one below') }}</option>@foreach($mandates as $m)<option value="{{ $m->id }}">{{ \App\Relations\EntityKinds::label($m) }}</option>@endforeach</select>
+                @endif
+                <label for="mandate-name">{{ __('Or a new mandate, by name') }}</label>
+                <input id="mandate-name" name="name" maxlength="2000" value="{{ $mandateText !== null ? \Illuminate\Support\Str::limit(strtok($mandateText, "\n"), 300, '') : '' }}">
+                <button type="submit">{{ __('Link') }}</button>
+            </form>
+        </details>
+    @endif
+
     @include('description._names', ['subject' => $agent, 'kind' => 'agents', 'canUpdate' => $canUpdate])
     @include('description._identifiers', ['subject' => $agent, 'kind' => 'agents', 'canUpdate' => $canUpdate])
     @php($held = app(\App\Rights\RightsReport::class)->heldBy($agent))

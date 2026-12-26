@@ -21,12 +21,15 @@
 namespace App\Retention;
 
 use App\Audit\AuditLog;
+use App\Description\ActivityService;
+use App\Description\IdentifierService;
 use App\Models\Activity;
 use App\Models\Concept;
 use App\Models\DisposalClass;
 use App\Models\FilePlanImport;
 use App\Models\FilePlanNode;
 use App\Models\FilePlanPlacement;
+use App\Models\Institution;
 use App\Models\RecordResource;
 use App\Models\User;
 use App\Support\Vocab;
@@ -318,5 +321,25 @@ class FilePlan
     private function concept(string $vocabulary, string $notation): string
     {
         return Concept::where('iri', Vocab::BASE.$vocabulary.'/'.$notation)->value('id') ?? throw new InvalidArgumentException(__(':value is not in the list', ['value' => $notation]));
+    }
+
+    /**
+     * Make the node a function of its own, when it is not tied to one yet: an activity (rico:Activity) named after it,
+     * with the node's code as its local identifier, which the node then points to. A file plan class, an ISDF function
+     * and a RiC activity become one entity, kept in step by the link (roadmap 2.0, #54).
+     */
+    public function makeFunction(User $actor, FilePlanNode $node, string $language = 'en'): Activity
+    {
+        $node->activity_id === null || throw new InvalidArgumentException(__('This place in the file plan is already tied to a function.'));
+
+        return DB::transaction(function () use ($actor, $node, $language) {
+            $activity = app(ActivityService::class)->create(Institution::findOrFail($node->institution_id), $node->title, $language, null, $actor);
+            if (trim((string) $node->code) !== '') {
+                app(IdentifierService::class)->add($activity, ['type' => 'local', 'value' => $node->code], $actor);
+            }
+            AuditLog::actingAs($actor, fn () => $node->update(['activity_id' => $activity->id]));
+
+            return $activity;
+        });
     }
 }

@@ -7,6 +7,10 @@
     <h1>{{ $node->code }} {{ $node->title }}</h1>
     @include('records-management._nav')
     <p>{{ $node->nodeType->label($lang) }} · {{ $node->status->label($lang) }}@if($node->activity) · {{ __('Records here document') }} <a href="{{ route('activities.show', $node->activity) }}">{{ \App\Relations\EntityKinds::label($node->activity) }}</a> <span class="meta">(rico:documents)</span>@endif
+    @if(! $node->activity && auth()->user()->may('create', 'authority'))
+        <form method="post" action="{{ route('records-management.nodes.function', $node) }}">@csrf<button type="submit">{{ __('Make this a function of its own') }}</button> <span class="meta">{{ __('An activity (rico:Activity) named after it, with its code as identifier; records placed here then document it. To tie it to a function that exists, choose it in the form below.') }}</span></form>
+    @endif
+    @error('function')<div class="error" role="alert"><p>{{ $message }}</p></div>@enderror
         @if($node->disposalClass) · {{ __('Disposal class') }} {{ $node->disposalClass->reference }} {{ $node->disposalClass->title }}@endif
         @if($node->retention_period) · {{ $node->retention_period }}@endif @if($node->disposalAction) · {{ $node->disposalAction->label($lang) }}@endif</p>
     @if($node->description)<p style="white-space: pre-wrap">{{ $node->description }}</p>@endif

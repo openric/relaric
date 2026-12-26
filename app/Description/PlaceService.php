@@ -12,6 +12,8 @@
 namespace App\Description;
 
 use App\Audit\AuditLog;
+use App\Authority\Lookup\GeoNames;
+use App\Authority\Lookup\Wikidata;
 use App\Models\Concept;
 use App\Models\Identifier;
 use App\Models\Institution;
@@ -20,6 +22,7 @@ use App\Models\Place;
 use App\Models\Relation;
 use App\Models\RicDate;
 use App\Models\User;
+use App\Relations\EntityKinds;
 use App\Relations\RelationService;
 use App\Support\Vocab;
 use Illuminate\Support\Facades\DB;
@@ -154,6 +157,54 @@ class PlaceService
                 $kept->update($duplicate->only(['latitude', 'longitude', 'altitude']));
             }
             $duplicate->forceFill(['deleted_at' => now(), 'merged_into_id' => $kept->id])->save();
+        }));
+    }
+
+    /**
+     * What GeoNames and Wikidata, where the institution has them on, hold under the place's name (roadmap 2.0, #56).
+     *
+     * @return list<array<string, mixed>>
+     */
+    public function gazetteerMatches(Place $place, ?string $query = null): array
+    {
+        $query = trim((string) ($query ?? EntityKinds::label($place, Vocab::languages()))) ?: throw new InvalidArgumentException(__('A place has a name.'));
+        $hits = [];
+        foreach ([GeoNames::class, Wikidata::class] as $source) {
+            $lookup = app($source)->for($place->institution_id);
+            if ($lookup->enabled()) {
+                array_push($hits, ...$lookup->search($query, 'PLACE', 5));
+            }
+        }
+
+        return $hits;
+    }
+
+    /**
+     * The archivist's choice among the matches: its URI becomes a gazetteer identifier, and its coordinates fill the
+     * place's when it has none. Where each came from, and under what licence, is kept beside it. Nothing is taken
+     * from the request but the choice: the match is looked up again.
+     */
+    public function acceptGazetteerMatch(Place $place, string $query, string $uri, User $actor): void
+    {
+        $hit = collect($this->gazetteerMatches($place, $query))->firstWhere('external_uri', $uri)
+            ?? throw new InvalidArgumentException(__('That match is no longer offered: look it up again.'));
+        DB::transaction(fn () => AuditLog::actingAs($actor, function () use ($place, $hit) {
+            if (! $place->identifiers()->where('value', $hit['external_uri'])->exists()) {
+                app(IdentifierService::class)->add($place, ['type' => 'gazetteer', 'value' => $hit['external_uri']]);
+            }
+            $fields = ['identifier' => $hit['external_uri']];
+            [$lat, $lng] = [$hit['fields']['latitude'] ?? null, $hit['fields']['longitude'] ?? null];
+            if ($place->latitude === null && $lat !== null && $lng !== null) {
+                $place->update(['latitude' => $lat, 'longitude' => $lng]);
+                $fields['coordinates'] = $lat.', '.$lng;
+            }
+            foreach ($fields as $field => $value) {
+                DB::table('authority_field_sources')->insert(['id' => (string) Str::uuid7(), 'institution_id' => $place->institution_id,
+                    'subject_table' => 'places', 'subject_id' => $place->id, 'field' => $field, 'value' => (string) $value,
+                    'source_id' => Concept::where('iri', Vocab::BASE.'lookup-source/'.$hit['source'])->value('id'), 'origin' => $hit['source'],
+                    'source_iri' => $hit['external_uri'], 'licence' => $hit['licence'] ?? null, 'licence_url' => $hit['licence_url'] ?? null,
+                    'retrieved_at' => $hit['retrieved_at'] ?? now()]);
+            }
         }));
     }
 }

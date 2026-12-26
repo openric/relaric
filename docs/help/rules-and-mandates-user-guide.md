@@ -15,6 +15,8 @@ They are under **Describe**, **Rules and mandates**, at `/rules`. The permission
 
 **New rule or mandate** asks for a name, its type, its status (draft, in force, in force and amended, or repealed), its number, the dates it was in force, and its history. Choosing the type *Mandate* makes it a `rico:Mandate`.
 
+**Add the legislation of our jurisdiction packs as mandates**, on the list of rules, makes a mandate for each act of the packs switched on in Settings: for South Africa the National Archives and Record Service of South Africa Act 43 of 1996, the Promotion of Access to Information Act 2 of 2000, the Protection of Personal Information Act 4 of 2013 and, with export permits, the National Heritage Resources Act 25 of 1999; for Zimbabwe the National Archives of Zimbabwe Act [Chapter 25:06] and the Cyber and Data Protection Act [Chapter 12:07]. Only the title is filled in: the dates in force, the text and whom each act authorises are yours to add. An act already there by name is not made twice.
+
 ## Linking it
 
 The links are made on the rule's own page, once it exists:
@@ -26,6 +28,8 @@ The links are made on the rule's own page, once it exists:
 - the rules it **amends** or **replaced**.
 
 Each link can carry its own dates and evidence, and it shows from both ends: the body's page names its mandate too.
+
+An authority record's mandate (ISAAR(CPF) 5.2.6) is often typed as text. **Link a mandate (5.2.6)**, on the authority record's page, turns it into a link: choose an existing mandate, or name a new one, which starts from the first line of that text. The text stays as it is.
 
 ## Where it is used
 

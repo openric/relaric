@@ -18,6 +18,7 @@ use App\Description\StorageService;
 use App\Models\Concept;
 use App\Models\Name;
 use App\Models\Place;
+use App\Relations\EntityKinds;
 use App\Relations\RelationService;
 use App\Support\Vocab;
 use Illuminate\Database\Eloquent\Builder;
@@ -183,5 +184,33 @@ class PlaceController extends Controller
     {
         abort_unless($place->institution_id === $request->user()->institution_id && $place->deleted_at === null, 404);
         abort_unless($action === null || $request->user()->may($action, 'vocabulary', $place), 403);
+    }
+
+    /** GET /places/{place}/gazetteer: what GeoNames and Wikidata hold under its name, to choose from (roadmap 2.0, #56). */
+    public function gazetteer(Request $request, Place $place): View
+    {
+        $this->own($request, $place, 'update');
+        $query = trim((string) $request->query('q', '')) ?: null;
+        try {
+            $matches = $this->places->gazetteerMatches($place, $query);
+        } catch (InvalidArgumentException $e) {
+            $matches = [];
+        }
+
+        return view('places.gazetteer', ['place' => $place, 'query' => $query ?? EntityKinds::label($place, Vocab::languages()), 'matches' => $matches]);
+    }
+
+    /** POST /places/{place}/gazetteer: the archivist's choice. */
+    public function acceptGazetteer(Request $request, Place $place): RedirectResponse
+    {
+        $this->own($request, $place, 'update');
+        $data = $request->validate(['q' => ['required', 'string', 'max:300'], 'uri' => ['required', 'url', 'max:500']]);
+        try {
+            $this->places->acceptGazetteerMatch($place, $data['q'], $data['uri'], $request->user());
+        } catch (InvalidArgumentException $e) {
+            return back()->withErrors(['gazetteer' => $e->getMessage()]);
+        }
+
+        return redirect()->route('places.show', $place)->with('status', __('The match is kept as the place\'s gazetteer identifier.'));
     }
 }

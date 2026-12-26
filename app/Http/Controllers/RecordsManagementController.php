@@ -304,4 +304,18 @@ class RecordsManagementController extends Controller
 
         return ($route ? redirect()->route($route) : back())->with('status', $done);
     }
+
+    /** POST /records-management/file-plan/{node}/function: make the node a function of its own (roadmap 2.0, #54). */
+    public function makeFunction(Request $request, FilePlanNode $node): RedirectResponse
+    {
+        $this->own($request, $node->institution_id);
+        abort_unless($request->user()->may('create', 'authority'), 403);
+        try {
+            $activity = $this->plan->makeFunction($request->user(), $node, app()->getLocale());
+        } catch (InvalidArgumentException $e) {
+            return back()->withErrors(['function' => $e->getMessage()]);
+        }
+
+        return redirect()->route('records-management.node', $node)->with('status', __('The function :name was made, and this place in the file plan now points to it.', ['name' => EntityKinds::label($activity)]));
+    }
 }

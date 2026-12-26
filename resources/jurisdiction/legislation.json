@@ -1,0 +1,17 @@
+{
+  "_comment": "RelaRiC - starter lists of legislation for the jurisdiction packs (roadmap 2.0, #57). Each entry becomes a rule of rule type mandate (rico:Mandate) when an institution asks for it. Titles and citations only: dates in force, the text and how each act authorises an agent are left to the archivist. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later",
+  "narssa": [
+    "National Archives and Record Service of South Africa Act 43 of 1996",
+    "Promotion of Access to Information Act 2 of 2000",
+    "Protection of Personal Information Act 4 of 2013"
+  ],
+  "export-permits": [
+    "National Heritage Resources Act 25 of 1999"
+  ],
+  "naz": [
+    "National Archives of Zimbabwe Act [Chapter 25:06]"
+  ],
+  "cdpa": [
+    "Cyber and Data Protection Act [Chapter 12:07]"
+  ]
+}

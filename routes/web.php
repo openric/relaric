@@ -633,6 +633,8 @@ Route::middleware(['auth', 'active'])->group(function () {
     Route::middleware('access:read,authority')->prefix('rules')->name('rules.')->group(function () {
         Route::get('/', [RuleController::class, 'index'])->name('index');
         Route::get('/new', [RuleController::class, 'create'])->name('create');
+        Route::post('/legislation', [RuleController::class, 'legislation'])->name('legislation');
+        Route::post('/mandate-for/{agent}', [RuleController::class, 'mandateFor'])->whereUuid('agent')->name('mandate-for');
         Route::post('/', [RuleController::class, 'store'])->name('store');
         Route::get('/{rule}', [RuleController::class, 'show'])->name('show');
         Route::get('/{rule}/edit', [RuleController::class, 'edit'])->name('edit');
@@ -673,6 +675,7 @@ Route::middleware(['auth', 'active'])->group(function () {
         Route::get('/donors', [AccessionController::class, 'donors'])->name('donors');
         // The intake queue (roadmap phase 9c; PSIS's accessionIntake, Heratio's intake queue and dashboard).
         Route::get('/queue', [AccessionIntakeController::class, 'queue'])->name('queue');
+        Route::get('/offers', [AccessionIntakeController::class, 'offers'])->name('offers');
         // The valuation report (roadmap phase 9d; PSIS's and Heratio's valuation report).
         Route::get('/valuation-report', [AccessionAppraisalController::class, 'report'])->name('valuation-report');
         Route::get('/new', [AccessionController::class, 'create'])->name('create');
@@ -687,6 +690,7 @@ Route::middleware(['auth', 'active'])->group(function () {
         Route::post('/{accession}/deaccessions', [AccessionController::class, 'deaccession'])->name('deaccessions.store');
         Route::post('/{accession}/deaccessions/{deaccession}/remove', [AccessionController::class, 'removeDeaccession'])->whereUuid('deaccession')->name('deaccessions.destroy');
         Route::post('/{accession}/description', [AccessionController::class, 'createDescription'])->name('description');
+        Route::post('/{accession}/provenance', [AccessionController::class, 'offerProvenance'])->name('provenance');
         Route::post('/{accession}/intake', [AccessionIntakeController::class, 'transition'])->name('intake');
         Route::post('/{accession}/assign', [AccessionIntakeController::class, 'assign'])->name('assign');
         Route::post('/{accession}/timeline', [AccessionIntakeController::class, 'note'])->name('timeline');
@@ -831,6 +835,8 @@ Route::middleware(['auth', 'active'])->group(function () {
         Route::post('/{place}', [PlaceController::class, 'update'])->name('update');
         Route::get('/{place}/move', [PlaceController::class, 'moveForm'])->name('move-form');
         Route::post('/{place}/move', [PlaceController::class, 'move'])->name('move');
+        Route::get('/{place}/gazetteer', [PlaceController::class, 'gazetteer'])->name('gazetteer');
+        Route::post('/{place}/gazetteer', [PlaceController::class, 'acceptGazetteer'])->name('gazetteer.accept');
     });
     Route::prefix('vocabularies')->name('vocabularies.')->group(function () {
         Route::get('/', [LocalVocabularyController::class, 'index'])->name('index');
@@ -1602,6 +1608,7 @@ Route::middleware(['auth', 'active'])->group(function () {
             Route::get('/file-plan/{node}', [RecordsManagementController::class, 'node'])->name('node');
             Route::post('/file-plan/{node}', [RecordsManagementController::class, 'saveNode'])->name('nodes.update');
             Route::post('/file-plan/{node}/remove', [RecordsManagementController::class, 'removeNode'])->name('nodes.remove');
+            Route::post('/file-plan/{node}/function', [RecordsManagementController::class, 'makeFunction'])->name('nodes.function');
             Route::get('/rules', [RecordsManagementController::class, 'rules'])->name('rules');
             Route::post('/rules/classify', [RecordsManagementController::class, 'classifyAll'])->name('rules.classify');
             Route::post('/rules/{rule?}', [RecordsManagementController::class, 'saveRule'])->name('rules.save');

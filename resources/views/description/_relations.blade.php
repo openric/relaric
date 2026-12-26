@@ -23,7 +23,7 @@
         .' ('.$standingLabels[$relation->standing()].')')
     <details>
         <summary>{{ $summary }} @include('description._ric', ['term' => $relation->ricTerm(), 'plain' => true])@if($canUpdate) <small lang="en">{{ __('- assert, edit or remove') }}</small>@endif</summary>
-        <p><a href="{{ \App\Relations\EntityKinds::route($relation->other) }}">{{ \App\Relations\EntityKinds::label($relation->other) }}</a>.
+        <p><a href="{{ \App\Relations\EntityKinds::route($relation->other) }}">{{ \App\Relations\EntityKinds::label($relation->other) }}</a>@if($relation->other instanceof \App\Models\Place && ! $subject instanceof \App\Models\Place && ($then = $relation->other->nameAt($subject, \App\Relations\EntityKinds::label($relation->other)))) <span class="meta">({{ __('then called :name', ['name' => $then]) }})</span>@endif.
            {{ collect([$relation->relationType->label(\App\Support\Vocab::languages()), $relation->state?->label(\App\Support\Vocab::languages()), $relation->certainty ? mb_strtolower($relation->certainty->label(\App\Support\Vocab::languages())) : null])->filter()->join(', ') }}.
            @if($relation->description)<br><span lang="{{ $relation->language }}">{{ $relation->description }}</span>@endif
            @if($relation->source_of_information)<br>{{ __('Source') }}: <span lang="{{ $relation->language }}">{{ $relation->source_of_information }}</span>@endif

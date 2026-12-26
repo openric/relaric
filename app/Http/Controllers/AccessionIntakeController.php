@@ -31,6 +31,7 @@ use Illuminate\Validation\Rule;
 use Illuminate\View\View;
 use InvalidArgumentException;
 use Symfony\Component\HttpFoundation\BinaryFileResponse;
+use Symfony\Component\HttpFoundation\StreamedResponse;
 
 class AccessionIntakeController extends Controller
 {
@@ -76,10 +77,10 @@ class AccessionIntakeController extends Controller
     public function transition(Request $request, Accession $accession): RedirectResponse
     {
         $this->own($request, $accession);
-        $data = $request->validate(['to' => ['required', Rule::in(array_keys(AccessionIntakeService::TRANSITIONS))], 'text' => ['nullable', 'string', 'max:65535']]);
+        $data = $request->validate(['to' => ['required', Rule::in(array_keys(AccessionIntakeService::TRANSITIONS))], 'text' => ['nullable', 'string', 'max:65535'], 'referred_to' => ['nullable', 'string', 'max:500']]);
         $accession->load('intakeStatus.labels');
 
-        return $this->attempt($accession, fn () => $this->intake->transition($accession, $data['to'], $data['text'] ?? null, $request->user()), __('Intake status saved.'));
+        return $this->attempt($accession, fn () => $this->intake->transition($accession, $data['to'], $data['text'] ?? null, $request->user(), $data['referred_to'] ?? null), __('Intake status saved.'));
     }
 
     public function assign(Request $request, Accession $accession): RedirectResponse
@@ -232,5 +233,28 @@ class AccessionIntakeController extends Controller
     {
         abort_unless($accession->institution_id === $request->user()->institution_id && $accession->deleted_at === null, 404);
         abort_unless($request->user()->may($action, 'accession', $accession), 403);
+    }
+
+    /** GET /accessions/offers: offers by outcome over a period, with reason and who decided; ?format=csv to export (roadmap 2.0, #58). */
+    public function offers(Request $request): View|StreamedResponse
+    {
+        $filters = $request->validate(['outcome' => ['nullable', Rule::in(AccessionIntakeService::OUTCOMES)], 'from' => ['nullable', 'date_format:Y-m-d'],
+            'to' => ['nullable', 'date_format:Y-m-d'], 'donor' => ['nullable', 'string', 'max:200'], 'reason' => ['nullable', 'string', 'max:200']]);
+        $filters += array_fill_keys(['outcome', 'from', 'to', 'donor', 'reason'], null);
+        $rows = $this->intake->offers($request->user()->institution_id, $filters['outcome'], $filters['from'], $filters['to'], $filters['donor'], $filters['reason']);
+        if ($request->query('format') === 'csv') {
+            return response()->streamDownload(function () use ($rows) {
+                $out = fopen('php://output', 'w');
+                fputcsv($out, ['accession', 'title', 'outcome', 'date', 'reason', 'referred_to', 'decided_by', 'donors']);
+                foreach ($rows as $r) {
+                    fputcsv($out, array_map(fn ($v) => preg_match('/^[=+\-@\t\r]/', (string) $v) ? "'".$v : $v, [$r['accession']->number(),
+                        $r['accession']->described('accession-title', Vocab::languages()), $r['outcome'], $r['date']->toIso8601String(), $r['reason'], $r['referred_to'], $r['decided_by'], $r['donors']]));
+                }
+                fclose($out);
+            }, 'offers-'.now()->format('Y-m-d').'.csv', ['Content-Type' => 'text/csv; charset=UTF-8']);
+        }
+
+        return view('accessions.offers', ['rows' => $rows, 'filters' => $filters,
+            'counts' => $rows->countBy('outcome'), 'outcomes' => AccessionIntakeService::OUTCOMES]);
     }
 }

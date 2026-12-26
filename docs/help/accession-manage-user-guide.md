@@ -35,6 +35,14 @@ On the accession's page, **Intake** holds:
 
 An institution can require that an accession is accepted only once a donor agreement documents it.
 
+An offer that is not taken in can end in one of two further ways. **Refer elsewhere** names the repository it is referred to and why: both are kept on the timeline. **Offer withdrawn** records that the one who made it took it back, with the reason if one was given. A rejection, a referral and a withdrawal are all final.
+
+Material appraised out of an accepted accession is recorded under **Appraisal**: a recommendation of *partial* or *reject*, the appraiser, the criteria used and the summary.
+
+### Offers and their outcomes
+
+**Offers and their outcomes** (`/accessions/offers`, linked from the queue) lists every decision on an offer: accepted, rejected, referred, withdrawn or returned, with its date, the reason, who decided and the donor. Narrow it by outcome, by period, by donor or by words in the reason. A declined offer stays findable here years later, when the same donor offers again. **Export as CSV** gives the same list for a report.
+
 ## Appraisal and valuation
 
 **Appraisal** records the appraiser's judgement: its significance (low, medium, high, exceptional or of national significance) and a recommendation (accept, reject, partial or defer), with notes. An appraisal template brings its criteria, each with a weight, to score against.
@@ -50,6 +58,10 @@ Rights recorded on the accession, such as copyright held by the donor or a restr
 ## From accession to description
 
 When the material is processed, **Create an archival description from this accession** makes a unit of description from it, taking the accession title (or number), the number as its reference code and its scope and content, at the level of description you choose. The unit and the accession stay joined, so either leads to the other.
+
+The accession's custodial history (CAAIS 2.2) is then **proposed** as the description's archival history (ISAD(G) 3.2.3), and its source of material and method of acquisition (CAAIS 2.1 and 1.5) as its immediate source of acquisition (3.2.4). Nothing is written into the description: the proposals wait in the review queue, where you accept, edit or decline them, and who did so and when is kept.
+
+**Offer its provenance to the descriptions made from it** does the same for descriptions linked to the accession by hand. When the accession's custodial history or source changes later, the new text is offered again by itself, so a waiting proposal is the sign that a description's provenance may be out of date. A text a description already has, or one already waiting, is not offered twice.
 
 ## Deaccessions
 

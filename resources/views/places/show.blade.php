@@ -16,7 +16,7 @@
     @php($canUpdate = auth()->user()->may('update', 'vocabulary', $place))
     @if($canUpdate)
         @include('description._actions', ['subject' => $place, 'editRoute' => 'places.edit', 'required' => 'place-name'])
-        <p><a href="{{ route('places.move-form', $place) }}">{{ __('Change the place it lies in') }}</a></p>
+        <p><a href="{{ route('places.move-form', $place) }}">{{ __('Change the place it lies in') }}</a> · <a href="{{ route('places.gazetteer', $place) }}">{{ __('Find in a gazetteer (GeoNames, Wikidata)') }}</a></p>
     @endif
     @include('description._view', ['subject' => $place, 'standard' => \App\Description\Elements::PLACE, 'drafts' => $canUpdate])
 

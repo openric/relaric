@@ -15,6 +15,10 @@ Records management governs records as evidence across their whole life: how they
 
 The file plan (`/records-management/file-plan`) is the classification scheme records are filed under: a tree of nodes typed as function, activity, series, sub-series or class, each with its code and title. A node can be tied to the function it serves, a RiC activity, so the plan and the description share one account of what the body does. Each node can carry the disposal class that governs what is filed under it.
 
+A node with no function yet has **Make this a function of its own**. It makes an activity (`rico:Activity`) named after the node, with the node's code as its local identifier, and ties the node to it. Records placed under the node then document that function (`rico:documents`). To tie a node to a function that already exists, choose it in the node's form instead.
+
+The function's own page shows **In the file plan**: each node tied to it, how many records are placed there, and the retention that governs them.
+
 A file plan can be imported from a spreadsheet: upload it, map its columns, preview the tree, and commit.
 
 ## Retention schedules and disposal classes

@@ -13,9 +13,11 @@ use App\Description\Bcp47;
 use App\Description\DateService;
 use App\Description\Elements;
 use App\Description\RuleService;
+use App\Models\Agent;
 use App\Models\Concept;
 use App\Models\Name;
 use App\Models\Rule;
+use App\Relations\EntityKinds;
 use App\Relations\RelationService;
 use App\Support\Vocab;
 use Illuminate\Database\Eloquent\Builder;
@@ -145,5 +147,34 @@ class RuleController extends Controller
     {
         abort_unless($rule->institution_id === $request->user()->institution_id && $rule->deleted_at === null, 404);
         abort_unless($request->user()->may($action, 'authority', $rule), 403);
+    }
+
+    /** POST /rules/legislation: the legislation of the institution's jurisdiction packs, as mandates (roadmap 2.0, #57). */
+    public function legislation(Request $request): RedirectResponse
+    {
+        abort_unless($request->user()->may('create', 'authority'), 403);
+        try {
+            $made = $this->rules->addLegislation($request->user()->institution, $request->user());
+        } catch (InvalidArgumentException $e) {
+            return redirect()->route('rules.index')->withErrors(['legislation' => $e->getMessage()]);
+        }
+
+        return redirect()->route('rules.index')->with('status', trans_choice('{0} The legislation of your jurisdiction packs is already here.|{1} :count act added as a mandate.|[2,*] :count acts added as mandates.', $made, ['count' => $made]));
+    }
+
+    /** POST /rules/mandate-for/{agent}: link the agent to the mandate that authorises it, existing or new (roadmap 2.0, #57). */
+    public function mandateFor(Request $request, Agent $agent): RedirectResponse
+    {
+        // Another institution's record, or a deleted one, does not exist here (404).
+        abort_unless($agent->institution_id === $request->user()->institution_id && $agent->deleted_at === null, 404);
+        abort_unless($request->user()->may('update', 'authority', $agent) && $request->user()->may('create', 'authority'), 403);
+        $data = $request->validate(['rule' => ['nullable', 'uuid'], 'name' => ['nullable', 'string', 'max:2000']]);
+        try {
+            $rule = $this->rules->linkMandate($agent, $data['rule'] ?? null, $data['name'] ?? null, $request->user());
+        } catch (InvalidArgumentException $e) {
+            return back()->withErrors(['mandate' => $e->getMessage()]);
+        }
+
+        return redirect()->route('agents.show', $agent)->with('status', __('Linked to the mandate :name.', ['name' => EntityKinds::label($rule)]));
     }
 }

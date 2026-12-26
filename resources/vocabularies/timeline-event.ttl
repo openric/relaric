@@ -13,7 +13,7 @@ v: a skos:ConceptScheme ;
     dcterms:title "RelaRiC Accession Timeline Events"@en ;
     dcterms:description "What happened to an accession, for its chain of custody (PSIS's and Heratio's accession_timeline.event_type)."@en ;
     dcterms:issued "2026-10-29"^^xsd:date ;
-    skos:hasTopConcept v:created, v:submitted, v:assigned, v:reviewed, v:accepted, v:rejected, v:returned, v:appraised, v:containerised, v:rights-assigned, v:deaccessioned, v:note .
+    skos:hasTopConcept v:created, v:submitted, v:assigned, v:reviewed, v:accepted, v:rejected, v:returned, v:appraised, v:containerised, v:rights-assigned, v:deaccessioned, v:note, v:referred, v:withdrawn .
 
 v:created a skos:Concept ;
     skos:inScheme v: ;
@@ -98,3 +98,17 @@ v:note a skos:Concept ;
     skos:prefLabel "Note"@en, "Nota"@af ;
     skos:scopeNote "Not a RiC-O term: kept with the accession's intake, as PSIS and Heratio keep it."@en ;
     skos:definition "A note, such as an attachment added."@en .
+
+v:referred a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Referred"@en, "Verwys"@af ;
+    skos:scopeNote "Not a RiC-O term: an event of the accession's intake (relaric#58)."@en ;
+    skos:definition "It was referred to another repository."@en .
+
+v:withdrawn a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Withdrawn"@en, "Teruggetrek"@af ;
+    skos:scopeNote "Not a RiC-O term: an event of the accession's intake (relaric#58)."@en ;
+    skos:definition "The offer was withdrawn."@en .

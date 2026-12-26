@@ -5,6 +5,7 @@
     @php($lang = \App\Support\Vocab::languages())
     <p><a href="{{ route('accessions.index') }}">{{ __('Accessions') }}</a></p>
     <h1>{{ __('Intake queue') }}</h1>
+    <p><a href="{{ route('accessions.offers') }}">{{ __('Offers and their outcomes') }}</a></p>
     <p>{{ __(':total accessions, :recent added in the last 30 days. :overdue submitted or under review for more than seven days.', ['total' => $stats['total'], 'recent' => $stats['recent'], 'overdue' => $stats['overdue']]) }}
         @if($stats['hours_to_accept'] !== null){{ __('From submitted to accepted takes :hours hours on average.', ['hours' => $stats['hours_to_accept']]) }}@endif</p>
     <p><strong>{{ __('Intake status') }}:</strong> {{ $statuses->map(fn ($s) => $s->label($lang).' '.($stats['status'][$s->notation] ?? 0))->join(', ') }}

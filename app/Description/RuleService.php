@@ -10,10 +10,12 @@
 namespace App\Description;
 
 use App\Audit\AuditLog;
+use App\Models\Agent;
 use App\Models\Concept;
 use App\Models\Institution;
 use App\Models\Rule;
 use App\Models\User;
+use App\Relations\RelationService;
 use App\Support\Vocab;
 use Illuminate\Support\Collection;
 use Illuminate\Support\Facades\DB;
@@ -129,5 +131,57 @@ class RuleService
 
         return $this->types($institutionId)->firstWhere('id', $typeId)
             ?? throw new InvalidArgumentException(__('a rule type is a concept of the OpenRiC rule-type vocabulary or of one of the institution\'s rule-type vocabularies'));
+    }
+
+    /**
+     * The legislation of the institution's jurisdiction packs, as mandates (resources/jurisdiction/legislation.json;
+     * roadmap 2.0, #57). An act already there by name is left as it is. Returns how many were made.
+     */
+    public function addLegislation(Institution $institution, User $actor): int
+    {
+        $lists = json_decode((string) file_get_contents(resource_path('jurisdiction/legislation.json')), true, 512, JSON_THROW_ON_ERROR);
+        $mandate = $this->mandateType();
+        // ponytail: names compared in PHP; an institution has tens of rules, not thousands.
+        $existing = Rule::where('institution_id', $institution->id)->whereNull('deleted_at')->get()->map(fn (Rule $r) => $r->described('rule-name', ['en', 'und']))->all();
+        $made = 0;
+        foreach ($institution->jurisdictionPacks()->get() as $pack) {
+            foreach ($lists[$pack->notation] ?? [] as $title) {
+                if (! in_array($title, $existing, true)) {
+                    $this->create($institution, $title, 'en', $mandate, $actor);
+                    $made++;
+                }
+            }
+        }
+
+        return $made;
+    }
+
+    /**
+     * Link an agent to the mandate that authorises it (rico:authorizes; ISAAR(CPF) 5.2.6 made a link): an existing
+     * mandate of the institution, or a new one by that name (roadmap 2.0, #57). The agent's mandate text is kept.
+     */
+    public function linkMandate(Agent $agent, ?string $ruleId, ?string $name, User $actor): Rule
+    {
+        $institution = Institution::findOrFail($agent->institution_id);
+
+        return DB::transaction(function () use ($agent, $ruleId, $name, $actor, $institution) {
+            if (($ruleId ?? '') !== '') {
+                $rule = Rule::where('institution_id', $agent->institution_id)->whereNull('deleted_at')->find($ruleId)
+                    ?? throw new InvalidArgumentException(__('Choose a mandate of the institution.'));
+                $rule->isMandate() || throw new InvalidArgumentException(__('That rule is not a mandate: give it the rule type mandate first.'));
+            } else {
+                ($name = trim((string) $name)) !== '' || throw new InvalidArgumentException(__('Choose a mandate, or name a new one.'));
+                $rule = $this->create($institution, $name, $agent->originalLanguage('agent-authorised-name') ?? 'en', $this->mandateType(), $actor);
+            }
+            app(RelationService::class)->create($rule, 'mandate', $agent, [], $actor);
+
+            return $rule;
+        });
+    }
+
+    private function mandateType(): string
+    {
+        return Concept::where('iri', Rule::TYPES.'mandate')->whereNull('deprecated_at')->value('id')
+            ?? throw new InvalidArgumentException(__('The rule type mandate is not loaded: load the OpenRiC rule-type vocabulary first.'));
     }
 }

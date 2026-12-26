@@ -61,4 +61,26 @@ class Place extends Model
 
         return $chain;
     }
+
+    /**
+     * The name the place had when the subject was made, when it differs from the name it is shown by: the first of its
+     * names whose dates of use (used-from, used-to) take in the subject's earliest date (roadmap 2.0, #56). Null when no
+     * name is dated, the subject has no date, or the dated name is the one already shown.
+     */
+    public function nameAt(Model $subject, string $shown): ?string
+    {
+        $when = RicDate::where('subject_table', $subject->getTable())->where('subject_id', $subject->getKey())->whereNotNull('earliest')->min('earliest');
+        if ($when === null) {
+            return null;
+        }
+        $this->loadMissing('names.dates.property');
+        foreach ($this->names as $name) {
+            [$from, $to] = [$name->usedDate('used-from')?->earliest, $name->usedDate('used-to')?->latest];
+            if (($from !== null || $to !== null) && ($from === null || $from->toDateString() <= $when) && ($to === null || $to->toDateString() >= $when)) {
+                return $name->value === $shown ? null : $name->value;
+            }
+        }
+
+        return null;
+    }
 }

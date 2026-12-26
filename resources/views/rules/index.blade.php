@@ -5,7 +5,11 @@
     <h1>{{ __('Rules and mandates') }} @include('description._ric', ['term' => 'rico:Rule'])</h1>
     @if(session('status'))<p role="status">{{ session('status') }}</p>@endif
     <p>{{ __('The laws, regulations, policies and mandates that give agents their authority or govern records and activities. Each is linked to whom it gives authority and what it regulates, with the dates they applied.') }}</p>
-    @if(auth()->user()->may('create', 'authority'))<p><a href="{{ route('rules.create') }}">{{ __('New rule or mandate') }}</a></p>@endif
+    @if(auth()->user()->may('create', 'authority'))<p><a href="{{ route('rules.create') }}">{{ __('New rule or mandate') }}</a></p>
+        @if(auth()->user()->institution->jurisdictionPacks()->exists())
+            <form method="post" action="{{ route('rules.legislation') }}">@csrf<button type="submit">{{ __('Add the legislation of our jurisdiction packs as mandates') }}</button></form>
+        @endif
+    @endif
     <form method="get" action="{{ route('rules.index') }}" style="display: flex; gap: .75rem; flex-wrap: wrap; align-items: end">
         <div><label for="q" style="margin-top: 0">{{ __('Name or identifier') }}</label><input id="q" name="q" value="{{ $query }}" maxlength="200"></div>
         <div><label for="type" style="margin-top: 0">{{ __('Rule type') }}</label>

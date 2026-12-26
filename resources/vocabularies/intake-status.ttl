@@ -13,7 +13,7 @@ v: a skos:ConceptScheme ;
     dcterms:title "RelaRiC Intake Statuses"@en ;
     dcterms:description "Where an accession stands in the intake workflow (PSIS's and Heratio's accession_v2.status)."@en ;
     dcterms:issued "2026-10-29"^^xsd:date ;
-    skos:hasTopConcept v:draft, v:submitted, v:under-review, v:accepted, v:rejected, v:returned .
+    skos:hasTopConcept v:draft, v:submitted, v:under-review, v:accepted, v:rejected, v:returned, v:referred, v:withdrawn .
 
 v:draft a skos:Concept ;
     skos:inScheme v: ;
@@ -56,3 +56,17 @@ v:returned a skos:Concept ;
     skos:prefLabel "Returned"@en, "Teruggestuur"@af ;
     skos:scopeNote "Not a RiC-O term: kept with the accession's intake, as PSIS and Heratio keep it."@en ;
     skos:definition "Returned for revision, to be submitted again."@en .
+
+v:referred a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Referred"@en, "Verwys"@af ;
+    skos:scopeNote "Not a RiC-O term: kept with the accession's intake (relaric#58), beyond what PSIS and Heratio keep."@en ;
+    skos:definition "Not taken in here, and referred to another repository, which is named with the reason."@en .
+
+v:withdrawn a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Withdrawn"@en, "Teruggetrek"@af ;
+    skos:scopeNote "Not a RiC-O term: kept with the accession's intake (relaric#58), beyond what PSIS and Heratio keep."@en ;
+    skos:definition "The offer was withdrawn by the one who made it, before a decision."@en .

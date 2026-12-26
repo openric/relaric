@@ -18,10 +18,13 @@
                 <form method="post" action="{{ route('accessions.intake', $accession) }}" style="display: flex; gap: .4rem; align-items: end">
                     @csrf
                     <input type="hidden" name="to" value="{{ $to }}">
-                    @if(in_array($to, ['rejected', 'returned'], true))
-                        <div><label for="in-{{ $to }}" style="margin-top: 0">{{ __($to === 'rejected' ? 'Reason' : 'What to revise') }}</label><input id="in-{{ $to }}" name="text" maxlength="2000" @required($to === 'rejected')></div>
+                    @if($to === 'referred')
+                        <div><label for="in-referred-to" style="margin-top: 0">{{ __('Referred to (repository)') }}</label><input id="in-referred-to" name="referred_to" maxlength="500" required></div>
                     @endif
-                    <button type="submit" style="margin-top: 0">{{ __(['submitted' => 'Submit for review', 'under-review' => 'Start review', 'accepted' => 'Accept (finalise)', 'rejected' => 'Reject', 'returned' => 'Return for revision'][$to]) }}</button>
+                    @if(in_array($to, ['rejected', 'returned', 'referred', 'withdrawn'], true))
+                        <div><label for="in-{{ $to }}" style="margin-top: 0">{{ __($to === 'returned' ? 'What to revise' : 'Reason') }}</label><input id="in-{{ $to }}" name="text" maxlength="2000" @required(in_array($to, ['rejected', 'referred'], true))></div>
+                    @endif
+                    <button type="submit" style="margin-top: 0">{{ __(['submitted' => 'Submit for review', 'under-review' => 'Start review', 'accepted' => 'Accept (finalise)', 'rejected' => 'Reject', 'returned' => 'Return for revision', 'referred' => 'Refer elsewhere', 'withdrawn' => 'Offer withdrawn'][$to]) }}</button>
                 </form>
             @endforeach
         </div>
