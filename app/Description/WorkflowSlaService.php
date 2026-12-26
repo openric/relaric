@@ -307,7 +307,7 @@ final class WorkflowSlaService
     private function once(WorkflowTask $task, string $action, CarbonImmutable $now): bool
     {
         $actionId = $this->term('workflow-history-action', $action)->id;
-        if (WorkflowHistory::where(['task_id' => $task->id, 'action_id' => $actionId])->where('performed_at', '>=', $now->setTimezone(config('workspace.timezone'))->startOfDay())->exists()) {
+        if (WorkflowHistory::where(['task_id' => $task->id, 'action_id' => $actionId])->where('performed_at', '>=', $now->setTimezone(config('workspace.timezone'))->startOfDay()->utc())->exists()) {
             return false;
         }
         $this->log($task, $action, null, null, null, $now);

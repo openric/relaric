@@ -27,6 +27,7 @@ use App\Research\Claims;
 use App\Research\Collections;
 use App\Research\Projects;
 use App\Research\Studios;
+use App\Research\TimeMachine;
 use App\Search\SearchIndex;
 use App\Support\Vocab;
 use App\Vocabulary\SkosImporter;
@@ -188,6 +189,15 @@ class ResearchStudiosTest extends TestCase
         $json = json_decode($this->actingAs($this->reader)->get(route('research.projects.export', [$this->project, 'json']))->assertOk()->getContent(), true);
         $this->assertSame('How was the bridge paid for?', $json['questionBrief']['primary_question']);
         $this->assertSame('Rates paid for the iron bridge.', $json['claims'][0]['claim']);
+
+        // #50: in Johannesburg 8 November ends at 22:00 UTC, so a claim made at 23:30 UTC belongs to 9 November.
+        config(['workspace.timezone' => 'Africa/Johannesburg']);
+        $made = fn (string $at) => $claim->newQuery()->whereKey($claim->id)->update(['created_at' => $at]);
+        $on8th = fn () => app(TimeMachine::class)->asOf($this->project, '2026-11-08')['claims']->contains('id', $claim->id);
+        $made('2026-11-08 21:30:00');
+        $this->assertTrue($on8th(), 'a claim of 23:30 on 8 November, local time, is missing from that day');
+        $made('2026-11-08 23:30:00');
+        $this->assertFalse($on8th(), 'a claim of 01:30 on 9 November, local time, is shown as of 8 November');
     }
 
     public function test_research_journals_and_the_directory(): void

@@ -57,12 +57,14 @@ class TimeMachine
     {
         $cutoff = CarbonImmutable::parse($day, config('workspace.timezone'))->endOfDay();
         $brief = $project->questionBrief;
+        // A query writes a time as it is given, and times are kept in UTC: the local end of the day goes in as UTC (#50).
+        $at = $cutoff->utc();
 
         return ['as_of' => $cutoff,
-            'brief' => $brief ? ResearchQuestionBriefVersion::where('brief_id', $brief->id)->where('created_at', '<=', $cutoff)->orderByDesc('version_no')->first() : null,
-            'claims' => $project->claims()->where('created_at', '<=', $cutoff)->get(),
-            'decisions' => $project->decisions()->where(fn ($q) => $q->where('decided_at', '<=', $cutoff)->orWhere(fn ($o) => $o->whereNull('decided_at')->where('created_at', '<=', $cutoff)))->get(),
-            'argument' => $project->argument ? $project->argument->steps()->where('created_at', '<=', $cutoff)->with('slot', 'claim')->get() : collect(),
-            'methods' => $project->methodProtocols()->where('created_at', '<=', $cutoff)->get()];
+            'brief' => $brief ? ResearchQuestionBriefVersion::where('brief_id', $brief->id)->where('created_at', '<=', $at)->orderByDesc('version_no')->first() : null,
+            'claims' => $project->claims()->where('created_at', '<=', $at)->get(),
+            'decisions' => $project->decisions()->where(fn ($q) => $q->where('decided_at', '<=', $at)->orWhere(fn ($o) => $o->whereNull('decided_at')->where('created_at', '<=', $at)))->get(),
+            'argument' => $project->argument ? $project->argument->steps()->where('created_at', '<=', $at)->with('slot', 'claim')->get() : collect(),
+            'methods' => $project->methodProtocols()->where('created_at', '<=', $at)->get()];
     }
 }

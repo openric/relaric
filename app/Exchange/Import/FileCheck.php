@@ -93,16 +93,19 @@ final class FileCheck
                 if ($file === 'ead-2002.xsd') {
                     // EAD 2002 without a namespace is the DTD's form, as AtoM writes it. The file's own document type is
                     // left out, so nothing it names is loaded; its lines stay where they were.
-                    $body = preg_replace_callback('/<!DOCTYPE\s[^\[>]*(\[.*?\]\s*)?>/s', fn ($m) => str_repeat("\n", substr_count($m[0], "\n")), $content, 1);
-                    $body = preg_replace('/<ead(?=[\s>])/', '<!DOCTYPE ead SYSTEM "'.$schemas.'ead-2002.dtd"><ead', (string) $body, 1);
-                    (new DOMDocument)->loadXML((string) $body, LIBXML_NONET | LIBXML_DTDVALID);
+                    [$doctype, $length, $start] = $this->prolog($content);
+                    $body = $doctype === null ? $content : substr_replace($content, str_repeat("\n", substr_count(substr($content, $doctype, $length), "\n")), $doctype, $length);
+                    $start -= $length - ($doctype === null ? 0 : substr_count(substr($content, $doctype, $length), "\n"));
+                    $body = substr_replace($body, '<!DOCTYPE ead SYSTEM "'.$schemas.'ead-2002.dtd">', $start, 0);
+                    (new DOMDocument)->loadXML($body, LIBXML_NONET | LIBXML_DTDVALID);
                     $this->collect($where);
 
                     return $name.' (DTD)';
                 }
                 // The import reads a file without a namespace, so its elements are checked as if it had one.
                 $this->add('The file gives no namespace; it should be '.$namespace, $where.'line '.$root->getLineNo());
-                $document->loadXML((string) preg_replace('/<'.$root->localName.'(?=[\s>])/', '<'.$root->localName.' xmlns="'.$namespace.'"', $content, 1), LIBXML_NONET);
+                $start = $this->prolog($content)[2] + 1 + strlen((string) $root->nodeName);
+                $document->loadXML(substr_replace($content, ' xmlns="'.$namespace.'"', $start, 0), LIBXML_NONET);
                 libxml_clear_errors();
             }
             $document->schemaValidate($schemas.$file);
@@ -169,6 +172,29 @@ final class FileCheck
             libxml_clear_errors();
             libxml_use_internal_errors($previous);
         }
+    }
+
+    /**
+     * Where a well-formed file's document type and root element start: past the XML declaration, comments and processing
+     * instructions, which may themselves mention a document type or the root's name (#52).
+     *
+     * @return array{0: ?int, 1: int, 2: int} the document type's offset (null if none) and length, and the root's offset
+     */
+    private function prolog(string $content): array
+    {
+        $skip = '(?:\s+|<\?.*?\?>|<!--.*?-->)*';
+        $quoted = '(?:"[^"]*"|\'[^\']*\')';
+        preg_match('/\A(?:\xEF\xBB\xBF)?'.$skip.'/s', $content, $before);
+        $at = strlen($before[0]);
+        $doctype = null;
+        $length = 0;
+        if (preg_match('/\G<!DOCTYPE\s(?:[^\[>"\']|'.$quoted.')*(?:\[(?:<!--.*?-->|[^\]"\']|'.$quoted.')*\]\s*)?>/s', $content, $found, 0, $at)) {
+            [$doctype, $length] = [$at, strlen($found[0])];
+            preg_match('/\G'.$skip.'/s', $content, $after, 0, $at + $length);
+            $at += $length + strlen($after[0]);
+        }
+
+        return [$doctype, $length, $at];
     }
 
     /** The path of one of the published schemas, or null for anything else, which the parser then does not open. */
