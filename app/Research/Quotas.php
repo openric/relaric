@@ -61,7 +61,7 @@ class Quotas
     public function downloads(User $user, string $period): int
     {
         return DB::table('research_downloads')->where('user_id', $user->id)
-            ->when($period === 'monthly', fn ($q) => $q->where('created_at', '>=', now(config('workspace.timezone'))->startOfMonth()))->count();
+            ->when($period === 'monthly', fn ($q) => $q->where('created_at', '>=', now(config('workspace.timezone'))->startOfMonth()->utc()))->count();
     }
 
     /** The bytes the user keeps in research workspaces. */

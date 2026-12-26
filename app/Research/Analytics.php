@@ -35,8 +35,10 @@ class Analytics
     public function dashboard(User $user, CarbonImmutable $from, CarbonImmutable $to): array
     {
         $institution = $user->institution_id;
-        $within = fn ($q, string $column = 'created_at') => $q->whereBetween($column, [$from->startOfDay(), $to->endOfDay()]);
-        $bookings = $within(ReadingRoomBooking::where('institution_id', $institution), 'booking_date');
+        // Times are kept in UTC and a query writes a time as it is given, so the local days' bounds go in as UTC (#50);
+        // a booking's day is a date, compared as one.
+        $within = fn ($q) => $q->whereBetween('created_at', [$from->startOfDay()->utc(), $to->endOfDay()->utc()]);
+        $bookings = ReadingRoomBooking::where('institution_id', $institution)->whereBetween('booking_date', [$from->toDateString(), $to->toDateString()]);
         $requests = MaterialRequest::whereIn('booking_id', (clone $bookings)->select('id'));
         $top = function ($query, string $column) use ($user) {
             return $query->select($column, DB::raw('count(*) as n'))->groupBy($column)->orderByDesc('n')->limit(self::TOP)->get()

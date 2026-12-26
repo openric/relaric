@@ -102,6 +102,10 @@ class WorkflowServiceLevelTest extends TestCase
 
         $this->assertSame(['at_risk' => 1, 'overdue' => 0, 'escalated' => 0], $sla->process(CarbonImmutable::parse('2026-11-05 06:30')));
         $this->assertSame(['at_risk' => 0, 'overdue' => 0, 'escalated' => 0], $sla->process(CarbonImmutable::parse('2026-11-05 15:00')), 'once a day');
+        // #50: 22:30 UTC is 00:30 the next day in Johannesburg, a new day with its own warning, and 06:30 UTC is the same day.
+        config(['workspace.timezone' => 'Africa/Johannesburg']);
+        $this->assertSame(['at_risk' => 1, 'overdue' => 0, 'escalated' => 0], $sla->process(CarbonImmutable::parse('2026-11-05 22:30')), 'a new local day');
+        $this->assertSame(['at_risk' => 0, 'overdue' => 0, 'escalated' => 0], $sla->process(CarbonImmutable::parse('2026-11-06 06:30')), 'once a local day');
         $this->assertSame(['at_risk' => 0, 'overdue' => 1, 'escalated' => 0], $sla->process(CarbonImmutable::parse('2026-11-08 06:30')));
         $this->assertSame(['at_risk' => 0, 'overdue' => 0, 'escalated' => 1], $sla->process(CarbonImmutable::parse('2026-11-09 09:00')));
         $this->assertSame(['at_risk' => 0, 'overdue' => 0, 'escalated' => 0], $sla->process(CarbonImmutable::parse('2026-11-10 09:00')), 'escalated once');
