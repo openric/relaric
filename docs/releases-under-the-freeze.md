@@ -24,7 +24,8 @@ This page lists each RelaRiC release since 1.5.0 with its kind and, for a featur
 | 1.10.6 | 24 Dec 2026 | defect | Short queries no longer wait on PostgreSQL's JIT compiling, which made lists and lenses slow on a large catalogue | Given by Dr Pieterse, 24 Dec 2026 |
 | 1.10.7 | 25 Dec 2026 | defect | The RiC-O export (API, RiC-O and Turtle downloads) keeps a body that holds a unit by a holding relation, beside the unit's repository (#51) | Given by Dr Pieterse, 25 Dec 2026 |
 | 1.10.8 | 26 Dec 2026 | defect | Day and month boundaries in the workspace timezone go into queries as UTC, no longer two hours late (#50); the import check of an XML file is no longer misled by a comment or processing instruction before its document type (#52) | Given by Dr Pieterse, 26 Dec 2026 |
-| 1.10.9 | 26 Dec 2026 | defect | An interrupted run of the demonstration's module examples is finished by the next run instead of left half done (#47); the Docker install runs the converters in a container of their own (#46); the graph's Picture view uses the graph drawing convention's colours by RiC-O class (#53) | Given by Dr Pieterse, 26 Dec 2026 |
+| 1.10.9 | 26 Dec 2026 | defect | An interrupted run of the demonstration's module examples is finished by the next run instead of left half done (#47); the Docker install runs the converters in a container of their own (#46); the graph's Picture view uses the graph drawing convention's colours by RiC-O class (#53) | Given by Dr Pieterse, 26 Dec 2026; tagged but not deployed: its tag check failed on two Carbon advisories published that morning, so it went out in 1.10.10 |
+| 1.10.10 | 26 Dec 2026 | security | nesbot/carbon 3.17.0 for two advisories on CPU time when parsing long localised dates and interval formats (GHSA-5cvh-686p-h46c, GHSA-3hfg-7jjg-93f8); carries the fixes of 1.10.9 (#47, #46, #53) | Given by Dr Pieterse, 26 Dec 2026 |
 
 : RelaRiC releases from 1.5.0, their kind and approval
 
