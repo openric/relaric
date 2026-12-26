@@ -133,9 +133,17 @@ RiC-E18,entity,Date,rico:date,yes,export,app/Api/JsonLd.php,written by the RiC-O
 RiC-E18,entity,Date,rico:endDate,yes,export,app/Api/JsonLd.php,written by the RiC-O export
 RiC-E18,entity,Date,rico:lastModificationDate,yes,export,app/Api/JsonLd.php,written by the RiC-O export
 RiC-E18,entity,Date,rico:usedFromDate,yes,date-property,used-from,Used from
+RiC-E18,entity,Date,rico:usedFromDate,yes,name-type,colonial,Colonial form of name
 RiC-E18,entity,Date,rico:usedFromDate,yes,name-type,historical,Historical form of name
+RiC-E18,entity,Date,rico:usedFromDate,yes,name-type,indigenous,Indigenous form of name
+RiC-E18,entity,Date,rico:usedFromDate,yes,name-type,local,Local form of name
+RiC-E18,entity,Date,rico:usedFromDate,yes,name-type,official,Official form of name
 RiC-E18,entity,Date,rico:usedToDate,yes,date-property,used-to,Used to
+RiC-E18,entity,Date,rico:usedToDate,yes,name-type,colonial,Colonial form of name
 RiC-E18,entity,Date,rico:usedToDate,yes,name-type,historical,Historical form of name
+RiC-E18,entity,Date,rico:usedToDate,yes,name-type,indigenous,Indigenous form of name
+RiC-E18,entity,Date,rico:usedToDate,yes,name-type,local,Local form of name
+RiC-E18,entity,Date,rico:usedToDate,yes,name-type,official,Official form of name
 RiC-E22,entity,Place,rico:Place,yes,description-element,agent-places,Places
 RiC-E22,entity,Place,rico:Place,yes,description-element,buildings,Buildings
 RiC-E22,entity,Place,rico:Place,yes,description-element,place,Place
@@ -662,7 +670,11 @@ RiC-R086,relation,intersects,rico:intersects,,,,
 ,,,openricx:hasInternalStructure,extension,description-element,agent-internal-structure,Internal structures or genealogy
 ,,,openricx:hasNameType,extension,name-type,abbreviated,Abbreviated form of name
 ,,,openricx:hasNameType,extension,name-type,authorised,Authorised form of name
+,,,openricx:hasNameType,extension,name-type,colonial,Colonial form of name
 ,,,openricx:hasNameType,extension,name-type,historical,Historical form of name
+,,,openricx:hasNameType,extension,name-type,indigenous,Indigenous form of name
+,,,openricx:hasNameType,extension,name-type,local,Local form of name
+,,,openricx:hasNameType,extension,name-type,official,Official form of name
 ,,,openricx:hasNameType,extension,name-type,other,Other form of name
 ,,,openricx:hasNameType,extension,name-type,parallel,Parallel form of name
 ,,,openricx:hasNameType,extension,name-type,standardised,Standardised form of name by other rules
