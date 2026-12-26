@@ -30,6 +30,12 @@ class EadReader
         'separatedmaterial' => 'related-units', 'bibliography' => 'publication-note', 'odd' => 'note',
     ];
 
+    /**
+     * AtoM writes its own description control fields into EAD as odd notes of these types. They are read where the
+     * CSV import puts the same AtoM columns, not into the general note (ISAD(G) 3.6.1), which they are not.
+     */
+    private const ATOM_ODD = ['descriptionIdentifier', 'institutionIdentifier', 'statusDescription', 'levelOfDetail', 'publicationStatus'];
+
     /** processinfo holds three ISAD(G) 3.7 elements; encodinganalog tells which, else the archivist's note. */
     private const PROCESSINFO = ['3.7.1' => 'archivists-note', '3.7.2' => 'rules-or-conventions', '3.7.3' => 'dates-of-descriptions'];
 
@@ -216,6 +222,8 @@ class EadReader
                     default => 'archivists-note',
                 };
                 $draft->value($this->lang($element, $draft), $notation, $this->narrative($element, $draft));
+            } elseif ($name === 'odd' && in_array($element->getAttribute('type'), self::ATOM_ODD, true)) {
+                $this->atomOdd($draft, $element);
             } elseif (isset(self::NARRATIVE[$name])) {
                 $draft->value($this->lang($element, $draft), self::NARRATIVE[$name], $this->narrative($element, $draft));
             } else {
@@ -373,6 +381,19 @@ class EadReader
         $text = $element ? trim(preg_replace('/\s+/u', ' ', $element->textContent)) : '';
 
         return $text === '' ? null : $text;
+    }
+
+    /** One of AtoM's description control fields, written as an odd note: read as the CSV import reads its column. */
+    private function atomOdd(UnitDraft $draft, DOMElement $element): void
+    {
+        $value = $this->text($element);
+        match ($element->getAttribute('type')) {
+            'descriptionIdentifier' => $draft->descriptionIdentifier = $value,
+            'institutionIdentifier' => $value === null ? null : $draft->value($this->lang($element, $draft), 'institution-identifier', $value),
+            'statusDescription' => $draft->status = $value,
+            'levelOfDetail' => $draft->detail = $value,
+            'publicationStatus' => $this->report->once('publicationStatus', 'imported values are drafts until someone publishes them, whatever the file says', 'note'),
+        };
     }
 
     private function why(string $element): string

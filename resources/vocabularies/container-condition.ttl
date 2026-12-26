@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:excellent a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Excellent"@en, "Uitstekend"@af ;
+    skos:prefLabel "Excellent"@en, "Uitstekend"@af, "Excelente"@es, "Excellent"@fr, "Excelente"@pt, "Sehr gut"@de, "Uitstekend"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the container, as PSIS's accession containers keep it."@en ;
     skos:definition "As new."@en .
 
 v:good a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Good"@en, "Goed"@af ;
+    skos:prefLabel "Good"@en, "Goed"@af, "Bueno"@es, "Bon"@fr, "Bom"@pt, "Gut"@de, "Goed"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the container, as PSIS's accession containers keep it."@en ;
     skos:definition "Sound, with slight wear."@en .
 
 v:fair a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Fair"@en, "Redelik"@af ;
+    skos:prefLabel "Fair"@en, "Redelik"@af, "Aceptable"@es, "Passable"@fr, "Razoável"@pt, "Mäßig"@de, "Redelijk"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the container, as PSIS's accession containers keep it."@en ;
     skos:definition "Worn, but it holds."@en .
 
 v:poor a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Poor"@en, "Swak"@af ;
+    skos:prefLabel "Poor"@en, "Swak"@af, "Deficiente"@es, "Mauvais"@fr, "Fraco"@pt, "Schlecht"@de, "Slecht"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the container, as PSIS's accession containers keep it."@en ;
     skos:definition "Damaged; it needs attention."@en .
 
 v:critical a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Critical"@en, "Kritiek"@af ;
+    skos:prefLabel "Critical"@en, "Kritiek"@af, "Crítico"@es, "Critique"@fr, "Crítico"@pt, "Kritisch"@de, "Kritiek"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the container, as PSIS's accession containers keep it."@en ;
     skos:definition "At risk; it needs attention at once."@en .

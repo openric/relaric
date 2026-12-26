@@ -18,41 +18,41 @@ v: a skos:ConceptScheme ;
 v:consent a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Consent"@en, "Toestemming"@af ;
+    skos:prefLabel "Consent"@en, "Toestemming"@af, "Consentimiento"@es, "Consentement"@fr, "Consentimento"@pt, "Einwilligung"@de, "Toestemming"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "The data subject consents (POPIA s.11(1)(a))."@en .
 
 v:contract a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Contract"@en, "Kontrak"@af ;
+    skos:prefLabel "Contract"@en, "Kontrak"@af, "Contrato"@es, "Contrat"@fr, "Contrato"@pt, "Vertrag"@de, "Contract"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "Needed for a contract with the data subject (s.11(1)(b))."@en .
 
 v:legal-obligation a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Legal obligation"@en, "Regsverpligting"@af ;
+    skos:prefLabel "Legal obligation"@en, "Regsverpligting"@af, "Obligación legal"@es, "Obligation légale"@fr, "Obrigação legal"@pt, "Rechtliche Verpflichtung"@de, "Wettelijke verplichting"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "Required by law (s.11(1)(c))."@en .
 
 v:data-subject-interest a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Data subject's interest"@en, "Belang van die datasubjek"@af ;
+    skos:prefLabel "Data subject's interest"@en, "Belang van die datasubjek"@af, "Interés del titular de los datos"@es, "Intérêt du titulaire des données"@fr, "Interesse do titular dos dados"@pt, "Interesse der betroffenen Person"@de, "Belang van de betrokkene"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "Protects a legitimate interest of the data subject (s.11(1)(d))."@en .
 
 v:public-duty a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Public law duty"@en, "Publiekregtelike plig"@af ;
+    skos:prefLabel "Public law duty"@en, "Publiekregtelike plig"@af, "Obligación de derecho público"@es, "Obligation légale"@fr, "Dever de direito público"@pt, "Rechtliche Pflicht"@de, "Publiekrechtelijke taak"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "Needed for a public law duty of a public body (s.11(1)(e)), such as an archive's mandate."@en .
 
 v:legitimate-interest a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Legitimate interest"@en, "Regmatige belang"@af ;
+    skos:prefLabel "Legitimate interest"@en, "Regmatige belang"@af, "Interés legítimo"@es, "Intérêt légitime"@fr, "Interesse legítimo"@pt, "Berechtigtes Interesse"@de, "Gerechtvaardigd belang"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "Needed for a legitimate interest of the institution or a third party (s.11(1)(f))."@en .

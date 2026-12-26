@@ -9,7 +9,7 @@
     @if($errors->any())<div class="error" role="alert">@foreach($errors->all() as $e)<p>{{ $e }}</p>@endforeach</div>@endif
     <p><strong>{{ __('Persistent IRI') }}:</strong> <code>{{ $rule->iri }}</code>
         <br><strong>{{ __('Status') }}:</strong> {{ $rule->status?->label(\App\Support\Vocab::languages()) ?? __('not set') }} @include('description._ric', ['term' => 'openricx:hasRuleStatus'])
-        <br><strong>{{ __('Rule type') }}:</strong> {{ $rule->ruleType ? $rule->ruleType->anyLabel(['en']).' ('.$rule->ruleType->vocabulary->title.')' : __('not set') }} @include('description._ric', ['term' => 'rico:hasOrHadRuleType'])
+        <br><strong>{{ __('Rule type') }}:</strong> {{ $rule->ruleType ? $rule->ruleType->anyLabel(\App\Support\Vocab::languages()).' ('.$rule->ruleType->vocabulary->title.')' : __('not set') }} @include('description._ric', ['term' => 'rico:hasOrHadRuleType'])
         @if($rule->authority_iri)<br><strong>{{ __('The rule elsewhere') }}:</strong> <a href="{{ $rule->authority_iri }}" rel="noopener noreferrer">{{ $rule->authority_iri }}</a> @include('description._ric', ['term' => 'owl:sameAs'])@endif</p>
     @if($canUpdate)
         @include('description._actions', ['subject' => $rule, 'editRoute' => 'rules.edit', 'required' => 'rule-name'])

@@ -18,41 +18,41 @@ v: a skos:ConceptScheme ;
 v:claim a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Claim"@en, "Bewering"@af ;
+    skos:prefLabel "Claim"@en, "Bewering"@af, "Reivindicación"@es, "Affirmation"@fr, "Reivindicação"@pt, "Anspruch"@de, "Claim"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A claim in words."@en .
 
 v:biographical a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Biographical"@en, "Biografies"@af ;
+    skos:prefLabel "Biographical"@en, "Biografies"@af, "Biográfica"@es, "Biographique"@fr, "Biográfico"@pt, "Biografisch"@de, "Biografisch"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "About a person's life."@en .
 
 v:chronological a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Chronological"@en, "Chronologies"@af ;
+    skos:prefLabel "Chronological"@en, "Chronologies"@af, "Cronológica"@es, "Chronologique"@fr, "Cronológico"@pt, "Chronologisch"@de, "Chronologisch"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "About when something happened."@en .
 
 v:spatial a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Spatial"@en, "Ruimtelik"@af ;
+    skos:prefLabel "Spatial"@en, "Ruimtelik"@af, "Espacial"@es, "Spatial"@fr, "Espacial"@pt, "Räumlich"@de, "Ruimtelijk"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "About where something was."@en .
 
 v:relational a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Relational"@en, "Relasioneel"@af ;
+    skos:prefLabel "Relational"@en, "Relasioneel"@af, "Relacional"@es, "Relationnel"@fr, "Relacional"@pt, "Beziehungsbezogen"@de, "Relationeel"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "About how two things are related."@en .
 
 v:attributive a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Attributive"@en, "Toeskrywend"@af ;
+    skos:prefLabel "Attributive"@en, "Toeskrywend"@af, "Atributiva"@es, "Attributif"@fr, "Atributivo"@pt, "Attributiv"@de, "Attributief"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "About what something is or has."@en .

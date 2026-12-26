@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:original a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Original"@en, "Oorspronklik"@af ;
+    skos:prefLabel "Original"@en, "Oorspronklik"@af, "Original"@es, "Original"@fr, "Original"@pt, "Original"@de, "Origineel"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "The original."@en .
 
 v:scan a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Scan"@en, "Skandering"@af ;
+    skos:prefLabel "Scan"@en, "Skandering"@af, "Escaneo"@es, "Numérisation"@fr, "Digitalização"@pt, "Scan"@de, "Scan"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A scan of it."@en .
 
 v:born-digital a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Born digital"@en, "Digitaal gebore"@af ;
+    skos:prefLabel "Born digital"@en, "Digitaal gebore"@af, "Nativo digital"@es, "Numérique natif"@fr, "Nascido digital"@pt, "Geboren digital"@de, "Digitaal geboren"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Made digital."@en .
 
 v:transcription a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Transcription"@en, "Transkripsie"@af ;
+    skos:prefLabel "Transcription"@en, "Transkripsie"@af, "Transcripción"@es, "Transcription"@fr, "Transcrição"@pt, "Transkription"@de, "Transcriptie"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A transcription of it."@en .
 
 v:translation a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Translation"@en, "Vertaling"@af ;
+    skos:prefLabel "Translation"@en, "Vertaling"@af, "Traducción"@es, "Traduction"@fr, "Tradução"@pt, "Übersetzung"@de, "Vertaling"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A translation of it."@en .

@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:assigned a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Assigned"@en, "Toegeken"@af ;
+    skos:prefLabel "Assigned"@en, "Toegeken"@af, "Asignado"@es, "Assigné"@fr, "Atribuído"@pt, "Vergeben"@de, "Toegewezen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Given to the booking."@en .
 
 v:occupied a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Occupied"@en, "Beset"@af ;
+    skos:prefLabel "Occupied"@en, "Beset"@af, "Ocupado"@es, "Occupé"@fr, "Ocupado"@pt, "Belegt"@de, "In gebruik"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "The researcher is in it."@en .
 
 v:released a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Released"@en, "Vrygestel"@af ;
+    skos:prefLabel "Released"@en, "Vrygestel"@af, "Liberado"@es, "Annulé"@fr, "Liberado"@pt, "Freigegeben"@de, "Vrijgegeven"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Free again."@en .
 
 v:no-show a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "No show"@en, "Nie opgedaag nie"@af ;
+    skos:prefLabel "No show"@en, "Nie opgedaag nie"@af, "No presentado"@es, "No-show"@fr, "Não compareceu"@pt, "Nicht erschienen"@de, "Niet verschenen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "The researcher did not come."@en .

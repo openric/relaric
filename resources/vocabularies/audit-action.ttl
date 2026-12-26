@@ -18,71 +18,71 @@ v: a skos:ConceptScheme ;
 v:create a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Create"@en ;
+    skos:prefLabel "Create"@en, "Crear"@es, "Ajouter"@fr, "Criar"@pt, "Erstellen"@de, "Aanmaken"@nl ;
     skos:definition "A record was created."@en .
 
 v:update a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Update"@en ;
+    skos:prefLabel "Update"@en, "Actualizar"@es, "Mettre à jour"@fr, "Atualizar"@pt, "Aktualisieren"@de, "Bijwerken"@nl ;
     skos:definition "A record was changed."@en .
 
 v:sign-in a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Sign in"@en ;
+    skos:prefLabel "Sign in"@en, "Iniciar sesión"@es, "Ouvrir une session"@fr, "Entrar"@pt, "Anmelden"@de, "Inloggen"@nl ;
     skos:definition "An account signed in."@en .
 
 v:sign-in-failed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Sign-in failed"@en ;
+    skos:prefLabel "Sign-in failed"@en, "Error de inicio de sesión"@es, "Échec de l'ouverture de session"@fr, "Falha no início de sessão"@pt, "Anmeldung fehlgeschlagen"@de, "Inloggen mislukt"@nl ;
     skos:definition "A sign-in attempt failed."@en .
 
 v:sign-out a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Sign out"@en ;
+    skos:prefLabel "Sign out"@en, "Cerrar sesión"@es, "Fermer la session"@fr, "Sair"@pt, "Abmelden"@de, "Uitloggen"@nl ;
     skos:definition "An account signed out."@en .
 
 v:grant-role a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Grant role"@en ;
+    skos:prefLabel "Grant role"@en, "Conceder rol"@es, "Accorder un rôle"@fr, "Concedir função"@pt, "Rolle gewähren"@de, "Rol toekennen"@nl ;
     skos:definition "A role was granted to an account."@en .
 
 v:revoke-role a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Revoke role"@en ;
+    skos:prefLabel "Revoke role"@en, "Revocar rol"@es, "Révoquer un rôle"@fr, "Revogar função"@pt, "Rolle entziehen"@de, "Rol intrekken"@nl ;
     skos:definition "A role was revoked from an account."@en .
 
 v:install a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Install"@en ;
+    skos:prefLabel "Install"@en, "Instalar"@es, "Installer"@fr, "Instalar"@pt, "Installieren"@de, "Installeren"@nl ;
     skos:definition "RelaRiC was installed and its first institution created."@en .
 
 v:issue-password-link a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Issue password link"@en ;
+    skos:prefLabel "Issue password link"@en, "Enviar enlace de contraseña"@es, "Envoyer un lien de définition du mot de passe"@fr, "Enviar link de senha"@pt, "Passwortlink senden"@de, "Wachtwoordlink versturen"@nl ;
     skos:definition "An administrator issued a one-time link for an account to set its password."@en .
 
 v:set-password a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Set password"@en ;
+    skos:prefLabel "Set password"@en, "Establecer contraseña"@es, "Définir le mot de passe"@fr, "Definir senha"@pt, "Passwort festlegen"@de, "Wachtwoord instellen"@nl ;
     skos:definition "An account set its password, from a one-time link or its own settings."@en .
 
 v:delete a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Delete"@en ;
+    skos:prefLabel "Delete"@en, "Borrar"@es, "Supprimer"@fr, "Apagar"@pt, "Löschen"@de, "Verwijderen"@nl ;
     skos:definition "A record was removed; the audit row keeps what it held."@en .
 
 v:refuse a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Refuse"@en ;
+    skos:prefLabel "Refuse"@en, "Rechazar"@es, "Refuser"@fr, "Recusar"@pt, "Ablehnen"@de, "Weigeren"@nl ;
     skos:definition "RelaRiC refused something asked of it: a publication a publish gate held, units of an import that failed validation, or a proposal the API refused. The row says what was refused and why, so a refusal leaves a signed trace although nothing changed."@en .

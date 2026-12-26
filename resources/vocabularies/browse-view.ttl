@@ -18,20 +18,20 @@ v: a skos:ConceptScheme ;
 v:list a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "List"@en, "Lys"@af ;
+    skos:prefLabel "List"@en, "Lys"@af, "Lista"@es, "Liste"@fr, "Lista"@pt, "Liste"@de, "Lijst"@nl ;
     skos:scopeNote "Not a RiC-O term: how RelaRiC lists units of description when browsing, as Heratio's ahg-display browse settings do; not exported."@en ;
     skos:definition "One unit a line, with its level, reference code, dates, extent and a summary of its scope."@en .
 
 v:table a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Table"@en, "Tabel"@af ;
+    skos:prefLabel "Table"@en, "Tabel"@af, "Tabla"@es, "Tableau"@fr, "Tabela"@pt, "Tabelle"@de, "Tabel"@nl ;
     skos:scopeNote "Not a RiC-O term: how RelaRiC lists units of description when browsing, as Heratio's ahg-display browse settings do; not exported."@en ;
     skos:definition "One unit a row, in columns that may be sorted."@en .
 
 v:cards a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Cards"@en, "Kaarte"@af ;
+    skos:prefLabel "Cards"@en, "Kaarte"@af, "Tarjetas"@es, "Cartes"@fr, "Cartões"@pt, "Karten"@de, "Kaarten"@nl ;
     skos:scopeNote "Not a RiC-O term: how RelaRiC lists units of description when browsing, as Heratio's ahg-display browse settings do; not exported."@en ;
     skos:definition "A tile for each unit with its first image."@en .

@@ -18,104 +18,104 @@ v: a skos:ConceptScheme ;
 v:closure a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Closure"@en, "Sluiting"@af ;
+    skos:prefLabel "Closure"@en, "Sluiting"@af, "Cierre"@es, "Clôture"@fr, "Encerramento"@pt, "Schließung"@de, "Sluiting"@nl ;
     skos:scopeNote "Not a RiC-O term: a restriction of the donor agreement, as Heratio keeps it."@en ;
     skos:definition "The material is closed."@en .
 
 v:partial-closure a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Partial closure"@en, "Gedeeltelike sluiting"@af ;
+    skos:prefLabel "Partial closure"@en, "Gedeeltelike sluiting"@af, "Cierre parcial"@es, "Clôture partielle"@fr, "Encerramento parcial"@pt, "Teilweise Schließung"@de, "Gedeeltelijke sluiting"@nl ;
     skos:scopeNote "Not a RiC-O term: a restriction of the donor agreement, as Heratio keeps it."@en ;
     skos:definition "Some of the material is closed."@en .
 
 v:redaction a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Redaction"@en, "Uitwissing"@af ;
+    skos:prefLabel "Redaction"@en, "Uitwissing"@af, "Redacción"@es, "Caviardage"@fr, "Redação"@pt, "Schwärzung"@de, "Redactie"@nl ;
     skos:scopeNote "Not a RiC-O term: a restriction of the donor agreement, as Heratio keeps it."@en ;
     skos:definition "Parts are to be redacted before access."@en .
 
 v:permission-only a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Permission only"@en, "Slegs met toestemming"@af ;
+    skos:prefLabel "Permission only"@en, "Slegs met toestemming"@af, "Solo con autorización"@es, "Autorisation uniquement"@fr, "Apenas com autorização"@pt, "Nur mit Genehmigung"@de, "Alleen op basis van machtiging"@nl ;
     skos:scopeNote "Not a RiC-O term: a restriction of the donor agreement, as Heratio keeps it."@en ;
     skos:definition "Access only with the donor's permission."@en .
 
 v:researcher-only a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Researcher only"@en, "Slegs navorsers"@af ;
+    skos:prefLabel "Researcher only"@en, "Slegs navorsers"@af, "Solo para investigadores"@es, "Chercheur uniquement"@fr, "Apenas para investigadores"@pt, "Nur für Forscher"@de, "Alleen voor onderzoekers"@nl ;
     skos:scopeNote "Not a RiC-O term: a restriction of the donor agreement, as Heratio keeps it."@en ;
     skos:definition "Access only for registered researchers."@en .
 
 v:on-site-only a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "On-site only"@en, "Slegs ter plaatse"@af ;
+    skos:prefLabel "On-site only"@en, "Slegs ter plaatse"@af, "Solo en sala"@es, "Sur place uniquement"@fr, "Apenas no local"@pt, "Nur vor Ort"@de, "Alleen ter plaatse"@nl ;
     skos:scopeNote "Not a RiC-O term: a restriction of the donor agreement, as Heratio keeps it."@en ;
     skos:definition "Access only in the reading room."@en .
 
 v:no-copying a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "No copying"@en, "Geen kopiëring"@af ;
+    skos:prefLabel "No copying"@en, "Geen kopiëring"@af, "Prohibida la reproducción"@es, "Reproduction interdite"@fr, "Sem cópia"@pt, "Keine Vervielfältigung"@de, "Geen kopiëren"@nl ;
     skos:scopeNote "Not a RiC-O term: a restriction of the donor agreement, as Heratio keeps it."@en ;
     skos:definition "No copies may be made."@en .
 
 v:no-publication a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "No publication"@en, "Geen publikasie"@af ;
+    skos:prefLabel "No publication"@en, "Geen publikasie"@af, "Prohibida la publicación"@es, "Publication interdite"@fr, "Sem publicação"@pt, "Keine Veröffentlichung"@de, "Geen publicatie"@nl ;
     skos:scopeNote "Not a RiC-O term: a restriction of the donor agreement, as Heratio keeps it."@en ;
     skos:definition "Nothing may be published from it."@en .
 
 v:anonymisation a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Anonymisation"@en, "Anonimisering"@af ;
+    skos:prefLabel "Anonymisation"@en, "Anonimisering"@af, "Anonimización"@es, "Anonymisation"@fr, "Anonimização"@pt, "Anonymisierung"@de, "Anonimiseringsplicht"@nl ;
     skos:scopeNote "Not a RiC-O term: a restriction of the donor agreement, as Heratio keeps it."@en ;
     skos:definition "Names are to be removed before access."@en .
 
 v:time-embargo a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Time embargo"@en, "Tydsembargo"@af ;
+    skos:prefLabel "Time embargo"@en, "Tydsembargo"@af, "Plazo de embargo"@es, "Embargo temporel"@fr, "Embargo temporal"@pt, "Sperrfrist"@de, "Time-embargo"@nl ;
     skos:scopeNote "Not a RiC-O term: a restriction of the donor agreement, as Heratio keeps it."@en ;
     skos:definition "Closed until a date."@en .
 
 v:review-required a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Review required"@en, "Hersiening vereis"@af ;
+    skos:prefLabel "Review required"@en, "Hersiening vereis"@af, "Requiere revisión"@es, "Révision requise"@fr, "Revisão necessária"@pt, "Prüfung erforderlich"@de, "Herziening vereist"@nl ;
     skos:scopeNote "Not a RiC-O term: a restriction of the donor agreement, as Heratio keeps it."@en ;
     skos:definition "Each request is reviewed first."@en .
 
 v:security-clearance a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Security clearance"@en, "Sekuriteitsklaring"@af ;
+    skos:prefLabel "Security clearance"@en, "Sekuriteitsklaring"@af, "Autorización de seguridad"@es, "Habilitation de sécurité"@fr, "Credenciação de segurança"@pt, "Sicherheitsfreigabe"@de, "Veiligheidsmachtiging"@nl ;
     skos:scopeNote "Not a RiC-O term: a restriction of the donor agreement, as Heratio keeps it."@en ;
     skos:definition "Access only with a security clearance."@en .
 
 v:popia-restricted a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "POPIA restricted"@en, "POPIA-beperk"@af ;
+    skos:prefLabel "POPIA restricted"@en, "POPIA-beperk"@af, "Restringido por POPIA"@es, "Restreint en vertu de la POPIA"@fr, "Restrição POPIA"@pt, "POPIA-beschränkt"@de, "POPIA-beperkt"@nl ;
     skos:scopeNote "Not a RiC-O term: a restriction of the donor agreement, as Heratio keeps it."@en ;
     skos:definition "Restricted under the Protection of Personal Information Act."@en .
 
 v:legal-hold a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Legal hold"@en, "Regsbewaring"@af ;
+    skos:prefLabel "Legal hold"@en, "Regsbewaring"@af, "Retención legal"@es, "Gel juridique"@fr, "Retenção legal"@pt, "Rechtliche Halteverfügung"@de, "Juridische blokkade"@nl ;
     skos:scopeNote "Not a RiC-O term: a restriction of the donor agreement, as Heratio keeps it."@en ;
     skos:definition "Kept unchanged for a legal matter."@en .
 
 v:cultural-protocol a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Cultural protocol"@en, "Kulturele protokol"@af ;
+    skos:prefLabel "Cultural protocol"@en, "Kulturele protokol"@af, "Protocolo cultural"@es, "Protocole culturel"@fr, "Protocolo cultural"@pt, "Kulturelles Protokoll"@de, "Cultureel protocol"@nl ;
     skos:scopeNote "Not a RiC-O term: a restriction of the donor agreement, as Heratio keeps it."@en ;
     skos:definition "Access follows a community's protocol."@en .

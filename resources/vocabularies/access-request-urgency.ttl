@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:low a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Low"@en ;
+    skos:prefLabel "Low"@en, "Bajo"@es, "Faible"@fr, "Baixo"@pt, "Niedrig"@de, "Laag"@nl ;
     skos:scopeNote "Operational: the handling of a request for access, not part of any RiC description."@en ;
     skos:definition "Whenever it suits."@en .
 
 v:normal a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Normal"@en ;
+    skos:prefLabel "Normal"@en, "Normal"@es, "Normal"@fr, "Normal"@pt, "Normal"@de, "Normaal"@nl ;
     skos:scopeNote "Operational: the handling of a request for access, not part of any RiC description."@en ;
     skos:definition "In the usual time."@en .
 
 v:high a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "High"@en ;
+    skos:prefLabel "High"@en, "Alto"@es, "Élevé"@fr, "Alto"@pt, "Hoch"@de, "Hoog"@nl ;
     skos:scopeNote "Operational: the handling of a request for access, not part of any RiC description."@en ;
     skos:definition "Soon, such as for a deadline."@en .
 
 v:critical a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Critical"@en ;
+    skos:prefLabel "Critical"@en, "Crítico"@es, "Critique"@fr, "Crítico"@pt, "Kritisch"@de, "Kritiek"@nl ;
     skos:scopeNote "Operational: the handling of a request for access, not part of any RiC description."@en ;
     skos:definition "At once, such as for a legal matter."@en .

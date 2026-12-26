@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:creation-end a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "End of creation"@en, "Einde van skepping"@af ;
+    skos:prefLabel "End of creation"@en, "Einde van skepping"@af, "Fin de la creación"@es, "Fin de la création/production"@fr, "Fim da produção"@pt, "Anlageende"@de, "Einde van archiefvorming"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the retention schedule, as Heratio's ahg-records-manage keeps it."@en ;
     skos:definition "The last day of the record's dates of creation."@en .
 
 v:accumulation-end a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "End of accumulation"@en, "Einde van akkumulasie"@af ;
+    skos:prefLabel "End of accumulation"@en, "Einde van akkumulasie"@af, "Fin de la acumulación"@es, "Fin de l'accumulation"@fr, "Fim da acumulação"@pt, "Ende des Zuwachses"@de, "Einde van verzameling"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the retention schedule, as Heratio's ahg-records-manage keeps it."@en ;
     skos:definition "The last day of the record's dates of accumulation."@en .
 
 v:assignment a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Assignment"@en, "Toewysing"@af ;
+    skos:prefLabel "Assignment"@en, "Toewysing"@af, "Asignación"@es, "Attribution"@fr, "Atribuição"@pt, "Zuweisung"@de, "Toewijzing"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the retention schedule, as Heratio's ahg-records-manage keeps it."@en ;
     skos:definition "The day the class was given to the record."@en .
 
 v:event a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "An event"@en, "'n Gebeurtenis"@af ;
+    skos:prefLabel "An event"@en, "'n Gebeurtenis"@af, "Un evento"@es, "Un événement"@fr, "Um evento"@pt, "Ein Ereignis"@de, "Een gebeurtenis"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the retention schedule, as Heratio's ahg-records-manage keeps it."@en ;
     skos:definition "A day given by hand when the class is given, such as the closing of a file or the end of a contract."@en .

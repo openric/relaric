@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:draft a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Draft"@en, "Konsep"@af ;
+    skos:prefLabel "Draft"@en, "Konsep"@af, "Borrador"@es, "Ébauche"@fr, "Preliminar"@pt, "Entwurf"@de, "Concept"@nl ;
     skos:scopeNote "Not a RiC-O term: exported as openricx:hasRuleStatus, as RiC-O 1.1 has no property for whether a rule is in force."@en ;
     skos:definition "Not yet in force: a bill, a draft policy, or a regulation published for comment."@en .
 
 v:in-force a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "In force"@en, "Van krag"@af ;
+    skos:prefLabel "In force"@en, "Van krag"@af, "Vigente"@es, "En vigueur"@fr, "Em vigor"@pt, "In Kraft"@de, "In werking"@nl ;
     skos:scopeNote "Not a RiC-O term: exported as openricx:hasRuleStatus, as RiC-O 1.1 has no property for whether a rule is in force."@en ;
     skos:definition "In force as first made."@en .
 
 v:amended a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "In force, amended"@en, "Van krag, gewysig"@af ;
+    skos:prefLabel "In force, amended"@en, "Van krag, gewysig"@af, "Vigente, enmendada"@es, "En vigueur, modifié"@fr, "Em vigor, alterado"@pt, "In Kraft, geändert"@de, "In werking, gewijzigd"@nl ;
     skos:scopeNote "Not a RiC-O term: exported as openricx:hasRuleStatus, as RiC-O 1.1 has no property for whether a rule is in force."@en ;
     skos:definition "In force, with amendments since it was first made."@en .
 
 v:repealed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Repealed"@en, "Herroep"@af ;
+    skos:prefLabel "Repealed"@en, "Herroep"@af, "Derogada"@es, "Abrogé"@fr, "Revogado"@pt, "Aufgehoben"@de, "Ingetrokken"@nl ;
     skos:scopeNote "Not a RiC-O term: exported as openricx:hasRuleStatus, as RiC-O 1.1 has no property for whether a rule is in force."@en ;
     skos:definition "No longer in force: repealed, revoked or lapsed."@en .

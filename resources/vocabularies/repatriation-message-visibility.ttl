@@ -18,13 +18,13 @@ v: a skos:ConceptScheme ;
 v:shared a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Shared on the joint record"@en, "Gedeel op die gesamentlike rekord"@af ;
+    skos:prefLabel "Shared on the joint record"@en, "Gedeel op die gesamentlike rekord"@af, "Compartido en el documento conjunto"@es, "Partagé sur la notice conjointe"@fr, "Partilhado no documento de arquivo conjunto"@pt, "Geteilt auf der gemeinsamen Unterlage"@de, "Gedeeld op het gezamenlijke archiefstuk"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's repatriation claims, as Heratio's ahg-semantic-search keeps them. A claim documents a request and where the dialogue around it stands; it is not a legal determination."@en ;
     skos:definition "Seen by the staff and by everyone holding a link to the shared record."@en .
 
 v:internal a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Internal (staff only)"@en, "Intern (slegs personeel)"@af ;
+    skos:prefLabel "Internal (staff only)"@en, "Intern (slegs personeel)"@af, "Interno (solo personal)"@es, "Interne (personnel uniquement)"@fr, "Interno (apenas pessoal)"@pt, "Intern (nur Personal)"@de, "Intern (personeel alleen)"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's repatriation claims, as Heratio's ahg-semantic-search keeps them. A claim documents a request and where the dialogue around it stands; it is not a legal determination."@en ;
     skos:definition "Seen by the staff who manage repatriation claims only."@en .

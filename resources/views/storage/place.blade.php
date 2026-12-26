@@ -4,13 +4,13 @@
 @section('content')
     @include('storage._nav')
     <h1>{{ $place->described('place-name', ['en']) }}</h1>
-    <p>{{ $place->placeType?->anyLabel(['en']) }} @include('description._ric', ['term' => 'rico:Place']) · {{ $path }} · <a href="{{ route('places.show', $place) }}">{{ __('Its page as a place') }}</a></p>
+    <p>{{ $place->placeType?->anyLabel(\App\Support\Vocab::languages()) }} @include('description._ric', ['term' => 'rico:Place']) · {{ $path }} · <a href="{{ route('places.show', $place) }}">{{ __('Its page as a place') }}</a></p>
     @if(session('status'))<p role="status">{{ session('status') }}</p>@endif
     @if($errors->any())<div class="error" role="alert">@foreach($errors->all() as $e)<p>{{ $e }}</p>@endforeach</div>@endif
 
     @if($children->isNotEmpty())
         <h2>{{ __('Inside it') }}</h2>
-        <ul>@foreach($children as $child)<li><a href="{{ route('storage.place', $child) }}">{{ $child->described('place-name', ['en']) }}</a> ({{ mb_strtolower((string) $child->placeType?->anyLabel(['en'])) }})</li>@endforeach</ul>
+        <ul>@foreach($children as $child)<li><a href="{{ route('storage.place', $child) }}">{{ $child->described('place-name', ['en']) }}</a> ({{ mb_strtolower((string) $child->placeType?->anyLabel(\App\Support\Vocab::languages())) }})</li>@endforeach</ul>
     @endif
 
     <h2>{{ __('Containers kept here (:count)', ['count' => $here->count()]) }} @include('description._ric', ['term' => 'rico:isOrWasLocationOf'])</h2>
@@ -21,7 +21,7 @@
             @csrf
             <fieldset><legend>{{ __('Containers') }}</legend>
                 @foreach($here as $container)
-                    <label style="font-weight: normal">@if($mayMove)<input type="checkbox" name="containers[]" value="{{ $container->id }}"> @endif<a href="{{ route('containers.show', $container) }}">{{ $container->described('container-name', ['en']) }}</a>{{ $container->containerType ? ', '.mb_strtolower($container->containerType->anyLabel(['en'])) : '' }}</label>
+                    <label style="font-weight: normal">@if($mayMove)<input type="checkbox" name="containers[]" value="{{ $container->id }}"> @endif<a href="{{ route('containers.show', $container) }}">{{ $container->described('container-name', ['en']) }}</a>{{ $container->containerType ? ', '.mb_strtolower($container->containerType->anyLabel(\App\Support\Vocab::languages())) : '' }}</label>
                 @endforeach
             </fieldset>
             @if($mayMove)

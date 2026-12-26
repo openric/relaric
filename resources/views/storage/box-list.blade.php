@@ -5,7 +5,7 @@
     <p class="no-print"><a href="{{ route('containers.show', $container) }}">{{ __('Back to the container') }}</a> · <a href="#" data-print>{{ __('Print') }}</a></p>
     <style>@media print { .no-print, nav, header, footer { display: none !important } }</style>
     <h1>{{ $container->described('container-name', ['en']) }}</h1>
-    <p>{{ collect([$container->containerType?->anyLabel(['en']), $container->identifier, $path])->filter()->join(', ') }}. {{ __($units->count() === 1 ? ':count unit of description, listed :date.' : ':count units of description, listed :date.', ['count' => $units->count(), 'date' => now()->translatedFormat('j F Y')]) }}</p>
+    <p>{{ collect([$container->containerType?->anyLabel(\App\Support\Vocab::languages()), $container->identifier, $path])->filter()->join(', ') }}. {{ __($units->count() === 1 ? ':count unit of description, listed :date.' : ':count units of description, listed :date.', ['count' => $units->count(), 'date' => now()->translatedFormat('j F Y')]) }}</p>
     @if($units->isEmpty())
         <p>{{ __('It holds no unit of description.') }}</p>
     @else
@@ -14,7 +14,7 @@
             <tbody>
             @foreach($units as $unit)
                 <tr><td>{{ $unit->referenceCode() }}</td>
-                    <td>{{ $unit->described('title', ['en']) }} ({{ mb_strtolower((string) $unit->level->label(['en'])) }})</td>
+                    <td>{{ $unit->described('title', ['en']) }} ({{ mb_strtolower((string) $unit->level->label(\App\Support\Vocab::languages())) }})</td>
                     <td>{{ $unit->dates->map->display()->join('; ') }}</td>
                     <td>{{ $unit->described('conditions-governing-access', ['en']) }}</td>
                     <td>{{ ($unit->ancestors()[0] ?? null)?->described('title', ['en']) }}</td></tr>

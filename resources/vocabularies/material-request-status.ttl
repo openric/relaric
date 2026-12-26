@@ -18,41 +18,41 @@ v: a skos:ConceptScheme ;
 v:requested a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Requested"@en, "Aangevra"@af ;
+    skos:prefLabel "Requested"@en, "Aangevra"@af, "Solicitado"@es, "Demandé"@fr, "Solicitado"@pt, "Angefordert"@de, "Aangevraagd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Asked for, not yet fetched."@en .
 
 v:retrieved a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Retrieved"@en, "Gehaal"@af ;
+    skos:prefLabel "Retrieved"@en, "Gehaal"@af, "Recuperado"@es, "Récupéré"@fr, "Obtido"@pt, "Abgerufen"@de, "Opgehaald"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Fetched from storage."@en .
 
 v:delivered a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Delivered"@en, "Afgelewer"@af ;
+    skos:prefLabel "Delivered"@en, "Afgelewer"@af, "Entregado"@es, "Délivré"@fr, "Entregue"@pt, "Bereitgestellt"@de, "Geleverd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Brought to the reading room."@en .
 
 v:in-use a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "In use"@en, "In gebruik"@af ;
+    skos:prefLabel "In use"@en, "In gebruik"@af, "En uso"@es, "En cours d'utilisation"@fr, "Em uso"@pt, "In Benutzung"@de, "In gebruik"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "With the researcher."@en .
 
 v:returned a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Returned"@en, "Terugbesorg"@af ;
+    skos:prefLabel "Returned"@en, "Terugbesorg"@af, "Devuelto"@es, "Retourné"@fr, "Devolvido"@pt, "Zurückgegeben"@de, "Teruggegeven"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Back in storage."@en .
 
 v:unavailable a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Unavailable"@en, "Nie beskikbaar nie"@af ;
+    skos:prefLabel "Unavailable"@en, "Nie beskikbaar nie"@af, "No disponible"@es, "Indisponible"@fr, "Indisponível"@pt, "Nicht verfügbar"@de, "Niet beschikbaar"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Cannot be produced, with the reason."@en .

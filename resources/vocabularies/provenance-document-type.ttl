@@ -18,153 +18,153 @@ v: a skos:ConceptScheme ;
 v:deed-of-gift a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Deed of Gift"@en, "Skenkingsakte"@af ;
+    skos:prefLabel "Deed of Gift"@en, "Skenkingsakte"@af, "Escritura de donación"@es, "Acte de donation"@fr, "Escritura de doação"@pt, "Schenkungsvertrag"@de, "Scheningsakte"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the record's provenance overview, as Heratio keeps it."@en ;
     skos:definition "A deed of gift."@en .
 
 v:bill-of-sale a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Bill of Sale"@en, "Koopbrief"@af ;
+    skos:prefLabel "Bill of Sale"@en, "Koopbrief"@af, "Factura de venta"@es, "Acte de vente"@fr, "Fatura de venda"@pt, "Kaufvertrag"@de, "Koopbrief"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the record's provenance overview, as Heratio keeps it."@en ;
     skos:definition "A bill of sale."@en .
 
 v:invoice a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Invoice"@en, "Faktuur"@af ;
+    skos:prefLabel "Invoice"@en, "Faktuur"@af, "Factura"@es, "Facture"@fr, "Fatura"@pt, "Rechnung"@de, "Factuur"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the record's provenance overview, as Heratio keeps it."@en ;
     skos:definition "An invoice."@en .
 
 v:receipt a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Receipt"@en, "Kwitansie"@af ;
+    skos:prefLabel "Receipt"@en, "Kwitansie"@af, "Recibo"@es, "Reçu"@fr, "Recibo"@pt, "Quittung"@de, "Ontvangstbewijs"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the record's provenance overview, as Heratio keeps it."@en ;
     skos:definition "A receipt."@en .
 
 v:auction-catalog a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Auction Catalogue"@en, "Veilingkatalogus"@af ;
+    skos:prefLabel "Auction Catalogue"@en, "Veilingkatalogus"@af, "Catálogo de subasta"@es, "Catalogue de vente aux enchères"@fr, "Catálogo de leilão"@pt, "Auktionskatalog"@de, "Veilingcatalogus"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the record's provenance overview, as Heratio keeps it."@en ;
     skos:definition "An auction catalogue."@en .
 
 v:exhibition-catalog a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Exhibition Catalogue"@en, "Uitstallingkatalogus"@af ;
+    skos:prefLabel "Exhibition Catalogue"@en, "Uitstallingkatalogus"@af, "Catálogo de exposición"@es, "Catalogue d'exposition"@fr, "Catálogo de exposição"@pt, "Ausstellungskatalog"@de, "Tentoonstellingscatalogus"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the record's provenance overview, as Heratio keeps it."@en ;
     skos:definition "An exhibition catalogue."@en .
 
 v:inventory a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Inventory"@en, "Inventaris"@af ;
+    skos:prefLabel "Inventory"@en, "Inventaris"@af, "Inventario"@es, "Inventaire"@fr, "Inventário"@pt, "Inventar"@de, "Inventaris"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the record's provenance overview, as Heratio keeps it."@en ;
     skos:definition "An inventory."@en .
 
 v:insurance-record a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Insurance Record"@en, "Versekeringsrekord"@af ;
+    skos:prefLabel "Insurance Record"@en, "Versekeringsrekord"@af, "Póliza de seguro"@es, "Dossier d'assurance"@fr, "Registo de seguro"@pt, "Versicherungsakte"@de, "Verzekeringsdocument"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the record's provenance overview, as Heratio keeps it."@en ;
     skos:definition "An insurance record."@en .
 
 v:photograph a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Photograph"@en, "Foto"@af ;
+    skos:prefLabel "Photograph"@en, "Foto"@af, "Fotografía"@es, "Photographie"@fr, "Fotografia"@pt, "Fotografie"@de, "Foto"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the record's provenance overview, as Heratio keeps it."@en ;
     skos:definition "A photograph."@en .
 
 v:correspondence a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Correspondence"@en, "Korrespondensie"@af ;
+    skos:prefLabel "Correspondence"@en, "Korrespondensie"@af, "Correspondencia"@es, "Correspondance"@fr, "Correspondência"@pt, "Schriftverkehr"@de, "Correspondentie"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the record's provenance overview, as Heratio keeps it."@en ;
     skos:definition "Letters."@en .
 
 v:certificate a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Certificate"@en, "Sertifikaat"@af ;
+    skos:prefLabel "Certificate"@en, "Sertifikaat"@af, "Certificado"@es, "Certificat"@fr, "Certificado"@pt, "Bescheinigung"@de, "Certificaat"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the record's provenance overview, as Heratio keeps it."@en ;
     skos:definition "A certificate."@en .
 
 v:customs-document a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Customs Document"@en, "Doeanedokument"@af ;
+    skos:prefLabel "Customs Document"@en, "Doeanedokument"@af, "Documento aduanero"@es, "Document douanier"@fr, "Documento aduaneiro"@pt, "Zolldokument"@de, "Douanedocument"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the record's provenance overview, as Heratio keeps it."@en ;
     skos:definition "A customs document."@en .
 
 v:export-licence a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Export Licence"@en, "Uitvoerlisensie"@af ;
+    skos:prefLabel "Export Licence"@en, "Uitvoerlisensie"@af, "Licencia de exportación"@es, "Licence d'exportation"@fr, "Licença de exportação"@pt, "Ausfuhrgenehmigung"@de, "Exportlicentie"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the record's provenance overview, as Heratio keeps it."@en ;
     skos:definition "An export licence."@en .
 
 v:import-permit a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Import Permit"@en, "Invoerpermit"@af ;
+    skos:prefLabel "Import Permit"@en, "Invoerpermit"@af, "Permiso de importación"@es, "Permis d'importation"@fr, "Licença de importação"@pt, "Einfuhrgenehmigung"@de, "Importvergunning"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the record's provenance overview, as Heratio keeps it."@en ;
     skos:definition "An import permit."@en .
 
 v:appraisal a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Appraisal"@en, "Waardebepaling"@af ;
+    skos:prefLabel "Appraisal"@en, "Waardebepaling"@af, "Valoración"@es, "Évaluation"@fr, "Avaliação"@pt, "Bewertung"@de, "Selectie"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the record's provenance overview, as Heratio keeps it."@en ;
     skos:definition "An appraisal."@en .
 
 v:condition-report a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Condition Report"@en, "Toestandsverslag"@af ;
+    skos:prefLabel "Condition Report"@en, "Toestandsverslag"@af, "Informe de estado de conservación"@es, "Rapport d'état de conservation"@fr, "Relatório de estado"@pt, "Zustandsbericht"@de, "Conditierapport"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the record's provenance overview, as Heratio keeps it."@en ;
     skos:definition "A condition report."@en .
 
 v:newspaper-clipping a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Newspaper Clipping"@en, "Koerantuitknipsel"@af ;
+    skos:prefLabel "Newspaper Clipping"@en, "Koerantuitknipsel"@af, "Recorte de prensa"@es, "Coupe de presse"@fr, "Recorte de jornal"@pt, "Zeitungsartikel"@de, "Krantenknipsel"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the record's provenance overview, as Heratio keeps it."@en ;
     skos:definition "A newspaper clipping."@en .
 
 v:publication a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Publication"@en, "Publikasie"@af ;
+    skos:prefLabel "Publication"@en, "Publikasie"@af, "Publicación"@es, "Publication"@fr, "Publicação"@pt, "Veröffentlichung"@de, "Publicatie"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the record's provenance overview, as Heratio keeps it."@en ;
     skos:definition "A publication."@en .
 
 v:oral-history a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Oral History"@en, "Mondelinge geskiedenis"@af ;
+    skos:prefLabel "Oral History"@en, "Mondelinge geskiedenis"@af, "Historia oral"@es, "Histoire orale"@fr, "História oral"@pt, "Oral History"@de, "Mondelinge geschiedenis"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the record's provenance overview, as Heratio keeps it."@en ;
     skos:definition "An oral history."@en .
 
 v:affidavit a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Affidavit"@en, "Beëdigde verklaring"@af ;
+    skos:prefLabel "Affidavit"@en, "Beëdigde verklaring"@af, "Declaración jurada"@es, "Déclaration sous serment"@fr, "Declaração juramentada"@pt, "Beglaubigte Erklärung"@de, "Verklaring onder ede"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the record's provenance overview, as Heratio keeps it."@en ;
     skos:definition "An affidavit."@en .
 
 v:legal-document a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Legal Document"@en, "Regsdokument"@af ;
+    skos:prefLabel "Legal Document"@en, "Regsdokument"@af, "Documento legal"@es, "Document juridique"@fr, "Documento legal"@pt, "Rechtsdokument"@de, "Juridisch document"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the record's provenance overview, as Heratio keeps it."@en ;
     skos:definition "A legal document."@en .
 
 v:other a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Other"@en, "Ander"@af ;
+    skos:prefLabel "Other"@en, "Ander"@af, "Otro"@es, "Autre"@fr, "Outro"@pt, "Sonstige"@de, "Overig"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the record's provenance overview, as Heratio keeps it."@en ;
     skos:definition "Another kind of document."@en .

@@ -12,7 +12,7 @@
         <div><label for="type" style="margin-top: 0">{{ __('Container type') }}</label>
             <select id="type" name="type" style="font: inherit; padding: .5rem">
                 <option value="">{{ __('Any') }}</option>
-                @foreach($types as $t)<option value="{{ $t->id }}" @selected($type === $t->id)>{{ $t->anyLabel(['en']) }}</option>@endforeach
+                @foreach($types as $t)<option value="{{ $t->id }}" @selected($type === $t->id)>{{ $t->anyLabel(\App\Support\Vocab::languages()) }}</option>@endforeach
             </select></div>
         <div><label style="margin-top: 0"><input type="checkbox" name="unplaced" value="1" @checked($unplaced)> {{ __('Kept nowhere yet') }}</label></div>
         <button type="submit" style="margin-top: 0">{{ __('Search') }}</button>
@@ -24,9 +24,9 @@
             @foreach($containers as $container)
                 @php($place = $storage->place($container))
                 <tr><td><a href="{{ route('containers.show', $container) }}">{{ $container->described('container-name', [app()->getLocale(), 'en']) }}</a>@if($container->identifier) ({{ $container->identifier }})@endif</td>
-                    <td>{{ $container->containerType?->anyLabel(['en']) }}</td>
+                    <td>{{ $container->containerType?->anyLabel(\App\Support\Vocab::languages()) }}</td>
                     <td>{{ $place ? $storage->path($place) : 'nowhere yet' }}</td>
-                    <td>{{ $container->status?->label(['en']) }}</td></tr>
+                    <td>{{ $container->status?->label(\App\Support\Vocab::languages()) }}</td></tr>
             @endforeach
             </tbody>
         </table>

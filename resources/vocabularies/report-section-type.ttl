@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:summary a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Summary"@en ;
+    skos:prefLabel "Summary"@en, "Resumen"@es, "Résumé"@fr, "Resumo"@pt, "Zusammenfassung"@de, "Samenvatting"@nl ;
     skos:scopeNote "Operational: the report builder, not part of any RiC description."@en ;
     skos:definition "How many entities the report covers, and how many of them are published."@en .
 
 v:table a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Table"@en ;
+    skos:prefLabel "Table"@en, "Tabla"@es, "Tableau"@fr, "Tabela"@pt, "Tabelle"@de, "Tabel"@nl ;
     skos:scopeNote "Operational: the report builder, not part of any RiC description."@en ;
     skos:definition "The entities, one to a row, with the columns chosen."@en .
 
 v:counts a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Counts"@en ;
+    skos:prefLabel "Counts"@en, "Recuentos"@es, "Comptes"@fr, "Contagens"@pt, "Anzahlen"@de, "Aantallen"@nl ;
     skos:scopeNote "Operational: the report builder, not part of any RiC description."@en ;
     skos:definition "How many entities there are of each level, repository, type, publication or year."@en .
 
 v:text a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Text"@en ;
+    skos:prefLabel "Text"@en, "Texto"@es, "Texte"@fr, "Texto"@pt, "Text"@de, "Tekst"@nl ;
     skos:scopeNote "Operational: the report builder, not part of any RiC description."@en ;
     skos:definition "A heading and paragraphs written for the report."@en .

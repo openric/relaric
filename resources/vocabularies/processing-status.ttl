@@ -18,17 +18,17 @@ v: a skos:ConceptScheme ;
 v:complete a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Complete"@en, "Voltooi"@af ;
+    skos:prefLabel "Complete"@en, "Voltooi"@af, "Completo"@es, "Complet"@fr, "Completo"@pt, "Vollständig"@de, "Volledig"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession, as AtoM and Heratio keep it; given in the CAAIS export."@en .
 
 v:incomplete a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Incomplete"@en, "Onvoltooid"@af ;
+    skos:prefLabel "Incomplete"@en, "Onvoltooid"@af, "Incompleto"@es, "Incomplet"@fr, "Incompleto"@pt, "Unvollständig"@de, "Onvolledig"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession, as AtoM and Heratio keep it; given in the CAAIS export."@en .
 
 v:in-progress a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "In-Progress"@en, "In proses"@af ;
+    skos:prefLabel "In-Progress"@en, "In proses"@af, "En curso"@es, "En cours"@fr, "Em curso"@pt, "In Bearbeitung"@de, "In behandeling"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession, as AtoM and Heratio keep it; given in the CAAIS export."@en .

@@ -4,7 +4,7 @@
     <div class="site-footer-inner">
         <section aria-label="{{ $footerOf?->headerTitle() ?? config('app.name') }}">
             <p class="site-footer-name">{{ $footerOf?->headerTitle() ?? config('app.name') }}</p>
-            @if($footerOf?->footer_text)<p style="white-space: pre-line">{{ $footerOf->footer_text }}</p>@endif
+            @if($footerOf?->text('footer_text'))<p style="white-space: pre-line">{{ $footerOf->text('footer_text') }}</p>@endif
         </section>
         <nav aria-label="{{ __('About the institution') }}">
             <ul>

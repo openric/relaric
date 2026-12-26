@@ -10,8 +10,8 @@
             <img src="{{ route('files.show', $thumbnail) }}" alt="" width="{{ $thumbnail->width }}" height="{{ $thumbnail->height }}" style="max-width: 120px; height: auto; border: 1px solid var(--line)">
         @endif
         <p style="margin: 0; min-width: 0; overflow-wrap: anywhere"><a href="{{ route('instantiations.show', $instantiation) }}">{{ $instantiation->described('instantiation-title', [app()->getLocale(), 'en']) }}</a>
-            <br><small>{{ collect([$instantiation->carrierType?->label(['en']), $master ? $master->mime_type.', '.\Illuminate\Support\Number::fileSize($master->size_bytes) : null,
-                $instantiation->availability->label(['en'])])->filter()->join(' · ') }}
+            <br><small>{{ collect([$instantiation->carrierType?->label(\App\Support\Vocab::languages()), $master ? $master->mime_type.', '.\Illuminate\Support\Number::fileSize($master->size_bytes) : null,
+                $instantiation->availability->label(\App\Support\Vocab::languages())])->filter()->join(' · ') }}
             @if($master?->fixity_failed_at)<strong role="alert"> {{ __('· fixity failed') }}</strong>@endif</small></p>
     </div>
 @empty
@@ -35,11 +35,11 @@
             <label for="i-carrier">{{ __('Carrier type, for a carrier with no file') }}</label> @include('description._ric', ['term' => 'rico:hasCarrierType'])
             <select id="i-carrier" name="carrier_type">
                 <option value="">{{ __('Not set') }}</option>
-                @foreach(\App\Models\Concept::choices(\App\Description\InstantiationService::CARRIER_TYPES)->get() as $type)<option value="{{ $type->notation }}">{{ $type->label(['en']) }}</option>@endforeach
+                @foreach(\App\Models\Concept::choices(\App\Description\InstantiationService::CARRIER_TYPES)->get() as $type)<option value="{{ $type->notation }}">{{ $type->label(\App\Support\Vocab::languages()) }}</option>@endforeach
             </select>
             <label for="i-availability">{{ __('Availability') }}</label> @include('description._ric', ['term' => 'rico:conditionsOfAccess'])
             <select id="i-availability" name="availability">
-                @foreach(\App\Models\Concept::choices(\App\Description\InstantiationService::AVAILABILITY)->get() as $state)<option value="{{ $state->notation }}" title="{{ $state->labels->firstWhere('language', 'en')?->definition }}">{{ $state->label(['en']) }}</option>@endforeach
+                @foreach(\App\Models\Concept::choices(\App\Description\InstantiationService::AVAILABILITY)->get() as $state)<option value="{{ $state->notation }}" title="{{ $state->labels->firstWhere('language', 'en')?->definition }}">{{ $state->label(\App\Support\Vocab::languages()) }}</option>@endforeach
             </select>
             <button type="submit">{{ __('Add') }}</button>
         </form>

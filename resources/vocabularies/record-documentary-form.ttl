@@ -18,6 +18,6 @@ v: a skos:ConceptScheme ;
 v:authority-record a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Authority record"@en, "Gesagsrekord"@af ;
+    skos:prefLabel "Authority record"@en, "Gesagsrekord"@af, "Registro de autoridad"@es, "Notice d'autorité"@fr, "Registo de autoridade"@pt, "Normdatensatz"@de, "Geautoriseerde beschrijving"@nl ;
     skos:scopeNote "Kept as a rico:DocumentaryFormType: the documentary form of a record RelaRiC itself makes, such as the authority record that describes an agent (Richard Williamson, EGAD, on the Records in Contexts users list, 6 November 2026)."@en ;
     skos:definition "A record that describes an agent: its names, existence and relations, and how, when and by whom it was described (ISAAR(CPF) 5.4)."@en .

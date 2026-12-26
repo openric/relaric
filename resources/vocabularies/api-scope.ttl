@@ -20,13 +20,13 @@ v: a skos:ConceptScheme ;
 v:read a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Read"@en ;
+    skos:prefLabel "Read"@en, "Leer"@es, "Lecture"@fr, "Consultar"@pt, "Lesen"@de, "Lezen"@nl ;
     skos:scopeNote "Heratio API scope read."@en ;
     skos:definition "Read the published catalogue, as the public may."@en .
 
 v:write a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Propose changes"@en ;
+    skos:prefLabel "Propose changes"@en, "Proponer cambios"@es, "Proposer des modifications"@fr, "Propor alterações"@pt, "Änderungen vorschlagen"@de, "Wijzigingen voorstellen"@nl ;
     skos:scopeNote "Heratio API scope write."@en ;
     skos:definition "Propose names, places, dates, relations, values and transcriptions for an archivist to review. Nothing is written to a record without that review."@en .

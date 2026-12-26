@@ -18,20 +18,20 @@ v: a skos:ConceptScheme ;
 v:daily a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Daily"@en, "Daagliks"@af ;
+    skos:prefLabel "Daily"@en, "Daagliks"@af, "Diario"@es, "Quotidien"@fr, "Diário"@pt, "Täglich"@de, "Dagelijks"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's fixity checks, as Heratio's ahg-integrity keeps them; a check is a PREMIS fixity check event."@en ;
     skos:definition "Every day."@en .
 
 v:weekly a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Weekly"@en, "Weekliks"@af ;
+    skos:prefLabel "Weekly"@en, "Weekliks"@af, "Semanal"@es, "Hebdomadaire"@fr, "Semanal"@pt, "Wöchentlich"@de, "Wekelijks"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's fixity checks, as Heratio's ahg-integrity keeps them; a check is a PREMIS fixity check event."@en ;
     skos:definition "Every seven days."@en .
 
 v:monthly a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Monthly"@en, "Maandeliks"@af ;
+    skos:prefLabel "Monthly"@en, "Maandeliks"@af, "Mensual"@es, "Mensuel"@fr, "Mensal"@pt, "Monatlich"@de, "Maandelijks"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's fixity checks, as Heratio's ahg-integrity keeps them; a check is a PREMIS fixity check event."@en ;
     skos:definition "Every month."@en .

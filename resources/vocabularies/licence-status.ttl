@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:active a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Active"@en, "Aktief"@af ;
+    skos:prefLabel "Active"@en, "Aktief"@af, "Activo"@es, "Actif"@fr, "Ativo"@pt, "Aktiv"@de, "Dynamisch"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the Cyber and Data Protection Act [Chapter 12:07] of Zimbabwe, as Heratio's ahg-cdpa keeps it."@en ;
     skos:definition "In force."@en .
 
 v:pending-renewal a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Pending renewal"@en, "Wag op hernuwing"@af ;
+    skos:prefLabel "Pending renewal"@en, "Wag op hernuwing"@af, "Pendiente de renovación"@es, "En attente de renouvellement"@fr, "Renovação pendente"@pt, "Erneuerung ausstehend"@de, "In behandeling van verlenging"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the Cyber and Data Protection Act [Chapter 12:07] of Zimbabwe, as Heratio's ahg-cdpa keeps it."@en ;
     skos:definition "Applied to renew."@en .
 
 v:suspended a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Suspended"@en, "Opgeskort"@af ;
+    skos:prefLabel "Suspended"@en, "Opgeskort"@af, "Suspendido"@es, "Suspendu"@fr, "Suspenso"@pt, "Ausgesetzt"@de, "Opgeschort"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the Cyber and Data Protection Act [Chapter 12:07] of Zimbabwe, as Heratio's ahg-cdpa keeps it."@en ;
     skos:definition "Suspended by the authority."@en .
 
 v:expired a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Expired"@en, "Verval"@af ;
+    skos:prefLabel "Expired"@en, "Verval"@af, "Expirado"@es, "Expiré"@fr, "Expirado"@pt, "Abgelaufen"@de, "Verlopen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the Cyber and Data Protection Act [Chapter 12:07] of Zimbabwe, as Heratio's ahg-cdpa keeps it."@en ;
     skos:definition "Ended."@en .

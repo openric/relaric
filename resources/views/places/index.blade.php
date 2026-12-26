@@ -15,7 +15,7 @@
                 $out = '';
                 foreach (($tree[$parentKey] ?? collect())->sortBy(fn ($p) => mb_strtolower($p->described('place-name', [app()->getLocale(), 'en']))) as $place) {
                     $out .= '<li><a href="'.e(route('places.show', $place)).'">'.e($place->described('place-name', [app()->getLocale(), 'en'])).'</a>'
-                        .($place->placeType ? ' <small>'.e($place->placeType->anyLabel(['en'])).'</small>' : '')
+                        .($place->placeType ? ' <small>'.e($place->placeType->anyLabel(\App\Support\Vocab::languages())).'</small>' : '')
                         .(isset($tree[$place->id]) ? '<ul>'.$branch($place->id).'</ul>' : '').'</li>';
                 }
 
@@ -30,13 +30,13 @@
             <div><label for="type" style="margin-top: 0">{{ __('Place type') }}</label>
                 <select id="type" name="type" style="font: inherit; padding: .5rem">
                     <option value="">{{ __('Any') }}</option>
-                    @foreach($types as $t)<option value="{{ $t->id }}" @selected($type === $t->id)>{{ $t->anyLabel(['en']) }}</option>@endforeach
+                    @foreach($types as $t)<option value="{{ $t->id }}" @selected($type === $t->id)>{{ $t->anyLabel(\App\Support\Vocab::languages()) }}</option>@endforeach
                 </select></div>
             @endif
             <button type="submit" style="margin-top: 0">{{ __('Search') }}</button>
         </form>
         @forelse($places as $place)
-            <p><a href="{{ route('places.show', $place) }}">{{ $place->described('place-name', [app()->getLocale(), 'en']) }}</a>{{ collect([$place->placeType?->anyLabel(['en']), $place->parent ? 'in '.$place->parent->described('place-name', [app()->getLocale(), 'en']) : null, $place->identifier])->filter()->map(fn ($s) => ', '.$s)->join('') }}
+            <p><a href="{{ route('places.show', $place) }}">{{ $place->described('place-name', [app()->getLocale(), 'en']) }}</a>{{ collect([$place->placeType?->anyLabel(\App\Support\Vocab::languages()), $place->parent ? 'in '.$place->parent->described('place-name', [app()->getLocale(), 'en']) : null, $place->identifier])->filter()->map(fn ($s) => ', '.$s)->join('') }}
                 @include('description._row-actions', ['entity' => $place])</p>
         @empty
             <p>{{ __($query !== '' || $type !== '' ? 'No place matches.' : 'No places yet.') }}</p>

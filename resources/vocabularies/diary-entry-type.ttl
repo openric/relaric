@@ -18,55 +18,55 @@ v: a skos:ConceptScheme ;
 v:manual a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Entry"@en, "Inskrywing"@af ;
+    skos:prefLabel "Entry"@en, "Inskrywing"@af, "Entrada"@es, "Entrée"@fr, "Entrada"@pt, "Eintrag"@de, "Vermeld"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Written by the researcher."@en .
 
 v:reflection a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Reflection"@en, "Besinning"@af ;
+    skos:prefLabel "Reflection"@en, "Besinning"@af, "Reflexión"@es, "Réflexion"@fr, "Reflexão"@pt, "Reflexion"@de, "Weerspiegeling"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "The researcher's thoughts on the work."@en .
 
 v:milestone a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Milestone"@en, "Mylpaal"@af ;
+    skos:prefLabel "Milestone"@en, "Mylpaal"@af, "Hito"@es, "Jalon"@fr, "Marco"@pt, "Meilenstein"@de, "Mijlpaal"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A point reached in the work."@en .
 
 v:auto-booking a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Visit booked"@en, "Besoek bespreek"@af ;
+    skos:prefLabel "Visit booked"@en, "Besoek bespreek"@af, "Visita reservada"@es, "Visite réservée"@fr, "Visita agendada"@pt, "Besuch gebucht"@de, "Bezoek geboekt"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Written by RelaRiC when the researcher booked the reading room."@en .
 
 v:auto-material a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Material requested"@en, "Materiaal aangevra"@af ;
+    skos:prefLabel "Material requested"@en, "Materiaal aangevra"@af, "Material solicitado"@es, "Document demandé"@fr, "Material solicitado"@pt, "Material angefordert"@de, "Materiaal aangevraagd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Written by RelaRiC when the researcher asked for a record to be brought."@en .
 
 v:auto-annotation a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Annotation written"@en, "Annotasie geskryf"@af ;
+    skos:prefLabel "Annotation written"@en, "Annotasie geskryf"@af, "Anotación escrita"@es, "Annotation rédigée"@fr, "Anotação escrita"@pt, "Anmerkung verfasst"@de, "Annotatie geschreven"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Written by RelaRiC when the researcher annotated a record."@en .
 
 v:auto-search a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Search saved"@en, "Soektog gestoor"@af ;
+    skos:prefLabel "Search saved"@en, "Soektog gestoor"@af, "Búsqueda guardada"@es, "Recherche sauvegardée"@fr, "Pesquisa guardada"@pt, "Suche gespeichert"@de, "Zoekopdracht bewaard"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Written by RelaRiC when the researcher saved a search."@en .
 
 v:auto-collection a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Collection changed"@en, "Versameling verander"@af ;
+    skos:prefLabel "Collection changed"@en, "Versameling verander"@af, "Colección modificada"@es, "Collection modifiée"@fr, "Coleção alterada"@pt, "Sammlung geändert"@de, "Collectie gewijzigd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Written by RelaRiC when the researcher made a collection or added to one."@en .

@@ -18,20 +18,20 @@ v: a skos:ConceptScheme ;
 v:out a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "As it reads: minutes to their creator"@en, "Soos dit lees: notule na hul skepper"@af ;
+    skos:prefLabel "As it reads: minutes to their creator"@en, "Soos dit lees: notule na hul skepper"@af, "Como se lee: actas de su productor"@es, "Tel qu'il est rédigé : minutes vers leur producteur"@fr, "Como está: atas do produtor"@pt, "Wie es dasteht: Protokolle zu ihrem Bestandsbildner"@de, "Zoals het luidt: notulen van hun archiefvormer"@nl ;
     skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of RelaRiC (ADR 0026)."@en ;
     skos:definition "Follows a relation from its subject to its object, as it is written."@en .
 
 v:in a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "The other way: a creator to its minutes"@en, "Andersom: 'n skepper na sy notule"@af ;
+    skos:prefLabel "The other way: a creator to its minutes"@en, "Andersom: 'n skepper na sy notule"@af, "Al revés: un productor a sus actas"@es, "L'autre sens : un producteur vers ses minutes"@fr, "Do outro lado: produtor para as suas atas"@pt, "Umgekehrt: ein Bestandsbildner zu seinen Protokollen"@de, "Andersom: een archiefvormer tot haar notulen"@nl ;
     skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of RelaRiC (ADR 0026)."@en ;
     skos:definition "Follows a relation back from its object to its subject. It asserts no inverse relation."@en .
 
 v:both a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Either way"@en, "Albei rigtings"@af ;
+    skos:prefLabel "Either way"@en, "Albei rigtings"@af, "Indistintamente"@es, "Dans les deux cas"@fr, "De qualquer forma"@pt, "Beides"@de, "Beide manieren"@nl ;
     skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of RelaRiC (ADR 0026)."@en ;
     skos:definition "Follows a relation from either end."@en .

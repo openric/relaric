@@ -18,48 +18,48 @@ v: a skos:ConceptScheme ;
 v:draft a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Draft"@en, "Konsep"@af ;
+    skos:prefLabel "Draft"@en, "Konsep"@af, "Borrador"@es, "Ébauche"@fr, "Preliminar"@pt, "Entwurf"@de, "Concept"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the donor agreement, as Heratio keeps it."@en ;
     skos:definition "Being written; not yet sent for review."@en .
 
 v:pending-review a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Pending review"@en, "Wag op hersiening"@af ;
+    skos:prefLabel "Pending review"@en, "Wag op hersiening"@af, "Pendiente de revisión"@es, "En attente de révision"@fr, "Pendente de revisão"@pt, "In Prüfung"@de, "In afwachting van beoordeling"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the donor agreement, as Heratio keeps it."@en ;
     skos:definition "Written and waiting to be reviewed."@en .
 
 v:pending-signature a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Pending signature"@en, "Wag op ondertekening"@af ;
+    skos:prefLabel "Pending signature"@en, "Wag op ondertekening"@af, "Pendiente de firma"@es, "En attente de signature"@fr, "Pendente de assinatura"@pt, "Zur Unterzeichnung ausstehend"@de, "In afwachting van ondertekening"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the donor agreement, as Heratio keeps it."@en ;
     skos:definition "Reviewed and waiting to be signed."@en .
 
 v:active a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Active"@en, "Aktief"@af ;
+    skos:prefLabel "Active"@en, "Aktief"@af, "Activo"@es, "Actif"@fr, "Ativo"@pt, "Aktiv"@de, "Dynamisch"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the donor agreement, as Heratio keeps it."@en ;
     skos:definition "Signed and in force."@en .
 
 v:expired a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Expired"@en, "Verval"@af ;
+    skos:prefLabel "Expired"@en, "Verval"@af, "Caducado"@es, "Expiré"@fr, "Expirado"@pt, "Abgelaufen"@de, "Verlopen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the donor agreement, as Heratio keeps it."@en ;
     skos:definition "Its term is over."@en .
 
 v:terminated a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Terminated"@en, "Beëindig"@af ;
+    skos:prefLabel "Terminated"@en, "Beëindig"@af, "Terminado"@es, "Résilié"@fr, "Resolvido"@pt, "Beendet"@de, "Beëindigd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the donor agreement, as Heratio keeps it."@en ;
     skos:definition "Ended before its term."@en .
 
 v:superseded a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Superseded"@en, "Vervang"@af ;
+    skos:prefLabel "Superseded"@en, "Vervang"@af, "Sustituido"@es, "Remplacé"@fr, "Substituído"@pt, "Ersetzt"@de, "Vervangen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the donor agreement, as Heratio keeps it."@en ;
     skos:definition "Replaced by a later agreement."@en .

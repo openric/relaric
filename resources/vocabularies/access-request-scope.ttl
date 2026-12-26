@@ -18,20 +18,20 @@ v: a skos:ConceptScheme ;
 v:all a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Everything"@en ;
+    skos:prefLabel "Everything"@en, "Todo"@es, "Tout"@fr, "Tudo"@pt, "Alles"@de, "Alles"@nl ;
     skos:scopeNote "Operational: the handling of a request for access, not part of any RiC description."@en ;
     skos:definition "All holdings available on request that the requester may see."@en .
 
 v:collection a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "A collection"@en ;
+    skos:prefLabel "A collection"@en, "Una colección"@es, "Un ensemble"@fr, "Uma coleção"@pt, "Eine Sammlung"@de, "Een collectie"@nl ;
     skos:scopeNote "Operational: the handling of a request for access, not part of any RiC description."@en ;
     skos:definition "One collection and everything catalogued inside it."@en .
 
 v:item a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "A single item"@en ;
+    skos:prefLabel "A single item"@en, "Una unidad documental simple"@es, "Une pièce"@fr, "Um único item"@pt, "Einzelne Unterlage"@de, "Een enkel stuk"@nl ;
     skos:scopeNote "Operational: the handling of a request for access, not part of any RiC description."@en ;
     skos:definition "One record only - its children are not included."@en .

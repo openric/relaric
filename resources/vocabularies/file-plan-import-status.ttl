@@ -18,20 +18,20 @@ v: a skos:ConceptScheme ;
 v:completed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Completed"@en, "Voltooi"@af ;
+    skos:prefLabel "Completed"@en, "Voltooi"@af, "Completado"@es, "Terminé"@fr, "Concluído"@pt, "Abgeschlossen"@de, "Voltooid"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the file plan, as Heratio's ahg-records-manage keeps it."@en ;
     skos:definition "Every node was imported."@en .
 
 v:partial a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Completed with errors"@en, "Voltooi met foute"@af ;
+    skos:prefLabel "Completed with errors"@en, "Voltooi met foute"@af, "Completado con errores"@es, "Terminé avec des erreurs"@fr, "Concluído com erros"@pt, "Abgeschlossen mit Fehlern"@de, "Voltooid met fouten"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the file plan, as Heratio's ahg-records-manage keeps it."@en ;
     skos:definition "Some rows could not be imported."@en .
 
 v:failed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Failed"@en, "Misluk"@af ;
+    skos:prefLabel "Failed"@en, "Misluk"@af, "Fallido"@es, "Échoué"@fr, "Falhou"@pt, "Fehlgeschlagen"@de, "Mislukt"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the file plan, as Heratio's ahg-records-manage keeps it."@en ;
     skos:definition "Nothing was imported."@en .

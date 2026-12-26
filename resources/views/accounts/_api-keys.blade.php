@@ -19,7 +19,7 @@
             <tr>
                 <td>{{ $key->name }}</td>
                 <td><code>{{ $key->prefix }}</code></td>
-                <td>{{ $key->scopes->map(fn ($s) => $s->anyLabel(['en']))->implode(', ') }}</td>
+                <td>{{ $key->scopes->map(fn ($s) => $s->anyLabel(\App\Support\Vocab::languages()))->implode(', ') }}</td>
                 <td>{{ __(':count an hour', ['count' => number_format($key->hourly_limit)]) }}{{ $key->daily_limit ? ', '.__(':count a day', ['count' => number_format($key->daily_limit)]) : '' }}</td>
                 <td>{{ $key->expires_at?->toDateString() ?? __('Never') }}</td>
                 <td>{{ $key->last_used_at?->toDayDateTimeString() ?? __('Never') }}</td>
@@ -43,7 +43,7 @@
         <legend>{{ __('Scopes') }}</legend>
         @foreach($scopes as $scope)
             <p style="margin: .2rem 0"><label><input type="checkbox" name="scopes[]" value="{{ $scope->notation }}" @checked(in_array($scope->notation, old('scopes', ['read']), true))>
-                {{ $scope->anyLabel(['en']) }}</label>: {{ $scope->labels->firstWhere('language', 'en')?->definition }}</p>
+                {{ $scope->anyLabel(\App\Support\Vocab::languages()) }}</label>: {{ $scope->labels->firstWhere('language', 'en')?->definition }}</p>
         @endforeach
         @if($scopes->count() < 2)<p>{{ __('This account may give its keys the read scope only.') }}</p>@endif
     </fieldset>

@@ -18,13 +18,13 @@ v: a skos:ConceptScheme ;
 v:floor a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "On the floor"@en, "Op die vloer"@af ;
+    skos:prefLabel "On the floor"@en, "Op die vloer"@af, "En el suelo"@es, "Au sol"@fr, "No chão"@pt, "Auf dem Boden"@de, "Op de vloer"@nl ;
     skos:scopeNote "Not a RiC-O term: how the viewer shows a 3D model in augmented reality."@en ;
     skos:definition "The model stands on a floor or table."@en .
 
 v:wall a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "On a wall"@en, "Teen 'n muur"@af ;
+    skos:prefLabel "On a wall"@en, "Teen 'n muur"@af, "En una pared"@es, "Au mur"@fr, "Numa parede"@pt, "An einer Wand"@de, "Aan een muur"@nl ;
     skos:scopeNote "Not a RiC-O term: how the viewer shows a 3D model in augmented reality."@en ;
     skos:definition "The model hangs on a wall, as a painting or a panel does."@en .

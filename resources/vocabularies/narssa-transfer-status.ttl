@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:draft a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Draft"@en, "Konsep"@af ;
+    skos:prefLabel "Draft"@en, "Konsep"@af, "Borrador"@es, "Ébauche"@fr, "Preliminar"@pt, "Entwurf"@de, "Concept"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the transfer to the National Archives and Records Service of South Africa, as Heratio's ahg-narssa keeps it."@en ;
     skos:definition "Being put together."@en .
 
 v:packaged a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Packaged"@en, "Verpak"@af ;
+    skos:prefLabel "Packaged"@en, "Verpak"@af, "Empaquetado"@es, "Conditionné"@fr, "Agrupado"@pt, "Verpackt"@de, "Verpakt"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the transfer to the National Archives and Records Service of South Africa, as Heratio's ahg-narssa keeps it."@en ;
     skos:definition "The package is built."@en .
 
 v:transmitted a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Transmitted"@en, "Gestuur"@af ;
+    skos:prefLabel "Transmitted"@en, "Gestuur"@af, "Transmitido"@es, "Transmis"@fr, "Transmitido"@pt, "Übertragen"@de, "Verzonden"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the transfer to the National Archives and Records Service of South Africa, as Heratio's ahg-narssa keeps it."@en ;
     skos:definition "Sent to the National Archives."@en .
 
 v:accepted a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Accepted"@en, "Aanvaar"@af ;
+    skos:prefLabel "Accepted"@en, "Aanvaar"@af, "Aceptado"@es, "Accepté"@fr, "Aceite"@pt, "Angenommen"@de, "Geaccepteerd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the transfer to the National Archives and Records Service of South Africa, as Heratio's ahg-narssa keeps it."@en ;
     skos:definition "The National Archives gave its receipt."@en .
 
 v:returned a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Returned"@en, "Teruggestuur"@af ;
+    skos:prefLabel "Returned"@en, "Teruggestuur"@af, "Devuelto"@es, "Retourné"@fr, "Devolvido"@pt, "Zurückgegeben"@de, "Teruggestuurd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the transfer to the National Archives and Records Service of South Africa, as Heratio's ahg-narssa keeps it."@en ;
     skos:definition "Sent back by the National Archives."@en .

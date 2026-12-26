@@ -18,20 +18,20 @@ v: a skos:ConceptScheme ;
 v:curriculum a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Curriculum lecture"@en, "Kurrikulumlesing"@af ;
+    skos:prefLabel "Curriculum lecture"@en, "Kurrikulumlesing"@af, "Conferencia en el plan de estudios"@es, "Cours magistral"@fr, "Lição curricular"@pt, "Vorlesung"@de, "Curcuslecollege"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Part of a course of training."@en .
 
 v:talk a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Talk"@en, "Praatjie"@af ;
+    skos:prefLabel "Talk"@en, "Praatjie"@af, "Charla"@es, "Communication"@fr, "Palestra"@pt, "Vortrag"@de, "Lezing"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A talk given once."@en .
 
 v:standalone a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Standalone"@en, "Losstaande"@af ;
+    skos:prefLabel "Standalone"@en, "Losstaande"@af, "Independiente"@es, "Autonome"@fr, "Independente"@pt, "Einzelstück"@de, "Zelfstandig"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A lecture on its own."@en .

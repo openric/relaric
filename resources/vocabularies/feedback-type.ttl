@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:general a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "General feedback"@en, "Algemene terugvoer"@af ;
+    skos:prefLabel "General feedback"@en, "Algemene terugvoer"@af, "Comentarios generales"@es, "Commentaires généraux"@fr, "Feedback geral"@pt, "Allgemeines Feedback"@de, "Algemene feedback"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio keeps it."@en ;
     skos:definition "About the catalogue or the institution."@en .
 
 v:bug a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Bug report"@en, "Foutverslag"@af ;
+    skos:prefLabel "Bug report"@en, "Foutverslag"@af, "Informe de error"@es, "Rapport de bogue"@fr, "Relatório de erro"@pt, "Fehlerbericht"@de, "Bugrapport"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio keeps it."@en ;
     skos:definition "Something does not work."@en .
 
 v:feature a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Feature request"@en, "Versoek vir 'n funksie"@af ;
+    skos:prefLabel "Feature request"@en, "Versoek vir 'n funksie"@af, "Solicitud de función"@es, "Demande de fonctionnalité"@fr, "Pedido de funcionalidade"@pt, "Funktionswunsch"@de, "Functieverzoek"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio keeps it."@en ;
     skos:definition "Something the catalogue could do."@en .
 
 v:correction a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Content correction"@en, "Inhoudsregstelling"@af ;
+    skos:prefLabel "Content correction"@en, "Inhoudsregstelling"@af, "Corrección de contenido"@es, "Correction de contenu"@fr, "Correção de conteúdo"@pt, "Inhaltskorrektur"@de, "Inhoudscorrectie"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio keeps it."@en ;
     skos:definition "A description says something wrong."@en .
 
 v:compliment a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Compliment"@en, "Kompliment"@af ;
+    skos:prefLabel "Compliment"@en, "Kompliment"@af, "Cumplido"@es, "Compliment"@fr, "Elogio"@pt, "Lob"@de, "Compliment"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio keeps it."@en ;
     skos:definition "Thanks or praise."@en .

@@ -18,20 +18,20 @@ v: a skos:ConceptScheme ;
 v:pending a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Pending"@en, "Hangende"@af ;
+    skos:prefLabel "Pending"@en, "Hangende"@af, "Pendiente"@es, "En attente"@fr, "Pendente"@pt, "Ausstehend"@de, "In afwachting"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's security clearance, as Heratio's ahg-security-clearance keeps it."@en ;
     skos:definition "Waiting for a decision."@en .
 
 v:approved a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Approved"@en, "Goedgekeur"@af ;
+    skos:prefLabel "Approved"@en, "Goedgekeur"@af, "Aprobado"@es, "Approuvé"@fr, "Aprovado"@pt, "Genehmigt"@de, "Goedgekeurd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's security clearance, as Heratio's ahg-security-clearance keeps it."@en ;
     skos:definition "Access granted, for a time."@en .
 
 v:denied a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Denied"@en, "Geweier"@af ;
+    skos:prefLabel "Denied"@en, "Geweier"@af, "Denegado"@es, "Refusé"@fr, "Negado"@pt, "Verweigert"@de, "Geweigerd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's security clearance, as Heratio's ahg-security-clearance keeps it."@en ;
     skos:definition "Not granted."@en .

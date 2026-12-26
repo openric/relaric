@@ -18,13 +18,13 @@ v: a skos:ConceptScheme ;
 v:local a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Local folder"@en, "Plaaslike vouer"@af ;
+    skos:prefLabel "Local folder"@en, "Plaaslike vouer"@af, "Carpeta local"@es, "Dossier local"@fr, "Pasta local"@pt, "Lokaler Ordner"@de, "Lokale map"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's preservation planning, as Heratio's ahg-preservation keeps it."@en ;
     skos:definition "A folder on this server, such as another disk or a mounted share."@en .
 
 v:rsync a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Another server, by rsync over SSH"@en, "Ander bediener, met rsync oor SSH"@af ;
+    skos:prefLabel "Another server, by rsync over SSH"@en, "Ander bediener, met rsync oor SSH"@af, "Otro servidor, mediante rsync sobre SSH"@es, "Un autre serveur, par rsync via SSH"@fr, "Outro servidor, por rsync sobre SSH"@pt, "Anderer Server, per rsync über SSH"@de, "Andere server, via rsync over SSH"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's preservation planning, as Heratio's ahg-preservation keeps it."@en ;
     skos:definition "A folder on another server, reached by rsync over SSH with a key."@en .

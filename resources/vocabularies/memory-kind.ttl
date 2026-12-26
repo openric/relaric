@@ -18,62 +18,62 @@ v: a skos:ConceptScheme ;
 v:unresolved-question a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Unresolved question"@en, "Onopgeloste vraag"@af ;
+    skos:prefLabel "Unresolved question"@en, "Onopgeloste vraag"@af, "Pendiente de resolver"@es, "Question non résolue"@fr, "Questão não resolvida"@pt, "Unbeantwortete Frage"@de, "Onopgeloste vraag"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A question left open."@en .
 
 v:future-article a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Future article"@en, "Toekomstige artikel"@af ;
+    skos:prefLabel "Future article"@en, "Toekomstige artikel"@af, "Artículo futuro"@es, "Article futur"@fr, "Artigo futuro"@pt, "Zukünftiger Artikel"@de, "Toekomstig artikel"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "An article to write."@en .
 
 v:unused-source a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Unused source"@en, "Onbenutte bron"@af ;
+    skos:prefLabel "Unused source"@en, "Onbenutte bron"@af, "Fuente sin usar"@es, "Source non utilisée"@fr, "Fonte não utilizada"@pt, "Ungenutzte Quelle"@de, "Onbenutte bron"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A source not used."@en .
 
 v:abandoned-hypothesis a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Abandoned hypothesis"@en, "Laat vaar hipotese"@af ;
+    skos:prefLabel "Abandoned hypothesis"@en, "Laat vaar hipotese"@af, "Hipótesis abandonada"@es, "Hypothèse abandonnée"@fr, "Hipótese abandonada"@pt, "Aufgegebene Hypothese"@de, "Verlaten hypothese"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A hypothesis let go."@en .
 
 v:reusable-dataset a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Reusable dataset"@en, "Herbruikbare datastel"@af ;
+    skos:prefLabel "Reusable dataset"@en, "Herbruikbare datastel"@af, "Conjunto de datos reutilizable"@es, "Jeu de données réutilisable"@fr, "Conjunto de dados reutilizável"@pt, "Wiederverwendbarer Datensatz"@de, "Herbruikbare dataset"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Data to use again."@en .
 
 v:collaboration a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Collaboration lead"@en, "Samewerkingsgeleentheid"@af ;
+    skos:prefLabel "Collaboration lead"@en, "Samewerkingsgeleentheid"@af, "Coordinador de colaboración"@es, "Responsable de collaboration"@fr, "Responsável pela colaboração"@pt, "Kollaborationsleitung"@de, "Coördinator samenwerking"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Someone to work with."@en .
 
 v:conference a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Conference"@en, "Konferensie"@af ;
+    skos:prefLabel "Conference"@en, "Konferensie"@af, "Conferencia"@es, "Conférence"@fr, "Conferência"@pt, "Konferenz"@de, "Conferentie"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A conference."@en .
 
 v:grant a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Grant opportunity"@en, "Toekenningsgeleentheid"@af ;
+    skos:prefLabel "Grant opportunity"@en, "Toekenningsgeleentheid"@af, "Oportunidad de subvención"@es, "Opportunité de subvention"@fr, "Oportunidade de financiamento"@pt, "Mittelausschreibung"@de, "Subsidiemogelijkheid"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A grant to apply for."@en .
 
 v:other a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Other"@en, "Ander"@af ;
+    skos:prefLabel "Other"@en, "Ander"@af, "Otro"@es, "Autre"@fr, "Outro"@pt, "Andere"@de, "Overige"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Something else."@en .

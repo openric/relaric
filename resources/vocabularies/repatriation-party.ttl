@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:institution a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Holding institution"@en, "Bewarende instelling"@af ;
+    skos:prefLabel "Holding institution"@en, "Bewarende instelling"@af, "Institución depositaria"@es, "Institution de conservation"@fr, "Entidade detentora"@pt, "Besitzendes Archiv"@de, "Archiefinstelling"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's repatriation claims, as Heratio's ahg-semantic-search keeps them. A claim documents a request and where the dialogue around it stands; it is not a legal determination."@en ;
     skos:definition "The institution that holds the object, through its staff."@en .
 
 v:claimant a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Claimant or origin community"@en, "Eiser of oorsprongsgemeenskap"@af ;
+    skos:prefLabel "Claimant or origin community"@en, "Eiser of oorsprongsgemeenskap"@af, "Comunidad reclamante u origen"@es, "Revendiquant ou communauté d'origine"@fr, "Requerente ou comunidade de origem"@pt, "Anspruchstellende oder Herkunftsgemeinschaft"@de, "Eiser of oorspronkelijke gemeenschap"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's repatriation claims, as Heratio's ahg-semantic-search keeps them. A claim documents a request and where the dialogue around it stands; it is not a legal determination."@en ;
     skos:definition "The community, institution or nation making the claim, or its representative."@en .
 
 v:mediator a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Mediator"@en, "Bemiddelaar"@af ;
+    skos:prefLabel "Mediator"@en, "Bemiddelaar"@af, "Mediador"@es, "Médiateur"@fr, "Mediador"@pt, "Vermittler"@de, "Makelaar"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's repatriation claims, as Heratio's ahg-semantic-search keeps them. A claim documents a request and where the dialogue around it stands; it is not a legal determination."@en ;
     skos:definition "Someone helping the two sides talk."@en .
 
 v:observer a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Observer (read only)"@en, "Waarnemer (slegs lees)"@af ;
+    skos:prefLabel "Observer (read only)"@en, "Waarnemer (slegs lees)"@af, "Observador (solo lectura)"@es, "Observateur (lecture seule)"@fr, "Observador (apenas leitura)"@pt, "Beobachter (nur lesen)"@de, "Observer (alleen lezen)"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's repatriation claims, as Heratio's ahg-semantic-search keeps them. A claim documents a request and where the dialogue around it stands; it is not a legal determination."@en ;
     skos:definition "Someone who may read the shared record but not write in it."@en .

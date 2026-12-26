@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:present a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Present"@en ;
+    skos:prefLabel "Present"@en, "Presente"@es, "Présent"@fr, "Presente"@pt, "Gegenwart"@de, "Heden"@nl ;
     skos:scopeNote "Exported as rico:relationState."@en ;
     skos:definition "The relation holds now."@en .
 
 v:past a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Past"@en ;
+    skos:prefLabel "Past"@en, "Pasado"@es, "Passé"@fr, "Passado"@pt, "Vergangenheit"@de, "Verleden"@nl ;
     skos:scopeNote "Exported as rico:relationState."@en ;
     skos:definition "The relation held before and no longer does."@en .
 
 v:ongoing a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Ongoing"@en ;
+    skos:prefLabel "Ongoing"@en, "En curso"@es, "En cours"@fr, "Em curso"@pt, "Laufend"@de, "Lopend"@nl ;
     skos:scopeNote "Exported as rico:relationState."@en ;
     skos:definition "The relation began and continues."@en .
 
 v:unknown a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Unknown"@en ;
+    skos:prefLabel "Unknown"@en, "Desconocido"@es, "Inconnu"@fr, "Desconhecido"@pt, "Unbekannt"@de, "Onbekend"@nl ;
     skos:scopeNote "Exported as rico:relationState."@en ;
     skos:definition "Whether the relation holds now is not known."@en .

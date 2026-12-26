@@ -18,20 +18,20 @@ v: a skos:ConceptScheme ;
 v:pull a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Pull"@en, "Trek"@af ;
+    skos:prefLabel "Pull"@en, "Trek"@af, "Extracción"@es, "Tirer"@fr, "Extrair"@pt, "Empfangen"@de, "Pull"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's federation with its peers, as Heratio's ahg-federation keeps it."@en ;
     skos:definition "The peer's vocabulary taken into the institution's own."@en .
 
 v:push a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Push"@en, "Stoot"@af ;
+    skos:prefLabel "Push"@en, "Stoot"@af, "Envío"@es, "Pousser"@fr, "Enviar"@pt, "Senden"@de, "Push"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's federation with its peers, as Heratio's ahg-federation keeps it."@en ;
     skos:definition "The institution's vocabulary offered for the peer to take."@en .
 
 v:both a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Both ways"@en, "Albei rigtings"@af ;
+    skos:prefLabel "Both ways"@en, "Albei rigtings"@af, "Ambos sentidos"@es, "Dans les deux sens"@fr, "Ambos os sentidos"@pt, "Beide Richtungen"@de, "Beide richtingen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's federation with its peers, as Heratio's ahg-federation keeps it."@en ;
     skos:definition "Taken in, and offered."@en .

@@ -18,20 +18,20 @@ v: a skos:ConceptScheme ;
 v:private a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Only its maker"@en, "Slegs die maker"@af ;
+    skos:prefLabel "Only its maker"@en, "Slegs die maker"@af, "Solo su creador"@es, "Son seul producteur"@fr, "Apenas o seu criador"@pt, "Nur der Ersteller"@de, "Alleen de maker"@nl ;
     skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of RelaRiC (ADR 0026)."@en ;
     skos:definition "Nobody else sees it."@en .
 
 v:institution a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Everyone with an account"@en, "Almal met 'n rekening"@af ;
+    skos:prefLabel "Everyone with an account"@en, "Almal met 'n rekening"@af, "Todas las personas con una cuenta"@es, "Toute personne disposant d'un compte"@fr, "Todos com uma conta"@pt, "Alle mit einem Konto"@de, "Iedereen met een account"@nl ;
     skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of RelaRiC (ADR 0026)."@en ;
     skos:definition "Every account of the institution may run it."@en .
 
 v:public a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "The public"@en, "Die publiek"@af ;
+    skos:prefLabel "The public"@en, "Die publiek"@af, "El público"@es, "Le public"@fr, "O público"@pt, "Die Öffentlichkeit"@de, "Het publiek"@nl ;
     skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of RelaRiC (ADR 0026)."@en ;
     skos:definition "Anyone may run it in the public catalogue, over what is published."@en .

@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:id-document a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Identity document"@en, "Identiteitsdokument"@af ;
+    skos:prefLabel "Identity document"@en, "Identiteitsdokument"@af, "Documento de identidad"@es, "Pièce d'identité"@fr, "Documento de identidade"@pt, "Ausweisdokument"@de, "Identiteitsdocument"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "An identity document was seen."@en .
 
 v:institutional-letter a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Letter from an institution"@en, "Brief van 'n instelling"@af ;
+    skos:prefLabel "Letter from an institution"@en, "Brief van 'n instelling"@af, "Carta de una institución"@es, "Courrier d'une institution"@fr, "Carta de uma instituição"@pt, "Brief einer Institution"@de, "Brief van een instelling"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A letter from the researcher's institution."@en .
 
 v:institutional-email a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Institutional email"@en, "Instellings-e-pos"@af ;
+    skos:prefLabel "Institutional email"@en, "Instellings-e-pos"@af, "Correo electrónico institucional"@es, "Courriel institutionnel"@fr, "Email institucional"@pt, "E-Mail einer Institution"@de, "Institutionele e-mail"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "An email address at the researcher's institution was confirmed."@en .
 
 v:orcid a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "ORCID"@en, "ORCID"@af ;
+    skos:prefLabel "ORCID"@en, "ORCID"@af, "ORCID"@es, "ORCID"@fr, "ORCID"@pt, "ORCID"@de, "ORCID"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "An ORCID iD was confirmed."@en .

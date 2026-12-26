@@ -18,62 +18,62 @@ v: a skos:ConceptScheme ;
 v:import a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Import"@en ;
+    skos:prefLabel "Import"@en, "Importar"@es, "Importer"@fr, "Importar"@pt, "Importieren"@de, "import"@nl ;
     skos:scopeNote "Operational: the work of a background job, not part of any RiC description."@en ;
     skos:definition "Reading an import file: the dry run, or the import itself."@en .
 
 v:viewing-copies a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Viewing copies"@en ;
+    skos:prefLabel "Viewing copies"@en, "Visualización de copias"@es, "Consultation des copies"@fr, "Cópias de visualização"@pt, "Kopien ansehen"@de, "Kopieën bekijken"@nl ;
     skos:scopeNote "Operational: the work of a background job, not part of any RiC description."@en ;
     skos:definition "Making the reference copy and thumbnail of an uploaded file."@en .
 
 v:file-text a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "File text"@en ;
+    skos:prefLabel "File text"@en, "Texto del archivo"@es, "Texte du fichier"@fr, "Texto do ficheiro"@pt, "Datei text"@de, "Bestandstekst"@nl ;
     skos:scopeNote "Operational: the work of a background job, not part of any RiC description."@en ;
     skos:definition "Reading the text layer of an uploaded PDF, proposed as the transcript of its instantiation."@en .
 
 v:embedded-metadata a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Embedded metadata"@en ;
+    skos:prefLabel "Embedded metadata"@en, "Metadatos incrustados"@es, "Métadonnées intégrées"@fr, "Metadados incorporados"@pt, "Eingebettete Metadaten"@de, "Ingesloten metadata"@nl ;
     skos:scopeNote "Operational: the work of a background job, not part of any RiC description."@en ;
     skos:definition "Reading the EXIF, IPTC, XMP or PDF metadata of an uploaded file, and proposing what a description can use."@en .
 
 v:read-page-text a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Reading a page"@en ;
+    skos:prefLabel "Reading a page"@en, "Lectura de una página"@es, "Lecture d'une page"@fr, "Leitura de uma página"@pt, "Eine Seite lesen"@de, "Een pagina lezen"@nl ;
     skos:scopeNote "Operational: the work of a background job, not part of any RiC description."@en ;
     skos:definition "Reading the text of a page image with a vision model through the AI gateway, checked against Tesseract, and proposing it as the transcript of its instantiation (phase 17a)."@en .
 
 v:ai-assist a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Asking a model"@en ;
+    skos:prefLabel "Asking a model"@en, "Consulta a un modelo"@es, "Interroger un modèle"@fr, "Interrogação de um modelo"@pt, "Ein Modell befragen"@de, "Een model vragen"@nl ;
     skos:scopeNote "Operational: the work of a background job, not part of any RiC description."@en ;
     skos:definition "Asking a model through the AI gateway to find names in a description, summarise its pages or assess the condition of an object from its picture, each answer proposed for review (phase 17b)."@en .
 
 v:offline-catalogue a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Making an offline catalogue"@en, "Maak 'n aflyn-katalogus"@af ;
+    skos:prefLabel "Making an offline catalogue"@en, "Maak 'n aflyn-katalogus"@af, "Creación de un catálogo sin conexión"@es, "Réalisation d'un catalogue hors ligne"@fr, "Criação de um catálogo offline"@pt, "Ein Offlinekatalog erstellen"@de, "Een offline catalogus maken"@nl ;
     skos:scopeNote "Operational: the work of a background job, not part of any RiC description."@en ;
     skos:definition "Writing descriptions, authority records, repositories and files into a package with a viewer that opens without a server, as Heratio's ahg-portable-export does (phase 11c)."@en .
 
 v:lens-run a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Running a lens"@en, "Laat 'n lens loop"@af ;
+    skos:prefLabel "Running a lens"@en, "Laat 'n lens loop"@af, "Ejecución de una perspectiva"@es, "Exécution d'une perspective"@fr, "Execução de uma perspetiva"@pt, "Eine Perspektive ausführen"@de, "Een perspectief uitvoeren"@nl ;
     skos:scopeNote "Operational: the work of a background job, not part of any RiC description."@en ;
     skos:definition "Following the relations a contextual lens names, for who asked, and keeping what it found as a result (ADR 0026)."@en .
 
 v:context-export a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Exporting authority records or activities"@en, "Voer gesagsrekords of aktiwiteite uit"@af ;
+    skos:prefLabel "Exporting authority records or activities"@en, "Voer gesagsrekords of aktiwiteite uit"@af, "Exportación de registros de autoridad o actividades"@es, "Exportation de notices d'autorité ou d'activités"@fr, "Exportação de registos de autoridade ou atividades"@pt, "Normdatensätze oder Aktivitäten exportieren"@de, "Geautoriseerde beschrijvingen of handelingen exporteren"@nl ;
     skos:scopeNote "Operational: the work of a background job, not part of any RiC description."@en ;
     skos:definition "Writing every authority record as EAC-CPF, or every activity as EAC-F, into one ZIP for the account that asked."@en .

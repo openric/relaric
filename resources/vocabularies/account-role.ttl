@@ -20,52 +20,52 @@ v: a skos:ConceptScheme ;
 v:administrator a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Administrator"@en ;
+    skos:prefLabel "Administrator"@en, "Administrador"@es, "Administrateur"@fr, "Administrador"@pt, "Administrator"@de, "Beheerder"@nl ;
     skos:definition "Manages the institution and its accounts, and reads the audit log."@en .
 
 v:archivist a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Archivist"@en ;
+    skos:prefLabel "Archivist"@en, "Archivero"@es, "Archiviste"@fr, "Arquivista"@pt, "Archivar"@de, "Archivaris"@nl ;
     skos:definition "Describes and arranges holdings and records their context."@en .
 
 v:reviewer a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Reviewer"@en ;
+    skos:prefLabel "Reviewer"@en, "Revisor"@es, "Réviseur"@fr, "Revisor"@pt, "Prüfer"@de, "Beoordelaar"@nl ;
     skos:definition "Reviews described material and publishes what may be published."@en .
 
 v:public a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Public"@en ;
+    skos:prefLabel "Public"@en, "Público"@es, "Public"@fr, "Público"@pt, "Öffentlich"@de, "Openbaar"@nl ;
     skos:scopeNote "Heratio and AtoM anonymous group; system role."@en ;
     skos:definition "Everyone, signed in or not. Its permissions say what the public may see."@en .
 
 v:signed-in a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Signed in"@en ;
+    skos:prefLabel "Signed in"@en, "Sesión iniciada"@es, "Connecté"@fr, "Sessão iniciada"@pt, "Angemeldet"@de, "Aangemeld"@nl ;
     skos:scopeNote "Heratio and AtoM authenticated group; system role."@en ;
     skos:definition "Every signed-in account, whatever its other roles. Inherits from Public."@en .
 
 v:editor a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Editor"@en ;
+    skos:prefLabel "Editor"@en, "Editor"@es, "Rédacteur"@fr, "Editor"@pt, "Bearbeiter"@de, "Redacteur"@nl ;
     skos:scopeNote "Heratio and AtoM editor group."@en ;
     skos:definition "Creates, changes, publishes and removes descriptions."@en .
 
 v:contributor a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Contributor"@en ;
+    skos:prefLabel "Contributor"@en, "Colaborador"@es, "Contributeur"@fr, "Contribuinte"@pt, "Mitwirkender"@de, "Bijdrager"@nl ;
     skos:scopeNote "Heratio and AtoM contributor group."@en ;
     skos:definition "Creates descriptions and changes them; does not publish."@en .
 
 v:translator a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Translator"@en ;
+    skos:prefLabel "Translator"@en, "Traductor"@es, "Traducteur"@fr, "Tradutor"@pt, "Übersetzer"@de, "Vertaler"@nl ;
     skos:scopeNote "Heratio and AtoM translator group."@en ;
     skos:definition "Translates descriptions into the languages the role allows."@en .

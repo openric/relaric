@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:pending a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Pending"@en ;
+    skos:prefLabel "Pending"@en, "Pendiente"@es, "En attente"@fr, "Pendente"@pt, "Ausstehend"@de, "In behandeling"@nl ;
     skos:scopeNote "Operational: the handling of a request for access, not part of any RiC description."@en ;
     skos:definition "Waiting for someone who reviews access requests."@en .
 
 v:approved a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Approved"@en ;
+    skos:prefLabel "Approved"@en, "Aprobado"@es, "Approuvé"@fr, "Aprovado"@pt, "Genehmigt"@de, "Goedgekeurd"@nl ;
     skos:scopeNote "Operational: the handling of a request for access, not part of any RiC description."@en ;
     skos:definition "Granted: the requester may open the file until the access ends."@en .
 
 v:denied a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Refused"@en ;
+    skos:prefLabel "Refused"@en, "Rechazado"@es, "Refusé"@fr, "Recusado"@pt, "Abgelehnt"@de, "Geweigerd"@nl ;
     skos:scopeNote "Operational: the handling of a request for access, not part of any RiC description."@en ;
     skos:definition "Refused, with the reviewer's reason."@en .
 
 v:cancelled a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Cancelled"@en ;
+    skos:prefLabel "Cancelled"@en, "Cancelado"@es, "Annulé"@fr, "Cancelado"@pt, "Abgebrochen"@de, "Geannuleerd"@nl ;
     skos:scopeNote "Operational: the handling of a request for access, not part of any RiC description."@en ;
     skos:definition "Withdrawn by the requester."@en .
 
 v:expired a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Expired"@en ;
+    skos:prefLabel "Expired"@en, "Expirado"@es, "Expiré"@fr, "Expirado"@pt, "Abgelaufen"@de, "Verlopen"@nl ;
     skos:scopeNote "Operational: the handling of a request for access, not part of any RiC description."@en ;
     skos:definition "Approved once; the access has ended."@en .

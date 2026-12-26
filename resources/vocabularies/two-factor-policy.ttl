@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:off a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Off"@en, "Af"@af ;
+    skos:prefLabel "Off"@en, "Af"@af, "Desactivado"@es, "Désactivé"@fr, "Desativado"@pt, "Aus"@de, "Uit"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's sign-in settings, as Heratio's ahg-user-manage and ahg-security-clearance keep them."@en ;
     skos:definition "Nobody is asked for a second factor."@en .
 
 v:optional a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Optional"@en, "Opsioneel"@af ;
+    skos:prefLabel "Optional"@en, "Opsioneel"@af, "Opcional"@es, "Facultatif"@fr, "Opcional"@pt, "Optional"@de, "Optioneel"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's sign-in settings, as Heratio's ahg-user-manage and ahg-security-clearance keep them."@en ;
     skos:definition "Each account may set one up."@en .
 
 v:required-for-administrators a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Required for administrators"@en, "Verpligtend vir administrateurs"@af ;
+    skos:prefLabel "Required for administrators"@en, "Verpligtend vir administrateurs"@af, "Obligatorio para administradores"@es, "Obligatoire pour les administrateurs"@fr, "Obrigatório para administradores"@pt, "Für Administratoren erforderlich"@de, "Verplicht voor beheerders"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's sign-in settings, as Heratio's ahg-user-manage and ahg-security-clearance keep them."@en ;
     skos:definition "Accounts that may manage the institution, its accounts or its roles must set one up."@en .
 
 v:required a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Required"@en, "Verpligtend"@af ;
+    skos:prefLabel "Required"@en, "Verpligtend"@af, "Obligatorio"@es, "Obligatoire"@fr, "Obrigatório"@pt, "Erforderlich"@de, "Verplicht"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's sign-in settings, as Heratio's ahg-user-manage and ahg-security-clearance keep them."@en ;
     skos:definition "Every account must set one up."@en .

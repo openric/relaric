@@ -18,20 +18,20 @@ v: a skos:ConceptScheme ;
 v:pending a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Pending review"@en, "Wag op hersiening"@af ;
+    skos:prefLabel "Pending review"@en, "Wag op hersiening"@af, "Pendiente de revisión"@es, "En attente de révision"@fr, "Pendente de revisão"@pt, "Ausstehende Prüfung"@de, "In behandeling"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's repatriation claims, as Heratio's ahg-semantic-search keeps them. A claim documents a request and where the dialogue around it stands; it is not a legal determination."@en ;
     skos:definition "Not yet reviewed, and not shown."@en .
 
 v:approved a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Approved"@en, "Goedgekeur"@af ;
+    skos:prefLabel "Approved"@en, "Goedgekeur"@af, "Aprobado"@es, "Approuvé"@fr, "Aprovado"@pt, "Genehmigt"@de, "Goedgekeurd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's repatriation claims, as Heratio's ahg-semantic-search keeps them. A claim documents a request and where the dialogue around it stands; it is not a legal determination."@en ;
     skos:definition "Reviewed and shown with the virtual return."@en .
 
 v:rejected a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Not published"@en, "Nie gepubliseer nie"@af ;
+    skos:prefLabel "Not published"@en, "Nie gepubliseer nie"@af, "No publicado"@es, "Non publié"@fr, "Não publicado"@pt, "Nicht veröffentlicht"@de, "Niet gepubliceerd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's repatriation claims, as Heratio's ahg-semantic-search keeps them. A claim documents a request and where the dialogue around it stands; it is not a legal determination."@en ;
     skos:definition "Reviewed and not shown."@en .

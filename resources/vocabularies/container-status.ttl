@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:active a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "In use"@en ;
+    skos:prefLabel "In use"@en, "En uso"@es, "En usage"@fr, "Em uso"@pt, "In Gebrauch"@de, "In gebruik"@nl ;
     skos:scopeNote "Not in RiC-O; collection management."@en ;
     skos:definition "The container is in use and may take more."@en .
 
 v:full a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Full"@en ;
+    skos:prefLabel "Full"@en, "Completo"@es, "Complet"@fr, "Completo"@pt, "Vollständig"@de, "Volledig"@nl ;
     skos:scopeNote "Not in RiC-O; collection management."@en ;
     skos:definition "The container is in use and takes nothing more."@en .
 
 v:maintenance a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Under maintenance"@en ;
+    skos:prefLabel "Under maintenance"@en, "En mantenimiento"@es, "En maintenance"@fr, "Em manutenção"@pt, "In Wartung"@de, "Onderhoud"@nl ;
     skos:scopeNote "Not in RiC-O; collection management."@en ;
     skos:definition "The container is being repaired, replaced or cleaned."@en .
 
 v:decommissioned a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Decommissioned"@en ;
+    skos:prefLabel "Decommissioned"@en, "Descontinuado"@es, "Hors service"@fr, "Desativado"@pt, "Außer Betrieb"@de, "Buiten gebruik"@nl ;
     skos:scopeNote "Not in RiC-O; collection management."@en ;
     skos:definition "The container is no longer used."@en .

@@ -18,41 +18,41 @@ v: a skos:ConceptScheme ;
 v:verified a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Verified"@en, "Geverifieer"@af ;
+    skos:prefLabel "Verified"@en, "Geverifieer"@af, "Verificado"@es, "Vérifié"@fr, "Verificado"@pt, "Verifiziert"@de, "Geverifieerd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's federation with its peers, as Heratio's ahg-federation keeps it."@en ;
     skos:definition "Signed with Ed25519 by the key pinned for the peer."@en .
 
 v:pinned a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Verified, key pinned"@en, "Geverifieer, sleutel vasgepen"@af ;
+    skos:prefLabel "Verified, key pinned"@en, "Geverifieer, sleutel vasgepen"@af, "Verificado, clave fijada"@es, "Vérifié, clé épinglée"@fr, "Verificado, chave fixada"@pt, "Verifiziert, Schlüssel angepinnt"@de, "Geverifieerd, sleutel vastgemaakt"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's federation with its peers, as Heratio's ahg-federation keeps it."@en ;
     skos:definition "Signed, and the peer's key pinned now, on first use."@en .
 
 v:unsigned a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Unsigned"@en, "Ongeteken"@af ;
+    skos:prefLabel "Unsigned"@en, "Ongeteken"@af, "Sin firmar"@es, "Non signé"@fr, "Não assinado"@pt, "Unsigniert"@de, "Ondertekend"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's federation with its peers, as Heratio's ahg-federation keeps it."@en ;
     skos:definition "The answer carried no signature."@en .
 
 v:mismatch a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Key changed"@en, "Sleutel verander"@af ;
+    skos:prefLabel "Key changed"@en, "Sleutel verander"@af, "Clave modificada"@es, "Clé modifiée"@fr, "Chave alterada"@pt, "Schlüssel geändert"@de, "Sleutel gewijzigd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's federation with its peers, as Heratio's ahg-federation keeps it."@en ;
     skos:definition "Signed by a key other than the one pinned: not trusted until an operator clears the pin."@en .
 
 v:invalid a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Signature wrong"@en, "Handtekening verkeerd"@af ;
+    skos:prefLabel "Signature wrong"@en, "Handtekening verkeerd"@af, "Firma incorrecta"@es, "Signature incorrecte"@fr, "Assinatura incorreta"@pt, "Signatur falsch"@de, "Handtekening onjuist"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's federation with its peers, as Heratio's ahg-federation keeps it."@en ;
     skos:definition "The signature does not match the answer."@en .
 
 v:local a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "On this server"@en, "Op hierdie bediener"@af ;
+    skos:prefLabel "On this server"@en, "Op hierdie bediener"@af, "En este servidor"@es, "Sur ce serveur"@fr, "Neste servidor"@pt, "Auf diesem Server"@de, "Op deze server"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's federation with its peers, as Heratio's ahg-federation keeps it."@en ;
     skos:definition "An institution on this installation, read here: nothing to verify."@en .

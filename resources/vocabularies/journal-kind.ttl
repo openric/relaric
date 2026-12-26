@@ -18,13 +18,13 @@ v: a skos:ConceptScheme ;
 v:publication a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Publication"@en, "Publikasie"@af ;
+    skos:prefLabel "Publication"@en, "Publikasie"@af, "Publicación"@es, "Publication"@fr, "Publicação"@pt, "Veröffentlichung"@de, "Publicatie"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A journal the institution or researcher publishes."@en .
 
 v:manuscript a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Manuscript"@en, "Manuskrip"@af ;
+    skos:prefLabel "Manuscript"@en, "Manuskrip"@af, "Manuscrito"@es, "Manuscrit"@fr, "Manuscrito"@pt, "Handschrift"@de, "Handschrift"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A manuscript being prepared for an outside journal."@en .

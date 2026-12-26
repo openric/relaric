@@ -18,23 +18,23 @@ v: a skos:ConceptScheme ;
 v:draft a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Draft"@en ;
+    skos:prefLabel "Draft"@en, "Borrador"@es, "Ébauche"@fr, "Preliminar"@pt, "Entwurf"@de, "Concept"@nl ;
     skos:definition "Entered and not yet reviewed. Never shown publicly."@en .
 
 v:reviewed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Reviewed"@en ;
+    skos:prefLabel "Reviewed"@en, "Revisado"@es, "Examiné"@fr, "Revisto"@pt, "Überprüft"@de, "Beoordeeld"@nl ;
     skos:definition "Approved by a reviewer and not yet published. Never shown publicly."@en .
 
 v:published a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Published"@en ;
+    skos:prefLabel "Published"@en, "Publicado"@es, "Publié"@fr, "Publicado"@pt, "Veröffentlicht"@de, "Gepubliceerd"@nl ;
     skos:definition "Shown in public discovery, the API and exports."@en .
 
 v:withdrawn a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Withdrawn"@en ;
+    skos:prefLabel "Withdrawn"@en, "Retirado"@es, "Retiré"@fr, "Retirado"@pt, "Zurückgezogen"@de, "Ingetrokken"@nl ;
     skos:definition "Taken out of public view after being published. Kept, never deleted."@en .

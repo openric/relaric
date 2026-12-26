@@ -8,7 +8,7 @@
     @if($template)
         @php($values = ['record' => \App\Relations\EntityKinds::label($r->record), 'reference_code' => $r->record->referenceCode(), 'location' => $where,
             'researcher' => $r->booking->researcher->first_name.' '.$r->booking->researcher->last_name, 'card_number' => $r->booking->researcher->card_number, 'room' => $r->booking->room->name,
-            'date' => $r->booking->booking_date->format('Y-m-d'), 'time' => substr($r->booking->start_time, 0, 5), 'priority' => $r->priority->label(['en']), 'handling' => $r->handling_instructions])
+            'date' => $r->booking->booking_date->format('Y-m-d'), 'time' => substr($r->booking->start_time, 0, 5), 'priority' => $r->priority->label(\App\Support\Vocab::languages()), 'handling' => $r->handling_instructions])
         @for($i = 0; $i < $template->copies_default; $i++)<div class="slip">{!! \App\Research\DocumentTemplates::fill($template->body, $values) !!}</div>@endfor
     @else
     <div class="slip"><dl>
@@ -16,7 +16,7 @@
     <dt>{{ __('Reference code') }}</dt><dd>{{ $r->record->referenceCode() }}</dd>
     <dt>{{ __('Where it is kept') }}</dt><dd>{{ $where }}</dd>
     <dt>{{ __('For') }}</dt><dd>{{ $r->booking->researcher->first_name }} {{ $r->booking->researcher->last_name }} ({{ $r->booking->researcher->card_number }}) · {{ $r->booking->room->name }} · {{ $r->booking->booking_date->format('Y-m-d') }} {{ substr($r->booking->start_time, 0, 5) }}</dd>
-    <dt>{{ __('Priority') }}</dt><dd>{{ $r->priority->label(['en']) }}</dd>
+    <dt>{{ __('Priority') }}</dt><dd>{{ $r->priority->label(\App\Support\Vocab::languages()) }}</dd>
     @if($r->handling_instructions)<dt>{{ __('Handling') }}</dt><dd>{{ $r->handling_instructions }}</dd>@endif
 </dl></div>
     @endif

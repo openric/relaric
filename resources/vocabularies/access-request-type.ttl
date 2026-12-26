@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:view a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "View restricted material"@en ;
+    skos:prefLabel "View restricted material"@en, "Ver material restringido"@es, "Consulter les documents sous restriction"@fr, "Ver material restrito"@pt, "Eingeschränktes Material anzeigen"@de, "Bekijk beperkt materiaal"@nl ;
     skos:scopeNote "Operational: the handling of a request for access, not part of any RiC description."@en ;
     skos:definition "To see material that is not open."@en .
 
 v:copy a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Request copies"@en ;
+    skos:prefLabel "Request copies"@en, "Solicitar copias"@es, "Demander des copies"@fr, "Solicitar cópias"@pt, "Kopien anfordern"@de, "Vraag kopieën aan"@nl ;
     skos:scopeNote "Operational: the handling of a request for access, not part of any RiC description."@en ;
     skos:definition "To have copies made."@en .
 
 v:publish a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Permission to publish"@en ;
+    skos:prefLabel "Permission to publish"@en, "Autorización de publicación"@es, "Autorisation de publier"@fr, "Autorização para publicação"@pt, "Veröffentlichungsgenehmigung"@de, "Publicatiemachtiging"@nl ;
     skos:scopeNote "Operational: the handling of a request for access, not part of any RiC description."@en ;
     skos:definition "To publish or reproduce material."@en .
 
 v:research a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Research access"@en ;
+    skos:prefLabel "Research access"@en, "Acceso de investigación"@es, "Accès à la recherche"@fr, "Acesso para investigação"@pt, "Forschungszugang"@de, "Onderzoeksraadpleging"@nl ;
     skos:scopeNote "Operational: the handling of a request for access, not part of any RiC description."@en ;
     skos:definition "To use the material for research."@en .
 
 v:other a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Other"@en ;
+    skos:prefLabel "Other"@en, "Otro"@es, "Autre"@fr, "Outro"@pt, "Andere"@de, "Overige"@nl ;
     skos:scopeNote "Operational: the handling of a request for access, not part of any RiC description."@en ;
     skos:definition "Anything else, said in the description."@en .

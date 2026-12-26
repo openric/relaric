@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:mint a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Mint"@en, "Skep"@af ;
+    skos:prefLabel "Mint"@en, "Skep"@af, "Acuñar"@es, "Générer"@fr, "Gerar"@pt, "Prägen"@de, "Munt"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the DOIs the institution registers at DataCite for its units of description, as Heratio's ahg-doi-manage keeps them."@en ;
     skos:definition "Register a DOI for the unit."@en .
 
 v:update a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Update"@en, "Bywerk"@af ;
+    skos:prefLabel "Update"@en, "Bywerk"@af, "Actualizar"@es, "Mettre à jour"@fr, "Atualizar"@pt, "Aktualisieren"@de, "Werk bij"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the DOIs the institution registers at DataCite for its units of description, as Heratio's ahg-doi-manage keeps them."@en ;
     skos:definition "Send the unit's metadata to DataCite again."@en .
 
 v:verify a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Verify"@en, "Verifieer"@af ;
+    skos:prefLabel "Verify"@en, "Verifieer"@af, "Verificar"@es, "Vérifier"@fr, "Verificar"@pt, "Überprüfen"@de, "Verifieer"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the DOIs the institution registers at DataCite for its units of description, as Heratio's ahg-doi-manage keeps them."@en ;
     skos:definition "Ask DataCite what state the DOI is in."@en .
 
 v:hide a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Hide"@en, "Versteek"@af ;
+    skos:prefLabel "Hide"@en, "Versteek"@af, "Ocultar"@es, "Masquer"@fr, "Ocultar"@pt, "Ausblenden"@de, "Verberg"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the DOIs the institution registers at DataCite for its units of description, as Heratio's ahg-doi-manage keeps them."@en ;
     skos:definition "Take the DOI out of DataCite's search, leaving it resolving."@en .

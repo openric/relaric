@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:pending a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Pending"@en, "Hangende"@af ;
+    skos:prefLabel "Pending"@en, "Hangende"@af, "Pendiente"@es, "En attente"@fr, "Pendente"@pt, "Ausstehend"@de, "In afwachting"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession's appraisal and valuation, as PSIS and Heratio keep it."@en ;
     skos:definition "Not yet decided."@en .
 
 v:accept a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Accept"@en, "Aanvaar"@af ;
+    skos:prefLabel "Accept"@en, "Aanvaar"@af, "Aceptar"@es, "Accepter"@fr, "Aceitar"@pt, "Annehmen"@de, "Accepteer"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession's appraisal and valuation, as PSIS and Heratio keep it."@en ;
     skos:definition "Accept it into the holdings."@en .
 
 v:reject a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Reject"@en, "Afkeur"@af ;
+    skos:prefLabel "Reject"@en, "Afkeur"@af, "Rechazar"@es, "Rejeter"@fr, "Rejeitar"@pt, "Ablehnen"@de, "Weiger"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession's appraisal and valuation, as PSIS and Heratio keep it."@en ;
     skos:definition "Do not accept it."@en .
 
 v:partial a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Partial"@en, "Gedeeltelik"@af ;
+    skos:prefLabel "Partial"@en, "Gedeeltelik"@af, "Parcial"@es, "Partiel"@fr, "Parcial"@pt, "Teilweise"@de, "Gedeeltelijk"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession's appraisal and valuation, as PSIS and Heratio keep it."@en ;
     skos:definition "Accept part of it."@en .
 
 v:defer a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Defer"@en, "Uitstel"@af ;
+    skos:prefLabel "Defer"@en, "Uitstel"@af, "Diferir"@es, "Différer"@fr, "Adiar"@pt, "Zurückstellen"@de, "Uitstellen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession's appraisal and valuation, as PSIS and Heratio keep it."@en ;
     skos:definition "Decide later."@en .

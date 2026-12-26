@@ -19,14 +19,14 @@ v: a skos:ConceptScheme ;
 v:clipboard a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Add to the clipboard"@en, "Voeg by die knipbord"@af ;
+    skos:prefLabel "Add to the clipboard"@en, "Voeg by die knipbord"@af, "Agregar al portapapeles"@es, "Ajouter au presse-papier"@fr, "Adicionar à área de transferência"@pt, "Zur Zwischenablage hinzufügen"@de, "Voeg toe aan klembord"@nl ;
     skos:scopeNote "Not a RiC-O term: how RelaRiC shows a description to the public under a display profile, as Heratio's ahg-display does; not exported."@en ;
     skos:definition "Put the unit on the reader's clipboard, to export or print with others."@en .
 
 v:favourites a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Keep as a favourite"@en, "Hou as gunsteling"@af ;
+    skos:prefLabel "Keep as a favourite"@en, "Hou as gunsteling"@af, "Guardar como favorito"@es, "Conserver en favori"@fr, "Manter como favorito"@pt, "Als Favorit speichern"@de, "Bewaar als favoriet"@nl ;
     skos:scopeNote "Not a RiC-O term: how RelaRiC shows a description to the public under a display profile, as Heratio's ahg-display does; not exported."@en ;
     skos:definition "Keep the unit among the reader's favourites."@en .
 
@@ -34,27 +34,27 @@ v:order a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     owl:deprecated true ;
-    skos:prefLabel "Order a copy"@en, "Bestel 'n kopie"@af ;
+    skos:prefLabel "Order a copy"@en, "Bestel 'n kopie"@af, "Solicitar una copia"@es, "Commander une copie"@fr, "Solicitar uma cópia"@pt, "Eine Kopie bestellen"@de, "Bestel een kopie"@nl ;
     skos:scopeNote "Not a RiC-O term: how RelaRiC shows a description to the public under a display profile, as Heratio's ahg-display does; not exported."@en ;
     skos:definition "Order a reproduction from the shop, where the institution sells them. Deprecated in RelaRiC 2.0.0, which removed the shop module."@en .
 
 v:cite a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Cite"@en, "Haal aan"@af ;
+    skos:prefLabel "Cite"@en, "Haal aan"@af, "Citar"@es, "Citer"@fr, "Citar"@pt, "Zitieren"@de, "Citeer"@nl ;
     skos:scopeNote "Not a RiC-O term: how RelaRiC shows a description to the public under a display profile, as Heratio's ahg-display does; not exported."@en ;
     skos:definition "Show how to cite the unit."@en .
 
 v:feedback a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Give feedback"@en, "Gee terugvoer"@af ;
+    skos:prefLabel "Give feedback"@en, "Gee terugvoer"@af, "Enviar comentarios"@es, "Donner un avis"@fr, "Enviar comentários"@pt, "Rückmeldung geben"@de, "Geef feedback"@nl ;
     skos:scopeNote "Not a RiC-O term: how RelaRiC shows a description to the public under a display profile, as Heratio's ahg-display does; not exported."@en ;
     skos:definition "Send the institution feedback on the record."@en .
 
 v:download a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Download the files"@en, "Laai die lêers af"@af ;
+    skos:prefLabel "Download the files"@en, "Laai die lêers af"@af, "Descargar los archivos"@es, "Télécharger les fichiers"@fr, "Transferir os ficheiros"@pt, "Die Dateien herunterladen"@de, "Download de bestanden"@nl ;
     skos:scopeNote "Not a RiC-O term: how RelaRiC shows a description to the public under a display profile, as Heratio's ahg-display does; not exported."@en ;
     skos:definition "Download the files the reader may have."@en .

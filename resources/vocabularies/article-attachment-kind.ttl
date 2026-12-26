@@ -18,69 +18,69 @@ v: a skos:ConceptScheme ;
 v:guide a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Guide"@en, "Gids"@af ;
+    skos:prefLabel "Guide"@en, "Gids"@af, "Guía"@es, "Guide"@fr, "Guia"@pt, "Leitfaden"@de, "Gids"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's articles on its public site, as Heratio's ahg-articles keeps them."@en ;
     skos:definition "A guide to read or follow."@en .
 
 v:template a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Template"@en, "Sjabloon"@af ;
+    skos:prefLabel "Template"@en, "Sjabloon"@af, "Plantilla"@es, "Modèle"@fr, "Modelo"@pt, "Vorlage"@de, "Sjabloon"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's articles on its public site, as Heratio's ahg-articles keeps them."@en ;
     skos:definition "A template to fill in or adapt."@en .
 
 v:checklist a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Checklist"@en, "Kontrolelys"@af ;
+    skos:prefLabel "Checklist"@en, "Kontrolelys"@af, "Lista de comprobación"@es, "Liste de vérification"@fr, "Lista de verificação"@pt, "Checkliste"@de, "Checklist"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's articles on its public site, as Heratio's ahg-articles keeps them."@en ;
     skos:definition "A checklist or tick-sheet."@en .
 
 v:worksheet a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Worksheet"@en, "Werkblad"@af ;
+    skos:prefLabel "Worksheet"@en, "Werkblad"@af, "Hoja de trabajo"@es, "Feuille de travail"@fr, "Folha de trabalho"@pt, "Arbeitsblatt"@de, "Werkblad"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's articles on its public site, as Heratio's ahg-articles keeps them."@en ;
     skos:definition "A worksheet."@en .
 
 v:report a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Report"@en, "Verslag"@af ;
+    skos:prefLabel "Report"@en, "Verslag"@af, "Informe"@es, "Rapport"@fr, "Relatório"@pt, "Bericht"@de, "Rapport"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's articles on its public site, as Heratio's ahg-articles keeps them."@en ;
     skos:definition "A report."@en .
 
 v:dataset a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Dataset"@en, "Datastel"@af ;
+    skos:prefLabel "Dataset"@en, "Datastel"@af, "Conjunto de datos"@es, "Jeu de données"@fr, "Conjunto de dados"@pt, "Datensatz"@de, "Dataset"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's articles on its public site, as Heratio's ahg-articles keeps them."@en ;
     skos:definition "A dataset."@en .
 
 v:presentation a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Presentation"@en, "Aanbieding"@af ;
+    skos:prefLabel "Presentation"@en, "Aanbieding"@af, "Presentación"@es, "Présentation"@fr, "Apresentação"@pt, "Präsentation"@de, "Presentatie"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's articles on its public site, as Heratio's ahg-articles keeps them."@en ;
     skos:definition "A presentation or slide deck."@en .
 
 v:policy a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Policy"@en, "Beleid"@af ;
+    skos:prefLabel "Policy"@en, "Beleid"@af, "Política"@es, "Politique"@fr, "Política"@pt, "Richtlinie"@de, "Beleidsregel"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's articles on its public site, as Heratio's ahg-articles keeps them."@en ;
     skos:definition "A policy."@en .
 
 v:conference-paper a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Conference paper"@en, "Konferensievoordrag"@af ;
+    skos:prefLabel "Conference paper"@en, "Konferensievoordrag"@af, "Comunicación a congreso"@es, "Communication de conférence"@fr, "Comunicação em conferência"@pt, "Konferenzbeitrag"@de, "Conferentiebijdrage"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's articles on its public site, as Heratio's ahg-articles keeps them."@en ;
     skos:definition "A paper given at a conference."@en .
 
 v:video a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Video"@en, "Video"@af ;
+    skos:prefLabel "Video"@en, "Video"@af, "Vídeo"@es, "Vidéo"@fr, "Vídeo"@pt, "Video"@de, "Video"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's articles on its public site, as Heratio's ahg-articles keeps them."@en ;
     skos:definition "A video, played in the page."@en .

@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:chart a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Chart or figure"@en, "Grafiek of figuur"@af ;
+    skos:prefLabel "Chart or figure"@en, "Grafiek of figuur"@af, "Gráfico o figura"@es, "Graphique ou figure"@fr, "Gráfico ou figura"@pt, "Diagramm oder Abbildung"@de, "Grafiek of figuur"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A chart or figure."@en .
 
 v:table a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Table"@en, "Tabel"@af ;
+    skos:prefLabel "Table"@en, "Tabel"@af, "Tabla"@es, "Tableau"@fr, "Tabela"@pt, "Tabelle"@de, "Tabel"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A table."@en .
 
 v:theme a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Theme or coded finding"@en, "Tema of gekodeerde bevinding"@af ;
+    skos:prefLabel "Theme or coded finding"@en, "Tema of gekodeerde bevinding"@af, "Tema o resultado codificado"@es, "Thème ou résultat codé"@fr, "Tema ou resultado codificado"@pt, "Thema oder codierte Erhebung"@de, "Thema of gecodeerde bevinding"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A theme or coded finding."@en .
 
 v:statistic a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Statistic or test"@en, "Statistiek of toets"@af ;
+    skos:prefLabel "Statistic or test"@en, "Statistiek of toets"@af, "Estadística o prueba"@es, "Statistique ou test"@fr, "Estatística ou teste"@pt, "Statistik oder Test"@de, "Statistiek of test"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A statistic or test."@en .
 
 v:other a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Other"@en, "Ander"@af ;
+    skos:prefLabel "Other"@en, "Ander"@af, "Otro"@es, "Autre"@fr, "Outro"@pt, "Andere"@de, "Overige"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Something else."@en .

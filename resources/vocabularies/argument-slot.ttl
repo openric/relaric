@@ -18,62 +18,62 @@ v: a skos:ConceptScheme ;
 v:problem a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Problem"@en, "Probleem"@af ;
+    skos:prefLabel "Problem"@en, "Probleem"@af, "Problema"@es, "Problème"@fr, "Problema"@pt, "Problem"@de, "Probleem"@nl ;
     skos:scopeNote "Not a RiC-O term: a step of an argument, as Heratio's argument builder names it."@en ;
     skos:definition "The situation or puzzle the work addresses."@en .
 
 v:gap a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Gap"@en, "Leemte"@af ;
+    skos:prefLabel "Gap"@en, "Leemte"@af, "Laguna"@es, "Lacune"@fr, "Lacuna"@pt, "Lücke"@de, "Gat"@nl ;
     skos:scopeNote "Not a RiC-O term: a step of an argument, as Heratio's argument builder names it."@en ;
     skos:definition "What is missing or unresolved in current knowledge."@en .
 
 v:frame a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Frame"@en, "Raamwerk"@af ;
+    skos:prefLabel "Frame"@en, "Raamwerk"@af, "Marco"@es, "Cadre"@fr, "Enquadramento"@pt, "Rahmen"@de, "Kader"@nl ;
     skos:scopeNote "Not a RiC-O term: a step of an argument, as Heratio's argument builder names it."@en ;
     skos:definition "The theoretical or conceptual lens applied."@en .
 
 v:method a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Method"@en, "Metode"@af ;
+    skos:prefLabel "Method"@en, "Metode"@af, "Método"@es, "Méthode"@fr, "Método"@pt, "Methode"@de, "Methode"@nl ;
     skos:scopeNote "Not a RiC-O term: a step of an argument, as Heratio's argument builder names it."@en ;
     skos:definition "How the claim is established or tested."@en .
 
 v:evidence a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Evidence"@en, "Bewyse"@af ;
+    skos:prefLabel "Evidence"@en, "Bewyse"@af, "Evidencia"@es, "Preuve"@fr, "Evidência"@pt, "Beleg"@de, "Bewijs"@nl ;
     skos:scopeNote "Not a RiC-O term: a step of an argument, as Heratio's argument builder names it."@en ;
     skos:definition "The core supported finding the case rests on."@en .
 
 v:analysis a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Analysis"@en, "Ontleding"@af ;
+    skos:prefLabel "Analysis"@en, "Ontleding"@af, "Análisis"@es, "Analyse"@fr, "Análise"@pt, "Analyse"@de, "Analyse"@nl ;
     skos:scopeNote "Not a RiC-O term: a step of an argument, as Heratio's argument builder names it."@en ;
     skos:definition "What the evidence means once interpreted."@en .
 
 v:counterargument a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Counterargument"@en, "Teenargument"@af ;
+    skos:prefLabel "Counterargument"@en, "Teenargument"@af, "Contraargumento"@es, "Contre-argument"@fr, "Contra-argumento"@pt, "Gegenargument"@de, "Tegenargument"@nl ;
     skos:scopeNote "Not a RiC-O term: a step of an argument, as Heratio's argument builder names it."@en ;
     skos:definition "The strongest objection and the response to it."@en .
 
 v:contribution a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Contribution"@en, "Bydrae"@af ;
+    skos:prefLabel "Contribution"@en, "Bydrae"@af, "Aporte"@es, "Contribution"@fr, "Contribuição"@pt, "Beitrag"@de, "Bijdrage"@nl ;
     skos:scopeNote "Not a RiC-O term: a step of an argument, as Heratio's argument builder names it."@en ;
     skos:definition "What this adds that did not exist before."@en .
 
 v:implication a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Implication"@en, "Implikasie"@af ;
+    skos:prefLabel "Implication"@en, "Implikasie"@af, "Implicación"@es, "Implication"@fr, "Implicação"@pt, "Konsequenz"@de, "Implicatie"@nl ;
     skos:scopeNote "Not a RiC-O term: a step of an argument, as Heratio's argument builder names it."@en ;
     skos:definition "Why it matters: consequences and next steps."@en .

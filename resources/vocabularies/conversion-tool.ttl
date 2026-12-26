@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:imagemagick a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "ImageMagick"@en, "ImageMagick"@af ;
+    skos:prefLabel "ImageMagick"@en, "ImageMagick"@af, "ImageMagick"@es, "ImageMagick"@fr, "ImageMagick"@pt, "ImageMagick"@de, "ImageMagick"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's preservation planning, as Heratio's ahg-preservation keeps it."@en ;
     skos:definition "Images, to TIFF or JPEG."@en .
 
 v:ffmpeg a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "FFmpeg"@en, "FFmpeg"@af ;
+    skos:prefLabel "FFmpeg"@en, "FFmpeg"@af, "FFmpeg"@es, "FFmpeg"@fr, "FFmpeg"@pt, "FFmpeg"@de, "FFmpeg"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's preservation planning, as Heratio's ahg-preservation keeps it."@en ;
     skos:definition "Sound and video, to WAV, FLAC, Matroska or MP4."@en .
 
 v:ghostscript a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Ghostscript"@en, "Ghostscript"@af ;
+    skos:prefLabel "Ghostscript"@en, "Ghostscript"@af, "Ghostscript"@es, "Ghostscript"@fr, "Ghostscript"@pt, "Ghostscript"@de, "Ghostscript"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's preservation planning, as Heratio's ahg-preservation keeps it."@en ;
     skos:definition "PDF, to PDF/A-2b."@en .
 
 v:libreoffice a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "LibreOffice"@en, "LibreOffice"@af ;
+    skos:prefLabel "LibreOffice"@en, "LibreOffice"@af, "LibreOffice"@es, "LibreOffice"@fr, "LibreOffice"@pt, "LibreOffice"@de, "LibreOffice"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's preservation planning, as Heratio's ahg-preservation keeps it."@en ;
     skos:definition "Office documents, to PDF or the OpenDocument formats."@en .

@@ -18,20 +18,20 @@ v: a skos:ConceptScheme ;
 v:sip a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Submission Information Package"@en, "Voorleggingsinligtingspakket"@af ;
+    skos:prefLabel "Submission Information Package"@en, "Voorleggingsinligtingspakket"@af, "Paquete de información de envío"@es, "Paquet d'information de dépôt"@fr, "Pacote de informação de transferência"@pt, "Übermittlungspaket"@de, "Indierverpakket"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's preservation packages, as Heratio's ahg-preservation keeps them."@en ;
     skos:definition "What a producer gives the archive to take in."@en .
 
 v:aip a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Archival Information Package"@en, "Argiefinligtingspakket"@af ;
+    skos:prefLabel "Archival Information Package"@en, "Argiefinligtingspakket"@af, "Paquete de información archivística"@es, "Paquet d'information archivistique"@fr, "Pacote de informação de arquivo"@pt, "Archivierungspaket"@de, "Archiefinformatiepakket"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's preservation packages, as Heratio's ahg-preservation keeps them."@en ;
     skos:definition "What the archive keeps: the files and everything needed to keep them readable."@en .
 
 v:dip a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Dissemination Information Package"@en, "Verspreidingsinligtingspakket"@af ;
+    skos:prefLabel "Dissemination Information Package"@en, "Verspreidingsinligtingspakket"@af, "Paquete de información de difusión"@es, "Paquet d'information de diffusion"@fr, "Pacote de informação de difusão"@pt, "Auslieferungspaket"@de, "Informatiepakket voor ontsluiting"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's preservation packages, as Heratio's ahg-preservation keeps them."@en ;
     skos:definition "What the archive gives a reader: copies to use and their description."@en .

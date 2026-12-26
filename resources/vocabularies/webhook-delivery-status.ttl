@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:pending a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Waiting"@en, "Wag"@af ;
+    skos:prefLabel "Waiting"@en, "Wag"@af, "En espera"@es, "En attente"@fr, "Em espera"@pt, "Wartend"@de, "Wachtend"@nl ;
     skos:scopeNote "Not a RiC-O term: what RelaRiC tells another system when it happens, as Heratio's ahg-api webhooks keep it."@en ;
     skos:definition "Not yet sent."@en .
 
 v:delivered a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Delivered"@en, "Afgelewer"@af ;
+    skos:prefLabel "Delivered"@en, "Afgelewer"@af, "Entregado"@es, "Livré"@fr, "Entregue"@pt, "Zugestellt"@de, "Afgeleverd"@nl ;
     skos:scopeNote "Not a RiC-O term: what RelaRiC tells another system when it happens, as Heratio's ahg-api webhooks keep it."@en ;
     skos:definition "The receiver answered with success."@en .
 
 v:retrying a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Trying again"@en, "Probeer weer"@af ;
+    skos:prefLabel "Trying again"@en, "Probeer weer"@af, "Reintentando"@es, "Nouvelle tentative"@fr, "A tentar novamente"@pt, "Erneuter Versuch"@de, "Opnieuw proberen"@nl ;
     skos:scopeNote "Not a RiC-O term: what RelaRiC tells another system when it happens, as Heratio's ahg-api webhooks keep it."@en ;
     skos:definition "It failed and will be sent again."@en .
 
 v:failed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Failed"@en, "Misluk"@af ;
+    skos:prefLabel "Failed"@en, "Misluk"@af, "Fallido"@es, "Échec"@fr, "Falhado"@pt, "Fehlgeschlagen"@de, "Mislukt"@nl ;
     skos:scopeNote "Not a RiC-O term: what RelaRiC tells another system when it happens, as Heratio's ahg-api webhooks keep it."@en ;
     skos:definition "It failed five times; no more attempts."@en .

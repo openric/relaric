@@ -18,13 +18,13 @@ v: a skos:ConceptScheme ;
 v:online a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Online"@en, "Aanlyn"@af ;
+    skos:prefLabel "Online"@en, "Aanlyn"@af, "En línea"@es, "En ligne"@fr, "Online"@pt, "Online"@de, "Online"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-researcher-manage keeps it."@en ;
     skos:definition "Made in RelaRiC."@en .
 
 v:offline a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Offline"@en, "Vanlyn"@af ;
+    skos:prefLabel "Offline"@en, "Vanlyn"@af, "Sin conexión"@es, "Hors ligne"@fr, "Offline"@pt, "Offline"@de, "Offline"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-researcher-manage keeps it."@en ;
     skos:definition "Imported from an exchange file made away from RelaRiC."@en .

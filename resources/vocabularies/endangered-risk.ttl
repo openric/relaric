@@ -18,48 +18,48 @@ v: a skos:ConceptScheme ;
 v:conflict a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Conflict or unrest"@en, "Konflik of onrus"@af ;
+    skos:prefLabel "Conflict or unrest"@en, "Konflik of onrus"@af, "Conflicto o disturbios"@es, "Conflit ou troubles"@fr, "Conflito ou instabilidade"@pt, "Konflikt oder Instabilität"@de, "Conflict of onrust"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's register of heritage at risk, as Heratio's ahg-semantic-search keeps it. A flag is a prioritisation aid, not a prediction of loss."@en ;
     skos:definition "Armed conflict, civil unrest or instability threatens the item or its holding site."@en .
 
 v:climate a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Climate or environment"@en, "Klimaat of omgewing"@af ;
+    skos:prefLabel "Climate or environment"@en, "Klimaat of omgewing"@af, "Clima o medio ambiente"@es, "Climat ou environnement"@fr, "Clima ou ambiente"@pt, "Klima oder Umwelt"@de, "Klimaat of omgeving"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's register of heritage at risk, as Heratio's ahg-semantic-search keeps it. A flag is a prioritisation aid, not a prediction of loss."@en ;
     skos:definition "Flood, fire, drought, sea-level rise or other environmental pressure threatens the item."@en .
 
 v:decay a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Material decay"@en, "Materiaalverval"@af ;
+    skos:prefLabel "Material decay"@en, "Materiaalverval"@af, "Deterioro del material"@es, "Dégradation matérielle"@fr, "Degradação do material"@pt, "Materialzerfall"@de, "Materieel verval"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's register of heritage at risk, as Heratio's ahg-semantic-search keeps it. A flag is a prioritisation aid, not a prediction of loss."@en ;
     skos:definition "The physical carrier is degrading: fragile media, obsolete formats, mould, corrosion or embrittlement."@en .
 
 v:funding a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Funding or stewardship risk"@en, "Befondsings- of bewaringsrisiko"@af ;
+    skos:prefLabel "Funding or stewardship risk"@en, "Befondsings- of bewaringsrisiko"@af, "Riesgo de financiación o custodia"@es, "Financement ou risque de gestion"@fr, "Risco de financiamento ou de gestão"@pt, "Finanzierungs- oder Verwaltungsrisiko"@de, "Financierings- of beheersrisico"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's register of heritage at risk, as Heratio's ahg-semantic-search keeps it. A flag is a prioritisation aid, not a prediction of loss."@en ;
     skos:definition "Loss of funding or custodial capacity puts ongoing care and access at risk."@en .
 
 v:displacement a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Displacement"@en, "Verplasing"@af ;
+    skos:prefLabel "Displacement"@en, "Verplasing"@af, "Desplazamiento"@es, "Déplacement"@fr, "Deslocamento"@pt, "Verdrängung"@de, "Verplaatsing"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's register of heritage at risk, as Heratio's ahg-semantic-search keeps it. A flag is a prioritisation aid, not a prediction of loss."@en ;
     skos:definition "The item or community of origin is displaced, threatening continuity of context and care."@en .
 
 v:digitisation-gap a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Digitisation gap"@en, "Digitaliseringsgaping"@af ;
+    skos:prefLabel "Digitisation gap"@en, "Digitaliseringsgaping"@af, "Brecha digital"@es, "Retard de numérisation"@fr, "Lacuna de digitalização"@pt, "Digitalisierungsrückstand"@de, "Digitaliseringskloof"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's register of heritage at risk, as Heratio's ahg-semantic-search keeps it. A flag is a prioritisation aid, not a prediction of loss."@en ;
     skos:definition "No durable digital surrogate exists yet, so the only record is the vulnerable original."@en .
 
 v:other a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Other risk"@en, "Ander risiko"@af ;
+    skos:prefLabel "Other risk"@en, "Ander risiko"@af, "Otro riesgo"@es, "Autre risque"@fr, "Outro risco"@pt, "Anderes Risiko"@de, "Ander risico"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's register of heritage at risk, as Heratio's ahg-semantic-search keeps it. A flag is a prioritisation aid, not a prediction of loss."@en ;
     skos:definition "Another documented risk to the item that warrants prioritised capture."@en .

@@ -18,20 +18,20 @@ v: a skos:ConceptScheme ;
 v:approve-reject a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Approve / Reject"@en, "Goedkeur / Afkeur"@af ;
+    skos:prefLabel "Approve / Reject"@en, "Goedkeur / Afkeur"@af, "Aprobar / Rechazar"@es, "Approuver / Rejeter"@fr, "Aprovar / Rejeitar"@pt, "Genehmigen / Ablehnen"@de, "Goedkeuren / Afwijzen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the workflow, as Heratio's ahg-workflow keeps it."@en ;
     skos:definition "Approve it, reject it or return it."@en .
 
 v:acknowledge a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Acknowledge"@en, "Erken"@af ;
+    skos:prefLabel "Acknowledge"@en, "Erken"@af, "Confirmar"@es, "Prendre connaissance"@fr, "Reconhecer"@pt, "Bestätigen"@de, "Bevestigen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the workflow, as Heratio's ahg-workflow keeps it."@en ;
     skos:definition "Acknowledge it."@en .
 
 v:review-only a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Review Only"@en, "Slegs hersien"@af ;
+    skos:prefLabel "Review Only"@en, "Slegs hersien"@af, "Solo revisión"@es, "Consulter uniquement"@fr, "Apenas revisão"@pt, "Nur prüfen"@de, "Alleen beoordelen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the workflow, as Heratio's ahg-workflow keeps it."@en ;
     skos:definition "Review it, with no decision."@en .

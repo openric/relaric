@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:download a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Download"@en, "Aflaai"@af ;
+    skos:prefLabel "Download"@en, "Aflaai"@af, "Descargas"@es, "Télécharger"@fr, "Download"@pt, "Herunterladen"@de, "Download"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "From the researcher's request page."@en .
 
 v:email a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Email"@en, "E-pos"@af ;
+    skos:prefLabel "Email"@en, "E-pos"@af, "Correo electrónico"@es, "Courriel"@fr, "Email"@pt, "E-Mail"@de, "E-mail"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "By email."@en .
 
 v:post a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Post"@en, "Pos"@af ;
+    skos:prefLabel "Post"@en, "Pos"@af, "Correo postal"@es, "Poste"@fr, "Postal normal"@pt, "Post"@de, "Post"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "By post."@en .
 
 v:courier a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Courier"@en, "Koerier"@af ;
+    skos:prefLabel "Courier"@en, "Koerier"@af, "Mensajería"@es, "Coursier"@fr, "Correio expresso"@pt, "Kurierdienst"@de, "Koerier"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "By courier."@en .
 
 v:collect a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Collect"@en, "Kom haal"@af ;
+    skos:prefLabel "Collect"@en, "Kom haal"@af, "Recogida"@es, "Sur place"@fr, "Entrega em mão"@pt, "Abholung"@de, "Afhalen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Collected from the institution."@en .

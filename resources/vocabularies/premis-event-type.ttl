@@ -18,7 +18,7 @@ v: a skos:ConceptScheme ;
 v:ingestion a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Ingestion"@en, "Inname"@af ;
+    skos:prefLabel "Ingestion"@en, "Inname"@af, "Ingestión"@es, "Ingestion"@fr, "Ingestão"@pt, "Aufnahme"@de, "Inname"@nl ;
     skos:exactMatch <http://id.loc.gov/vocabulary/preservation/eventType/ing> ;
     skos:scopeNote "Not a RiC-O term: a PREMIS 3 event type, exported in PREMIS with the Library of Congress preservation vocabulary term it matches."@en ;
     skos:definition "A file taken into the institution's keeping."@en .
@@ -26,7 +26,7 @@ v:ingestion a skos:Concept ;
 v:creation a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Creation"@en, "Skepping"@af ;
+    skos:prefLabel "Creation"@en, "Skepping"@af, "Creación"@es, "Création/Production"@fr, "Produção"@pt, "Anlage"@de, "Vervaardig"@nl ;
     skos:exactMatch <http://id.loc.gov/vocabulary/preservation/eventType/cre> ;
     skos:scopeNote "Not a RiC-O term: a PREMIS 3 event type, exported in PREMIS with the Library of Congress preservation vocabulary term it matches."@en ;
     skos:definition "A new file made from another, such as a viewing copy made from a master."@en .
@@ -34,7 +34,7 @@ v:creation a skos:Concept ;
 v:message-digest-calculation a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Message digest calculation"@en, "Berekening van boodskapopsomming"@af ;
+    skos:prefLabel "Message digest calculation"@en, "Berekening van boodskapopsomming"@af, "Cálculo de resumen criptográfico"@es, "Calcul de condensat"@fr, "Cálculo de resumo de mensagem"@pt, "Berechnung der Prüfsumme"@de, "Berekening van messagesamenvatting"@nl ;
     skos:exactMatch <http://id.loc.gov/vocabulary/preservation/eventType/mes> ;
     skos:scopeNote "Not a RiC-O term: a PREMIS 3 event type, exported in PREMIS with the Library of Congress preservation vocabulary term it matches."@en ;
     skos:definition "Its SHA-256 worked out."@en .
@@ -42,7 +42,7 @@ v:message-digest-calculation a skos:Concept ;
 v:virus-check a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Virus check"@en, "Viruskontrole"@af ;
+    skos:prefLabel "Virus check"@en, "Viruskontrole"@af, "Comprobación de virus"@es, "Vérification antivirale"@fr, "Verificação de vírus"@pt, "Virenprüfung"@de, "Virustest"@nl ;
     skos:exactMatch <http://id.loc.gov/vocabulary/preservation/eventType/vir> ;
     skos:scopeNote "Not a RiC-O term: a PREMIS 3 event type, exported in PREMIS with the Library of Congress preservation vocabulary term it matches."@en ;
     skos:definition "Scanned for viruses."@en .
@@ -50,7 +50,7 @@ v:virus-check a skos:Concept ;
 v:format-identification a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Format identification"@en, "Formaatidentifikasie"@af ;
+    skos:prefLabel "Format identification"@en, "Formaatidentifikasie"@af, "Identificación de formato"@es, "Identification du format"@fr, "Identificação de formato"@pt, "Formatidentifizierung"@de, "Formatidentificatie"@nl ;
     skos:exactMatch <http://id.loc.gov/vocabulary/preservation/eventType/for> ;
     skos:scopeNote "Not a RiC-O term: a PREMIS 3 event type, exported in PREMIS with the Library of Congress preservation vocabulary term it matches."@en ;
     skos:definition "Its file format identified against PRONOM."@en .
@@ -58,7 +58,7 @@ v:format-identification a skos:Concept ;
 v:metadata-extraction a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Metadata extraction"@en, "Metadata-onttrekking"@af ;
+    skos:prefLabel "Metadata extraction"@en, "Metadata-onttrekking"@af, "Extracción de metadatos"@es, "Extraction des métadonnées"@fr, "Extração de metadados"@pt, "Extraktion der Metadaten"@de, "Metadata-extractie"@nl ;
     skos:exactMatch <http://id.loc.gov/vocabulary/preservation/eventType/mee> ;
     skos:scopeNote "Not a RiC-O term: a PREMIS 3 event type, exported in PREMIS with the Library of Congress preservation vocabulary term it matches."@en ;
     skos:definition "Its embedded metadata read."@en .
@@ -66,7 +66,7 @@ v:metadata-extraction a skos:Concept ;
 v:fixity-check a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Fixity check"@en, "Fixiteitskontrole"@af ;
+    skos:prefLabel "Fixity check"@en, "Fixiteitskontrole"@af, "Comprobación de integridad"@es, "Vérification de l'intégrité"@fr, "Verificação de integridade"@pt, "Integritätsprüfung"@de, "Integriteitscontrole"@nl ;
     skos:exactMatch <http://id.loc.gov/vocabulary/preservation/eventType/fix> ;
     skos:scopeNote "Not a RiC-O term: a PREMIS 3 event type, exported in PREMIS with the Library of Congress preservation vocabulary term it matches."@en ;
     skos:definition "Its size and SHA-256 compared with what came in."@en .
@@ -74,7 +74,7 @@ v:fixity-check a skos:Concept ;
 v:validation a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Validation"@en, "Validering"@af ;
+    skos:prefLabel "Validation"@en, "Validering"@af, "Validación"@es, "Validation"@fr, "Validação"@pt, "Validierung"@de, "Validatie"@nl ;
     skos:exactMatch <http://id.loc.gov/vocabulary/preservation/eventType/val> ;
     skos:scopeNote "Not a RiC-O term: a PREMIS 3 event type, exported in PREMIS with the Library of Congress preservation vocabulary term it matches."@en ;
     skos:definition "Checked against the specification of its format."@en .
@@ -82,7 +82,7 @@ v:validation a skos:Concept ;
 v:migration a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Migration"@en, "Migrasie"@af ;
+    skos:prefLabel "Migration"@en, "Migrasie"@af, "Migración"@es, "Migration"@fr, "Migração"@pt, "Migration"@de, "Migratie"@nl ;
     skos:exactMatch <http://id.loc.gov/vocabulary/preservation/eventType/mig> ;
     skos:scopeNote "Not a RiC-O term: a PREMIS 3 event type, exported in PREMIS with the Library of Congress preservation vocabulary term it matches."@en ;
     skos:definition "Its content carried into another format."@en .
@@ -90,7 +90,7 @@ v:migration a skos:Concept ;
 v:normalization a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Normalisation"@en, "Normalisering"@af ;
+    skos:prefLabel "Normalisation"@en, "Normalisering"@af, "Normalización"@es, "Normalisation"@fr, "Normalização"@pt, "Normalisierung"@de, "Normalisatie"@nl ;
     skos:exactMatch <http://id.loc.gov/vocabulary/preservation/eventType/nor> ;
     skos:scopeNote "Not a RiC-O term: a PREMIS 3 event type, exported in PREMIS with the Library of Congress preservation vocabulary term it matches."@en ;
     skos:definition "A preservation copy made in a format the institution prefers."@en .
@@ -98,7 +98,7 @@ v:normalization a skos:Concept ;
 v:replication a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Replication"@en, "Replikasie"@af ;
+    skos:prefLabel "Replication"@en, "Replikasie"@af, "Replicación"@es, "Réplication"@fr, "Replicação"@pt, "Replikation"@de, "Replicatie"@nl ;
     skos:exactMatch <http://id.loc.gov/vocabulary/preservation/eventType/rep> ;
     skos:scopeNote "Not a RiC-O term: a PREMIS 3 event type, exported in PREMIS with the Library of Congress preservation vocabulary term it matches."@en ;
     skos:definition "A copy kept in another place."@en .
@@ -106,7 +106,7 @@ v:replication a skos:Concept ;
 v:deletion a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Deletion"@en, "Skrapping"@af ;
+    skos:prefLabel "Deletion"@en, "Skrapping"@af, "Eliminación"@es, "Suppression"@fr, "Eliminação"@pt, "Löschung"@de, "Verwijderen"@nl ;
     skos:exactMatch <http://id.loc.gov/vocabulary/preservation/eventType/del> ;
     skos:scopeNote "Not a RiC-O term: a PREMIS 3 event type, exported in PREMIS with the Library of Congress preservation vocabulary term it matches."@en ;
     skos:definition "Removed from the institution's keeping."@en .

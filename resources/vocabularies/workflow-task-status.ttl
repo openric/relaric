@@ -18,48 +18,48 @@ v: a skos:ConceptScheme ;
 v:pending a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Pending"@en, "Hangende"@af ;
+    skos:prefLabel "Pending"@en, "Hangende"@af, "Pendiente"@es, "En attente"@fr, "Pendente"@pt, "Ausstehend"@de, "In behandeling"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the workflow, as Heratio's ahg-workflow keeps it."@en ;
     skos:definition "Waiting to be claimed or assigned."@en .
 
 v:claimed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Claimed"@en, "Geëis"@af ;
+    skos:prefLabel "Claimed"@en, "Geëis"@af, "Reclamado"@es, "Réclamé"@fr, "Reivindicado"@pt, "In Anspruch genommen"@de, "Geclaimd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the workflow, as Heratio's ahg-workflow keeps it."@en ;
     skos:definition "Taken by someone."@en .
 
 v:in-progress a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "In progress"@en, "Aan die gang"@af ;
+    skos:prefLabel "In progress"@en, "Aan die gang"@af, "En curso"@es, "En cours"@fr, "Em curso"@pt, "In Bearbeitung"@de, "Bezig"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the workflow, as Heratio's ahg-workflow keeps it."@en ;
     skos:definition "Being worked on."@en .
 
 v:returned a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Returned"@en, "Teruggestuur"@af ;
+    skos:prefLabel "Returned"@en, "Teruggestuur"@af, "Devuelto"@es, "Retourné"@fr, "Devolvido"@pt, "Zurückgewiesen"@de, "Teruggestuurd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the workflow, as Heratio's ahg-workflow keeps it."@en ;
     skos:definition "Returned to whoever submitted it, for revision."@en .
 
 v:approved a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Approved"@en, "Goedgekeur"@af ;
+    skos:prefLabel "Approved"@en, "Goedgekeur"@af, "Aprobado"@es, "Approuvé"@fr, "Aprovado"@pt, "Genehmigt"@de, "Goedgekeurd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the workflow, as Heratio's ahg-workflow keeps it."@en ;
     skos:definition "Done and approved."@en .
 
 v:rejected a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Rejected"@en, "Afgekeur"@af ;
+    skos:prefLabel "Rejected"@en, "Afgekeur"@af, "Rechazado"@es, "Rejeté"@fr, "Rejeitado"@pt, "Abgelehnt"@de, "Afgewezen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the workflow, as Heratio's ahg-workflow keeps it."@en ;
     skos:definition "Done and rejected."@en .
 
 v:cancelled a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Cancelled"@en, "Gekanselleer"@af ;
+    skos:prefLabel "Cancelled"@en, "Gekanselleer"@af, "Cancelado"@es, "Annulé"@fr, "Cancelado"@pt, "Abgebrochen"@de, "Geannuleerd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the workflow, as Heratio's ahg-workflow keeps it."@en ;
     skos:definition "Stopped."@en .

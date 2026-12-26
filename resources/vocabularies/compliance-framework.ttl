@@ -18,41 +18,41 @@ v: a skos:ConceptScheme ;
 v:iso-15489 a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "ISO 15489 (Records management)"@en, "ISO 15489 (Rekordbestuur)"@af ;
+    skos:prefLabel "ISO 15489 (Records management)"@en, "ISO 15489 (Rekordbestuur)"@af, "ISO 15489 (Gestión de documentos)"@es, "ISO 15489 (Gestion des documents d'archives)"@fr, "ISO 15489 (Gestão de documentos de arquivo)"@pt, "ISO 15489 (Aktenmanagement)"@de, "ISO 15489 (Archiefmanagement)"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the records management of the institution, as Heratio's ahg-records-manage keeps it."@en ;
     skos:definition "ISO 15489-1:2016, records management concepts and principles."@en .
 
 v:iso-16175 a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "ISO 16175 (ERM principles)"@en, "ISO 16175 (ERB-beginsels)"@af ;
+    skos:prefLabel "ISO 16175 (ERM principles)"@en, "ISO 16175 (ERB-beginsels)"@af, "ISO 16175 (Principios de GED)"@es, "ISO 16175 (Principes ERM)"@fr, "ISO 16175 (Princípios de ERM)"@pt, "ISO 16175 (ERM-Grundsätze)"@de, "ISO 16175 (ERM-principes)"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the records management of the institution, as Heratio's ahg-records-manage keeps it."@en ;
     skos:definition "ISO 16175, records in digital systems."@en .
 
 v:moreq2010 a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "MoReq2010"@en, "MoReq2010"@af ;
+    skos:prefLabel "MoReq2010"@en, "MoReq2010"@af, "MoReq2010"@es, "MoReq2010"@fr, "MoReq2010"@pt, "MoReq2010"@de, "MoReq2010"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the records management of the institution, as Heratio's ahg-records-manage keeps it."@en ;
     skos:definition "The DLM Forum's Modular Requirements for Records Systems."@en .
 
 v:dod-5015-2 a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "DoD 5015.2"@en, "DoD 5015.2"@af ;
+    skos:prefLabel "DoD 5015.2"@en, "DoD 5015.2"@af, "DoD 5015.2"@es, "DoD 5015.2"@fr, "DoD 5015.2"@pt, "DoD 5015.2"@de, "DoD 5015.2"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the records management of the institution, as Heratio's ahg-records-manage keeps it."@en ;
     skos:definition "The US Department of Defense records management standard."@en .
 
 v:iso-30300 a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "ISO 30300 (MSR)"@en, "ISO 30300 (BSR)"@af ;
+    skos:prefLabel "ISO 30300 (MSR)"@en, "ISO 30300 (BSR)"@af, "ISO 30300 (SGSI)"@es, "ISO 30300 (SGSA)"@fr, "ISO 30300 (SGR)"@pt, "ISO 30300 (MANCO)"@de, "ISO 30300 (MSR)"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the records management of the institution, as Heratio's ahg-records-manage keeps it."@en ;
     skos:definition "Management systems for records."@en .
 
 v:iso-23081 a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "ISO 23081 (Metadata for records)"@en, "ISO 23081 (Metadata vir rekords)"@af ;
+    skos:prefLabel "ISO 23081 (Metadata for records)"@en, "ISO 23081 (Metadata vir rekords)"@af, "ISO 23081 (Metadatos para documentos)"@es, "ISO 23081 (Métadonnées pour les documents d'archives)"@fr, "ISO 23081 (Metadados para documentos de arquivo)"@pt, "ISO 23081 (Metadaten für Unterlagen)"@de, "ISO 23081 (Metadata voor archiefstukken)"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the records management of the institution, as Heratio's ahg-records-manage keeps it."@en ;
     skos:definition "Metadata for managing records."@en .

@@ -18,48 +18,48 @@ v: a skos:ConceptScheme ;
 v:viaf a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "VIAF"@en, "VIAF"@af ;
+    skos:prefLabel "VIAF"@en, "VIAF"@af, "VIAF"@es, "VIAF"@fr, "VIAF"@pt, "VIAF"@de, "VIAF"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the review of a name a description mentions, as Heratio's ahg-authority-resolution keeps it; what is decided is exported as the relation it makes, with its assertions."@en ;
     skos:definition "The Virtual International Authority File. Its data is dedicated to the public domain under CC0 1.0."@en .
 
 v:wikidata a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Wikidata"@en, "Wikidata"@af ;
+    skos:prefLabel "Wikidata"@en, "Wikidata"@af, "Wikidata"@es, "Wikidata"@fr, "Wikidata"@pt, "Wikidata"@de, "Wikidata"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the review of a name a description mentions, as Heratio's ahg-authority-resolution keeps it; what is decided is exported as the relation it makes, with its assertions."@en ;
     skos:definition "Wikidata. Its structured data is released under CC0 1.0."@en .
 
 v:geonames a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "GeoNames"@en, "GeoNames"@af ;
+    skos:prefLabel "GeoNames"@en, "GeoNames"@af, "GeoNames"@es, "GeoNames"@fr, "GeoNames"@pt, "GeoNames"@de, "GeoNames"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the review of a name a description mentions, as Heratio's ahg-authority-resolution keeps it; what is decided is exported as the relation it makes, with its assertions."@en ;
     skos:definition "GeoNames, for places. Its data is licensed under CC BY 4.0, and the API needs a registered username."@en .
 
 v:tgn a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Getty TGN"@en, "Getty TGN"@af ;
+    skos:prefLabel "Getty TGN"@en, "Getty TGN"@af, "Getty TGN"@es, "Getty TGN"@fr, "Getty TGN"@pt, "Getty TGN"@de, "Getty TGN"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the review of a name a description mentions, as Heratio's ahg-authority-resolution keeps it; what is decided is exported as the relation it makes, with its assertions."@en ;
     skos:definition "The Getty Thesaurus of Geographic Names, under ODC-BY 1.0. Not yet searched."@en .
 
 v:gnd a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "GND"@en, "GND"@af ;
+    skos:prefLabel "GND"@en, "GND"@af, "GND"@es, "GND"@fr, "GND"@pt, "GND"@de, "GND"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the review of a name a description mentions, as Heratio's ahg-authority-resolution keeps it; what is decided is exported as the relation it makes, with its assertions."@en ;
     skos:definition "The Gemeinsame Normdatei of the Deutsche Nationalbibliothek, under CC0 1.0. Not yet searched."@en .
 
 v:isni a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "ISNI"@en, "ISNI"@af ;
+    skos:prefLabel "ISNI"@en, "ISNI"@af, "ISNI"@es, "ISNI"@fr, "ISNI"@pt, "ISNI"@de, "ISNI"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the review of a name a description mentions, as Heratio's ahg-authority-resolution keeps it; what is decided is exported as the relation it makes, with its assertions."@en ;
     skos:definition "The International Standard Name Identifier, under ODC-BY 1.0. Not yet searched."@en .
 
 v:sagnc a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "SAGNC"@en, "SAGNC"@af ;
+    skos:prefLabel "SAGNC"@en, "SAGNC"@af, "SAGNC"@es, "SAGNC"@fr, "SAGNC"@pt, "SAGNC"@de, "SAGNC"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the review of a name a description mentions, as Heratio's ahg-authority-resolution keeps it; what is decided is exported as the relation it makes, with its assertions."@en ;
     skos:definition "The South African Geographical Names Council gazetteer. Not yet searched."@en .

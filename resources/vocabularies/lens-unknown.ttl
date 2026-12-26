@@ -18,13 +18,13 @@ v: a skos:ConceptScheme ;
 v:keep a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Keep them, and say how many"@en, "Behou hulle, en sê hoeveel"@af ;
+    skos:prefLabel "Keep them, and say how many"@en, "Behou hulle, en sê hoeveel"@af, "Consérvelos e indique cuántos"@es, "Conservez-les et indiquez-en le nombre"@fr, "Conservá-los e indicar quantos são"@pt, "Behalten und Anzahl angeben"@de, "Behoud ze en vermeld hoeveel"@nl ;
     skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of RelaRiC (ADR 0026, ADR 0029)."@en ;
     skos:definition "Selected as if it met the condition, and counted on the result."@en .
 
 v:leave-out a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Leave them out, and say how many"@en, "Laat hulle weg, en sê hoeveel"@af ;
+    skos:prefLabel "Leave them out, and say how many"@en, "Laat hulle weg, en sê hoeveel"@af, "Omita los que no sean relevantes e indique cuántos"@es, "Éliminez-les et indiquez-en le nombre"@fr, "Não os conservar e indicar quantos são"@pt, "Auslassen und Anzahl angeben"@de, "Laat ze weg en vermeld hoeveel"@nl ;
     skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of RelaRiC (ADR 0026, ADR 0029)."@en ;
     skos:definition "Not selected, and counted on the result."@en .

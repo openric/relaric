@@ -9,7 +9,7 @@
     @if(session('status'))<p role="status">{{ session('status') }}</p>@endif
     @if($errors->any())<div class="error" role="alert">@foreach($errors->all() as $e)<p>{{ $e }}</p>@endforeach</div>@endif
     <p><strong>{{ __('Persistent IRI') }}:</strong> <code>{{ $activity->iri }}</code>
-        <br><strong>{{ __('Activity type') }}:</strong> {{ $activity->activityType ? $activity->activityType->anyLabel(['en']).' ('.$activity->activityType->vocabulary->title.')' : 'not set' }} @include('description._ric', ['term' => 'rico:hasActivityType'])</p>
+        <br><strong>{{ __('Activity type') }}:</strong> {{ $activity->activityType ? $activity->activityType->anyLabel(\App\Support\Vocab::languages()).' ('.$activity->activityType->vocabulary->title.')' : 'not set' }} @include('description._ric', ['term' => 'rico:hasActivityType'])</p>
     @if($canUpdate)
         @include('description._actions', ['subject' => $activity, 'editRoute' => 'activities.edit', 'required' => 'activity-name'])
     @endif

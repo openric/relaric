@@ -23,6 +23,8 @@ adapted_from: settings-user-guide.md
 - Whether to **show the counts** of what is published under the introduction.
 - **Credits for data reused from others**, shown at the foot of the home page.
 
+**In other languages.** Under **These texts in other languages**, the heading, the introduction, the credits and the footer text can each be written again for every interface language the institution offers. A visitor who chooses that language sees that version; where it is empty, they see the text as written above. The static pages are translated on their own pages, under **Public site**, **Static pages**.
+
 For a home page of your own design, make a landing page the default; see [Landing pages](/help/article/landing-page-user-guide).
 
 ## Languages

@@ -18,13 +18,13 @@ v: a skos:ConceptScheme ;
 v:heuristic a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Rules"@en, "Reëls"@af ;
+    skos:prefLabel "Rules"@en, "Reëls"@af, "Normas"@es, "Règles"@fr, "Regras"@pt, "Regeln"@de, "Regels"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "The engine's rules."@en .
 
 v:ai a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "AI"@en, "KI"@af ;
+    skos:prefLabel "AI"@en, "KI"@af, "IA"@es, "IA"@fr, "IA"@pt, "KI"@de, "AI"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "The AI services of phase 17."@en .

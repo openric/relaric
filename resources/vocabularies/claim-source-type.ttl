@@ -18,41 +18,41 @@ v: a skos:ConceptScheme ;
 v:record a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Record"@en, "Rekord"@af ;
+    skos:prefLabel "Record"@en, "Rekord"@af, "Documento"@es, "Objet informationnel"@fr, "Documento de arquivo"@pt, "Unterlage"@de, "Archiefstuk"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A record of the catalogue."@en .
 
 v:collection-item a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Collection item"@en, "Versamelingsitem"@af ;
+    skos:prefLabel "Collection item"@en, "Versamelingsitem"@af, "Unidad documental simple de colección"@es, "Pièce de collection"@fr, "Item de coleção"@pt, "Einzelstück"@de, "Stuk"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "An item of one of the researcher's collections."@en .
 
 v:annotation a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Annotation"@en, "Annotasie"@af ;
+    skos:prefLabel "Annotation"@en, "Annotasie"@af, "Anotación"@es, "Annotation"@fr, "Anotação"@pt, "Anmerkung"@de, "Annotatie"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "One of the researcher's annotations."@en .
 
 v:bibliography a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Bibliography"@en, "Bibliografie"@af ;
+    skos:prefLabel "Bibliography"@en, "Bibliografie"@af, "Bibliografía"@es, "Bibliographie"@fr, "Bibliografia"@pt, "Bibliographie"@de, "Bibliografie"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "One of the researcher's bibliographies."@en .
 
 v:bibliography-entry a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Bibliography entry"@en, "Bibliografie-inskrywing"@af ;
+    skos:prefLabel "Bibliography entry"@en, "Bibliografie-inskrywing"@af, "Entrada bibliográfica"@es, "Entrée bibliographique"@fr, "Entrada bibliográfica"@pt, "Bibliographieeintrag"@de, "Bibliografische vermelding"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A work in one of the researcher's bibliographies."@en .
 
 v:claim a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Claim"@en, "Bewering"@af ;
+    skos:prefLabel "Claim"@en, "Bewering"@af, "Afirmación"@es, "Revendication"@fr, "Alegação"@pt, "Anspruch"@de, "Claim"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Another claim."@en .

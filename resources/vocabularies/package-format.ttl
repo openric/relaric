@@ -18,13 +18,13 @@ v: a skos:ConceptScheme ;
 v:zip a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "BagIt bag in a ZIP file"@en, "BagIt-sak in 'n ZIP-lêer"@af ;
+    skos:prefLabel "BagIt bag in a ZIP file"@en, "BagIt-sak in 'n ZIP-lêer"@af, "Bolsa BagIt en un archivo ZIP"@es, "Sac BagIt dans un fichier ZIP"@fr, "Bag BagIt num ficheiro ZIP"@pt, "BagIt-Bag in einer ZIP-Datei"@de, "BagIt-bag in een ZIP-bestand"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's preservation packages, as Heratio's ahg-preservation keeps them."@en ;
     skos:definition "A BagIt 1.0 bag, in one ZIP file."@en .
 
 v:tar a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "BagIt bag in a TAR file"@en, "BagIt-sak in 'n TAR-lêer"@af ;
+    skos:prefLabel "BagIt bag in a TAR file"@en, "BagIt-sak in 'n TAR-lêer"@af, "Bolsa BagIt en un archivo TAR"@es, "Sac BagIt dans un fichier TAR"@fr, "Bag BagIt num ficheiro TAR"@pt, "BagIt-Bag in einer TAR-Datei"@de, "BagIt-bag in een TAR-bestand"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's preservation packages, as Heratio's ahg-preservation keeps them."@en ;
     skos:definition "A BagIt 1.0 bag, in one TAR file."@en .

@@ -16,7 +16,7 @@
             <label for="place_type">{{ __('Place type') }}</label> @include('description._ric', ['term' => 'rico:hasOrHadPlaceType'])
             <select id="place_type" name="place_type" style="font: inherit; padding: .5rem">
                 <option value="">{{ __('Not set') }}</option>
-                @foreach($types as $type)<option value="{{ $type->id }}" @selected(old('place_type', $place->place_type_id) === $type->id)>{{ $type->anyLabel(['en']) }} ({{ $type->vocabulary->title }})</option>@endforeach
+                @foreach($types as $type)<option value="{{ $type->id }}" @selected(old('place_type', $place->place_type_id) === $type->id)>{{ $type->anyLabel(\App\Support\Vocab::languages()) }} ({{ $type->vocabulary->title }})</option>@endforeach
             </select>
             @if($types->isEmpty())<small>{{ __('The institution has no place types yet; add them under') }} <a href="{{ route('vocabularies.index') }}">{{ __('Taxonomies') }}</a>.</small>@endif
             <label for="latitude">{{ __('Latitude (decimal degrees, WGS 84, -90 to 90)') }}</label> @include('description._ric', ['term' => 'rico:latitude'])

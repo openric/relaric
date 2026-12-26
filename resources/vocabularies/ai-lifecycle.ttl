@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:development a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "In development"@en, "In ontwikkeling"@af ;
+    skos:prefLabel "In development"@en, "In ontwikkeling"@af, "En desarrollo"@es, "En développement"@fr, "Em desenvolvimento"@pt, "In Entwicklung"@de, "In ontwikkeling"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's register of its AI systems, as Heratio's ahg-ai-compliance keeps it (EU AI Act; POPIA's accountability principle in South Africa)."@en ;
     skos:definition "Being built or tried; not yet used on the institution's records."@en .
 
 v:deployed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "In use"@en, "In gebruik"@af ;
+    skos:prefLabel "In use"@en, "In gebruik"@af, "En uso"@es, "En usage"@fr, "Em uso"@pt, "In Gebrauch"@de, "In gebruik"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's register of its AI systems, as Heratio's ahg-ai-compliance keeps it (EU AI Act; POPIA's accountability principle in South Africa)."@en ;
     skos:definition "Used on the institution's records."@en .
 
 v:suspended a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Suspended"@en, "Opgeskort"@af ;
+    skos:prefLabel "Suspended"@en, "Opgeskort"@af, "Suspendido"@es, "Suspendu"@fr, "Suspenso"@pt, "Ausgesetzt"@de, "Opgeschort"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's register of its AI systems, as Heratio's ahg-ai-compliance keeps it (EU AI Act; POPIA's accountability principle in South Africa)."@en ;
     skos:definition "Not used for now."@en .
 
 v:retired a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Retired"@en, "Afgetree"@af ;
+    skos:prefLabel "Retired"@en, "Afgetree"@af, "Retirado"@es, "Retiré"@fr, "Retirado"@pt, "Außer Gebrauch"@de, "Buiten gebruik"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's register of its AI systems, as Heratio's ahg-ai-compliance keeps it (EU AI Act; POPIA's accountability principle in South Africa)."@en ;
     skos:definition "No longer used."@en .

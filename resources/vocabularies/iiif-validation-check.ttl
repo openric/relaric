@@ -18,62 +18,62 @@ v: a skos:ConceptScheme ;
 v:label-present a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Title present"@en, "Titel teenwoordig"@af ;
+    skos:prefLabel "Title present"@en, "Titel teenwoordig"@af, "Título presente"@es, "Intitulé présent"@fr, "Título presente"@pt, "Titel vorhanden"@de, "Titel aanwezig"@nl ;
     skos:scopeNote "Not a RiC-O term: a check of a record's IIIF manifest, as PSIS's ahgIiifPlugin IiifValidationService makes it."@en ;
     skos:definition "The record has an authorised title, which the manifest needs as its label."@en .
 
 v:has-canvases a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Something to show"@en, "Iets om te wys"@af ;
+    skos:prefLabel "Something to show"@en, "Iets om te wys"@af, "Algo para mostrar"@es, "Élément à afficher"@fr, "Algo para mostrar"@pt, "Etwas anzuzeigendes"@de, "Iets om te tonen"@nl ;
     skos:scopeNote "Not a RiC-O term: a check of a record's IIIF manifest, as PSIS's ahgIiifPlugin IiifValidationService makes it."@en ;
     skos:definition "The record has an image a browser shows, or sound or video, that a canvas can paint."@en .
 
 v:files-present a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Files on disk"@en, "Lêers op skyf"@af ;
+    skos:prefLabel "Files on disk"@en, "Lêers op skyf"@af, "Archivos en disco"@es, "Fichiers sur disque"@fr, "Ficheiros em disco"@pt, "Dateien auf dem Datenträger"@de, "Bestanden op schijf"@nl ;
     skos:scopeNote "Not a RiC-O term: a check of a record's IIIF manifest, as PSIS's ahgIiifPlugin IiifValidationService makes it."@en ;
     skos:definition "Every file a canvas would paint is in the file store."@en .
 
 v:dimensions a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Sizes known"@en, "Groottes bekend"@af ;
+    skos:prefLabel "Sizes known"@en, "Groottes bekend"@af, "Tamaños conocidos"@es, "Tailles connues"@fr, "Dimensões conhecidas"@pt, "Größen bekannt"@de, "Maten bekend"@nl ;
     skos:scopeNote "Not a RiC-O term: a check of a record's IIIF manifest, as PSIS's ahgIiifPlugin IiifValidationService makes it."@en ;
     skos:definition "Every image a canvas would paint has a known width and height."@en .
 
 v:durations a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Lengths known"@en, "Lengtes bekend"@af ;
+    skos:prefLabel "Lengths known"@en, "Lengtes bekend"@af, "Duraciones conocidas"@es, "Durées connues"@fr, "Durações conhecidas"@pt, "Längen bekannt"@de, "Lengtes bekend"@nl ;
     skos:scopeNote "Not a RiC-O term: a check of a record's IIIF manifest, as PSIS's ahgIiifPlugin IiifValidationService makes it."@en ;
     skos:definition "Every sound or video a canvas would paint has a known duration; without one it is left out of the manifest."@en .
 
 v:thumbnail-present a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Thumbnail"@en, "Duimnael"@af ;
+    skos:prefLabel "Thumbnail"@en, "Duimnael"@af, "Miniatura"@es, "Vignette"@fr, "Ícone"@pt, "Miniaturbild"@de, "Thumbnail"@nl ;
     skos:scopeNote "Not a RiC-O term: a check of a record's IIIF manifest, as PSIS's ahgIiifPlugin IiifValidationService makes it."@en ;
     skos:definition "A thumbnail of the first canvas exists."@en .
 
 v:rights-present a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Rights statement"@en, "Regteverklaring"@af ;
+    skos:prefLabel "Rights statement"@en, "Regteverklaring"@af, "Declaración de derechos"@es, "Mention de droits"@fr, "Declaração de direitos"@pt, "Rechtsangabe"@de, "Rechtsverklaring"@nl ;
     skos:scopeNote "Not a RiC-O term: a check of a record's IIIF manifest, as PSIS's ahgIiifPlugin IiifValidationService makes it."@en ;
     skos:definition "A Creative Commons licence or RightsStatements.org statement is in force, for the manifest's rights."@en .
 
 v:required-statement a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Holder named"@en, "Bewaarder genoem"@af ;
+    skos:prefLabel "Holder named"@en, "Bewaarder genoem"@af, "Titular nombrado"@es, "Détenteur nommé"@fr, "Titular nomeado"@pt, "Inhaber benannt"@de, "Houder genoemd"@nl ;
     skos:scopeNote "Not a RiC-O term: a check of a record's IIIF manifest, as PSIS's ahgIiifPlugin IiifValidationService makes it."@en ;
     skos:definition "A repository holds the record, for the manifest's required statement."@en .
 
 v:published a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Published"@en, "Gepubliseer"@af ;
+    skos:prefLabel "Published"@en, "Gepubliseer"@af, "Publicado"@es, "Publié"@fr, "Publicado"@pt, "Veröffentlicht"@de, "Gepubliceerd"@nl ;
     skos:scopeNote "Not a RiC-O term: a check of a record's IIIF manifest, as PSIS's ahgIiifPlugin IiifValidationService makes it."@en ;
     skos:definition "The public can read the record, so its manifest is served."@en .

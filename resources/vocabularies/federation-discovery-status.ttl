@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:ok a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Answers the protocol"@en, "Antwoord die protokol"@af ;
+    skos:prefLabel "Answers the protocol"@en, "Antwoord die protokol"@af, "Responde al protocolo"@es, "Répond au protocole"@fr, "Responde ao protocolo"@pt, "Beantwortet das Protokoll"@de, "Beantwoordt het protocol"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's federation with its peers, as Heratio's ahg-federation keeps it."@en ;
     skos:definition "Its /open-data/protocol names its federation search and key."@en .
 
 v:unreachable a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Unreachable"@en, "Onbereikbaar"@af ;
+    skos:prefLabel "Unreachable"@en, "Onbereikbaar"@af, "Inalcanzable"@es, "Inaccessible"@fr, "Inacessível"@pt, "Nicht erreichbar"@de, "Onbereikbaar"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's federation with its peers, as Heratio's ahg-federation keeps it."@en ;
     skos:definition "It did not answer."@en .
 
 v:non-compliant a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Not compliant"@en, "Nie-nakomend"@af ;
+    skos:prefLabel "Not compliant"@en, "Nie-nakomend"@af, "No conforme"@es, "Non conforme"@fr, "Não conforme"@pt, "Nicht konform"@de, "Niet conform"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's federation with its peers, as Heratio's ahg-federation keeps it."@en ;
     skos:definition "It answered, but not with a federation block."@en .
 
 v:unknown a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Not probed"@en, "Nie getoets nie"@af ;
+    skos:prefLabel "Not probed"@en, "Nie getoets nie"@af, "No explorado"@es, "Non sondé"@fr, "Não verificado"@pt, "Nicht geprüft"@de, "Niet onderzocht"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's federation with its peers, as Heratio's ahg-federation keeps it."@en ;
     skos:definition "Not yet probed."@en .

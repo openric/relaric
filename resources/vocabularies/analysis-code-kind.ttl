@@ -18,13 +18,13 @@ v: a skos:ConceptScheme ;
 v:theme-tag a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Theme tag"@en, "Tema-etiket"@af ;
+    skos:prefLabel "Theme tag"@en, "Tema-etiket"@af, "Etiqueta temática"@es, "Étiquette thématique"@fr, "Etiqueta de tema"@pt, "Themen-Schlagwort"@de, "Onderwerpentag"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A theme to code by."@en .
 
 v:memo a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Memo"@en, "Memo"@af ;
+    skos:prefLabel "Memo"@en, "Memo"@af, "Nota"@es, "Mémo"@fr, "Memorando"@pt, "Memo"@de, "Memo"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A memo."@en .

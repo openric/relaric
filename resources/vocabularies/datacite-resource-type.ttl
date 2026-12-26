@@ -18,209 +18,209 @@ v: a skos:ConceptScheme ;
 v:Audiovisual a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Audiovisual"@en, "Oudiovisueel"@af ;
+    skos:prefLabel "Audiovisual"@en, "Oudiovisueel"@af, "Audiovisual"@es, "Audiovisuel"@fr, "Audiovisual"@pt, "Audiovisuell"@de, "Audiovisueel"@nl ;
     skos:scopeNote "Not a RiC-O term: DataCite Metadata Schema 4.5 resourceTypeGeneral, given to DataCite with a unit's DOI (roadmap phase 20c)."@en ;
     skos:definition "A series of visual representations, with or without sound."@en .
 
 v:Book a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Book"@en, "Boek"@af ;
+    skos:prefLabel "Book"@en, "Boek"@af, "Libro"@es, "Livre"@fr, "Livro"@pt, "Buch"@de, "Boek"@nl ;
     skos:scopeNote "Not a RiC-O term: DataCite Metadata Schema 4.5 resourceTypeGeneral, given to DataCite with a unit's DOI (roadmap phase 20c)."@en ;
     skos:definition "A book."@en .
 
 v:BookChapter a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Book chapter"@en, "Boekhoofstuk"@af ;
+    skos:prefLabel "Book chapter"@en, "Boekhoofstuk"@af, "Capítulo de libro"@es, "Chapitre d'ouvrage"@fr, "Capítulo de livro"@pt, "Buchkapitel"@de, "Boekhoofdstuk"@nl ;
     skos:scopeNote "Not a RiC-O term: DataCite Metadata Schema 4.5 resourceTypeGeneral, given to DataCite with a unit's DOI (roadmap phase 20c)."@en ;
     skos:definition "A chapter of a book."@en .
 
 v:Collection a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Collection"@en, "Versameling"@af ;
+    skos:prefLabel "Collection"@en, "Versameling"@af, "Colección"@es, "Collection"@fr, "Coleção"@pt, "Sammlung"@de, "Collectie"@nl ;
     skos:scopeNote "Not a RiC-O term: DataCite Metadata Schema 4.5 resourceTypeGeneral, given to DataCite with a unit's DOI (roadmap phase 20c)."@en ;
     skos:definition "An aggregation of resources, such as a fonds or series."@en .
 
 v:ComputationalNotebook a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Computational notebook"@en, "Berekeningsnotaboek"@af ;
+    skos:prefLabel "Computational notebook"@en, "Berekeningsnotaboek"@af, "Cuaderno computacional"@es, "Carnet computationnel"@fr, "Caderno computacional"@pt, "Berechenbares Notizbuch"@de, "Berekendocument"@nl ;
     skos:scopeNote "Not a RiC-O term: DataCite Metadata Schema 4.5 resourceTypeGeneral, given to DataCite with a unit's DOI (roadmap phase 20c)."@en ;
     skos:definition "A notebook of code, data and text."@en .
 
 v:ConferencePaper a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Conference paper"@en, "Konferensievoordrag"@af ;
+    skos:prefLabel "Conference paper"@en, "Konferensievoordrag"@af, "Ponencia"@es, "Communication de conférence"@fr, "Comunicação em conferência"@pt, "Konferenzbeitrag"@de, "Conferentiebijdrage"@nl ;
     skos:scopeNote "Not a RiC-O term: DataCite Metadata Schema 4.5 resourceTypeGeneral, given to DataCite with a unit's DOI (roadmap phase 20c)."@en ;
     skos:definition "A paper given at a conference."@en .
 
 v:ConferenceProceeding a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Conference proceeding"@en, "Konferensieverrigtinge"@af ;
+    skos:prefLabel "Conference proceeding"@en, "Konferensieverrigtinge"@af, "Actas de congreso"@es, "Actes de conférence"@fr, "Atas de conferência"@pt, "Konferenzbericht"@de, "Conferentieverslag"@nl ;
     skos:scopeNote "Not a RiC-O term: DataCite Metadata Schema 4.5 resourceTypeGeneral, given to DataCite with a unit's DOI (roadmap phase 20c)."@en ;
     skos:definition "The proceedings of a conference."@en .
 
 v:DataPaper a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Data paper"@en, "Datavoordrag"@af ;
+    skos:prefLabel "Data paper"@en, "Datavoordrag"@af, "Artículo de datos"@es, "Article de données"@fr, "Artigo de dados"@pt, "Datenartikel"@de, "Datapublicatie"@nl ;
     skos:scopeNote "Not a RiC-O term: DataCite Metadata Schema 4.5 resourceTypeGeneral, given to DataCite with a unit's DOI (roadmap phase 20c)."@en ;
     skos:definition "A paper describing a dataset."@en .
 
 v:Dataset a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Dataset"@en, "Datastel"@af ;
+    skos:prefLabel "Dataset"@en, "Datastel"@af, "Conjunto de datos"@es, "Jeu de données"@fr, "Conjunto de dados"@pt, "Datensatz"@de, "Dataset"@nl ;
     skos:scopeNote "Not a RiC-O term: DataCite Metadata Schema 4.5 resourceTypeGeneral, given to DataCite with a unit's DOI (roadmap phase 20c)."@en ;
     skos:definition "Data in a defined structure."@en .
 
 v:Dissertation a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Dissertation"@en, "Proefskrif"@af ;
+    skos:prefLabel "Dissertation"@en, "Proefskrif"@af, "Tesis"@es, "Thèse"@fr, "Dissertação"@pt, "Dissertation"@de, "Proefschrift"@nl ;
     skos:scopeNote "Not a RiC-O term: DataCite Metadata Schema 4.5 resourceTypeGeneral, given to DataCite with a unit's DOI (roadmap phase 20c)."@en ;
     skos:definition "A dissertation or thesis."@en .
 
 v:Event a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Event"@en, "Gebeurtenis"@af ;
+    skos:prefLabel "Event"@en, "Gebeurtenis"@af, "Evento"@es, "Événement"@fr, "Evento"@pt, "Ereignis"@de, "Gebeurtenis"@nl ;
     skos:scopeNote "Not a RiC-O term: DataCite Metadata Schema 4.5 resourceTypeGeneral, given to DataCite with a unit's DOI (roadmap phase 20c)."@en ;
     skos:definition "A non-persistent, time-based occurrence."@en .
 
 v:Image a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Image"@en, "Beeld"@af ;
+    skos:prefLabel "Image"@en, "Beeld"@af, "Imagen"@es, "Image"@fr, "Imagem"@pt, "Bild"@de, "Beeld"@nl ;
     skos:scopeNote "Not a RiC-O term: DataCite Metadata Schema 4.5 resourceTypeGeneral, given to DataCite with a unit's DOI (roadmap phase 20c)."@en ;
     skos:definition "A visual representation other than text."@en .
 
 v:Instrument a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Instrument"@en, "Instrument"@af ;
+    skos:prefLabel "Instrument"@en, "Instrument"@af, "Instrumento"@es, "Instrument"@fr, "Instrumento"@pt, "Instrument"@de, "Instrument"@nl ;
     skos:scopeNote "Not a RiC-O term: DataCite Metadata Schema 4.5 resourceTypeGeneral, given to DataCite with a unit's DOI (roadmap phase 20c)."@en ;
     skos:definition "A device for measurement or observation."@en .
 
 v:InteractiveResource a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Interactive resource"@en, "Interaktiewe hulpbron"@af ;
+    skos:prefLabel "Interactive resource"@en, "Interaktiewe hulpbron"@af, "Recurso interactivo"@es, "Ressource interactive"@fr, "Recurso interativo"@pt, "Interaktive Ressource"@de, "Interactieve bron"@nl ;
     skos:scopeNote "Not a RiC-O term: DataCite Metadata Schema 4.5 resourceTypeGeneral, given to DataCite with a unit's DOI (roadmap phase 20c)."@en ;
     skos:definition "A resource that asks something of its user."@en .
 
 v:Journal a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Journal"@en, "Joernaal"@af ;
+    skos:prefLabel "Journal"@en, "Joernaal"@af, "Revista"@es, "Revue"@fr, "Revista"@pt, "Zeitschrift"@de, "Tijdschrift"@nl ;
     skos:scopeNote "Not a RiC-O term: DataCite Metadata Schema 4.5 resourceTypeGeneral, given to DataCite with a unit's DOI (roadmap phase 20c)."@en ;
     skos:definition "A journal."@en .
 
 v:JournalArticle a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Journal article"@en, "Joernaalartikel"@af ;
+    skos:prefLabel "Journal article"@en, "Joernaalartikel"@af, "Artículo de revista"@es, "Article de revue"@fr, "Artigo de revista"@pt, "Zeitschriftenartikel"@de, "Tijdschriftartikel"@nl ;
     skos:scopeNote "Not a RiC-O term: DataCite Metadata Schema 4.5 resourceTypeGeneral, given to DataCite with a unit's DOI (roadmap phase 20c)."@en ;
     skos:definition "An article in a journal."@en .
 
 v:Model a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Model"@en, "Model"@af ;
+    skos:prefLabel "Model"@en, "Model"@af, "Modelo"@es, "Modèle"@fr, "Modelo"@pt, "Modell"@de, "Model"@nl ;
     skos:scopeNote "Not a RiC-O term: DataCite Metadata Schema 4.5 resourceTypeGeneral, given to DataCite with a unit's DOI (roadmap phase 20c)."@en ;
     skos:definition "An abstract, conceptual or physical representation."@en .
 
 v:OutputManagementPlan a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Output management plan"@en, "Uitsetbestuursplan"@af ;
+    skos:prefLabel "Output management plan"@en, "Uitsetbestuursplan"@af, "Plan de gestión de datos"@es, "Plan de gestion des données"@fr, "Plano de gestão de dados"@pt, "Plan zur Ergebnisverwaltung"@de, "Outputbeheerplan"@nl ;
     skos:scopeNote "Not a RiC-O term: DataCite Metadata Schema 4.5 resourceTypeGeneral, given to DataCite with a unit's DOI (roadmap phase 20c)."@en ;
     skos:definition "A plan for managing research outputs."@en .
 
 v:PeerReview a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Peer review"@en, "Portuurbeoordeling"@af ;
+    skos:prefLabel "Peer review"@en, "Portuurbeoordeling"@af, "Revisión por pares"@es, "Évaluation par les pairs"@fr, "Avaliação por pares"@pt, "Peer-Review"@de, "Peer review"@nl ;
     skos:scopeNote "Not a RiC-O term: DataCite Metadata Schema 4.5 resourceTypeGeneral, given to DataCite with a unit's DOI (roadmap phase 20c)."@en ;
     skos:definition "A review of another work."@en .
 
 v:PhysicalObject a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Physical object"@en, "Fisiese voorwerp"@af ;
+    skos:prefLabel "Physical object"@en, "Fisiese voorwerp"@af, "Objeto físico"@es, "Objet physique"@fr, "Objeto físico"@pt, "Physisches Objekt"@de, "Fysiek object"@nl ;
     skos:scopeNote "Not a RiC-O term: DataCite Metadata Schema 4.5 resourceTypeGeneral, given to DataCite with a unit's DOI (roadmap phase 20c)."@en ;
     skos:definition "An inanimate, three-dimensional object."@en .
 
 v:Preprint a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Preprint"@en, "Voordruk"@af ;
+    skos:prefLabel "Preprint"@en, "Voordruk"@af, "Preprint"@es, "Prépublication"@fr, "Preprint"@pt, "Preprint"@de, "Preprint"@nl ;
     skos:scopeNote "Not a RiC-O term: DataCite Metadata Schema 4.5 resourceTypeGeneral, given to DataCite with a unit's DOI (roadmap phase 20c)."@en ;
     skos:definition "A version of a work before peer review."@en .
 
 v:Report a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Report"@en, "Verslag"@af ;
+    skos:prefLabel "Report"@en, "Verslag"@af, "Informe"@es, "Rapport"@fr, "Relatório"@pt, "Bericht"@de, "Rapport"@nl ;
     skos:scopeNote "Not a RiC-O term: DataCite Metadata Schema 4.5 resourceTypeGeneral, given to DataCite with a unit's DOI (roadmap phase 20c)."@en ;
     skos:definition "A report."@en .
 
 v:Service a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Service"@en, "Diens"@af ;
+    skos:prefLabel "Service"@en, "Diens"@af, "Servicio"@es, "Service"@fr, "Serviço"@pt, "Dienst"@de, "Dienst"@nl ;
     skos:scopeNote "Not a RiC-O term: DataCite Metadata Schema 4.5 resourceTypeGeneral, given to DataCite with a unit's DOI (roadmap phase 20c)."@en ;
     skos:definition "A system that provides a function of value."@en .
 
 v:Software a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Software"@en, "Sagteware"@af ;
+    skos:prefLabel "Software"@en, "Sagteware"@af, "Software"@es, "Logiciel"@fr, "Software"@pt, "Software"@de, "Software"@nl ;
     skos:scopeNote "Not a RiC-O term: DataCite Metadata Schema 4.5 resourceTypeGeneral, given to DataCite with a unit's DOI (roadmap phase 20c)."@en ;
     skos:definition "Software."@en .
 
 v:Sound a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Sound"@en, "Klank"@af ;
+    skos:prefLabel "Sound"@en, "Klank"@af, "Sonido"@es, "Son"@fr, "Som"@pt, "Ton"@de, "Geluid"@nl ;
     skos:scopeNote "Not a RiC-O term: DataCite Metadata Schema 4.5 resourceTypeGeneral, given to DataCite with a unit's DOI (roadmap phase 20c)."@en ;
     skos:definition "A resource mostly to be heard."@en .
 
 v:Standard a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Standard"@en, "Standaard"@af ;
+    skos:prefLabel "Standard"@en, "Standaard"@af, "Norma"@es, "Norme"@fr, "Norma"@pt, "Standard"@de, "Standaard"@nl ;
     skos:scopeNote "Not a RiC-O term: DataCite Metadata Schema 4.5 resourceTypeGeneral, given to DataCite with a unit's DOI (roadmap phase 20c)."@en ;
     skos:definition "A standard."@en .
 
 v:StudyRegistration a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Study registration"@en, "Studieregistrasie"@af ;
+    skos:prefLabel "Study registration"@en, "Studieregistrasie"@af, "Registro de estudio"@es, "Enregistrement d'étude"@fr, "Registo de estudo"@pt, "Studienregistrierung"@de, "Onderzoeksregistratie"@nl ;
     skos:scopeNote "Not a RiC-O term: DataCite Metadata Schema 4.5 resourceTypeGeneral, given to DataCite with a unit's DOI (roadmap phase 20c)."@en ;
     skos:definition "A registration of a study."@en .
 
 v:Text a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Text"@en, "Teks"@af ;
+    skos:prefLabel "Text"@en, "Teks"@af, "Texto"@es, "Texte"@fr, "Texto"@pt, "Text"@de, "Tekst"@nl ;
     skos:scopeNote "Not a RiC-O term: DataCite Metadata Schema 4.5 resourceTypeGeneral, given to DataCite with a unit's DOI (roadmap phase 20c)."@en ;
     skos:definition "A resource mostly of words, such as a letter or a file of correspondence."@en .
 
 v:Workflow a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Workflow"@en, "Werkvloei"@af ;
+    skos:prefLabel "Workflow"@en, "Werkvloei"@af, "Flujo de trabajo"@es, "Flux de travail"@fr, "Fluxo de trabalho"@pt, "Arbeitsablauf"@de, "Werkstroom"@nl ;
     skos:scopeNote "Not a RiC-O term: DataCite Metadata Schema 4.5 resourceTypeGeneral, given to DataCite with a unit's DOI (roadmap phase 20c)."@en ;
     skos:definition "A structured series of steps."@en .
 
 v:Other a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Other"@en, "Ander"@af ;
+    skos:prefLabel "Other"@en, "Ander"@af, "Otro"@es, "Autre"@fr, "Outro"@pt, "Andere"@de, "Overig"@nl ;
     skos:scopeNote "Not a RiC-O term: DataCite Metadata Schema 4.5 resourceTypeGeneral, given to DataCite with a unit's DOI (roadmap phase 20c)."@en ;
     skos:definition "Of another type."@en .

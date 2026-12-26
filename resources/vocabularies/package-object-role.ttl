@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:payload a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Payload"@en, "Vrag"@af ;
+    skos:prefLabel "Payload"@en, "Vrag"@af, "Carga útil"@es, "Charge utile"@fr, "Carga útil"@pt, "Nutzdaten"@de, "Inhoud"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's preservation packages, as Heratio's ahg-preservation keeps them."@en ;
     skos:definition "A file kept or given: a master, a preservation master or a copy."@en .
 
 v:metadata a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Metadata"@en, "Metadata"@af ;
+    skos:prefLabel "Metadata"@en, "Metadata"@af, "Metadatos"@es, "Métadonnées"@fr, "Metadados"@pt, "Metadaten"@de, "Metadata"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's preservation packages, as Heratio's ahg-preservation keeps them."@en ;
     skos:definition "The description or preservation metadata of the payload, such as METS or PREMIS."@en .
 
 v:tag a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Tag file"@en, "Etiketlêer"@af ;
+    skos:prefLabel "Tag file"@en, "Etiketlêer"@af, "Archivo de etiquetas"@es, "Fichier de balises"@fr, "Ficheiro de marcação"@pt, "Tag-Datei"@de, "Tag-bestand"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's preservation packages, as Heratio's ahg-preservation keeps them."@en ;
     skos:definition "A BagIt tag file: bagit.txt or bag-info.txt."@en .
 
 v:manifest a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Manifest"@en, "Manifes"@af ;
+    skos:prefLabel "Manifest"@en, "Manifes"@af, "Manifiesto"@es, "Manifeste"@fr, "Manifesto"@pt, "Manifest"@de, "Manifest"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's preservation packages, as Heratio's ahg-preservation keeps them."@en ;
     skos:definition "The BagIt payload manifest: each file with its checksum."@en .
 
 v:tagmanifest a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Tag manifest"@en, "Etiketmanifes"@af ;
+    skos:prefLabel "Tag manifest"@en, "Etiketmanifes"@af, "Manifiesto de etiquetas"@es, "Manifeste de balises"@fr, "Manifesto de marcação"@pt, "Tag-Manifest"@de, "Tag-manifest"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's preservation packages, as Heratio's ahg-preservation keeps them."@en ;
     skos:definition "The BagIt tag manifest: each tag file with its checksum."@en .

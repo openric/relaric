@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:owned a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Owned"@en, "In besit"@af ;
+    skos:prefLabel "Owned"@en, "In besit"@af, "Propiedad"@es, "Propriété"@fr, "Propriedade"@pt, "Im Besitz"@de, "In eigendom"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the record's provenance overview, as Heratio keeps it."@en ;
     skos:definition "The institution owns it."@en .
 
 v:on-loan a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "On loan"@en, "Op lening"@af ;
+    skos:prefLabel "On loan"@en, "Op lening"@af, "En préstamo"@es, "Prêt"@fr, "Em empréstimo"@pt, "Ausgeliehen"@de, "In bruikleen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the record's provenance overview, as Heratio keeps it."@en ;
     skos:definition "It is on loan."@en .
 
 v:deposited a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Deposited"@en, "In bewaring gegee"@af ;
+    skos:prefLabel "Deposited"@en, "In bewaring gegee"@af, "En depósito"@es, "Dépôt"@fr, "Depositado"@pt, "Deponiert"@de, "In depot"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the record's provenance overview, as Heratio keeps it."@en ;
     skos:definition "It is deposited."@en .
 
 v:disputed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Disputed"@en, "Betwis"@af ;
+    skos:prefLabel "Disputed"@en, "Betwis"@af, "En disputa"@es, "Litigieux"@fr, "Contestado"@pt, "Umstritten"@de, "Betwist"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the record's provenance overview, as Heratio keeps it."@en ;
     skos:definition "Its ownership is disputed."@en .
 
 v:unknown a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Unknown"@en, "Onbekend"@af ;
+    skos:prefLabel "Unknown"@en, "Onbekend"@af, "Desconocido"@es, "Inconnu"@fr, "Desconhecido"@pt, "Unbekannt"@de, "Onbekend"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the record's provenance overview, as Heratio keeps it."@en ;
     skos:definition "Not known."@en .

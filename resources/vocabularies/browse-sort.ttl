@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:title a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Title"@en, "Titel"@af ;
+    skos:prefLabel "Title"@en, "Titel"@af, "Título"@es, "Intitulé"@fr, "Título"@pt, "Titel"@de, "Titel"@nl ;
     skos:scopeNote "Not a RiC-O term: how RelaRiC lists units of description when browsing, as Heratio's ahg-display browse settings do; not exported."@en ;
     skos:definition "The authorised title."@en .
 
 v:identifier a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Reference code"@en, "Verwysingskode"@af ;
+    skos:prefLabel "Reference code"@en, "Verwysingskode"@af, "Código de referencia"@es, "Code de référence"@fr, "Código de referência"@pt, "Signatur"@de, "Referentiecode"@nl ;
     skos:scopeNote "Not a RiC-O term: how RelaRiC lists units of description when browsing, as Heratio's ahg-display browse settings do; not exported."@en ;
     skos:definition "The unit's own identifier."@en .
 
 v:updated a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Last changed"@en, "Laas verander"@af ;
+    skos:prefLabel "Last changed"@en, "Laas verander"@af, "Última modificación"@es, "Dernière modification"@fr, "Última alteração"@pt, "Zuletzt geändert"@de, "Laatst gewijzigd"@nl ;
     skos:scopeNote "Not a RiC-O term: how RelaRiC lists units of description when browsing, as Heratio's ahg-display browse settings do; not exported."@en ;
     skos:definition "When the description was last changed."@en .
 
 v:start-date a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Earliest date"@en, "Vroegste datum"@af ;
+    skos:prefLabel "Earliest date"@en, "Vroegste datum"@af, "Fecha más antigua"@es, "Date la plus ancienne"@fr, "Data mais antiga"@pt, "Frühestes Datum"@de, "Vroegste datum"@nl ;
     skos:scopeNote "Not a RiC-O term: how RelaRiC lists units of description when browsing, as Heratio's ahg-display browse settings do; not exported."@en ;
     skos:definition "The earliest of its dates."@en .
 
 v:end-date a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Latest date"@en, "Jongste datum"@af ;
+    skos:prefLabel "Latest date"@en, "Jongste datum"@af, "Fecha más reciente"@es, "Date la plus récente"@fr, "Data mais recente"@pt, "Letztes Datum"@de, "Laatste datum"@nl ;
     skos:scopeNote "Not a RiC-O term: how RelaRiC lists units of description when browsing, as Heratio's ahg-display browse settings do; not exported."@en ;
     skos:definition "The latest of its dates."@en .

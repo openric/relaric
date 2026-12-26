@@ -18,41 +18,41 @@ v: a skos:ConceptScheme ;
 v:access a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Access"@en, "Toegang"@af ;
+    skos:prefLabel "Access"@en, "Toegang"@af, "Acceso"@es, "Accès"@fr, "Acesso"@pt, "Zugang"@de, "Raadpleging"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "Confirmation of what personal information is held, and a copy (POPIA s.23)."@en .
 
 v:correction a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Correction"@en, "Regstelling"@af ;
+    skos:prefLabel "Correction"@en, "Regstelling"@af, "Corrección"@es, "Correction"@fr, "Correção"@pt, "Korrektur"@de, "Correctie"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "Correction of inaccurate or incomplete personal information (POPIA s.24)."@en .
 
 v:deletion a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Deletion or destruction"@en, "Skrapping of vernietiging"@af ;
+    skos:prefLabel "Deletion or destruction"@en, "Skrapping of vernietiging"@af, "Supresión o eliminación"@es, "Suppression ou élimination"@fr, "Eliminação ou destruição"@pt, "Löschung oder Vernichtung"@de, "Verwijdering of vernietiging"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "Deletion of personal information the institution may no longer keep (POPIA s.24)."@en .
 
 v:objection a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Objection"@en, "Beswaar"@af ;
+    skos:prefLabel "Objection"@en, "Beswaar"@af, "Oposición"@es, "Objection"@fr, "Objeção"@pt, "Widerspruch"@de, "Bezwaar"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "Objection to processing (POPIA s.11(3))."@en .
 
 v:restriction a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Restriction"@en, "Beperking"@af ;
+    skos:prefLabel "Restriction"@en, "Beperking"@af, "Autorización"@es, "Restriction"@fr, "Restrição"@pt, "Beschränkung"@de, "Beperking"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "Restriction of processing (POPIA s.14(6))."@en .
 
 v:portability a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Portability"@en, "Oordraagbaarheid"@af ;
+    skos:prefLabel "Portability"@en, "Oordraagbaarheid"@af, "Portabilidad"@es, "Portabilité"@fr, "Portabilidade"@pt, "Datenübertragbarkeit"@de, "Overdraagbaarheid"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "A copy in a form another body can use (GDPR art. 20)."@en .

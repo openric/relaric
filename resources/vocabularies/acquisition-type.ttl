@@ -18,23 +18,23 @@ v: a skos:ConceptScheme ;
 v:deposit a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Deposit"@en, "Deposito"@af ;
+    skos:prefLabel "Deposit"@en, "Deposito"@af, "Depósito"@es, "Dépôt"@fr, "Depósito"@pt, "Depot"@de, "Depot"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession, as AtoM and Heratio keep it; given in the CAAIS export."@en .
 
 v:gift a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Gift"@en, "Skenking"@af ;
+    skos:prefLabel "Gift"@en, "Skenking"@af, "Donación"@es, "Don"@fr, "Oferta"@pt, "Schenkung"@de, "Schenking"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession, as AtoM and Heratio keep it; given in the CAAIS export."@en .
 
 v:purchase a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Purchase"@en, "Aankoop"@af ;
+    skos:prefLabel "Purchase"@en, "Aankoop"@af, "Compra"@es, "Achat"@fr, "Aquisição"@pt, "Erwerb"@de, "Aankoop"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession, as AtoM and Heratio keep it; given in the CAAIS export."@en .
 
 v:transfer a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Transfer"@en, "Oordrag"@af ;
+    skos:prefLabel "Transfer"@en, "Oordrag"@af, "Transferencia"@es, "Transfert"@fr, "Transferência"@pt, "Übertragung"@de, "Overdracht"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession, as AtoM and Heratio keep it; given in the CAAIS export."@en .

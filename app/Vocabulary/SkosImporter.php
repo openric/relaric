@@ -144,12 +144,15 @@ class SkosImporter
         $rows = array_filter($rows, fn (array $row) => isset($row['pref_label']));
 
         $changed = ConceptLabel::where('concept_id', $concept->id)->whereNotIn('language', array_keys($rows))->delete() > 0;
+        // Not updateOrCreate: inside a transaction it inserts through a savepoint, and each savepoint keeps a lock
+        // until the import commits. Labels in seven languages then ran out of PostgreSQL's shared lock table
+        // (max_locks_per_transaction) and took the live database down with it on 26 December 2026.
+        $existing = ConceptLabel::where('concept_id', $concept->id)->get()->keyBy('language');
         foreach ($rows as $language => $row) {
-            $label = ConceptLabel::updateOrCreate(
-                ['concept_id' => $concept->id, 'language' => $language],
-                ['pref_label' => $row['pref_label'], 'definition' => $row['definition'] ?? null, 'scope_note' => $row['scope_note'] ?? null],
-            );
-            $changed = $changed || $label->wasRecentlyCreated || $label->wasChanged();
+            $label = $existing[$language] ?? new ConceptLabel(['concept_id' => $concept->id, 'language' => $language]);
+            $label->fill(['pref_label' => $row['pref_label'], 'definition' => $row['definition'] ?? null, 'scope_note' => $row['scope_note'] ?? null]);
+            $changed = $changed || ! $label->exists || $label->isDirty();
+            $label->save();
         }
 
         return $changed;

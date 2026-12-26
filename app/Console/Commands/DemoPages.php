@@ -2,7 +2,8 @@
 
 // RelaRiC - the static pages and the footer's notice of a demonstration installation: the starter pages of
 // App\Site\StaticPages with what only an institution knows filled in for a demonstration, and three written for it
-// (about, contact, the team). Only on a demonstration; a page that is there already, and a footer text, are left alone.
+// (about, contact, the team), and their translations into the other interface languages. Only on a demonstration; a
+// page that is there already, and a footer text, are left alone.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
@@ -70,6 +71,42 @@ class DemoPages extends Command
 
     private const NOTICE = "Research use only. The records are provided for research, education and reference. Copying or commercial use may need written permission. Some records may hold culturally sensitive or restricted content.\n\nThis is a demonstration, with invented examples.\n\nThe Archive and Heritage Digital Commons Group - theahg.co.za";
 
+    /**
+     * The pages and the institution's texts in the other interface languages, translated by machine from the English in
+     * resources/demo/translations.json. Only where that language is missing, and only while the English is still the
+     * text that was translated, so nothing a person wrote or changed is overwritten.
+     */
+    private function translate(StaticPages $pages, Institution $institution, User $user): int
+    {
+        $file = json_decode((string) file_get_contents(resource_path('demo/translations.json')), true);
+        $source = $file['en'];
+        $done = 0;
+        foreach (array_diff_key($file, ['en' => true]) as $language => $text) {
+            foreach ($text['pages'] as $slug => $translation) {
+                $page = $pages->find($institution, $slug);
+                $english = $page?->translations->firstWhere('language', 'en');
+                if ($english === null || $page->translations->contains('language', $language)
+                    || [$english->title, trim((string) $english->content)] !== [$source['pages'][$slug]['title'], trim($source['pages'][$slug]['content'])]) {
+                    continue;
+                }
+                $pages->save($institution, ['title' => $translation['title'], 'content' => $translation['content']], $language, $user, $page);
+                $done++;
+            }
+            $texts = $institution->text_translations ?? [];
+            foreach ($text['institution'] as $field => $translation) {
+                if (trim((string) $institution->{$field}) === trim($source['institution'][$field]) && ! isset($texts[$field][$language])) {
+                    $texts[$field][$language] = $translation;
+                    $done++;
+                }
+            }
+            if ($texts !== ($institution->text_translations ?? [])) {
+                AuditLog::actingAs($user, fn () => $institution->update(['text_translations' => $texts]));
+            }
+        }
+
+        return $done;
+    }
+
     public function handle(StaticPages $pages): int
     {
         $email = mb_strtolower(trim((string) config('workspace.demo_account.email')));
@@ -94,7 +131,8 @@ class DemoPages extends Command
 
             return $made;
         });
-        $this->info("Added $made pages. Take a new baseline (bin/demo-snapshot), or the next reset removes them.");
+        $translated = DB::transaction(fn () => $this->translate($pages, $institution->fresh(), $user));
+        $this->info("Added $made pages and $translated translations. Take a new baseline (bin/demo-snapshot), or the next reset removes them.");
 
         return self::SUCCESS;
     }

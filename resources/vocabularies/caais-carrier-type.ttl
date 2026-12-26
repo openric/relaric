@@ -18,41 +18,41 @@ v: a skos:ConceptScheme ;
 v:paper a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Paper"@en, "Papier"@af ;
+    skos:prefLabel "Paper"@en, "Papier"@af, "Papel"@es, "Papier"@fr, "Papel"@pt, "Papier"@de, "Papier"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession, as AtoM and Heratio keep it; given in the CAAIS export."@en .
 
 v:audio-cassette a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Audio cassette"@en, "Oudiokasset"@af ;
+    skos:prefLabel "Audio cassette"@en, "Oudiokasset"@af, "Cassette de audio"@es, "cassette audio"@fr, "Cassete de áudio"@pt, "Audio cassette"@de, "Audiocassette"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession, as AtoM and Heratio keep it; given in the CAAIS export."@en .
 
 v:videotape a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Videotape"@en, "Videoband"@af ;
+    skos:prefLabel "Videotape"@en, "Videoband"@af, "Videocinta"@es, "cassette vidéo"@fr, "Fita de vídeo"@pt, "Videoband"@de, "Videoband"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession, as AtoM and Heratio keep it; given in the CAAIS export."@en .
 
 v:film-reel a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Film reel"@en, "Filmspoel"@af ;
+    skos:prefLabel "Film reel"@en, "Filmspoel"@af, "Rollo de película"@es, "bobine de film"@fr, "Rolo de filme"@pt, "Filmrolle"@de, "Filmrol"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession, as AtoM and Heratio keep it; given in the CAAIS export."@en .
 
 v:disc a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Disc"@en, "Skyf"@af ;
+    skos:prefLabel "Disc"@en, "Skyf"@af, "Disco"@es, "Disque"@fr, "Disco"@pt, "Datenträger"@de, "Schijf"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession, as AtoM and Heratio keep it; given in the CAAIS export."@en .
 
 v:external-drive a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "External drive"@en, "Eksterne skyf"@af ;
+    skos:prefLabel "External drive"@en, "Eksterne skyf"@af, "Unidad de disco externa"@es, "Disque externe"@fr, "Unidade externa"@pt, "Externes Laufwerk"@de, "Externe schijf"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession, as AtoM and Heratio keep it; given in the CAAIS export."@en .
 
 v:online-transfer a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Online transfer"@en, "Aanlyn oordrag"@af ;
+    skos:prefLabel "Online transfer"@en, "Aanlyn oordrag"@af, "Transferencia en línea"@es, "Transfert en ligne"@fr, "Transferência online"@pt, "Online-Übertragung"@de, "Online overdracht"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession, as AtoM and Heratio keep it; given in the CAAIS export."@en .

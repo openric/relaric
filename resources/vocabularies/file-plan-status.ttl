@@ -18,13 +18,13 @@ v: a skos:ConceptScheme ;
 v:active a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Active"@en, "Aktief"@af ;
+    skos:prefLabel "Active"@en, "Aktief"@af, "Activo"@es, "Actif"@fr, "Ativo"@pt, "Aktiv"@de, "Dynamisch"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the file plan, as Heratio's ahg-records-manage keeps it."@en ;
     skos:definition "Records may be placed in it."@en .
 
 v:closed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Closed"@en, "Gesluit"@af ;
+    skos:prefLabel "Closed"@en, "Gesluit"@af, "Cerrado"@es, "Fermé"@fr, "Fechado"@pt, "Geschlossen"@de, "Gesloten"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the file plan, as Heratio's ahg-records-manage keeps it."@en ;
     skos:definition "It takes no more records."@en .

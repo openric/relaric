@@ -47,7 +47,7 @@
     @else
         <ul>
             @foreach($concepts as $concept)
-                <li>{!! $line($concept) !!}@if($concept->broader) <small>in {{ $concept->broader->anyLabel(['en']) }}</small>@endif</li>
+                <li>{!! $line($concept) !!}@if($concept->broader) <small>in {{ $concept->broader->anyLabel(\App\Support\Vocab::languages()) }}</small>@endif</li>
             @endforeach
         </ul>
     @endif

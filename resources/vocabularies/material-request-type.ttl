@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:reading-room a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Reading room"@en, "Leeskamer"@af ;
+    skos:prefLabel "Reading room"@en, "Leeskamer"@af, "Sala de lectura"@es, "Salle de consultation"@fr, "Sala de leitura"@pt, "Lesesaal"@de, "Leeszaal"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "To consult in the reading room."@en .
 
 v:reproduction a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Reproduction"@en, "Reproduksie"@af ;
+    skos:prefLabel "Reproduction"@en, "Reproduksie"@af, "Reproducción"@es, "Reproduction"@fr, "Reprodução"@pt, "Reproduktion"@de, "Reproductie"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "To have a copy made."@en .
 
 v:loan a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Loan"@en, "Uitleen"@af ;
+    skos:prefLabel "Loan"@en, "Uitleen"@af, "Préstamo"@es, "Prêt"@fr, "Empréstimo"@pt, "Ausleihe"@de, "Uitleen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "To lend out."@en .
 
 v:remote-access a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Remote access"@en, "Afstandtoegang"@af ;
+    skos:prefLabel "Remote access"@en, "Afstandtoegang"@af, "Acceso remoto"@es, "Accès à distance"@fr, "Acesso remoto"@pt, "Fernzugriff"@de, "Op afstand raadplegen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "To consult from elsewhere."@en .

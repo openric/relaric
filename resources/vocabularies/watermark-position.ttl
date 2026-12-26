@@ -18,69 +18,69 @@ v: a skos:ConceptScheme ;
 v:top-left a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Top left"@en ;
+    skos:prefLabel "Top left"@en, "Arriba a la izquierda"@es, "En haut à gauche"@fr, "Superior esquerdo"@pt, "Oben links"@de, "Linksonder"@nl ;
     skos:scopeNote "Operational: how a viewing copy is marked, not part of any RiC description."@en ;
     skos:definition "In the top left of the image."@en .
 
 v:top-center a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Top centre"@en ;
+    skos:prefLabel "Top centre"@en, "Arriba en el centro"@es, "En haut au centre"@fr, "Superior centro"@pt, "Oben mittig"@de, "Linksonder"@nl ;
     skos:scopeNote "Operational: how a viewing copy is marked, not part of any RiC description."@en ;
     skos:definition "In the top centre of the image."@en .
 
 v:top-right a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Top right"@en ;
+    skos:prefLabel "Top right"@en, "Arriba a la derecha"@es, "En haut à droite"@fr, "Superior direito"@pt, "Oben rechts"@de, "Linksonder"@nl ;
     skos:scopeNote "Operational: how a viewing copy is marked, not part of any RiC description."@en ;
     skos:definition "In the top right of the image."@en .
 
 v:center-left a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Centre left"@en ;
+    skos:prefLabel "Centre left"@en, "Centro a la izquierda"@es, "Au centre à gauche"@fr, "Centro esquerdo"@pt, "Mitte links"@de, "Linksonder"@nl ;
     skos:scopeNote "Operational: how a viewing copy is marked, not part of any RiC description."@en ;
     skos:definition "In the centre left of the image."@en .
 
 v:center a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Centre"@en ;
+    skos:prefLabel "Centre"@en, "Centro"@es, "Au centre"@fr, "Centro"@pt, "Mitte"@de, "Linksonder"@nl ;
     skos:scopeNote "Operational: how a viewing copy is marked, not part of any RiC description."@en ;
     skos:definition "In the centre of the image."@en .
 
 v:center-right a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Centre right"@en ;
+    skos:prefLabel "Centre right"@en, "Centro a la derecha"@es, "Au centre à droite"@fr, "Centro direito"@pt, "Mitte rechts"@de, "Linksonder"@nl ;
     skos:scopeNote "Operational: how a viewing copy is marked, not part of any RiC description."@en ;
     skos:definition "In the centre right of the image."@en .
 
 v:bottom-left a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Bottom left"@en ;
+    skos:prefLabel "Bottom left"@en, "Abajo a la izquierda"@es, "En bas à gauche"@fr, "Inferior esquerdo"@pt, "Unten links"@de, "Linksonder"@nl ;
     skos:scopeNote "Operational: how a viewing copy is marked, not part of any RiC description."@en ;
     skos:definition "In the bottom left of the image."@en .
 
 v:bottom-center a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Bottom centre"@en ;
+    skos:prefLabel "Bottom centre"@en, "Abajo en el centro"@es, "En bas au centre"@fr, "Inferior centro"@pt, "Unten mittig"@de, "Linksonder"@nl ;
     skos:scopeNote "Operational: how a viewing copy is marked, not part of any RiC description."@en ;
     skos:definition "In the bottom centre of the image."@en .
 
 v:bottom-right a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Bottom right"@en ;
+    skos:prefLabel "Bottom right"@en, "Abajo a la derecha"@es, "En bas à droite"@fr, "Inferior direito"@pt, "Unten rechts"@de, "Linksonder"@nl ;
     skos:scopeNote "Operational: how a viewing copy is marked, not part of any RiC description."@en ;
     skos:definition "In the bottom right of the image."@en .
 
 v:repeat a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Repeated across the image"@en ;
+    skos:prefLabel "Repeated across the image"@en, "Repetido en toda la imagen"@es, "Répété sur toute l'image"@fr, "Repetido em toda a imagem"@pt, "Über das gesamte Bild wiederholt"@de, "Herhaald over de afbeelding"@nl ;
     skos:scopeNote "Operational: how a viewing copy is marked, not part of any RiC description."@en ;
     skos:definition "Tiled over the whole image."@en .

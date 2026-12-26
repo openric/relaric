@@ -18,83 +18,83 @@ v: a skos:ConceptScheme ;
 v:idea a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Idea"@en, "Idee"@af ;
+    skos:prefLabel "Idea"@en, "Idee"@af, "Idea"@es, "Idée"@fr, "Idea"@pt, "Idee"@de, "Idee"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A thought, not yet argued."@en .
 
 v:working a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Working claim"@en, "Werkbewering"@af ;
+    skos:prefLabel "Working claim"@en, "Werkbewering"@af, "Afirmación provisional"@es, "Réclamation de travail"@fr, "Reivindicação de trabalho"@pt, "Vorläufiger Anspruch"@de, "Werkclaim"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Being argued."@en .
 
 v:supported a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Supported"@en, "Gestaaf"@af ;
+    skos:prefLabel "Supported"@en, "Gestaaf"@af, "Respaldado"@es, "Soutenu"@fr, "Apoiado"@pt, "Gestützt"@de, "Onderbouwd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "The evidence bears it out."@en .
 
 v:contested a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Contested"@en, "Betwis"@af ;
+    skos:prefLabel "Contested"@en, "Betwis"@af, "Impugnado"@es, "Contesté"@fr, "Contestado"@pt, "Angefochten"@de, "Betwist"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Evidence goes both ways."@en .
 
 v:weak a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Weak"@en, "Swak"@af ;
+    skos:prefLabel "Weak"@en, "Swak"@af, "Débil"@es, "Faible"@fr, "Fraco"@pt, "Schwach"@de, "Zwak"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "The evidence is thin."@en .
 
 v:rejected a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Rejected"@en, "Verwerp"@af ;
+    skos:prefLabel "Rejected"@en, "Verwerp"@af, "Rechazado"@es, "Rejeté"@fr, "Rejeitado"@pt, "Verworfen"@de, "Afgewezen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Not to be made."@en .
 
 v:needs-evidence a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Needs more evidence"@en, "Meer bewyse nodig"@af ;
+    skos:prefLabel "Needs more evidence"@en, "Meer bewyse nodig"@af, "Necesita más evidencia"@es, "Nécessite plus de preuves"@fr, "Necessita de mais evidências"@pt, "Benötigt weitere Belege"@de, "Vereist meer bewijs"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Needs more evidence."@en .
 
 v:publishable a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Publishable"@en, "Publiseerbaar"@af ;
+    skos:prefLabel "Publishable"@en, "Publiseerbaar"@af, "Publicable"@es, "Publiable"@fr, "Publicável"@pt, "Veröffentlichbar"@de, "Publiceerbaar"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Ready to be published."@en .
 
 v:proposed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Proposed"@en, "Voorgestel"@af ;
+    skos:prefLabel "Proposed"@en, "Voorgestel"@af, "Propuesto"@es, "Proposé"@fr, "Proposto"@pt, "Vorgeschlagen"@de, "Voorgesteld"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Put forward, not yet checked."@en .
 
 v:verified a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Verified"@en, "Geverifieer"@af ;
+    skos:prefLabel "Verified"@en, "Geverifieer"@af, "Verificado"@es, "Vérifié"@fr, "Verificado"@pt, "Verifiziert"@de, "Geverifieerd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Checked and found to hold."@en .
 
 v:disputed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Disputed"@en, "Betwis (geskil)"@af ;
+    skos:prefLabel "Disputed"@en, "Betwis (geskil)"@af, "Disputado"@es, "Disputé"@fr, "Discutido"@pt, "Umstritten"@de, "Betwist"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Questioned."@en .
 
 v:retracted a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Retracted"@en, "Teruggetrek"@af ;
+    skos:prefLabel "Retracted"@en, "Teruggetrek"@af, "Retractado"@es, "Rétracté"@fr, "Retratado"@pt, "Zurückgezogen"@de, "Ingetrokken"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Withdrawn."@en .

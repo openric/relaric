@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:archive a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Archive"@en, "Argief"@af ;
+    skos:prefLabel "Archive"@en, "Argief"@af, "Archivo"@es, "Archives"@fr, "Arquivo"@pt, "Archiv"@de, "Archief"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession's appraisal and valuation, as PSIS and Heratio keep it."@en ;
     skos:definition "Archives."@en .
 
 v:library a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Library"@en, "Biblioteek"@af ;
+    skos:prefLabel "Library"@en, "Biblioteek"@af, "Biblioteca"@es, "Bibliothèque"@fr, "Biblioteca"@pt, "Bibliothek"@de, "Bibliotheek"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession's appraisal and valuation, as PSIS and Heratio keep it."@en ;
     skos:definition "Libraries."@en .
 
 v:museum a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Museum"@en, "Museum"@af ;
+    skos:prefLabel "Museum"@en, "Museum"@af, "Museo"@es, "Musée"@fr, "Museu"@pt, "Museum"@de, "Museum"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession's appraisal and valuation, as PSIS and Heratio keep it."@en ;
     skos:definition "Museums."@en .
 
 v:gallery a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Gallery"@en, "Galery"@af ;
+    skos:prefLabel "Gallery"@en, "Galery"@af, "Galería"@es, "Galerie"@fr, "Galeria"@pt, "Galerie"@de, "Galerij"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession's appraisal and valuation, as PSIS and Heratio keep it."@en ;
     skos:definition "Galleries."@en .
 
 v:dam a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Digital assets"@en, "Digitale bates"@af ;
+    skos:prefLabel "Digital assets"@en, "Digitale bates"@af, "Recursos digitales"@es, "Actifs numériques"@fr, "Ativos digitais"@pt, "Digitale Assets"@de, "Digitale assets"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession's appraisal and valuation, as PSIS and Heratio keep it."@en ;
     skos:definition "Digital asset management."@en .

@@ -18,41 +18,41 @@ v: a skos:ConceptScheme ;
 v:folder-path a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Folder path"@en, "Gidspad"@af ;
+    skos:prefLabel "Folder path"@en, "Gidspad"@af, "Ruta de la carpeta"@es, "Chemin d'accès du dossier"@fr, "Diretório da pasta"@pt, "Ordnerpfad"@de, "Maplocatie"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the records management of the institution, as Heratio's ahg-records-manage keeps it."@en ;
     skos:definition "A pattern matched against the titles of the record's parents."@en .
 
 v:repository a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Repository"@en, "Bewaarplek"@af ;
+    skos:prefLabel "Repository"@en, "Bewaarplek"@af, "Institución archivística"@es, "Dépôt"@fr, "Entidade detentora"@pt, "Archiv"@de, "Archiefinstelling"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the records management of the institution, as Heratio's ahg-records-manage keeps it."@en ;
     skos:definition "The repository that holds the record."@en .
 
 v:tag a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Subject"@en, "Onderwerp"@af ;
+    skos:prefLabel "Subject"@en, "Onderwerp"@af, "Materia"@es, "Sujet"@fr, "Assunto"@pt, "Gegenstand"@de, "Onderwerp"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the records management of the institution, as Heratio's ahg-records-manage keeps it."@en ;
     skos:definition "One of the record's subjects."@en .
 
 v:mime-type a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "File type"@en, "Lêertipe"@af ;
+    skos:prefLabel "File type"@en, "Lêertipe"@af, "Tipo de archivo"@es, "Type de fichier"@fr, "Tipo de ficheiro"@pt, "Dateityp"@de, "Bestandstype"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the records management of the institution, as Heratio's ahg-records-manage keeps it."@en ;
     skos:definition "A pattern matched against the type of the record's files."@en .
 
 v:metadata a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Field value"@en, "Veldwaarde"@af ;
+    skos:prefLabel "Field value"@en, "Veldwaarde"@af, "Valor del campo"@es, "Valeur du champ"@fr, "Valor do campo"@pt, "Feldwert"@de, "Veldwaarde"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the records management of the institution, as Heratio's ahg-records-manage keeps it."@en ;
     skos:definition "A field of the record with a given value, as field=value."@en .
 
 v:department a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Department"@en, "Departement"@af ;
+    skos:prefLabel "Department"@en, "Departement"@af, "Dependencia"@es, "Service"@fr, "Departamento"@pt, "Abteilung"@de, "Afdeling"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the records management of the institution, as Heratio's ahg-records-manage keeps it."@en ;
     skos:definition "The department named on a captured e-mail or import."@en .

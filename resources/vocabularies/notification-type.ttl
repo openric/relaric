@@ -18,55 +18,55 @@ v: a skos:ConceptScheme ;
 v:alert a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Alerts"@en, "Waarskuwings"@af ;
+    skos:prefLabel "Alerts"@en, "Waarskuwings"@af, "Alertas"@es, "Alertes"@fr, "Alertas"@pt, "Benachrichtigungen"@de, "Meldingen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "News of something the researcher asked for: a submission, a reproduction, saved search results."@en .
 
 v:invitation a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Invitations"@en, "Uitnodigings"@af ;
+    skos:prefLabel "Invitations"@en, "Uitnodigings"@af, "Invitaciones"@es, "Invitations"@fr, "Convites"@pt, "Einladungen"@de, "Uitnodigingen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "An invitation to a project or workspace."@en .
 
 v:comment a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Comments"@en, "Kommentaar"@af ;
+    skos:prefLabel "Comments"@en, "Kommentaar"@af, "Comentarios"@es, "Commentaires"@fr, "Comentários"@pt, "Kommentare"@de, "Commentaren"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A comment on the researcher's work."@en .
 
 v:reply a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Replies"@en, "Antwoorde"@af ;
+    skos:prefLabel "Replies"@en, "Antwoorde"@af, "Respuestas"@es, "Réponses"@fr, "Respostas"@pt, "Antworten"@de, "Antwoorden"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A reply or a review."@en .
 
 v:system a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "System"@en, "Stelsel"@af ;
+    skos:prefLabel "System"@en, "Stelsel"@af, "Sistema"@es, "Système"@fr, "Sistema"@pt, "System"@de, "Systeem"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A notice from RelaRiC."@en .
 
 v:reminder a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Reminders"@en, "Herinneringe"@af ;
+    skos:prefLabel "Reminders"@en, "Herinneringe"@af, "Recordatorios"@es, "Rappels"@fr, "Lembretes"@pt, "Erinnerungen"@de, "Herinneringen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A reminder, such as a registration about to end."@en .
 
 v:collaboration a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Collaboration"@en, "Samewerking"@af ;
+    skos:prefLabel "Collaboration"@en, "Samewerking"@af, "Colaboración"@es, "Collaboration"@fr, "Colaboração"@pt, "Zusammenarbeit"@de, "Samenwerking"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A request to work together, such as a review."@en .
 
 v:booking a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Bookings"@en, "Besprekings"@af ;
+    skos:prefLabel "Bookings"@en, "Besprekings"@af, "Reservas"@es, "Réservations"@fr, "Reservas"@pt, "Buchungen"@de, "Boekingen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A reading room booking."@en .

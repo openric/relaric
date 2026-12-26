@@ -18,20 +18,20 @@ v: a skos:ConceptScheme ;
 v:view a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "View only"@en ;
+    skos:prefLabel "View only"@en, "Solo lectura"@es, "Lecture seule"@fr, "Apenas consulta"@pt, "Nur lesen"@de, "Alleen bekijken"@nl ;
     skos:scopeNote "Operational: the handling of a request for access, not part of any RiC description."@en ;
     skos:definition "To see the files on screen."@en .
 
 v:download a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Download"@en ;
+    skos:prefLabel "Download"@en, "Descargas"@es, "Télécharger"@fr, "Download"@pt, "Herunterladen"@de, "Downloaden"@nl ;
     skos:scopeNote "Operational: the handling of a request for access, not part of any RiC description."@en ;
     skos:definition "To save a copy of the files."@en .
 
 v:copy a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Physical copy"@en ;
+    skos:prefLabel "Physical copy"@en, "Copia física"@es, "Copie physique"@fr, "Cópia física"@pt, "Physische Kopie"@de, "Fysieke kopie"@nl ;
     skos:scopeNote "Operational: the handling of a request for access, not part of any RiC description."@en ;
     skos:definition "To receive a printed or other physical copy."@en .

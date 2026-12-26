@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:full a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Full"@en, "Volledig"@af ;
+    skos:prefLabel "Full"@en, "Volledig"@af, "Completo"@es, "Complet"@fr, "Completo"@pt, "Vollständig"@de, "Volledig"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the embargo, as Heratio's ahg-extended-rights keeps it (embargo.embargo_type)."@en ;
     skos:definition "The description and every file are withheld: the record does not exist for them."@en .
 
 v:metadata-only a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Description only"@en, "Slegs beskrywing"@af ;
+    skos:prefLabel "Description only"@en, "Slegs beskrywing"@af, "Solo descripción"@es, "Description seule"@fr, "Apenas descrição"@pt, "Nur Beschreibung"@de, "Alleen beschrijving"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the embargo, as Heratio's ahg-extended-rights keeps it (embargo.embargo_type)."@en ;
     skos:definition "The description is shown; no file is, not even the thumbnail."@en .
 
 v:digital-only a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Files withheld"@en, "Lêers weerhou"@af ;
+    skos:prefLabel "Files withheld"@en, "Lêers weerhou"@af, "Archivos restringidos"@es, "Pièces non communicables"@fr, "Processos retidos"@pt, "Dateien zurückgestellt"@de, "Stukken achtergehouden"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the embargo, as Heratio's ahg-extended-rights keeps it (embargo.embargo_type)."@en ;
     skos:definition "The description and the thumbnail are shown; the reference copy and the master are withheld."@en .
 
 v:partial a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "No master"@en, "Geen meester"@af ;
+    skos:prefLabel "No master"@en, "Geen meester"@af, "Sin máster"@es, "Pas d'original"@fr, "Sem mestre"@pt, "Kein Original"@de, "Geen originaal"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the embargo, as Heratio's ahg-extended-rights keeps it (embargo.embargo_type)."@en ;
     skos:definition "The description, thumbnail and reference copy are shown; the master is withheld, so nothing can be taken away whole."@en .

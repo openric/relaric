@@ -21,69 +21,69 @@ v: a skos:ConceptScheme ;
 v:shown a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Shown to the public"@en ;
+    skos:prefLabel "Shown to the public"@en, "Visible para el público"@es, "Visible au public"@fr, "Divulgado ao público"@pt, "Öffentlich zugänglich"@de, "Getoond aan publiek"@nl ;
     skos:scopeNote "Not a RiC-O term: a community protocol on the description, as Heratio keeps it; not exported."@en ;
     skos:definition "The material stays in the public catalogue; the condition is an obligation shown with it."@en .
 
 v:withheld a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Withheld from the public"@en ;
+    skos:prefLabel "Withheld from the public"@en, "Oculto al público"@es, "Non communicable au public"@fr, "Restrito ao público"@pt, "Öffentlich nicht zugänglich"@de, "Onthouden voor publiek"@nl ;
     skos:scopeNote "Not a RiC-O term: a community protocol on the description, as Heratio keeps it; not exported."@en ;
     skos:definition "The material, and every record tagged with it, is hidden from the public and from accounts that may not change it."@en .
 
 v:open a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:shown ;
-    skos:prefLabel "Open"@en ;
+    skos:prefLabel "Open"@en, "Abierto"@es, "Ouvert"@fr, "Aberto"@pt, "Offen"@de, "Open"@nl ;
     skos:scopeNote "Not a RiC-O term: a community protocol on the description, as Heratio keeps it; not exported."@en ;
     skos:definition "No condition beyond the rights of the material."@en .
 
 v:attribution a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:shown ;
-    skos:prefLabel "Attribution"@en ;
+    skos:prefLabel "Attribution"@en, "Atribución"@es, "Attribution"@fr, "Atribuição"@pt, "Namensnennung"@de, "Naamsvermelding"@nl ;
     skos:scopeNote "Not a RiC-O term: a community protocol on the description, as Heratio keeps it; not exported."@en ;
     skos:definition "Shown, with the community credited as its source."@en .
 
 v:non-commercial a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:shown ;
-    skos:prefLabel "Non-commercial"@en ;
+    skos:prefLabel "Non-commercial"@en, "No comercial"@es, "Non commercial"@fr, "Não comercial"@pt, "Nicht kommerziell"@de, "Niet-commercieel"@nl ;
     skos:scopeNote "Not a RiC-O term: a community protocol on the description, as Heratio keeps it; not exported."@en ;
     skos:definition "Shown; not for commercial use."@en .
 
 v:community-voice a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:withheld ;
-    skos:prefLabel "Community voice"@en ;
+    skos:prefLabel "Community voice"@en, "Voz comunitaria"@es, "Voix communautaire"@fr, "Voz comunitária"@pt, "Gemeinschaftliche Stimme"@de, "Gemeenschapsstem"@nl ;
     skos:scopeNote "Not a RiC-O term: a community protocol on the description, as Heratio keeps it; not exported."@en ;
     skos:definition "Kept for the community to speak about; not shown to the public."@en .
 
 v:seasonal a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:withheld ;
-    skos:prefLabel "Seasonal"@en ;
+    skos:prefLabel "Seasonal"@en, "Estacional"@es, "Saisonnier"@fr, "Sazonal"@pt, "Saisonal"@de, "Seizoensgebonden"@nl ;
     skos:scopeNote "Not a RiC-O term: a community protocol on the description, as Heratio keeps it; not exported."@en ;
     skos:definition "Shown only at certain times of year, under community protocol; withheld from the public catalogue."@en .
 
 v:gendered a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:withheld ;
-    skos:prefLabel "Gendered"@en ;
+    skos:prefLabel "Gendered"@en, "Con perspectiva de género"@es, "Genré"@fr, "De género"@pt, "Geschlechterspezifisch"@de, "Geslachtsgebonden"@nl ;
     skos:scopeNote "Not a RiC-O term: a community protocol on the description, as Heratio keeps it; not exported."@en ;
     skos:definition "Seen only by people of a gender the community names; withheld from the public catalogue."@en .
 
 v:restricted a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:withheld ;
-    skos:prefLabel "Restricted"@en ;
+    skos:prefLabel "Restricted"@en, "Restringido"@es, "Restreint"@fr, "Restringido"@pt, "Eingeschränkt"@de, "Beperkt"@nl ;
     skos:scopeNote "Not a RiC-O term: a community protocol on the description, as Heratio keeps it; not exported."@en ;
     skos:definition "Access only with the consent of the community or its custodian."@en .
 
 v:sacred-secret a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:withheld ;
-    skos:prefLabel "Sacred / secret"@en ;
+    skos:prefLabel "Sacred / secret"@en, "Sagrado / secreto"@es, "Sacré / secret"@fr, "Sagrado / secreto"@pt, "Heilig/Geheim"@de, "Heilig / geheim"@nl ;
     skos:scopeNote "Not a RiC-O term: a community protocol on the description, as Heratio keeps it; not exported."@en ;
     skos:definition "Never shown publicly; access needs explicit authorisation by the community."@en .

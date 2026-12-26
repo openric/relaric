@@ -18,20 +18,20 @@ v: a skos:ConceptScheme ;
 v:retraction a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Retraction"@en, "Terugtrekking"@af ;
+    skos:prefLabel "Retraction"@en, "Terugtrekking"@af, "Retractación"@es, "Rétractation"@fr, "Retratação"@pt, "Widerruf"@de, "Intrekking"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "The work is retracted."@en .
 
 v:update a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Update"@en, "Bywerking"@af ;
+    skos:prefLabel "Update"@en, "Bywerking"@af, "Actualización"@es, "Mise à jour"@fr, "Atualização"@pt, "Aktualisierung"@de, "Update"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A correction, erratum or new version."@en .
 
 v:new-related a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "New related work"@en, "Nuwe verwante werk"@af ;
+    skos:prefLabel "New related work"@en, "Nuwe verwante werk"@af, "Nuevo trabajo relacionado"@es, "Nouvelle œuvre associée"@fr, "Nova obra relacionada"@pt, "Neues verwandtes Werk"@de, "Nieuw gerelateerd werk"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A new work related to it."@en .

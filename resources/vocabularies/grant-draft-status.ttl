@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:draft a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Draft"@en, "Konsep"@af ;
+    skos:prefLabel "Draft"@en, "Konsep"@af, "Borrador"@es, "Ébauche"@fr, "Preliminar"@pt, "Entwurf"@de, "Concept"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Being written."@en .
 
 v:in-review a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "In review"@en, "In hersiening"@af ;
+    skos:prefLabel "In review"@en, "In hersiening"@af, "En revisión"@es, "En cours de révision"@fr, "Em revisão"@pt, "In Prüfung"@de, "In beoordeling"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "With its readers."@en .
 
 v:ready a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Ready"@en, "Gereed"@af ;
+    skos:prefLabel "Ready"@en, "Gereed"@af, "Listo"@es, "Prêt"@fr, "Pronto"@pt, "Bereit"@de, "Gereed"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Ready to send."@en .
 
 v:submitted a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Submitted"@en, "Ingedien"@af ;
+    skos:prefLabel "Submitted"@en, "Ingedien"@af, "Enviado"@es, "Soumis"@fr, "Submetido"@pt, "Eingereicht"@de, "Ingediend"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Sent to the funder."@en .

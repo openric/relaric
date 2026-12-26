@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:pending a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Pending"@en, "Hangende"@af ;
+    skos:prefLabel "Pending"@en, "Hangende"@af, "Pendiente"@es, "En attente"@fr, "Pendente"@pt, "Ausstehend"@de, "In behandeling"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's link to Archivematica, as Heratio's ahg-archivematica keeps it."@en ;
     skos:definition "Not yet looked at."@en .
 
 v:linked a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Linked"@en, "Gekoppel"@af ;
+    skos:prefLabel "Linked"@en, "Gekoppel"@af, "Vinculado"@es, "Lié"@fr, "Vinculado"@pt, "Verknüpft"@de, "Gekoppeld"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's link to Archivematica, as Heratio's ahg-archivematica keeps it."@en ;
     skos:definition "Its files are kept with the unit it came from."@en .
 
 v:unmatched a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Unmatched"@en, "Ongepaar"@af ;
+    skos:prefLabel "Unmatched"@en, "Ongepaar"@af, "No emparejado"@es, "Non apparié"@fr, "Não correspondido"@pt, "Nicht zugeordnet"@de, "Niet gematcht"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's link to Archivematica, as Heratio's ahg-archivematica keeps it."@en ;
     skos:definition "No unit of description matched it."@en .
 
 v:failed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Failed"@en, "Misluk"@af ;
+    skos:prefLabel "Failed"@en, "Misluk"@af, "Fallido"@es, "Échoué"@fr, "Falhado"@pt, "Fehlgeschlagen"@de, "Mislukt"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's link to Archivematica, as Heratio's ahg-archivematica keeps it."@en ;
     skos:definition "It could not be taken in; the reason is kept."@en .

@@ -18,71 +18,71 @@ v: a skos:ConceptScheme ;
 v:architectural-technical-drawings a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Architectural and technical drawings"@en, "Argitektoniese en tegniese tekeninge"@af ;
+    skos:prefLabel "Architectural and technical drawings"@en, "Argitektoniese en tegniese tekeninge"@af, "Planos y dibujos técnicos"@es, "Dessins d'architecture et documents techniques"@fr, "Desenhos arquitetónicos e técnicos"@pt, "Architektur- und technische Zeichnungen"@de, "Bouwkundige en technische tekeningen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession, as AtoM and Heratio keep it; given in the CAAIS export."@en .
 
 v:artefacts a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Artefacts"@en, "Artefakte"@af ;
+    skos:prefLabel "Artefacts"@en, "Artefakte"@af, "Artefactos"@es, "Artefacts"@fr, "Artefactos"@pt, "Artefakte"@de, "Artefacten"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession, as AtoM and Heratio keep it; given in the CAAIS export."@en .
 
 v:cartographic a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Cartographic materials"@en, "Kartografiese materiaal"@af ;
+    skos:prefLabel "Cartographic materials"@en, "Kartografiese materiaal"@af, "Materiales cartográficos"@es, "Documents cartographiques"@fr, "Materiais cartográficos"@pt, "Kartographisches Material"@de, "Cartografische materialen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession, as AtoM and Heratio keep it; given in the CAAIS export."@en .
 
 v:datasets a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Datasets"@en, "Datastelle"@af ;
+    skos:prefLabel "Datasets"@en, "Datastelle"@af, "Conjuntos de datos"@es, "Jeux de données"@fr, "Conjuntos de dados"@pt, "Datensätze"@de, "Datasets"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession, as AtoM and Heratio keep it; given in the CAAIS export."@en .
 
 v:graphic a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Graphic materials"@en, "Grafiese materiaal"@af ;
+    skos:prefLabel "Graphic materials"@en, "Grafiese materiaal"@af, "Materiales gráficos"@es, "Documents graphiques"@fr, "Materiais gráficos"@pt, "Grafisches Material"@de, "Grafische materialen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession, as AtoM and Heratio keep it; given in the CAAIS export."@en .
 
 v:interactive a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Interactive resources"@en, "Interaktiewe hulpbronne"@af ;
+    skos:prefLabel "Interactive resources"@en, "Interaktiewe hulpbronne"@af, "Recursos interactivos"@es, "Ressources interactives"@fr, "Recursos interativos"@pt, "Interaktive Ressourcen"@de, "Interactieve bronnen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession, as AtoM and Heratio keep it; given in the CAAIS export."@en .
 
 v:moving-images a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Moving images"@en, "Bewegende beelde"@af ;
+    skos:prefLabel "Moving images"@en, "Bewegende beelde"@af, "Imágenes en movimiento"@es, "Documents cinématographiques"@fr, "Imagens em movimento"@pt, "Bewegte Bilder"@de, "Beelden"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession, as AtoM and Heratio keep it; given in the CAAIS export."@en .
 
 v:natural-objects a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Natural objects"@en, "Natuurlike voorwerpe"@af ;
+    skos:prefLabel "Natural objects"@en, "Natuurlike voorwerpe"@af, "Objetos naturales"@es, "Objets naturels"@fr, "Objetos naturais"@pt, "Natur Objekte"@de, "Natuurlijke objecten"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession, as AtoM and Heratio keep it; given in the CAAIS export."@en .
 
 v:philatelic a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Philatelic materials"@en, "Filatelistiese materiaal"@af ;
+    skos:prefLabel "Philatelic materials"@en, "Filatelistiese materiaal"@af, "Materiales filatélicos"@es, "Documents philatéliques"@fr, "Materiais filatélicos"@pt, "Philatelistisches Material"@de, "Filatelie"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession, as AtoM and Heratio keep it; given in the CAAIS export."@en .
 
 v:photographs a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Photographs"@en, "Foto's"@af ;
+    skos:prefLabel "Photographs"@en, "Foto's"@af, "Fotografías"@es, "Photographies"@fr, "Fotografias"@pt, "Fotografien"@de, "Foto's"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession, as AtoM and Heratio keep it; given in the CAAIS export."@en .
 
 v:sound-recordings a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Sound recordings"@en, "Klankopnames"@af ;
+    skos:prefLabel "Sound recordings"@en, "Klankopnames"@af, "Grabaciones sonoras"@es, "Enregistrements sonores"@fr, "Gravações sonoras"@pt, "Tonaufnahmen"@de, "Geluidsopnames"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession, as AtoM and Heratio keep it; given in the CAAIS export."@en .
 
 v:textual a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Textual records"@en, "Tekstuele rekords"@af ;
+    skos:prefLabel "Textual records"@en, "Tekstuele rekords"@af, "Documentos textuales"@es, "Documents textuels"@fr, "Documentos textuais"@pt, "Textliche Unterlagen"@de, "Tekstuele documenten"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession, as AtoM and Heratio keep it; given in the CAAIS export."@en .

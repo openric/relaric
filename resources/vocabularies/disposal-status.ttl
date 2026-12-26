@@ -18,55 +18,55 @@ v: a skos:ConceptScheme ;
 v:pending a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Initiated"@en, "Begin"@af ;
+    skos:prefLabel "Initiated"@en, "Begin"@af, "Iniciado"@es, "Engagé"@fr, "Iniciado"@pt, "Eingeleitet"@de, "Gestart"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the retention schedule, as Heratio's ahg-records-manage keeps it."@en ;
     skos:definition "Proposed, waiting for a recommendation or approval."@en .
 
 v:recommended a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Recommended"@en, "Aanbeveel"@af ;
+    skos:prefLabel "Recommended"@en, "Aanbeveel"@af, "Recomendado"@es, "Recommandé"@fr, "Recomendado"@pt, "Empfohlen"@de, "Aanbevolen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the retention schedule, as Heratio's ahg-records-manage keeps it."@en ;
     skos:definition "Recommended by a second person."@en .
 
 v:approved a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Approved"@en, "Goedgekeur"@af ;
+    skos:prefLabel "Approved"@en, "Goedgekeur"@af, "Aprobado"@es, "Approuvé"@fr, "Aprovado"@pt, "Genehmigt"@de, "Goedgekeurd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the retention schedule, as Heratio's ahg-records-manage keeps it."@en ;
     skos:definition "Approved by someone other than who initiated it."@en .
 
 v:cleared a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Legally cleared"@en, "Regtens goedgekeur"@af ;
+    skos:prefLabel "Legally cleared"@en, "Regtens goedgekeur"@af, "Autorizado legalmente"@es, "Autorisé sur le plan juridique"@fr, "Autorizado legalmente"@pt, "Rechtlich freigegeben"@de, "Juridisch goedgekeurd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the retention schedule, as Heratio's ahg-records-manage keeps it."@en ;
     skos:definition "Cleared of any legal hold by someone other than who approved it."@en .
 
 v:executed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Carried out"@en, "Uitgevoer"@af ;
+    skos:prefLabel "Carried out"@en, "Uitgevoer"@af, "Ejecutado"@es, "Exécuté"@fr, "Executado"@pt, "Durchgeführt"@de, "Uitgevoerd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the retention schedule, as Heratio's ahg-records-manage keeps it."@en ;
     skos:definition "Carried out by someone other than who approved or cleared it."@en .
 
 v:retained a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Retained"@en, "Behou"@af ;
+    skos:prefLabel "Retained"@en, "Behou"@af, "Conservado"@es, "Conservé"@fr, "Conservado"@pt, "Behalten"@de, "Behouden"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the retention schedule, as Heratio's ahg-records-manage keeps it."@en ;
     skos:definition "Decided to keep the record permanently."@en .
 
 v:rejected a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Rejected"@en, "Afgekeur"@af ;
+    skos:prefLabel "Rejected"@en, "Afgekeur"@af, "Rechazado"@es, "Rejeté"@fr, "Rejeitado"@pt, "Abgelehnt"@de, "Afgewezen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the retention schedule, as Heratio's ahg-records-manage keeps it."@en ;
     skos:definition "Refused, with the reason."@en .
 
 v:cancelled a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Cancelled"@en, "Gekanselleer"@af ;
+    skos:prefLabel "Cancelled"@en, "Gekanselleer"@af, "Cancelado"@es, "Annulé"@fr, "Cancelado"@pt, "Abgebrochen"@de, "Geannuleerd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the retention schedule, as Heratio's ahg-records-manage keeps it."@en ;
     skos:definition "Withdrawn before approval, with the reason."@en .

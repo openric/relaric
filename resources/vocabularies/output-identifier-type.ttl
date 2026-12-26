@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:doi a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "DOI"@en, "DOI"@af ;
+    skos:prefLabel "DOI"@en, "DOI"@af, "DOI"@es, "DOI"@fr, "DOI"@pt, "DOI"@de, "DOI"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A Digital Object Identifier, resolved at doi.org."@en .
 
 v:handle a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Handle"@en, "Handle"@af ;
+    skos:prefLabel "Handle"@en, "Handle"@af, "Handle"@es, "Handle"@fr, "Handle"@pt, "Handle"@de, "Handle"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A Handle, resolved at hdl.handle.net."@en .
 
 v:isbn a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "ISBN"@en, "ISBN"@af ;
+    skos:prefLabel "ISBN"@en, "ISBN"@af, "ISBN"@es, "ISBN"@fr, "ISBN"@pt, "ISBN"@de, "ISBN"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "An International Standard Book Number."@en .
 
 v:url a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "URL"@en, "URL"@af ;
+    skos:prefLabel "URL"@en, "URL"@af, "URL"@es, "URL"@fr, "URL"@pt, "URL"@de, "URL"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A web address."@en .
 
 v:other a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Other"@en, "Ander"@af ;
+    skos:prefLabel "Other"@en, "Ander"@af, "Otro"@es, "Autre"@fr, "Outro"@pt, "Sonstige"@de, "Overige"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Something else."@en .

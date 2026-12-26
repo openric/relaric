@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:immediate a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Immediate"@en, "Dadelik"@af ;
+    skos:prefLabel "Immediate"@en, "Dadelik"@af, "Inmediato"@es, "Immédiat"@fr, "Imediato"@pt, "Sofort"@de, "Onmiddellijk"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Each notice as it comes."@en .
 
 v:hourly a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Hourly"@en, "Elke uur"@af ;
+    skos:prefLabel "Hourly"@en, "Elke uur"@af, "Cada hora"@es, "Toutes les heures"@fr, "De hora a hora"@pt, "Stündlich"@de, "Elk uur"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Gathered once an hour."@en .
 
 v:daily a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Daily"@en, "Daagliks"@af ;
+    skos:prefLabel "Daily"@en, "Daagliks"@af, "Diario"@es, "Quotidien"@fr, "Diário"@pt, "Täglich"@de, "Dagelijks"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Gathered once a day."@en .
 
 v:weekly a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Weekly"@en, "Weekliks"@af ;
+    skos:prefLabel "Weekly"@en, "Weekliks"@af, "Semanal"@es, "Hebdomadaire"@fr, "Semanal"@pt, "Wöchentlich"@de, "Wekelijks"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Gathered once a week."@en .
 
 v:never a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Never"@en, "Nooit"@af ;
+    skos:prefLabel "Never"@en, "Nooit"@af, "Nunca"@es, "Jamais"@fr, "Nunca"@pt, "Niemals"@de, "Nooit"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Not sent by e-mail."@en .

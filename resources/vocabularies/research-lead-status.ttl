@@ -18,20 +18,20 @@ v: a skos:ConceptScheme ;
 v:pending a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Pending review"@en, "Wag op hersiening"@af ;
+    skos:prefLabel "Pending review"@en, "Wag op hersiening"@af, "Pendiente de revisión"@es, "En attente de révision"@fr, "Pendente de revisão"@pt, "Ausstehend"@de, "In afwachting van beoordeling"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the research leads an institution curates from what a model found in its catalogue, as Heratio's ahg-semantic-search keeps them."@en ;
     skos:definition "Promoted from a discovery and awaiting a curator decision. Not shown publicly."@en .
 
 v:published a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Published"@en, "Gepubliseer"@af ;
+    skos:prefLabel "Published"@en, "Gepubliseer"@af, "Publicado"@es, "Publié"@fr, "Publicado"@pt, "Veröffentlicht"@de, "Gepubliceerd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the research leads an institution curates from what a model found in its catalogue, as Heratio's ahg-semantic-search keeps them."@en ;
     skos:definition "Approved by a curator and visible on the public research leads."@en .
 
 v:dismissed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Dismissed"@en, "Ter syde gestel"@af ;
+    skos:prefLabel "Dismissed"@en, "Ter syde gestel"@af, "Descartado"@es, "Rejeté"@fr, "Rejeitado"@pt, "Verworfen"@de, "Afgewezen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the research leads an institution curates from what a model found in its catalogue, as Heratio's ahg-semantic-search keeps them."@en ;
     skos:definition "Set aside by a curator. Kept for the record but not shown publicly."@en .

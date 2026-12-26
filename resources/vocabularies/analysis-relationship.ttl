@@ -18,20 +18,20 @@ v: a skos:ConceptScheme ;
 v:supports a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Supports"@en, "Steun"@af ;
+    skos:prefLabel "Supports"@en, "Steun"@af, "Soporta"@es, "Supports"@fr, "Apoia"@pt, "Unterstützt"@de, "Ondersteunt"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "It bears the claim out."@en .
 
 v:weakens a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Weakens"@en, "Verswak"@af ;
+    skos:prefLabel "Weakens"@en, "Verswak"@af, "Debilita"@es, "Affaiblit"@fr, "Enfraquece"@pt, "Schwächt"@de, "Verzwakt"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "It weakens the claim."@en .
 
 v:contextualises a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Contextualises"@en, "Kontekstualiseer"@af ;
+    skos:prefLabel "Contextualises"@en, "Kontekstualiseer"@af, "Contextualiza"@es, "Contextualise"@fr, "Contextualiza"@pt, "Kontextualisiert"@de, "Contextueert"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "It puts the claim in context."@en .

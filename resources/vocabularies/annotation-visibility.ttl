@@ -18,20 +18,20 @@ v: a skos:ConceptScheme ;
 v:private a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Private"@en, "Privaat"@af ;
+    skos:prefLabel "Private"@en, "Privaat"@af, "Privado"@es, "Privé"@fr, "Privado"@pt, "Privat"@de, "Privaat"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Only the researcher who wrote it."@en .
 
 v:shared a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Shared"@en, "Gedeel"@af ;
+    skos:prefLabel "Shared"@en, "Gedeel"@af, "Compartido"@es, "Partagé"@fr, "Partilhado"@pt, "Geteilt"@de, "Gedeeld"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "The researcher and the members of the research workspaces they belong to."@en .
 
 v:public a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Public"@en, "Openbaar"@af ;
+    skos:prefLabel "Public"@en, "Openbaar"@af, "Público"@es, "Public"@fr, "Público"@pt, "Öffentlich"@de, "Openbaar"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Every signed-in account of the institution."@en .

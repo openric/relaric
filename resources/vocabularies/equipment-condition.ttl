@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:excellent a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Excellent"@en, "Uitstekend"@af ;
+    skos:prefLabel "Excellent"@en, "Uitstekend"@af, "Excelente"@es, "Excellent"@fr, "Excelente"@pt, "Sehr gut"@de, "Uitstekend"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "As new."@en .
 
 v:good a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Good"@en, "Goed"@af ;
+    skos:prefLabel "Good"@en, "Goed"@af, "Bueno"@es, "Bon"@fr, "Bom"@pt, "Gut"@de, "Goed"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Works well."@en .
 
 v:fair a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Fair"@en, "Redelik"@af ;
+    skos:prefLabel "Fair"@en, "Redelik"@af, "Aceptable"@es, "Passable"@fr, "Razoável"@pt, "Mäßig"@de, "Redelijk"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Works, with wear."@en .
 
 v:needs-repair a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Needs repair"@en, "Moet herstel word"@af ;
+    skos:prefLabel "Needs repair"@en, "Moet herstel word"@af, "Necesita reparación"@es, "À réparer"@fr, "Necessita reparação"@pt, "Reparaturbedürftig"@de, "Herstel nodig"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Works badly; to be repaired."@en .
 
 v:out-of-service a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Out of service"@en, "Buite werking"@af ;
+    skos:prefLabel "Out of service"@en, "Buite werking"@af, "Fuera de servicio"@es, "Hors service"@fr, "Fora de serviço"@pt, "Außer Betrieb"@de, "Buiten gebruik"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Cannot be used."@en .

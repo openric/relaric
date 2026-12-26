@@ -18,55 +18,55 @@ v: a skos:ConceptScheme ;
 v:journal-article a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Journal article"@en, "Tydskrifartikel"@af ;
+    skos:prefLabel "Journal article"@en, "Tydskrifartikel"@af, "Artículo de revista"@es, "Article de revue"@fr, "Artigo de revista"@pt, "Zeitschriftenartikel"@de, "Tijdschriftartikel"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "An article in a journal."@en .
 
 v:dataset a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Dataset"@en, "Datastel"@af ;
+    skos:prefLabel "Dataset"@en, "Datastel"@af, "Conjunto de datos"@es, "Jeu de données"@fr, "Conjunto de dados"@pt, "Datensatz"@de, "Dataset"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A dataset."@en .
 
 v:software a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Software"@en, "Sagteware"@af ;
+    skos:prefLabel "Software"@en, "Sagteware"@af, "Software"@es, "Logiciel"@fr, "Software"@pt, "Software"@de, "Software"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Software."@en .
 
 v:presentation a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Presentation"@en, "Aanbieding"@af ;
+    skos:prefLabel "Presentation"@en, "Aanbieding"@af, "Presentación"@es, "Presentation"@fr, "Apresentação"@pt, "Präsentation"@de, "Presentatie"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A presentation."@en .
 
 v:thesis a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Thesis"@en, "Tesis"@af ;
+    skos:prefLabel "Thesis"@en, "Tesis"@af, "Tesis"@es, "Mémoire"@fr, "Tese"@pt, "Abschlussarbeit"@de, "Scriptie"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A thesis."@en .
 
 v:report a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Report"@en, "Verslag"@af ;
+    skos:prefLabel "Report"@en, "Verslag"@af, "Informe"@es, "Rapport"@fr, "Relatório"@pt, "Bericht"@de, "Rapport"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A report."@en .
 
 v:chapter a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Book chapter"@en, "Boekhoofstuk"@af ;
+    skos:prefLabel "Book chapter"@en, "Boekhoofstuk"@af, "Capítulo de libro"@es, "Chapitre d'ouvrage"@fr, "Capítulo de livro"@pt, "Buchkapitel"@de, "Hoofdstuk"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A chapter of a book."@en .
 
 v:other a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Other"@en, "Ander"@af ;
+    skos:prefLabel "Other"@en, "Ander"@af, "Otro"@es, "Autre"@fr, "Outro"@pt, "Andere"@de, "Overige"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Something else."@en .

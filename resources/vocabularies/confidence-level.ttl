@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:high a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "High"@en, "Hoog"@af ;
+    skos:prefLabel "High"@en, "Hoog"@af, "Alto"@es, "Élevé"@fr, "Alto"@pt, "Hoch"@de, "Hoog"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "0.70 to 1."@en .
 
 v:medium a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Medium"@en, "Middelmatig"@af ;
+    skos:prefLabel "Medium"@en, "Middelmatig"@af, "Medio"@es, "Moyen"@fr, "Médio"@pt, "Mittel"@de, "Gemiddeld"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "0.40 to 0.79."@en .
 
 v:low a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Low"@en, "Laag"@af ;
+    skos:prefLabel "Low"@en, "Laag"@af, "Bajo"@es, "Faible"@fr, "Baixo"@pt, "Niedrig"@de, "Laag"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "0.10 to 0.49."@en .
 
 v:tentative a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Tentative"@en, "Voorlopig"@af ;
+    skos:prefLabel "Tentative"@en, "Voorlopig"@af, "Provisional"@es, "Tentatif"@fr, "Provisório"@pt, "Vorläufig"@de, "Voorlopig"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Up to 0.29."@en .

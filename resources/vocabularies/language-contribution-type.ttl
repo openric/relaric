@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:transcription a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Transcription"@en, "Transkripsie"@af ;
+    skos:prefLabel "Transcription"@en, "Transkripsie"@af, "Transcripción"@es, "Transcription"@fr, "Transcrição"@pt, "Transkription"@de, "Transcriptie"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with what people contribute about the languages of a collection, as Heratio's ahg-semantic-search keeps it; shown once reviewed."@en ;
     skos:definition "Type out the text of this item in its own language."@en .
 
 v:correction a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Correction"@en, "Regstelling"@af ;
+    skos:prefLabel "Correction"@en, "Regstelling"@af, "Corrección"@es, "Correction"@fr, "Correção"@pt, "Korrektur"@de, "Correctie"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with what people contribute about the languages of a collection, as Heratio's ahg-semantic-search keeps it; shown once reviewed."@en ;
     skos:definition "Correct an existing transcription, scan or machine reading."@en .
 
 v:translation a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Translation"@en, "Vertaling"@af ;
+    skos:prefLabel "Translation"@en, "Vertaling"@af, "Traducción"@es, "Traduction"@fr, "Tradução"@pt, "Übersetzung"@de, "Vertaling"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with what people contribute about the languages of a collection, as Heratio's ahg-semantic-search keeps it; shown once reviewed."@en ;
     skos:definition "Offer a translation of this item into another language."@en .
 
 v:note a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Note"@en, "Nota"@af ;
+    skos:prefLabel "Note"@en, "Nota"@af, "Nota"@es, "Note"@fr, "Nota"@pt, "Anmerkung"@de, "Aantekening"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with what people contribute about the languages of a collection, as Heratio's ahg-semantic-search keeps it; shown once reviewed."@en ;
     skos:definition "Add context only a speaker of the language would know."@en .

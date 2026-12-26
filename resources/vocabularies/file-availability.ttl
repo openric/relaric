@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:online a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Online"@en ;
+    skos:prefLabel "Online"@en, "En línea"@es, "En ligne"@fr, "Online"@pt, "Online"@de, "Online"@nl ;
     skos:scopeNote "The files are delivered to whoever the unit's read-master, read-reference and read-thumbnail permissions allow. Exported as rico:conditionsOfAccess."@en ;
     skos:definition "Delivered as the permissions allow."@en .
 
 v:on-request a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "On request"@en ;
+    skos:prefLabel "On request"@en, "Bajo solicitud"@es, "Sur demande"@fr, "Sob pedido"@pt, "Auf Anfrage"@de, "Op verzoek"@nl ;
     skos:scopeNote "The files are delivered only to those who may update the unit; others see that the instantiation exists. Exported as rico:conditionsOfAccess."@en ;
     skos:definition "Kept back; delivered to staff only."@en .
 
 v:withdrawn a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Withdrawn"@en ;
+    skos:prefLabel "Withdrawn"@en, "Retirado"@es, "Retiré"@fr, "Retirado"@pt, "Zurückgezogen"@de, "Teruggetrokken"@nl ;
     skos:scopeNote "No file is delivered, to anyone, until the availability changes. Exported as rico:conditionsOfAccess."@en ;
     skos:definition "Not delivered to anyone."@en .
 
 v:lost a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Lost"@en ;
+    skos:prefLabel "Lost"@en, "Extraviado"@es, "Perdu"@fr, "Perdido"@pt, "Verloren"@de, "Verloren"@nl ;
     skos:scopeNote "The carrier is lost or missing; its description is kept as the evidence that it existed, as the RiC standards gap assessment of 1 November 2026 asked (scenario S2). No file is delivered. Exported as rico:conditionsOfAccess."@en ;
     skos:definition "The carrier is lost or missing; its description is kept."@en .

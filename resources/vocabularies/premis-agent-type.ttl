@@ -18,7 +18,7 @@ v: a skos:ConceptScheme ;
 v:person a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Person"@en, "Persoon"@af ;
+    skos:prefLabel "Person"@en, "Persoon"@af, "Persona"@es, "Personne"@fr, "Pessoa"@pt, "Person"@de, "Persoon"@nl ;
     skos:exactMatch <http://id.loc.gov/vocabulary/preservation/agentType/per> ;
     skos:scopeNote "Not a RiC-O term: a PREMIS 3 event type, exported in PREMIS with the Library of Congress preservation vocabulary term it matches."@en ;
     skos:definition "A person."@en .
@@ -26,7 +26,7 @@ v:person a skos:Concept ;
 v:organization a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Organisation"@en, "Organisasie"@af ;
+    skos:prefLabel "Organisation"@en, "Organisasie"@af, "Organismo"@es, "Collectivité"@fr, "Organização"@pt, "Organisation"@de, "Organisatie"@nl ;
     skos:exactMatch <http://id.loc.gov/vocabulary/preservation/agentType/org> ;
     skos:scopeNote "Not a RiC-O term: a PREMIS 3 event type, exported in PREMIS with the Library of Congress preservation vocabulary term it matches."@en ;
     skos:definition "An organisation."@en .
@@ -34,7 +34,7 @@ v:organization a skos:Concept ;
 v:software a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Software"@en, "Sagteware"@af ;
+    skos:prefLabel "Software"@en, "Sagteware"@af, "Software"@es, "Logiciel"@fr, "Software"@pt, "Software"@de, "Software"@nl ;
     skos:exactMatch <http://id.loc.gov/vocabulary/preservation/agentType/sof> ;
     skos:scopeNote "Not a RiC-O term: a PREMIS 3 event type, exported in PREMIS with the Library of Congress preservation vocabulary term it matches."@en ;
     skos:definition "A program."@en .

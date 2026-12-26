@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:owner a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Owner"@en, "Eienaar"@af ;
+    skos:prefLabel "Owner"@en, "Eienaar"@af, "Propietario"@es, "Propriétaire"@fr, "Proprietário"@pt, "Eigentümer"@de, "Eigenaar"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Made it; may do everything, and give it away."@en .
 
 v:editor a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Editor"@en, "Redakteur"@af ;
+    skos:prefLabel "Editor"@en, "Redakteur"@af, "Editor"@es, "Éditeur"@fr, "Editor"@pt, "Bearbeiter"@de, "Bewerker"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "May change it, invite and remove collaborators, and remove what others added."@en .
 
 v:contributor a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Contributor"@en, "Bydraer"@af ;
+    skos:prefLabel "Contributor"@en, "Bydraer"@af, "Contribuyente"@es, "Contributeur"@fr, "Contribuinte"@pt, "Mitwirkender"@de, "Bijdrager"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "May add to it."@en .
 
 v:viewer a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Viewer"@en, "Kyker"@af ;
+    skos:prefLabel "Viewer"@en, "Kyker"@af, "Espectador"@es, "Lecteur"@fr, "Visualizador"@pt, "Betrachter"@de, "Bekijker"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "May read it."@en .

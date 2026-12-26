@@ -18,20 +18,20 @@ v: a skos:ConceptScheme ;
 v:certain a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Certain"@en ;
+    skos:prefLabel "Certain"@en, "Cierto"@es, "Certain"@fr, "Certo"@pt, "Sicher"@de, "Zeker"@nl ;
     skos:scopeNote "Exported as rico:relationCertainty."@en ;
     skos:definition "The relation is established."@en .
 
 v:probable a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Probable"@en ;
+    skos:prefLabel "Probable"@en, "Probable"@es, "Probable"@fr, "Provável"@pt, "Wahrscheinlich"@de, "Waarschijnlijk"@nl ;
     skos:scopeNote "Exported as rico:relationCertainty."@en ;
     skos:definition "The relation is likely but not established."@en .
 
 v:possible a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Possible"@en ;
+    skos:prefLabel "Possible"@en, "Posible"@es, "Possible"@fr, "Possível"@pt, "Möglich"@de, "Mogelijk"@nl ;
     skos:scopeNote "Exported as rico:relationCertainty."@en ;
     skos:definition "The relation may hold; the evidence is weak."@en .

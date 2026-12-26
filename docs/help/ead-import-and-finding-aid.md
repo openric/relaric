@@ -16,6 +16,8 @@ Choose **EAD 2002 or EAD3** on a [new import](/help/article/data-ingest-user-gui
 
 The dry run report lists every element it could not take as given, such as a note type with no matching field, so you know what to check before importing.
 
+**From AtoM.** AtoM writes its own description control fields into its EAD as notes: the description identifier, the institution identifier, the description status and the level of detail. RelaRiC reads them into those same fields (ISAD(G) 3.7), as it does from AtoM's CSV, so they no longer end up in the unit's general note. AtoM's publication status is not taken: an imported unit is a draft until someone publishes it, and the report says so once.
+
 ### Keeping the finding aid itself
 
 An old inventory is evidence in its own right. Tick **Keep the finding aid itself as a record** on the import, and the file becomes a record of its own: titled and numbered as its EAD header says, with the documentary form *Finding aid*, and with the file attached. It is linked to the record set it describes, and every creator, subject or place read from it names it as evidence.

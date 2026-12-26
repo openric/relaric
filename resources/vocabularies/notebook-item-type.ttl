@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:note a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Note"@en, "Nota"@af ;
+    skos:prefLabel "Note"@en, "Nota"@af, "Notas"@es, "Note"@fr, "Nota"@pt, "Anmerkung"@de, "Aantekening"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A note of the researcher."@en .
 
 v:source-pin a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Source"@en, "Bron"@af ;
+    skos:prefLabel "Source"@en, "Bron"@af, "Fuentes"@es, "Source"@fr, "Fonte"@pt, "Quelle"@de, "Bron"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A record pinned to the notebook."@en .
 
 v:saved-query a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Saved search"@en, "Gestoorde soektog"@af ;
+    skos:prefLabel "Saved search"@en, "Gestoorde soektog"@af, "Búsqueda guardada"@es, "Recherche sauvegardée"@fr, "Pesquisa guardada"@pt, "Gespeicherte Suche"@de, "Opgeslagen zoekopdracht"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "One of the researcher's saved searches."@en .
 
 v:ai-output a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "AI output"@en, "KI-uitvoer"@af ;
+    skos:prefLabel "AI output"@en, "KI-uitvoer"@af, "Salida de IA"@es, "Résultat de l'IA"@fr, "Resultado de IA"@pt, "KI-Ausgabe"@de, "AI-output"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "What an AI service gave the researcher; written by the AI services of phase 17."@en .

@@ -9,7 +9,7 @@
     @if($errors->any())<div class="error" role="alert">@foreach($errors->all() as $e)<p>{{ $e }}</p>@endforeach</div>@endif
     @php($barcode = $container->identifiers->first(fn ($i) => $i->identifierType->notation === 'barcode')?->value)
     <p><strong>{{ __('Persistent IRI') }}:</strong> <code>{{ $container->iri }}</code>
-        <br><strong>{{ __('Container type') }}:</strong> {{ $container->containerType ? $container->containerType->anyLabel(['en']).' ('.$container->containerType->vocabulary->title.')' : 'not set' }} @include('description._ric', ['term' => 'openricx:hasContainerType'])
+        <br><strong>{{ __('Container type') }}:</strong> {{ $container->containerType ? $container->containerType->anyLabel(\App\Support\Vocab::languages()).' ('.$container->containerType->vocabulary->title.')' : 'not set' }} @include('description._ric', ['term' => 'openricx:hasContainerType'])
         @if($barcode)<br><strong>{{ __('Barcode') }}:</strong> {{ $barcode }} @include('description._ric', ['term' => 'rico:Identifier'])@endif
         <br><strong>{{ __('Kept in') }}:</strong> {{ $path ?? __('nowhere yet') }} @include('description._ric', ['term' => 'rico:hasOrHadLocation'])
         <br><a href="{{ route('containers.box-list', $container) }}">{{ __('Box list to print') }}</a> · <a href="{{ route('labels.print', ['kind' => 'containers', 'ids' => [$container->id]]) }}">{{ __('Label') }}</a></p>
@@ -41,8 +41,8 @@
 
     <h2>{{ __('Facts') }}</h2>
     <dl>
-        <dt>{{ __('Status') }}</dt><dd>{{ $container->status?->label(['en']) ?? __('not set') }} @include('description._ric', ['term' => null])</dd>
-        <dt>{{ __('Security') }}</dt><dd>{{ $container->securityLevel?->label(['en']) ?? __('not set') }} @include('description._ric', ['term' => null])</dd>
+        <dt>{{ __('Status') }}</dt><dd>{{ $container->status?->label(\App\Support\Vocab::languages()) ?? __('not set') }} @include('description._ric', ['term' => null])</dd>
+        <dt>{{ __('Security') }}</dt><dd>{{ $container->securityLevel?->label(\App\Support\Vocab::languages()) ?? __('not set') }} @include('description._ric', ['term' => null])</dd>
         <dt>{{ __('Size (width, height, depth)') }}</dt><dd>{{ collect([$container->width_cm, $container->height_cm, $container->depth_cm])->map(fn ($v) => $v === null ? '?' : rtrim(rtrim((string) $v, '0'), '.'))->join(' x ') }} cm @include('description._ric', ['term' => null])</dd>
         <dt>{{ __('Capacity') }}</dt><dd>@if($container->capacity !== null){{ __(':used of :capacity :unit used', ['used' => rtrim(rtrim((string) $container->capacity_used, '0'), '.') ?: 0, 'capacity' => rtrim(rtrim((string) $container->capacity, '0'), '.'), 'unit' => mb_strtolower((string) $container->capacityUnit?->label(\App\Support\Vocab::languages()))]) }} @else {{ __('not set') }} @endif @include('description._ric', ['term' => null])</dd>
         <dt>{{ __('Condition') }}</dt><dd>{{ $container->condition?->label(\App\Support\Vocab::languages()) ?? __('not set') }} @include('description._ric', ['term' => null])</dd>

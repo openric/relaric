@@ -18,41 +18,41 @@ v: a skos:ConceptScheme ;
 v:watching a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Watching"@en, "Dop gehou"@af ;
+    skos:prefLabel "Watching"@en, "Dop gehou"@af, "Observando"@es, "Observation"@fr, "A observar"@pt, "Beobachtung"@de, "Bezig met bekijken"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Kept an eye on."@en .
 
 v:preparing a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Preparing"@en, "Word voorberei"@af ;
+    skos:prefLabel "Preparing"@en, "Word voorberei"@af, "Preparando"@es, "Préparation"@fr, "Em preparação"@pt, "Vorbereitung"@de, "Voorbereiding"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "An application is being prepared."@en .
 
 v:submitted a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Submitted"@en, "Ingedien"@af ;
+    skos:prefLabel "Submitted"@en, "Ingedien"@af, "Enviado"@es, "Soumis"@fr, "Submetido"@pt, "Eingereicht"@de, "Ingediend"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Applied."@en .
 
 v:awarded a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Awarded"@en, "Toegeken"@af ;
+    skos:prefLabel "Awarded"@en, "Toegeken"@af, "Adjudicado"@es, "Attribué"@fr, "Atribuído"@pt, "Verliehen"@de, "Toegekend"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Awarded."@en .
 
 v:declined a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Declined"@en, "Afgewys"@af ;
+    skos:prefLabel "Declined"@en, "Afgewys"@af, "Rechazado"@es, "Refusé"@fr, "Recusado"@pt, "Abgelehnt"@de, "Afgewezen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Not awarded."@en .
 
 v:closed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Closed"@en, "Gesluit"@af ;
+    skos:prefLabel "Closed"@en, "Gesluit"@af, "Cerrado"@es, "Clôturé"@fr, "Fechado"@pt, "Geschlossen"@de, "Gesloten"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "The call has closed."@en .

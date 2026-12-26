@@ -18,20 +18,20 @@ v: a skos:ConceptScheme ;
 v:primary a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Primary"@en, "Primêr"@af ;
+    skos:prefLabel "Primary"@en, "Primêr"@af, "Primario"@es, "Primaire"@fr, "Primário"@pt, "Primär"@de, "Primair"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Made at the time, by those involved."@en .
 
 v:secondary a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Secondary"@en, "Sekondêr"@af ;
+    skos:prefLabel "Secondary"@en, "Sekondêr"@af, "Secundario"@es, "Secondaire"@fr, "Secundário"@pt, "Sekundär"@de, "Secundair"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Written later, from primary sources."@en .
 
 v:tertiary a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Tertiary"@en, "Tersiêr"@af ;
+    skos:prefLabel "Tertiary"@en, "Tersiêr"@af, "Terciario"@es, "Tertiaire"@fr, "Terciário"@pt, "Tertiär"@de, "Tertiair"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Drawn from secondary sources."@en .

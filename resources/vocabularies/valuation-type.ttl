@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:initial a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Initial"@en, "Aanvanklik"@af ;
+    skos:prefLabel "Initial"@en, "Aanvanklik"@af, "Inicial"@es, "Initial"@fr, "Inicial"@pt, "Ursprünglich"@de, "Initieel"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession's appraisal and valuation, as PSIS and Heratio keep it."@en ;
     skos:definition "Its first valuation, when it was acquired."@en .
 
 v:revaluation a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Revaluation"@en, "Herwaardasie"@af ;
+    skos:prefLabel "Revaluation"@en, "Herwaardasie"@af, "Revaloración"@es, "Réévaluation"@fr, "Reavaliação"@pt, "Neubewertung"@de, "Herwaardering"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession's appraisal and valuation, as PSIS and Heratio keep it."@en ;
     skos:definition "A later valuation."@en .
 
 v:impairment a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Impairment"@en, "Waardedaling"@af ;
+    skos:prefLabel "Impairment"@en, "Waardedaling"@af, "Deterioro"@es, "Dépréciation"@fr, "Deterioração"@pt, "Wertminderung"@de, "Waardedaling"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession's appraisal and valuation, as PSIS and Heratio keep it."@en ;
     skos:definition "A loss of value, such as from damage."@en .
 
 v:disposal a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Disposal"@en, "Vervreemding"@af ;
+    skos:prefLabel "Disposal"@en, "Vervreemding"@af, "Disposición final"@es, "Sort final"@fr, "Destino final"@pt, "Aussonderung"@de, "Verwijdering"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession's appraisal and valuation, as PSIS and Heratio keep it."@en ;
     skos:definition "Its value when it was disposed of."@en .

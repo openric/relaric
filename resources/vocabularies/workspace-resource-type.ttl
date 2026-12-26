@@ -18,41 +18,41 @@ v: a skos:ConceptScheme ;
 v:collection a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Collection"@en, "Versameling"@af ;
+    skos:prefLabel "Collection"@en, "Versameling"@af, "Colección"@es, "Collection"@fr, "Coleção"@pt, "Sammlung"@de, "Collectie"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "One of the researcher's collections."@en .
 
 v:project a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Project"@en, "Projek"@af ;
+    skos:prefLabel "Project"@en, "Projek"@af, "Proyecto"@es, "Projet"@fr, "Projeto"@pt, "Projekt"@de, "Project"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A research project."@en .
 
 v:bibliography a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Bibliography"@en, "Bibliografie"@af ;
+    skos:prefLabel "Bibliography"@en, "Bibliografie"@af, "Bibliografía"@es, "Bibliographie"@fr, "Bibliografia"@pt, "Bibliographie"@de, "Bibliografie"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "One of the researcher's bibliographies."@en .
 
 v:saved-search a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Saved search"@en, "Gestoorde soektog"@af ;
+    skos:prefLabel "Saved search"@en, "Gestoorde soektog"@af, "Búsqueda guardada"@es, "Recherche sauvegardée"@fr, "Pesquisa guardada"@pt, "Gespeicherte Suche"@de, "Opgeslagen zoekopdracht"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "One of the researcher's saved searches."@en .
 
 v:document a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Document"@en, "Dokument"@af ;
+    skos:prefLabel "Document"@en, "Dokument"@af, "Documento"@es, "Document"@fr, "Documento"@pt, "Dokument"@de, "Document"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A file kept with the research workspace."@en .
 
 v:link a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Link"@en, "Skakel"@af ;
+    skos:prefLabel "Link"@en, "Skakel"@af, "Enlace"@es, "Lien"@fr, "Link"@pt, "Link"@de, "Koppeling"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A web address."@en .

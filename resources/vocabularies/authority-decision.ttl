@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:link a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Linked to a candidate"@en, "Aan kandidaat gekoppel"@af ;
+    skos:prefLabel "Linked to a candidate"@en, "Aan kandidaat gekoppel"@af, "Vinculado a un candidato"@es, "Lié à un candidat"@fr, "Vinculado a um candidato"@pt, "Verknüpft mit einem Kandidaten"@de, "Gekoppeld aan een kandidaat"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the review of a name a description mentions, as Heratio's ahg-authority-resolution keeps it; what is decided is exported as the relation it makes, with its assertions."@en ;
     skos:definition "Linked to one of the candidates RelaRiC ranked."@en .
 
 v:link-different a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Linked to another record"@en, "Aan ander rekord gekoppel"@af ;
+    skos:prefLabel "Linked to another record"@en, "Aan ander rekord gekoppel"@af, "Vinculado a otro documento"@es, "Lié à un autre objet informationnel"@fr, "Vinculado a outro documento de arquivo"@pt, "Verknüpft mit einer anderen Unterlage"@de, "Gekoppeld aan een ander archiefstuk"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the review of a name a description mentions, as Heratio's ahg-authority-resolution keeps it; what is decided is exported as the relation it makes, with its assertions."@en ;
     skos:definition "Linked to an authority record or place RelaRiC did not rank."@en .
 
 v:create-new a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Made a new record"@en, "Nuwe rekord gemaak"@af ;
+    skos:prefLabel "Made a new record"@en, "Nuwe rekord gemaak"@af, "Creó un nuevo documento"@es, "Créé un nouvel objet informationnel"@fr, "Criou um novo documento de arquivo"@pt, "Neue Unterlage erstellt"@de, "Nieuw archiefstuk aangemaakt"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the review of a name a description mentions, as Heratio's ahg-authority-resolution keeps it; what is decided is exported as the relation it makes, with its assertions."@en ;
     skos:definition "A new authority record or place was made, perhaps filled from an outside authority."@en .
 
 v:park a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Parked"@en, "Geparkeer"@af ;
+    skos:prefLabel "Parked"@en, "Geparkeer"@af, "En espera"@es, "En attente"@fr, "Em espera"@pt, "Zwischengespeichert"@de, "Geparkeerd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the review of a name a description mentions, as Heratio's ahg-authority-resolution keeps it; what is decided is exported as the relation it makes, with its assertions."@en ;
     skos:definition "Set aside with a reason."@en .
 
 v:reject a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Rejected"@en, "Verwerp"@af ;
+    skos:prefLabel "Rejected"@en, "Verwerp"@af, "Rechazado"@es, "Rejeté"@fr, "Rejeitado"@pt, "Abgelehnt"@de, "Afgewezen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the review of a name a description mentions, as Heratio's ahg-authority-resolution keeps it; what is decided is exported as the relation it makes, with its assertions."@en ;
     skos:definition "Not a name of an agent or place."@en .

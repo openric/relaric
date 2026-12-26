@@ -1,0 +1,77 @@
+#!/usr/bin/env python3
+# RelaRiC - give the bundled vocabularies' concepts a label in a language that no person has translated, by machine,
+# through the AHG AI gateway's chat model: the companion of bin/lang-machine-fill, which fills the interface strings
+# but not the vocabularies, so field names, levels, statuses and types stayed English on a screen in that language.
+# The label is written into the concept's skos:prefLabel line of its file in resources/vocabularies/, because
+# re-importing a vocabulary removes any language its file does not carry. The interface's human translations
+# (lang/<lang>.json) go with every batch as a glossary, with the archival terms of bin/lang-machine-fill. Each answer
+# is checked; what fails twice stays English. Every machine label is listed, as unreviewed, in
+# governance/translations/<lang>-vocabulary-machine.json. Saves after each file, so a stopped run carries on.
+#
+#   bin/vocab-machine-fill es "Spanish (international)"
+#   ONLY=level-of-description bin/vocab-machine-fill es "Spanish (international)"   (one file)
+#
+# Needs AI_GATEWAY_KEY in .env. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
+# SPDX-License-Identifier: AGPL-3.0-or-later
+import glob, json, os, re, sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+LANG, NAME = sys.argv[1], sys.argv[2]
+BATCH = 40
+
+# The interface filler's model call, checks and term rules, read from it rather than copied.
+src = open(os.path.join(ROOT, 'bin', 'lang-machine-fill')).read()
+fill = {'__name__': 'lang_machine_fill', '__file__': os.path.join(ROOT, 'bin', 'lang-machine-fill')}
+sys.argv = [sys.argv[0], LANG, NAME]
+exec(compile(src.split('\ndone = 0\n')[0], 'lang-machine-fill', 'exec'), fill)
+fill['RULES'] = fill['RULES'].replace(
+    'These are buttons, labels, headings, help sentences and messages on its screens',
+    'These are the labels of concepts in its controlled vocabularies: names of description fields (from ISAD(G), '
+    'ISAAR(CPF), ISDIAH and CAAIS), levels of description, statuses, types and roles. Use the established archival '
+    'term where there is one, keep each label short, and capitalise only its first word as in the English')
+
+LIT = re.compile(r'"((?:[^"\\]|\\.)*)"@([A-Za-z]+(?:-[A-Za-z0-9]+)*)')
+LINE = re.compile(r'^(\s*skos:prefLabel\s+)(.*?)(\s*[;.]\s*)$')
+track = os.path.join(ROOT, 'governance', 'translations', LANG + '-vocabulary-machine.json')
+machine = json.load(open(track)) if os.path.exists(track) else {}
+
+
+def esc(s):
+    return s.replace('\\', '\\\\').replace('"', '\\"')
+
+
+done = failed = 0
+ONLY = os.environ.get('ONLY', '*')  # ONLY=level-of-description runs one file
+for path in sorted(glob.glob(os.path.join(ROOT, 'resources', 'vocabularies', ONLY + '.ttl'))):
+    lines = open(path, encoding='utf-8').read().split('\n')
+    todo = []
+    for n, line in enumerate(lines):
+        m = LINE.match(line)
+        if not m:
+            continue
+        labels = {lang: text for text, lang in LIT.findall(m.group(2))}
+        if LANG not in labels and 'en' in labels:
+            todo.append((n, labels['en'].replace('\\"', '"')))
+    if not todo:
+        continue
+    for start in range(0, len(todo), BATCH):
+        part = todo[start:start + BATCH]
+        answer = fill['ask']([en for _, en in part])
+        for i, (n, en) in enumerate(part):
+            tgt = answer.get(str(i))
+            if not fill['good'](en, tgt):
+                tgt = fill['ask']([en]).get('0')
+            if not fill['good'](en, tgt):
+                failed += 1
+                continue
+            tgt = fill['DASH'].sub('-', tgt.strip())
+            m = LINE.match(lines[n])
+            lines[n] = f'{m.group(1)}{m.group(2)}, "{esc(tgt)}"@{LANG}{m.group(3)}'
+            machine[f'{os.path.basename(path)}#{en}'] = tgt
+            done += 1
+    open(path, 'w', encoding='utf-8').write('\n'.join(lines))
+    os.makedirs(os.path.dirname(track), exist_ok=True)
+    json.dump(dict(sorted(machine.items())), open(track, 'w'), ensure_ascii=False, indent=1)
+    open(track, 'a').write('\n')
+    print(f'  {os.path.basename(path)}: {len(todo)} labels; {done} filled so far, {failed} left in English', flush=True)
+print(f'{LANG}: {done} vocabulary labels filled by machine; {failed} left in English', flush=True)

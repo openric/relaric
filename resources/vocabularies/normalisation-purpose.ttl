@@ -18,13 +18,13 @@ v: a skos:ConceptScheme ;
 v:preservation a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Preservation master"@en, "Bewaringsmeester"@af ;
+    skos:prefLabel "Preservation master"@en, "Bewaringsmeester"@af, "Copia de preservación"@es, "Copie de préservation"@fr, "Mestre de preservação"@pt, "Verwaltungsmaster"@de, "Behoudsexemplaar"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's preservation planning, as Heratio's ahg-preservation keeps it."@en ;
     skos:definition "A copy in an open, long-lived format, kept beside the master."@en .
 
 v:access a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Access copy"@en, "Toegangskopie"@af ;
+    skos:prefLabel "Access copy"@en, "Toegangskopie"@af, "Copia de acceso"@es, "Copie de consultation"@fr, "Cópia de acesso"@pt, "Nutzungskopie"@de, "Raadplegingsexemplaar"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's preservation planning, as Heratio's ahg-preservation keeps it."@en ;
     skos:definition "A copy in a format most readers can open, given to those who may read the reference copy."@en .

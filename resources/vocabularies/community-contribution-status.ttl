@@ -18,20 +18,20 @@ v: a skos:ConceptScheme ;
 v:pending a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Pending review"@en, "Wag op hersiening"@af ;
+    skos:prefLabel "Pending review"@en, "Wag op hersiening"@af, "Pendiente de revisión"@es, "En attente de révision"@fr, "Pendente de revisão"@pt, "Ausstehend"@de, "In afwachting van beoordeling"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with what people contribute about the languages of a collection, as Heratio's ahg-semantic-search keeps it; shown once reviewed."@en ;
     skos:definition "Not yet reviewed, and not shown."@en .
 
 v:approved a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Approved"@en, "Goedgekeur"@af ;
+    skos:prefLabel "Approved"@en, "Goedgekeur"@af, "Aprobado"@es, "Approuvé"@fr, "Aprovado"@pt, "Genehmigt"@de, "Goedgekeurd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with what people contribute about the languages of a collection, as Heratio's ahg-semantic-search keeps it; shown once reviewed."@en ;
     skos:definition "Reviewed and shown."@en .
 
 v:rejected a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Not published"@en, "Nie gepubliseer nie"@af ;
+    skos:prefLabel "Not published"@en, "Nie gepubliseer nie"@af, "No publicado"@es, "Non publié"@fr, "Não publicado"@pt, "Nicht veröffentlicht"@de, "Niet gepubliceerd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with what people contribute about the languages of a collection, as Heratio's ahg-semantic-search keeps it; shown once reviewed."@en ;
     skos:definition "Reviewed and not shown."@en .

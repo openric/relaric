@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:scheduled a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Scheduled"@en, "Geskeduleer"@af ;
+    skos:prefLabel "Scheduled"@en, "Geskeduleer"@af, "Programado"@es, "Planifié"@fr, "Agendado"@pt, "Geplant"@de, "Gepland"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the records of the National Archives of Zimbabwe Act [Chapter 25:06], as Heratio's ahg-naz keeps it."@en ;
     skos:definition "As a records schedule provides."@en .
 
 v:voluntary a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Voluntary"@en, "Vrywillig"@af ;
+    skos:prefLabel "Voluntary"@en, "Vrywillig"@af, "Voluntario"@es, "Volontaire"@fr, "Voluntário"@pt, "Freiwillig"@de, "Vrijwillig"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the records of the National Archives of Zimbabwe Act [Chapter 25:06], as Heratio's ahg-naz keeps it."@en ;
     skos:definition "Offered by the agency."@en .
 
 v:rescue a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Rescue"@en, "Redding"@af ;
+    skos:prefLabel "Rescue"@en, "Redding"@af, "Rescate"@es, "Sauvegarde"@fr, "Resgate"@pt, "Rettung"@de, "Redding"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the records of the National Archives of Zimbabwe Act [Chapter 25:06], as Heratio's ahg-naz keeps it."@en ;
     skos:definition "Saved from loss."@en .
 
 v:donation a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Donation"@en, "Skenking"@af ;
+    skos:prefLabel "Donation"@en, "Skenking"@af, "Donación"@es, "Don"@fr, "Doação"@pt, "Schenkung"@de, "Schenking"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the records of the National Archives of Zimbabwe Act [Chapter 25:06], as Heratio's ahg-naz keeps it."@en ;
     skos:definition "Given."@en .

@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:reading a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Reading"@en, "Leesstof"@af ;
+    skos:prefLabel "Reading"@en, "Leesstof"@af, "Lectura"@es, "Lecture"@fr, "Leitura"@pt, "Lesung"@de, "Lezing"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Something to read."@en .
 
 v:slides a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Slides"@en, "Skyfies"@af ;
+    skos:prefLabel "Slides"@en, "Skyfies"@af, "Diapositivas"@es, "Diapositives"@fr, "Diapositivos"@pt, "Folien"@de, "Dia's"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "The slides."@en .
 
 v:video a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Video"@en, "Video"@af ;
+    skos:prefLabel "Video"@en, "Video"@af, "Vídeo"@es, "Vidéo"@fr, "Vídeo"@pt, "Video"@de, "Video"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A video."@en .
 
 v:link a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Link"@en, "Skakel"@af ;
+    skos:prefLabel "Link"@en, "Skakel"@af, "Enlace"@es, "Lien"@fr, "Link"@pt, "Link"@de, "Link"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A web page."@en .
 
 v:file a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "File"@en, "Lêer"@af ;
+    skos:prefLabel "File"@en, "Lêer"@af, "Archivo"@es, "Fichier"@fr, "Ficheiro"@pt, "Datei"@de, "Bestand"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A file."@en .

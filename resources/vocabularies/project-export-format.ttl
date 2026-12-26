@@ -18,41 +18,41 @@ v: a skos:ConceptScheme ;
 v:zip a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "ZIP bundle"@en, "ZIP-bundel"@af ;
+    skos:prefLabel "ZIP bundle"@en, "ZIP-bundel"@af, "Paquete ZIP"@es, "Lot ZIP"@fr, "Pacote ZIP"@pt, "ZIP-Bundle"@de, "ZIP-bundel"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Everything, as a ZIP file."@en .
 
 v:markdown a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Markdown"@en, "Markdown"@af ;
+    skos:prefLabel "Markdown"@en, "Markdown"@af, "Markdown"@es, "Markdown"@fr, "Markdown"@pt, "Markdown"@de, "Markdown"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "The project as Markdown."@en .
 
 v:json a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "JSON"@en, "JSON"@af ;
+    skos:prefLabel "JSON"@en, "JSON"@af, "JSON"@es, "JSON"@fr, "JSON"@pt, "JSON"@de, "JSON"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "The project as JSON."@en .
 
 v:bibtex a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "BibTeX"@en, "BibTeX"@af ;
+    skos:prefLabel "BibTeX"@en, "BibTeX"@af, "BibTeX"@es, "BibTeX"@fr, "BibTeX"@pt, "BibTeX"@de, "BibTeX"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Its sources as BibTeX."@en .
 
 v:ris a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "RIS"@en, "RIS"@af ;
+    skos:prefLabel "RIS"@en, "RIS"@af, "RIS"@es, "RIS"@fr, "RIS"@pt, "RIS"@de, "RIS"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Its sources as RIS."@en .
 
 v:csl a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "CSL-JSON"@en, "CSL-JSON"@af ;
+    skos:prefLabel "CSL-JSON"@en, "CSL-JSON"@af, "CSL-JSON"@es, "CSL-JSON"@fr, "CSL-JSON"@pt, "CSL-JSON"@de, "CSL-JSON"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Its sources as CSL-JSON."@en .

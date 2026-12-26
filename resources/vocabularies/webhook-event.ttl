@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:created a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Created"@en, "Geskep"@af ;
+    skos:prefLabel "Created"@en, "Geskep"@af, "Creado"@es, "Ajouté"@fr, "Produzido"@pt, "Erstellt"@de, "Aangemaakt"@nl ;
     skos:scopeNote "Not a RiC-O term: what RelaRiC tells another system when it happens, as Heratio's ahg-api webhooks keep it."@en ;
     skos:definition "An entity was made."@en .
 
 v:updated a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Changed"@en, "Verander"@af ;
+    skos:prefLabel "Changed"@en, "Verander"@af, "Modificado"@es, "Modifié"@fr, "Alterado"@pt, "Geändert"@de, "Gewijzigd"@nl ;
     skos:scopeNote "Not a RiC-O term: what RelaRiC tells another system when it happens, as Heratio's ahg-api webhooks keep it."@en ;
     skos:definition "What an entity says changed."@en .
 
 v:deleted a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Deleted"@en, "Geskrap"@af ;
+    skos:prefLabel "Deleted"@en, "Geskrap"@af, "Eliminado"@es, "Supprimé"@fr, "Apagado"@pt, "Gelöscht"@de, "Verwijderd"@nl ;
     skos:scopeNote "Not a RiC-O term: what RelaRiC tells another system when it happens, as Heratio's ahg-api webhooks keep it."@en ;
     skos:definition "An entity was deleted or merged; its IRI says what replaced it."@en .
 
 v:published a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Published"@en, "Gepubliseer"@af ;
+    skos:prefLabel "Published"@en, "Gepubliseer"@af, "Publicado"@es, "Publié"@fr, "Publicado"@pt, "Veröffentlicht"@de, "Gepubliceerd"@nl ;
     skos:scopeNote "Not a RiC-O term: what RelaRiC tells another system when it happens, as Heratio's ahg-api webhooks keep it."@en ;
     skos:definition "An entity, or values of it, became public."@en .
 
 v:withdrawn a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Withdrawn"@en, "Teruggetrek"@af ;
+    skos:prefLabel "Withdrawn"@en, "Teruggetrek"@af, "Retirado"@es, "Retiré"@fr, "Retirado"@pt, "Zurückgezogen"@de, "Ingetrokken"@nl ;
     skos:scopeNote "Not a RiC-O term: what RelaRiC tells another system when it happens, as Heratio's ahg-api webhooks keep it."@en ;
     skos:definition "An entity, or values of it, stopped being public."@en .

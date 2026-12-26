@@ -6,8 +6,8 @@
         @include('auth._demo-account')
         {{-- The hero, as openric.org's: the institution's own introduction, what is published, and search. --}}
         <section class="catalogue-hero">
-            <h1>{{ $institution->catalogue_heading ?? __('The catalogue of :institution', ['institution' => $institution->name]) }}</h1>
-            @if($institution->catalogue_introduction)<div class="catalogue-lede">@include('discover._text', ['text' => $institution->catalogue_introduction])</div>@endif
+            <h1>{{ $institution->text('catalogue_heading') ?? __('The catalogue of :institution', ['institution' => $institution->name]) }}</h1>
+            @if($institution->text('catalogue_introduction'))<div class="catalogue-lede">@include('discover._text', ['text' => $institution->text('catalogue_introduction')])</div>@endif
             @if($institution->catalogue_show_counts)<p class="catalogue-counts">{{ __(':records archival descriptions, :agents people, families and organisations, :activities activities and :places places are published here, described in Records in Contexts.', $counts->all()) }}</p>@endif
             <form method="get" action="{{ route('discover.home') }}" role="search" class="catalogue-search">
                 <label for="q">{{ __('Search names, titles and reference codes') }}</label>
@@ -28,10 +28,10 @@
             <ul>@foreach($repositories as $repository)<li><a href="{{ route('discover.repository', $repository->id) }}">{{ $view->label($repository) }}</a></li>@endforeach</ul>
         @endif
         @if($counts->sum() === 0)<p>{{ __('Nothing is published yet.') }}</p>@endif
-        @if($institution->catalogue_credits)
+        @if($institution->text('catalogue_credits'))
             <section class="catalogue-credits" aria-labelledby="credits">
                 <h2 id="credits">{{ __('Credits') }}</h2>
-                @include('discover._text', ['text' => $institution->catalogue_credits])
+                @include('discover._text', ['text' => $institution->text('catalogue_credits')])
             </section>
         @endif
     @else

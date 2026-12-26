@@ -18,20 +18,20 @@ v: a skos:ConceptScheme ;
 v:draft a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Draft"@en ;
+    skos:prefLabel "Draft"@en, "Borrador"@es, "Ébauche"@fr, "Preliminar"@pt, "Entwurf"@de, "Concept"@nl ;
     skos:scopeNote "ISDIAH 5.6.4."@en ;
     skos:definition "The description is being written."@en .
 
 v:revised a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Revised"@en ;
+    skos:prefLabel "Revised"@en, "Revisado"@es, "Révisé"@fr, "Revisto"@pt, "Überarbeitet"@de, "Herzien"@nl ;
     skos:scopeNote "ISDIAH 5.6.4."@en ;
     skos:definition "The description has been revised since it was finished."@en .
 
 v:final a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Final"@en ;
+    skos:prefLabel "Final"@en, "Final"@es, "Final"@fr, "Final"@pt, "Final"@de, "Definitief"@nl ;
     skos:scopeNote "ISDIAH 5.6.4."@en ;
     skos:definition "The description is finished."@en .

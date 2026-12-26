@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:checkout a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Checked out"@en, "Uitgeteken"@af ;
+    skos:prefLabel "Checked out"@en, "Uitgeteken"@af, "Prestado"@es, "Prêté"@fr, "Retirado"@pt, "Ausgeliehen"@de, "Uit het depot"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Given to the researcher."@en .
 
 v:checkin a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Checked in"@en, "Ingeteken"@af ;
+    skos:prefLabel "Checked in"@en, "Ingeteken"@af, "Devuelto"@es, "Reçu"@fr, "Reintegrado"@pt, "Eingebucht"@de, "In het depot"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Received back from the researcher."@en .
 
 v:transfer a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Transferred"@en, "Oorgedra"@af ;
+    skos:prefLabel "Transferred"@en, "Oorgedra"@af, "Transferido"@es, "Transféré"@fr, "Transferido"@pt, "Übertragen"@de, "Overgedragen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Passed between staff or places."@en .
 
 v:return-to-storage a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Returned to storage"@en, "Na bewaring terugbesorg"@af ;
+    skos:prefLabel "Returned to storage"@en, "Na bewaring terugbesorg"@af, "Devuelto al depósito"@es, "Retourné en réserve"@fr, "Devolvido ao depósito"@pt, "Zurück in Lagerung"@de, "Terug in het depot"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Put back in storage."@en .
 
 v:condition-check a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Condition checked"@en, "Toestand nagegaan"@af ;
+    skos:prefLabel "Condition checked"@en, "Toestand nagegaan"@af, "Estado verificado"@es, "État vérifié"@fr, "Estado verificado"@pt, "Zustand geprüft"@de, "Conditie gecontroleerd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Its condition was checked."@en .

@@ -18,74 +18,74 @@ v: a skos:ConceptScheme ;
 v:field-required a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Field Required"@en, "Veld vereis"@af ;
+    skos:prefLabel "Field Required"@en, "Veld vereis"@af, "Campo obligatorio"@es, "Champ obligatoire"@fr, "Campo obrigatório"@pt, "Pflichtfeld"@de, "Veld vereist"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the workflow, as Heratio's ahg-workflow keeps it."@en ;
     skos:definition "The element has a value."@en .
 
 v:field-not-empty a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Field Not Empty"@en, "Veld nie leeg nie"@af ;
+    skos:prefLabel "Field Not Empty"@en, "Veld nie leeg nie"@af, "Campo no vacío"@es, "Champ non vide"@fr, "Campo não vazio"@pt, "Feld nicht leer"@de, "Veld niet leeg"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the workflow, as Heratio's ahg-workflow keeps it."@en ;
     skos:definition "The element has a value that is not blank."@en .
 
 v:min-description-length a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Minimum Description Length"@en, "Minimum lengte van beskrywing"@af ;
+    skos:prefLabel "Minimum Description Length"@en, "Minimum lengte van beskrywing"@af, "Longitud mínima de la descripción"@es, "Longueur minimale de la description"@fr, "Comprimento mínimo da descrição"@pt, "Mindestlänge der Beschreibung"@de, "Minimale beschrijvingslengte"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the workflow, as Heratio's ahg-workflow keeps it."@en ;
     skos:definition "The element is at least so many characters long."@en .
 
 v:has-digital-object a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Has Digital Object"@en, "Het digitale objek"@af ;
+    skos:prefLabel "Has Digital Object"@en, "Het digitale objek"@af, "Tiene objeto digital"@es, "Possède un objet numérique"@fr, "Tem objeto digital"@pt, "Hat digitales Objekt"@de, "Heeft digitaal object"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the workflow, as Heratio's ahg-workflow keeps it."@en ;
     skos:definition "The description has an instantiation with a file."@en .
 
 v:has-rights a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Has Rights Statement"@en, "Het regteverklaring"@af ;
+    skos:prefLabel "Has Rights Statement"@en, "Het regteverklaring"@af, "Tiene declaración de derechos"@es, "Possède un énoncé de droits"@fr, "Tem declaração de direitos"@pt, "Hat Rechteangabe"@de, "Heeft rechtenverklaring"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the workflow, as Heratio's ahg-workflow keeps it."@en ;
     skos:definition "The description has a right in force."@en .
 
 v:has-access-condition a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Has Access Conditions"@en, "Het toegangsvoorwaardes"@af ;
+    skos:prefLabel "Has Access Conditions"@en, "Het toegangsvoorwaardes"@af, "Tiene condiciones de acceso"@es, "Possède des conditions d'accès"@fr, "Tem condições de acesso"@pt, "Hat Zugangsbedingungen"@de, "Heeft raadpleegvoorwaarden"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the workflow, as Heratio's ahg-workflow keeps it."@en ;
     skos:definition "The description gives its conditions governing access."@en .
 
 v:workflow-completed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Workflow Completed"@en, "Werkvloei voltooi"@af ;
+    skos:prefLabel "Workflow Completed"@en, "Werkvloei voltooi"@af, "Flujo de trabajo completado"@es, "Flux de travail terminé"@fr, "Fluxo de trabalho concluído"@pt, "Workflow abgeschlossen"@de, "Werkstroom voltooid"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the workflow, as Heratio's ahg-workflow keeps it."@en ;
     skos:definition "No workflow task on the description is open."@en .
 
 v:security-cleared a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Security Clearance Passed"@en, "Veiligheidsklaring geslaag"@af ;
+    skos:prefLabel "Security Clearance Passed"@en, "Veiligheidsklaring geslaag"@af, "Autorización de seguridad superada"@es, "Autorisation de sécurité obtenue"@fr, "Credenciação de segurança obtida"@pt, "Sicherheitsfreigabe erteilt"@de, "Veiligheidsmachtiging verkregen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the workflow, as Heratio's ahg-workflow keeps it."@en ;
     skos:definition "Security clearance passes; it passes until security clearance comes with phase 18."@en .
 
 v:iiif-ready a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "IIIF Ready"@en, "IIIF-gereed"@af ;
+    skos:prefLabel "IIIF Ready"@en, "IIIF-gereed"@af, "Listo para IIIF"@es, "Prêt pour IIIF"@fr, "IIIF pronto"@pt, "IIIF-bereit"@de, "IIIF-geschikt"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the workflow, as Heratio's ahg-workflow keeps it."@en ;
     skos:definition "Ready for IIIF; it passes until IIIF comes with phase 14."@en .
 v:reviewed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Reviewed before publishing"@en, "Hersien voor publikasie"@af ;
+    skos:prefLabel "Reviewed before publishing"@en, "Hersien voor publikasie"@af, "Revisado antes de publicar"@es, "Révisé avant publication"@fr, "Revisto antes da publicação"@pt, "Vor Veröffentlichung geprüft"@de, "Beoordeeld voor publicatie"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the workflow. A blocker of this type means a draft is never published straight away: someone reviews it first."@en ;
     skos:definition "No value or name of the description, or of its instantiations, is still a draft: each has been reviewed (or was published before)."@en .
 v:relations-sourced a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Every relation has a source"@en, "Elke verwantskap het 'n bron"@af ;
+    skos:prefLabel "Every relation has a source"@en, "Elke verwantskap het 'n bron"@af, "Cada relación tiene una fuente"@es, "Chaque relation a une source"@fr, "Cada relação tem uma fonte"@pt, "Jede Beziehung hat eine Quelle"@de, "Elke relatie heeft een bron"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the workflow. The source is exported with the relation as rico:relationSource, its evidence with it."@en ;
     skos:definition "Each relation of the description that is not rejected names its source of information or carries evidence."@en .

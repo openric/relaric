@@ -18,70 +18,70 @@ v: a skos:ConceptScheme ;
 v:local a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Local identifier"@en ;
+    skos:prefLabel "Local identifier"@en, "Identificador local"@es, "Identifiant local"@fr, "Identificador local"@pt, "Lokaler Identifikator"@de, "Lokale identificatie"@nl ;
     skos:scopeNote "ISDIAH 5.1.1, ISAD(G) 3.1.1, ISAAR(CPF) 5.1.6. Exported as a rico:Identifier with rico:hasIdentifierType."@en ;
     skos:definition "The identifier the institution gives the entity: a repository code, the reference code of a unit of description at its level, or an authority record identifier. One per entity."@en .
 
 v:isil a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "ISIL"@en ;
+    skos:prefLabel "ISIL"@en, "ISIL"@es, "ISIL"@fr, "ISIL"@pt, "ISIL"@de, "ISIL"@nl ;
     skos:scopeNote "ISDIAH 5.1.1. Exported as a rico:Identifier with rico:hasIdentifierType."@en ;
     skos:definition "An International Standard Identifier for Libraries and Related Organisations (ISO 15511)."@en .
 
 v:previous a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Previous identifier"@en ;
+    skos:prefLabel "Previous identifier"@en, "Identificador anterior"@es, "Identifiant précédent"@fr, "Identificador anterior"@pt, "Bisheriger Identifikator"@de, "Vorige identificatie"@nl ;
     skos:scopeNote "Exported as a rico:Identifier with rico:hasIdentifierType."@en ;
     skos:definition "An identifier the entity had before, such as a former reference code."@en .
 
 v:barcode a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Barcode"@en ;
+    skos:prefLabel "Barcode"@en, "Código de barras"@es, "Code-barres"@fr, "Código de barras"@pt, "Barcode"@de, "Barcode"@nl ;
     skos:scopeNote "The code on a label scanned to find a container. Exported as a rico:Identifier with rico:hasIdentifierType."@en ;
     skos:definition "The code a barcode label on a container carries."@en .
 
 v:other a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Other identifier"@en ;
+    skos:prefLabel "Other identifier"@en, "Otro identificador"@es, "Autre identifiant"@fr, "Outro identificador"@pt, "Anderer Identifikator"@de, "Overige identificatie"@nl ;
     skos:scopeNote "Exported as a rico:Identifier with rico:hasIdentifierType."@en ;
     skos:definition "Any other identifier, such as one given by another system."@en .
 
 v:gazetteer a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Gazetteer identifier"@en ;
+    skos:prefLabel "Gazetteer identifier"@en, "Identificador de gazfetér"@es, "Identifiant de gazéer"@fr, "Identificador de gazetteer"@pt, "Gazetteer-Identifikator"@de, "Identificatie in plaatsnamenregister"@nl ;
     skos:scopeNote "Exported as a rico:Identifier with rico:hasIdentifierType."@en ;
     skos:definition "The identifier of a place in a gazetteer, such as GeoNames, the Getty Thesaurus of Geographic Names or Wikidata."@en .
 
 v:doi a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "DOI"@en, "DOI"@af ;
+    skos:prefLabel "DOI"@en, "DOI"@af, "DOI"@es, "DOI"@fr, "DOI"@pt, "DOI"@de, "DOI"@nl ;
     skos:scopeNote "Exported as a rico:Identifier with rico:hasIdentifierType. Given to a unit of description when its DOI is registered at DataCite (roadmap phase 20c)."@en ;
     skos:definition "A Digital Object Identifier (ISO 26324), such as 10.12345/ra-2026-1, resolving at https://doi.org/."@en .
 
 v:orcid a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "ORCID iD"@en, "ORCID iD"@af ;
+    skos:prefLabel "ORCID iD"@en, "ORCID iD"@af, "ORCID iD"@es, "ORCID iD"@fr, "ORCID iD"@pt, "ORCID iD"@de, "ORCID iD"@nl ;
     skos:scopeNote "ISAAR(CPF) 5.1.6. Exported as a rico:Identifier with rico:hasIdentifierType; given to DataCite as a creator's nameIdentifier (roadmap phase 20c)."@en ;
     skos:definition "A person's Open Researcher and Contributor ID, such as 0000-0002-1825-0097."@en .
 
 v:isni a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "ISNI"@en, "ISNI"@af ;
+    skos:prefLabel "ISNI"@en, "ISNI"@af, "ISNI"@es, "ISNI"@fr, "ISNI"@pt, "ISNI"@de, "ISNI"@nl ;
     skos:scopeNote "ISAAR(CPF) 5.1.6. Exported as a rico:Identifier with rico:hasIdentifierType; given to DataCite as a creator's nameIdentifier (roadmap phase 20c)."@en ;
     skos:definition "An International Standard Name Identifier (ISO 27729) of a person or body."@en .
 
 v:ror a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "ROR ID"@en, "ROR ID"@af ;
+    skos:prefLabel "ROR ID"@en, "ROR ID"@af, "ROR ID"@es, "ROR ID"@fr, "ROR ID"@pt, "ROR ID"@de, "ROR ID"@nl ;
     skos:scopeNote "ISAAR(CPF) 5.1.6, ISDIAH 5.1.1. Exported as a rico:Identifier with rico:hasIdentifierType; given to DataCite as an organisation's nameIdentifier or a funder's identifier (roadmap phase 20c)."@en ;
     skos:definition "A Research Organization Registry identifier of a body, such as https://ror.org/03yrm5c26."@en .
 

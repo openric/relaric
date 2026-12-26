@@ -18,20 +18,20 @@ v: a skos:ConceptScheme ;
 v:scheduler a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Scheduler"@en, "Skeduleerder"@af ;
+    skos:prefLabel "Scheduler"@en, "Skeduleerder"@af, "Programador"@es, "Planificateur"@fr, "Agendador"@pt, "Planer"@de, "Planner"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's fixity checks, as Heratio's ahg-integrity keeps them; a check is a PREMIS fixity check event."@en ;
     skos:definition "A schedule fell due."@en .
 
 v:manual a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "On request"@en, "Op versoek"@af ;
+    skos:prefLabel "On request"@en, "Op versoek"@af, "A petición"@es, "Sur demande"@fr, "Sob pedido"@pt, "Auf Anfrage"@de, "Op verzoek"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's fixity checks, as Heratio's ahg-integrity keeps them; a check is a PREMIS fixity check event."@en ;
     skos:definition "Someone asked for it."@en .
 
 v:command a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Command"@en, "Opdrag"@af ;
+    skos:prefLabel "Command"@en, "Opdrag"@af, "Comando"@es, "Commande"@fr, "Comando"@pt, "Befehl"@de, "Opdracht"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's fixity checks, as Heratio's ahg-integrity keeps them; a check is a PREMIS fixity check event."@en ;
     skos:definition "The workspace:fixity command."@en .

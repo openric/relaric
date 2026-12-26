@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:submit a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Submit"@en, "Indien"@af ;
+    skos:prefLabel "Submit"@en, "Indien"@af, "Enviar"@es, "Soumettre"@fr, "Submeter"@pt, "Absenden"@de, "Verzend"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the workflow, as Heratio's ahg-workflow keeps it."@en ;
     skos:definition "Submitting a description for review."@en .
 
 v:publish a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Publish"@en, "Publiseer"@af ;
+    skos:prefLabel "Publish"@en, "Publiseer"@af, "Publicar"@es, "Publier"@fr, "Publicar"@pt, "Veröffentlichen"@de, "Publiceer"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the workflow, as Heratio's ahg-workflow keeps it."@en ;
     skos:definition "Asking to publish it."@en .
 
 v:update a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Update"@en, "Bywerk"@af ;
+    skos:prefLabel "Update"@en, "Bywerk"@af, "Actualizar"@es, "Mettre à jour"@fr, "Atualizar"@pt, "Aktualisieren"@de, "Werk bij"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the workflow, as Heratio's ahg-workflow keeps it."@en ;
     skos:definition "Changing it."@en .
 
 v:create a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Create"@en, "Skep"@af ;
+    skos:prefLabel "Create"@en, "Skep"@af, "Crear"@es, "Ajouter"@fr, "Criar"@pt, "Erstellen"@de, "Aanmaken"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the workflow, as Heratio's ahg-workflow keeps it."@en ;
     skos:definition "Creating it."@en .
 
 v:manual a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Manual"@en, "Handmatig"@af ;
+    skos:prefLabel "Manual"@en, "Handmatig"@af, "Manual"@es, "Manuel"@fr, "Manual"@pt, "Manuell"@de, "Handmatig"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the workflow, as Heratio's ahg-workflow keeps it."@en ;
     skos:definition "Started by hand."@en .

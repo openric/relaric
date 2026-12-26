@@ -18,41 +18,41 @@ v: a skos:ConceptScheme ;
 v:pending a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Pending"@en, "Hangende"@af ;
+    skos:prefLabel "Pending"@en, "Hangende"@af, "Pendiente"@es, "En attente"@fr, "Pendente"@pt, "Ausstehend"@de, "In behandeling"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio keeps it."@en ;
     skos:definition "Placed, not yet paid."@en .
 
 v:paid a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Paid"@en, "Betaal"@af ;
+    skos:prefLabel "Paid"@en, "Betaal"@af, "Pagado"@es, "Payé"@fr, "Pago"@pt, "Bezahlt"@de, "Betaald"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio keeps it."@en ;
     skos:definition "Paid; digital items can be downloaded."@en .
 
 v:processing a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Processing"@en, "Word verwerk"@af ;
+    skos:prefLabel "Processing"@en, "Word verwerk"@af, "En proceso"@es, "En cours de traitement"@fr, "Em processamento"@pt, "In Bearbeitung"@de, "Verwerking"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio keeps it."@en ;
     skos:definition "Being prepared, such as prints."@en .
 
 v:completed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Completed"@en, "Voltooi"@af ;
+    skos:prefLabel "Completed"@en, "Voltooi"@af, "Completado"@es, "Terminé"@fr, "Concluído"@pt, "Abgeschlossen"@de, "Voltooid"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio keeps it."@en ;
     skos:definition "Delivered."@en .
 
 v:cancelled a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Cancelled"@en, "Gekanselleer"@af ;
+    skos:prefLabel "Cancelled"@en, "Gekanselleer"@af, "Cancelado"@es, "Annulé"@fr, "Cancelado"@pt, "Abgebrochen"@de, "Geannuleerd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio keeps it."@en ;
     skos:definition "Cancelled before it was delivered."@en .
 
 v:refunded a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Refunded"@en, "Terugbetaal"@af ;
+    skos:prefLabel "Refunded"@en, "Terugbetaal"@af, "Reembolsado"@es, "Remboursé"@fr, "Reembolsado"@pt, "Erstattet"@de, "Terugbetaald"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio keeps it."@en ;
     skos:definition "Its payment was returned."@en .

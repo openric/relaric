@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:permanent a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Permanent"@en, "Permanent"@af ;
+    skos:prefLabel "Permanent"@en, "Permanent"@af, "Permanente"@es, "Permanent"@fr, "Permanente"@pt, "Dauerhaft"@de, "Permanent"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the record's provenance overview, as Heratio keeps it."@en ;
     skos:definition "Permanent custody."@en .
 
 v:temporary a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Temporary"@en, "Tydelik"@af ;
+    skos:prefLabel "Temporary"@en, "Tydelik"@af, "Temporal"@es, "Temporaire"@fr, "Provisório"@pt, "Temporär"@de, "Tijdelijk"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the record's provenance overview, as Heratio keeps it."@en ;
     skos:definition "Temporary custody."@en .
 
 v:loan a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Loan"@en, "Lening"@af ;
+    skos:prefLabel "Loan"@en, "Lening"@af, "Préstamo"@es, "Prêt"@fr, "Comodato"@pt, "Leihgabe"@de, "Lening"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the record's provenance overview, as Heratio keeps it."@en ;
     skos:definition "Custody on loan."@en .
 
 v:deposit a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Deposit"@en, "Bewaring"@af ;
+    skos:prefLabel "Deposit"@en, "Bewaring"@af, "Depósito"@es, "Dépôt"@fr, "Depósito"@pt, "Depot"@de, "Depot"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the record's provenance overview, as Heratio keeps it."@en ;
     skos:definition "Custody on deposit."@en .

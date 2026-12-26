@@ -18,20 +18,20 @@ v: a skos:ConceptScheme ;
 v:original a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Original"@en, "Oorspronklik"@af ;
+    skos:prefLabel "Original"@en, "Oorspronklik"@af, "Original"@es, "Original"@fr, "Original"@pt, "Original"@de, "Oorspronkelijk"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "The researcher's own."@en .
 
 v:derived a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Derived"@en, "Afgelei"@af ;
+    skos:prefLabel "Derived"@en, "Afgelei"@af, "Derivado"@es, "Dérivé"@fr, "Derivado"@pt, "Abgeleitet"@de, "Afgeleid"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Derived from another's work."@en .
 
 v:speculative a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Speculative"@en, "Spekulatief"@af ;
+    skos:prefLabel "Speculative"@en, "Spekulatief"@af, "Especulativo"@es, "Spéculatif"@fr, "Especulativo"@pt, "Spekulativ"@de, "Speculatief"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A speculation."@en .

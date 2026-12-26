@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:company a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Company"@en, "Maatskappy"@af ;
+    skos:prefLabel "Company"@en, "Maatskappy"@af, "Empresa"@es, "Société"@fr, "Empresa"@pt, "Firma"@de, "Bedrijf"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's vendors and the work they do on its records, as Heratio's ahg-vendor keeps it."@en ;
     skos:definition "A business."@en .
 
 v:individual a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Individual"@en, "Individu"@af ;
+    skos:prefLabel "Individual"@en, "Individu"@af, "Particular"@es, "Personne physique"@fr, "Indivíduo"@pt, "Einzelperson"@de, "Persoon"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's vendors and the work they do on its records, as Heratio's ahg-vendor keeps it."@en ;
     skos:definition "A person working on their own account."@en .
 
 v:institution a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Institution"@en, "Instelling"@af ;
+    skos:prefLabel "Institution"@en, "Instelling"@af, "Institución"@es, "Institution"@fr, "Instituição"@pt, "Institution"@de, "Instelling"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's vendors and the work they do on its records, as Heratio's ahg-vendor keeps it."@en ;
     skos:definition "Another archive, library, museum or university."@en .
 
 v:government a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Government"@en, "Regering"@af ;
+    skos:prefLabel "Government"@en, "Regering"@af, "Gobierno"@es, "Administration"@fr, "Governo"@pt, "Regierung"@de, "Overheid"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's vendors and the work they do on its records, as Heratio's ahg-vendor keeps it."@en ;
     skos:definition "A government department or agency."@en .

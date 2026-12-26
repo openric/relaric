@@ -18,20 +18,20 @@ v: a skos:ConceptScheme ;
 v:normal a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Normal"@en, "Normaal"@af ;
+    skos:prefLabel "Normal"@en, "Normaal"@af, "Normal"@es, "Normal"@fr, "Normal"@pt, "Normal"@de, "Normaal"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's security clearance, as Heratio's ahg-security-clearance keeps it."@en ;
     skos:definition "In the usual course."@en .
 
 v:urgent a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Urgent"@en, "Dringend"@af ;
+    skos:prefLabel "Urgent"@en, "Dringend"@af, "Urgente"@es, "Urgent"@fr, "Urgente"@pt, "Dringend"@de, "Urgent"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's security clearance, as Heratio's ahg-security-clearance keeps it."@en ;
     skos:definition "Needed soon."@en .
 
 v:immediate a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Immediate"@en, "Onmiddellik"@af ;
+    skos:prefLabel "Immediate"@en, "Onmiddellik"@af, "Inmediato"@es, "Immédiat"@fr, "Imediato"@pt, "Sofort"@de, "Meteen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's security clearance, as Heratio's ahg-security-clearance keeps it."@en ;
     skos:definition "Needed now."@en .

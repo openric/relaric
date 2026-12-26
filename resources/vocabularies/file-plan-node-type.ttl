@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:function a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Function"@en, "Funksie"@af ;
+    skos:prefLabel "Function"@en, "Funksie"@af, "Función"@es, "Fonction"@fr, "Função"@pt, "Funktion"@de, "Functie"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the file plan, as Heratio's ahg-records-manage keeps it."@en ;
     skos:definition "A function of the institution."@en .
 
 v:activity a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Activity"@en, "Aktiwiteit"@af ;
+    skos:prefLabel "Activity"@en, "Aktiwiteit"@af, "Actividad"@es, "Activité"@fr, "Atividade"@pt, "Aktivität"@de, "Activiteit"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the file plan, as Heratio's ahg-records-manage keeps it."@en ;
     skos:definition "An activity within a function."@en .
 
 v:series a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Series"@en, "Reeks"@af ;
+    skos:prefLabel "Series"@en, "Reeks"@af, "Serie"@es, "Série"@fr, "Série"@pt, "Serie"@de, "Reeks"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the file plan, as Heratio's ahg-records-manage keeps it."@en ;
     skos:definition "A series of records."@en .
 
 v:subseries a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Sub-series"@en, "Subreeks"@af ;
+    skos:prefLabel "Sub-series"@en, "Subreeks"@af, "Subserie"@es, "Sous-série"@fr, "Sub-série"@pt, "Unterserie"@de, "Sub-reeks"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the file plan, as Heratio's ahg-records-manage keeps it."@en ;
     skos:definition "A series within a series."@en .
 
 v:class a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Class"@en, "Klas"@af ;
+    skos:prefLabel "Class"@en, "Klas"@af, "Clase"@es, "Classe"@fr, "Classe"@pt, "Klasse"@de, "Klasse"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the file plan, as Heratio's ahg-records-manage keeps it."@en ;
     skos:definition "A class of records."@en .

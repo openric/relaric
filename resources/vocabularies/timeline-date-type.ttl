@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:event a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Event"@en, "Gebeurtenis"@af ;
+    skos:prefLabel "Event"@en, "Gebeurtenis"@af, "Evento"@es, "Événement"@fr, "Evento"@pt, "Ereignis"@de, "Gebeurtenis"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Something that happened."@en .
 
 v:creation a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Creation"@en, "Skepping"@af ;
+    skos:prefLabel "Creation"@en, "Skepping"@af, "Creación"@es, "Création/Production"@fr, "Produção"@pt, "Anlage"@de, "Vervaardig"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "When something was made."@en .
 
 v:accession a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Accession"@en, "Aanwins"@af ;
+    skos:prefLabel "Accession"@en, "Aanwins"@af, "Ingreso"@es, "Acquisition"@fr, "Incorporação"@pt, "Akzession"@de, "Aanwinst"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "When something came into an archive."@en .
 
 v:publication a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Publication"@en, "Publikasie"@af ;
+    skos:prefLabel "Publication"@en, "Publikasie"@af, "Publicación"@es, "Publication"@fr, "Publicação"@pt, "Veröffentlichung"@de, "Publicatie"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "When something was published."@en .

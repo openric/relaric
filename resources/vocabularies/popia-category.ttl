@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:special-personal a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Special personal information"@en, "Spesiale persoonlike inligting"@af ;
+    skos:prefLabel "Special personal information"@en, "Spesiale persoonlike inligting"@af, "Información personal sensible"@es, "Information personnelle sensible"@fr, "Informação pessoal especial"@pt, "Besondere personenbezogene Daten"@de, "Bijzondere persoonsgegevens"@nl ;
     skos:scopeNote "Not a RiC-O term: the POPIA category of a donor agreement's restriction, as Heratio keeps it; POPIA section 26."@en ;
     skos:definition "Religion, race, health, sex life, political persuasion and the like."@en .
 
 v:personal a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Personal information"@en, "Persoonlike inligting"@af ;
+    skos:prefLabel "Personal information"@en, "Persoonlike inligting"@af, "Información personal"@es, "Information personnelle"@fr, "Informação pessoal"@pt, "Personenbezogene Daten"@de, "Persoonsgegevens"@nl ;
     skos:scopeNote "Not a RiC-O term: the POPIA category of a donor agreement's restriction, as Heratio keeps it; POPIA section 1."@en ;
     skos:definition "Information about an identifiable living person."@en .
 
 v:children a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Personal information of children"@en, "Persoonlike inligting van kinders"@af ;
+    skos:prefLabel "Personal information of children"@en, "Persoonlike inligting van kinders"@af, "Información personal de menores"@es, "Information personnelle relative à des mineurs"@fr, "Informação pessoal de menores"@pt, "Personenbezogene Daten von Kindern"@de, "Persoonsgegevens van kinderen"@nl ;
     skos:scopeNote "Not a RiC-O term: the POPIA category of a donor agreement's restriction, as Heratio keeps it; POPIA section 34."@en ;
     skos:definition "Information about a person under 18."@en .
 
 v:criminal a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Criminal behaviour"@en, "Kriminele gedrag"@af ;
+    skos:prefLabel "Criminal behaviour"@en, "Kriminele gedrag"@af, "Conducta delictiva"@es, "Comportement criminel"@fr, "Comportamento criminal"@pt, "Strafbares Verhalten"@de, "Strafrechtelijk gedrag"@nl ;
     skos:scopeNote "Not a RiC-O term: the POPIA category of a donor agreement's restriction, as Heratio keeps it; POPIA section 26."@en ;
     skos:definition "Information about alleged or proven offences."@en .
 
 v:biometric a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Biometric information"@en, "Biometriese inligting"@af ;
+    skos:prefLabel "Biometric information"@en, "Biometriese inligting"@af, "Información biométrica"@es, "Information biométrique"@fr, "Informação biométrica"@pt, "Biometrische Daten"@de, "Biometrische gegevens"@nl ;
     skos:scopeNote "Not a RiC-O term: the POPIA category of a donor agreement's restriction, as Heratio keeps it; POPIA section 26."@en ;
     skos:definition "Fingerprints, DNA, facial and voice recognition and the like."@en .

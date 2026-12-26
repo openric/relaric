@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:inspection a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Inspection"@en, "Insae"@af ;
+    skos:prefLabel "Inspection"@en, "Insae"@af, "Inspección"@es, "Inspection"@fr, "Inspeção"@pt, "Einsichtnahme"@de, "Inspectie"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "The record is inspected where it is kept."@en .
 
 v:copy a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Copy"@en, "Afskrif"@af ;
+    skos:prefLabel "Copy"@en, "Afskrif"@af, "Copia"@es, "Copie"@fr, "Cópia"@pt, "Kopie"@de, "Kopie"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "A printed or digital copy."@en .
 
 v:transcription a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Transcription"@en, "Transkripsie"@af ;
+    skos:prefLabel "Transcription"@en, "Transkripsie"@af, "Transcripción"@es, "Transcription"@fr, "Transcrição"@pt, "Transkription"@de, "Transcriptie"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "A transcription of a recording or image."@en .
 
 v:viewing a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Viewing or hearing"@en, "Kyk of luister"@af ;
+    skos:prefLabel "Viewing or hearing"@en, "Kyk of luister"@af, "Visualización o escucha"@es, "Consultation ou audition"@fr, "Visualização ou audição"@pt, "Ansehen oder Hören"@de, "Raadpleging of beluistering"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "The record is viewed or listened to."@en .

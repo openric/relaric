@@ -18,41 +18,41 @@ v: a skos:ConceptScheme ;
 v:box a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Box"@en ;
+    skos:prefLabel "Box"@en, "Caja"@es, "Boîte"@fr, "Caixa"@pt, "Kiste"@de, "Doos"@nl ;
     skos:scopeNote "Exported as an openricx:ContainerType (openricx:hasContainerType). AtoM physical object type Box."@en ;
     skos:definition "A box, such as an archival box, holding files or items."@en .
 
 v:folder a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Folder"@en ;
+    skos:prefLabel "Folder"@en, "Carpeta"@es, "Dossier"@fr, "Capa"@pt, "Mappe"@de, "Map"@nl ;
     skos:scopeNote "Exported as an openricx:ContainerType. AtoM physical object type Folder."@en ;
     skos:definition "A folder or pocket holding loose papers, usually kept in a box."@en .
 
 v:binder a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Binder"@en ;
+    skos:prefLabel "Binder"@en, "Carpetón"@es, "Chemise"@fr, "Pasta de arquivamento"@pt, "Ordner"@de, "Register"@nl ;
     skos:scopeNote "Exported as an openricx:ContainerType."@en ;
     skos:definition "A binder or guard book in which papers are held."@en .
 
 v:map-drawer a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Map drawer"@en ;
+    skos:prefLabel "Map drawer"@en, "Cajón de planos"@es, "Tiroir à plans"@fr, "Gaveta de mapas"@pt, "Plankarton"@de, "Ladekast"@nl ;
     skos:scopeNote "Exported as an openricx:ContainerType."@en ;
     skos:definition "A drawer of a plan chest, holding maps, plans or drawings flat."@en .
 
 v:crate a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Crate"@en ;
+    skos:prefLabel "Crate"@en, "Caixa"@es, "Caisse"@fr, "Caixote"@pt, "Kiste"@de, "Kist"@nl ;
     skos:scopeNote "Exported as an openricx:ContainerType."@en ;
     skos:definition "A crate or carton for bulk or unprocessed records."@en .
 
 v:canister a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Canister"@en ;
+    skos:prefLabel "Canister"@en, "Tubo"@es, "Boîte cylindrique"@fr, "Tubo"@pt, "Röhre"@de, "Bus"@nl ;
     skos:scopeNote "Exported as an openricx:ContainerType."@en ;
     skos:definition "A can or canister for film or tape."@en .

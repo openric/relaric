@@ -18,41 +18,41 @@ v: a skos:ConceptScheme ;
 v:granted a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Granted"@en, "Toegeken"@af ;
+    skos:prefLabel "Granted"@en, "Toegeken"@af, "Concedido"@es, "Accordé"@fr, "Concedido"@pt, "Gewährt"@de, "Verleend"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's security clearance, as Heratio's ahg-security-clearance keeps it."@en ;
     skos:definition "A clearance was given."@en .
 
 v:upgraded a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Upgraded"@en, "Opgegradeer"@af ;
+    skos:prefLabel "Upgraded"@en, "Opgegradeer"@af, "Mejorado"@es, "Promu"@fr, "Atualizado"@pt, "Aktualisiert"@de, "Geupgradeerd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's security clearance, as Heratio's ahg-security-clearance keeps it."@en ;
     skos:definition "Raised to a higher level."@en .
 
 v:downgraded a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Downgraded"@en, "Afgegradeer"@af ;
+    skos:prefLabel "Downgraded"@en, "Afgegradeer"@af, "Degradado"@es, "Rétrogradé"@fr, "Rebaixado"@pt, "Herabgestuft"@de, "Gedegradeerd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's security clearance, as Heratio's ahg-security-clearance keeps it."@en ;
     skos:definition "Lowered to a lower level."@en .
 
 v:renewed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Renewed"@en, "Hernu"@af ;
+    skos:prefLabel "Renewed"@en, "Hernu"@af, "Renovado"@es, "Renouvelé"@fr, "Renovado"@pt, "Verlängert"@de, "Heraanvragen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's security clearance, as Heratio's ahg-security-clearance keeps it."@en ;
     skos:definition "Given again at the same level."@en .
 
 v:revoked a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Revoked"@en, "Herroep"@af ;
+    skos:prefLabel "Revoked"@en, "Herroep"@af, "Revocado"@es, "Révoqué"@fr, "Revogado"@pt, "Widerrufen"@de, "Ingetrokken"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's security clearance, as Heratio's ahg-security-clearance keeps it."@en ;
     skos:definition "Taken away."@en .
 
 v:expired a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Expired"@en, "Verval"@af ;
+    skos:prefLabel "Expired"@en, "Verval"@af, "Expirado"@es, "Expiré"@fr, "Expirado"@pt, "Abgelaufen"@de, "Verlopen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's security clearance, as Heratio's ahg-security-clearance keeps it."@en ;
     skos:definition "Ended by its date."@en .

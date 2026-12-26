@@ -18,20 +18,20 @@ v: a skos:ConceptScheme ;
 v:all a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Every file"@en, "Elke lêer"@af ;
+    skos:prefLabel "Every file"@en, "Elke lêer"@af, "Cada archivo"@es, "Chaque fichier"@fr, "Todos os ficheiros"@pt, "Jede Datei"@de, "Elk bestand"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's fixity checks, as Heratio's ahg-integrity keeps them; a check is a PREMIS fixity check event."@en ;
     skos:definition "Every file the institution keeps."@en .
 
 v:repository a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "A repository"@en, "'n Bewaarplek"@af ;
+    skos:prefLabel "A repository"@en, "'n Bewaarplek"@af, "Una institución archivística"@es, "Une institution de conservation"@fr, "Uma entidade detentora"@pt, "Ein Archiv"@de, "Een archiefinstelling"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's fixity checks, as Heratio's ahg-integrity keeps them; a check is a PREMIS fixity check event."@en ;
     skos:definition "The files of the records a repository holds."@en .
 
 v:record-set a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "A record and what is inside it"@en, "'n Rekord en wat daarin is"@af ;
+    skos:prefLabel "A record and what is inside it"@en, "'n Rekord en wat daarin is"@af, "Un documento de archivo y su contenido"@es, "Un objet informationnel et son contenu"@fr, "Um documento de arquivo e o que contém"@pt, "Eine Unterlage und ihr Inhalt"@de, "Een archiefstuk en wat erin zit"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's fixity checks, as Heratio's ahg-integrity keeps them; a check is a PREMIS fixity check event."@en ;
     skos:definition "The files of a record and of every record inside it."@en .

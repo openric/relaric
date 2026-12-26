@@ -18,69 +18,69 @@ v: a skos:ConceptScheme ;
 v:draft a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Draft"@en, "Konsep"@af ;
+    skos:prefLabel "Draft"@en, "Konsep"@af, "Borrador"@es, "Ébauche"@fr, "Preliminar"@pt, "Entwurf"@de, "Concept"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the export permit under the National Heritage Resources Act, 1999, as PSIS's ahgSAHRAPlugin keeps it."@en ;
     skos:definition "Being written."@en .
 
 v:pending-approval a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Awaiting approval"@en, "Wag op goedkeuring"@af ;
+    skos:prefLabel "Awaiting approval"@en, "Wag op goedkeuring"@af, "Pendiente de aprobación"@es, "En attente d'approbation"@fr, "Aguardando aprovação"@pt, "Warten auf Genehmigung"@de, "Wacht op goedkeuring"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the export permit under the National Heritage Resources Act, 1999, as PSIS's ahgSAHRAPlugin keeps it."@en ;
     skos:definition "With the institution, before it goes to the heritage authority."@en .
 
 v:approved a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Approved by the institution"@en, "Deur die instelling goedgekeur"@af ;
+    skos:prefLabel "Approved by the institution"@en, "Deur die instelling goedgekeur"@af, "Aprobado por la institución"@es, "Approuvé par l'institution"@fr, "Aprovado pela entidade detentora"@pt, "Von der Einrichtung genehmigt"@de, "Goedgekeurd door de instelling"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the export permit under the National Heritage Resources Act, 1999, as PSIS's ahgSAHRAPlugin keeps it."@en ;
     skos:definition "Ready to submit."@en .
 
 v:returned a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Returned by the institution"@en, "Deur die instelling teruggestuur"@af ;
+    skos:prefLabel "Returned by the institution"@en, "Deur die instelling teruggestuur"@af, "Devuelto por la institución"@es, "Retourné par l'institution"@fr, "Devolvido pela entidade detentora"@pt, "Von der Einrichtung zurückgegeben"@de, "Teruggestuurd door de instelling"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the export permit under the National Heritage Resources Act, 1999, as PSIS's ahgSAHRAPlugin keeps it."@en ;
     skos:definition "Sent back to the applicant."@en .
 
 v:submitted a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Submitted"@en, "Ingedien"@af ;
+    skos:prefLabel "Submitted"@en, "Ingedien"@af, "Enviado"@es, "Soumis"@fr, "Submetido"@pt, "Eingereicht"@de, "Ingediend"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the export permit under the National Heritage Resources Act, 1999, as PSIS's ahgSAHRAPlugin keeps it."@en ;
     skos:definition "With the heritage authority."@en .
 
 v:issued a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Permit issued"@en, "Permit uitgereik"@af ;
+    skos:prefLabel "Permit issued"@en, "Permit uitgereik"@af, "Autorización emitida"@es, "Permis délivré"@fr, "Autorização emitida"@pt, "Genehmigung erteilt"@de, "Machtiging afgegeven"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the export permit under the National Heritage Resources Act, 1999, as PSIS's ahgSAHRAPlugin keeps it."@en ;
     skos:definition "The authority issued the permit."@en .
 
 v:declined a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Declined"@en, "Afgewys"@af ;
+    skos:prefLabel "Declined"@en, "Afgewys"@af, "Denegado"@es, "Refusé"@fr, "Recusado"@pt, "Abgelehnt"@de, "Geweigerd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the export permit under the National Heritage Resources Act, 1999, as PSIS's ahgSAHRAPlugin keeps it."@en ;
     skos:definition "The authority declined it."@en .
 
 v:expired a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Expired"@en, "Verval"@af ;
+    skos:prefLabel "Expired"@en, "Verval"@af, "Expirado"@es, "Expiré"@fr, "Expirado"@pt, "Abgelaufen"@de, "Verlopen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the export permit under the National Heritage Resources Act, 1999, as PSIS's ahgSAHRAPlugin keeps it."@en ;
     skos:definition "Its period has ended."@en .
 
 v:revoked a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Revoked"@en, "Herroep"@af ;
+    skos:prefLabel "Revoked"@en, "Herroep"@af, "Revocado"@es, "Révoqué"@fr, "Revogado"@pt, "Widerrufen"@de, "Ingetrokken"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the export permit under the National Heritage Resources Act, 1999, as PSIS's ahgSAHRAPlugin keeps it."@en ;
     skos:definition "The authority withdrew it."@en .
 
 v:closed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Closed"@en, "Gesluit"@af ;
+    skos:prefLabel "Closed"@en, "Gesluit"@af, "Cerrado"@es, "Fermé"@fr, "Fechado"@pt, "Geschlossen"@de, "Gesloten"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the export permit under the National Heritage Resources Act, 1999, as PSIS's ahgSAHRAPlugin keeps it."@en ;
     skos:definition "The objects have come back, or the permit was not used."@en .

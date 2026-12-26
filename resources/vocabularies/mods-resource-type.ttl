@@ -18,65 +18,65 @@ v: a skos:ConceptScheme ;
 v:text a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "text"@en, "teks"@af ;
+    skos:prefLabel "text"@en, "teks"@af, "Texto"@es, "texte"@fr, "Texto"@pt, "Text"@de, "tekst"@nl ;
     skos:scopeNote "Exported as MODS typeOfResource; not exported in RiC, which keeps no such list."@en .
 
 v:cartographic a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "cartographic"@en, "kartografies"@af ;
+    skos:prefLabel "cartographic"@en, "kartografies"@af, "Cartográfico"@es, "cartographique"@fr, "Cartográfico"@pt, "Kartografisches Material"@de, "cartografisch"@nl ;
     skos:scopeNote "Exported as MODS typeOfResource; not exported in RiC, which keeps no such list."@en .
 
 v:notated-music a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "notated music"@en, "genoteerde musiek"@af ;
+    skos:prefLabel "notated music"@en, "genoteerde musiek"@af, "Música manuscrita"@es, "partition"@fr, "Música notada"@pt, "Notierte Musik"@de, "niet-gezette muziek"@nl ;
     skos:scopeNote "Exported as MODS typeOfResource; not exported in RiC, which keeps no such list."@en .
 
 v:sound-recording a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "sound recording"@en, "klankopname"@af ;
+    skos:prefLabel "sound recording"@en, "klankopname"@af, "Grabación de sonido"@es, "enregistrement sonore"@fr, "Gravação sonora"@pt, "Tonaufnahme"@de, "geluidsopname"@nl ;
     skos:scopeNote "Exported as MODS typeOfResource; not exported in RiC, which keeps no such list."@en .
 
 v:sound-recording-musical a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "sound recording-musical"@en, "klankopname-musikaal"@af ;
+    skos:prefLabel "sound recording-musical"@en, "klankopname-musikaal"@af, "Grabación de sonido-musical"@es, "enregistrement sonore - musique"@fr, "Gravação sonora-musical"@pt, "Tonaufnahme, musikalisch"@de, "geluidsopname-muzikaal"@nl ;
     skos:scopeNote "Exported as MODS typeOfResource; not exported in RiC, which keeps no such list."@en .
 
 v:sound-recording-nonmusical a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "sound recording-nonmusical"@en, "klankopname-niemusikaal"@af ;
+    skos:prefLabel "sound recording-nonmusical"@en, "klankopname-niemusikaal"@af, "Grabación de sonido-no musical"@es, "enregistrement sonore - non musical"@fr, "Gravação sonora-não musical"@pt, "Tonaufnahme, nicht-musikalisch"@de, "geluidsopname-niet-muzikaal"@nl ;
     skos:scopeNote "Exported as MODS typeOfResource; not exported in RiC, which keeps no such list."@en .
 
 v:still-image a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "still image"@en, "stilbeeld"@af ;
+    skos:prefLabel "still image"@en, "stilbeeld"@af, "Imagen fija"@es, "image fixe"@fr, "Imagem fixa"@pt, "Standbild"@de, "statisch beeld"@nl ;
     skos:scopeNote "Exported as MODS typeOfResource; not exported in RiC, which keeps no such list."@en .
 
 v:moving-image a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "moving image"@en, "bewegende beeld"@af ;
+    skos:prefLabel "moving image"@en, "bewegende beeld"@af, "Imagen en movimiento"@es, "image animée"@fr, "Imagem em movimento"@pt, "Bewegtes Bild"@de, "bewegend beeld"@nl ;
     skos:scopeNote "Exported as MODS typeOfResource; not exported in RiC, which keeps no such list."@en .
 
 v:three-dimensional-object a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "three dimensional object"@en, "driedimensionele voorwerp"@af ;
+    skos:prefLabel "three dimensional object"@en, "driedimensionele voorwerp"@af, "Objeto tridimensional"@es, "objet tridimensionnel"@fr, "Objeto tridimensional"@pt, "Dreidimensionales Objekt"@de, "driedimensionaal object"@nl ;
     skos:scopeNote "Exported as MODS typeOfResource; not exported in RiC, which keeps no such list."@en .
 
 v:software-multimedia a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "software, multimedia"@en, "sagteware, multimedia"@af ;
+    skos:prefLabel "software, multimedia"@en, "sagteware, multimedia"@af, "Software, multimedia"@es, "logiciel, multimédia"@fr, "Software, multimédia"@pt, "Software, Multimedia"@de, "software, multimedia"@nl ;
     skos:scopeNote "Exported as MODS typeOfResource; not exported in RiC, which keeps no such list."@en .
 
 v:mixed-material a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "mixed material"@en, "gemengde materiaal"@af ;
+    skos:prefLabel "mixed material"@en, "gemengde materiaal"@af, "Material mixto"@es, "documents de natures multiples"@fr, "Material misto"@pt, "Gemischtes Material"@de, "gemengd materiaal"@nl ;
     skos:scopeNote "Exported as MODS typeOfResource; not exported in RiC, which keeps no such list."@en .

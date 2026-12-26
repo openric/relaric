@@ -8,8 +8,8 @@
     @if(session('status'))<p role="status">{{ session('status') }}</p>@endif
     @if($errors->any())<div class="error" role="alert">@foreach($errors->all() as $e)<p>{{ $e }}</p>@endforeach</div>@endif
     <p><strong>{{ __('Persistent IRI') }}:</strong> <code>{{ $instantiation->iri }}</code>
-        <br><strong>{{ __('Carrier type') }}:</strong> {{ $instantiation->carrierType?->label(['en']) ?? __('not set') }} @include('description._ric', ['term' => 'rico:hasCarrierType'])
-        <br><strong>{{ __('Availability') }}:</strong> {{ $instantiation->availability->label(['en']) }}: {{ $instantiation->availability->labels->firstWhere('language', 'en')?->definition }}</p>
+        <br><strong>{{ __('Carrier type') }}:</strong> {{ $instantiation->carrierType?->label(\App\Support\Vocab::languages()) ?? __('not set') }} @include('description._ric', ['term' => 'rico:hasCarrierType'])
+        <br><strong>{{ __('Availability') }}:</strong> {{ $instantiation->availability->label(\App\Support\Vocab::languages()) }}: {{ $instantiation->availability->labels->firstWhere('language', 'en')?->definition }}</p>
     @if($canUpdate)
         @include('description._actions', ['subject' => $instantiation, 'editRoute' => 'instantiations.edit', 'required' => 'instantiation-title'])
     @endif

@@ -18,13 +18,13 @@ v: a skos:ConceptScheme ;
 v:a4 a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "A4 (210 x 297 mm)"@en, "A4 (210 x 297 mm)"@af ;
+    skos:prefLabel "A4 (210 x 297 mm)"@en, "A4 (210 x 297 mm)"@af, "A4 (210 x 297 mm)"@es, "A4 (210 x 297 mm)"@fr, "A4 (210 x 297 mm)"@pt, "A4 (210 x 297 mm)"@de, "A4 (210 x 297 mm)"@nl ;
     skos:scopeNote "Not a RiC-O term: how RelaRiC prints labels, as Heratio's ahg-label keeps it."@en ;
     skos:definition "The ISO A4 sheet."@en .
 
 v:letter a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Letter (216 x 279 mm)"@en, "Letter (216 x 279 mm)"@af ;
+    skos:prefLabel "Letter (216 x 279 mm)"@en, "Letter (216 x 279 mm)"@af, "Carta (216 x 279 mm)"@es, "Lettre (216 x 279 mm)"@fr, "Papel carta (216 x 279 mm)"@pt, "Brief (216 x 279 mm)"@de ;
     skos:scopeNote "Not a RiC-O term: how RelaRiC prints labels, as Heratio's ahg-label keeps it."@en ;
     skos:definition "The US Letter sheet."@en .

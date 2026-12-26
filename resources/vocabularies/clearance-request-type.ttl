@@ -18,13 +18,13 @@ v: a skos:ConceptScheme ;
 v:view a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "View"@en, "Bekyk"@af ;
+    skos:prefLabel "View"@en, "Bekyk"@af, "Ver"@es, "Affichage"@fr, "Ver"@pt, "Ansicht"@de, "Weergeven"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's security clearance, as Heratio's ahg-security-clearance keeps it."@en ;
     skos:definition "Read the record and see its files."@en .
 
 v:download a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Download"@en, "Aflaai"@af ;
+    skos:prefLabel "Download"@en, "Aflaai"@af, "Descargas"@es, "Télécharger"@fr, "Download"@pt, "Herunterladen"@de, "Downloaden"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's security clearance, as Heratio's ahg-security-clearance keeps it."@en ;
     skos:definition "Download its files too."@en .

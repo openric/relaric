@@ -18,13 +18,13 @@ v: a skos:ConceptScheme ;
 v:eml-upload a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "EML file upload"@en, "EML-lêer opgelaai"@af ;
+    skos:prefLabel "EML file upload"@en, "EML-lêer opgelaai"@af, "Carga de archivo EML"@es, "Téléversement d'un fichier EML"@fr, "Transferência de ficheiro EML"@pt, "EML-Datei-Upload"@de, "EML-bestand uploaden"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the captured e-mail, as Heratio's ahg-records-manage keeps it."@en ;
     skos:definition "An .eml file uploaded."@en .
 
 v:msg-upload a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "MSG file upload"@en, "MSG-lêer opgelaai"@af ;
+    skos:prefLabel "MSG file upload"@en, "MSG-lêer opgelaai"@af, "Carga de archivo MSG"@es, "Téléversement d'un fichier MSG"@fr, "Transferência de ficheiro MSG"@pt, "MSG-Datei-Upload"@de, "MSG-bestand uploaden"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the captured e-mail, as Heratio's ahg-records-manage keeps it."@en ;
     skos:definition "An Outlook .msg file uploaded."@en .

@@ -20,34 +20,34 @@ v: a skos:ConceptScheme ;
 v:isad-g a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "ISAD(G), 2nd ed. International Council on Archives"@en, "ISAD(G), 2de uitg. Internasionale Argiefraad"@af ;
+    skos:prefLabel "ISAD(G), 2nd ed. International Council on Archives"@en, "ISAD(G), 2de uitg. Internasionale Argiefraad"@af, "ISAD(G), 2.ª ed. Consejo Internacional de Archivos"@es, "ISAD(G), 2e éd. Conseil international des archives"@fr, "ISAD(G), 2.ª ed. Conselho Internacional de Arquivos"@pt, "ISAD(G), 2. Aufl. International Council on Archives"@de, "ISAD(G), 2e ed. International Council on Archives"@nl ;
     skos:scopeNote "Not a RiC-O term: how RelaRiC shows the description, not exported. Shows the isad-g elements of the description-element vocabulary; a description with no display standard is shown in it."@en ;
     skos:definition "General International Standard Archival Description."@en .
 
 v:dacs a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "DACS, 2nd ed. Society of American Archivists"@en, "DACS, 2de uitg. Society of American Archivists"@af ;
+    skos:prefLabel "DACS, 2nd ed. Society of American Archivists"@en, "DACS, 2de uitg. Society of American Archivists"@af, "DACS, 2.ª ed. Society of American Archivists"@es, "DACS, 2e éd. Society of American Archivists"@fr, "DACS, 2.ª ed. Sociedade dos Arquivistas Americanos"@pt, "DACS, 2. Aufl. Society of American Archivists"@de, "DACS, 2e ed. Society of American Archivists"@nl ;
     skos:scopeNote "Not a RiC-O term: how RelaRiC shows the description, not exported. Shows the dacs elements of the display-element vocabulary."@en ;
     skos:definition "Describing Archives: A Content Standard."@en .
 
 v:rad a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "RAD, July 2008 version. Canadian Council of Archives"@en, "RAD, Julie 2008-weergawe. Canadian Council of Archives"@af ;
+    skos:prefLabel "RAD, July 2008 version. Canadian Council of Archives"@en, "RAD, Julie 2008-weergawe. Canadian Council of Archives"@af, "RAD, versión de julio de 2008. Canadian Council of Archives"@es, "RAD, version de juillet 2008. Conseil canadien des archives"@fr, "RAD, versão de julho de 2008. Conselho Canadense de Arquivos"@pt, "RAD, Version Juli 2008. Canadian Council of Archives"@de, "RAD, versie juli 2008. Canadian Council of Archives"@nl ;
     skos:scopeNote "Not a RiC-O term: how RelaRiC shows the description, not exported. Shows the rad elements of the display-element vocabulary."@en ;
     skos:definition "Rules for Archival Description."@en .
 
 v:dc a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Dublin Core, Version 1.1. Dublin Core Metadata Initiative"@en, "Dublin Core, weergawe 1.1. Dublin Core Metadata Initiative"@af ;
+    skos:prefLabel "Dublin Core, Version 1.1. Dublin Core Metadata Initiative"@en, "Dublin Core, weergawe 1.1. Dublin Core Metadata Initiative"@af, "Dublin Core, versión 1.1. Dublin Core Metadata Initiative"@es, "Dublin Core, version 1.1. Dublin Core Metadata Initiative"@fr, "Dublin Core, Versão 1.1. Dublin Core Metadata Initiative"@pt, "Dublin Core, Versie 1.1. Dublin Core Metadata Initiative"@nl ;
     skos:scopeNote "Not a RiC-O term: how RelaRiC shows the description, not exported. Shows the dc elements of the display-element vocabulary."@en ;
     skos:definition "The Dublin Core Metadata Element Set."@en .
 
 v:mods a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "MODS, Version 3.3. U.S. Library of Congress"@en, "MODS, weergawe 3.3. U.S. Library of Congress"@af ;
+    skos:prefLabel "MODS, Version 3.3. U.S. Library of Congress"@en, "MODS, weergawe 3.3. U.S. Library of Congress"@af, "MODS, versión 3.3. Biblioteca del Congreso de Estados Unidos"@es, "MODS, version 3.3. Bibliothèque du Congrès des États-Unis"@fr, "MODS, Versão 3.3. Biblioteca do Congresso dos EUA"@pt, "MODS, Versie 3.3. U.S. Library of Congress"@nl ;
     skos:scopeNote "Not a RiC-O term: how RelaRiC shows the description, not exported. Shows the mods elements of the display-element vocabulary."@en ;
     skos:definition "Metadata Object Description Schema."@en .

@@ -18,55 +18,55 @@ v: a skos:ConceptScheme ;
 v:principal-investigator a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Principal investigator"@en, "Hoofondersoeker"@af ;
+    skos:prefLabel "Principal investigator"@en, "Hoofondersoeker"@af, "Investigador principal"@es, "Chercheur principal"@fr, "Investigador principal"@pt, "Hauptprüfer"@de, "Onderzoeker"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Leads the research."@en .
 
 v:co-investigator a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Co-investigator"@en, "Mede-ondersoeker"@af ;
+    skos:prefLabel "Co-investigator"@en, "Mede-ondersoeker"@af, "Coinvestigador"@es, "Co-chercheur"@fr, "Co-investigador"@pt, "Mitarbeiter"@de, "Mede-onderzoeker"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Shares the lead."@en .
 
 v:researcher a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Researcher"@en, "Navorser"@af ;
+    skos:prefLabel "Researcher"@en, "Navorser"@af, "Investigador"@es, "Chercheur"@fr, "Investigador"@pt, "Forscher"@de, "Onderzoeker"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Does the research."@en .
 
 v:student a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Student"@en, "Student"@af ;
+    skos:prefLabel "Student"@en, "Student"@af, "Estudiante"@es, "Étudiant"@fr, "Estudante"@pt, "Student"@de, "Student"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A student."@en .
 
 v:advisor a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Advisor"@en, "Adviseur"@af ;
+    skos:prefLabel "Advisor"@en, "Adviseur"@af, "Asesor"@es, "Conseiller"@fr, "Orientador"@pt, "Berater"@de, "Adviseur"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Advises."@en .
 
 v:partner a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Partner"@en, "Vennoot"@af ;
+    skos:prefLabel "Partner"@en, "Vennoot"@af, "Colaborador"@es, "Partenaire"@fr, "Parceiro"@pt, "Partner"@de, "Partner"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A partner."@en .
 
 v:technician a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Technician"@en, "Tegnikus"@af ;
+    skos:prefLabel "Technician"@en, "Tegnikus"@af, "Técnico"@es, "Technicien"@fr, "Técnico"@pt, "Techniker"@de, "Technicus"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Gives technical help."@en .
 
 v:other a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Other"@en, "Ander"@af ;
+    skos:prefLabel "Other"@en, "Ander"@af, "Otro"@es, "Autre"@fr, "Outro"@pt, "Andere"@de, "Overige"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Something else."@en .
