@@ -33,7 +33,6 @@ use App\Vocabulary\SkosImporter;
 use DOMDocument;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Http\UploadedFile;
-use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Storage;
 use Tests\TestCase;
 
@@ -97,14 +96,14 @@ class ContextExchangeTest extends TestCase
         // The committee is a subdivision of the council: the direction matters.
         app(RelationService::class)->create($council, 'group-subdivision', $committee, [], $this->editor);
         app(RelationService::class)->create($fonds, 'creation', $committee, [], $this->editor);
-        $audit = DB::table('audit_log')->count();
+        $audit = $this->auditedChanges();
 
         $xml = $this->actingAs($this->editor)->get("/agents/{$committee->id}/eac-cpf")->assertOk()->getContent();
         $this->assertStringContainsString('xlink:role="target"', $xml);
         $import = $this->upload($xml, 'eac-cpf');
         $this->assertEquals(['created' => 0, 'updated' => 0, 'unchanged' => 1, 'rejected' => 0], $import->report['actions']);
         $this->assertSame([], collect($import->report['issues'])->where('kind', '!=', 'note')->values()->all(), 'every field read');
-        $this->assertSame([$audit, 2], [DB::table('audit_log')->count(), Relation::count()], 'nothing written');
+        $this->assertSame([$audit, 2], [$this->auditedChanges(), Relation::count()], 'nothing written');
         $this->assertSame($this->stable($xml), $this->stable($this->actingAs($this->editor)->get("/agents/{$committee->id}/eac-cpf")->getContent()));
 
         // Without its IRI, in a file of its own, it is a new authority record with every name, text, date and relation.
@@ -169,11 +168,11 @@ class ContextExchangeTest extends TestCase
         libxml_clear_errors();
         $this->assertStringContainsString('xmlns="'.EacF::NAMESPACE.'"', $xml);
 
-        $audit = DB::table('audit_log')->count();
+        $audit = $this->auditedChanges();
         $import = $this->upload($xml, 'eac-f');
         $this->assertEquals(['created' => 0, 'updated' => 0, 'unchanged' => 1, 'rejected' => 0], $import->report['actions']);
         $this->assertSame([], collect($import->report['issues'])->where('kind', '!=', 'note')->values()->all(), 'every field read');
-        $this->assertSame([$audit, 3], [DB::table('audit_log')->count(), Relation::count()]);
+        $this->assertSame([$audit, 3], [$this->auditedChanges(), Relation::count()]);
         $this->assertSame($this->stable($xml), $this->stable($this->actingAs($this->editor)->get("/activities/{$activity->id}/eac-f")->getContent()));
 
         $copy = str_replace([$activity->iri, 'Licensing of traders'], ['https://elsewhere.example.org/activity/9', 'Licensing of hawkers'], $xml);

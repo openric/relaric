@@ -28,6 +28,7 @@ use App\Models\Relation;
 use App\Models\User;
 use App\Support\Vocab;
 use Illuminate\Foundation\Testing\RefreshDatabase;
+use Illuminate\Support\Facades\DB;
 use Tests\TestCase;
 
 class ProposalTest extends TestCase
@@ -146,6 +147,12 @@ class ProposalTest extends TestCase
             $this->assertStringContainsString($detail, $response->json('detail'));
         }
         $this->assertSame(0, Proposal::count());
+        // Each refusal is a signed row with the reason and the key, not the payload (ADR 0031).
+        $rows = DB::table('audit_log')->where('action_id', Concept::where('iri', Vocab::action('refuse'))->value('id'))->pluck('after')->map(fn ($a) => json_decode((string) $a, true));
+        $this->assertCount(10, $rows);
+        $this->assertStringContainsString('Entity 0: type must be one of', $rows[1]['proposal_refused']);
+        $this->assertNotNull($rows[1]['api_key']);
+        $this->assertArrayNotHasKey('entities', $rows[1]);
     }
 
     public function test_a_relationship_is_a_relation_with_a_proposed_assertion_and_the_record_as_evidence(): void

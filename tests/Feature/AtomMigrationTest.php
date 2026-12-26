@@ -14,6 +14,7 @@ namespace Tests\Feature;
 
 use App\Access\RoleService;
 use App\Accounts\AccountService;
+use App\Audit\Crypto\JcsEncoder;
 use App\Description\InstantiationService;
 use App\Description\RecordService;
 use App\Description\RepositoryService;
@@ -38,6 +39,7 @@ use App\Relations\RelationService;
 use App\Support\Vocab;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Http\UploadedFile;
+use Illuminate\Support\Facades\DB;
 use Imagick;
 use ImagickPixel;
 use Tests\TestCase;
@@ -216,6 +218,10 @@ class AtomMigrationTest extends TestCase
         $import = $this->import($this->authorities(), 'authority-csv');
         $this->assertSame(1, $import->report['actions']['rejected']);
         $this->assertStringContainsString('no type of entity', collect($import->report['units'])->firstWhere('key', '830')['message']);
+        // The run is a signed refusal whose hash matches the report as the database gives it back (ADR 0031).
+        $row = json_decode((string) DB::table('audit_log')->where('action_id', Concept::where('iri', Vocab::action('refuse'))->value('id'))->where('subject_id', $import->id)->orderByDesc('seq')->first()->after, true)['import_report'];
+        $this->assertSame([1, false], [$row['rejected'], $row['whole_file_refused']]);
+        $this->assertSame(hash('sha256', JcsEncoder::encode(Import::findOrFail($import->id)->report)), $row['sha256']);
 
         $holder = Repository::firstOrFail();
         $import = $this->import($this->csv([['legacyId', 'parentId', 'title', 'levelOfDescription', 'culture'], ['1', '', 'Fonds', 'Fonds', 'en'], ['2', '1', 'Loose page', '', 'en']]),

@@ -60,19 +60,23 @@ class PublicationController extends Controller
         if ($data['action'] === 'publish' && $entity instanceof RecordResource) {
             $gates = app(PublishGateService::class);
             $units = $inside ? [$entity, ...RecordResource::whereKey($entity->descendantIds())->whereNull('deleted_at')->get()] : [$entity];
-            $failed = [];
+            $failed = $failedRules = [];
             foreach ($units as $unit) {
                 foreach ($gates->evaluate($unit, $user) as $result) {
                     match ($result['status']) {
-                        'failed' => $failed[] = $result['message'],
+                        'failed' => [$failed[] = $result['message'], $failedRules[] = $result['rule']?->id],
                         'warning' => $warnings[] = $result['message'],
                         default => null,
                     };
                 }
             }
             $failed = array_values(array_unique($failed));
+            $failedRules = array_values(array_unique(array_filter($failedRules)));
             if ($failed !== []) {
                 if (! ($request->boolean('force') && app(WorkflowService::class)->manages($user))) {
+                    // A refusal changes nothing, so without this row it would leave no trace (ADR 0031).
+                    AuditLog::record(Vocab::action('refuse'), $entity, null, ['publish_gates_failed' => $failed, 'rules' => $failedRules], $user, $entity->institution_id);
+
                     return redirect()->route('publication.edit', [$kind, $entity->getKey()])->withErrors(['publication' => __('Not published: :reasons.', ['reasons' => implode('; ', $failed)])]);
                 }
                 AuditLog::record(Vocab::action('update'), $entity, null, ['publish_gates_overridden' => $failed], $user, $entity->institution_id);

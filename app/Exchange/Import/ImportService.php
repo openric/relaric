@@ -22,6 +22,7 @@
 namespace App\Exchange\Import;
 
 use App\Audit\AuditLog;
+use App\Audit\Crypto\JcsEncoder;
 use App\CustomFields\CustomFields;
 use App\Description\ActivityService;
 use App\Description\AgentService;
@@ -190,7 +191,7 @@ class ImportService
             };
         } catch (InvalidArgumentException $e) {
             $this->report->issue('whole file', 'file', $import->file_name, $e->getMessage(), 'rejected');
-            $import->update(['report' => $this->report->toArray()]);
+            $this->keepReport($import, $this->report->toArray(), [], false, true);
 
             return $this->report;
         }
@@ -274,10 +275,30 @@ class ImportService
             $report['reconciliation'] = $this->reconcile();
         }
         // The audit log's last entry when committed: what changes an entry after it is later work, which undoing keeps (phase 22a).
-        $import->update(['report' => $report, 'committed_at' => $commit ? now() : null]
-            + ($commit ? ['options' => [...$import->options, 'audit_seq' => (int) DB::table('audit_log')->max('seq')]] : []));
+        $this->keepReport($import, $report, ['committed_at' => $commit ? now() : null]
+            + ($commit ? ['options' => [...$import->options, 'audit_seq' => (int) DB::table('audit_log')->max('seq')]] : []), $commit, false);
 
         return $this->report;
+    }
+
+    /**
+     * Store the report on the import with a signed audit row in the same transaction: the row holds the counts and the
+     * SHA-256 of the report in canonical JSON (RFC 8785), so the stored report can later be shown to be unaltered. A
+     * run that refused anything is recorded as a refusal (ADR 0031).
+     */
+    private function keepReport(Import $import, array $report, array $attributes, bool $commit, bool $wholeFile): void
+    {
+        $rejected = collect($report['units'] ?? [])->where('action', 'rejected')->count();
+        DB::transaction(function () use ($import, $report, $attributes, $commit, $rejected, $wholeFile) {
+            $import->update(['report' => $report] + $attributes);
+            AuditLog::record(Vocab::action($rejected > 0 || $wholeFile ? 'refuse' : 'update'), $import, null, ['import_report' => [
+                'sha256' => hash('sha256', JcsEncoder::encode($report)),
+                'committed' => $commit,
+                'units' => count($report['units'] ?? []),
+                'rejected' => $rejected,
+                'whole_file_refused' => $wholeFile,
+            ]], $this->user, $import->institution_id);
+        });
     }
 
     /**
