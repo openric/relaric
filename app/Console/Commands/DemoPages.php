@@ -86,7 +86,7 @@ class DemoPages extends Command
                 $page = $pages->find($institution, $slug);
                 $english = $page?->translations->firstWhere('language', 'en');
                 if ($english === null || $page->translations->contains('language', $language)
-                    || [$english->title, trim((string) $english->content)] !== [$source['pages'][$slug]['title'], trim($source['pages'][$slug]['content'])]) {
+                    || $english->title !== $source['pages'][$slug]['title'] || ! self::same((string) $english->content, $source['pages'][$slug]['content'])) {
                     continue;
                 }
                 $pages->save($institution, ['title' => $translation['title'], 'content' => $translation['content']], $language, $user, $page);
@@ -94,7 +94,7 @@ class DemoPages extends Command
             }
             $texts = $institution->text_translations ?? [];
             foreach ($text['institution'] as $field => $translation) {
-                if (trim((string) $institution->{$field}) === trim($source['institution'][$field]) && ! isset($texts[$field][$language])) {
+                if (self::same((string) $institution->{$field}, $source['institution'][$field]) && ! isset($texts[$field][$language])) {
                     $texts[$field][$language] = $translation;
                     $done++;
                 }
@@ -105,6 +105,12 @@ class DemoPages extends Command
         }
 
         return $done;
+    }
+
+    /** The same text, whatever the line endings: a text saved through a browser's form has CR LF (found on the demonstration, 26 December 2026). */
+    private static function same(string $a, string $b): bool
+    {
+        return trim(str_replace("\r\n", "\n", $a)) === trim(str_replace("\r\n", "\n", $b));
     }
 
     public function handle(StaticPages $pages): int

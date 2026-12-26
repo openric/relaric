@@ -8,7 +8,7 @@
     @include('research._head')
     @if($lecture->subtitle)<p><em>{{ $lecture->subtitle }}</em></p>@endif
     <p class="meta">{{ $lecture->type->label($lang) }} · {{ $lecture->status->label($lang) }}@if($lecture->speaker_name) · {{ $lecture->speaker_name }}@if($lecture->speaker_affiliation), {{ $lecture->speaker_affiliation }}@endif @endif
-        @if($lecture->scheduled_at) · {{ $lecture->scheduled_at->timezone(config('workspace.timezone'))->format('j M Y H:i') }}@endif @if($lecture->location) · {{ $lecture->location }}@endif
+        @if($lecture->scheduled_at) · {{ $lecture->scheduled_at->timezone(config('workspace.timezone'))->translatedFormat('j M Y H:i') }}@endif @if($lecture->location) · {{ $lecture->location }}@endif
         @if($lecture->duration_minutes) · {{ __(':n minutes', ['n' => $lecture->duration_minutes]) }}@endif</p>
     @if($lecture->summary)<p style="white-space: pre-wrap">{{ $lecture->summary }}</p>@endif
     <p>@if($lecture->recording_url)<a href="{{ $lecture->recording_url }}" rel="noopener noreferrer">{{ __('Recording') }}</a> @endif @if($lecture->slides_url)<a href="{{ $lecture->slides_url }}" rel="noopener noreferrer">{{ __('Slides') }}</a>@endif

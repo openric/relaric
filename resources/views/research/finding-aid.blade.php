@@ -5,7 +5,7 @@
     <p class="no-print"><a href="{{ route('research.collections.show', $collection) }}">{{ $collection->name }}</a> · <button type="button" data-print>{{ __('Print') }}</button></p>
     <h1>{{ $collection->name }}</h1>
     @if($collection->description)<p>{{ $collection->description }}</p>@endif
-    <p class="meta">{{ __('Compiled by :name on :date', ['name' => auth()->user()->name, 'date' => now(config('workspace.timezone'))->format('j F Y')]) }}</p>
+    <p class="meta">{{ __('Compiled by :name on :date', ['name' => auth()->user()->name, 'date' => now(config('workspace.timezone'))->translatedFormat('j F Y')]) }}</p>
     @forelse($records as $r)
         <section style="border-top: 1px solid var(--line); padding: .4rem 0">
             <h2 style="font-size: 1.05rem">@if($r['identifier']){{ $r['identifier'] }} · @endif{{ $r['title'] }}</h2>

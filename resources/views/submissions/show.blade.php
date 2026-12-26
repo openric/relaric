@@ -11,8 +11,8 @@
     @if($errors->any() && ! $errors->has('research'))<p class="error" role="alert">{{ $errors->first() }}</p>@endif
     <p><strong>{{ $submission->status->label($lang) }}</strong> · {{ $submission->sourceType->label($lang) }} · {{ $submission->user->name }}
         · {{ trans_choice(':count description|:count descriptions', $submission->total_items, ['count' => $submission->total_items]) }} · {{ trans_choice(':count file|:count files', $submission->total_files, ['count' => $submission->total_files]) }} ({{ \Illuminate\Support\Number::fileSize($submission->total_file_size) }})
-        @if($submission->submitted_at) · {{ __('sent :date', ['date' => $submission->submitted_at->timezone(config('workspace.timezone'))->format('j M Y')]) }}@endif
-        @if($submission->published_at) · {{ __('published :date', ['date' => $submission->published_at->timezone(config('workspace.timezone'))->format('j M Y')]) }}@endif</p>
+        @if($submission->submitted_at) · {{ __('sent :date', ['date' => $submission->submitted_at->timezone(config('workspace.timezone'))->translatedFormat('j M Y')]) }}@endif
+        @if($submission->published_at) · {{ __('published :date', ['date' => $submission->published_at->timezone(config('workspace.timezone'))->translatedFormat('j M Y')]) }}@endif</p>
     @if($submission->description)<p>{{ $submission->description }}</p>@endif
     @if($own)<p>@include('research._project-select', ['thing' => $submission, 'kind' => 'submission'])</p>@endif
     <p>@if($submission->repository){{ __('Repository') }}: {{ \App\Relations\EntityKinds::label($submission->repository, $lang) }}@endif @if($submission->parentRecord) · {{ __('To go under') }}: <a href="{{ route('records.show', $submission->parentRecord) }}">{{ \App\Relations\EntityKinds::label($submission->parentRecord, $lang) }}</a>@endif</p>
@@ -82,7 +82,7 @@
     @endif
 
     <h2>{{ __('History') }}</h2>
-    @forelse($submission->reviews as $r)<p><span class="meta">{{ $r->created_at->timezone(config('workspace.timezone'))->format('j M Y H:i') }}</span> · {{ $r->reviewer?->name }} · {{ $r->action->label($lang) }}@if($r->comment): {{ $r->comment }}@endif</p>
+    @forelse($submission->reviews as $r)<p><span class="meta">{{ $r->created_at->timezone(config('workspace.timezone'))->translatedFormat('j M Y H:i') }}</span> · {{ $r->reviewer?->name }} · {{ $r->action->label($lang) }}@if($r->comment): {{ $r->comment }}@endif</p>
     @empty<p>{{ __('Not sent yet.') }}</p>@endforelse
     @if($submission->sourceFile)<p class="meta">{{ __('Imported from :file', ['file' => $submission->sourceFile->original_name]) }}</p>@endif
 @endsection

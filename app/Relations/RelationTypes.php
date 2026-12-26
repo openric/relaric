@@ -117,11 +117,13 @@ final class RelationTypes
         $side = $forward ? 'forward' : 'inverse';
         foreach (Vocab::languages() as $language) {
             if (isset($type['phrases'][$language])) {
-                return $type['phrases'][$language][$side];
+                // Wording not in the interface's language is put through its translations, as the bundled types have
+                // English only and their phrases are in lang/*.json (shown in English in Spanish, found 27 December 2026).
+                return $language === app()->getLocale() ? $type['phrases'][$language][$side] : __($type['phrases'][$language][$side]);
             }
         }
 
-        return $type[$side];
+        return __($type[$side]);
     }
 
     /** The bundled types an institution's own type may narrow: all but storage and location, which have pages of their own. */

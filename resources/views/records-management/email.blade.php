@@ -10,7 +10,7 @@
         <dt>{{ __('From') }}</dt><dd>{{ $email->from_address }}</dd>
         @if($email->to_addresses)<dt>{{ __('To') }}</dt><dd>{{ $email->to_addresses }}</dd>@endif
         @if($email->cc_addresses)<dt>{{ __('Cc') }}</dt><dd>{{ $email->cc_addresses }}</dd>@endif
-        <dt>{{ __('Sent') }}</dt><dd>{{ $email->sent_at?->timezone(config('workspace.timezone'))->format('j F Y H:i') ?? '-' }}</dd>
+        <dt>{{ __('Sent') }}</dt><dd>{{ $email->sent_at?->timezone(config('workspace.timezone'))->translatedFormat('j F Y H:i') ?? '-' }}</dd>
         <dt>{{ __('Message ID') }}</dt><dd><code>{{ $email->message_id }}</code></dd>
         <dt>{{ __('As captured') }}</dt><dd><a href="{{ route('records-management.email.original', $email) }}">{{ $email->original_name }}</a> · {{ $email->source->label($lang) }} · {{ number_format($email->size_bytes / 1024, 1) }} KB · SHA-256 <code>{{ $email->sha256 }}</code></dd>
         @if($email->attachments)<dt>{{ __('Attachments') }}</dt><dd>@foreach($email->attachments as $a){{ $a['name'] }} ({{ $a['mime_type'] }}, {{ number_format($a['size_bytes'] / 1024, 1) }} KB)@if(! $loop->last); @endif @endforeach</dd>@endif

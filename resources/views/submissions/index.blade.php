@@ -10,7 +10,7 @@
     @if($reviewer)<p><a href="{{ route('research.submissions.pending') }}">{{ __('Submissions to review') }}</a></p>@endif
     <p>{{ __('Descriptions you write for the catalogue, and notes on its records, go to the reviewers; what they approve is published.') }}</p>
     <form method="get" action="{{ route('research.submissions.index') }}"><label for="sb-status">{{ __('Status') }}</label> <select id="sb-status" name="status"><option value="">{{ __('All') }}</option>@foreach($statuses as $c)<option value="{{ $c->notation }}" @selected($status === $c->notation)>{{ $c->label($lang) }} ({{ $stats[$c->notation] ?? 0 }})</option>@endforeach</select> <button type="submit">{{ __('Show') }}</button></form>
-    @forelse($submissions as $s)<p><a href="{{ route('research.submissions.show', $s) }}">{{ $s->title }}</a> · {{ $s->status->label($lang) }} · {{ trans_choice(':count description|:count descriptions', $s->total_items, ['count' => $s->total_items]) }} · <span class="meta">{{ $s->updated_at->timezone(config('workspace.timezone'))->format('j M Y') }}</span></p>
+    @forelse($submissions as $s)<p><a href="{{ route('research.submissions.show', $s) }}">{{ $s->title }}</a> · {{ $s->status->label($lang) }} · {{ trans_choice(':count description|:count descriptions', $s->total_items, ['count' => $s->total_items]) }} · <span class="meta">{{ $s->updated_at->timezone(config('workspace.timezone'))->translatedFormat('j M Y') }}</span></p>
     @empty<p>{{ __('None.') }}</p>@endforelse
     <h2>{{ __('New submission') }}</h2>
     <form method="post" action="{{ route('research.submissions.store') }}">@csrf @include('submissions._fields', ['s' => null])<button type="submit">{{ __('Create') }}</button></form>

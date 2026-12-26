@@ -148,7 +148,7 @@ class ProposalTest extends TestCase
         }
         $this->assertSame(0, Proposal::count());
         // Each refusal is a signed row with the reason and the key, not the payload (ADR 0031).
-        $rows = DB::table('audit_log')->where('action_id', Concept::where('iri', Vocab::action('refuse'))->value('id'))->pluck('after')->map(fn ($a) => json_decode((string) $a, true));
+        $rows = DB::table('audit_log')->where('action_id', Concept::where('iri', Vocab::action('refuse'))->value('id'))->orderBy('seq')->pluck('after')->map(fn ($a) => json_decode((string) $a, true));
         $this->assertCount(10, $rows);
         $this->assertStringContainsString('Entity 0: type must be one of', $rows[1]['proposal_refused']);
         $this->assertNotNull($rows[1]['api_key']);

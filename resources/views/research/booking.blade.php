@@ -1,10 +1,10 @@
 {{-- RelaRiC - a reading room booking (roadmap phase 19b, ADR 0017), after Heratio's viewBooking (ahg-research): the visit, the records asked for with where each is and its messages, the equipment booked; for staff, the desk's actions, each request's steps, custody and history. Needs $booking, $staff, $lang. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
-@section('title', __('Booking for :date', ['date' => $booking->booking_date->format('j F Y')]))
+@section('title', __('Booking for :date', ['date' => $booking->booking_date->translatedFormat('j F Y')]))
 @section('content')
     @php($state = $booking->status->notation)
     <p>@if($staff)<a href="{{ route('reading-room.desk', ['room' => $booking->reading_room_id, 'day' => $booking->booking_date->format('Y-m-d')]) }}">{{ __('The desk') }}</a>@else<a href="{{ route('research.profile') }}">{{ __('Researcher') }}</a>@endif</p>
-    <h1>{{ __('Booking for :date', ['date' => $booking->booking_date->format('j F Y')]) }}</h1>
+    <h1>{{ __('Booking for :date', ['date' => $booking->booking_date->translatedFormat('j F Y')]) }}</h1>
     @if(session('status'))<p role="status">{{ session('status') }}</p>@endif
     @error('research')<p class="error" role="alert">{{ $message }}</p>@enderror
     <p><strong>{{ $booking->status->label($lang) }}</strong> · {{ $booking->room->name }} · {{ substr($booking->start_time, 0, 5) }} - {{ substr($booking->end_time, 0, 5) }}

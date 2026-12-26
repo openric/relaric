@@ -10,8 +10,8 @@
         <article>
             <h2>{{ $a->title }}</h2>
             <p>{{ $a->approvalType->label($lang) }} · {{ $a->status->label($lang) }}@if($a->committee_name) · {{ $a->committee_name }}@endif @if($a->reference_number) · {{ $a->reference_number }}@endif
-                @if($a->decision_date) · {{ __('Decided on :date', ['date' => $a->decision_date->format('j M Y')]) }}@endif
-                @if($a->expiry_date) · {{ __('Expires on :date', ['date' => $a->expiry_date->format('j M Y')]) }}@endif
+                @if($a->decision_date) · {{ __('Decided on :date', ['date' => $a->decision_date->translatedFormat('j M Y')]) }}@endif
+                @if($a->expiry_date) · {{ __('Expires on :date', ['date' => $a->expiry_date->translatedFormat('j M Y')]) }}@endif
                 @if($flag === 'expired') · <strong class="error">{{ __('Expired') }}</strong>@elseif($flag === 'soon') · <strong>{{ __('Expires soon') }}</strong>@endif</p>
             <p class="meta">{{ __('Consent basis') }}: {{ $a->consentBasis->label($lang) }} · {{ __('Data sensitivity') }}: {{ $a->dataSensitivity->label($lang) }}@if($a->dmp) · {{ __('Plan') }}: <a href="{{ route('research.projects.plans.show', [$project, $a->dmp]) }}">{{ $a->dmp->title }}</a>@endif</p>
             @if($a->notes)<p style="white-space: pre-wrap">{{ $a->notes }}</p>@endif

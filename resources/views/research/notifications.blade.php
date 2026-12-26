@@ -10,7 +10,7 @@
     <ul>
         @forelse($notices as $n)
             <li>@if(! $n->read_at)<strong>@endif<a href="{{ route('research.notifications.open', $n) }}">{{ $n->title }}</a>@if(! $n->read_at)</strong>@endif
-                <span class="meta">{{ $n->type->label($lang) }} · {{ $n->created_at->timezone(config('workspace.timezone'))->format('j M Y H:i') }}</span>
+                <span class="meta">{{ $n->type->label($lang) }} · {{ $n->created_at->timezone(config('workspace.timezone'))->translatedFormat('j M Y H:i') }}</span>
                 @if($n->message)<br><span style="white-space: pre-wrap">{{ $n->message }}</span>@endif</li>
         @empty
             <li>{{ __('No notices.') }}</li>

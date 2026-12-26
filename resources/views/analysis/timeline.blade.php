@@ -8,7 +8,7 @@
     <p class="meta"><a href="{{ route('research.analysis.timeline', [$project, 'format' => 'json']) }}">{{ __('As JSON') }}</a></p>
     <ol style="list-style: none; padding: 0">
     @forelse($events as $e)
-        <li style="border-left: 4px solid {{ $e->color ?? 'var(--line)' }}; padding-left: .6rem; margin-bottom: .4rem"><strong>{{ $e->date_start->format('j M Y') }}@if($e->date_end) - {{ $e->date_end->format('j M Y') }}@endif</strong> · {{ $e->label }} <span class="meta">{{ $e->dateType->label($lang) }}</span>@if($e->source_table === 'record_resources') · <a href="{{ route('records.show', $e->source_id) }}">{{ __('the record') }}</a>@endif
+        <li style="border-left: 4px solid {{ $e->color ?? 'var(--line)' }}; padding-left: .6rem; margin-bottom: .4rem"><strong>{{ $e->date_start->translatedFormat('j M Y') }}@if($e->date_end) - {{ $e->date_end->translatedFormat('j M Y') }}@endif</strong> · {{ $e->label }} <span class="meta">{{ $e->dateType->label($lang) }}</span>@if($e->source_table === 'record_resources') · <a href="{{ route('records.show', $e->source_id) }}">{{ __('the record') }}</a>@endif
             @if($e->description)<br>{{ $e->description }}@endif
             @if($level >= 2)<details><summary>{{ __('Change') }}</summary><form method="post" action="{{ route('research.analysis.plot', [$project, 'events', $e->id]) }}">@csrf @include('analysis._event-fields', ['e' => $e, 'x' => 'te'.$loop->index])<button type="submit">{{ __('Save') }}</button></form>
                 <form method="post" action="{{ route('research.analysis.plot', [$project, 'events', $e->id]) }}">@csrf<input type="hidden" name="remove" value="1"><button type="submit">{{ __('Remove') }}</button></form></details>@endif</li>

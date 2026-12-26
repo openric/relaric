@@ -7,9 +7,9 @@
     <h1>{{ $a->reference }} {{ $a->title }}</h1>
     @include('records-management._nav')
     <p>{{ $a->framework->label($lang) }} · {{ $a->status->label($lang) }} · {{ __('Score') }}: <strong>{{ \App\Retention\Compliance::percent($a) ?? '-' }}%</strong> ({{ $a->score_total }} / {{ $a->score_max }})
-        · {{ __('assessed :date by :name', ['date' => $a->assessed_at->timezone(config('workspace.timezone'))->format('j M Y H:i'), 'name' => $a->assessedBy?->name ?? '-']) }}
+        · {{ __('assessed :date by :name', ['date' => $a->assessed_at->timezone(config('workspace.timezone'))->translatedFormat('j M Y H:i'), 'name' => $a->assessedBy?->name ?? '-']) }}
         @if($a->period_start || $a->period_end) · {{ $a->period_start?->format('Y-m-d') ?? '…' }} - {{ $a->period_end?->format('Y-m-d') ?? '…' }}@endif
-        @if($a->signed_off_at) · {{ __('signed off by :name on :date', ['name' => $a->signed_off_by, 'date' => $a->signed_off_at->format('j M Y')]) }}@endif</p>
+        @if($a->signed_off_at) · {{ __('signed off by :name on :date', ['name' => $a->signed_off_by, 'date' => $a->signed_off_at->translatedFormat('j M Y')]) }}@endif</p>
     @if($a->scope)<p style="white-space: pre-wrap">{{ $a->scope }}</p>@endif
     @php($states = ['pass' => __('Pass'), 'warn' => __('Partly'), 'fail' => __('Fail')])
     <table><thead><tr><th scope="col">{{ __('Check') }}</th><th scope="col">{{ __('Result') }}</th><th scope="col">{{ __('Finding') }}</th><th scope="col">{{ __('Weight') }}</th></tr></thead>

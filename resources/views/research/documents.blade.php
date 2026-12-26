@@ -7,7 +7,7 @@
     <h1>{{ __('Research documents') }}</h1>
     @include('research._head')
     <h2>{{ __('Your documents') }}</h2>
-    <ul>@forelse($documents as $d)<li><a href="{{ route('research.documents.edit', [$d->template, $d]) }}">{{ $d->title }}</a> · {{ $d->template->name }}@if($d->project) · {{ $d->project->title }}@endif · {{ $d->updated_at->format('j M Y') }}</li>@empty<li>{{ __('None.') }}</li>@endforelse</ul>
+    <ul>@forelse($documents as $d)<li><a href="{{ route('research.documents.edit', [$d->template, $d]) }}">{{ $d->title }}</a> · {{ $d->template->name }}@if($d->project) · {{ $d->project->title }}@endif · {{ $d->updated_at->translatedFormat('j M Y') }}</li>@empty<li>{{ __('None.') }}</li>@endforelse</ul>
     <h2>{{ __('Templates') }}</h2>
     @forelse($templates as $t)
         <p><a href="{{ route('research.documents.edit', $t) }}">{{ __('Fill in :name', ['name' => $t->name]) }}</a> · {{ $t->documentType->label($lang) }}@if($t->description) · {{ $t->description }}@endif</p>

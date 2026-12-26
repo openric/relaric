@@ -6,7 +6,7 @@
     @include('records-management._nav')
     <h2>{{ __('Awaiting approval') }}</h2>
     @forelse($pending as $d)
-        <p><a href="{{ route('records.show', $d->record) }}">{{ \App\Relations\EntityKinds::label($d->record) }}</a> <span class="meta">{{ __('asked by :name on :date', ['name' => $d->requestedBy?->name ?? '-', 'date' => $d->requested_at->format('j M Y')]) }}</span>@if($d->notes) · {{ $d->notes }}@endif
+        <p><a href="{{ route('records.show', $d->record) }}">{{ \App\Relations\EntityKinds::label($d->record) }}</a> <span class="meta">{{ __('asked by :name on :date', ['name' => $d->requestedBy?->name ?? '-', 'date' => $d->requested_at->translatedFormat('j M Y')]) }}</span>@if($d->notes) · {{ $d->notes }}@endif
             <form method="post" action="{{ route('records-management.declarations.step', [$d, 'approve']) }}" style="display: inline">@csrf<button type="submit">{{ __('Declare') }}</button></form>
             <form method="post" action="{{ route('records-management.declarations.step', [$d, 'reject']) }}" style="display: inline">@csrf<button type="submit">{{ __('Reject') }}</button></form></p>
     @empty
@@ -14,7 +14,7 @@
     @endforelse
     <h2>{{ __('Declared records') }}</h2>
     <p class="meta">{{ __('A declared record, and what carries it, can be removed only by its disposal, once cleared.') }}</p>
-    <ul>@forelse($declared as $d)<li><a href="{{ route('records.show', $d->record) }}">{{ \App\Relations\EntityKinds::label($d->record) }}</a> <span class="meta">{{ $d->declared_at?->format('j M Y') }} · {{ $d->declaredBy?->name }}</span></li>@empty<li>{{ __('None.') }}</li>@endforelse</ul>
+    <ul>@forelse($declared as $d)<li><a href="{{ route('records.show', $d->record) }}">{{ \App\Relations\EntityKinds::label($d->record) }}</a> <span class="meta">{{ $d->declared_at?->translatedFormat('j M Y') }} · {{ $d->declaredBy?->name }}</span></li>@empty<li>{{ __('None.') }}</li>@endforelse</ul>
     <h2>{{ __('Vital records') }}</h2>
     <table><thead><tr><th scope="col">{{ __('Record') }}</th><th scope="col">{{ __('Why') }}</th><th scope="col">{{ __('Next review') }}</th><th scope="col">{{ __('Last reviewed') }}</th><th scope="col"></th></tr></thead>
         <tbody>@forelse($vital as $v)<tr><td><a href="{{ route('records.show', $v->record) }}">{{ \App\Relations\EntityKinds::label($v->record) }}</a></td><td>{{ $v->reason }}</td>

@@ -9,7 +9,7 @@
     @error('research')<p class="error" role="alert">{{ $message }}</p>@enderror
     @forelse($assessments as $a)
         <p><strong>{{ $a->sourceKind->label($lang) }}</strong> · {{ $a->sourceForm->label($lang) }} · {{ $a->completeness->label($lang) }}@if($a->trust_score !== null) · {{ __('trust :n of 100', ['n' => $a->trust_score]) }}@endif
-            <span class="meta">{{ $a->user?->name }} · {{ $a->assessed_at->timezone(config('workspace.timezone'))->format('j M Y') }}</span>
+            <span class="meta">{{ $a->user?->name }} · {{ $a->assessed_at->timezone(config('workspace.timezone'))->translatedFormat('j M Y') }}</span>
             @if($a->rationale)<br>{{ $a->rationale }}@endif @if($a->bias_context)<br><em>{{ __('Bias') }}:</em> {{ $a->bias_context }}@endif</p>
     @empty<p>{{ __('Not yet assessed.') }}</p>@endforelse
     <h2>{{ __('Your assessment') }}</h2>

@@ -14,7 +14,7 @@
         @unless($placement)<form method="post" action="{{ route('records.records-management', [$record, 'classify']) }}" style="display: inline">@csrf<button type="submit">{{ __('Place by the rules') }}</button></form>@endunless
         @if($placement)<form method="post" action="{{ route('records.records-management', [$record, 'unplace']) }}" style="display: inline">@csrf<button type="submit">{{ __('Remove from the file plan') }}</button></form>@endif
     @endif
-    <p>{{ __('Declaration') }}: @if($declaration){{ $declaration->status->label($lang) }}@if($declaration->declared_at) · {{ $declaration->declared_at->format('j M Y') }} · {{ $declaration->declaredBy?->name }}@endif @else{{ __('not declared') }}@endif</p>
+    <p>{{ __('Declaration') }}: @if($declaration){{ $declaration->status->label($lang) }}@if($declaration->declared_at) · {{ $declaration->declared_at->translatedFormat('j M Y') }} · {{ $declaration->declaredBy?->name }}@endif @else{{ __('not declared') }}@endif</p>
     @if(! $declaration || $declaration->status->notation === 'rejected')
         <form method="post" action="{{ route('records.records-management', [$record, 'declare']) }}">@csrf<label for="rm-notes">{{ __('Notes') }}</label> @include('description._ric', ['term' => null]) <input id="rm-notes" name="notes" size="40"> <button type="submit">{{ __('Ask to declare it a record') }}</button></form>
     @endif

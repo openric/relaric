@@ -30,10 +30,10 @@
     @if($articles->isEmpty())
         <p>{{ __('No articles yet.') }}</p>
     @elseif($display === 'list')
-        <ul>@foreach($articles as $a)<li><a href="{{ route('site.article', $a->slug) }}">{{ $a->title }}</a> <span class="meta">{{ ($a->published_at ?? $a->created_at)->format('j M Y') }}@if($a->article_group) · {{ $a->article_group }}@endif @if($a->attachments_count) · {{ trans_choice(':count file|:count files', $a->attachments_count, ['count' => $a->attachments_count]) }}@endif</span>@if($a->excerpt)<br>{{ $a->excerpt }}@endif</li>@endforeach</ul>
+        <ul>@foreach($articles as $a)<li><a href="{{ route('site.article', $a->slug) }}">{{ $a->title }}</a> <span class="meta">{{ ($a->published_at ?? $a->created_at)->translatedFormat('j M Y') }}@if($a->article_group) · {{ $a->article_group }}@endif @if($a->attachments_count) · {{ trans_choice(':count file|:count files', $a->attachments_count, ['count' => $a->attachments_count]) }}@endif</span>@if($a->excerpt)<br>{{ $a->excerpt }}@endif</li>@endforeach</ul>
     @else
         <ul class="article-tiles">@foreach($articles as $a)<li>@if($a->cover)<a href="{{ route('site.article', $a->slug) }}"><img src="{{ route('site.file', $a->cover) }}" alt=""></a>@endif
-            <div><h2><a href="{{ route('site.article', $a->slug) }}">{{ $a->title }}</a></h2><p class="meta">{{ ($a->published_at ?? $a->created_at)->format('j M Y') }}@if($a->author) · {{ $a->author }}@endif @if($a->article_group) · {{ $a->article_group }}@endif</p>@if($a->excerpt)<p>{{ $a->excerpt }}</p>@endif</div></li>@endforeach</ul>
+            <div><h2><a href="{{ route('site.article', $a->slug) }}">{{ $a->title }}</a></h2><p class="meta">{{ ($a->published_at ?? $a->created_at)->translatedFormat('j M Y') }}@if($a->author) · {{ $a->author }}@endif @if($a->article_group) · {{ $a->article_group }}@endif</p>@if($a->excerpt)<p>{{ $a->excerpt }}</p>@endif</div></li>@endforeach</ul>
     @endif
     {{ $articles->links() }}
 @endsection

@@ -16,7 +16,7 @@
             <form method="post" action="{{ route('clearance.step', ['approve', $r->id]) }}" style="display: inline">@csrf<label for="h-{{ $loop->index }}">{{ __('for hours') }}</label> <input id="h-{{ $loop->index }}" name="duration_hours" type="number" min="1" style="width: 5rem"> <button type="submit">{{ __('Grant') }}</button></form>
             <form method="post" action="{{ route('clearance.step', ['deny', $r->id]) }}" style="display: inline">@csrf<button type="submit">{{ __('Deny') }}</button></form></p>
     @empty<p>{{ __('None waiting.') }}</p>@endforelse
-    @if($grants->isNotEmpty())<p>{{ __('Access granted') }}:</p><ul>@foreach($grants as $g)<li>{{ $g->user->name }} · {{ $g->record->iri }} · {{ $g->requestType->label($lang) }}@if($g->expires_at) · {{ __('until :date', ['date' => $g->expires_at->timezone($tz)->format('j M Y H:i')]) }}@endif
+    @if($grants->isNotEmpty())<p>{{ __('Access granted') }}:</p><ul>@foreach($grants as $g)<li>{{ $g->user->name }} · {{ $g->record->iri }} · {{ $g->requestType->label($lang) }}@if($g->expires_at) · {{ __('until :date', ['date' => $g->expires_at->timezone($tz)->translatedFormat('j M Y H:i')]) }}@endif
         <form method="post" action="{{ route('clearance.step', ['revoke-grant', $g->id]) }}" style="display: inline">@csrf<button type="submit">{{ __('Revoke') }}</button></form></li>@endforeach</ul>@endif
 
     <h2>{{ __('Clearances') }}</h2>
@@ -52,5 +52,5 @@
     @endforeach
     <details><summary>{{ __('Add a compartment') }}</summary><form method="post" action="{{ route('clearance.step', 'compartment') }}">@csrf @include('clearance._compartment-fields', ['c' => null, 'x' => 'cn'])<button type="submit">{{ __('Add') }}</button></form></details>
 
-    @if($history->isNotEmpty())<h2>{{ __('History') }}</h2><ul class="meta">@foreach($history as $h)<li>{{ $h->created_at->timezone($tz)->format('j M Y H:i') }} · {{ $h->user->name }} · {{ $h->action->label($lang) }}@if($h->previousLevel) · {{ $h->previousLevel->name }}@endif @if($h->newLevel) → {{ $h->newLevel->name }}@endif @if($h->changedBy) · {{ $h->changedBy->name }}@endif @if($h->reason) · {{ $h->reason }}@endif</li>@endforeach</ul>@endif
+    @if($history->isNotEmpty())<h2>{{ __('History') }}</h2><ul class="meta">@foreach($history as $h)<li>{{ $h->created_at->timezone($tz)->translatedFormat('j M Y H:i') }} · {{ $h->user->name }} · {{ $h->action->label($lang) }}@if($h->previousLevel) · {{ $h->previousLevel->name }}@endif @if($h->newLevel) → {{ $h->newLevel->name }}@endif @if($h->changedBy) · {{ $h->changedBy->name }}@endif @if($h->reason) · {{ $h->reason }}@endif</li>@endforeach</ul>@endif
 @endsection

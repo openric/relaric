@@ -7,7 +7,7 @@
     <p class="meta"><a href="{{ route('research.analysis.map', [$project, 'format' => 'geojson']) }}">GeoJSON</a></p>
     @forelse($points as $p)
         <p><strong>{{ $p->label }}</strong>@if($p->place_name) · {{ $p->place_name }}@endif · <a href="https://www.openstreetmap.org/?mlat={{ $p->latitude }}&amp;mlon={{ $p->longitude }}#map=14/{{ $p->latitude }}/{{ $p->longitude }}" rel="noopener noreferrer">{{ number_format($p->latitude, 5) }}, {{ number_format($p->longitude, 5) }}</a>
-            @if($p->date_valid_from) · {{ $p->date_valid_from->format('j M Y') }}@if($p->date_valid_to) - {{ $p->date_valid_to->format('j M Y') }}@endif @endif @if($p->description)<br>{{ $p->description }}@endif
+            @if($p->date_valid_from) · {{ $p->date_valid_from->translatedFormat('j M Y') }}@if($p->date_valid_to) - {{ $p->date_valid_to->translatedFormat('j M Y') }}@endif @endif @if($p->description)<br>{{ $p->description }}@endif
             @if($level >= 2)<form method="post" action="{{ route('research.analysis.plot', [$project, 'points', $p->id]) }}" style="display: inline">@csrf<input type="hidden" name="remove" value="1"><button type="submit">{{ __('Remove') }}</button></form>@endif</p>
     @empty<p>{{ __('None.') }}</p>@endforelse
     @if($level >= 2)

@@ -14,7 +14,7 @@
     <h2>{{ __('Manuscripts') }}</h2>
     @forelse($submissions as $s)
         <section style="border-top: 1px solid var(--line); padding: .3rem 0">
-            <p><strong>{{ $s->manuscript_title ?? __('Untitled') }}</strong> · {{ $s->venue_name }} · {{ $s->status->label($lang) }}@if($s->submitted_at) · {{ __('sent :date', ['date' => $s->submitted_at->format('j M Y')]) }}@endif @if($s->decision_at) · {{ __('decided :date', ['date' => $s->decision_at->format('j M Y')]) }}@endif
+            <p><strong>{{ $s->manuscript_title ?? __('Untitled') }}</strong> · {{ $s->venue_name }} · {{ $s->status->label($lang) }}@if($s->submitted_at) · {{ __('sent :date', ['date' => $s->submitted_at->translatedFormat('j M Y')]) }}@endif @if($s->decision_at) · {{ __('decided :date', ['date' => $s->decision_at->translatedFormat('j M Y')]) }}@endif
                 @if($s->doi) · <a href="https://doi.org/{{ $s->doi }}" rel="noopener noreferrer">{{ $s->doi }}</a>@endif</p>
             <p>{{ __('Requirements met: :met of :all', ['met' => $s->requirements->where('met', true)->count(), 'all' => $s->requirements->count()]) }}</p>
             @if($level >= 2)

@@ -41,7 +41,7 @@
         <label for="ns-sum">{{ __('Summary') }}</label> <input id="ns-sum" name="summary" size="40" value="{{ $notebook->summary }}"><br>
         <label for="ns-cover">{{ __('Cover record (its persistent IRI)') }}</label> <input id="ns-cover" name="cover_iri" size="40" value="{{ $notebook->coverRecord?->iri }}">
         <label for="ns-order">{{ __('Order') }}</label> <input id="ns-order" name="sort_order" type="number" min="0" value="{{ $notebook->sort_order }}" style="width: 5rem"> <button type="submit">{{ __('Save') }}</button></form>
-    @if($notebook->promotedTo)<p>{{ __('Promoted to the project') }} <a href="{{ route('research.projects.show', $notebook->promotedTo) }}">{{ $notebook->promotedTo->title }}</a> · {{ $notebook->promoted_at->timezone(config('workspace.timezone'))->format('j M Y') }}</p>
+    @if($notebook->promotedTo)<p>{{ __('Promoted to the project') }} <a href="{{ route('research.projects.show', $notebook->promotedTo) }}">{{ $notebook->promotedTo->title }}</a> · {{ $notebook->promoted_at->timezone(config('workspace.timezone'))->translatedFormat('j M Y') }}</p>
     @else<form method="post" action="{{ route('research.notebooks.promote', $notebook) }}">@csrf<button type="submit">{{ __('Promote it to a research project') }}</button></form>@endif
     <form method="post" action="{{ route('research.notebooks.step', [$notebook, 'delete']) }}">@csrf<button type="submit">{{ __('Delete the notebook') }}</button></form>
 @endsection

@@ -32,7 +32,7 @@
 
     <h2>{{ __('Files') }}</h2>
     @forelse($workspace->files as $f)
-        <p><a href="{{ route('research.workspaces.file', $f) }}">{{ $f->file->original_name }}</a> <span class="meta">{{ \Illuminate\Support\Number::fileSize($f->file->size_bytes) }} · {{ $f->addedBy?->name }} · {{ $f->created_at?->timezone(config('workspace.timezone'))->format('j M Y') }} · SHA-256 {{ substr($f->file->sha256, 0, 12) }}</span>
+        <p><a href="{{ route('research.workspaces.file', $f) }}">{{ $f->file->original_name }}</a> <span class="meta">{{ \Illuminate\Support\Number::fileSize($f->file->size_bytes) }} · {{ $f->addedBy?->name }} · {{ $f->created_at?->timezone(config('workspace.timezone'))->translatedFormat('j M Y') }} · SHA-256 {{ substr($f->file->sha256, 0, 12) }}</span>
             @if($level >= 2 && ($f->added_by_id === $user->id || $level >= 3 || $role === 'editor'))<form method="post" action="{{ route('research.workspaces.file.remove', $f) }}" style="display: inline">@csrf<button type="submit">{{ __('Remove') }}</button></form>@endif
             @if($f->added_by_id === $user->id) @include('research._project-select', ['thing' => $f, 'kind' => 'workspace-file'])@endif</p>
     @empty<p>{{ __('None.') }}</p>@endforelse
@@ -45,7 +45,7 @@
     <h2>{{ __('Members') }}</h2>
     @foreach($workspace->members->sortBy(fn ($m) => [$m->status->notation !== 'accepted', $m->user->name]) as $m)
         @continue(in_array($m->status->notation, ['removed', 'declined'], true) && $level < 3)
-        <p>{{ $m->user->name }} · {{ $m->role->label($lang) }} · <span class="meta">{{ $m->status->label($lang) }}@if($m->accepted_at) · {{ $m->accepted_at->timezone(config('workspace.timezone'))->format('j M Y') }}@endif</span>
+        <p>{{ $m->user->name }} · {{ $m->role->label($lang) }} · <span class="meta">{{ $m->status->label($lang) }}@if($m->accepted_at) · {{ $m->accepted_at->timezone(config('workspace.timezone'))->translatedFormat('j M Y') }}@endif</span>
             @if($level >= 3 && $m->role->notation !== 'owner' && $m->status->notation === 'accepted')
                 <form method="post" action="{{ route('research.workspaces.member', [$m, 'role']) }}" style="display: inline">@csrf<select name="role" aria-label="{{ __('Role of :name', ['name' => $m->user->name]) }}">@foreach($roles as $c)@if($c->notation !== 'owner' || $level >= 4)<option value="{{ $c->notation }}" @selected($m->role->notation === $c->notation)>{{ $c->label($lang) }}</option>@endif @endforeach</select> <button type="submit">{{ __('Change') }}</button></form>
             @endif
@@ -60,7 +60,7 @@
     @php($shared = \App\Models\ResearchDiaryEntry::where('is_private', false)->whereIn('user_id', $workspace->members->filter(fn ($m) => $m->status->notation === 'accepted')->pluck('user_id'))->with('user', 'entryType')->orderByDesc('entry_date')->orderByDesc('created_at')->limit(30)->get())
     @if($shared->isNotEmpty())
         <h2>{{ __('Diary entries the members share') }}</h2>
-        @foreach($shared as $d)<p><strong>{{ $d->entry_date->format('j M Y') }}</strong> · {{ $d->user->name }} · <span class="meta">{{ $d->entryType->label($lang) }}</span>@if($d->title) · {{ $d->title }}@endif @if($d->content !== $d->title)<br><span style="white-space: pre-wrap">{{ \Illuminate\Support\Str::limit($d->content, 400) }}</span>@endif</p>@endforeach
+        @foreach($shared as $d)<p><strong>{{ $d->entry_date->translatedFormat('j M Y') }}</strong> · {{ $d->user->name }} · <span class="meta">{{ $d->entryType->label($lang) }}</span>@if($d->title) · {{ $d->title }}@endif @if($d->content !== $d->title)<br><span style="white-space: pre-wrap">{{ \Illuminate\Support\Str::limit($d->content, 400) }}</span>@endif</p>@endforeach
     @endif
 
     @if($level >= 3)

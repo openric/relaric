@@ -29,7 +29,7 @@
         <h2>{{ __('Versions') }}</h2>
         <form method="post" action="{{ route('research.studios.writing.step', [$project, 'version', $doc->id]) }}">@csrf<label for="wv-note">{{ __('Note') }}</label> <input id="wv-note" name="note" size="40"> <button type="submit">{{ __('Keep this version') }}</button></form>
     @endif
-    @foreach($doc->versions as $v)<p class="meta">{{ __('Version :n', ['n' => $v->version_no]) }} · {{ $v->created_at->timezone(config('workspace.timezone'))->format('j M Y H:i') }} · {{ $v->createdBy?->name }}@if($v->note) · {{ $v->note }}@endif · {{ trans_choice(':count section|:count sections', count($v->snapshot['sections'] ?? []), ['count' => count($v->snapshot['sections'] ?? [])]) }}</p>@endforeach
+    @foreach($doc->versions as $v)<p class="meta">{{ __('Version :n', ['n' => $v->version_no]) }} · {{ $v->created_at->timezone(config('workspace.timezone'))->translatedFormat('j M Y H:i') }} · {{ $v->createdBy?->name }}@if($v->note) · {{ $v->note }}@endif · {{ trans_choice(':count section|:count sections', count($v->snapshot['sections'] ?? []), ['count' => count($v->snapshot['sections'] ?? [])]) }}</p>@endforeach
     @if($level >= 2)<h2>{{ __('Settings') }}</h2><form method="post" action="{{ route('research.studios.writing.step', [$project, 'doc', $doc->id]) }}">@csrf
         <label for="wd-t">{{ __('Title') }}</label> <input id="wd-t" name="title" required size="40" value="{{ $doc->title }}">
         <label for="wd-k">{{ __('Kind') }}</label> <select id="wd-k" name="doc_type">@foreach($types as $t)<option value="{{ $t->notation }}" @selected($doc->docType->notation === $t->notation)>{{ $t->label($lang) }}</option>@endforeach</select>

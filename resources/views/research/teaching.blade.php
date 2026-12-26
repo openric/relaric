@@ -6,7 +6,7 @@
     <h1>{{ __('Lectures and training') }}</h1>
     @include('research._head')
     <h2>{{ __('Lectures') }}</h2>
-    <ul>@forelse($lectures as $l)<li><a href="{{ route('research.lectures.show', $l) }}">{{ $l->title }}</a> · {{ $l->type->label($lang) }} · {{ $l->status->label($lang) }}@if($l->scheduled_at) · {{ $l->scheduled_at->timezone(config('workspace.timezone'))->format('j M Y H:i') }}@endif @if($l->user) · {{ $l->user->name }}@endif</li>@empty<li>{{ __('None.') }}</li>@endforelse</ul>
+    <ul>@forelse($lectures as $l)<li><a href="{{ route('research.lectures.show', $l) }}">{{ $l->title }}</a> · {{ $l->type->label($lang) }} · {{ $l->status->label($lang) }}@if($l->scheduled_at) · {{ $l->scheduled_at->timezone(config('workspace.timezone'))->translatedFormat('j M Y H:i') }}@endif @if($l->user) · {{ $l->user->name }}@endif</li>@empty<li>{{ __('None.') }}</li>@endforelse</ul>
     <details><summary>{{ __('Add a lecture') }}</summary><form method="post" action="{{ route('research.lectures.save') }}">@csrf
         <label for="l-title">{{ __('Title') }}</label> <input id="l-title" name="title" required size="40">
         <label for="l-type">{{ __('Kind') }}</label> <select id="l-type" name="type">@foreach($types as $c)<option value="{{ $c->notation }}" @selected($c->notation === 'standalone')>{{ $c->label($lang) }}</option>@endforeach</select>

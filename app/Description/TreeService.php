@@ -17,6 +17,7 @@ use App\Api\PublicCatalogue;
 use App\Models\RecordResource;
 use App\Models\User;
 use App\Relations\EntityKinds;
+use App\Support\Vocab;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Support\Collection;
 
@@ -81,7 +82,7 @@ class TreeService
             'id' => $unit->id,
             'parent' => $unit->parent_id,
             'title' => (string) ($this->public ? $this->public->view->label($unit) : $unit->described('title', [app()->getLocale(), 'en'])) ?: '[Untitled]',
-            'meta' => collect([$unit->level?->label(['en', 'und']), $unit->identifier])->filter()->join(', '),
+            'meta' => collect([$unit->level?->label(Vocab::languages()), $unit->identifier])->filter()->join(', '),
             'url' => $this->public ? route('discover.record', $unit->id) : route('records.show', $unit),
             // Most units have nothing inside them, which an index answers at once; only those that do ask what the public may read.
             'hasChildren' => $this->public ? RecordResource::where('parent_id', $unit->id)->whereNull('deleted_at')->exists() && $this->public->query('records')->where('e.parent_id', $unit->id)->exists()
