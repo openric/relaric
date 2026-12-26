@@ -1,6 +1,6 @@
 # RelaRiC: the 1.10 line and the road to 2.0.0
 
-**Status: approved by Dr Johan Pieterse on 23 December 2026, with `3d` kept as Preview; #54 to #63 added with his approval on 26 December 2026.** The features listed under "In scope" may be built on `relaric-2` without a separate approval for each; anything not listed still needs his yes.
+**Status: approved by Dr Johan Pieterse on 23 December 2026, with `3d` kept as Preview; #54 to #64 added with his approval on 26 December 2026.** The features listed under "In scope" may be built on `relaric-2` without a separate approval for each; anything not listed still needs his yes.
 
 This follows his decision of 23 December 2026: stop at the current version, keep `main` as the stable line, and do all new work on a branch `relaric-2` (called `next` until 23 December 2026) that is released at the end of March 2027 as RelaRiC 2.0.0.
 
@@ -33,6 +33,7 @@ Each item links to its issue on GitHub, which holds its requirements; the badge 
 | Cross-language search and reviewed translations (heratio#1852) | [#61 ![issue 61: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/61)](https://github.com/openric/relaric/issues/61) | Stretch | Needs the AI gateway (phase 17); later than 2.0.0 if it is not finished by 1 March. |
 | Listen to descriptions and transcriptions: text-to-speech (heratio#1853) | [#62 ![issue 62: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/62)](https://github.com/openric/relaric/issues/62) | Stretch | Needs a speech service behind the AI gateway; later than 2.0.0 if it is not finished by 1 March. |
 | Community and Indigenous vocabularies, ICIP-aware, building on community consent from 1.3.0 (heratio#1854) | [#63 ![issue 63: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/63)](https://github.com/openric/relaric/issues/63) | Outstanding |  |
+| Transfer offer and selection: a transferring body's manifest offered first, the archive selects item by item with reasons, only selected items are transferred, receipt checked against the selection; same offer and decision exchange format as Heratio (heratio#1855) | [#64 ![issue 64: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/64)](https://github.com/openric/relaric/issues/64) | Outstanding |  |
 | Proof for 2.0.0 and its release | [#40 ![issue 40: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/40)](https://github.com/openric/relaric/issues/40) | Outstanding | |
 
 ## 1. The 1.10 line
