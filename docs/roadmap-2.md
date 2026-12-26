@@ -1,12 +1,12 @@
 # RelaRiC: the 1.10 line and the road to 2.0.0
 
-**Status: approved by Dr Johan Pieterse on 23 December 2026, with `3d` kept as Preview.** The features listed under "In scope" may be built on `relaric-2` without a separate approval for each; anything not listed still needs his yes.
+**Status: approved by Dr Johan Pieterse on 23 December 2026, with `3d` kept as Preview; #54 to #63 added with his approval on 26 December 2026.** The features listed under "In scope" may be built on `relaric-2` without a separate approval for each; anything not listed still needs his yes.
 
 This follows his decision of 23 December 2026: stop at the current version, keep `main` as the stable line, and do all new work on a branch `relaric-2` (called `next` until 23 December 2026) that is released at the end of March 2027 as RelaRiC 2.0.0.
 
 ## Progress
 
-Each item links to its issue on GitHub, which holds its requirements; the badge shows whether the issue is open or closed now. Updated with each piece of work. **Done** items are built and tested on `relaric-2` and reach installations with 2.0.0, unless a release is named. Last updated 23 December 2026, evening.
+Each item links to its issue on GitHub, which holds its requirements; the badge shows whether the issue is open or closed now. Updated with each piece of work. **Done** items are built and tested on `relaric-2` and reach installations with 2.0.0, unless a release is named. Last updated 26 December 2026.
 
 | Item | Issue on GitHub (open or closed) | Status | Where |
 | --- | --- | --- | --- |
@@ -23,6 +23,16 @@ Each item links to its issue on GitHub, which holds its requirements; the badge 
 | A review path for the five languages translated by machine in 1.8.0 | [#37 ![issue 37: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/37)](https://github.com/openric/relaric/issues/37) | Done | `relaric-2` |
 | The assistant over large collections (after-the-freeze item 9) | [#38 ![issue 38: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/38)](https://github.com/openric/relaric/issues/38) | Done | `relaric-2` |
 | Removal of `shop` | [#39 ![issue 39: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/39)](https://github.com/openric/relaric/issues/39) | Done | `relaric-2` |
+| Functions as one entity: the file plan class, the ISDF function and the RiC activity type; a function's page lists its file plan places, records, retention and agents (Heratio parity, heratio#1845) | [#54 ![issue 54: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/54)](https://github.com/openric/relaric/issues/54) | Outstanding | |
+| Accession provenance proposed into the description: ISAD(G) 3.2.3 and 3.2.4 from the accession, confirmed by the archivist (heratio#1846) | [#55 ![issue 55: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/55)](https://github.com/openric/relaric/issues/55) | Outstanding | |
+| Places: name types of their own, a GeoNames or Wikidata match chosen by the archivist, the name in use at the time of a record (heratio#1847) | [#56 ![issue 56: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/56)](https://github.com/openric/relaric/issues/56) | Outstanding | |
+| Mandates linked rather than written: an agent's mandate text made a link to a mandate, and starter lists of legislation in the jurisdiction packs (heratio#1848) | [#57 ![issue 57: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/57)](https://github.com/openric/relaric/issues/57) | Outstanding | |
+| Declined offers and appraisal-out decisions kept as records, with outcome, reason and decision-maker, and a report of offers by outcome (heratio#1849) | [#58 ![issue 58: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/58)](https://github.com/openric/relaric/issues/58) | Outstanding | |
+| Record AI history panel, a portable evidence bundle and a stand-alone verifier, built on the signed audit log; receipt and bundle formats kept identical with Heratio, so one verifier works for both (heratio#1850) | [#59 ![issue 59: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/59)](https://github.com/openric/relaric/issues/59) | Outstanding |  |
+| Decision records: capture, classify and keep automated decisions made by other systems, with a review bundle (heratio#1851) | [#60 ![issue 60: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/60)](https://github.com/openric/relaric/issues/60) | Waiting | Whether this ships as a Heratio module, a RelaRiC module or a stand-alone product is still Dr Pieterse's open decision; nothing is built until he decides. |
+| Cross-language search and reviewed translations (heratio#1852) | [#61 ![issue 61: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/61)](https://github.com/openric/relaric/issues/61) | Stretch | Needs the AI gateway (phase 17); later than 2.0.0 if it is not finished by 1 March. |
+| Listen to descriptions and transcriptions: text-to-speech (heratio#1853) | [#62 ![issue 62: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/62)](https://github.com/openric/relaric/issues/62) | Stretch | Needs a speech service behind the AI gateway; later than 2.0.0 if it is not finished by 1 March. |
+| Community and Indigenous vocabularies, ICIP-aware, building on community consent from 1.3.0 (heratio#1854) | [#63 ![issue 63: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/63)](https://github.com/openric/relaric/issues/63) | Outstanding |  |
 | Proof for 2.0.0 and its release | [#40 ![issue 40: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/40)](https://github.com/openric/relaric/issues/40) | Outstanding | |
 
 ## 1. The 1.10 line
