@@ -1,7 +1,8 @@
 <?php
 
 // RelaRiC - a shape per kind of entity in a relationship graph, so the kinds can be told apart without
-// colour (17 Dec 2026, after JIKN ANRI's archive network). The same shapes as @openric/viewer 0.5.0 draws.
+// colour (17 Dec 2026, after JIKN ANRI's archive network). The same shapes as @openric/viewer 0.5.0 draws, and since
+// 1.10.9 its colours too.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
@@ -14,6 +15,25 @@ class Shapes
         'record' => 'round-rectangle', 'person' => 'hexagon', 'organisation' => 'ellipse', 'repository' => 'octagon',
         'place' => 'pentagon', 'date' => 'diamond', 'activity' => 'triangle', 'rule' => 'barrel', 'concept' => 'tag',
     ];
+
+    /**
+     * The colour of each RiC-O class, as @openric/viewer draws it in the moving graph (its COLOURS, viewer 0.7.1), so the
+     * picture and the moving graph agree with the graph drawing convention (openric.org/spec/graph-drawing.html).
+     */
+    public const COLOURS = [
+        'RecordSet' => '#4ecdc4', 'Record' => '#45b7d1', 'RecordPart' => '#96ceb4', 'Person' => '#dc3545', 'CorporateBody' => '#ffc107',
+        'Family' => '#e83e8c', 'Mechanism' => '#e74c3c', 'Production' => '#6f42c1', 'Accumulation' => '#5f27cd', 'Custody' => '#7d5fff',
+        'Transfer' => '#7d5fff', 'Publication' => '#7d5fff', 'Reproduction' => '#7d5fff', 'Activity' => '#6f42c1', 'Place' => '#fd7e14',
+        'Date' => '#74b816', 'DateRange' => '#74b816', 'SingleDate' => '#74b816', 'Thing' => '#20c997', 'Concept' => '#20c997',
+        'DocumentaryFormType' => '#20c997', 'CarrierType' => '#20c997', 'ContentType' => '#20c997', 'RecordState' => '#adb5bd',
+        'Language' => '#0d6efd', 'Instantiation' => '#17a2b8', 'Function' => '#6c757d', 'Rule' => '#8e44ad',
+    ];
+
+    /** A node's colour, by its RiC-O class; a class the convention does not name is grey, as in the viewer. */
+    public static function colour(array $described): string
+    {
+        return self::COLOURS[preg_replace('/^.*[:#\/]/', '', (string) $described['class'])] ?? '#6c757d';
+    }
 
     /** A node's kind in the key: an agent is a person (or family) or an organisation by its RiC-O class. */
     public static function kind(array $described): string

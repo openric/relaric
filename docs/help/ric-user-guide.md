@@ -44,7 +44,7 @@ One step out from a description, the graph also shows its dates as entities, and
 
 Select an entity, or right-click or press and hold it, for its menu: **Open** goes to its page, **Expand** draws its own relations into the same graph around it without leaving the page, and **Centre here** redraws the graph around it. A date has no page of its own, so its menu only says so. Escape closes the menu and the arrow keys move within it.
 
-The buttons at the top right of the drawing zoom in and out, fit the whole graph in view, and show it on the full screen. Without JavaScript, or with **Picture**, the same graph is drawn as a picture with the same shapes, line names and dashed lines.
+The buttons at the top right of the drawing zoom in and out, fit the whole graph in view, and show it on the full screen. Without JavaScript, or with **Picture**, the same graph is drawn as a picture with the same shapes, colours, line names and dashed lines; its key names the RiC-O class of each colour, as the moving graph's key does.
 
 For questions across the whole catalogue, such as every record created by someone who worked for a given body, the [graph explorer](/help/article/graph-explorer-user-guide) builds them without writing SPARQL, where an institution has the graph switched on.
 
