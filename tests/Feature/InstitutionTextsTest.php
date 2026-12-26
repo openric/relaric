@@ -59,7 +59,7 @@ class InstitutionTextsTest extends TestCase
         config(['workspace.demo_account.email' => 'admin@example.org']);
         $source = json_decode((string) file_get_contents(resource_path('demo/translations.json')), true);
         $pages = app(StaticPages::class);
-        $this->institution->update(['name' => 'RelaRiC Demonstration Archive', 'footer_text' => $source['en']['institution']['footer_text'], 'catalogue_introduction' => 'Written here by a person.']);
+        $this->institution->update(['name' => 'RelaRiC Demonstration Archive', 'footer_text' => str_replace("\n", "\r\n", $source['en']['institution']['footer_text']), 'catalogue_introduction' => 'Written here by a person.']);
         $this->artisan('relaric:demo:pages')->assertSuccessful();
         // Someone changes the English of one page: its translation is not added the next time.
         $about = $pages->find($this->institution, 'about');
