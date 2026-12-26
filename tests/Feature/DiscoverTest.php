@@ -349,6 +349,9 @@ class DiscoverTest extends TestCase
         $this->assertGreaterThan(0, $xpath->query('//svg[@role="group"]//polygon')->length);
         $this->assertGreaterThan(0, $xpath->query('//svg[@role="group"]//line[@stroke-dasharray]')->length);
         $this->assertGreaterThan(0, $xpath->query('//svg[@role="group"]//text[.="is associated with date"]')->length);
+        // Its colours are the moving graph's, by RiC-O class (the graph drawing convention): the date green, and the key says so.
+        $this->assertGreaterThan(0, $xpath->query('//svg[@role="group"]//polygon[@fill="#74b816"]')->length);
+        $this->assertStringContainsString('(rico:DateRange)', $xpath->query('//div[@id="graph-picture"]')->item(0)->textContent);
         // Two steps out, and the API, keep the plain graph.
         $this->get(route('discover.graph', ['records', $this->item->id, 'depth' => 2]))->assertOk()->assertDontSee('Records that share its context');
     }

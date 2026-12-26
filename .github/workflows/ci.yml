@@ -232,6 +232,14 @@ jobs:
           for i in $(seq 1 30); do curl -fsS -o /dev/null http://localhost:8090/up && break; sleep 2; done
           curl -fsS -o /dev/null http://localhost:8090/sign-in
           curl -fsS -o /dev/null http://localhost:8090/discover
+      - name: The converters run in a container of their own (#46)
+        run: |
+          dc() { docker compose -f docker/docker-compose.yml --env-file docker/.env.docker "$@"; }
+          for i in $(seq 1 30); do dc ps --status running --services | grep -qx converter && break; sleep 2; done
+          dc ps --status running --services | grep -qx converter
+          dc exec -T converter sh -c 'tr "\0" " " < /proc/1/cmdline' | grep -q 'queue:work --queue=files '
+          ! dc exec -T relaric grep -q 'queue=default,files' /etc/supervisor/conf.d/relaric.conf
+          dc exec -T converter gosu www-data php /var/www/relaric/artisan about --only=environment >/dev/null
       - name: A backup is made and its digests check
         run: |
           docker compose -f docker/docker-compose.yml --env-file docker/.env.docker exec -T relaric bin/backup --to=/backups

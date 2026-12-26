@@ -4,6 +4,7 @@
 #   cp docker/.env.docker.example docker/.env.docker      then set the three CHANGEME_ values and the names
 #   docker compose -f docker/docker-compose.yml --env-file docker/.env.docker up -d --build
 #   docker compose -f docker/docker-compose.yml --env-file docker/.env.docker logs -f relaric
+#   docker compose -f docker/docker-compose.yml --env-file docker/.env.docker logs -f converter   (the files worker)
 #
 # Restore, and a demonstration's reset, run in a separate one-off container that alone is given PostgreSQL's
 # superuser (docker/README.md, Back up and restore); the running application never holds it:
@@ -69,6 +70,24 @@ services:
       - state:/var/lib/relaric
       # Backups made and restored inside the container: a folder of the host's, so they outlive it.
       - ${RELARIC_BACKUPS:-./backups}:/backups
+    restart: unless-stopped
+
+  # The files worker in a container of its own (#46): conversions (office documents, audio and video viewing copies,
+  # normalisation, offline catalogues) never take the web container's processes or memory. It starts once the web
+  # container is healthy, so the first-boot install has run, and reads the same .env from the state volume.
+  converter:
+    image: relaric:local
+    depends_on:
+      relaric: { condition: service_healthy }
+    entrypoint: ["/bin/sh", "-c", "ln -sf /var/lib/relaric/.env /var/www/relaric/.env && exec gosu www-data php /var/www/relaric/artisan queue:work --queue=files --tries=1 --timeout=7200 --max-time=3600 --sleep=5"]
+    environment:
+      <<: *relaric-env
+    volumes:
+      - storage:/var/www/relaric/storage
+      - state:/var/lib/relaric
+    # The image's health check asks the web server, which this container does not run.
+    healthcheck:
+      disable: true
     restart: unless-stopped
 
   # Restore and the demonstration's reset, as a one-off container: the only one given PostgreSQL's superuser, which

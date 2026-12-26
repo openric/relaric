@@ -1,6 +1,6 @@
 # RelaRiC in Docker
 
-Two containers: RelaRiC (nginx, PHP 8.3-FPM, the scheduler and a queue worker, under supervisord) and PostgreSQL 16 with pgvector. Two more start only when asked for: `operations`, a one-off container for restore and a demonstration's reset, and `clamav`, the virus scanner. For a server of its own, without Docker, `bin/install` does the same from the git clone (`INSTALL.md`).
+Three containers: RelaRiC (nginx, PHP 8.3-FPM, the scheduler and the default queue worker, under supervisord), `converter` (the files worker, which runs the converters) and PostgreSQL 16 with pgvector. Two more start only when asked for: `operations`, a one-off container for restore and a demonstration's reset, and `clamav`, the virus scanner. For a server of its own, without Docker, `bin/install` does the same from the git clone (`INSTALL.md`).
 
 Version 1.0.0 was released on 15 December 2026. An archive that holds its records in RelaRiC keeps tested backups apart from the machine (Back up and restore, below), and keeps up with the releases.
 
@@ -79,6 +79,6 @@ Run artisan as `www-data` (`gosu www-data`), never as root: a file root writes u
 - **https.** The port is open on this machine only (`127.0.0.1`). For anyone else, put a proxy that gives TLS in front (nginx, Caddy, Traefik) and set `APP_URL` to the https address; secure cookies follow. Preflight waives https and secure cookies only while `APP_URL` is `http://localhost` or `http://127.0.0.1`; an `http://` address anyone else would use stops the container. `RELARIC_BIND=0.0.0.0` opens the port on every network the machine has: do that only behind a firewall, with the proxy on another machine.
 - **Mail.** Set `MAIL_MAILER=smtp` and `MAIL_*`; until then mail is logged and preflight waives it.
 - **ClamAV**, unless asked for. Without it uploads are kept as not scanned. Set `RELARIC_VIRUS_SCANNER=clamdscan` in `docker/.env.docker` and start with `dc --profile scanner up -d`: a `clamav` container runs beside RelaRiC, and every upload is streamed to it before it is kept; a file it finds a virus in, or cannot check, is refused. It fetches its signatures as it starts, which takes a few minutes the first time.
-- **The files worker without network.** On a server a systemd unit runs converters with no outside network (`INSTALL.md`, step 8). A container cannot cut one process off, so one worker runs both queues; give the container no route out if that matters.
+- **The files worker without network.** On a server a systemd unit runs converters with no outside network (`INSTALL.md`, step 8). In Docker the converters run in a container of their own, `converter`, so a long conversion never holds up the web container (from 1.10.9); it still has the network the others have, so give it no route out if that matters.
 - **LibreOffice** unless built with `WITH_OFFICE=true` (about 600 MB more); without it, office documents get no PDF copy.
 - **Fuseki, the AI gateway, single sign-on**: as on a server (`INSTALL.md`, Optional parts).

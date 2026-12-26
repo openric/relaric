@@ -44,7 +44,7 @@ One step out from a description, the graph also shows its dates as entities, and
 
 Select an entity, or right-click or press and hold it, for its menu: **Open** goes to its page, **Expand** draws its own relations into the same graph around it without leaving the page, **Centre here** redraws the graph around it, and for a record set **View in finding aid** goes to the list of what is inside it on its page. A date has no page of its own, so its menu only says so. Escape closes the menu and the arrow keys move within it.
 
-The buttons at the top right of the drawing zoom in and out, fit the whole graph in view, and show it on the full screen. Without JavaScript, or with **Picture**, the same graph is drawn as a picture with the same shapes, line names and dashed lines.
+The buttons at the top right of the drawing zoom in and out, fit the whole graph in view, and show it on the full screen. Without JavaScript, or with **Picture**, the same graph is drawn as a picture with the same shapes, colours, line names and dashed lines; its key names the RiC-O class of each colour, as the moving graph's key does.
 
 **Build a graph** (`/discover/graph`, also under Ways in and at the top of every graph) starts with an empty drawing. Find a person, an organisation, a title or a repository by the first letters of its name and press **Add**: it comes into the graph with what it is related to. Add as many as you like, expand any of them from its menu, and **Clear graph** to start again. The key under the drawing grows with what is added, and a change to 3D and back keeps it. Only what the public may see is drawn. Subjects cannot be found from its search yet; they come into the graph with the records about them.
 

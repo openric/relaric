@@ -69,11 +69,9 @@ class DemoModules extends Command
             return self::FAILURE;
         }
         $institution = Institution::findOrFail($user->institution_id);
-        if (Article::where(['institution_id' => $institution->id, 'slug' => self::FIRST])->exists()) {
-            $this->info('The module examples are there already.');
-
-            return self::SUCCESS;
-        }
+        // The marker is made inside the transaction, before the steps that follow it. A run that stopped between the two left
+        // those steps undone, so they run again; each is safe to repeat (#47).
+        $kept = Article::where(['institution_id' => $institution->id, 'slug' => self::FIRST])->exists();
         $records = RecordResource::where('institution_id', $institution->id)->whereNull('deleted_at')->orderBy('id')->limit(400)->get()
             ->filter(fn ($r) => EntityKinds::readable($user, $r))->values();
         if ($records->count() < 8) {
@@ -95,18 +93,21 @@ class DemoModules extends Command
             }
         });
         auth()->login($user);
-        DB::transaction(function () use ($user, $institution, $records) {
-            $this->repatriation($user, $records);
-            $this->heritage($user, $records);
-            $this->federation($user, $institution, $records);
-            $this->preservation($user, $institution, $records);
-            $this->site($user, $institution, $records);
-            $this->threeD($user, $institution);
-        });
+        if (! $kept) {
+            DB::transaction(function () use ($user, $institution, $records) {
+                $this->repatriation($user, $records);
+                $this->heritage($user, $records);
+                $this->federation($user, $institution, $records);
+                $this->preservation($user, $institution, $records);
+                $this->site($user, $institution, $records);
+                $this->threeD($user, $institution);
+            });
+        }
         // Made after the rest is kept: discoveries read the graph, and the catalogue is built by the queue.
         $this->scholarship($user, $institution, $records);
         $this->offline($user, $institution, $records);
-        $this->info('Added examples to every optional module. Take a new baseline (bin/demo-snapshot), or the next reset removes them.');
+        $this->info($kept ? 'The module examples were there already; the steps after them were finished.'
+            : 'Added examples to every optional module. Take a new baseline (bin/demo-snapshot), or the next reset removes them.');
 
         return self::SUCCESS;
     }
@@ -225,8 +226,12 @@ class DemoModules extends Command
 
     private function offline(User $user, Institution $institution, Collection $records): void
     {
+        $title = 'A catalogue to take to the reading circle';
+        if (OfflineCatalogue::where(['institution_id' => $institution->id, 'title' => $title])->exists()) {
+            return;
+        }
         $unit = $records->first(fn ($r) => $r->parent_id === null) ?? $records[0];
-        $catalogue = OfflineCatalogue::create(['institution_id' => $institution->id, 'user_id' => $user->id, 'title' => 'A catalogue to take to the reading circle',
+        $catalogue = OfflineCatalogue::create(['institution_id' => $institution->id, 'user_id' => $user->id, 'title' => $title,
             'mode_id' => Concept::where('iri', Builder::MODES.'read-only')->valueOrFail('id'), 'status_id' => Concept::where('iri', Builder::STATUS.'pending')->valueOrFail('id'),
             'record_resource_id' => $unit->id, 'language' => 'en', 'include_files' => false, 'include_masters' => false]);
         $job = app(JobsService::class)->create($institution->id, 'offline-catalogue', __('Offline catalogue :title', ['title' => $catalogue->title]), $user, $catalogue);

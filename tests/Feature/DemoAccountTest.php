@@ -244,6 +244,10 @@ class DemoAccountTest extends TestCase
                     FederationLoanRequest::count(), ArchivematicaJob::count(), RecordDoi::count(), IntakeFile::count(), Article::count(), Webhook::count(),
                     OfflineCatalogue::count(), LandingPage::where('owner_id', $louise->id)->count()]);
         }
+        // A run that stopped after its transaction but before its last steps is finished by the next one, once (#47).
+        OfflineCatalogue::query()->delete();
+        $this->artisan('relaric:demo:modules')->expectsOutputToContain('were there already')->assertSuccessful();
+        $this->assertSame([1, 2], [OfflineCatalogue::count(), Article::count()]);
         Mail::assertNothingOutgoing();
         Http::assertNothingSent();
         $this->assertFalse(Webhook::sole()->is_active);

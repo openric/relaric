@@ -43,7 +43,6 @@
     <script type="application/json" id="graph-data">@json($graph->subgraph(placed: true))</script>
     <style nonce="{{ \Illuminate\Support\Facades\Vite::cspNonce() }}">.graph-viewer:fullscreen { background: var(--bg, #fff); padding: 1rem; overflow: auto } .graph-viewer:fullscreen #graph-canvas { height: calc(100vh - 7rem) !important }</style>
     @php($positions = $graph->layout())
-    @php($colours = ['record' => '#10373e', 'agent' => '#8a4b08', 'repository' => '#5b3d8a', 'place' => '#2f6b2f', 'activity' => '#9b1c1c', 'concept' => '#52606d', 'instantiation' => '#52606d', 'date' => '#5c940d'])
     <div id="graph-picture">
     <svg viewBox="-520 -470 1040 940" role="group" aria-labelledby="graph-title graph-desc" style="width: 100%; max-width: 60rem; height: auto; border: 1px solid var(--line)">
         @foreach($graph->edges as $edge)
@@ -63,19 +62,18 @@
             @if($d['url'])<a href="{{ $d['url'] }}">@endif
                 <g>
                     <title>{{ $d['label'] }} ({{ $d['class'] }})</title>
-                    {!! \App\Discovery\Shapes::svg(\App\Discovery\Shapes::KINDS[\App\Discovery\Shapes::kind($d)], $p['x'], $p['y'], $r, 'fill="'.e($colours[$d['kind']] ?? '#52606d').'"'.(isset($graph->context[$iri]) ? ' fill-opacity=".25" stroke="currentColor" stroke-dasharray="3 2"' : '')) !!}
+                    {!! \App\Discovery\Shapes::svg(\App\Discovery\Shapes::KINDS[\App\Discovery\Shapes::kind($d)], $p['x'], $p['y'], $r, 'fill="'.e(\App\Discovery\Shapes::colour($d)).'"'.(isset($graph->context[$iri]) ? ' fill-opacity=".25" stroke="currentColor" stroke-dasharray="3 2"' : ' stroke="currentColor" stroke-width=".5"')) !!}
                     <text x="{{ round($p['x'], 1) }}" y="{{ round($p['y'] + $r + 15, 1) }}" text-anchor="middle" font-size="{{ $node['depth'] === 0 ? 15 : 12 }}" fill="currentColor">{{ \Illuminate\Support\Str::limit($d['label'], 30) }}</text>
                 </g>
             @if($d['url'])</a>@endif
         @endforeach
     </svg>
-    @php($kindsHere = collect(array_keys($graph->nodes))->map(fn ($iri) => \App\Discovery\Shapes::kind($graph->describe($iri)))->unique())
+    {{-- One entry for each kind and class on the picture: its shape by kind, its colour by class, as the moving graph's key. --}}
+    @php($marks = collect(array_keys($graph->nodes))->map(fn ($iri) => $graph->describe($iri))->map(fn ($d) => ['kind' => \App\Discovery\Shapes::kind($d), 'class' => $d['class'], 'colour' => \App\Discovery\Shapes::colour($d)])->unique(fn ($m) => $m['kind'].' '.$m['class'])->sortBy(fn ($m) => array_search($m['kind'], array_keys(\App\Discovery\Shapes::KINDS))))
     @php($keyNames = ['record' => __('units of description'), 'person' => __('people and families'), 'organisation' => __('organisations'), 'repository' => __('repositories'), 'place' => __('places'), 'date' => __('dates'), 'activity' => __('activities'), 'rule' => __('rules'), 'concept' => __('subjects')])
-    @php($keyColours = ['record' => $colours['record'], 'person' => $colours['agent'], 'organisation' => $colours['agent'], 'repository' => $colours['repository'], 'place' => $colours['place'], 'date' => $colours['date'], 'activity' => $colours['activity'], 'rule' => $colours['concept'], 'concept' => $colours['concept']])
     <p class="meta">{{ __('Key:') }}
-        @foreach(array_keys(\App\Discovery\Shapes::KINDS) as $key)
-            @continue(! $kindsHere->contains($key))
-            <span style="white-space: nowrap; margin-right: .6rem"><svg width="14" height="14" aria-hidden="true" focusable="false" style="vertical-align: middle">{!! \App\Discovery\Shapes::svg(\App\Discovery\Shapes::KINDS[$key], 7, 7, 6, 'fill="'.e($keyColours[$key]).'" stroke="currentColor" stroke-width=".5"') !!}</svg> {{ $keyNames[$key] }}</span>
+        @foreach($marks as $m)
+            <span style="white-space: nowrap; margin-right: .6rem"><svg width="14" height="14" aria-hidden="true" focusable="false" style="vertical-align: middle">{!! \App\Discovery\Shapes::svg(\App\Discovery\Shapes::KINDS[$m['kind']], 7, 7, 6, 'fill="'.e($m['colour']).'" stroke="currentColor" stroke-width=".5"') !!}</svg> {{ $keyNames[$m['kind']] }} ({{ $m['class'] }})</span>
         @endforeach
         @if($graph->shared)<span style="white-space: nowrap"><svg width="22" height="10" aria-hidden="true" focusable="false" style="vertical-align: middle"><line x1="1" y1="5" x2="21" y2="5" stroke="currentColor" stroke-dasharray="4 3"></line></svg> {{ __('shares a creator, holder, place or date') }}</span>@endif</p>
     </div>
