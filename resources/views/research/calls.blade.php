@@ -10,7 +10,7 @@
     @error('research')<p class="error" role="alert">{{ $message }}</p>@enderror
     @forelse($calls as $c)
         <p>@if($c->url)<a href="{{ $c->url }}" rel="noopener noreferrer">{{ $c->title }}</a>@else<strong>{{ $c->title }}</strong>@endif · {{ $c->funder }} · {{ $c->status->label($lang) }}
-            @if($c->deadline) · {{ __('Closes :date', ['date' => $c->deadline->format('j M Y')]) }}@if($c->deadline->isPast()) ({{ __('closed') }})@endif @endif
+            @if($c->deadline) · {{ __('Closes :date', ['date' => $c->deadline->translatedFormat('j M Y')]) }}@if($c->deadline->isPast()) ({{ __('closed') }})@endif @endif
             @if($c->project) · <a href="{{ route('research.funding', $c->project) }}">{{ $c->project->title }}</a>@endif</p>
         <details><summary>{{ __('Change') }}</summary><form method="post" action="{{ route('research.calls.save', $c) }}">@csrf {!! $fields($c, 'c'.$loop->index) !!}<button type="submit">{{ __('Save') }}</button></form>
             <form method="post" action="{{ route('research.calls.remove', $c) }}">@csrf<button type="submit">{{ __('Remove') }}</button></form></details>

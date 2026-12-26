@@ -4,6 +4,6 @@
 @section('content')
     <h1>{{ __('Certificate :number', ['number' => $certificate->certificate_no]) }}</h1>
     <p>{{ __(':name completed :course with :score% on :date.', ['name' => $certificate->enrolment->learner_name, 'course' => $certificate->enrolment->course->title,
-        'score' => $certificate->score, 'date' => $certificate->issued_at->timezone(config('workspace.timezone'))->format('j F Y')]) }}</p>
+        'score' => $certificate->score, 'date' => $certificate->issued_at->timezone(config('workspace.timezone'))->translatedFormat('j F Y')]) }}</p>
     <p class="meta">{{ \App\Models\Institution::find($certificate->enrolment->course->institution_id)?->name }}</p>
 @endsection

@@ -2,9 +2,9 @@
 <h2>{{ __('Discussions') }}</h2>
 @forelse($discussions as $d)
     <article style="border-top: 1px solid var(--line); padding: .3rem 0">
-        <p>@if($d->is_pinned)<strong>{{ __('Pinned') }}</strong> · @endif @if($d->subject)<strong>{{ $d->subject }}</strong> · @endif<span class="meta">{{ $d->user?->name }} · {{ $d->created_at->timezone(config('workspace.timezone'))->format('j M Y H:i') }}@if($d->is_resolved) · {{ __('resolved') }}@endif</span></p>
+        <p>@if($d->is_pinned)<strong>{{ __('Pinned') }}</strong> · @endif @if($d->subject)<strong>{{ $d->subject }}</strong> · @endif<span class="meta">{{ $d->user?->name }} · {{ $d->created_at->timezone(config('workspace.timezone'))->translatedFormat('j M Y H:i') }}@if($d->is_resolved) · {{ __('resolved') }}@endif</span></p>
         <p style="white-space: pre-wrap">{{ $d->content }}</p>
-        @foreach($d->replies as $r)<p style="margin-left: 1.5rem"><span class="meta">{{ $r->user?->name }} · {{ $r->created_at->timezone(config('workspace.timezone'))->format('j M Y H:i') }}</span><br><span style="white-space: pre-wrap">{{ $r->content }}</span>
+        @foreach($d->replies as $r)<p style="margin-left: 1.5rem"><span class="meta">{{ $r->user?->name }} · {{ $r->created_at->timezone(config('workspace.timezone'))->translatedFormat('j M Y H:i') }}</span><br><span style="white-space: pre-wrap">{{ $r->content }}</span>
             @if($talk >= 3 || $r->user_id === auth()->id())<form method="post" action="{{ route('research.discussions.step', [$r, 'delete']) }}" style="display: inline">@csrf<button type="submit">{{ __('Delete') }}</button></form>@endif</p>@endforeach
         @if($talk >= 2)
             <details style="margin-left: 1.5rem"><summary>{{ __('Reply') }}</summary><form method="post" action="{{ route('research.discussions.store', [$homeKind, $home->id]) }}">@csrf<input type="hidden" name="parent_id" value="{{ $d->id }}">

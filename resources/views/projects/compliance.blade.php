@@ -18,7 +18,7 @@
     <ul>@foreach($pack['included'] as $name => $i)<li>{{ $name }}: {{ $i['what'] }} ({{ $i['count'] }})</li>@endforeach</ul>
     @if($pack['omitted'])<p>{{ __('Not included:') }}</p><ul>@foreach($pack['omitted'] as $o)<li>{{ $o }}</li>@endforeach</ul>@endif
     <form method="post" action="{{ route('research.replication', $project) }}">@csrf<button type="submit">{{ __('Build and download the pack') }}</button></form>
-    @if($builds->isNotEmpty())<p class="meta">{{ __('Built before') }}:</p><ul class="meta">@foreach($builds as $b)<li>{{ $b->built_at->timezone($tz)->format('j M Y H:i') }} {{ __('by :name', ['name' => $b->builtBy?->name ?? '-']) }} · SHA-256 <code>{{ $b->sha256 }}</code> · {{ number_format($b->size_bytes / 1024, 1) }} KB</li>@endforeach</ul>@endif
+    @if($builds->isNotEmpty())<p class="meta">{{ __('Built before') }}:</p><ul class="meta">@foreach($builds as $b)<li>{{ $b->built_at->timezone($tz)->translatedFormat('j M Y H:i') }} {{ __('by :name', ['name' => $b->builtBy?->name ?? '-']) }} · SHA-256 <code>{{ $b->sha256 }}</code> · {{ number_format($b->size_bytes / 1024, 1) }} KB</li>@endforeach</ul>@endif
 
     <h2>{{ __('DOIs') }}</h2>
     @forelse($dois as $d)

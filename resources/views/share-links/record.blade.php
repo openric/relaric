@@ -3,7 +3,7 @@
 @section('title', $view->label($unit) ?? __('Shared record'))
 @section('content')
     @php($lang = \App\Support\Vocab::languages())
-    <p class="meta">{{ __('Shared with you by :institution until :date.', ['institution' => \App\Models\Institution::find($unit->institution_id)?->name, 'date' => $link->expires_at->format('j F Y')]) }}</p>
+    <p class="meta">{{ __('Shared with you by :institution until :date.', ['institution' => \App\Models\Institution::find($unit->institution_id)?->name, 'date' => $link->expires_at->translatedFormat('j F Y')]) }}</p>
     <h1>{{ $view->label($unit) }}</h1>
     <dl>
         @if($code = $unit->referenceCode())<dt>{{ __('Reference code') }}</dt><dd>{{ $code }}</dd>@endif

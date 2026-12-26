@@ -13,7 +13,7 @@
         <form method="post" action="{{ route('research.register') }}" enctype="multipart/form-data">@csrf @include('research._fields', ['r' => $researcher])<button type="submit">{{ __('Register') }}</button></form>
     @else
         <p><strong>{{ $researcher->status->label($lang) }}</strong>@if($researcher->type) · {{ $researcher->type->name }}@endif
-            @if($researcher->expires_on) · {{ __('until :date', ['date' => $researcher->expires_on->format('j F Y')]) }}@endif
+            @if($researcher->expires_on) · {{ __('until :date', ['date' => $researcher->expires_on->translatedFormat('j F Y')]) }}@endif
             @if($researcher->card_number) · {{ __('reader\'s card :card', ['card' => $researcher->card_number]) }}@endif</p>
         @if($researcher->status->notation === 'pending')<p>{{ __('The reading room will review your registration.') }}</p>@endif
         @if($researcher->status->notation === 'suspended')<p class="error">{{ __('Your registration is suspended: :reason', ['reason' => $researcher->rejection_reason]) }}</p>@endif
@@ -31,10 +31,10 @@
         </details>
         <h2>{{ __('ORCID') }}</h2>
         @if($orcidLink)
-            <p>{{ __('Linked to :orcid by signing in at ORCID on :date.', ['orcid' => $orcidLink->orcid, 'date' => $orcidLink->linked_at->format('j F Y')]) }} <a href="https://orcid.org/{{ $orcidLink->orcid }}" rel="noopener noreferrer">https://orcid.org/{{ $orcidLink->orcid }}</a></p>
+            <p>{{ __('Linked to :orcid by signing in at ORCID on :date.', ['orcid' => $orcidLink->orcid, 'date' => $orcidLink->linked_at->translatedFormat('j F Y')]) }} <a href="https://orcid.org/{{ $orcidLink->orcid }}" rel="noopener noreferrer">https://orcid.org/{{ $orcidLink->orcid }}</a></p>
             <form method="post" action="{{ route('research.orcid.step', 'pull') }}" style="display: inline">@csrf<button type="submit">{{ __('Read my works from ORCID') }}</button></form>
             <form method="post" action="{{ route('research.orcid.step', 'unlink') }}" style="display: inline">@csrf<button type="submit">{{ __('Unlink') }}</button></form>
-            @if($orcidLink->works)<p class="meta">{{ __('Works on ORCID, read :date', ['date' => $orcidLink->works_pulled_at?->format('j F Y')]) }}</p>
+            @if($orcidLink->works)<p class="meta">{{ __('Works on ORCID, read :date', ['date' => $orcidLink->works_pulled_at?->translatedFormat('j F Y')]) }}</p>
                 <ul>@foreach($orcidLink->works as $w)<li>{{ $w['title'] }}@if($w['year']) ({{ $w['year'] }})@endif @if($w['doi']) <a href="https://doi.org/{{ $w['doi'] }}" rel="noopener noreferrer">{{ $w['doi'] }}</a>@endif</li>@endforeach</ul>@endif
         @elseif($orcidReady)
             <form method="post" action="{{ route('research.orcid.step', 'link') }}">@csrf<button type="submit">{{ __('Link my ORCID iD by signing in at ORCID') }}</button></form>

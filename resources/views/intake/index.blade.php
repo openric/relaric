@@ -13,7 +13,7 @@
     <h2>{{ __('Watched folders') }}</h2>
     @forelse($folders as $f)
         <details><summary>{{ $f->label }} · <code>{{ $f->path }}</code> · @if($f->is_enabled){{ __('watched') }}@else<strong>{{ __('not watched') }}</strong>@endif
-            @if($f->last_scan_at) · <span class="meta">{{ $f->last_scan_at->timezone($tz)->format('j M Y H:i') }}: {{ $f->last_status }} ({{ __(':count in all', ['count' => $f->files_taken]) }})</span>@endif</summary>
+            @if($f->last_scan_at) · <span class="meta">{{ $f->last_scan_at->timezone($tz)->translatedFormat('j M Y H:i') }}: {{ $f->last_status }} ({{ __(':count in all', ['count' => $f->files_taken]) }})</span>@endif</summary>
             <form method="post" action="{{ route('intake.update', $f) }}">@csrf @include('intake._folder-fields', ['f' => $f, 'x' => 'f'.$loop->index])<button type="submit">{{ __('Save') }}</button></form>
             <form method="post" action="{{ route('intake.run', $f) }}">@csrf<button type="submit">{{ __('Look in it now') }}</button></form></details>
     @empty<p>{{ __('None yet.') }}</p>@endforelse

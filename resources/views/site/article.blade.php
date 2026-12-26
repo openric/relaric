@@ -6,7 +6,7 @@
     <article class="site-text">
         <p class="meta"><a href="{{ route('site.articles-public') }}">{{ __('Articles') }}</a>@if($article->article_group) · <a href="{{ route('site.articles-public', ['group' => $article->article_group]) }}">{{ $article->article_group }}</a>@endif</p>
         <h1>{{ $article->title }}</h1>
-        <p class="meta">{{ ($article->published_at ?? $article->created_at)->format('j F Y') }}@if($article->author) · {{ $article->author }}@endif</p>
+        <p class="meta">{{ ($article->published_at ?? $article->created_at)->translatedFormat('j F Y') }}@if($article->author) · {{ $article->author }}@endif</p>
         @if($article->cover)<img src="{{ route('site.file', $article->cover) }}" alt="" style="max-width: 100%; border-radius: var(--radius)">@endif
         {!! $html !!}
         @if($attachments->isNotEmpty())
@@ -29,7 +29,7 @@
             <h2 id="comments-h">{{ __('Comments') }}</h2>
             @if(session('comment_success'))<p role="status">{{ session('comment_success') }}</p>@endif
             @if(session('comment_error'))<p class="error" role="alert">{{ session('comment_error') }}</p>@endif
-            @forelse($comments as $c)<div style="margin: .8rem 0"><strong>{{ $c->author_name ?? __('Anonymous') }}</strong> <span class="meta">{{ $c->created_at->format('j M Y H:i') }}</span><p style="white-space: pre-line; margin: .2rem 0">{{ $c->body }}</p></div>
+            @forelse($comments as $c)<div style="margin: .8rem 0"><strong>{{ $c->author_name ?? __('Anonymous') }}</strong> <span class="meta">{{ $c->created_at->translatedFormat('j M Y H:i') }}</span><p style="white-space: pre-line; margin: .2rem 0">{{ $c->body }}</p></div>
             @empty<p class="meta">{{ __('No comments yet.') }}</p>@endforelse
             <form method="post" action="{{ route('site.article.comment', $article->slug) }}">@csrf
                 <label for="cn">{{ __('Your name (optional)') }}</label><input id="cn" name="author_name" maxlength="150" value="{{ old('author_name') }}">

@@ -11,7 +11,7 @@
     @error('research')<p class="error" role="alert">{{ $message }}</p>@enderror
     @if($errors->any() && ! $errors->has('research'))<p class="error" role="alert">{{ $errors->first() }}</p>@endif
     <p>{{ $project->projectType->label($lang) }} · {{ $project->status->label($lang) }} · {{ $project->visibility->label($lang) }} · {{ __('Owner') }}: {{ $project->owner->name }}
-        @if($project->start_date) · {{ $project->start_date->format('j M Y') }}@if($project->expected_end_date) - {{ $project->expected_end_date->format('j M Y') }}@endif @endif</p>
+        @if($project->start_date) · {{ $project->start_date->translatedFormat('j M Y') }}@if($project->expected_end_date) - {{ $project->expected_end_date->translatedFormat('j M Y') }}@endif @endif</p>
     @if($project->description)<p style="white-space: pre-wrap">{{ $project->description }}</p>@endif
     <p class="meta">@foreach(['affiliation' => 'Institution', 'supervisor' => 'Supervisor', 'funding_source' => 'Funding source', 'grant_number' => 'Grant number', 'ethics_approval' => 'Ethics approval'] as $f => $l)@if($project->{$f}){{ __($l) }}: {{ $project->{$f} }} · @endif @endforeach
         {{ __('Milestones') }}: {{ __(':progress% done', ['progress' => $summary['milestones']['progress']]) }}@if($summary['milestones']['overdue']), {{ trans_choice(':count overdue|:count overdue', $summary['milestones']['overdue'], ['count' => $summary['milestones']['overdue']]) }}@endif</p>
@@ -61,9 +61,9 @@
     @forelse($project->milestones as $m)
         <section style="border-top: 1px solid var(--line); padding: .3rem 0">
             <p><strong>{{ $m->title }}</strong> · {{ $m->milestoneType->label($lang) }} · {{ $m->status->label($lang) }} · {{ $m->progress_pct }}%
-                @if($m->due_date) · {{ __('due :date', ['date' => $m->due_date->format('j M Y')]) }}@endif
+                @if($m->due_date) · {{ __('due :date', ['date' => $m->due_date->translatedFormat('j M Y')]) }}@endif
                 @if($service->isOverdue($m)) · <strong class="error">{{ __('overdue') }}</strong>@elseif($service->isDueSoon($m)) · <strong>{{ __('due soon') }}</strong>@endif
-                @if($m->completed_date) · {{ __('completed :date', ['date' => $m->completed_date->format('j M Y')]) }}@if($m->completedBy) ({{ $m->completedBy->name }})@endif @endif</p>
+                @if($m->completed_date) · {{ __('completed :date', ['date' => $m->completed_date->translatedFormat('j M Y')]) }}@if($m->completedBy) ({{ $m->completedBy->name }})@endif @endif</p>
             @if($m->deliverable)<p class="meta">{{ __('Deliverable') }}: {{ $m->deliverable }}</p>@endif
             @if($m->description)<p style="white-space: pre-wrap">{{ $m->description }}</p>@endif
             @if($level >= 2)<details><summary>{{ __('Change') }}</summary><form method="post" action="{{ route('research.projects.milestones', [$project, $m]) }}">@csrf @include('projects._milestone-fields', ['m' => $m, 'x' => 'pm'.$loop->index])<button type="submit">{{ __('Save') }}</button></form>
@@ -76,7 +76,7 @@
     @forelse($project->teamMembers as $t)
         <section style="border-top: 1px solid var(--line); padding: .3rem 0">
             <p>@if($t->is_lead)<strong>{{ $t->person_name }}</strong>@else{{ $t->person_name }}@endif · {{ $t->role->label($lang) }} · <span class="meta">{{ $t->status->label($lang) }}</span>@if($t->affiliation) · {{ $t->affiliation }}@endif
-                @if($t->orcid) · <a href="https://orcid.org/{{ $t->orcid }}" rel="noopener noreferrer">ORCID {{ $t->orcid }}</a>@endif @if($t->start_date) · {{ $t->start_date->format('j M Y') }}@if($t->end_date) - {{ $t->end_date->format('j M Y') }}@endif @endif</p>
+                @if($t->orcid) · <a href="https://orcid.org/{{ $t->orcid }}" rel="noopener noreferrer">ORCID {{ $t->orcid }}</a>@endif @if($t->start_date) · {{ $t->start_date->translatedFormat('j M Y') }}@if($t->end_date) - {{ $t->end_date->translatedFormat('j M Y') }}@endif @endif</p>
             @if($t->contribution_note)<p style="white-space: pre-wrap">{{ $t->contribution_note }}</p>@endif
             @if($level >= 2)<details><summary>{{ __('Change') }}</summary><form method="post" action="{{ route('research.projects.team', [$project, $t]) }}">@csrf @include('projects._team-fields', ['m' => $t, 'x' => 'pt'.$loop->index])<button type="submit">{{ __('Save') }}</button></form>
                 @if($may($t->created_by_id))<form method="post" action="{{ route('research.projects.part.remove', ['team', $t->id]) }}">@csrf<button type="submit">{{ __('Remove') }}</button></form>@endif</details>@endif
@@ -89,7 +89,7 @@
         @php($url = \App\Research\Projects::outputUrl($o))
         <section style="border-top: 1px solid var(--line); padding: .3rem 0">
             <p>@if($url)<a href="{{ $url }}" rel="noopener noreferrer">{{ $o->title }}</a>@else<strong>{{ $o->title }}</strong>@endif · {{ $o->outputType->label($lang) }} · {{ $o->status->label($lang) }}
-                @if($o->authors) · {{ $o->authors }}@endif @if($o->venue) · <em>{{ $o->venue }}</em>@endif @if($o->output_date) · {{ $o->output_date->format('j M Y') }}@endif
+                @if($o->authors) · {{ $o->authors }}@endif @if($o->venue) · <em>{{ $o->venue }}</em>@endif @if($o->output_date) · {{ $o->output_date->translatedFormat('j M Y') }}@endif
                 @if($o->identifier) · {{ $o->identifierType?->label($lang) }} {{ $o->identifier }}@endif</p>
             @if($o->notes)<p style="white-space: pre-wrap">{{ $o->notes }}</p>@endif
             @if($level >= 2 && $url)<form method="post" action="{{ route('research.orcid.push', $o) }}" style="display: inline">@csrf<button type="submit">{{ __('Add to my ORCID record') }}</button></form>@endif
@@ -113,7 +113,7 @@
     <h2>{{ __('Comments on the evidence') }}</h2>
     <div id="pj-comments">
     @forelse($project->evidenceComments->whereNull('parent_id') as $c)
-        <p><span class="meta">{{ $c->author?->name }} · {{ $c->created_at->timezone($tz)->format('j M Y H:i') }}@if($c->collection) · {{ $c->collection->name }}@endif @if($c->is_resolved) · {{ __('resolved') }}@endif</span><br><span style="white-space: pre-wrap">{{ $c->body }}</span>
+        <p><span class="meta">{{ $c->author?->name }} · {{ $c->created_at->timezone($tz)->translatedFormat('j M Y H:i') }}@if($c->collection) · {{ $c->collection->name }}@endif @if($c->is_resolved) · {{ __('resolved') }}@endif</span><br><span style="white-space: pre-wrap">{{ $c->body }}</span>
             @if($talk >= 3 || $c->author_id === $user->id)<form method="post" action="{{ route('research.projects.evidence-comments.resolve', $c) }}" style="display: inline">@csrf<button type="submit">{{ $c->is_resolved ? __('Open again') : __('Resolve') }}</button></form>@endif</p>
         @foreach($project->evidenceComments->where('parent_id', $c->id) as $r)<p style="margin-left: 1.5rem"><span class="meta">{{ $r->author?->name }}</span> {{ $r->body }}</p>@endforeach
     @empty<p>{{ __('None.') }}</p>@endforelse
@@ -125,7 +125,7 @@
     @endif
 
     <h2>{{ __('Activity') }}</h2>
-    @forelse($activity as $a)<p class="meta">{{ $a->created_at->timezone($tz)->format('j M Y H:i') }} · {{ $a->user?->name }} · {{ $a->activityType->label($lang) }}@if($a->entity_title): {{ $a->entity_title }}@endif</p>
+    @forelse($activity as $a)<p class="meta">{{ $a->created_at->timezone($tz)->translatedFormat('j M Y H:i') }} · {{ $a->user?->name }} · {{ $a->activityType->label($lang) }}@if($a->entity_title): {{ $a->entity_title }}@endif</p>
     @empty<p>{{ __('None.') }}</p>@endforelse
 
     @if($level >= 3)

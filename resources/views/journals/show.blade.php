@@ -24,7 +24,7 @@
     @endif
     <h2>{{ __('Contents') }}</h2>
     @forelse($contents as $part)
-        <h3>@if($part['issue']){{ trim(collect([$part['issue']->volume ? __('Volume :v', ['v' => $part['issue']->volume]) : null, $part['issue']->number ? __('Number :n', ['n' => $part['issue']->number]) : null, $part['issue']->title])->filter()->implode(', ')) }} <span class="meta">{{ $part['issue']->status->label($lang) }}@if($part['issue']->issue_date) · {{ $part['issue']->issue_date->format('j M Y') }}@endif</span>@else{{ __('Not yet in an issue') }}@endif</h3>
+        <h3>@if($part['issue']){{ trim(collect([$part['issue']->volume ? __('Volume :v', ['v' => $part['issue']->volume]) : null, $part['issue']->number ? __('Number :n', ['n' => $part['issue']->number]) : null, $part['issue']->title])->filter()->implode(', ')) }} <span class="meta">{{ $part['issue']->status->label($lang) }}@if($part['issue']->issue_date) · {{ $part['issue']->issue_date->translatedFormat('j M Y') }}@endif</span>@else{{ __('Not yet in an issue') }}@endif</h3>
         @foreach($part['articles'] as $a)<p><a href="{{ route('research.journals.show', [$journal, 'article' => $a->id]) }}">{{ $a->title }}</a> <span class="meta">{{ $a->authors }} · {{ $a->status->label($lang) }}</span></p>@endforeach
         @if($edit && $part['issue'])<form method="post" action="{{ route('research.journals.remove', ['issues', $part['issue']->id]) }}">@csrf<button type="submit">{{ __('Remove the issue') }}</button></form>@endif
     @empty<p>{{ __('None.') }}</p>@endforelse

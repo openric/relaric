@@ -3,7 +3,7 @@
 @section('title', __('Withdrawn'))
 @section('content')
     <h1>{{ $deprecation->name ?? __('Withdrawn') }}</h1>
-    <p>{{ __('This description was withdrawn on :date.', ['date' => $deprecation->deprecated_at->format('j F Y')]) }} @if($deprecation->reason){{ $deprecation->reason }}@endif</p>
+    <p>{{ __('This description was withdrawn on :date.', ['date' => $deprecation->deprecated_at->translatedFormat('j F Y')]) }} @if($deprecation->reason){{ $deprecation->reason }}@endif</p>
     @if($deprecation->replaced_by_iri)
         <p>{{ __('It is replaced by') }} <a href="{{ $deprecation->replaced_by_iri }}">{{ $deprecation->replaced_by_iri }}</a>.</p>
     @endif

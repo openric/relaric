@@ -8,7 +8,7 @@
     <p>@foreach($types as $t)@if($counts[$t->notation] ?? 0)<a href="{{ route('research.reasoning.decisions', [$project, 'type' => $t->notation]) }}">{{ $t->label($lang) }}</a> {{ $counts[$t->notation] }} · @endif @endforeach <a href="{{ route('research.reasoning.decisions', $project) }}">{{ __('All') }}</a></p>
     @forelse($decisions as $d)
         <section style="border-top: 1px solid var(--line); padding: .3rem 0">
-            <p><strong>{{ $d->summary }}</strong> <span class="meta">{{ $d->decisionType->label($lang) }} · {{ $d->decided_by }} · {{ $d->decided_at?->timezone(config('workspace.timezone'))->format('j M Y') }}@if($d->related_ref) · {{ $d->related_ref }}@endif</span></p>
+            <p><strong>{{ $d->summary }}</strong> <span class="meta">{{ $d->decisionType->label($lang) }} · {{ $d->decided_by }} · {{ $d->decided_at?->timezone(config('workspace.timezone'))->translatedFormat('j M Y') }}@if($d->related_ref) · {{ $d->related_ref }}@endif</span></p>
             @if($d->reason)<p style="white-space: pre-wrap">{{ $d->reason }}</p>@endif
             @if($level >= 2)<details><summary>{{ __('Change') }}</summary><form method="post" action="{{ route('research.reasoning.decisions.save', [$project, $d]) }}">@csrf @include('reasoning._decision-fields', ['d' => $d, 'x' => 'dd'.$loop->index])<button type="submit">{{ __('Save') }}</button></form>
                 @if($level >= 3 || $d->created_by_id === auth()->id())<form method="post" action="{{ route('research.reasoning.decisions.delete', $d) }}">@csrf<button type="submit">{{ __('Delete') }}</button></form>@endif</details>@endif

@@ -24,5 +24,5 @@
         <label for="o-from">{{ __('From') }}</label> <input id="o-from" name="date_from" type="date"> <label for="o-to">{{ __('To') }}</label> <input id="o-to" name="date_to" type="date">
         <label for="o-max">{{ __('At most this many uses') }}</label> <input id="o-max" name="max_uses" type="number" min="1" style="width: 5rem"><br>
         <label for="o-note">{{ __('Note') }}</label> <input id="o-note" name="note" size="60"> <button type="submit">{{ __('Add') }}</button></form>
-    @if($decisions->isNotEmpty())<h2>{{ __('Decisions') }}</h2><ul class="meta">@foreach($decisions as $d)<li>{{ $d->evaluated_at->timezone(config('workspace.timezone'))->format('j M Y H:i') }} · {{ $d->user?->name ?? __('the public') }} · {{ $d->action->label($lang) }} · {{ $d->permitted ? __('permitted') : __('denied') }} · {{ $d->rationale }}</li>@endforeach</ul>@endif
+    @if($decisions->isNotEmpty())<h2>{{ __('Decisions') }}</h2><ul class="meta">@foreach($decisions as $d)<li>{{ $d->evaluated_at->timezone(config('workspace.timezone'))->translatedFormat('j M Y H:i') }} · {{ $d->user?->name ?? __('the public') }} · {{ $d->action->label($lang) }} · {{ $d->permitted ? __('permitted') : __('denied') }} · {{ $d->rationale }}</li>@endforeach</ul>@endif
 @endsection

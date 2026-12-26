@@ -12,7 +12,7 @@
     <p>@foreach(['inbox' => __('In the inbox'), 'triaged' => __('Sorted'), 'archived' => __('Archived')] as $s => $l)<a href="{{ route('research.inbox', ['status' => $s]) }}" @if($status === $s) aria-current="page" @endif>{{ $l }} ({{ $counts[$s] ?? 0 }})</a>@if(! $loop->last) · @endif @endforeach</p>
     @forelse($items as $item)
         <article style="border-top: 1px solid var(--line); padding: .3rem 0">
-            <p><strong>{{ $item->title ?? $item->kind->label($lang) }}</strong> <span class="meta">{{ $item->kind->label($lang) }} · {{ $item->origin->label($lang) }} · {{ $item->created_at->timezone(config('workspace.timezone'))->format('j M Y H:i') }}@if($item->project) · <a href="{{ route('research.projects.show', $item->project) }}">{{ $item->project->title }}</a>@endif</span></p>
+            <p><strong>{{ $item->title ?? $item->kind->label($lang) }}</strong> <span class="meta">{{ $item->kind->label($lang) }} · {{ $item->origin->label($lang) }} · {{ $item->created_at->timezone(config('workspace.timezone'))->translatedFormat('j M Y H:i') }}@if($item->project) · <a href="{{ route('research.projects.show', $item->project) }}">{{ $item->project->title }}</a>@endif</span></p>
             @if($item->body)<p style="white-space: pre-wrap">{{ $item->body }}</p>@endif
             @if($item->source_url)<p><a href="{{ $item->source_url }}" rel="noopener noreferrer">{{ $item->source_url }}</a></p>@endif
             @if($item->file)<p>{{ __('File') }}: {{ $item->file->original_name }}</p>@endif

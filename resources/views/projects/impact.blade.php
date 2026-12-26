@@ -8,7 +8,7 @@
     @if(session()->has('raised'))<p role="status">{{ trans_choice(':count new sign found.|:count new signs found.', session('raised'), ['count' => session('raised')]) }}</p>@endif
     <p class="meta">{{ trans_choice(':count citation|:count citations', $counts['citations'], ['count' => $counts['citations']]) }}
         @foreach($types as $t)@if(($counts['by_type'][$t->notation] ?? 0) && $t->notation !== 'citation') · {{ $t->label($lang) }}: {{ $counts['by_type'][$t->notation] }}@endif @endforeach
-        @if($counts['last_scan']) · {{ __('Last found :date', ['date' => \Illuminate\Support\Carbon::parse($counts['last_scan'])->timezone(config('workspace.timezone'))->format('j M Y H:i')]) }}@endif</p>
+        @if($counts['last_scan']) · {{ __('Last found :date', ['date' => \Illuminate\Support\Carbon::parse($counts['last_scan'])->timezone(config('workspace.timezone'))->translatedFormat('j M Y H:i')]) }}@endif</p>
     @if($dois)
         <p>{{ __('Published outputs looked up') }}: @foreach($dois as $doi => $o)<a href="https://doi.org/{{ $doi }}" rel="noopener noreferrer">{{ $doi }}</a>@if($o) ({{ $o->title }})@endif @if(! $loop->last), @endif @endforeach</p>
         @if($level >= 2)<form method="post" action="{{ route('research.impact.step', [$project, 'scan']) }}">@csrf<button type="submit">{{ __('Look in OpenAlex and Crossref now') }}</button></form>@endif
@@ -19,7 +19,7 @@
         @forelse($signals as $s)
             <li>{{ $s->signalType->label($lang) }}: @if($s->url)<a href="{{ $s->url }}" rel="noopener noreferrer">{{ $s->title }}</a>@else{{ $s->title }}@endif
                 @if($s->source !== 'openalex-summary' && $s->detail) - {{ $s->detail }}@endif @if($s->output) ({{ $s->output->title }})@endif
-                <span class="meta">{{ $s->source === 'manual' ? __('recorded by hand') : ($s->source === 'crossref-event' ? 'Crossref' : 'OpenAlex') }}@if($s->detected_at), {{ $s->detected_at->format('j M Y') }}@endif</span>
+                <span class="meta">{{ $s->source === 'manual' ? __('recorded by hand') : ($s->source === 'crossref-event' ? 'Crossref' : 'OpenAlex') }}@if($s->detected_at), {{ $s->detected_at->translatedFormat('j M Y') }}@endif</span>
                 @if($level >= 3)<form method="post" action="{{ route('research.funding.part.remove', ['impact', $s->id]) }}" style="display: inline">@csrf<button type="submit">{{ __('Remove') }}</button></form>@endif</li>
         @empty
             <li>{{ __('No sign of impact is recorded.') }}</li>

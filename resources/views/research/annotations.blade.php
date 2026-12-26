@@ -13,7 +13,7 @@
         @php($kind = \App\Relations\EntityKinds::get(\App\Relations\EntityKinds::of($subject))['segment'])
         <article style="border-top: 1px solid var(--line); padding: .3rem 0">
             <p><a href="{{ route('research.studio', [$kind, $subject->getKey()]) }}">{{ \App\Relations\EntityKinds::label($subject, $lang) }}</a> · <strong>{{ $n->annotationType->label($lang) }}</strong>@if($n->title): {{ $n->title }}@endif
-                <span class="meta">{{ $n->visibility->label($lang) }} · {{ $n->created_at->timezone(config('workspace.timezone'))->format('j M Y') }}</span></p>
+                <span class="meta">{{ $n->visibility->label($lang) }} · {{ $n->created_at->timezone(config('workspace.timezone'))->translatedFormat('j M Y') }}</span></p>
             @if($n->content)<p style="white-space: pre-wrap">{{ \Illuminate\Support\Str::limit($n->content, 400) }}</p>@endif
             @if($n->tags)<p class="meta">{{ __('Tags') }}: {{ $n->tags }}</p>@endif
         </article>

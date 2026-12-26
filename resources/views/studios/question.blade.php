@@ -7,7 +7,7 @@
     @include('studios._nav')
     <h1>{{ __('Question builder') }}</h1>
     @if($shown)
-        <p>{{ __('Version :n of :all', ['n' => $shown->version_no, 'all' => $versions->count()]) }} · {{ $brief->status->label($lang) }} · <span class="meta">{{ $shown->createdBy?->name }} · {{ $shown->created_at->timezone(config('workspace.timezone'))->format('j M Y H:i') }}@if($shown->change_reason) · {{ $shown->change_reason }}@endif</span></p>
+        <p>{{ __('Version :n of :all', ['n' => $shown->version_no, 'all' => $versions->count()]) }} · {{ $brief->status->label($lang) }} · <span class="meta">{{ $shown->createdBy?->name }} · {{ $shown->created_at->timezone(config('workspace.timezone'))->translatedFormat('j M Y H:i') }}@if($shown->change_reason) · {{ $shown->change_reason }}@endif</span></p>
         <h2>{{ __('Diagnosis') }}</h2>
         @foreach($diagnosis as $d)<p @class(['error' => in_array($d['level'], ['danger', 'warning'], true)])><strong>{{ $d['label'] }}</strong>: {{ $d['message'] }}</p>@endforeach
         @if($versions->count() > 1)<p class="meta">{{ __('Versions') }}: @foreach($versions as $v)<a href="{{ route('research.studios.question', [$project, 'version' => $v->version_no]) }}">{{ $v->version_no }}</a>@if(! $loop->last), @endif @endforeach</p>@endif

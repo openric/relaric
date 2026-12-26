@@ -18,5 +18,5 @@
     @endforelse
     <details><summary>{{ __('Add a rule') }}</summary><form method="post" action="{{ route('records-management.rules.save') }}">@csrf @include('records-management._rule-fields', ['r' => null, 'x' => 'rn'])<button type="submit">{{ __('Add') }}</button></form></details>
     <form method="post" action="{{ route('records-management.rules.classify') }}">@csrf<button type="submit">{{ __('Place the records that have no place yet') }}</button></form>
-    @if($log->isNotEmpty())<h2>{{ __('Placed by the rules') }}</h2><ul class="meta">@foreach($log as $l)<li>{{ $l->classified_at->timezone(config('workspace.timezone'))->format('j M Y H:i') }} · {{ $l->rule->name }} → {{ $l->node->code }} · {{ $l->match_detail }}</li>@endforeach</ul>@endif
+    @if($log->isNotEmpty())<h2>{{ __('Placed by the rules') }}</h2><ul class="meta">@foreach($log as $l)<li>{{ $l->classified_at->timezone(config('workspace.timezone'))->translatedFormat('j M Y H:i') }} · {{ $l->rule->name }} → {{ $l->node->code }} · {{ $l->match_detail }}</li>@endforeach</ul>@endif
 @endsection

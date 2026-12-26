@@ -7,7 +7,7 @@
     <h1>{{ __('Analysis results') }}</h1>
     @forelse($results as $r)
         <section style="border-top: 1px solid var(--line); padding: .3rem 0">
-            <p><strong>{{ $r->title }}</strong> <span class="meta">{{ $r->resultType->label($lang) }}@if($r->generated_at) · {{ $r->generated_at->timezone(config('workspace.timezone'))->format('j M Y') }}@endif · {{ $r->createdBy?->name }}</span>
+            <p><strong>{{ $r->title }}</strong> <span class="meta">{{ $r->resultType->label($lang) }}@if($r->generated_at) · {{ $r->generated_at->timezone(config('workspace.timezone'))->translatedFormat('j M Y') }}@endif · {{ $r->createdBy?->name }}</span>
                 @if($r->artifact) · <a href="{{ route('research.reasoning.analysis.step', [$r, 'artifact']) }}">{{ $r->artifact->original_name }}</a>@endif</p>
             @foreach(['source_data_ref' => 'Data', 'source_data_version' => 'Version of the data', 'method' => 'Method', 'code_ref' => 'Code', 'researcher_decision' => 'What it means'] as $f => $l)@if($r->{$f})<p><em>{{ __($l) }}:</em> {{ $r->{$f} }}</p>@endif @endforeach
             @foreach($r->claimLinks as $link)<p style="margin-left: 1.5rem">{{ $link->relationship->label($lang) }}: <a href="{{ route('research.reasoning.claim', [$project, $link->claim]) }}">{{ \Illuminate\Support\Str::limit($link->claim->object_value, 100) }}</a>@if($link->note) · {{ $link->note }}@endif

@@ -13,7 +13,7 @@
             <p>{{ $f->funder_name }} ({{ $f->funderType->label($lang) }}) · {{ $f->status->label($lang) }}@if(\App\Research\Funding::isActiveNow($f)) · <strong>{{ __('Active now') }}</strong>@endif
                 @if($f->amount !== null) · {{ $f->currency->notation }} {{ number_format((float) $f->amount, 2, '.', ' ') }}@endif
                 @if($f->award_reference) · {{ __('Award reference') }}: {{ $f->award_reference }}@endif
-                @if($f->start_date || $f->end_date) · {{ $f->start_date?->format('j M Y') ?? '…' }} - {{ $f->end_date?->format('j M Y') ?? '…' }}@endif
+                @if($f->start_date || $f->end_date) · {{ $f->start_date?->translatedFormat('j M Y') ?? '…' }} - {{ $f->end_date?->translatedFormat('j M Y') ?? '…' }}@endif
                 @if($f->dmp) · {{ __('Plan') }}: <a href="{{ route('research.projects.plans.show', [$project, $f->dmp]) }}">{{ $f->dmp->title }}</a>@endif</p>
             @if($f->notes)<p style="white-space: pre-wrap">{{ $f->notes }}</p>@endif
             @if($level >= 2)<details><summary>{{ __('Change') }}</summary><form method="post" action="{{ route('research.funding.save', [$project, $f]) }}">@csrf @include('projects._funding-fields', ['x' => 'f'.$loop->index])<button type="submit">{{ __('Save') }}</button></form>

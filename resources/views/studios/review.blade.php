@@ -7,7 +7,7 @@
     @forelse($comments as $c)
         <section style="border-top: 1px solid var(--line); padding: .3rem 0">
             <p>@if($c->claim)<span class="meta">{{ __('On the claim') }}: {{ \Illuminate\Support\Str::limit($c->claim->object_value, 80) }}</span><br>@endif<span style="white-space: pre-wrap">{{ $c->body }}</span>
-                <span class="meta">{{ $c->author?->name }} · {{ $c->created_at->timezone(config('workspace.timezone'))->format('j M Y') }}@if($c->resolved) · {{ __('resolved') }}@endif</span>
+                <span class="meta">{{ $c->author?->name }} · {{ $c->created_at->timezone(config('workspace.timezone'))->translatedFormat('j M Y') }}@if($c->resolved) · {{ __('resolved') }}@endif</span>
                 <form method="post" action="{{ route('research.studios.review.step', [$project, $c]) }}" style="display: inline">@csrf<button type="submit">{{ $c->resolved ? __('Open again') : __('Resolve') }}</button></form></p>
             @foreach($c->replies as $r)<p style="margin-left: 1.5rem"><span class="meta">{{ $r->author?->name }}</span> {{ $r->body }}</p>@endforeach
             <form method="post" action="{{ route('research.studios.review.step', $project) }}" style="margin-left: 1.5rem">@csrf<input type="hidden" name="thread_id" value="{{ $c->id }}"><input name="body" size="60" required aria-label="{{ __('Reply') }}"> <button type="submit">{{ __('Reply') }}</button></form>

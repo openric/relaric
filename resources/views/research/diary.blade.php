@@ -16,7 +16,7 @@
     <p>{{ __('Time spent') }}: {{ intdiv($minutes, 60) }} {{ __('h') }} {{ $minutes % 60 }} {{ __('min') }}</p>
     @forelse($entries as $d)
         <article style="border-top: 1px solid var(--line); padding: .3rem 0">
-            <p><strong>{{ $d->entry_date->format('j M Y') }}</strong> · <span class="meta">{{ $d->entryType->label($lang) }}</span>@if($d->title) · {{ $d->title }}@endif
+            <p><strong>{{ $d->entry_date->translatedFormat('j M Y') }}</strong> · <span class="meta">{{ $d->entryType->label($lang) }}</span>@if($d->title) · {{ $d->title }}@endif
                 @if($d->time_spent_minutes) · {{ __(':count min', ['count' => $d->time_spent_minutes]) }}@endif @if(! $d->is_private) · {{ __('not private') }}@endif</p>
             @if($d->content !== $d->title)<p style="white-space: pre-wrap">{{ $d->content }}</p>@endif
             @if($d->tags)<p class="meta">{{ __('Tags') }}: {{ $d->tags }}</p>@endif
