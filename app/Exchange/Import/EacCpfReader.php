@@ -46,6 +46,7 @@ class EacCpfReader
         $this->begin($draft->location, $root);
         $language = $this->lang($root) ?? $language;
 
+        $conventions = [];
         $control = $this->child($root, 'control');
         if ($control) {
             $this->mark($control);
@@ -57,6 +58,15 @@ class EacCpfReader
                 }
             }
             // The maintenance agency, status and history describe the file: the audit log keeps the Workspace's own.
+            // A name's authorizedForm or alternativeForm may name a conventionDeclaration by its abbreviation, as AtoM
+            // writes it ("conventionDeclaration"): the rules are that declaration's citation, not the abbreviation.
+            foreach ($this->children($control, 'conventionDeclaration') as $declaration) {
+                $abbreviation = $this->text($this->child($declaration, 'abbreviation'));
+                $citation = $this->text($this->child($declaration, 'citation'));
+                if ($abbreviation !== null && $citation !== null) {
+                    $conventions[$abbreviation] = $citation;
+                }
+            }
             foreach (['maintenanceStatus', 'maintenanceAgency', 'maintenanceHistory', 'publicationStatus', 'languageDeclaration', 'conventionDeclaration'] as $kept) {
                 foreach ($this->children($control, $kept) as $element) {
                     $this->markAll($element);
@@ -99,7 +109,8 @@ class EacCpfReader
                     foreach (['authorizedForm', 'alternativeForm', 'preferredForm'] as $form) {
                         foreach ($this->children($entry, $form) as $f) {
                             $this->mark($f);
-                            $draft->value($language, 'agent-rules-conventions', $draft->values[$language]['agent-rules-conventions'] ?? trim($f->textContent));
+                            $rules = trim($f->textContent);
+                            $draft->value($language, 'agent-rules-conventions', $draft->values[$language]['agent-rules-conventions'] ?? ($conventions[$rules] ?? $rules));
                         }
                     }
                     if ($use = $this->child($entry, 'useDates')) {

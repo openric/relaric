@@ -26,6 +26,8 @@ The screens are under **Import and export**, **Imports** (`/imports`).
 
 A CSV import also reads an Excel or OpenDocument spreadsheet, as its first sheet, and a ZIP holding one CSV or spreadsheet together with the files its rows name in `digitalObjectPath`, which come in as the records' digital copies. A file may be up to 20 MB, in UTF-8.
 
+From an EAC-CPF file, the rules and conventions a name follows are read as written. AtoM writes a short code there (*conventionDeclaration*) that points to a declaration in the file's control section; the import reads that declaration's text, such as *ISAAR(CPF), 2nd edition*, rather than the code.
+
 Importing AtoM data as a whole? Import the repositories first, then the authority records, then the archival descriptions, each with the same source, so the descriptions find their holders and creators.
 
 ## The steps
