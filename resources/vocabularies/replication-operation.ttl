@@ -18,13 +18,13 @@ v: a skos:ConceptScheme ;
 v:sync a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Sync"@en, "Sinkroniseer"@af ;
+    skos:prefLabel "Sync"@en, "Sinkroniseer"@af, "Sincronizar"@es, "Synchroniser"@fr, "Sincronizar"@pt, "Synchronisieren"@de, "Synchroniseer"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's preservation planning, as Heratio's ahg-preservation keeps it."@en ;
     skos:definition "The copy brought up to date with the object store."@en .
 
 v:verify a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Verify"@en, "Verifieer"@af ;
+    skos:prefLabel "Verify"@en, "Verifieer"@af, "Verificar"@es, "Vérifier"@fr, "Verificar"@pt, "Überprüfen"@de, "Verifieer"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's preservation planning, as Heratio's ahg-preservation keeps it."@en ;
     skos:definition "The copy compared with the object store."@en .

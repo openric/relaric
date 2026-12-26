@@ -18,55 +18,55 @@ v: a skos:ConceptScheme ;
 v:text a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Text (one line)"@en, "Teks (een reël)"@af ;
+    skos:prefLabel "Text (one line)"@en, "Teks (een reël)"@af, "Texto (una línea)"@es, "Texte (une ligne)"@fr, "Texto (uma linha)"@pt, "Text (einzeilig)"@de, "Tekst (één regel)"@nl ;
     skos:scopeNote "Not a RiC-O term: the kind of value a field an institution adds holds, as Heratio's ahg-custom-fields keeps it."@en ;
     skos:definition "A short text."@en .
 
 v:textarea a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Text (several lines)"@en, "Teks (verskeie reëls)"@af ;
+    skos:prefLabel "Text (several lines)"@en, "Teks (verskeie reëls)"@af, "Texto (varias líneas)"@es, "Texte (plusieurs lignes)"@fr, "Texto (várias linhas)"@pt, "Text (mehrzeilig)"@de, "Tekst (meerdere regels)"@nl ;
     skos:scopeNote "Not a RiC-O term: the kind of value a field an institution adds holds, as Heratio's ahg-custom-fields keeps it."@en ;
     skos:definition "A longer text."@en .
 
 v:number a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Number"@en, "Getal"@af ;
+    skos:prefLabel "Number"@en, "Getal"@af, "Número"@es, "Nombre"@fr, "Número"@pt, "Nummer"@de, "Getal"@nl ;
     skos:scopeNote "Not a RiC-O term: the kind of value a field an institution adds holds, as Heratio's ahg-custom-fields keeps it."@en ;
     skos:definition "A number."@en .
 
 v:date a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Date"@en, "Datum"@af ;
+    skos:prefLabel "Date"@en, "Datum"@af, "Fecha"@es, "Date"@fr, "Data"@pt, "Datum"@de, "Datum"@nl ;
     skos:scopeNote "Not a RiC-O term: the kind of value a field an institution adds holds, as Heratio's ahg-custom-fields keeps it."@en ;
     skos:definition "A date, YYYY-MM-DD."@en .
 
 v:boolean a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Yes or no"@en, "Ja of nee"@af ;
+    skos:prefLabel "Yes or no"@en, "Ja of nee"@af, "Sí o no"@es, "Oui ou non"@fr, "Sim ou não"@pt, "Ja oder Nein"@de, "Ja of nee"@nl ;
     skos:scopeNote "Not a RiC-O term: the kind of value a field an institution adds holds, as Heratio's ahg-custom-fields keeps it."@en ;
     skos:definition "Yes or no."@en .
 
 v:concept a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "A term from a vocabulary"@en, "'n Term uit 'n woordelys"@af ;
+    skos:prefLabel "A term from a vocabulary"@en, "'n Term uit 'n woordelys"@af, "Un término de un vocabulario"@es, "Un terme d'un vocabulaire"@fr, "Um termo de um vocabulário"@pt, "Ein Begriff aus einem Vokabular"@de, "Een term uit een vocabularium"@nl ;
     skos:scopeNote "Not a RiC-O term: the kind of value a field an institution adds holds, as Heratio's ahg-custom-fields keeps it."@en ;
     skos:definition "One concept of a vocabulary the field names."@en .
 
 v:concepts a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Terms from a vocabulary"@en, "Terme uit 'n woordelys"@af ;
+    skos:prefLabel "Terms from a vocabulary"@en, "Terme uit 'n woordelys"@af, "Términos de un vocabulario"@es, "Termes d'un vocabulaire"@fr, "Termos de um vocabulário"@pt, "Begriffe aus einem Vokabular"@de, "Termen uit een vocabularium"@nl ;
     skos:scopeNote "Not a RiC-O term: the kind of value a field an institution adds holds, as Heratio's ahg-custom-fields keeps it."@en ;
     skos:definition "Several concepts of a vocabulary the field names."@en .
 
 v:url a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Web address"@en, "Webadres"@af ;
+    skos:prefLabel "Web address"@en, "Webadres"@af, "Dirección web"@es, "Adresse web"@fr, "Endereço web"@pt, "Webadresse"@de, "Webadres"@nl ;
     skos:scopeNote "Not a RiC-O term: the kind of value a field an institution adds holds, as Heratio's ahg-custom-fields keeps it."@en ;
     skos:definition "A web address."@en .

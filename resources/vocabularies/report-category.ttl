@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:archives a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Archives"@en, "Argiewe"@af ;
+    skos:prefLabel "Archives"@en, "Argiewe"@af, "Archivos"@es, "Archives"@fr, "Arquivos"@pt, "Archivgut"@de, "Archieven"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reports, as Heratio's ahg-reports keeps it."@en ;
     skos:definition "Reports on archival descriptions, accessions and the like."@en .
 
 v:collections a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Collections"@en, "Versamelings"@af ;
+    skos:prefLabel "Collections"@en, "Versamelings"@af, "Colecciones"@es, "Collections"@fr, "Coleções"@pt, "Sammlungen"@de, "Collecties"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reports, as Heratio's ahg-reports keeps it."@en ;
     skos:definition "Reports on collections and their objects."@en .
 
 v:heritage a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Heritage"@en, "Erfenis"@af ;
+    skos:prefLabel "Heritage"@en, "Erfenis"@af, "Patrimonio"@es, "Patrimoine"@fr, "Património"@pt, "Kulturerbe"@de, "Erfgoed"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reports, as Heratio's ahg-reports keeps it."@en ;
     skos:definition "Reports on heritage assets."@en .
 
 v:compliance a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Compliance"@en, "Nakoming"@af ;
+    skos:prefLabel "Compliance"@en, "Nakoming"@af, "Cumplimiento"@es, "Conformité"@fr, "Conformidade"@pt, "Compliance"@de, "Naleving"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reports, as Heratio's ahg-reports keeps it."@en ;
     skos:definition "Reports that show compliance with law, policy or standards."@en .
 
 v:general a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "General"@en, "Algemeen"@af ;
+    skos:prefLabel "General"@en, "Algemeen"@af, "General"@es, "Général"@fr, "Geral"@pt, "Allgemein"@de, "Algemeen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reports, as Heratio's ahg-reports keeps it."@en ;
     skos:definition "Any other report."@en .

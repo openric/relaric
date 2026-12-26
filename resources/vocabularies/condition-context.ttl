@@ -18,76 +18,76 @@ v: a skos:ConceptScheme ;
 v:routine a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Routine check"@en, "Roetinekontrole"@af ;
+    skos:prefLabel "Routine check"@en, "Roetinekontrole"@af, "Revisión de rutina"@es, "Vérification courante"@fr, "Verificação de rotina"@pt, "Routineprüfung"@de, "Routine controle"@nl ;
     skos:scopeNote "Not a RiC-O term: why a condition report was made, after Heratio's condition_report_context dropdown (ADR 0030)."@en ;
     skos:definition "A check made as part of ordinary care."@en .
 
 v:acquisition a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "On arrival"@en, "By aankoms"@af ;
+    skos:prefLabel "On arrival"@en, "By aankoms"@af, "En la recepción"@es, "À la réception"@fr, "Na chegada"@pt, "Bei Ankunft"@de, "Bij aankomst"@nl ;
     skos:scopeNote "Not a RiC-O term: why a condition report was made, after Heratio's condition_report_context dropdown (ADR 0030)."@en ;
     skos:definition "Examined when the material came in."@en .
 
 v:conservation a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Before or after treatment"@en, "Voor of na behandeling"@af ;
+    skos:prefLabel "Before or after treatment"@en, "Voor of na behandeling"@af, "Antes o después del tratamiento"@es, "Avant ou après traitement"@fr, "Antes ou depois do tratamento"@pt, "Vor oder nach der Behandlung"@de, "Voor of na behandeling"@nl ;
     skos:scopeNote "Not a RiC-O term: why a condition report was made, after Heratio's condition_report_context dropdown (ADR 0030)."@en ;
     skos:definition "Examined because of conservation work."@en .
 
 v:storage a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Storage"@en, "Berging"@af ;
+    skos:prefLabel "Storage"@en, "Berging"@af, "Almacenamiento"@es, "Commisserie"@fr, "Depósito"@pt, "Lagerung"@de, "Opslag"@nl ;
     skos:scopeNote "Not a RiC-O term: why a condition report was made, after Heratio's condition_report_context dropdown (ADR 0030)."@en ;
     skos:definition "Examined because of where or how it is kept."@en .
 
 v:transit a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Move or transport"@en, "Verskuiwing of vervoer"@af ;
+    skos:prefLabel "Move or transport"@en, "Verskuiwing of vervoer"@af, "Traslado o transporte"@es, "Déplacement ou transport"@fr, "Mover ou transportar"@pt, "Verschieben oder Transport"@de, "Verplaatsing of vervoer"@nl ;
     skos:scopeNote "Not a RiC-O term: why a condition report was made, after Heratio's condition_report_context dropdown (ADR 0030)."@en ;
     skos:definition "Examined before or after it was moved."@en .
 
 v:digitisation a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Before digitisation"@en, "Voor digitalisering"@af ;
+    skos:prefLabel "Before digitisation"@en, "Voor digitalisering"@af, "Antes de la digitalización"@es, "Avant numérisation"@fr, "Antes da digitalização"@pt, "Vor der Digitalisierung"@de, "Voor digitalisering"@nl ;
     skos:scopeNote "Not a RiC-O term: why a condition report was made, after Heratio's condition_report_context dropdown (ADR 0030)."@en ;
     skos:definition "Examined to see whether it can be handled and scanned."@en .
 
 v:reading-room a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "After use in the reading room"@en, "Na gebruik in die leeskamer"@af ;
+    skos:prefLabel "After use in the reading room"@en, "Na gebruik in die leeskamer"@af, "Después del uso en la sala de consulta"@es, "Après utilisation en salle de lecture"@fr, "Após utilização na sala de leitura"@pt, "Nach Benutzung im Studiensaal"@de, "Na gebruik in de studiezaal"@nl ;
     skos:scopeNote "Not a RiC-O term: why a condition report was made, after Heratio's condition_report_context dropdown (ADR 0030)."@en ;
     skos:definition "Examined when it came back from a reader."@en .
 
 v:incident a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Incident"@en, "Voorval"@af ;
+    skos:prefLabel "Incident"@en, "Voorval"@af, "Incidencia"@es, "Incident"@fr, "Incidente"@pt, "Vorfall"@de, "Incident"@nl ;
     skos:scopeNote "Not a RiC-O term: why a condition report was made, after Heratio's condition_report_context dropdown (ADR 0030)."@en ;
     skos:definition "Examined after a leak, fire, pest or other incident."@en .
 
 v:insurance a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Insurance"@en, "Versekering"@af ;
+    skos:prefLabel "Insurance"@en, "Versekering"@af, "Seguro"@es, "Assurance"@fr, "Seguro"@pt, "Versicherung"@de, "Verzekering"@nl ;
     skos:scopeNote "Not a RiC-O term: why a condition report was made, after Heratio's condition_report_context dropdown (ADR 0030)."@en ;
     skos:definition "Examined for an insurer."@en .
 
 v:audit a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Audit"@en, "Oudit"@af ;
+    skos:prefLabel "Audit"@en, "Oudit"@af, "Auditoría"@es, "Audit"@fr, "Auditoria"@pt, "Prüfung"@de, "Audit"@nl ;
     skos:scopeNote "Not a RiC-O term: why a condition report was made, after Heratio's condition_report_context dropdown (ADR 0030)."@en ;
     skos:definition "Examined for an audit of the holdings."@en .
 
 v:other a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Other"@en, "Ander"@af ;
+    skos:prefLabel "Other"@en, "Ander"@af, "Otro"@es, "Autre"@fr, "Outro"@pt, "Andere"@de, "Overig"@nl ;
     skos:scopeNote "Not a RiC-O term: why a condition report was made, after Heratio's condition_report_context dropdown (ADR 0030)."@en ;
     skos:definition "Any other reason."@en .

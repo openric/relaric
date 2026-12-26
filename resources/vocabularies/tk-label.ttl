@@ -18,14 +18,14 @@ v: a skos:ConceptScheme ;
 v:tk a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Traditional Knowledge Labels"@en ;
+    skos:prefLabel "Traditional Knowledge Labels"@en, "Etiquetas de conocimiento tradicional"@es, "Étiquettes du savoir traditionnel"@fr, "Etiquetas de conhecimento tradicional"@pt, "Kennzeichnungen für traditionelles Wissen"@de, "Labels voor traditionele kennis"@nl ;
     skos:scopeNote "A group of Local Contexts Labels."@en ;
     skos:definition "The Labels of Local Contexts for Indigenous traditional knowledge."@en .
 
 v:bc a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Biocultural Labels"@en ;
+    skos:prefLabel "Biocultural Labels"@en, "Etiquetas bioculturales"@es, "Étiquettes bioculturelles"@fr, "Etiquetas bioculturais"@pt, "Biokulturelle Kennzeichnungen"@de, "Labels voor biocultureel erfgoed"@nl ;
     skos:scopeNote "A group of Local Contexts Labels."@en ;
     skos:definition "The Labels of Local Contexts for Indigenous biocultural rights."@en .
 
@@ -33,7 +33,7 @@ v:bc a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:tk ;
     skos:notation "tk_a" ;
-    skos:prefLabel "TK Attribution"@en ;
+    skos:prefLabel "TK Attribution"@en, "Atribución de CT"@es, "TK Attribution"@fr, "Atribuição TK"@pt, "TK-Namensnennung"@de, "TK-vermelding"@nl ;
     skos:scopeNote "Exported by its Local Contexts IRI, as a rico:Rule the record is associated with (rico:isAssociatedWithRule), applied by a community."@en ;
     skos:definition "Corrects historical attributions that have not properly attributed Indigenous peoples' contributions to the creation of the material."@en .
 
@@ -41,7 +41,7 @@ v:bc a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:tk ;
     skos:notation "tk_cl" ;
-    skos:prefLabel "TK Clan"@en ;
+    skos:prefLabel "TK Clan"@en, "Clan de CT"@es, "TK Clan"@fr, "Clã TK"@pt, "TK-Clan"@de, "TK-clan"@nl ;
     skos:scopeNote "Exported by its Local Contexts IRI, as a rico:Rule the record is associated with (rico:isAssociatedWithRule), applied by a community."@en ;
     skos:definition "The material is traditionally and usually owned by clan members."@en .
 
@@ -49,7 +49,7 @@ v:bc a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:tk ;
     skos:notation "tk_f" ;
-    skos:prefLabel "TK Family"@en ;
+    skos:prefLabel "TK Family"@en, "Familia de CT"@es, "TK Famille"@fr, "Família TK"@pt, "TK-Familie"@de, "TK-familie"@nl ;
     skos:scopeNote "Exported by its Local Contexts IRI, as a rico:Rule the record is associated with (rico:isAssociatedWithRule), applied by a community."@en ;
     skos:definition "The material is traditionally and usually owned by family members."@en .
 
@@ -57,7 +57,7 @@ v:bc a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:tk ;
     skos:notation "tk_mc" ;
-    skos:prefLabel "TK Multiple Communities"@en ;
+    skos:prefLabel "TK Multiple Communities"@en, "CT de múltiples comunidades"@es, "TK Communautés multiples"@fr, "TK Múltiplas comunidades"@pt, "TK Mehrere Gemeinschaften"@de, "TK-meerdere gemeenschappen"@nl ;
     skos:scopeNote "Exported by its Local Contexts IRI, as a rico:Rule the record is associated with (rico:isAssociatedWithRule), applied by a community."@en ;
     skos:definition "The material traditionally belongs to multiple communities."@en .
 
@@ -65,7 +65,7 @@ v:bc a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:tk ;
     skos:notation "tk_nc" ;
-    skos:prefLabel "TK Non-Commercial"@en ;
+    skos:prefLabel "TK Non-Commercial"@en, "CT no comercial"@es, "TK Non commercial"@fr, "TK Não comercial"@pt, "TK Nicht-kommerziell"@de, "TK-niet-commercieel"@nl ;
     skos:scopeNote "Exported by its Local Contexts IRI, as a rico:Rule the record is associated with (rico:isAssociatedWithRule), applied by a community."@en ;
     skos:definition "The material has specific conditions for commercial use."@en .
 
@@ -73,7 +73,7 @@ v:bc a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:tk ;
     skos:notation "tk_o" ;
-    skos:prefLabel "TK Outreach"@en ;
+    skos:prefLabel "TK Outreach"@en, "Difusión de CT"@es, "TK Diffusion"@fr, "TK Divulgação"@pt, "TK Öffentlichkeitsarbeit"@de, "TK-bereik"@nl ;
     skos:scopeNote "Exported by its Local Contexts IRI, as a rico:Rule the record is associated with (rico:isAssociatedWithRule), applied by a community."@en ;
     skos:definition "There has been community outreach, but no decision has been made."@en .
 
@@ -81,7 +81,7 @@ v:bc a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:tk ;
     skos:notation "tk_s" ;
-    skos:prefLabel "TK Secret/Sacred"@en ;
+    skos:prefLabel "TK Secret/Sacred"@en, "CT secreto/sagrado"@es, "TK Secret/Sacré"@fr, "TK Secreto/Sagrado"@pt, "TK Geheim/Sakral"@de, "TK-geheim/heilig"@nl ;
     skos:scopeNote "Exported by its Local Contexts IRI, as a rico:Rule the record is associated with (rico:isAssociatedWithRule), applied by a community."@en ;
     skos:definition "The material has specific restrictions around access."@en .
 
@@ -89,7 +89,7 @@ v:bc a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:tk ;
     skos:notation "tk_v" ;
-    skos:prefLabel "TK Verified"@en ;
+    skos:prefLabel "TK Verified"@en, "CT verificado"@es, "TK Vérifié"@fr, "TK Verificado"@pt, "TK Verifiziert"@de, "TK-geverifieerd"@nl ;
     skos:scopeNote "Exported by its Local Contexts IRI, as a rico:Rule the record is associated with (rico:isAssociatedWithRule), applied by a community."@en ;
     skos:definition "The community has verified information about the material."@en .
 
@@ -97,7 +97,7 @@ v:bc a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:tk ;
     skos:notation "tk_cs" ;
-    skos:prefLabel "TK Culturally Sensitive"@en ;
+    skos:prefLabel "TK Culturally Sensitive"@en, "CT culturalmente sensible"@es, "TK Sensible sur le plan culturel"@fr, "TK Culturalmente sensível"@pt, "TK Kulturell sensibel"@de, "TK-cultureel gevoelig"@nl ;
     skos:scopeNote "Exported by its Local Contexts IRI, as a rico:Rule the record is associated with (rico:isAssociatedWithRule), applied by a community."@en ;
     skos:definition "The material is culturally sensitive and should be treated accordingly."@en .
 
@@ -105,7 +105,7 @@ v:bc a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:tk ;
     skos:notation "tk_cv" ;
-    skos:prefLabel "TK Community Voice"@en ;
+    skos:prefLabel "TK Community Voice"@en, "Voz comunitaria de CT"@es, "TK Voix communautaire"@fr, "TK Voz comunitária"@pt, "TK Stimme der Gemeinschaft"@de, "TK-gemeenschapsstem"@nl ;
     skos:scopeNote "Exported by its Local Contexts IRI, as a rico:Rule the record is associated with (rico:isAssociatedWithRule), applied by a community."@en ;
     skos:definition "The material should be heard or spoken by community members."@en .
 
@@ -113,7 +113,7 @@ v:bc a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:tk ;
     skos:notation "tk_co" ;
-    skos:prefLabel "TK Community Use Only"@en ;
+    skos:prefLabel "TK Community Use Only"@en, "CT solo para uso comunitario"@es, "TK Usage communautaire uniquement"@fr, "TK Uso apenas comunitário"@pt, "TK Nur für Gemeinschaftsnutzung"@de, "TK-alleen gemeenschapsgebruik"@nl ;
     skos:scopeNote "Exported by its Local Contexts IRI, as a rico:Rule the record is associated with (rico:isAssociatedWithRule), applied by a community."@en ;
     skos:definition "The material is for community use only."@en .
 
@@ -121,7 +121,7 @@ v:bc a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:tk ;
     skos:notation "tk_wr" ;
-    skos:prefLabel "TK Women Restricted"@en ;
+    skos:prefLabel "TK Women Restricted"@en, "CT restringido a mujeres"@es, "TK Femmes restreint"@fr, "TK Mulheres restrito"@pt, "TK Frauen Beschränkt"@de, "TK-vrouwen beperkt"@nl ;
     skos:scopeNote "Exported by its Local Contexts IRI, as a rico:Rule the record is associated with (rico:isAssociatedWithRule), applied by a community."@en ;
     skos:definition "The material has gender-based restrictions for women."@en .
 
@@ -129,7 +129,7 @@ v:bc a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:tk ;
     skos:notation "tk_wg" ;
-    skos:prefLabel "TK Women General"@en ;
+    skos:prefLabel "TK Women General"@en, "CT general para mujeres"@es, "TK Femmes général"@fr, "TK Mulheres geral"@pt, "TK Frauen Allgemein"@de, "TK-vrouwen algemeen"@nl ;
     skos:scopeNote "Exported by its Local Contexts IRI, as a rico:Rule the record is associated with (rico:isAssociatedWithRule), applied by a community."@en ;
     skos:definition "The material traditionally belongs to women."@en .
 
@@ -137,7 +137,7 @@ v:bc a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:tk ;
     skos:notation "tk_mr" ;
-    skos:prefLabel "TK Men Restricted"@en ;
+    skos:prefLabel "TK Men Restricted"@en, "CT restringido a hombres"@es, "TK Hommes restreint"@fr, "TK Homens restrito"@pt, "TK Männer Beschränkt"@de, "TK-mannen beperkt"@nl ;
     skos:scopeNote "Exported by its Local Contexts IRI, as a rico:Rule the record is associated with (rico:isAssociatedWithRule), applied by a community."@en ;
     skos:definition "The material has gender-based restrictions for men."@en .
 
@@ -145,7 +145,7 @@ v:bc a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:tk ;
     skos:notation "tk_mg" ;
-    skos:prefLabel "TK Men General"@en ;
+    skos:prefLabel "TK Men General"@en, "CT general para hombres"@es, "TK Hommes général"@fr, "TK Homens geral"@pt, "TK Männer Allgemein"@de, "TK-mannen algemeen"@nl ;
     skos:scopeNote "Exported by its Local Contexts IRI, as a rico:Rule the record is associated with (rico:isAssociatedWithRule), applied by a community."@en ;
     skos:definition "The material traditionally belongs to men."@en .
 
@@ -153,7 +153,7 @@ v:bc a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:tk ;
     skos:notation "tk_ss" ;
-    skos:prefLabel "TK Seasonal"@en ;
+    skos:prefLabel "TK Seasonal"@en, "CT estacional"@es, "TK Saisonnier"@fr, "TK Sazonal"@pt, "TK Saisonell"@de, "TK-seizoensgebonden"@nl ;
     skos:scopeNote "Exported by its Local Contexts IRI, as a rico:Rule the record is associated with (rico:isAssociatedWithRule), applied by a community."@en ;
     skos:definition "The material has seasonal restrictions."@en .
 
@@ -161,7 +161,7 @@ v:bc a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:bc ;
     skos:notation "bc_p" ;
-    skos:prefLabel "BC Provenance"@en ;
+    skos:prefLabel "BC Provenance"@en, "Procedencia BC"@es, "BC Provenance"@fr, "BC Proveniência"@pt, "BC Provenienz"@de, "BC-herkomst"@nl ;
     skos:scopeNote "Exported by its Local Contexts IRI, as a rico:Rule the record is associated with (rico:isAssociatedWithRule), applied by a community."@en ;
     skos:definition "The origins and chain of custody of biological or genetic resources."@en .
 
@@ -169,7 +169,7 @@ v:bc a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:bc ;
     skos:notation "bc_mc" ;
-    skos:prefLabel "BC Multiple Communities"@en ;
+    skos:prefLabel "BC Multiple Communities"@en, "BC de múltiples comunidades"@es, "BC Communautés multiples"@fr, "BC Múltiplas comunidades"@pt, "BC Mehrere Gemeinschaften"@de, "BC-meerdere gemeenschappen"@nl ;
     skos:scopeNote "Exported by its Local Contexts IRI, as a rico:Rule the record is associated with (rico:isAssociatedWithRule), applied by a community."@en ;
     skos:definition "Multiple communities have interests in this biological resource."@en .
 
@@ -177,7 +177,7 @@ v:bc a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:bc ;
     skos:notation "bc_cl" ;
-    skos:prefLabel "BC Clan"@en ;
+    skos:prefLabel "BC Clan"@en, "Clan BC"@es, "BC Clan"@fr, "BC Clã"@pt, "BC Clan"@de, "BC-clan"@nl ;
     skos:scopeNote "Exported by its Local Contexts IRI, as a rico:Rule the record is associated with (rico:isAssociatedWithRule), applied by a community."@en ;
     skos:definition "Clan ownership of biological or genetic resources."@en .
 
@@ -185,7 +185,7 @@ v:bc a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:bc ;
     skos:notation "bc_cnc" ;
-    skos:prefLabel "BC Commercial Non-Commercial"@en ;
+    skos:prefLabel "BC Commercial Non-Commercial"@en, "BC comercial/no comercial"@es, "BC Commercial/Non commercial"@fr, "BC Comercial Não comercial"@pt, "BC Kommerziell/Nicht-kommerziell"@de, "BC-commercieel/niet-commercieel"@nl ;
     skos:scopeNote "Exported by its Local Contexts IRI, as a rico:Rule the record is associated with (rico:isAssociatedWithRule), applied by a community."@en ;
     skos:definition "Conditions for commercial and non-commercial use."@en .
 
@@ -193,7 +193,7 @@ v:bc a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:bc ;
     skos:notation "bc_o" ;
-    skos:prefLabel "BC Outreach"@en ;
+    skos:prefLabel "BC Outreach"@en, "Difusión BC"@es, "BC Diffusion"@fr, "BC Divulgação"@pt, "BC Öffentlichkeitsarbeit"@de, "BC-bereik"@nl ;
     skos:scopeNote "Exported by its Local Contexts IRI, as a rico:Rule the record is associated with (rico:isAssociatedWithRule), applied by a community."@en ;
     skos:definition "Community outreach regarding biological resources."@en .
 
@@ -201,6 +201,6 @@ v:bc a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:bc ;
     skos:notation "bc_r" ;
-    skos:prefLabel "BC Research Use"@en ;
+    skos:prefLabel "BC Research Use"@en, "BC para uso de investigación"@es, "BC Usage pour la recherche"@fr, "BC Uso de investigação"@pt, "BC Forschungsnutzung"@de, "BC-onderzoeksgebruik"@nl ;
     skos:scopeNote "Exported by its Local Contexts IRI, as a rico:Rule the record is associated with (rico:isAssociatedWithRule), applied by a community."@en ;
     skos:definition "Specific conditions for research use of biological resources."@en .

@@ -18,566 +18,566 @@ v: a skos:ConceptScheme ;
 v:associated-record a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Associated record resources"@en ;
+    skos:prefLabel "Associated record resources"@en, "Recursos documentales asociados"@es, "Ressources archivistiques associées"@fr, "Documentos de arquivo relacionados"@pt, "Zugeordnete Unterlagenressourcen"@de, "Verwante archiefstukken"@nl ;
     skos:scopeNote "Exported as a rico:RecordResourceToRecordResourceRelation, linked by rico:recordResourceToRecordResourceRelation_role; shortcut rico:isRecordResourceAssociatedWithRecordResource (symmetric). ISAD(G) 3.5.3."@en ;
     skos:definition "Two record resources that are related, such as related units of description."@en .
 
 v:genetic a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Genetic link"@en ;
+    skos:prefLabel "Genetic link"@en, "Enlace genético"@es, "Lien généalogique"@fr, "Ligação genética"@pt, "Genetische Verbindung"@de, "Genetisch verband"@nl ;
     skos:scopeNote "Exported as a rico:RecordResourceGeneticRelation, linked by rico:recordResourceGeneticRelation_role; shortcut rico:hasGeneticLinkToRecordResource (symmetric)."@en ;
     skos:definition "Two record resources linked by the way one was developed from the other, such as a draft and its final version."@en .
 
 v:sequential a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Sequence"@en ;
+    skos:prefLabel "Sequence"@en, "Secuencia"@es, "Séquence"@fr, "Sequência"@pt, "Sequenz"@de, "Volgorde"@nl ;
     skos:scopeNote "Exported as a rico:SequentialRelation, linked by rico:sequentialRelation_role; shortcut rico:precedesOrPreceded, inverse rico:followsOrFollowed."@en ;
     skos:definition "One thing precedes or preceded another in a sequence."@en .
 
 v:holding a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Holding"@en ;
+    skos:prefLabel "Holding"@en, "Tenencia"@es, "Détention"@fr, "Detenção"@pt, "Besitzstand"@de, "Bezit"@nl ;
     skos:scopeNote "Exported as a rico:RecordResourceHoldingRelation, linked by rico:recordResourceHoldingRelation_role; shortcut rico:isOrWasHolderOf, inverse rico:hasOrHadHolder. ISAD(G) 3.2.3, ISDIAH 5.3.7."@en ;
     skos:definition "An agent holds or held a record resource."@en .
 
 v:creation a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Creation"@en ;
+    skos:prefLabel "Creation"@en, "Creación"@es, "Création/Production"@fr, "Produção"@pt, "Anlage"@de, "Vervaardiging"@nl ;
     skos:scopeNote "Exported as a rico:CreationRelation, linked by rico:creationRelation_role; shortcut rico:hasCreator, inverse rico:isCreatorOf. Role: rico:creationWithRole. ISAD(G) 3.2.1."@en ;
     skos:definition "An agent created a record resource, in a role."@en .
 
 v:accumulation a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Accumulation"@en ;
+    skos:prefLabel "Accumulation"@en, "Acumulación"@es, "Accumulation"@fr, "Acumulação"@pt, "Akkumulation"@de, "Verzameling"@nl ;
     skos:scopeNote "Exported as a rico:AccumulationRelation, linked by rico:accumulationRelation_role; shortcut rico:hasAccumulator, inverse rico:isAccumulatorOf. ISAD(G) 3.2.1."@en ;
     skos:definition "An agent accumulated a record resource."@en .
 
 v:management a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Management"@en ;
+    skos:prefLabel "Management"@en, "Gestión"@es, "Gestion"@fr, "Gestão"@pt, "Verwaltung"@de, "Beheer"@nl ;
     skos:scopeNote "Exported as a rico:ManagementRelation, linked by rico:managementRelation_role; shortcut rico:isOrWasManagerOf, inverse rico:hasOrHadManager."@en ;
     skos:definition "An agent manages or managed a record resource."@en .
 
 v:ownership a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Ownership"@en ;
+    skos:prefLabel "Ownership"@en, "Propiedad"@es, "Propriété"@fr, "Propriedade"@pt, "Eigentum"@de, "Eigendom"@nl ;
     skos:scopeNote "Exported as a rico:OwnershipRelation, linked by rico:ownershipRelation_role; shortcut rico:isOrWasOwnerOf, inverse rico:hasOrHadOwner."@en ;
     skos:definition "An agent owns or owned a thing."@en .
 
 v:agent-hierarchical a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Hierarchical (agents)"@en ;
+    skos:prefLabel "Hierarchical (agents)"@en, "Jerárquico (agentes)"@es, "Hiérarchique (agents)"@fr, "Hierárquico (entidades)"@pt, "Hierarchisch (Akteure)"@de, "Hiërarchisch (archiefvormers)"@nl ;
     skos:scopeNote "Exported as a rico:AgentHierarchicalRelation, linked by rico:agentHierarchicalRelation_role; shortcut rico:hasOrHadSubordinate, inverse rico:isOrWasSubordinateTo. ISAAR(CPF) 5.3.2."@en ;
     skos:definition "One agent is or was subordinate to another."@en .
 
 v:agent-temporal a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Succession (agents)"@en ;
+    skos:prefLabel "Succession (agents)"@en, "Sucesión (agentes)"@es, "Succession (agents)"@fr, "Sucessão (entidades)"@pt, "Nachfolge (Akteure)"@de, "Opvolging (archiefvormers)"@nl ;
     skos:scopeNote "Exported as a rico:AgentTemporalRelation, linked by rico:agentTemporalRelation_role; shortcut rico:hasSuccessor, inverse rico:isSuccessorOf. ISAAR(CPF) 5.3.2."@en ;
     skos:definition "One agent succeeded another."@en .
 
 v:agent-control a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Control (agents)"@en ;
+    skos:prefLabel "Control (agents)"@en, "Control (agentes)"@es, "Contrôle (agents)"@fr, "Controlo (entidades)"@pt, "Kontrolle (Akteure)"@de, "Gezag (archiefvormers)"@nl ;
     skos:scopeNote "Exported as a rico:AgentControlRelation, linked by rico:agentControlRelation_role; shortcut rico:isOrWasControllerOf, inverse rico:hasOrHadController."@en ;
     skos:definition "One agent controls or controlled another."@en .
 
 v:agent-associated a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Associated agents"@en ;
+    skos:prefLabel "Associated agents"@en, "Agentes asociados"@es, "Agents associés"@fr, "Entidades associadas"@pt, "Zugeordnete Akteure"@de, "Verwante archiefvormers"@nl ;
     skos:scopeNote "Exported as a rico:AgentToAgentRelation, linked by rico:agentToAgentRelation_role; shortcut rico:isAgentAssociatedWithAgent (symmetric). ISAAR(CPF) 5.3.2."@en ;
     skos:definition "Two agents that are or were associated."@en .
 
 v:subject a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Subject"@en ;
+    skos:prefLabel "Subject"@en, "Materia"@es, "Sujet"@fr, "Assunto"@pt, "Gegenstand"@de, "Onderwerp"@nl ;
     skos:scopeNote "Shortcut rico:hasOrHadSubject, inverse rico:isOrWasSubjectOf. RiC-O 1.1 has no Relation subclass for it; with its assertions, dates or evidence it is exported as a rico:Relation (rico:relation_role). Subject access points of ISAD(G) 3.1 and AtoM."@en ;
     skos:definition "A record resource is or was about a thing: a subject concept, a place or an agent."@en .
 
 v:place a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Place"@en ;
+    skos:prefLabel "Place"@en, "Lugar"@es, "Lieu"@fr, "Local"@pt, "Ort"@de, "Plaats"@nl ;
     skos:scopeNote "Exported as a rico:PlaceRelation, linked by rico:placeRelation_role; shortcut rico:isPlaceAssociatedWith, inverse rico:isAssociatedWithPlace. Place access points of AtoM."@en ;
     skos:definition "A place is associated with the existence and lifecycle of a thing, such as a unit of description or an agent."@en .
 
 v:place-containment a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Place containment"@en ;
+    skos:prefLabel "Place containment"@en, "Contención en un lugar"@es, "Contenance géographique"@fr, "Ocupação de local"@pt, "Ortseinschluss"@de, "Plaatselijke omvanging"@nl ;
     skos:scopeNote "Shortcut rico:containsOrContained, inverse rico:isOrWasContainedBy. RiC-O 1.1 has no Relation subclass for it; with its dates and assertions it is exported as a rico:Relation (rico:relation_role). The place a place lies in now is kept on the place itself; this records containment with its dates, such as a former one."@en ;
     skos:definition "A place contains or contained another, such as a district a farm lay in before a boundary changed."@en .
 
 v:family a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Family association"@en ;
+    skos:prefLabel "Family association"@en, "Asociación familiar"@es, "Lien familial"@fr, "Associação familiar"@pt, "Familienbeziehung"@de, "Familieband"@nl ;
     skos:scopeNote "Exported as a rico:FamilyRelation, linked by rico:familyRelation_role; shortcut rico:hasFamilyAssociationWith (symmetric)."@en ;
     skos:definition "Two persons who belong to the same family."@en .
 
 v:child a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Child"@en ;
+    skos:prefLabel "Child"@en, "Hijo"@es, "Enfant"@fr, "Filho"@pt, "Kind"@de, "Kind"@nl ;
     skos:scopeNote "Exported as a rico:ChildRelation, linked by rico:childRelation_role; shortcut rico:hasChild, inverse rico:isChildOf."@en ;
     skos:definition "A person is the parent of another."@en .
 
 v:descendance a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Descendance"@en ;
+    skos:prefLabel "Descendance"@en, "Descendencia"@es, "Descendance"@fr, "Descendência"@pt, "Abstammung"@de, "Afstammeling"@nl ;
     skos:scopeNote "Exported as a rico:DescendanceRelation, linked by rico:descendanceRelation_role; shortcut rico:hasDescendant, inverse rico:hasAncestor."@en ;
     skos:definition "A person is an ancestor of another, further back than a parent."@en .
 
 v:sibling a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Siblings"@en ;
+    skos:prefLabel "Siblings"@en, "Hermanos"@es, "Fratrie"@fr, "Irmãos"@pt, "Geschwister"@de, "Broers/zussen"@nl ;
     skos:scopeNote "Exported as a rico:SiblingRelation, linked by rico:siblingRelation_role; shortcut rico:hasSibling (symmetric)."@en ;
     skos:definition "Two persons are siblings."@en .
 
 v:spouse a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Spouses"@en ;
+    skos:prefLabel "Spouses"@en, "Cónyuges"@es, "Conjoints"@fr, "Cônjuges"@pt, "Ehepartner"@de, "Echtgenoten"@nl ;
     skos:scopeNote "Exported as a rico:SpouseRelation, linked by rico:spouseRelation_role; shortcut rico:hasOrHadSpouse (symmetric)."@en ;
     skos:definition "Two persons are or were married."@en .
 
 v:guardianship a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Guardianship"@en ;
+    skos:prefLabel "Guardianship"@en, "Tutela"@es, "Tutelle"@fr, "Tutela"@pt, "Vormundschaft"@de, "Voogdij"@nl ;
     skos:scopeNote "Exported as a rico:FamilyRelation, linked by rico:familyRelation_role; shortcut openricx:isOrWasGuardianOf, inverse openricx:isOrWasUnderGuardianshipOf (extension ontology 1.4.0, a subproperty of rico:hasFamilyAssociationWith)."@en ;
     skos:definition "An agent is or was the legal guardian of a person."@en .
 
 v:adoption a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Adoption"@en ;
+    skos:prefLabel "Adoption"@en, "Adopción"@es, "Adoption"@fr, "Adoção"@pt, "Adoption"@de, "Adoptie"@nl ;
     skos:scopeNote "Exported as a rico:ChildRelation, linked by rico:childRelation_role; shortcut openricx:hasAdoptedChild, inverse openricx:isOrWasAdoptedChildOf (extension ontology 1.4.0, a subproperty of rico:hasChild)."@en ;
     skos:definition "A person adopted another as their child."@en .
 
 v:fostering a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Fostering"@en ;
+    skos:prefLabel "Fostering"@en, "Acogida"@es, "Mise en nourrice"@fr, "Acolhimento"@pt, "Pflege"@de, "Uithuisplaatsing"@nl ;
     skos:scopeNote "Exported as a rico:FamilyRelation, linked by rico:familyRelation_role; shortcut openricx:hasFosterChild, inverse openricx:isOrWasFosterChildOf (extension ontology 1.4.0, a subproperty of rico:hasFamilyAssociationWith)."@en ;
     skos:definition "An agent fostered a person, in care without legal adoption."@en .
 
 v:membership a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Membership"@en ;
+    skos:prefLabel "Membership"@en, "Membresía"@es, "Appartenance"@fr, "Filiação"@pt, "Mitgliedschaft"@de, "Lidmaatschap"@nl ;
     skos:scopeNote "Exported as a rico:MembershipRelation, linked by rico:membershipRelation_role; shortcut rico:hasOrHadMember, inverse rico:isOrWasMemberOf."@en ;
     skos:definition "A person is or was a member of a family or corporate body."@en .
 
 v:leadership a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Leadership"@en ;
+    skos:prefLabel "Leadership"@en, "Liderazgo"@es, "Direction"@fr, "Liderança"@pt, "Führung"@de, "Leiding"@nl ;
     skos:scopeNote "Exported as a rico:LeadershipRelation, linked by rico:leadershipRelation_role; shortcut rico:isOrWasLeaderOf, inverse rico:hasOrHadLeader."@en ;
     skos:definition "A person leads or led a family or corporate body."@en .
 
 v:position-holding a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Position holding"@en ;
+    skos:prefLabel "Position holding"@en, "Ocupación de un cargo"@es, "Poste occupé"@fr, "Exercício de cargo"@pt, "Inhaber einer Funktion"@de, "Functievervulling"@nl ;
     skos:scopeNote "Exported as a rico:PositionHoldingRelation, linked by rico:positionHoldingRelation_role; shortcut rico:occupiesOrOccupied, inverse rico:isOrWasOccupiedBy."@en ;
     skos:definition "A person occupies or occupied a position."@en .
 
 v:position-in-group a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Position in a group"@en ;
+    skos:prefLabel "Position in a group"@en, "Pertenencia a un grupo"@es, "Poste dans un groupe"@fr, "Posição num grupo"@pt, "Position in einer Gruppe"@de, "Positie in een groep"@nl ;
     skos:scopeNote "Exported as a rico:PositionToGroupRelation, linked by rico:positionToGroupRelation_role; shortcut rico:existsOrExistedIn, inverse rico:hasOrHadPosition."@en ;
     skos:definition "A position exists or existed in a corporate body or family."@en .
 
 v:group-subdivision a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Subdivision"@en ;
+    skos:prefLabel "Subdivision"@en, "Subdivisión"@es, "Subdivision"@fr, "Subdivisão"@pt, "Unterteilung"@de, "Onderverdeling"@nl ;
     skos:scopeNote "Exported as a rico:GroupSubdivisionRelation, linked by rico:groupSubdivisionRelation_role; shortcut rico:hasOrHadSubdivision, inverse rico:isOrWasSubdivisionOf."@en ;
     skos:definition "A corporate body or family is or was a subdivision of another, such as a department of a ministry."@en .
 
 v:knowing a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Acquaintance"@en ;
+    skos:prefLabel "Acquaintance"@en, "Conocimiento"@es, "Connaissance"@fr, "Conhecido"@pt, "Bekanntschaft"@de, "Bekende"@nl ;
     skos:scopeNote "Exported as a rico:KnowingRelation, linked by rico:knowingRelation_role; shortcut rico:knows (symmetric)."@en ;
     skos:definition "Two persons knew each other directly."@en .
 
 v:knowing-of a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Knowing of"@en ;
+    skos:prefLabel "Knowing of"@en, "Conocimiento de"@es, "Connaissance de"@fr, "Conhecimento de"@pt, "Bekanntsein mit"@de, "Kennis van"@nl ;
     skos:scopeNote "Exported as a rico:KnowingOfRelation, linked by rico:knowingOfRelation_role; shortcut rico:knowsOf, inverse rico:knownBy."@en ;
     skos:definition "A person knew of another without knowing them directly."@en .
 
 v:correspondence a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Correspondence"@en ;
+    skos:prefLabel "Correspondence"@en, "Correspondencia"@es, "Correspondance"@fr, "Correspondência"@pt, "Schriftverkehr"@de, "Correspondentie"@nl ;
     skos:scopeNote "Exported as a rico:CorrespondenceRelation, linked by rico:correspondenceRelation_role; shortcut rico:hasOrHadCorrespondent (symmetric)."@en ;
     skos:definition "Two persons corresponded with each other."@en .
 
 v:teaching a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Teaching"@en ;
+    skos:prefLabel "Teaching"@en, "Enseñanza"@es, "Enseignement"@fr, "Ensino"@pt, "Lehre"@de, "Onderwijs"@nl ;
     skos:scopeNote "Exported as a rico:TeachingRelation, linked by rico:teachingRelation_role; shortcut rico:hasOrHadStudent, inverse rico:hasOrHadTeacher."@en ;
     skos:definition "A person taught another."@en .
 
 v:study-at a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Study"@en ;
+    skos:prefLabel "Study"@en, "Estudio"@es, "Étude"@fr, "Estudo"@pt, "Studium"@de, "Studie"@nl ;
     skos:scopeNote "Exported as a rico:StudyAtRelation, linked by rico:studyAtRelation_role; shortcut rico:isOrWasAttendedByStudent, inverse rico:studiesOrStudiedAt."@en ;
     skos:definition "A person studied at a corporate body, such as a school or university."@en .
 
 v:work a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Work relation"@en ;
+    skos:prefLabel "Work relation"@en, "Relación laboral"@es, "Rapport de travail"@fr, "Relação de trabalho"@pt, "Arbeitsbeziehung"@de, "Werkrelatie"@nl ;
     skos:scopeNote "Exported as a rico:WorkRelation, linked by rico:workRelation_role; shortcut rico:hasOrHadWorkRelationWith (symmetric)."@en ;
     skos:definition "Two agents work or worked together in the course of their activities."@en .
 
 v:occupation a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Occupation"@en ;
+    skos:prefLabel "Occupation"@en, "Ocupación"@es, "Occupation"@fr, "Ocupação"@pt, "Beruf"@de, "Beroep"@nl ;
     skos:scopeNote "Shortcut rico:hasOrHadOccupationOfType from a rico:Person to a rico:OccupationType; with its dates it is exported as an openricx:Occupation (extension ontology 1.4.0), which RiC-O 1.1 lacks. ISAAR(CPF) 5.2.5."@en ;
     skos:definition "A person pursues or pursued an occupation of a kind, such as attorney or carpenter."@en .
 
 v:legal-status a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Legal status"@en ;
+    skos:prefLabel "Legal status"@en, "Situación legal"@es, "Statut juridique"@fr, "Estatuto legal"@pt, "Rechtsstatus"@de, "Juridische status"@nl ;
     skos:scopeNote "Shortcut rico:hasOrHadLegalStatus from a rico:Agent to a rico:LegalStatus; RiC-O 1.1 has no Relation subclass for it, so with its dates it is exported as a rico:Relation. ISAAR(CPF) 5.2.4."@en ;
     skos:definition "An agent has or had a legal status, such as a company or a trust."@en .
 
 v:documentary-form a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Documentary form type"@en ;
+    skos:prefLabel "Documentary form type"@en, "Tipo de forma documental"@es, "Type de forme documentaire"@fr, "Tipo de forma documental"@pt, "Dokumentarische Gattungsart"@de, "Soort documentvorm"@nl ;
     skos:scopeNote "Shortcut rico:hasDocumentaryFormType from a rico:Record or rico:RecordPart to a rico:DocumentaryFormType, inverse rico:isDocumentaryFormTypeOf; from a rico:RecordSet, which RiC-O 1.1 types only through its members, it is rico:hasOrHadSomeMembersWithDocumentaryFormType. RiC-O 1.1 has no Relation subclass for it. Genre access points of AtoM and EAD (genreform)."@en ;
     skos:definition "A record is of a documentary form, such as a letter, a minute book or a photograph album; a record set has members of that form."@en .
 
 v:storage a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Storage"@en ;
+    skos:prefLabel "Storage"@en, "Almacenamiento"@es, "Committage"@fr, "Depósito"@pt, "Aufbewahrung"@de, "Opslag"@nl ;
     skos:scopeNote "Shortcut openricx:isOrWasStoredIn (extension ontology 1.6.0), inverse openricx:storesOrStored; RiC-O 1.1 has no storage relation, so its dates go on a rico:Relation. AtoM's link from a description to a physical object."@en ;
     skos:definition "A unit of description, an instantiation or a smaller container is or was kept in a container."@en .
 
 v:location a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Storage location"@en ;
+    skos:prefLabel "Storage location"@en, "Lugar de almacenamiento"@es, "Lieu de committage"@fr, "Local de depósito"@pt, "Aufbewahrungsort"@de, "Opslaglocatie"@nl ;
     skos:scopeNote "Shortcut rico:hasOrHadLocation, inverse rico:isOrWasLocationOf, from a container to a storage place; RiC-O 1.1 has no Relation subclass for it, so its dates go on a rico:Relation. Its dates are the container's movements."@en ;
     skos:definition "A container is or was kept in a storage place, from one date to another."@en .
 
 v:performance a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Performance"@en ;
+    skos:prefLabel "Performance"@en, "Interpretación"@es, "Exécution"@fr, "Desempenho"@pt, "Aufführung"@de, "Uitvoering"@nl ;
     skos:scopeNote "Exported as a rico:PerformanceRelation, linked by rico:performanceRelation_role; shortcut rico:isOrWasPerformedBy, inverse rico:performsOrPerformed."@en ;
     skos:definition "An agent performs or performed an activity, in a role."@en .
 
 v:participation a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Participation"@en ;
+    skos:prefLabel "Participation"@en, "Participación"@es, "Participation"@fr, "Participação"@pt, "Beteiligung"@de, "Deelname"@nl ;
     skos:scopeNote "Shortcut rico:hasOrHadParticipant, inverse rico:isOrWasParticipantIn. RiC-O 1.1 has no Relation subclass for it; with its role (openricx:relationHasAgentRole), dates, assertions or evidence it is exported as a rico:Relation (rico:relation_role)."@en ;
     skos:definition "A thing, such as a person, takes or took part in an activity, actively or passively, in a role such as spouse or witness."@en .
 
 v:result a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Result"@en ;
+    skos:prefLabel "Result"@en, "Resultado"@es, "Résultat"@fr, "Resultado"@pt, "Ergebnis"@de, "Resultaat"@nl ;
     skos:scopeNote "Shortcut rico:resultsOrResultedIn, inverse rico:resultsOrResultedFrom. RiC-O 1.1 has no Relation subclass for it; with its dates, assertions or evidence it is exported as a rico:Relation (rico:relation_role). A production activity names what it resulted in (Provenance and Event profile)."@en ;
     skos:definition "An activity results or resulted in a thing, such as the records it produced."@en .
 
 v:documentation a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Documentation"@en ;
+    skos:prefLabel "Documentation"@en, "Documentación"@es, "Documentation"@fr, "Documentação"@pt, "Dokumentation"@de, "Documentatie"@nl ;
     skos:scopeNote "Exported as a rico:ActivityDocumentationRelation, linked by rico:activityDocumentationRelation_role; shortcut rico:documents, inverse rico:documentedBy."@en ;
     skos:definition "A record resource documents an activity: it was made in the course of it or records it."@en .
 
 v:subevent a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Part of an activity"@en ;
+    skos:prefLabel "Part of an activity"@en, "Parte de una actividad"@es, "Faisant partie d'une activité"@fr, "Parte de uma atividade"@pt, "Teil einer Aktivität"@de, "Onderdeel van een activiteit"@nl ;
     skos:scopeNote "Shortcut rico:hasOrHadSubevent, inverse rico:isOrWasSubeventOf. RiC-O 1.1 has no Relation subclass for it; with its dates or assertions it is exported as a rico:Relation (rico:relation_role)."@en ;
     skos:definition "An activity is or was one of the activities that make up a broader one."@en .
 
 v:material-creator a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Creator of accessioned material"@en ;
+    skos:prefLabel "Creator of accessioned material"@en, "Productor de material ingresado"@es, "Producteur de documents versés"@fr, "Produtor de material incorporado"@pt, "Urheber zugegangener Unterlagen"@de, "Archiefvormer van aanwonstmateriaal"@nl ;
     skos:scopeNote "Exported as rico:isRelatedTo: AtoM's and Heratio's creators of an accession, an agent who created material the accession brought in, before any description of it names the agent as its creator."@en ;
     skos:definition "An agent who created material that an accession brought in."@en .
 
 v:accrual a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Accrual"@en ;
+    skos:prefLabel "Accrual"@en, "Nuevo ingreso"@es, "Accroissement"@fr, "Incorporação"@pt, "Zuwachs"@de, "Aanvulling"@nl ;
     skos:scopeNote "Exported as rico:isRelatedTo: AtoM's and Heratio's accrual, a later accession that adds to an earlier one."@en ;
     skos:definition "A later accession adds to an earlier one."@en .
 
 v:covers a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Coverage by an agreement"@en ;
+    skos:prefLabel "Coverage by an agreement"@en, "Cobertura por un acuerdo"@es, "Couverture par un accord"@fr, "Cobertura por um acordo"@pt, "Abdeckung durch eine Vereinbarung"@de, "Dekking door een overeenkomst"@nl ;
     skos:scopeNote "Shortcut rico:hasOrHadSubject, inverse rico:isOrWasSubjectOf, from a donor agreement (a rico:Record) to the unit of description it covers; RiC-O 1.1 has no Relation subclass for it, so its dates go on a rico:Relation. Heratio's donor_agreement_record, covers."@en ;
     skos:definition "A donor agreement covers a unit of description."@en .
 
 v:partly-covers a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Partial coverage by an agreement"@en ;
+    skos:prefLabel "Partial coverage by an agreement"@en, "Cobertura parcial por un acuerdo"@es, "Couverture partielle par un accord"@fr, "Cobertura parcial por um acordo"@pt, "Teilweise Abdeckung durch eine Vereinbarung"@de, "Gedeeltelijke dekking door een overeenkomst"@nl ;
     skos:scopeNote "Shortcut rico:hasOrHadSubject, inverse rico:isOrWasSubjectOf, from a donor agreement (a rico:Record) to a unit of description it covers in part; RiC-O 1.1 has no Relation subclass for it, so its dates go on a rico:Relation. Heratio's donor_agreement_record, partially covers."@en ;
     skos:definition "A donor agreement covers part of a unit of description."@en .
 
 v:refers-to a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Reference from an agreement"@en ;
+    skos:prefLabel "Reference from an agreement"@en, "Referencia de un acuerdo"@es, "Référence d'un accord"@fr, "Referência de um acordo"@pt, "Verweis aus einer Vereinbarung"@de, "Referentie uit een overeenkomst"@nl ;
     skos:scopeNote "Exported as a rico:RecordResourceToRecordResourceRelation, linked by rico:recordResourceToRecordResourceRelation_role; shortcut rico:isRecordResourceAssociatedWithRecordResource. Heratio's donor_agreement_record, references: a donor agreement names a unit of description it does not cover."@en ;
     skos:definition "A donor agreement refers to a unit of description."@en .
 
 v:derivation a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Derivation"@en ;
+    skos:prefLabel "Derivation"@en, "Derivación"@es, "Dérivation"@fr, "Derivação"@pt, "Ableitung"@de, "Afgeleide"@nl ;
     skos:scopeNote "Exported as a rico:DerivationRelation, linked by rico:derivationRelation_role; shortcut rico:hasOrHadDerivedInstantiation, inverse rico:isOrWasDerivedFromInstantiation. From the instantiation a copy was made of to the copy: a master scan and its viewing copy, a paper letter and its scan."@en ;
     skos:definition "One instantiation is or was derived from another."@en .
 
 v:mandate a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Mandate"@en ;
+    skos:prefLabel "Mandate"@en, "Mandato"@es, "Mandat"@fr, "Mandato"@pt, "Mandat"@de, "Mandaat"@nl ;
     skos:scopeNote "Exported as a rico:MandateRelation, linked by rico:mandateRelation_role; shortcut rico:authorizes, inverse rico:authorizedBy. From a rule of rule type mandate (a rico:Mandate) to the agent it gives authority to. ISAAR(CPF) 5.2.6."@en ;
     skos:definition "A mandate gives or gave an agent its authority."@en .
 
 v:regulation a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Regulation"@en ;
+    skos:prefLabel "Regulation"@en, "Reglamento"@es, "Réglementation"@fr, "Regulamento"@pt, "Verordnung"@de, "Regeling"@nl ;
     skos:scopeNote "Shortcut rico:regulatesOrRegulated, inverse rico:isOrWasRegulatedBy. RiC-O 1.1 has no Relation subclass for it; with its dates or assertions it is exported as a rico:Relation (rico:relation_role). A rule governing a unit of description, an activity, an agent or an instantiation. ISDF 5.2.4."@en ;
     skos:definition "A rule regulates or regulated something."@en .
 
 v:issuance a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Issuance"@en, "Uitreiking"@af ;
+    skos:prefLabel "Issuance"@en, "Uitreiking"@af, "Emisión"@es, "Émission"@fr, "Emissão"@pt, "Ausstellung"@de, "Uitgave"@nl ;
     skos:scopeNote "Exported as a rico:RuleRelation; shortcut rico:issuedBy, inverse rico:isResponsibleForIssuing. From a rule to the agent that issued it, such as Parliament, a minister or the institution's council (roadmap step 12d)."@en ;
     skos:definition "A rule was issued by an agent."@en .
 
 v:enforcement a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Enforcement"@en, "Afdwinging"@af ;
+    skos:prefLabel "Enforcement"@en, "Afdwinging"@af, "Aplicación"@es, "Application"@fr, "Aplicação"@pt, "Vollstreckung"@de, "Handhaving"@nl ;
     skos:scopeNote "Exported as a rico:RuleRelation; shortcut rico:isOrWasEnforcedBy, inverse rico:isOrWasResponsibleForEnforcing. From a rule to the agent that enforces it, such as the National Archives or the Information Regulator (roadmap step 12d)."@en ;
     skos:definition "A rule is or was enforced by an agent."@en .
 
 v:expression a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Expression"@en, "Uitdrukking"@af ;
+    skos:prefLabel "Expression"@en, "Uitdrukking"@af, "Expresión"@es, "Expression"@fr, "Expressão"@pt, "Ausdruck"@de, "Uiting"@nl ;
     skos:scopeNote "Exported as a rico:RuleRelation; shortcut rico:isOrWasExpressedBy, inverse rico:expressesOrExpressed. From a rule to the record that carries its text, such as the Government Gazette that published it or the signed policy (roadmap step 12d)."@en ;
     skos:definition "A rule is or was expressed by a record."@en .
 
 v:amendment a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Amendment"@en, "Wysiging"@af ;
+    skos:prefLabel "Amendment"@en, "Wysiging"@af, "Modificación"@es, "Modification"@fr, "Alteração"@pt, "Änderung"@de, "Wijziging"@nl ;
     skos:scopeNote "Exported as a rico:RuleRelation; shortcut openricx:amendsOrAmended, inverse openricx:isOrWasAmendedBy, as RiC-O 1.1 has only rico:isRuleAssociatedWith. From an amending rule to the rule it amends (roadmap step 12d)."@en ;
     skos:definition "A rule amends or amended another."@en .
 
 v:supersession a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Supersession"@en, "Vervanging"@af ;
+    skos:prefLabel "Supersession"@en, "Vervanging"@af, "Sustitución"@es, "Substitution"@fr, "Substituição"@pt, "Außer Kraftsetzung"@de, "Vervanging"@nl ;
     skos:scopeNote "Exported as a rico:RuleRelation; shortcut openricx:supersedesOrSuperseded, inverse openricx:isOrWasSupersededBy, as RiC-O 1.1 has only rico:isRuleAssociatedWith. From a rule to the rule it replaced (roadmap step 12d)."@en ;
     skos:definition "A rule supersedes or superseded another."@en .
 
 v:premises a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Premises"@en ;
+    skos:prefLabel "Premises"@en, "Sede"@es, "Prémisse"@fr, "Instalações"@pt, "Räumlichkeiten"@de, "Huisvesting"@nl ;
     skos:scopeNote "Shortcut rico:hasOrHadLocation, inverse rico:isOrWasLocationOf, from a repository to a place where it is or was; RiC-O 1.1 has no Relation subclass for it, so its dates, the time it was there, go on a rico:Relation. ISDIAH 5.3.6 (buildings) as places, as the design review of 2 November 2026 asks (scenario B)."@en ;
     skos:definition "A repository is or was located at a place."@en .
 
 v:description a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Description"@en ;
+    skos:prefLabel "Description"@en, "Descripción"@es, "Description"@fr, "Descrição"@pt, "Beschreibung"@de, "Beschrijving"@nl ;
     skos:scopeNote "Shortcut rico:describesOrDescribed, inverse rico:isOrWasDescribedBy, from a finding aid kept as a record to the record set it describes; RiC-O 1.1 has no Relation subclass for it, so its assertions go on a rico:Relation. ISAD(G) 3.4.5 as a relation (ADR 0028)."@en ;
     skos:definition "A record, such as a finding aid, describes or described another record resource."@en .
 
 v:constituent a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Constituent"@en ;
+    skos:prefLabel "Constituent"@en, "Constituyente"@es, "Constituant"@fr, "Constituinte"@pt, "Bestandteil"@de, "Onderdeel"@nl ;
     skos:scopeNote "Exported as a rico:WholePartRelation; shortcut rico:hasOrHadConstituent from a rico:Record or rico:RecordPart to another, inverse rico:isOrWasConstituentOf. RiC-CM RiC-R003."@en ;
     skos:definition "A record or record part has or had another record or record part as a constituent, such as a report with its annexure."@en .
 
 v:component a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Component"@en ;
+    skos:prefLabel "Component"@en, "Componente"@es, "Composante"@fr, "Componente"@pt, "Komponente"@de, "Onderdeel"@nl ;
     skos:scopeNote "Exported as a rico:WholePartRelation; shortcut rico:hasOrHadComponent, inverse rico:isOrWasComponentOf. RiC-CM RiC-R004."@en ;
     skos:definition "An instantiation has or had another instantiation as a component, such as a film in two reels."@en .
 
 v:temporal-order a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Order in time"@en ;
+    skos:prefLabel "Order in time"@en, "Orden temporal"@es, "Ordre chronologique"@fr, "Ordem temporal"@pt, "Zeitliche Ordnung"@de, "Volgorde in tijd"@nl ;
     skos:scopeNote "Exported as a rico:TemporalRelation; shortcut rico:precedesInTime, inverse rico:followsInTime. RiC-CM RiC-R009."@en ;
     skos:definition "One thing comes before another in time, whether or not they stand in a sequence."@en .
 
 v:draft a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Draft"@en ;
+    skos:prefLabel "Draft"@en, "Borrador"@es, "Ébauche"@fr, "Preliminar"@pt, "Entwurf"@de, "Concept"@nl ;
     skos:scopeNote "Exported as a rico:RecordResourceGeneticRelation; shortcut rico:isDraftOf from a rico:Record or rico:RecordPart to another, inverse rico:hasDraft. RiC-CM RiC-R011."@en ;
     skos:definition "A record or record part is a draft of another."@en .
 
 v:reply a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Reply"@en ;
+    skos:prefLabel "Reply"@en, "Respuesta"@es, "Réponse"@fr, "Resposta"@pt, "Antwort"@de, "Antwoord"@nl ;
     skos:scopeNote "Exported as a rico:RecordResourceToRecordResourceRelation; shortcut rico:hasReply, inverse rico:isReplyTo. RiC-CM RiC-R013."@en ;
     skos:definition "A record resource, usually a letter or message, was answered by another."@en .
 
 v:migration a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Migration"@en ;
+    skos:prefLabel "Migration"@en, "Migración"@es, "Migration"@fr, "Migração"@pt, "Migration"@de, "Migratie"@nl ;
     skos:scopeNote "Exported as a rico:MigrationRelation; shortcut rico:migratedInto, inverse rico:migratedFrom. RiC-CM RiC-R015."@en ;
     skos:definition "An instantiation was migrated into another, such as a word processor file into PDF/A."@en .
 
 v:main-subject a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Main subject"@en ;
+    skos:prefLabel "Main subject"@en, "Materia principal"@es, "Sujet principal"@fr, "Assunto principal"@pt, "Hauptgegenstand"@de, "Hoofdonderwerp"@nl ;
     skos:scopeNote "Exported as rico:hasOrHadMainSubject, inverse rico:isOrWasMainSubjectOf. RiC-CM RiC-R020."@en ;
     skos:definition "What a record resource is chiefly about, where its other subjects matter less."@en .
 
 v:provenance a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Provenance"@en ;
+    skos:prefLabel "Provenance"@en, "Procedencia"@es, "Provenance"@fr, "Proveniência"@pt, "Provenienz"@de, "Herkomst"@nl ;
     skos:scopeNote "Exported as a rico:OrganicProvenanceRelation; shortcut rico:hasOrganicProvenance, inverse rico:isOrganicProvenanceOf. RiC-CM RiC-R026."@en ;
     skos:definition "A record resource or instantiation was created, accumulated, sent or received by an agent, where the source does not say which."@en .
 
 v:receiver a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Receiver"@en ;
+    skos:prefLabel "Receiver"@en, "Receptor"@es, "Destinataire"@fr, "Destinatário"@pt, "Empfänger"@de, "Ontvanger"@nl ;
     skos:scopeNote "Exported as a rico:AccumulationRelation; shortcut rico:hasReceiver, inverse rico:isReceiverOf. RiC-CM RiC-R029."@en ;
     skos:definition "The agent that received a record resource or instantiation, whether or not it was addressed to that agent."@en .
 
 v:collector a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Collector"@en ;
+    skos:prefLabel "Collector"@en, "Recolector"@es, "Collecteur"@fr, "Colecionador"@pt, "Sammler"@de, "Verzamelaar"@nl ;
     skos:scopeNote "Exported as a rico:AccumulationRelation; shortcut rico:hasCollector, inverse rico:isCollectorOf. RiC-CM RiC-R030."@en ;
     skos:definition "The agent that gathered a record resource or instantiation into a collection."@en .
 
 v:sender a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Sender"@en ;
+    skos:prefLabel "Sender"@en, "Remitente"@es, "Expéditeur"@fr, "Remetente"@pt, "Absender"@de, "Afzender"@nl ;
     skos:scopeNote "Exported as a rico:OrganicProvenanceRelation; shortcut rico:hasSender, inverse rico:isSenderOf. RiC-CM RiC-R031."@en ;
     skos:definition "The agent that sent a record resource or instantiation, such as a letter."@en .
 
 v:addressee a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Addressee"@en ;
+    skos:prefLabel "Addressee"@en, "Destinatario"@es, "Destinataire"@fr, "Destinatário"@pt, "Adressat"@de, "Ontvanger"@nl ;
     skos:scopeNote "Exported as a rico:OrganicProvenanceRelation; shortcut rico:hasAddressee, inverse rico:isAddresseeOf. RiC-CM RiC-R032."@en ;
     skos:definition "The agent a record resource or instantiation was addressed to."@en .
 
 v:authorship a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Author"@en ;
+    skos:prefLabel "Author"@en, "Autor"@es, "Auteur"@fr, "Autor"@pt, "Verfasser"@de, "Auteur"@nl ;
     skos:scopeNote "Exported as a rico:AuthorshipRelation; shortcut rico:hasAuthor from a rico:Record, inverse rico:isAuthorOf. RiC-CM RiC-R079."@en ;
     skos:definition "The person, group or position that wrote or is answerable for the content of a record."@en .
 
 v:authority a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Authority"@en ;
+    skos:prefLabel "Authority"@en, "Autoridad"@es, "Autorité"@fr, "Autoridade"@pt, "Behörde"@de, "Gezaghebbende"@nl ;
     skos:scopeNote "Exported as a rico:AuthorityRelation; shortcut rico:hasOrHadAuthorityOver, inverse rico:isOrWasUnderAuthorityOf. RiC-CM RiC-R036."@en ;
     skos:definition "An agent has or had authority over something, such as a place, an activity or another agent."@en .
 
 v:event-association a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Associated event"@en ;
+    skos:prefLabel "Associated event"@en, "Evento asociado"@es, "Événement associé"@fr, "Evento associado"@pt, "Mitwirkungsereignis"@de, "Gerelateerde gebeurtenis"@nl ;
     skos:scopeNote "Exported as a rico:EventRelation; shortcut rico:isEventAssociatedWith, inverse rico:isAssociatedWithEvent. RiC-CM RiC-R057."@en ;
     skos:definition "An activity or event is associated with something, where no closer relation is known."@en .
 
 v:jurisdiction a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Jurisdiction"@en ;
+    skos:prefLabel "Jurisdiction"@en, "Jurisdicción"@es, "Ressort de compétence"@fr, "Jurisdição"@pt, "Zuständigkeit"@de, "Bevoegdheid"@nl ;
     skos:scopeNote "Exported as a rico:PlaceRelation; shortcut rico:isOrWasJurisdictionOf, inverse rico:hasOrHadJurisdiction. RiC-CM RiC-R076."@en ;
     skos:definition "A place is or was the jurisdiction of an agent."@en .
 
 v:adjacency a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Adjacent places"@en ;
+    skos:prefLabel "Adjacent places"@en, "Lugares adyacentes"@es, "Lieux adjacents"@fr, "Locais adjacentes"@pt, "Angrenzende Orte"@de, "Aangrenzende plaatsen"@nl ;
     skos:scopeNote "Exported as a rico:PlaceRelation; shortcut rico:isOrWasAdjacentTo (symmetric). RiC-CM RiC-R077."@en ;
     skos:definition "Two places lie or lay next to one another."@en .
 
 v:overlap a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Overlapping places"@en ;
+    skos:prefLabel "Overlapping places"@en, "Lugares superpuestos"@es, "Lieux se chevauchant"@fr, "Locais sobrepostos"@pt, "Sich überlappende Orte"@de, "Overlappende plaatsen"@nl ;
     skos:scopeNote "Exported as a rico:PlaceRelation; shortcut rico:overlapsOrOverlapped (symmetric). RiC-CM RiC-R078."@en ;
     skos:definition "Two places cover or covered some of the same ground."@en .
 
 v:demographic-group a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Demographic group"@en ;
+    skos:prefLabel "Demographic group"@en, "Grupo demográfico"@es, "Groupe démographique"@fr, "Grupo demográfico"@pt, "Demografische Gruppe"@de, "Demografische groep"@nl ;
     skos:scopeNote "Exported as rico:hasOrHadDemographicGroup, inverse rico:isOrWasDemographicGroupOf. RiC-CM RiC-A15."@en ;
     skos:definition "A person or group belongs or belonged to a demographic group."@en .
 
 v:family-type a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Family type"@en ;
+    skos:prefLabel "Family type"@en, "Tipo de familia"@es, "Type de famille"@fr, "Tipo de família"@pt, "Familientyp"@de, "Familietype"@nl ;
     skos:scopeNote "Exported as rico:hasFamilyType, inverse rico:isFamilyTypeOf. RiC-CM RiC-A20."@en ;
     skos:definition "What kind of family it is."@en .
 
 v:representation-type a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Representation type"@en ;
+    skos:prefLabel "Representation type"@en, "Tipo de representación"@es, "Type de représentation"@fr, "Tipo de representação"@pt, "Art der Vertretung"@de, "Representatietype"@nl ;
     skos:scopeNote "Exported as rico:hasRepresentationType, inverse rico:isRepresentationTypeOf. RiC-CM RiC-A37."@en ;
     skos:definition "How an instantiation represents its content, such as text, sound or image."@en .
 
 v:mandate-type a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Mandate type"@en ;
+    skos:prefLabel "Mandate type"@en, "Tipo de mandato"@es, "Type de mandat"@fr, "Tipo de mandato"@pt, "Mandatstyp"@de, "Soortmandaat"@nl ;
     skos:scopeNote "Exported as rico:hasOrHadMandateType, inverse rico:isOrWasMandateTypeOf. RiC-CM RiC-A44."@en ;
     skos:definition "What kind of mandate it is."@en .

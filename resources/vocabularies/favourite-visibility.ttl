@@ -18,20 +18,20 @@ v: a skos:ConceptScheme ;
 v:private a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Private"@en, "Privaat"@af ;
+    skos:prefLabel "Private"@en, "Privaat"@af, "Privado"@es, "Privé"@fr, "Privado"@pt, "Privat"@de, "Privaat"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio keeps it."@en ;
     skos:definition "Only its owner."@en .
 
 v:shared a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Shared (link)"@en, "Gedeel (skakel)"@af ;
+    skos:prefLabel "Shared (link)"@en, "Gedeel (skakel)"@af, "Compartido (enlace)"@es, "Partagé (lien)"@fr, "Partilhado (link)"@pt, "Geteilt (Link)"@de, "Gedeeld (link)"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio keeps it."@en ;
     skos:definition "Anyone holding its link, until the link expires."@en .
 
 v:public a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Public"@en, "Publiek"@af ;
+    skos:prefLabel "Public"@en, "Publiek"@af, "Público"@es, "Public"@fr, "Público"@pt, "Öffentlich"@de, "Openbaar"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio keeps it."@en ;
     skos:definition "Anyone holding its link, with no end date."@en .

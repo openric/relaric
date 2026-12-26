@@ -18,62 +18,62 @@ v: a skos:ConceptScheme ;
 v:render a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Display"@en ;
+    skos:prefLabel "Display"@en, "Mostrar"@es, "Afficher"@fr, "Exibir"@pt, "Anzeigen"@de, "Weergeven"@nl ;
     skos:scopeNote "PREMIS act of a rights grant; RiC-O 1.1 has no property for it, so it is part of the rico:Rule's description."@en ;
     skos:definition "Show or play the material."@en .
 
 v:disseminate a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Disseminate"@en ;
+    skos:prefLabel "Disseminate"@en, "Difundir"@es, "Diffuser"@fr, "Divulgar"@pt, "Bereitstellen"@de, "Verspreiden"@nl ;
     skos:scopeNote "PREMIS act of a rights grant; RiC-O 1.1 has no property for it, so it is part of the rico:Rule's description."@en ;
     skos:definition "Give copies to others, such as by download."@en .
 
 v:replicate a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Replicate"@en ;
+    skos:prefLabel "Replicate"@en, "Replicar"@es, "Dupliquer"@fr, "Replicar"@pt, "Replizieren"@de, "Replicer"@nl ;
     skos:scopeNote "PREMIS act of a rights grant; RiC-O 1.1 has no property for it, so it is part of the rico:Rule's description."@en ;
     skos:definition "Make exact copies, such as for preservation."@en .
 
 v:migrate a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Migrate"@en ;
+    skos:prefLabel "Migrate"@en, "Migrar"@es, "Migrer"@fr, "Migrar"@pt, "Migrieren"@de, "Migreren"@nl ;
     skos:scopeNote "PREMIS act of a rights grant; RiC-O 1.1 has no property for it, so it is part of the rico:Rule's description."@en ;
     skos:definition "Change the material to another format."@en .
 
 v:modify a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Modify"@en ;
+    skos:prefLabel "Modify"@en, "Modificar"@es, "Modifier"@fr, "Modificar"@pt, "Verändern"@de, "Wijzigen"@nl ;
     skos:scopeNote "PREMIS act of a rights grant; RiC-O 1.1 has no property for it, so it is part of the rico:Rule's description."@en ;
     skos:definition "Change the content of the material."@en .
 
 v:delete a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Delete"@en ;
+    skos:prefLabel "Delete"@en, "Borrar"@es, "Supprimer"@fr, "Apagar"@pt, "Löschen"@de, "Verwijderen"@nl ;
     skos:scopeNote "PREMIS act of a rights grant; RiC-O 1.1 has no property for it, so it is part of the rico:Rule's description."@en ;
     skos:definition "Remove the material."@en .
 
 v:print a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Print"@en ;
+    skos:prefLabel "Print"@en, "Imprimir"@es, "Imprimer"@fr, "Imprimir"@pt, "Druck"@de, "Afdrukken"@nl ;
     skos:scopeNote "PREMIS act of a rights grant; RiC-O 1.1 has no property for it, so it is part of the rico:Rule's description."@en ;
     skos:definition "Print the material."@en .
 
 v:publish a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Publish"@en ;
+    skos:prefLabel "Publish"@en, "Publicar"@es, "Publier"@fr, "Publicar"@pt, "Veröffentlichen"@de, "Publiceren"@nl ;
     skos:scopeNote "PREMIS act of a rights grant; RiC-O 1.1 has no property for it, so it is part of the rico:Rule's description."@en ;
     skos:definition "Publish the material, such as in a book or online."@en .
 
 v:use a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Use"@en ;
+    skos:prefLabel "Use"@en, "Usar"@es, "Utiliser"@fr, "Utilizar"@pt, "Verwenden"@de, "Gebruiken"@nl ;
     skos:scopeNote "PREMIS act of a rights grant; RiC-O 1.1 has no property for it, so it is part of the rico:Rule's description."@en ;
     skos:definition "Any other use."@en .

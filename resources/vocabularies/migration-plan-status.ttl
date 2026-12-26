@@ -18,41 +18,41 @@ v: a skos:ConceptScheme ;
 v:draft a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Draft"@en, "Konsep"@af ;
+    skos:prefLabel "Draft"@en, "Konsep"@af, "Borrador"@es, "Ébauche"@fr, "Preliminar"@pt, "Entwurf"@de, "Concept"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's preservation planning, as Heratio's ahg-preservation keeps it."@en ;
     skos:definition "Being drawn up."@en .
 
 v:approved a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Approved"@en, "Goedgekeur"@af ;
+    skos:prefLabel "Approved"@en, "Goedgekeur"@af, "Aprobado"@es, "Approuvé"@fr, "Aprovado"@pt, "Genehmigt"@de, "Goedgekeurd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's preservation planning, as Heratio's ahg-preservation keeps it."@en ;
     skos:definition "Approved by someone other than who drew it up; it may be run."@en .
 
 v:in-progress a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "In progress"@en, "Aan die gang"@af ;
+    skos:prefLabel "In progress"@en, "Aan die gang"@af, "En curso"@es, "En cours"@fr, "Em curso"@pt, "In Bearbeitung"@de, "Bezig"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's preservation planning, as Heratio's ahg-preservation keeps it."@en ;
     skos:definition "Its files are being migrated."@en .
 
 v:completed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Completed"@en, "Voltooi"@af ;
+    skos:prefLabel "Completed"@en, "Voltooi"@af, "Completado"@es, "Terminé"@fr, "Completo"@pt, "Abgeschlossen"@de, "Voltooid"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's preservation planning, as Heratio's ahg-preservation keeps it."@en ;
     skos:definition "Every file was migrated or skipped."@en .
 
 v:failed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Failed"@en, "Misluk"@af ;
+    skos:prefLabel "Failed"@en, "Misluk"@af, "Fallido"@es, "Échec"@fr, "Falhado"@pt, "Fehlgeschlagen"@de, "Mislukt"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's preservation planning, as Heratio's ahg-preservation keeps it."@en ;
     skos:definition "Run, with files that could not be migrated."@en .
 
 v:cancelled a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Cancelled"@en, "Gekanselleer"@af ;
+    skos:prefLabel "Cancelled"@en, "Gekanselleer"@af, "Cancelado"@es, "Annulé"@fr, "Cancelado"@pt, "Abgebrochen"@de, "Geannuleerd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's preservation planning, as Heratio's ahg-preservation keeps it."@en ;
     skos:definition "Stopped before or while it ran."@en .

@@ -3904,7 +3904,6 @@
  "One repository": "Uma entidade detentora",
  "One row for each language a unit is described in": "Uma linha para cada língua em que uma unidade é descrita",
  "One row for each language a unit is described in, each holding only that language's values (the culture column)": "Uma linha para cada língua na qual uma unidade é descrita, contendo apenas os valores dessa língua (a coluna de cultura)",
- "One step out": "Um passo acima",
  "One was merged into :iri": "Um foi mesclado em :iri",
  "One-time link to set the password": "Link de uso único para definir a palavra-passe",
  "Only a class of an approved schedule is given to records.": "Apenas uma classe de um quadro de conservação aprovado é atribuída aos documentos de arquivo.",
@@ -6057,7 +6056,6 @@
  "Turtle": "Turtle",
  "Two people review each output": "Duas pessoas revêem cada resultado",
  "Two people review each output.": "Duas pessoas revêem cada resultado.",
- "Two steps out": "Dois passos fora",
  "Two-factor sign-in": "Autenticação em dois fatores",
  "Two-factor sign-in is not on.": "O início de sessão com dois fatores não está ativo.",
  "Two-factor sign-in is off.": "A autenticação em dois fatores está desligada.",
@@ -7501,5 +7499,7 @@
  "{1} For :count entity or relation the catalogue does not say whether its date is in the period; it counted.|[2,*] For :count entities or relations the catalogue does not say whether their date is in the period; they counted.": "{1} Para :count entidade ou relação o catálogo não indica se a sua data está no período; foi contada.|[2,*] Para :count entidades ou relações o catálogo não indica se as suas datas estão no período; foram contadas.",
  "{1} The lens also selected :count entity that is not a unit of description; the table has it.|[2,*] The lens also selected :count entities that are not units of description; the table has them.": "{1} A perspetiva também selecionou :count entidade que não é uma unidade de descrição; a tabela inclui-a.|[2,*] A perspetiva também selecionou :count entidades que não são unidades de descrição; a tabela inclui-as.",
  "{1} Your request has been submitted.|[2,*] Your :count requests have been submitted.": "{1} O seu pedido foi submetido.|[2,*] Os seus :count pedidos foram submetidos.",
- "· fixity failed": "· falha de integridade"
+ "· fixity failed": "· falha de integridade",
+ "These texts in other languages": "Estes textos noutras línguas",
+ "A visitor who chooses one of the interface languages below sees the heading, introduction, credits and footer text written for it; where one is empty, the text above is shown.": "Um visitante que escolha uma das línguas da interface abaixo vê o título, a introdução, os créditos e o texto do rodapé escritos para essa língua; quando um estiver vazio, é mostrado o texto acima."
 }

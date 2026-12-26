@@ -18,202 +18,202 @@ v: a skos:ConceptScheme ;
 v:sale a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Sale"@en, "Verkoop"@af ;
+    skos:prefLabel "Sale"@en, "Verkoop"@af, "Venta"@es, "Vente"@fr, "Venda"@pt, "Verkauf"@de, "Verkoop"@nl ;
     skos:scopeNote "Exported as the rico:ActivityType of the provenance step, a rico:Activity that affects the record (rico:affectsOrAffected). Heratio's group: Ownership changes."@en ;
     skos:definition "Ownership changes: sale."@en .
 
 v:purchase a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Purchase"@en, "Aankoop"@af ;
+    skos:prefLabel "Purchase"@en, "Aankoop"@af, "Compra"@es, "Achat"@fr, "Aquisição"@pt, "Erwerb"@de, "Aankoop"@nl ;
     skos:scopeNote "Exported as the rico:ActivityType of the provenance step, a rico:Activity that affects the record (rico:affectsOrAffected). Heratio's group: Ownership changes."@en ;
     skos:definition "Ownership changes: purchase."@en .
 
 v:auction a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Auction Sale"@en, "Veilingverkoop"@af ;
+    skos:prefLabel "Auction Sale"@en, "Veilingverkoop"@af, "Subasta"@es, "Vente aux enchères"@fr, "Venda em leilão"@pt, "Auktionsverkauf"@de, "Veiling"@nl ;
     skos:scopeNote "Exported as the rico:ActivityType of the provenance step, a rico:Activity that affects the record (rico:affectsOrAffected). Heratio's group: Ownership changes."@en ;
     skos:definition "Ownership changes: auction sale."@en .
 
 v:gift a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Gift"@en, "Geskenk"@af ;
+    skos:prefLabel "Gift"@en, "Geskenk"@af, "Regalo"@es, "Cadeau"@fr, "Oferta"@pt, "Schenkung"@de, "Schenking"@nl ;
     skos:scopeNote "Exported as the rico:ActivityType of the provenance step, a rico:Activity that affects the record (rico:affectsOrAffected). Heratio's group: Ownership changes."@en ;
     skos:definition "Ownership changes: gift."@en .
 
 v:donation a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Donation"@en, "Skenking"@af ;
+    skos:prefLabel "Donation"@en, "Skenking"@af, "Donación"@es, "Don"@fr, "Doação"@pt, "Spende"@de, "Gift"@nl ;
     skos:scopeNote "Exported as the rico:ActivityType of the provenance step, a rico:Activity that affects the record (rico:affectsOrAffected). Heratio's group: Ownership changes."@en ;
     skos:definition "Ownership changes: donation."@en .
 
 v:bequest a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Bequest"@en, "Bemaking"@af ;
+    skos:prefLabel "Bequest"@en, "Bemaking"@af, "Legado"@es, "Legs"@fr, "Legado"@pt, "Vermächtnis"@de, "Legaat"@nl ;
     skos:scopeNote "Exported as the rico:ActivityType of the provenance step, a rico:Activity that affects the record (rico:affectsOrAffected). Heratio's group: Ownership changes."@en ;
     skos:definition "Ownership changes: bequest."@en .
 
 v:inheritance a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Inheritance"@en, "Erfenis"@af ;
+    skos:prefLabel "Inheritance"@en, "Erfenis"@af, "Herencia"@es, "Transmission successorale"@fr, "Herança"@pt, "Erbschaft"@de, "Erfenis"@nl ;
     skos:scopeNote "Exported as the rico:ActivityType of the provenance step, a rico:Activity that affects the record (rico:affectsOrAffected). Heratio's group: Ownership changes."@en ;
     skos:definition "Ownership changes: inheritance."@en .
 
 v:descent a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "By Descent"@en, "Deur afstamming"@af ;
+    skos:prefLabel "By Descent"@en, "Deur afstamming"@af, "Por descendencia"@es, "Par descendance"@fr, "Por descendência"@pt, "Erbfolge"@de, "Door vererving"@nl ;
     skos:scopeNote "Exported as the rico:ActivityType of the provenance step, a rico:Activity that affects the record (rico:affectsOrAffected). Heratio's group: Ownership changes."@en ;
     skos:definition "Ownership changes: by descent."@en .
 
 v:transfer a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Transfer"@en, "Oordrag"@af ;
+    skos:prefLabel "Transfer"@en, "Oordrag"@af, "Transferencia"@es, "Transfert"@fr, "Transferência"@pt, "Übertragung"@de, "Overdracht"@nl ;
     skos:scopeNote "Exported as the rico:ActivityType of the provenance step, a rico:Activity that affects the record (rico:affectsOrAffected). Heratio's group: Ownership changes."@en ;
     skos:definition "Ownership changes: transfer."@en .
 
 v:exchange a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Exchange"@en, "Ruil"@af ;
+    skos:prefLabel "Exchange"@en, "Ruil"@af, "Intercambio"@es, "Échange"@fr, "Troca"@pt, "Tausch"@de, "Ruiling"@nl ;
     skos:scopeNote "Exported as the rico:ActivityType of the provenance step, a rico:Activity that affects the record (rico:affectsOrAffected). Heratio's group: Ownership changes."@en ;
     skos:definition "Ownership changes: exchange."@en .
 
 v:loan-out a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Loan Out"@en, "Uitlening"@af ;
+    skos:prefLabel "Loan Out"@en, "Uitlening"@af, "Préstamo"@es, "Prêt"@fr, "Empréstimo"@pt, "Ausleihgabe"@de, "Uitleen"@nl ;
     skos:scopeNote "Exported as the rico:ActivityType of the provenance step, a rico:Activity that affects the record (rico:affectsOrAffected). Heratio's group: Loans and deposits."@en ;
     skos:definition "Loans and deposits: loan out."@en .
 
 v:loan-return a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Loan Return"@en, "Terugkeer van lening"@af ;
+    skos:prefLabel "Loan Return"@en, "Terugkeer van lening"@af, "Devolución de préstamo"@es, "Retour de prêt"@fr, "Devolução de empréstimo"@pt, "Rückgabe"@de, "Terugname van uitlening"@nl ;
     skos:scopeNote "Exported as the rico:ActivityType of the provenance step, a rico:Activity that affects the record (rico:affectsOrAffected). Heratio's group: Loans and deposits."@en ;
     skos:definition "Loans and deposits: loan return."@en .
 
 v:deposit a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Deposit"@en, "Bewaring"@af ;
+    skos:prefLabel "Deposit"@en, "Bewaring"@af, "Depósito"@es, "Dépôt"@fr, "Depósito"@pt, "Depot"@de, "Depot"@nl ;
     skos:scopeNote "Exported as the rico:ActivityType of the provenance step, a rico:Activity that affects the record (rico:affectsOrAffected). Heratio's group: Loans and deposits."@en ;
     skos:definition "Loans and deposits: deposit."@en .
 
 v:withdrawal a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Withdrawal"@en, "Onttrekking"@af ;
+    skos:prefLabel "Withdrawal"@en, "Onttrekking"@af, "Retirada"@es, "Retrait"@fr, "Retirada"@pt, "Entnahme"@de, "Terugname"@nl ;
     skos:scopeNote "Exported as the rico:ActivityType of the provenance step, a rico:Activity that affects the record (rico:affectsOrAffected). Heratio's group: Loans and deposits."@en ;
     skos:definition "Loans and deposits: withdrawal."@en .
 
 v:creation a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Creation"@en, "Skepping"@af ;
+    skos:prefLabel "Creation"@en, "Skepping"@af, "Creación"@es, "Création/Production"@fr, "Produção"@pt, "Anlage"@de, "Vervaardiging"@nl ;
     skos:scopeNote "Exported as the rico:ActivityType of the provenance step, a rico:Activity that affects the record (rico:affectsOrAffected). Heratio's group: Creation and discovery."@en ;
     skos:definition "Creation and discovery: creation."@en .
 
 v:commission a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Commission"@en, "Opdrag"@af ;
+    skos:prefLabel "Commission"@en, "Opdrag"@af, "Encargo"@es, "Commande"@fr, "Comissão"@pt, "Auftrag"@de, "Opdracht"@nl ;
     skos:scopeNote "Exported as the rico:ActivityType of the provenance step, a rico:Activity that affects the record (rico:affectsOrAffected). Heratio's group: Creation and discovery."@en ;
     skos:definition "Creation and discovery: commission."@en .
 
 v:discovery a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Discovery"@en, "Ontdekking"@af ;
+    skos:prefLabel "Discovery"@en, "Ontdekking"@af, "Hallazgo"@es, "Découverte"@fr, "Descoberta"@pt, "Auffindung"@de, "Vondst"@nl ;
     skos:scopeNote "Exported as the rico:ActivityType of the provenance step, a rico:Activity that affects the record (rico:affectsOrAffected). Heratio's group: Creation and discovery."@en ;
     skos:definition "Creation and discovery: discovery."@en .
 
 v:excavation a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Excavation"@en, "Opgrawing"@af ;
+    skos:prefLabel "Excavation"@en, "Opgrawing"@af, "Excavación"@es, "Fouilles archéologiques"@fr, "Escavação"@pt, "Ausgrabung"@de, "Opgraving"@nl ;
     skos:scopeNote "Exported as the rico:ActivityType of the provenance step, a rico:Activity that affects the record (rico:affectsOrAffected). Heratio's group: Creation and discovery."@en ;
     skos:definition "Creation and discovery: excavation."@en .
 
 v:found a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Found/Discovery"@en, "Gevind/Ontdekking"@af ;
+    skos:prefLabel "Found/Discovery"@en, "Gevind/Ontdekking"@af, "Hallazgo/Descubrimiento"@es, "Trouvaille/Découverte"@fr, "Achado/Descoberta"@pt, "Fund/Auffindung"@de, "Vondst"@nl ;
     skos:scopeNote "Exported as the rico:ActivityType of the provenance step, a rico:Activity that affects the record (rico:affectsOrAffected). Heratio's group: Creation and discovery."@en ;
     skos:definition "Creation and discovery: found/discovery."@en .
 
 v:theft a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Theft"@en, "Diefstal"@af ;
+    skos:prefLabel "Theft"@en, "Diefstal"@af, "Robo"@es, "Vol"@fr, "Roubo"@pt, "Diebstahl"@de, "Diefstal"@nl ;
     skos:scopeNote "Exported as the rico:ActivityType of the provenance step, a rico:Activity that affects the record (rico:affectsOrAffected). Heratio's group: Loss and recovery."@en ;
     skos:definition "Loss and recovery: theft."@en .
 
 v:recovery a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Recovery"@en, "Herwinning"@af ;
+    skos:prefLabel "Recovery"@en, "Herwinning"@af, "Recuperación"@es, "Récupération"@fr, "Recuperação"@pt, "Wiederbeschaffung"@de, "Terugvinding"@nl ;
     skos:scopeNote "Exported as the rico:ActivityType of the provenance step, a rico:Activity that affects the record (rico:affectsOrAffected). Heratio's group: Loss and recovery."@en ;
     skos:definition "Loss and recovery: recovery."@en .
 
 v:confiscation a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Confiscation"@en, "Konfiskering"@af ;
+    skos:prefLabel "Confiscation"@en, "Konfiskering"@af, "Confiscación"@es, "Confiscation"@fr, "Confisco"@pt, "Konfiszierung"@de, "Confiscatie"@nl ;
     skos:scopeNote "Exported as the rico:ActivityType of the provenance step, a rico:Activity that affects the record (rico:affectsOrAffected). Heratio's group: Loss and recovery."@en ;
     skos:definition "Loss and recovery: confiscation."@en .
 
 v:restitution a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Restitution"@en, "Restitusie"@af ;
+    skos:prefLabel "Restitution"@en, "Restitusie"@af, "Restitución"@es, "Restitution"@fr, "Restituição"@pt, "Restitution"@de, "Restitutie"@nl ;
     skos:scopeNote "Exported as the rico:ActivityType of the provenance step, a rico:Activity that affects the record (rico:affectsOrAffected). Heratio's group: Loss and recovery."@en ;
     skos:definition "Loss and recovery: restitution."@en .
 
 v:repatriation a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Repatriation"@en, "Repatriasie"@af ;
+    skos:prefLabel "Repatriation"@en, "Repatriasie"@af, "Repatriación"@es, "Rapatriement"@fr, "Repatriação"@pt, "Repatriierung"@de, "Repatriëring"@nl ;
     skos:scopeNote "Exported as the rico:ActivityType of the provenance step, a rico:Activity that affects the record (rico:affectsOrAffected). Heratio's group: Loss and recovery."@en ;
     skos:definition "Loss and recovery: repatriation."@en .
 
 v:accessioning a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Accessioning"@en, "Aanwinsing"@af ;
+    skos:prefLabel "Accessioning"@en, "Aanwinsing"@af, "Ingreso"@es, "Entrée"@fr, "Incorporação"@pt, "Akzessionierung"@de, "Aanwinst"@nl ;
     skos:scopeNote "Exported as the rico:ActivityType of the provenance step, a rico:Activity that affects the record (rico:affectsOrAffected). Heratio's group: Institutional."@en ;
     skos:definition "Institutional: accessioning."@en .
 
 v:deaccessioning a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Deaccessioning"@en, "Afskrywing"@af ;
+    skos:prefLabel "Deaccessioning"@en, "Afskrywing"@af, "Eliminación"@es, "Sortie définitive"@fr, "Transferência"@pt, "Abgabe"@de, "Afstoting"@nl ;
     skos:scopeNote "Exported as the rico:ActivityType of the provenance step, a rico:Activity that affects the record (rico:affectsOrAffected). Heratio's group: Institutional."@en ;
     skos:definition "Institutional: deaccessioning."@en .
 
 v:unknown a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Unknown"@en, "Onbekend"@af ;
+    skos:prefLabel "Unknown"@en, "Onbekend"@af, "Desconocido"@es, "Inconnu"@fr, "Desconhecido"@pt, "Unbekannt"@de, "Onbekend"@nl ;
     skos:scopeNote "Exported as the rico:ActivityType of the provenance step, a rico:Activity that affects the record (rico:affectsOrAffected). Heratio's group: Other."@en ;
     skos:definition "Other: unknown."@en .
 
 v:other a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Other"@en, "Ander"@af ;
+    skos:prefLabel "Other"@en, "Ander"@af, "Otro"@es, "Autre"@fr, "Outro"@pt, "Andere"@de, "Overig"@nl ;
     skos:scopeNote "Exported as the rico:ActivityType of the provenance step, a rico:Activity that affects the record (rico:affectsOrAffected). Heratio's group: Other."@en ;
     skos:definition "Other: other."@en .
 
 v:destruction a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Destruction"@en, "Vernietiging"@af ;
+    skos:prefLabel "Destruction"@en, "Vernietiging"@af, "Eliminación"@es, "Élimination"@fr, "Eliminação"@pt, "Vernichtung"@de, "Vernietiging"@nl ;
     skos:scopeNote "A rico:Activity affecting the record: its destruction under a disposal (roadmap phase 13b)."@en ;
     skos:definition "The record was destroyed under a disposal authority; its certificate of destruction is the document."@en .

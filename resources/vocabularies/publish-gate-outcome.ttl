@@ -18,20 +18,20 @@ v: a skos:ConceptScheme ;
 v:passed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Passed"@en, "Geslaag"@af ;
+    skos:prefLabel "Passed"@en, "Geslaag"@af, "Aprobado"@es, "Réussi"@fr, "Aprovado"@pt, "Bestanden"@de, "Geslaagd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the checks a unit must pass before it is published, as Heratio's ahg-workflow keeps them."@en ;
     skos:definition "The unit meets the rule."@en .
 
 v:failed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Failed"@en, "Misluk"@af ;
+    skos:prefLabel "Failed"@en, "Misluk"@af, "Fallido"@es, "Échoué"@fr, "Falhado"@pt, "Fehlgeschlagen"@de, "Mislukt"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the checks a unit must pass before it is published, as Heratio's ahg-workflow keeps them."@en ;
     skos:definition "The unit does not meet the rule, and may not be published until it does."@en .
 
 v:warning a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Warning"@en, "Waarskuwing"@af ;
+    skos:prefLabel "Warning"@en, "Waarskuwing"@af, "Advertencia"@es, "Avertissement"@fr, "Aviso"@pt, "Warnung"@de, "Waarschuwing"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the checks a unit must pass before it is published, as Heratio's ahg-workflow keeps them."@en ;
     skos:definition "The unit does not meet the rule, which only warns."@en .

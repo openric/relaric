@@ -18,20 +18,20 @@ v: a skos:ConceptScheme ;
 v:passed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Passed"@en, "Geslaag"@af ;
+    skos:prefLabel "Passed"@en, "Geslaag"@af, "Aprobado"@es, "Réussi"@fr, "Aprovado"@pt, "Bestanden"@de, "Geslaagd"@nl ;
     skos:scopeNote "Not a RiC-O term: the outcome of a check of a record's IIIF manifest."@en ;
     skos:definition "The check holds."@en .
 
 v:warning a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Warning"@en, "Waarskuwing"@af ;
+    skos:prefLabel "Warning"@en, "Waarskuwing"@af, "Advertencia"@es, "Avertissement"@fr, "Alerta"@pt, "Warnung"@de, "Waarschuwing"@nl ;
     skos:scopeNote "Not a RiC-O term: the outcome of a check of a record's IIIF manifest."@en ;
     skos:definition "The manifest is served, but lacks something a viewer or a reader would want."@en .
 
 v:failed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Failed"@en, "Misluk"@af ;
+    skos:prefLabel "Failed"@en, "Misluk"@af, "Fallido"@es, "Échoué"@fr, "Falhado"@pt, "Fehlgeschlagen"@de, "Mislukt"@nl ;
     skos:scopeNote "Not a RiC-O term: the outcome of a check of a record's IIIF manifest."@en ;
     skos:definition "The manifest cannot be made, or would be wrong."@en .

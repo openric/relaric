@@ -18,41 +18,41 @@ v: a skos:ConceptScheme ;
 v:registered a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Registered"@en, "Geregistreer"@af ;
+    skos:prefLabel "Registered"@en, "Geregistreer"@af, "Registrado"@es, "Inscrit"@fr, "Registado"@pt, "Registriert"@de, "Geregistreerd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's repatriation claims, as Heratio's ahg-semantic-search keeps them. A claim documents a request and where the dialogue around it stands; it is not a legal determination."@en ;
     skos:definition "A claim has been recorded and is awaiting review."@en .
 
 v:under-review a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Under review"@en, "In hersiening"@af ;
+    skos:prefLabel "Under review"@en, "In hersiening"@af, "En revisión"@es, "En cours d'examen"@fr, "Em revisão"@pt, "In Prüfung"@de, "In beoordeling"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's repatriation claims, as Heratio's ahg-semantic-search keeps them. A claim documents a request and where the dialogue around it stands; it is not a legal determination."@en ;
     skos:definition "The claim and its documented evidence are being examined."@en .
 
 v:acknowledged a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Acknowledged"@en, "Erken"@af ;
+    skos:prefLabel "Acknowledged"@en, "Erken"@af, "Reconocido"@es, "Accusé de réception"@fr, "Reconhecido"@pt, "Bestätigt"@de, "Bevestigd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's repatriation claims, as Heratio's ahg-semantic-search keeps them. A claim documents a request and where the dialogue around it stands; it is not a legal determination."@en ;
     skos:definition "The holding institution has acknowledged the claim and the dialogue is open."@en .
 
 v:virtual-return a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Virtual return"@en, "Virtuele terugkeer"@af ;
+    skos:prefLabel "Virtual return"@en, "Virtuele terugkeer"@af, "Devolución virtual"@es, "Retour virtuel"@fr, "Devolução virtual"@pt, "Virtuelle Rückgabe"@de, "Virtuele retourzending"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's repatriation claims, as Heratio's ahg-semantic-search keeps them. A claim documents a request and where the dialogue around it stands; it is not a legal determination."@en ;
     skos:definition "The object is made accessible in its origin context digitally, independent of any physical transfer."@en .
 
 v:returned a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Returned"@en, "Teruggegee"@af ;
+    skos:prefLabel "Returned"@en, "Teruggegee"@af, "Devuelto"@es, "Retourné"@fr, "Devolvido"@pt, "Zurückgegeben"@de, "Geretourneerd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's repatriation claims, as Heratio's ahg-semantic-search keeps them. A claim documents a request and where the dialogue around it stands; it is not a legal determination."@en ;
     skos:definition "A physical return has been recorded."@en .
 
 v:disputed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Disputed"@en, "Betwis"@af ;
+    skos:prefLabel "Disputed"@en, "Betwis"@af, "Disputado"@es, "Contesté"@fr, "Contestado"@pt, "Angefochten"@de, "Betwist"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's repatriation claims, as Heratio's ahg-semantic-search keeps them. A claim documents a request and where the dialogue around it stands; it is not a legal determination."@en ;
     skos:definition "The facts or the claim are contested and remain under discussion."@en .

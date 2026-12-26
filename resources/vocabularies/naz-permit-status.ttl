@@ -18,41 +18,41 @@ v: a skos:ConceptScheme ;
 v:pending a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Pending"@en, "Hangende"@af ;
+    skos:prefLabel "Pending"@en, "Hangende"@af, "Pendiente"@es, "En attente"@fr, "Pendente"@pt, "Ausstehend"@de, "In behandeling"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the records of the National Archives of Zimbabwe Act [Chapter 25:06], as Heratio's ahg-naz keeps it."@en ;
     skos:definition "Waiting for approval."@en .
 
 v:approved a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Approved"@en, "Goedgekeur"@af ;
+    skos:prefLabel "Approved"@en, "Goedgekeur"@af, "Aprobado"@es, "Approuvé"@fr, "Aprovado"@pt, "Genehmigt"@de, "Goedgekeurd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the records of the National Archives of Zimbabwe Act [Chapter 25:06], as Heratio's ahg-naz keeps it."@en ;
     skos:definition "Approved, not yet begun."@en .
 
 v:rejected a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Rejected"@en, "Afgekeur"@af ;
+    skos:prefLabel "Rejected"@en, "Afgekeur"@af, "Rechazado"@es, "Rejeté"@fr, "Rejeitado"@pt, "Abgelehnt"@de, "Afgewezen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the records of the National Archives of Zimbabwe Act [Chapter 25:06], as Heratio's ahg-naz keeps it."@en ;
     skos:definition "Not approved."@en .
 
 v:active a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Active"@en, "Aktief"@af ;
+    skos:prefLabel "Active"@en, "Aktief"@af, "Activo"@es, "Actif"@fr, "Ativo"@pt, "Aktiv"@de, "Actief"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the records of the National Archives of Zimbabwe Act [Chapter 25:06], as Heratio's ahg-naz keeps it."@en ;
     skos:definition "In force."@en .
 
 v:expired a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Expired"@en, "Verval"@af ;
+    skos:prefLabel "Expired"@en, "Verval"@af, "Expirado"@es, "Expiré"@fr, "Expirado"@pt, "Abgelaufen"@de, "Verlopen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the records of the National Archives of Zimbabwe Act [Chapter 25:06], as Heratio's ahg-naz keeps it."@en ;
     skos:definition "Its period has ended."@en .
 
 v:revoked a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Revoked"@en, "Herroep"@af ;
+    skos:prefLabel "Revoked"@en, "Herroep"@af, "Revocado"@es, "Révoqué"@fr, "Revogado"@pt, "Widerrufen"@de, "Ingetrokken"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the records of the National Archives of Zimbabwe Act [Chapter 25:06], as Heratio's ahg-naz keeps it."@en ;
     skos:definition "Withdrawn."@en .

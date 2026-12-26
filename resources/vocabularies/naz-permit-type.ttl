@@ -18,20 +18,20 @@ v: a skos:ConceptScheme ;
 v:general a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "General"@en, "Algemeen"@af ;
+    skos:prefLabel "General"@en, "Algemeen"@af, "General"@es, "Général"@fr, "Geral"@pt, "Allgemein"@de, "Algemeen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the records of the National Archives of Zimbabwe Act [Chapter 25:06], as Heratio's ahg-naz keeps it."@en ;
     skos:definition "Open records."@en .
 
 v:restricted a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Restricted"@en, "Beperk"@af ;
+    skos:prefLabel "Restricted"@en, "Beperk"@af, "Restringido"@es, "Restreint"@fr, "Restrito"@pt, "Eingeschränkt"@de, "Beperkt"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the records of the National Archives of Zimbabwe Act [Chapter 25:06], as Heratio's ahg-naz keeps it."@en ;
     skos:definition "Records with restrictions, as the permit names them."@en .
 
 v:special a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Special"@en, "Spesiaal"@af ;
+    skos:prefLabel "Special"@en, "Spesiaal"@af, "Especial"@es, "Spécial"@fr, "Especial"@pt, "Spezial"@de, "Speciaal"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the records of the National Archives of Zimbabwe Act [Chapter 25:06], as Heratio's ahg-naz keeps it."@en ;
     skos:definition "By special approval."@en .

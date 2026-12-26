@@ -13,11 +13,11 @@
         <label for="carrier_type">{{ __('Carrier type') }}</label> <small>{{ __('(each choice is a rico:CarrierType)') }}</small>
         <select id="carrier_type" name="carrier_type">
             <option value="">{{ __('Not set') }}</option>
-            @foreach($carrierTypes as $type)<option value="{{ $type->notation }}" @selected(old('carrier_type', $instantiation->carrierType?->notation) === $type->notation)>{{ $type->label(['en']) }}</option>@endforeach
+            @foreach($carrierTypes as $type)<option value="{{ $type->notation }}" @selected(old('carrier_type', $instantiation->carrierType?->notation) === $type->notation)>{{ $type->label(\App\Support\Vocab::languages()) }}</option>@endforeach
         </select>
         <label for="availability">{{ __('Availability') }}</label> @include('description._ric', ['term' => 'rico:conditionsOfAccess'])
         <select id="availability" name="availability">
-            @foreach($availabilities as $state)<option value="{{ $state->notation }}" @selected(old('availability', $instantiation->availability->notation) === $state->notation)>{{ $state->label(['en']) }}: {{ $state->labels->firstWhere('language', 'en')?->definition }}</option>@endforeach
+            @foreach($availabilities as $state)<option value="{{ $state->notation }}" @selected(old('availability', $instantiation->availability->notation) === $state->notation)>{{ $state->label(\App\Support\Vocab::languages()) }}: {{ $state->labels->firstWhere('language', 'en')?->definition }}</option>@endforeach
         </select>
         @include('description._fields', ['subject' => $instantiation, 'standard' => \App\Description\Elements::INSTANTIATION, 'language' => $language])
         <button type="submit">{{ __('Save') }}</button>

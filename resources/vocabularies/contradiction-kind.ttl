@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:opposing-status a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Opposing status"@en, "Teenoorgestelde status"@af ;
+    skos:prefLabel "Opposing status"@en, "Teenoorgestelde status"@af, "Estado opuesto"@es, "Statut opposé"@fr, "Estatuto oposto"@pt, "Gegenläufiger Status"@de, "Tegenstrijdige status"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Two claims on one topic hold opposite positions."@en .
 
 v:shared-source-conflict a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Shared source conflict"@en, "Botsing oor gedeelde bron"@af ;
+    skos:prefLabel "Shared source conflict"@en, "Botsing oor gedeelde bron"@af, "Conflicto de origen compartido"@es, "Conflit de source partagée"@fr, "Conflito de fonte partilhada"@pt, "Konflikt bei gemeinsamer Quelle"@de, "Gedeelde bronconflict"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "One source supports one claim and refutes another."@en .
 
 v:confidence-drop a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Confidence drop"@en, "Daling in sekerheid"@af ;
+    skos:prefLabel "Confidence drop"@en, "Daling in sekerheid"@af, "Descenso de confianza"@es, "Baisse de confiance"@fr, "Queda de confiança"@pt, "Vertrauensverlust"@de, "Betrouwbaarheidsdaling"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A claim's confidence does not match its status or level."@en .
 
 v:definition-drift a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Definition drift"@en, "Definisieverskuiwing"@af ;
+    skos:prefLabel "Definition drift"@en, "Definisieverskuiwing"@af, "Deriva de definición"@es, "Dérive de définition"@fr, "Deriva de definição"@pt, "Begriffsverschiebung"@de, "Definitieverschuiving"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A term carries two meanings."@en .
 
 v:ai-flagged a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "AI flagged"@en, "KI-gemerk"@af ;
+    skos:prefLabel "AI flagged"@en, "KI-gemerk"@af, "Marcado por IA"@es, "Signalé par l'IA"@fr, "Sinalizado por IA"@pt, "Von KI markiert"@de, "Door AI gemarkeerd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Flagged by the AI services of phase 17."@en .

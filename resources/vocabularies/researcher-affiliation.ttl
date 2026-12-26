@@ -18,41 +18,41 @@ v: a skos:ConceptScheme ;
 v:academic a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Academic"@en, "Akademies"@af ;
+    skos:prefLabel "Academic"@en, "Akademies"@af, "Académico"@es, "Académique"@fr, "Académico"@pt, "Akademisch"@de, "Academisch"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A university or college."@en .
 
 v:government a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Government"@en, "Regering"@af ;
+    skos:prefLabel "Government"@en, "Regering"@af, "Gubernamental"@es, "Gouvernemental"@fr, "Governo"@pt, "Regierung"@de, "Overheid"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A government body."@en .
 
 v:private a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Private"@en, "Privaat"@af ;
+    skos:prefLabel "Private"@en, "Privaat"@af, "Privado"@es, "Privé"@fr, "Privado"@pt, "Privat"@de, "Privaat"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A company or private body."@en .
 
 v:independent a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Independent"@en, "Onafhanklik"@af ;
+    skos:prefLabel "Independent"@en, "Onafhanklik"@af, "Independiente"@es, "Indépendant"@fr, "Independente"@pt, "Unabhängig"@de, "Onafhankelijk"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "No body: on their own account."@en .
 
 v:student a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Student"@en, "Student"@af ;
+    skos:prefLabel "Student"@en, "Student"@af, "Estudiante"@es, "Étudiant"@fr, "Estudante"@pt, "Studentisch"@de, "Student"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A student."@en .
 
 v:other a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Other"@en, "Ander"@af ;
+    skos:prefLabel "Other"@en, "Ander"@af, "Otro"@es, "Autre"@fr, "Outro"@pt, "Andere"@de, "Overige"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Something else."@en .

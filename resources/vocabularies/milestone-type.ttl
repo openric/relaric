@@ -18,41 +18,41 @@ v: a skos:ConceptScheme ;
 v:milestone a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Milestone"@en, "Mylpaal"@af ;
+    skos:prefLabel "Milestone"@en, "Mylpaal"@af, "Hito"@es, "Jalon"@fr, "Marco"@pt, "Meilenstein"@de, "Mijlpaal"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A point to reach."@en .
 
 v:deliverable a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Deliverable"@en, "Leweringsitem"@af ;
+    skos:prefLabel "Deliverable"@en, "Leweringsitem"@af, "Entregable"@es, "Livrable"@fr, "Entregável"@pt, "Ergebnis"@de, "Resultaat"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Something to deliver."@en .
 
 v:decision-point a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Decision point"@en, "Besluitpunt"@af ;
+    skos:prefLabel "Decision point"@en, "Besluitpunt"@af, "Punto de decisión"@es, "Point de décision"@fr, "Ponto de decisão"@pt, "Entscheidungspunkt"@de, "Beslispunt"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A decision to take."@en .
 
 v:review a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Review"@en, "Hersiening"@af ;
+    skos:prefLabel "Review"@en, "Hersiening"@af, "Revisión"@es, "Révision"@fr, "Revisão"@pt, "Überprüfung"@de, "Beoordeling"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A review."@en .
 
 v:dissemination a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Dissemination"@en, "Verspreiding"@af ;
+    skos:prefLabel "Dissemination"@en, "Verspreiding"@af, "Difusión"@es, "Diffusion"@fr, "Difusão"@pt, "Verbreitung"@de, "Verspreiding"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Making the work known."@en .
 
 v:other a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Other"@en, "Ander"@af ;
+    skos:prefLabel "Other"@en, "Ander"@af, "Otro"@es, "Autre"@fr, "Outro"@pt, "Andere"@de, "Overige"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Something else."@en .

@@ -18,69 +18,69 @@ v: a skos:ConceptScheme ;
 v:expiry-warning a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Expiry warning"@en, "Vervalwaarskuwing"@af ;
+    skos:prefLabel "Expiry warning"@en, "Vervalwaarskuwing"@af, "Advertencia de vencimiento"@es, "Avertissement d'expiration"@fr, "Aviso de expiração"@pt, "Ablaufwarnung"@de, "Vervaldatum nadert"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the donor agreement, as Heratio keeps it."@en ;
     skos:definition "The agreement is about to expire."@en .
 
 v:review-due a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Review due"@en, "Hersiening verskuldig"@af ;
+    skos:prefLabel "Review due"@en, "Hersiening verskuldig"@af, "Revisión pendiente"@es, "Révision à effectuer"@fr, "Revisão devida"@pt, "Prüfung fällig"@de, "Beoordeling vereist"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the donor agreement, as Heratio keeps it."@en ;
     skos:definition "The agreement is due for review."@en .
 
 v:renewal-required a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Renewal required"@en, "Hernuwing vereis"@af ;
+    skos:prefLabel "Renewal required"@en, "Hernuwing vereis"@af, "Renovación requerida"@es, "Renouvellement requis"@fr, "Renovação necessária"@pt, "Verlängerung erforderlich"@de, "Verlenging vereist"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the donor agreement, as Heratio keeps it."@en ;
     skos:definition "The agreement must be renewed."@en .
 
 v:restriction-ending a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Restriction ending"@en, "Beperking eindig"@af ;
+    skos:prefLabel "Restriction ending"@en, "Beperking eindig"@af, "Finalización de restricción"@es, "Fin de restriction"@fr, "Fim da restrição"@pt, "Beschränkung endet"@de, "Beperking eindigt"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the donor agreement, as Heratio keeps it."@en ;
     skos:definition "A restriction is about to end."@en .
 
 v:payment-due a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Payment due"@en, "Betaling verskuldig"@af ;
+    skos:prefLabel "Payment due"@en, "Betaling verskuldig"@af, "Pago pendiente"@es, "Paiement exigible"@fr, "Pagamento devido"@pt, "Zahlung fällig"@de, "Betaling verschuldigd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the donor agreement, as Heratio keeps it."@en ;
     skos:definition "A payment is due."@en .
 
 v:donor-contact a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Donor contact"@en, "Skenkerkontak"@af ;
+    skos:prefLabel "Donor contact"@en, "Skenkerkontak"@af, "Contacto del donante"@es, "Contact du donateur"@fr, "Contacto do doador"@pt, "Kontakt zur abgebenden Stelle"@de, "Schenker contact"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the donor agreement, as Heratio keeps it."@en ;
     skos:definition "The donor is to be contacted."@en .
 
 v:anniversary a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Anniversary"@en, "Herdenking"@af ;
+    skos:prefLabel "Anniversary"@en, "Herdenking"@af, "Aniversario"@es, "Anniversaire"@fr, "Aniversário"@pt, "Jahrestag"@de, "Jar dag"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the donor agreement, as Heratio keeps it."@en ;
     skos:definition "An anniversary of the agreement."@en .
 
 v:audit a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Audit"@en, "Oudit"@af ;
+    skos:prefLabel "Audit"@en, "Oudit"@af, "Auditoría"@es, "Audit"@fr, "Auditoria"@pt, "Prüfung"@de, "Audit"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the donor agreement, as Heratio keeps it."@en ;
     skos:definition "The agreement is to be audited."@en .
 
 v:preservation-check a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Preservation check"@en, "Bewaringskontrole"@af ;
+    skos:prefLabel "Preservation check"@en, "Bewaringskontrole"@af, "Verificación de conservación"@es, "Vérification de la conservation"@fr, "Verificação de preservação"@pt, "Erhaltungsprüfung"@de, "Preservatie controle"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the donor agreement, as Heratio keeps it."@en ;
     skos:definition "The material's condition is to be checked."@en .
 
 v:custom a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Custom"@en, "Eie"@af ;
+    skos:prefLabel "Custom"@en, "Eie"@af, "Personalizado"@es, "Personnalisé"@fr, "Personalizado"@pt, "Benutzerdefiniert"@de, "Aangepast"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the donor agreement, as Heratio keeps it."@en ;
     skos:definition "Another reminder."@en .

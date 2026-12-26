@@ -18,48 +18,48 @@ v: a skos:ConceptScheme ;
 v:draft a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Draft"@en, "Konsep"@af ;
+    skos:prefLabel "Draft"@en, "Konsep"@af, "Borrador"@es, "Ébauche"@fr, "Preliminar"@pt, "Entwurf"@de, "Concept"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Being put together by the researcher."@en .
 
 v:submitted a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Submitted"@en, "Ingedien"@af ;
+    skos:prefLabel "Submitted"@en, "Ingedien"@af, "Enviado"@es, "Soumis"@fr, "Submetido"@pt, "Eingereicht"@de, "Ingediend"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Sent, with its cost estimated."@en .
 
 v:processing a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Processing"@en, "Word verwerk"@af ;
+    skos:prefLabel "Processing"@en, "Word verwerk"@af, "En proceso"@es, "En traitement"@fr, "Em processamento"@pt, "In Bearbeitung"@de, "Bezig"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Being looked at by staff."@en .
 
 v:awaiting-payment a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Awaiting payment"@en, "Wag op betaling"@af ;
+    skos:prefLabel "Awaiting payment"@en, "Wag op betaling"@af, "Pendiente de pago"@es, "En attente de paiement"@fr, "A aguardar pagamento"@pt, "Zahlung ausstehend"@de, "Wacht op betaling"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Invoiced, waiting for payment."@en .
 
 v:in-production a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "In production"@en, "In produksie"@af ;
+    skos:prefLabel "In production"@en, "In produksie"@af, "En producción"@es, "En production"@fr, "Em produção"@pt, "In Produktion"@de, "In productie"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Being made."@en .
 
 v:completed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Completed"@en, "Voltooi"@af ;
+    skos:prefLabel "Completed"@en, "Voltooi"@af, "Completo"@es, "Complet"@fr, "Completo"@pt, "Abgeschlossen"@de, "Voltooid"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Made and delivered."@en .
 
 v:cancelled a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Cancelled"@en, "Gekanselleer"@af ;
+    skos:prefLabel "Cancelled"@en, "Gekanselleer"@af, "Cancelado"@es, "Annulé"@fr, "Cancelado"@pt, "Abgebrochen"@de, "Geannuleerd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Cancelled, with the reason."@en .

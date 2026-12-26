@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:pending a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Pending"@en ;
+    skos:prefLabel "Pending"@en, "Pendiente"@es, "En attente"@fr, "Pendente"@pt, "Ausstehend"@de, "In behandeling"@nl ;
     skos:scopeNote "Operational: the work of a background job, not part of any RiC description."@en ;
     skos:definition "Waiting for a worker."@en .
 
 v:running a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Running"@en ;
+    skos:prefLabel "Running"@en, "En curso"@es, "En cours"@fr, "Em execução"@pt, "Laufend"@de, "Bezig"@nl ;
     skos:scopeNote "Operational: the work of a background job, not part of any RiC description."@en ;
     skos:definition "A worker is doing it."@en .
 
 v:completed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Completed"@en ;
+    skos:prefLabel "Completed"@en, "Completado"@es, "Terminé"@fr, "Concluído"@pt, "Abgeschlossen"@de, "Voltooid"@nl ;
     skos:scopeNote "Operational: the work of a background job, not part of any RiC description."@en ;
     skos:definition "Done."@en .
 
 v:failed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Failed"@en ;
+    skos:prefLabel "Failed"@en, "Fallido"@es, "Échoué"@fr, "Falhado"@pt, "Fehlgeschlagen"@de, "Mislukt"@nl ;
     skos:scopeNote "Operational: the work of a background job, not part of any RiC description."@en ;
     skos:definition "Stopped with an error, which is kept with the job."@en .
 
 v:cancelled a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Cancelled"@en ;
+    skos:prefLabel "Cancelled"@en, "Cancelado"@es, "Annulé"@fr, "Cancelado"@pt, "Abgebrochen"@de, "Geannuleerd"@nl ;
     skos:scopeNote "Operational: the work of a background job, not part of any RiC description."@en ;
     skos:definition "Stopped by a person before a worker ran it."@en .

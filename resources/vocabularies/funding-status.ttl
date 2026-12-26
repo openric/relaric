@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:applied a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Applied"@en, "Aansoek gedoen"@af ;
+    skos:prefLabel "Applied"@en, "Aansoek gedoen"@af, "Aplicado"@es, "Appliqué"@fr, "Aplicado"@pt, "Angewendet"@de, "Toegepast"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Applied for, not yet decided."@en .
 
 v:awarded a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Awarded"@en, "Toegeken"@af ;
+    skos:prefLabel "Awarded"@en, "Toegeken"@af, "Concedido"@es, "Attribué"@fr, "Atribuído"@pt, "Verliehen"@de, "Toegekend"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Awarded."@en .
 
 v:active a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Active"@en, "Aktief"@af ;
+    skos:prefLabel "Active"@en, "Aktief"@af, "Activo"@es, "Actif"@fr, "Ativo"@pt, "Aktiv"@de, "Actief"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Being spent."@en .
 
 v:completed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Completed"@en, "Voltooi"@af ;
+    skos:prefLabel "Completed"@en, "Voltooi"@af, "Completado"@es, "Terminé"@fr, "Concluído"@pt, "Abgeschlossen"@de, "Voltooid"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Ended."@en .
 
 v:declined a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Declined"@en, "Afgewys"@af ;
+    skos:prefLabel "Declined"@en, "Afgewys"@af, "Rechazado"@es, "Refusé"@fr, "Recusado"@pt, "Abgelehnt"@de, "Geweigerd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Not awarded."@en .

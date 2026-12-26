@@ -18,13 +18,13 @@ v: a skos:ConceptScheme ;
 v:community a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "The community"@en ;
+    skos:prefLabel "The community"@en, "La comunidad"@es, "La collectivité"@fr, "A comunidade"@pt, "Die Gemeinschaft"@de, "De gemeenschap"@nl ;
     skos:scopeNote "Part of the description of a Label's rico:Rule; RiC-O 1.1 has no property for it."@en ;
     skos:definition "The community applied the Label, such as through the Local Contexts Hub."@en .
 
 v:institution a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "The institution"@en ;
+    skos:prefLabel "The institution"@en, "La institución"@es, "L'institution de conservation"@fr, "A instituição"@pt, "Die Institution"@de, "De instelling"@nl ;
     skos:scopeNote "Part of the description of a Label's rico:Rule; RiC-O 1.1 has no property for it."@en ;
     skos:definition "The institution applied the Label, pending or after consultation with the community."@en .

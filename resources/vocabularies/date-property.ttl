@@ -18,97 +18,97 @@ v: a skos:ConceptScheme ;
 v:creation a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Date of creation"@en ;
+    skos:prefLabel "Date of creation"@en, "Fecha de creación"@es, "Date de production"@fr, "Data de produção"@pt, "Anlage"@de, "Datum van ontstaan"@nl ;
     skos:scopeNote "Exported as rico:hasCreationDate. ISAD(G) 3.1.3."@en ;
     skos:definition "When the records were created."@en .
 
 v:accumulation a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Date of accumulation"@en ;
+    skos:prefLabel "Date of accumulation"@en, "Fecha de acumulación"@es, "Date d'accumulation"@fr, "Data de acumulação"@pt, "Datum des Zuwachses"@de, "Datum van verzameling"@nl ;
     skos:scopeNote "Exported as rico:hasAccumulationDate. ISAD(G) 3.1.3."@en ;
     skos:definition "When the records were accumulated."@en .
 
 v:existence a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Dates of existence"@en ;
+    skos:prefLabel "Dates of existence"@en, "Fechas de existencia"@es, "Dates d'existence"@fr, "Datas de existência"@pt, "Laufzeit"@de, "Bestaansperiode"@nl ;
     skos:scopeNote "Exported as openricx:hasDateOfExistence. ISAAR(CPF) 5.2.1, ISDF 5.2.1."@en ;
     skos:definition "When an agent existed, or a function was carried out."@en .
 
 v:birth a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Date of birth"@en ;
+    skos:prefLabel "Date of birth"@en, "Fecha de nacimiento"@es, "Date de naissance"@fr, "Data de nascimento"@pt, "Geburtsdatum"@de, "Geboortedatum"@nl ;
     skos:scopeNote "Exported as rico:hasBirthDate. ISAAR(CPF) 5.2.1."@en ;
     skos:definition "When a person was born."@en .
 
 v:death a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Date of death"@en ;
+    skos:prefLabel "Date of death"@en, "Fecha de defunción"@es, "Date de décès"@fr, "Data de falecimento"@pt, "Sterbedatum"@de, "Overlijdensdatum"@nl ;
     skos:scopeNote "Exported as rico:hasDeathDate. ISAAR(CPF) 5.2.1."@en ;
     skos:definition "When a person died."@en .
 
 v:beginning a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Beginning"@en ;
+    skos:prefLabel "Beginning"@en, "Inicio"@es, "Début"@fr, "Início"@pt, "Anfang"@de, "Begin"@nl ;
     skos:scopeNote "Exported as rico:hasBeginningDate."@en ;
     skos:definition "When something began."@en .
 
 v:end a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "End"@en ;
+    skos:prefLabel "End"@en, "Fin"@es, "Fin"@fr, "Fim"@pt, "Ende"@de, "Einde"@nl ;
     skos:scopeNote "Exported as rico:hasEndDate."@en ;
     skos:definition "When something ended."@en .
 
 v:modification a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Date of modification"@en ;
+    skos:prefLabel "Date of modification"@en, "Fecha de modificación"@es, "Date de modification"@fr, "Data de modificação"@pt, "Datum der Änderung"@de, "Datum van wijziging"@nl ;
     skos:scopeNote "Exported as rico:hasModificationDate. ISAD(G) 3.7.3, ISAAR(CPF) 5.4.6, ISDIAH 5.6.6."@en ;
     skos:definition "When the entity, or its description, was changed."@en .
 
 v:relation a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Date of a relation"@en ;
+    skos:prefLabel "Date of a relation"@en, "Fecha de una relación"@es, "Date d'une relation"@fr, "Data de uma relação"@pt, "Datum einer Beziehung"@de, "Datum van een betrekking"@nl ;
     skos:scopeNote "Exported as rico:relationHasDate. ISAAR(CPF) 5.3.4."@en ;
     skos:definition "When a relation held."@en .
 
 v:used-from a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Used from"@en ;
+    skos:prefLabel "Used from"@en, "Usado desde"@es, "Utilisé à partir de"@fr, "Utilizado de"@pt, "Genutzt ab"@de, "Gebruikt vanaf"@nl ;
     skos:scopeNote "Exported as rico:usedFromDate. ISAAR(CPF) 5.1.2 to 5.1.5."@en ;
     skos:definition "When a name was first used."@en .
 
 v:used-to a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Used to"@en ;
+    skos:prefLabel "Used to"@en, "Usado hasta"@es, "Utilisé jusqu'au"@fr, "Utilizado até"@pt, "Genutzt bis"@de, "Gebruikt tot"@nl ;
     skos:scopeNote "Exported as rico:usedToDate. ISAAR(CPF) 5.1.2 to 5.1.5."@en ;
     skos:definition "When a name was last used."@en .
 
 v:associated a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Associated date"@en ;
+    skos:prefLabel "Associated date"@en, "Fecha asociada"@es, "Date associée"@fr, "Data associada"@pt, "Zugehöriges Datum"@de, "Verwante datum"@nl ;
     skos:scopeNote "Exported as rico:isAssociatedWithDate."@en ;
     skos:definition "Any other date associated with the entity."@en .
 
 v:acquisition a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Acquisition date"@en ;
+    skos:prefLabel "Acquisition date"@en, "Fecha de adquisición"@es, "Date d'acquisition"@fr, "Aquisição"@pt, "Erwerbsdatum"@de, "Datum verwerving"@nl ;
     skos:scopeNote "Exported as rico:isAssociatedWithDate: the date an accession was accessioned (AtoM's accession date), which CAAIS carries as an event."@en ;
     skos:definition "The date the institution accessioned the material."@en .
 
 v:occurrence a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Date of occurrence"@en ;
+    skos:prefLabel "Date of occurrence"@en, "Fecha de ocurrencia"@es, "Date de l'événement"@fr, "Data de ocorrência"@pt, "Datum des Ereignisses"@de, "Datum van gebeurtenis"@nl ;
     skos:scopeNote "Exported as rico:occurredAtDate, and as rico:isAssociatedWithDate, the broader property. RiC-CM RiC-R084."@en ;
     skos:definition "When the activity took place."@en .

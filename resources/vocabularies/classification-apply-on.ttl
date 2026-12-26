@@ -18,20 +18,20 @@ v: a skos:ConceptScheme ;
 v:declare a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "On declaration"@en, "By verklaring"@af ;
+    skos:prefLabel "On declaration"@en, "By verklaring"@af, "En declaración"@es, "Sur la déclaration"@fr, "Na declaração"@pt, "Bei Anmeldung"@de, "Bij aangifte"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the records management of the institution, as Heratio's ahg-records-manage keeps it."@en ;
     skos:definition "When a record is declared."@en .
 
 v:capture a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "On capture"@en, "By vaslegging"@af ;
+    skos:prefLabel "On capture"@en, "By vaslegging"@af, "En captura"@es, "Sur la capture"@fr, "Na captura"@pt, "Bei Erfassung"@de, "Bij vastlegging"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the records management of the institution, as Heratio's ahg-records-manage keeps it."@en ;
     skos:definition "When an e-mail is captured."@en .
 
 v:both a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Both"@en, "Albei"@af ;
+    skos:prefLabel "Both"@en, "Albei"@af, "Ambos"@es, "Les deux"@fr, "Ambos"@pt, "Beides"@de, "Beide"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the records management of the institution, as Heratio's ahg-records-manage keeps it."@en ;
     skos:definition "On declaration and on capture."@en .

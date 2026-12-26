@@ -22,6 +22,7 @@ use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
 use Illuminate\Validation\Rule;
 use Illuminate\View\View;
+use InvalidArgumentException;
 
 class PublicationController extends Controller
 {
@@ -82,7 +83,14 @@ class PublicationController extends Controller
                 AuditLog::record(Vocab::action('update'), $entity, null, ['publish_gates_overridden' => $failed], $user, $entity->institution_id);
             }
         }
-        $changed = $this->publication->apply($entity, $data['action'], ($data['language'] ?? '') ?: null, $inside, $user);
+        try {
+            $changed = $this->publication->apply($entity, $data['action'], ($data['language'] ?? '') ?: null, $inside, $user);
+        } catch (InvalidArgumentException $e) {
+            // A rule the entity does not yet meet, such as an activity with no date: said on the page, not a server error.
+            AuditLog::record(Vocab::action('refuse'), $entity, null, ['publication_refused' => $e->getMessage()], $user, $entity->institution_id);
+
+            return redirect()->route('publication.edit', [$kind, $entity->getKey()])->withErrors(['publication' => $e->getMessage()]);
+        }
         // Each action's sentences in full, so each translates as a whole: nothing, one value, several.
         $done = ['review' => ['Nothing to mark reviewed.', ':count value reviewed.', ':count values reviewed.'],
             'publish' => ['Nothing to mark published.', ':count value published.', ':count values published.'],

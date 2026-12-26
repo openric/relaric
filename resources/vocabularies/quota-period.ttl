@@ -18,13 +18,13 @@ v: a skos:ConceptScheme ;
 v:monthly a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Per calendar month"@en, "Per kalendermaand"@af ;
+    skos:prefLabel "Per calendar month"@en, "Per kalendermaand"@af, "Por mes del calendario"@es, "Par mois calendaire"@fr, "Por mês de calendário"@pt, "Pro Kalendermonat"@de, "Per kalendermaand"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Counted afresh each month."@en .
 
 v:total a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "All-time total"@en, "Totaal vir altyd"@af ;
+    skos:prefLabel "All-time total"@en, "Totaal vir altyd"@af, "Total histórico"@es, "Total depuis toujours"@fr, "Total de todos os tempos"@pt, "Gesamt über alle Zeiträume"@de, "Totaal over alle tijd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Counted over all time."@en .

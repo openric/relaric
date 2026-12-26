@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:granted a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Granted"@en, "Toegestaan"@af ;
+    skos:prefLabel "Granted"@en, "Toegestaan"@af, "Concedido"@es, "Accordé"@fr, "Concedido"@pt, "Gewährt"@de, "Verleend"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the donor agreement, as Heratio keeps it."@en ;
     skos:definition "The institution may do it."@en .
 
 v:restricted a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Restricted"@en, "Beperk"@af ;
+    skos:prefLabel "Restricted"@en, "Beperk"@af, "Restringido"@es, "Restreint"@fr, "Restrito"@pt, "Eingeschränkt"@de, "Beperkt"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the donor agreement, as Heratio keeps it."@en ;
     skos:definition "The institution may do it within limits."@en .
 
 v:prohibited a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Prohibited"@en, "Verbode"@af ;
+    skos:prefLabel "Prohibited"@en, "Verbode"@af, "Prohibido"@es, "Interdit"@fr, "Proibido"@pt, "Verboten"@de, "Verboden"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the donor agreement, as Heratio keeps it."@en ;
     skos:definition "The institution may not do it."@en .
 
 v:conditional a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Conditional"@en, "Voorwaardelik"@af ;
+    skos:prefLabel "Conditional"@en, "Voorwaardelik"@af, "Condicional"@es, "Conditionnel"@fr, "Condicional"@pt, "Bedingt"@de, "Voorwaardelijk"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the donor agreement, as Heratio keeps it."@en ;
     skos:definition "The institution may do it on conditions."@en .

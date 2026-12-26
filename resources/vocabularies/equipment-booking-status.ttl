@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:reserved a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Reserved"@en, "Bespreek"@af ;
+    skos:prefLabel "Reserved"@en, "Bespreek"@af, "Reservado"@es, "Réservé"@fr, "Reservado"@pt, "Reserviert"@de, "Gereserveerd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Booked."@en .
 
 v:in-use a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "In use"@en, "In gebruik"@af ;
+    skos:prefLabel "In use"@en, "In gebruik"@af, "En uso"@es, "En cours d'utilisation"@fr, "Em uso"@pt, "In Gebrauch"@de, "In gebruik"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "With the researcher."@en .
 
 v:returned a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Returned"@en, "Terugbesorg"@af ;
+    skos:prefLabel "Returned"@en, "Terugbesorg"@af, "Devuelto"@es, "Retourné"@fr, "Devolvido"@pt, "Zurückgegeben"@de, "Teruggedragen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Returned."@en .
 
 v:cancelled a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Cancelled"@en, "Gekanselleer"@af ;
+    skos:prefLabel "Cancelled"@en, "Gekanselleer"@af, "Cancelado"@es, "Annulé"@fr, "Cancelado"@pt, "Storniert"@de, "Geannuleerd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Cancelled."@en .
 
 v:no-show a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "No show"@en, "Nie opgedaag nie"@af ;
+    skos:prefLabel "No show"@en, "Nie opgedaag nie"@af, "No presentado"@es, "No-show"@fr, "Não compareceu"@pt, "Nicht erschienen"@de, "Niet verschenen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Not collected."@en .

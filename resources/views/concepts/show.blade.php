@@ -3,13 +3,13 @@
 @section('title', $concept->anyLabel([app()->getLocale(), 'en']))
 @section('content')
     @php($vocabulary = $concept->vocabulary)
-    <p><a href="{{ route('vocabularies.show', $vocabulary) }}">{{ $vocabulary->title }}</a>@foreach($concept->ancestors() as $above) › <a href="{{ route('concepts.show', $above) }}">{{ $above->anyLabel(['en']) }}</a>@endforeach</p>
+    <p><a href="{{ route('vocabularies.show', $vocabulary) }}">{{ $vocabulary->title }}</a>@foreach($concept->ancestors() as $above) › <a href="{{ route('concepts.show', $above) }}">{{ $above->anyLabel(\App\Support\Vocab::languages()) }}</a>@endforeach</p>
     <h1>{{ $concept->anyLabel([app()->getLocale(), 'en']) }}</h1>
     @if(session('status'))<p role="status">{{ session('status') }}</p>@endif
     @if($errors->any())<div class="error" role="alert">@foreach($errors->all() as $e)<p>{{ $e }}</p>@endforeach</div>@endif
     @if($concept->deprecated_at)
         <p role="note"><strong>{{ __('Deprecated') }}</strong> {{ __('on :date: kept, so what cites it stays readable, but no longer offered.', ['date' => $concept->deprecated_at->format('Y-m-d')]) }}
-            @if($concept->replacedBy) {{ __('Replaced by') }} <a href="{{ route('concepts.show', $concept->replacedBy) }}">{{ $concept->replacedBy->anyLabel(['en']) }}</a>.@endif</p>
+            @if($concept->replacedBy) {{ __('Replaced by') }} <a href="{{ route('concepts.show', $concept->replacedBy) }}">{{ $concept->replacedBy->anyLabel(\App\Support\Vocab::languages()) }}</a>.@endif</p>
     @endif
     <p><strong>{{ __('Persistent IRI') }}:</strong> <code>{{ $concept->iri }}</code>
         <br><strong>{{ __('Kind') }}:</strong> {{ $vocabulary->kind->label(\App\Support\Vocab::languages()) }}@if($concept->notation !== null)<br><strong>{{ __('Code') }}:</strong> {{ $concept->notation }}@endif</p>
@@ -31,7 +31,7 @@
     @endforeach
 
     <h2>{{ __('Narrower concepts') }}</h2>
-    @php($narrower = $concept->narrower->whereNull('deprecated_at')->sortBy(fn ($c) => mb_strtolower($c->anyLabel(['en']))))
+    @php($narrower = $concept->narrower->whereNull('deprecated_at')->sortBy(fn ($c) => mb_strtolower($c->anyLabel(\App\Support\Vocab::languages()))))
     @forelse($narrower as $child)
         <p><a href="{{ route('concepts.show', $child) }}">{{ $child->anyLabel([app()->getLocale(), 'en']) }}</a></p>
     @empty
@@ -51,7 +51,7 @@
             @csrf
             <div><label for="related" style="margin-top: 0">{{ __('Relate to') }}</label> @include('description._ric', ['term' => 'skos:related'])
                 <select id="related" name="related" style="font: inherit; padding: .5rem">
-                    @foreach($siblings as $sibling)<option value="{{ $sibling->id }}">{{ $sibling->anyLabel(['en']) }}</option>@endforeach
+                    @foreach($siblings as $sibling)<option value="{{ $sibling->id }}">{{ $sibling->anyLabel(\App\Support\Vocab::languages()) }}</option>@endforeach
                 </select></div>
             <button type="submit" style="margin-top: 0">{{ __('Relate') }}</button>
         </form>
@@ -191,7 +191,7 @@
                 <p>{{ __('For a duplicate: its narrower concepts, the units of description and places that use it, its related concepts and matches move to the concept kept; its labels become alternative labels there; it is deprecated and points to the one kept.') }}</p>
                 <label for="into">{{ __('Merge into') }}</label> @include('description._ric', ['term' => null])
                 <select id="into" name="into" style="font: inherit; padding: .5rem">
-                    @foreach($siblings as $sibling)<option value="{{ $sibling->id }}">{{ $sibling->anyLabel(['en']) }}</option>@endforeach
+                    @foreach($siblings as $sibling)<option value="{{ $sibling->id }}">{{ $sibling->anyLabel(\App\Support\Vocab::languages()) }}</option>@endforeach
                 </select>
                 <button type="submit">{{ __('Merge') }}</button>
             </form>

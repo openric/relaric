@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:daily a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Daily"@en ;
+    skos:prefLabel "Daily"@en, "Diario"@es, "Quotidien"@fr, "Diário"@pt, "Täglich"@de, "Dagelijks"@nl ;
     skos:scopeNote "Operational: the report builder, not part of any RiC description."@en ;
     skos:definition "Each day, at the time chosen."@en .
 
 v:weekly a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Weekly"@en ;
+    skos:prefLabel "Weekly"@en, "Semanal"@es, "Hebdomadaire"@fr, "Semanal"@pt, "Wöchentlich"@de, "Wekelijks"@nl ;
     skos:scopeNote "Operational: the report builder, not part of any RiC description."@en ;
     skos:definition "Each week, on the day and at the time chosen."@en .
 
 v:monthly a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Monthly"@en ;
+    skos:prefLabel "Monthly"@en, "Mensual"@es, "Mensuel"@fr, "Mensal"@pt, "Monatlich"@de, "Maandelijks"@nl ;
     skos:scopeNote "Operational: the report builder, not part of any RiC description."@en ;
     skos:definition "Each month, on the day chosen (or the month's last day, if it is shorter) and at the time chosen."@en .
 
 v:quarterly a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Quarterly"@en ;
+    skos:prefLabel "Quarterly"@en, "Trimestral"@es, "Trimestriel"@fr, "Trimestral"@pt, "Vierteljährlich"@de, "Per kwartaal"@nl ;
     skos:scopeNote "Operational: the report builder, not part of any RiC description."@en ;
     skos:definition "Every three months, on the day chosen (or the month's last day, if it is shorter) and at the time chosen."@en .

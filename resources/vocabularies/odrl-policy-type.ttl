@@ -18,20 +18,20 @@ v: a skos:ConceptScheme ;
 v:permission a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Permission"@en, "Toestemming"@af ;
+    skos:prefLabel "Permission"@en, "Toestemming"@af, "Permiso"@es, "Droit"@fr, "Permissão"@pt, "Berechtigung"@de, "Toestemming"@nl ;
     skos:scopeNote "Not a RiC-O term: an ODRL 2.2 term (https://www.w3.org/TR/odrl-model/), as Heratio's ahg-research uses it for research rights policies."@en ;
     skos:definition "Allows the action, under its constraints."@en .
 
 v:prohibition a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Prohibition"@en, "Verbod"@af ;
+    skos:prefLabel "Prohibition"@en, "Verbod"@af, "Prohibición"@es, "Interdiction"@fr, "Proibição"@pt, "Verbot"@de, "Verbod"@nl ;
     skos:scopeNote "Not a RiC-O term: an ODRL 2.2 term (https://www.w3.org/TR/odrl-model/), as Heratio's ahg-research uses it for research rights policies."@en ;
     skos:definition "Forbids the action, under its constraints."@en .
 
 v:obligation a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Obligation"@en, "Verpligting"@af ;
+    skos:prefLabel "Obligation"@en, "Verpligting"@af, "Obligación"@es, "Obligation"@fr, "Obrigação"@pt, "Verpflichtung"@de, "Verplichting"@nl ;
     skos:scopeNote "Not a RiC-O term: an ODRL 2.2 term (https://www.w3.org/TR/odrl-model/), as Heratio's ahg-research uses it for research rights policies."@en ;
     skos:definition "A duty that comes with the record."@en .

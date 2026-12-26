@@ -18,13 +18,13 @@ v: a skos:ConceptScheme ;
 v:pending a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Pending"@en, "Hangende"@af ;
+    skos:prefLabel "Pending"@en, "Hangende"@af, "Pendiente"@es, "En attente"@fr, "Pendente"@pt, "Ausstehend"@de, "In behandeling"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio keeps it."@en ;
     skos:definition "Received, not yet dealt with."@en .
 
 v:completed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Completed"@en, "Voltooi"@af ;
+    skos:prefLabel "Completed"@en, "Voltooi"@af, "Completado"@es, "Terminé"@fr, "Concluído"@pt, "Abgeschlossen"@de, "Voltooid"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio keeps it."@en ;
     skos:definition "Dealt with."@en .

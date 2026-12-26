@@ -18,20 +18,20 @@ v: a skos:ConceptScheme ;
 v:pending-approval a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Pending approval"@en, "Wag op goedkeuring"@af ;
+    skos:prefLabel "Pending approval"@en, "Wag op goedkeuring"@af, "Pendiente de aprobación"@es, "En attente d'approbation"@fr, "Pendente de aprovação"@pt, "Ausstehende Genehmigung"@de, "In afwachting van goedkeuring"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the records management of the institution, as Heratio's ahg-records-manage keeps it."@en ;
     skos:definition "Declared, awaiting a records manager."@en .
 
 v:declared a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Declared"@en, "Verklaar"@af ;
+    skos:prefLabel "Declared"@en, "Verklaar"@af, "Declarado"@es, "Déclaré"@fr, "Declarado"@pt, "Erklärt"@de, "Verklaard"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the records management of the institution, as Heratio's ahg-records-manage keeps it."@en ;
     skos:definition "A record: its files and description may not be deleted outside disposal."@en .
 
 v:rejected a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Rejected"@en, "Afgekeur"@af ;
+    skos:prefLabel "Rejected"@en, "Afgekeur"@af, "Rechazado"@es, "Rejeté"@fr, "Rejeitado"@pt, "Abgelehnt"@de, "Afgewezen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the records management of the institution, as Heratio's ahg-records-manage keeps it."@en ;
     skos:definition "Not accepted as a record."@en .

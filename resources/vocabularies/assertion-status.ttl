@@ -18,20 +18,20 @@ v: a skos:ConceptScheme ;
 v:proposed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Proposed"@en ;
+    skos:prefLabel "Proposed"@en, "Propuesto"@es, "Proposé"@fr, "Proposto"@pt, "Vorgeschlagen"@de, "Vorgesteld"@nl ;
     skos:scopeNote "Not authoritative."@en ;
     skos:definition "Awaiting review by a person."@en .
 
 v:accepted a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Accepted"@en ;
+    skos:prefLabel "Accepted"@en, "Aceptado"@es, "Accepté"@fr, "Aceite"@pt, "Angenommen"@de, "Geaccepteerd"@nl ;
     skos:scopeNote "Authoritative."@en ;
     skos:definition "Asserted, or confirmed by a person."@en .
 
 v:rejected a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Rejected"@en ;
+    skos:prefLabel "Rejected"@en, "Rechazado"@es, "Rejeté"@fr, "Rejeitado"@pt, "Abgelehnt"@de, "Afgewezen"@nl ;
     skos:scopeNote "Kept, never deleted, so the history shows it."@en ;
     skos:definition "Refused, or asserted not to hold, by a person."@en .

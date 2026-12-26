@@ -18,17 +18,17 @@ v: a skos:ConceptScheme ;
 v:extent-received a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Extent received"@en, "Omvang ontvang"@af ;
+    skos:prefLabel "Extent received"@en, "Omvang ontvang"@af, "Extensión recibida"@es, "Étendue reçue"@fr, "Dimensão recebida"@pt, "Umfang zugegangen"@de, "Ontvangen omvang"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession, as AtoM and Heratio keep it; given in the CAAIS export."@en .
 
 v:extent-retained a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Extent retained"@en, "Omvang behou"@af ;
+    skos:prefLabel "Extent retained"@en, "Omvang behou"@af, "Extensión conservada"@es, "Étendue conservée"@fr, "Dimensão retida"@pt, "Umfang verblieben"@de, "Aanhouden omvang"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession, as AtoM and Heratio keep it; given in the CAAIS export."@en .
 
 v:extent-removed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Extent removed"@en, "Omvang verwyder"@af ;
+    skos:prefLabel "Extent removed"@en, "Omvang verwyder"@af, "Extensión eliminada"@es, "Étendue retirée"@fr, "Dimensão removida"@pt, "Umfang entfernt"@de, "Verwijderde omvang"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession, as AtoM and Heratio keep it; given in the CAAIS export."@en .

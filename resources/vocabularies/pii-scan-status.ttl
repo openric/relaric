@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:pending a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Not yet decided"@en, "Nog nie besluit nie"@af ;
+    skos:prefLabel "Not yet decided"@en, "Nog nie besluit nie"@af, "Aún no decidido"@es, "Non encore décidé"@fr, "Ainda não decidido"@pt, "Noch nicht entschieden"@de, "Nog niet beslist"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy screening, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "Scanned, no decision yet. A scan that read the text of every file and found nothing clears the files by itself."@en .
 
 v:withheld a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Files withheld"@en, "Lêers teruggehou"@af ;
+    skos:prefLabel "Files withheld"@en, "Lêers teruggehou"@af, "Archivos retenidos"@es, "Pièces non versées"@fr, "Documentos retidos"@pt, "Zurückgehaltene Akten"@de, "Geblokkeerde stukken"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy screening, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "A person withheld the files from the public, on a ground given."@en .
 
 v:redacted a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Redacted"@en, "Geredigeer"@af ;
+    skos:prefLabel "Redacted"@en, "Geredigeer"@af, "Redactado"@es, "Caviardé"@fr, "Redigido"@pt, "Geschwärzt"@de, "Gezwartemaakt"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy screening, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "What was found is redacted, and the files are released."@en .
 
 v:accepted-risk a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Released, risk accepted"@en, "Vrygestel, risiko aanvaar"@af ;
+    skos:prefLabel "Released, risk accepted"@en, "Vrygestel, risiko aanvaar"@af, "Divulgado, riesgo aceptado"@es, "Divulgué, risque accepté"@fr, "Divulgado, risco aceite"@pt, "Freigegeben, Risiko akzeptiert"@de, "Vrijgegeven, risico geaccepteerd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy screening, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "A person released the files though the scan found personal information, on a ground given."@en .

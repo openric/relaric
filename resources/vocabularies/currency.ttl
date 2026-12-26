@@ -18,14 +18,14 @@ v: a skos:ConceptScheme ;
 v:ZAR a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "ZAR - South African Rand"@en, "ZAR - Suid-Afrikaanse rand"@af ;
+    skos:prefLabel "ZAR - South African Rand"@en, "ZAR - Suid-Afrikaanse rand"@af, "ZAR - Rand sudafricano"@es, "ZAR - Rand sud-africain"@fr, "ZAR - Rand sul-africano"@pt, "ZAR - Südafrikanischer Rand"@de, "ZAR - Zuid-Afrikaanse rand"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "South African Rand."@en .
 
 v:USD a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "USD - US Dollar"@en, "USD - Amerikaanse dollar"@af ;
+    skos:prefLabel "USD - US Dollar"@en, "USD - Amerikaanse dollar"@af, "USD - Dólar estadounidense"@es, "USD - Dollar américain"@fr, "USD - Dólar norte-americano"@pt, "USD - US-Dollar"@de, "USD - Amerikaanse dollar"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "US Dollar."@en .
 
@@ -39,125 +39,125 @@ v:EUR a skos:Concept ;
 v:GBP a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "GBP - Pound Sterling"@en, "GBP - Britse pond"@af ;
+    skos:prefLabel "GBP - Pound Sterling"@en, "GBP - Britse pond"@af, "GBP - Libra esterlina"@es, "GBP - Livre sterling"@fr, "GBP - Libra esterlina"@pt, "GBP - Pfund Sterling"@de, "GBP - Pond sterling"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Pound Sterling."@en .
 
 v:AUD a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "AUD - Australian Dollar"@en, "AUD - Australiese dollar"@af ;
+    skos:prefLabel "AUD - Australian Dollar"@en, "AUD - Australiese dollar"@af, "AUD - Dólar australiano"@es, "AUD - Dollar australien"@fr, "AUD - Dólar australiano"@pt, "AUD - Australischer Dollar"@de, "AUD - Australische dollar"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Australian Dollar."@en .
 
 v:CAD a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "CAD - Canadian Dollar"@en, "CAD - Kanadese dollar"@af ;
+    skos:prefLabel "CAD - Canadian Dollar"@en, "CAD - Kanadese dollar"@af, "CAD - Dólar canadiense"@es, "CAD - Dollar canadien"@fr, "CAD - Dólar canadense"@pt, "CAD - Kanadischer Dollar"@de, "CAD - Canadese dollar"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Canadian Dollar."@en .
 
 v:JPY a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "JPY - Japanese Yen"@en, "JPY - Japannese jen"@af ;
+    skos:prefLabel "JPY - Japanese Yen"@en, "JPY - Japannese jen"@af, "JPY - Yen japonés"@es, "JPY - Yen japonais"@fr, "JPY - Iene japonês"@pt, "JPY - Japanischer Yen"@de, "JPY - Japanse yen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Japanese Yen."@en .
 
 v:CHF a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "CHF - Swiss Franc"@en, "CHF - Switserse frank"@af ;
+    skos:prefLabel "CHF - Swiss Franc"@en, "CHF - Switserse frank"@af, "CHF - Franco suizo"@es, "CHF - Franc suisse"@fr, "CHF - Franco suíço"@pt, "CHF - Schweizer Franken"@de, "CHF - Zwitserse frank"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Swiss Franc."@en .
 
 v:CNY a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "CNY - Chinese Yuan"@en, "CNY - Chinese joean"@af ;
+    skos:prefLabel "CNY - Chinese Yuan"@en, "CNY - Chinese joean"@af, "CNY - Yuan chino"@es, "CNY - Yuan chinois"@fr, "CNY - Yuan chinês"@pt, "CNY - Chinesischer Yuan"@de, "CNY - Chinese yuan"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Chinese Yuan."@en .
 
 v:INR a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "INR - Indian Rupee"@en, "INR - Indiese roepee"@af ;
+    skos:prefLabel "INR - Indian Rupee"@en, "INR - Indiese roepee"@af, "INR - Rupia india"@es, "INR - Roupie indienne"@fr, "INR - Rupia indiana"@pt, "INR - Indische Rupie"@de, "INR - Indische roepie"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Indian Rupee."@en .
 
 v:BRL a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "BRL - Brazilian Real"@en, "BRL - Brasiliaanse real"@af ;
+    skos:prefLabel "BRL - Brazilian Real"@en, "BRL - Brasiliaanse real"@af, "BRL - Real brasileño"@es, "BRL - Réal brésilien"@fr, "BRL - Real brasileiro"@pt, "BRL - Brasilianischer Real"@de, "BRL - Braziliaanse real"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Brazilian Real."@en .
 
 v:NZD a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "NZD - New Zealand Dollar"@en, "NZD - Nieu-Seelandse dollar"@af ;
+    skos:prefLabel "NZD - New Zealand Dollar"@en, "NZD - Nieu-Seelandse dollar"@af, "NZD - Dólar neozelandés"@es, "NZD - Dollar néo-zélandais"@fr, "NZD - Dólar da Nova Zelândia"@pt, "NZD - Neuseeländischer Dollar"@de, "NZD - Nieuw-Zeelandse dollar"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "New Zealand Dollar."@en .
 
 v:SEK a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "SEK - Swedish Krona"@en, "SEK - Sweedse kroon"@af ;
+    skos:prefLabel "SEK - Swedish Krona"@en, "SEK - Sweedse kroon"@af, "SEK - Corona sueca"@es, "SEK - Couronne suédoise"@fr, "SEK - Coroa sueca"@pt, "SEK - Schwedische Krone"@de, "SEK - Zweedse kroon"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Swedish Krona."@en .
 
 v:NOK a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "NOK - Norwegian Krone"@en, "NOK - Noorse kroon"@af ;
+    skos:prefLabel "NOK - Norwegian Krone"@en, "NOK - Noorse kroon"@af, "NOK - Corona noruega"@es, "NOK - Couronne norvégienne"@fr, "NOK - Coroa norueguesa"@pt, "NOK - Norwegische Krone"@de, "NOK - Noorse kroon"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Norwegian Krone."@en .
 
 v:SGD a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "SGD - Singapore Dollar"@en, "SGD - Singapoer-dollar"@af ;
+    skos:prefLabel "SGD - Singapore Dollar"@en, "SGD - Singapoer-dollar"@af, "SGD - Dólar de Singapur"@es, "SGD - Dollar singapourien"@fr, "SGD - Dólar de Singapura"@pt, "SGD - Singapur-Dollar"@de, "SGD - Singaporese dollar"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Singapore Dollar."@en .
 
 v:KES a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "KES - Kenyan Shilling"@en, "KES - Keniaanse sjieling"@af ;
+    skos:prefLabel "KES - Kenyan Shilling"@en, "KES - Keniaanse sjieling"@af, "KES - Chelín keniano"@es, "KES - Shilling kényan"@fr, "KES - Xelim queniano"@pt, "KES - Kenianischer Schilling"@de, "KES - Keniaanse shilling"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Kenyan Shilling."@en .
 
 v:NGN a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "NGN - Nigerian Naira"@en, "NGN - Nigeriese naira"@af ;
+    skos:prefLabel "NGN - Nigerian Naira"@en, "NGN - Nigeriese naira"@af, "NGN - Naira nigeriana"@es, "NGN - Naira nigérian"@fr, "NGN - Naira nigeriana"@pt, "NGN - Nigerianischer Naira"@de, "NGN - Nigeriaanse naira"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Nigerian Naira."@en .
 
 v:AED a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "AED - UAE Dirham"@en, "AED - VAE-dirham"@af ;
+    skos:prefLabel "AED - UAE Dirham"@en, "AED - VAE-dirham"@af, "AED - Dirham de EAU"@es, "AED - Dirham des Émirats arabes unis"@fr, "AED - Dirham dos EAU"@pt, "AED -VAE-Dirham"@de, "AED - VA Dirham"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "UAE Dirham."@en .
 
 v:BWP a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "BWP - Botswana Pula"@en, "BWP - Botswana-pula"@af ;
+    skos:prefLabel "BWP - Botswana Pula"@en, "BWP - Botswana-pula"@af, "BWP - Pula de Botsuana"@es, "BWP - Pula du Botswana"@fr, "BWP - Pula de Botsuana"@pt, "BWP - Botswanische Pula"@de, "BWP - Botswaanse pula"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Botswana Pula."@en .
 
 v:NAD a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "NAD - Namibian Dollar"@en, "NAD - Namibiese dollar"@af ;
+    skos:prefLabel "NAD - Namibian Dollar"@en, "NAD - Namibiese dollar"@af, "NAD - Dólar namibio"@es, "NAD - Dollar namibien"@fr, "NAD - Dólar namibiano"@pt, "NAD - Namibischer Dollar"@de, "NAD - Namibische dollar"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Namibian Dollar."@en .
 
 v:ZWG a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "ZWG - Zimbabwe Gold"@en, "ZWG - Zimbabwe-goud"@af ;
+    skos:prefLabel "ZWG - Zimbabwe Gold"@en, "ZWG - Zimbabwe-goud"@af, "ZWG - Oro de Zimbabue"@es, "ZWG - Or du Zimbabwe"@fr, "ZWG - Ouro do Zimbábue"@pt, "ZWG - Simbabwe-Gold"@de, "ZWG - Zimbabwe-goud"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Zimbabwe Gold."@en .

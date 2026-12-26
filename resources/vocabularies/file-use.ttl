@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:master a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Master"@en ;
+    skos:prefLabel "Master"@en, "Master"@es, "Maître"@fr, "Mestre"@pt, "Master"@de, "Master"@nl ;
     skos:scopeNote "The file as received, kept unchanged; its SHA-256 is its fixity. Delivered with the read-master permission. Exported as the rico:Instantiation, with openricx:hasChecksum."@en ;
     skos:definition "The file as it was received, kept unchanged."@en .
 
 v:reference a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Reference copy"@en ;
+    skos:prefLabel "Reference copy"@en, "Copia de referencia"@es, "Exemplaire de référence"@fr, "Cópia de referência"@pt, "Referenzkopie"@de, "Referentie-exemplaar"@nl ;
     skos:scopeNote "Made from the master for viewing. Delivered with the read-reference permission. Exported as a rico:Instantiation that rico:isOrWasDerivedFromInstantiation the master."@en ;
     skos:definition "A copy for viewing, made from the master."@en .
 
 v:thumbnail a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Thumbnail"@en ;
+    skos:prefLabel "Thumbnail"@en, "Miniatura"@es, "Vignette"@fr, "Ícone"@pt, "Miniaturbild"@de, "Thumbnail"@nl ;
     skos:scopeNote "A small image made from the master for lists. Delivered with the read-thumbnail permission. Exported as a rico:Instantiation that rico:isOrWasDerivedFromInstantiation the master."@en ;
     skos:definition "A small image for lists, made from the master."@en .
 
 v:preservation a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Preservation master"@en, "Bewaringsmeester"@af ;
+    skos:prefLabel "Preservation master"@en, "Bewaringsmeester"@af, "Master de preservación"@es, "Maître de conservation"@fr, "Mestre de preservação"@pt, "Erhaltungsmaster"@de, "Bewaringsexemplaar"@nl ;
     skos:scopeNote "Made from the master by a normalisation rule or a migration plan, in an open, long-lived format (roadmap phase 15c); the master is kept beside it. Delivered with the read-master permission. Exported as a rico:Instantiation that rico:isOrWasDerivedFromInstantiation its source, and in PREMIS with its normalisation or migration event."@en ;
     skos:definition "A copy of the master in an open, long-lived format, kept beside it."@en .
 
 v:access a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Access copy"@en, "Toegangskopie"@af ;
+    skos:prefLabel "Access copy"@en, "Toegangskopie"@af, "Copia de acceso"@es, "Exemplaire de consultation"@fr, "Cópia de acesso"@pt, "Nutzungskopie"@de, "Raadplegingsexemplaar"@nl ;
     skos:scopeNote "Made from the master by a normalisation rule, in a format most readers can open, such as a PDF of a word-processing file (roadmap phase 15c). Delivered with the read-reference permission. Exported as a rico:Instantiation that rico:isOrWasDerivedFromInstantiation the master."@en ;
     skos:definition "A copy of the master in a format most readers can open."@en .

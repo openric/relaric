@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:pending a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Invited"@en, "Uitgenooi"@af ;
+    skos:prefLabel "Invited"@en, "Uitgenooi"@af, "Invitado"@es, "Invité"@fr, "Convidado"@pt, "Eingeladen"@de, "Uitgenodigd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Invited, not yet answered."@en .
 
 v:accepted a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Accepted"@en, "Aanvaar"@af ;
+    skos:prefLabel "Accepted"@en, "Aanvaar"@af, "Aceptado"@es, "Accepté"@fr, "Aceite"@pt, "Angenommen"@de, "Geaccepteerd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A member."@en .
 
 v:declined a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Declined"@en, "Van die hand gewys"@af ;
+    skos:prefLabel "Declined"@en, "Van die hand gewys"@af, "Rechazado"@es, "Refusé"@fr, "Recusado"@pt, "Abgelehnt"@de, "Geweigerd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Said no."@en .
 
 v:removed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Removed"@en, "Verwyder"@af ;
+    skos:prefLabel "Removed"@en, "Verwyder"@af, "Eliminado"@es, "Retiré"@fr, "Removido"@pt, "Entfernt"@de, "Verwijderd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "No longer a member."@en .

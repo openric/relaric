@@ -18,41 +18,41 @@ v: a skos:ConceptScheme ;
 v:describe a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Describe"@en, "Beskryf"@af ;
+    skos:prefLabel "Describe"@en, "Beskryf"@af, "Describir"@es, "Décrire"@fr, "Descrever"@pt, "Beschreiben"@de, "Beschrijven"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the workflow, as Heratio's ahg-workflow keeps it."@en ;
     skos:definition "Describing the unit: RelaRiC adds it, so a team can divide description work."@en .
 
 v:review a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Review"@en, "Hersien"@af ;
+    skos:prefLabel "Review"@en, "Hersien"@af, "Revisar"@es, "Réviser"@fr, "Rever"@pt, "Prüfen"@de, "Beoordelen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the workflow, as Heratio's ahg-workflow keeps it."@en ;
     skos:definition "Reviewing it."@en .
 
 v:approve a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Approve"@en, "Goedkeur"@af ;
+    skos:prefLabel "Approve"@en, "Goedkeur"@af, "Aprobar"@es, "Approuver"@fr, "Aprovar"@pt, "Genehmigen"@de, "Goedkeuren"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the workflow, as Heratio's ahg-workflow keeps it."@en ;
     skos:definition "Approving it."@en .
 
 v:quality-check a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Quality Check"@en, "Gehaltekontrole"@af ;
+    skos:prefLabel "Quality Check"@en, "Gehaltekontrole"@af, "Control de calidad"@es, "Contrôle qualité"@fr, "Controlo de qualidade"@pt, "Qualitätsprüfung"@de, "Kwaliteitscontrole"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the workflow, as Heratio's ahg-workflow keeps it."@en ;
     skos:definition "Checking its quality."@en .
 
 v:final-review a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Final Review"@en, "Finale hersiening"@af ;
+    skos:prefLabel "Final Review"@en, "Finale hersiening"@af, "Revisión final"@es, "Révision finale"@fr, "Revisão final"@pt, "Abschließende Prüfung"@de, "Eindbeoordeling"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the workflow, as Heratio's ahg-workflow keeps it."@en ;
     skos:definition "The last review."@en .
 
 v:publish a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Publish"@en, "Publiseer"@af ;
+    skos:prefLabel "Publish"@en, "Publiseer"@af, "Publicar"@es, "Publier"@fr, "Publicar"@pt, "Veröffentlichen"@de, "Publiceren"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the workflow, as Heratio's ahg-workflow keeps it."@en ;
     skos:definition "Publishing it."@en .

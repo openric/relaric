@@ -18,62 +18,62 @@ v: a skos:ConceptScheme ;
 v:title-page a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Title page"@en, "Titelblad"@af ;
+    skos:prefLabel "Title page"@en, "Titelblad"@af, "Página de título"@es, "Page de titre"@fr, "Página de título"@pt, "Titelseite"@de, "Titelpagina"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "The title page."@en .
 
 v:toc a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Table of contents"@en, "Inhoudsopgawe"@af ;
+    skos:prefLabel "Table of contents"@en, "Inhoudsopgawe"@af, "Tabla de contenido"@es, "Table des matières"@fr, "Índice"@pt, "Inhaltsverzeichnis"@de, "Inhoudsopgave"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "The table of contents."@en .
 
 v:heading a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Heading"@en, "Opskrif"@af ;
+    skos:prefLabel "Heading"@en, "Opskrif"@af, "Encabezamiento"@es, "Titre de rubrique"@fr, "Cabeçalho"@pt, "Überschrift"@de, "Kop"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A heading."@en .
 
 v:text a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Text"@en, "Teks"@af ;
+    skos:prefLabel "Text"@en, "Teks"@af, "Texto"@es, "Texte"@fr, "Texto"@pt, "Text"@de, "Tekst"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Text."@en .
 
 v:bibliography a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Bibliography"@en, "Bibliografie"@af ;
+    skos:prefLabel "Bibliography"@en, "Bibliografie"@af, "Bibliografía"@es, "Bibliographie"@fr, "Bibliografia"@pt, "Literaturverzeichnis"@de, "Bibliografie"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "One of the project's bibliographies."@en .
 
 v:collection-list a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Collection list"@en, "Versamelingslys"@af ;
+    skos:prefLabel "Collection list"@en, "Versamelingslys"@af, "Lista de colecciones"@es, "Liste des collections"@fr, "Lista de coleções"@pt, "Sammlungsverzeichnis"@de, "Collectielijst"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "The items of one of the project's collections."@en .
 
 v:annotation-list a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Annotation list"@en, "Annotasielys"@af ;
+    skos:prefLabel "Annotation list"@en, "Annotasielys"@af, "Lista de anotaciones"@es, "Liste des annotations"@fr, "Lista de anotações"@pt, "Anmerkungsliste"@de, "Annotatielijst"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "The project's annotations."@en .
 
 v:timeline a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Timeline"@en, "Tydlyn"@af ;
+    skos:prefLabel "Timeline"@en, "Tydlyn"@af, "Cronología"@es, "Chronologie"@fr, "Cronologia"@pt, "Zeitleiste"@de, "Tijdlijn"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "The project's timeline."@en .
 
 v:custom a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Custom"@en, "Eie"@af ;
+    skos:prefLabel "Custom"@en, "Eie"@af, "Personalizado"@es, "Personnalisé"@fr, "Personalizado"@pt, "Benutzerdefiniert"@de, "Aangepast"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Anything else."@en .

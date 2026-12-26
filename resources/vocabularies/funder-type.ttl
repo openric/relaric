@@ -18,48 +18,48 @@ v: a skos:ConceptScheme ;
 v:government a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Government"@en, "Regering"@af ;
+    skos:prefLabel "Government"@en, "Regering"@af, "Gobierno"@es, "Gouvernement"@fr, "Governo"@pt, "Regierung"@de, "Overheid"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A government department or agency."@en .
 
 v:research-council a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Research council"@en, "Navorsingsraad"@af ;
+    skos:prefLabel "Research council"@en, "Navorsingsraad"@af, "Consejo de investigación"@es, "Conseil de recherche"@fr, "Conselho de investigação"@pt, "Forschungsrat"@de, "Onderzoeksraad"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A research council or foundation of the state."@en .
 
 v:foundation a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Foundation"@en, "Stigting"@af ;
+    skos:prefLabel "Foundation"@en, "Stigting"@af, "Fundación"@es, "Fondation"@fr, "Fundação"@pt, "Stiftung"@de, "Stichting"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A private foundation."@en .
 
 v:charity a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Charity or non-profit"@en, "Liefdadigheid of niewinsorganisasie"@af ;
+    skos:prefLabel "Charity or non-profit"@en, "Liefdadigheid of niewinsorganisasie"@af, "Organización benéfica o sin ánimo de lucro"@es, "Association caritative ou à but non lucratif"@fr, "Instituição de solidariedade social ou sem fins lucrativos"@pt, "Wohltätige oder gemeinnützige Organisation"@de, "Goed doelen of non-profit"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A charity or non-profit body."@en .
 
 v:industry a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Industry or commercial"@en, "Nywerheid of kommersieel"@af ;
+    skos:prefLabel "Industry or commercial"@en, "Nywerheid of kommersieel"@af, "Industrial o comercial"@es, "Secteur industriel ou commercial"@fr, "Indústria ou comércio"@pt, "Industrie oder Gewerbe"@de, "Industrie of commercieel"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A company."@en .
 
 v:internal a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Internal or institutional"@en, "Intern of institusioneel"@af ;
+    skos:prefLabel "Internal or institutional"@en, "Intern of institusioneel"@af, "Interno o institucional"@es, "Interne ou institutionnel"@fr, "Interno ou institucional"@pt, "Intern oder institutionell"@de, "Intern of institutioneel"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "The institution itself."@en .
 
 v:other a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Other"@en, "Ander"@af ;
+    skos:prefLabel "Other"@en, "Ander"@af, "Otro"@es, "Autre"@fr, "Outro"@pt, "Andere"@de, "Overige"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Someone else."@en .

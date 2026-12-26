@@ -18,76 +18,76 @@ v: a skos:ConceptScheme ;
 v:third-party-privacy a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Privacy of a third party"@en, "Privaatheid van 'n derde"@af ;
+    skos:prefLabel "Privacy of a third party"@en, "Privaatheid van 'n derde"@af, "Privacidad de un tercero"@es, "Vie privée d'un tiers"@fr, "Privacidade de um terceiro"@pt, "Schutz der Privatsphäre Dritter"@de, "Privacy van een derde"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "Unreasonable disclosure of a third party's personal information (s.34)."@en .
 
 v:commercial a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Commercial information"@en, "Kommersiële inligting"@af ;
+    skos:prefLabel "Commercial information"@en, "Kommersiële inligting"@af, "Información comercial"@es, "Information commerciale"@fr, "Informação comercial"@pt, "Kommerzielle Informationen"@de, "Commerciële informatie"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "Trade secrets or commercial information of a third party (s.36)."@en .
 
 v:confidential a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Confidential information"@en, "Vertroulike inligting"@af ;
+    skos:prefLabel "Confidential information"@en, "Vertroulike inligting"@af, "Información confidencial"@es, "Information confidentielle"@fr, "Informação confidencial"@pt, "Vertrauliche Informationen"@de, "Vertrouwelijke informatie"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "Information supplied in confidence (s.37)."@en .
 
 v:safety a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Safety of persons and property"@en, "Veiligheid"@af ;
+    skos:prefLabel "Safety of persons and property"@en, "Veiligheid"@af, "Seguridad de personas y bienes"@es, "Sécurité des personnes et des biens"@fr, "Segurança de pessoas e bens"@pt, "Schutz von Personen und Eigentum"@de, "Veiligheid van personen en eigendommen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "Endangers life, safety or property (s.38)."@en .
 
 v:legal-privilege a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Legal privilege"@en, "Regsprivilegie"@af ;
+    skos:prefLabel "Legal privilege"@en, "Regsprivilegie"@af, "Secreto profesional"@es, "Secret professionnel"@fr, "Sigilo legal"@pt, "Gesetzliches Privileg"@de, "Juridisch voorrecht"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "Privileged from production in legal proceedings (s.40)."@en .
 
 v:defence-security a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Defence, security and international relations"@en, "Verdediging en sekuriteit"@af ;
+    skos:prefLabel "Defence, security and international relations"@en, "Verdediging en sekuriteit"@af, "Defensa, seguridad y relaciones internacionales"@es, "Défense, sécurité et relations internationales"@fr, "Defesa, segurança e relações internacionais"@pt, "Verteidigung, Sicherheit und internationale Beziehungen"@de, "Defensie, veiligheid en internationale betrekkingen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "Defence, security or international relations (s.41)."@en .
 
 v:economic a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Economic interests"@en, "Ekonomiese belange"@af ;
+    skos:prefLabel "Economic interests"@en, "Ekonomiese belange"@af, "Intereses económicos"@es, "Intérêts économiques"@fr, "Interesses económicos"@pt, "Wirtschaftliche Interessen"@de, "Economische belangen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "Economic interests of the Republic or commercial activities of a public body (s.42)."@en .
 
 v:research a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Research"@en, "Navorsing"@af ;
+    skos:prefLabel "Research"@en, "Navorsing"@af, "Investigación"@es, "Recherche"@fr, "Investigação"@pt, "Forschung"@de, "Onderzoek"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "Research of a third party or of the body (s.43)."@en .
 
 v:operations a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Operations of a public body"@en, "Werksaamhede van 'n openbare liggaam"@af ;
+    skos:prefLabel "Operations of a public body"@en, "Werksaamhede van 'n openbare liggaam"@af, "Operaciones de un organismo público"@es, "Fonctionnement d'un organisme public"@fr, "Operações de um organismo público"@pt, "Tätigkeiten einer öffentlichen Stelle"@de, "Handelingen van een overheidsorgaan"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "Policy formulation or the effectiveness of a test (s.44)."@en .
 
 v:frivolous a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Frivolous or vexatious"@en, "Beuselagtig of kwelsugtig"@af ;
+    skos:prefLabel "Frivolous or vexatious"@en, "Beuselagtig of kwelsugtig"@af, "Motivo frívolo o abusivo"@es, "Demande futile ou vexatoire"@fr, "Frívolo ou vexatório"@pt, "Sinnlos oder böswillig"@de, "Frisvol of krenkend"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "Manifestly frivolous or vexatious, or would substantially divert resources (s.45)."@en .
 
 v:not-held a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Record not held"@en, "Rekord nie gehou nie"@af ;
+    skos:prefLabel "Record not held"@en, "Rekord nie gehou nie"@af, "Documento no conservado"@es, "Document d'archives non conservé"@fr, "Documento de arquivo não detido"@pt, "Unterlage nicht vorhanden"@de, "Archiefstuk niet bewaard"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "The record does not exist or cannot be found (s.23)."@en .

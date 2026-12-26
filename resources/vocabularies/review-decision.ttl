@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:retain a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Keep for now"@en, "Hou vir eers"@af ;
+    skos:prefLabel "Keep for now"@en, "Hou vir eers"@af, "Conservar por ahora"@es, "Conserver provisoirement"@fr, "Manter por agora"@pt, "Vorerst behalten"@de, "Nu bewaren"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the retention schedule, as Heratio's ahg-records-manage keeps it."@en ;
     skos:definition "Keep it and review it again on the next date."@en .
 
 v:retain-permanently a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Retain permanently"@en, "Behou permanent"@af ;
+    skos:prefLabel "Retain permanently"@en, "Behou permanent"@af, "Conservar permanentemente"@es, "Conserver définitivement"@fr, "Retenção permanente"@pt, "Dauernd bewahren"@de, "Permanent bewaren"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the retention schedule, as Heratio's ahg-records-manage keeps it."@en ;
     skos:definition "It has archival value: keep it for good."@en .
 
 v:dispose a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Dispose"@en, "Beskik"@af ;
+    skos:prefLabel "Dispose"@en, "Beskik"@af, "Disposición final"@es, "Appliquer le sort final"@fr, "Destino final"@pt, "Aussondern"@de, "Verwijderen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the retention schedule, as Heratio's ahg-records-manage keeps it."@en ;
     skos:definition "Start its disposal: destruction."@en .
 
 v:transfer a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Transfer"@en, "Oordrag"@af ;
+    skos:prefLabel "Transfer"@en, "Oordrag"@af, "Transferir"@es, "Transférer"@fr, "Transferência"@pt, "Übertragen"@de, "Overbrengen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the retention schedule, as Heratio's ahg-records-manage keeps it."@en ;
     skos:definition "Start its disposal: transfer."@en .

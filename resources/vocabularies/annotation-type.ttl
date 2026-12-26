@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:note a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Note"@en, "Nota"@af ;
+    skos:prefLabel "Note"@en, "Nota"@af, "Notas"@es, "Note"@fr, "Nota"@pt, "Anmerkung"@de, "Aantekening"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A note on the record or a part of it."@en .
 
 v:highlight a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Highlight"@en, "Uitlig"@af ;
+    skos:prefLabel "Highlight"@en, "Uitlig"@af, "Resaltar"@es, "Surlignage"@fr, "Destaque"@pt, "Hervorhebung"@de, "Markering"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A part of the record marked as important."@en .
 
 v:bookmark a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Bookmark"@en, "Boekmerk"@af ;
+    skos:prefLabel "Bookmark"@en, "Boekmerk"@af, "Marcador"@es, "Marque-page"@fr, "Marcador"@pt, "Lesezeichen"@de, "Bladwijzer"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A place in the record to come back to."@en .
 
 v:tag a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Tag"@en, "Etiket"@af ;
+    skos:prefLabel "Tag"@en, "Etiket"@af, "Etiqueta"@es, "Étiquette"@fr, "Etiqueta"@pt, "Schlagwort"@de, "Label"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Words to find the record by."@en .
 
 v:transcription a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Transcription"@en, "Transkripsie"@af ;
+    skos:prefLabel "Transcription"@en, "Transkripsie"@af, "Transcripción"@es, "Transcription"@fr, "Transcrição"@pt, "Transkription"@de, "Transcriptie"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "The text of a part of the record, written out."@en .

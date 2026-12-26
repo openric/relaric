@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:unread a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Unread"@en, "Ongelees"@af ;
+    skos:prefLabel "Unread"@en, "Ongelees"@af, "No leído"@es, "Non lu"@fr, "Não lido"@pt, "Ungelesen"@de, "Ongelezen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Not yet read."@en .
 
 v:previewed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Previewed"@en, "Voorskou gesien"@af ;
+    skos:prefLabel "Previewed"@en, "Voorskou gesien"@af, "Vistazo previo"@es, "Aperçu"@fr, "Visualizado"@pt, "Vorschau gelesen"@de, "Voorbeschouwd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Looked at."@en .
 
 v:skimmed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Skimmed"@en, "Deurgeblaai"@af ;
+    skos:prefLabel "Skimmed"@en, "Deurgeblaai"@af, "Ojeado"@es, "Parcouru"@fr, "folheado"@pt, "Überflogen"@de, "Overvlogen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Skimmed."@en .
 
 v:read a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Read"@en, "Gelees"@af ;
+    skos:prefLabel "Read"@en, "Gelees"@af, "Leído"@es, "Lu"@fr, "Lido"@pt, "Gelesen"@de, "Gelezen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Read."@en .
 
 v:deeply-read a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Deeply read"@en, "Deeglik gelees"@af ;
+    skos:prefLabel "Deeply read"@en, "Deeglik gelees"@af, "Leído en profundidad"@es, "Lu en détail"@fr, "Lido profundamente"@pt, "Gründlich gelesen"@de, "Grondig gelezen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Read closely."@en .

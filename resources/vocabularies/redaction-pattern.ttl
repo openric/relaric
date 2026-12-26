@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:email-partial a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Email address: first letter"@en, "E-posadres: eerste letter"@af ;
+    skos:prefLabel "Email address: first letter"@en, "E-posadres: eerste letter"@af, "Dirección de correo electrónico: primera letra"@es, "Courriel : première lettre"@fr, "Endereço de email: primeira letra"@pt, "E-Mail-Adresse: erster Buchstabe"@de, "E-mailadres: eerste letter"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy screening, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "Keeps the first letter of an email address: j***@***."@en .
 
 v:phone-partial a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Telephone: last four digits"@en, "Telefoon: laaste vier syfers"@af ;
+    skos:prefLabel "Telephone: last four digits"@en, "Telefoon: laaste vier syfers"@af, "Teléfono: últimos cuatro dígitos"@es, "Téléphone : quatre derniers chiffres"@fr, "Telefone: últimos quatro dígitos"@pt, "Telefon: letzte vier Ziffern"@de, "Telefoon: laatste vier cijfers"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy screening, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "Keeps the last four digits of a telephone number."@en .
 
 v:id-last4 a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Identity number: last four"@en, "Identiteitsnommer: laaste vier"@af ;
+    skos:prefLabel "Identity number: last four"@en, "Identiteitsnommer: laaste vier"@af, "Número de identidad: últimos cuatro"@es, "Numéro d'identité : quatre derniers"@fr, "Número de identificação: últimos quatro"@pt, "Identifikationsnummer: letzte vier"@de, "Identificatienummer: laatste vier"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy screening, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "Keeps the last four characters of an identity number."@en .
 
 v:year-only a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Date: year only"@en, "Datum: slegs die jaar"@af ;
+    skos:prefLabel "Date: year only"@en, "Datum: slegs die jaar"@af, "Fecha: solo el año"@es, "Date : année seulement"@fr, "Data: apenas o ano"@pt, "Datum: nur Jahr"@de, "Datum: alleen jaar"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy screening, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "Keeps the year of a date, such as a date of birth."@en .

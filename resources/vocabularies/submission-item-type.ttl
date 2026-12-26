@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:description a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Description"@en, "Beskrywing"@af ;
+    skos:prefLabel "Description"@en, "Beskrywing"@af, "Descripción"@es, "Description"@fr, "Descrição"@pt, "Beschreibung"@de, "Beschrijving"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-researcher-manage keeps it."@en ;
     skos:definition "A new description of records, made when the submission is published."@en .
 
 v:note a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Note"@en, "Nota"@af ;
+    skos:prefLabel "Note"@en, "Nota"@af, "Notas"@es, "Note"@fr, "Nota"@pt, "Anmerkung"@de, "Aantekening"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-researcher-manage keeps it."@en ;
     skos:definition "A note on a record already in the catalogue."@en .
 
 v:repository a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Repository"@en, "Bewaarplek"@af ;
+    skos:prefLabel "Repository"@en, "Bewaarplek"@af, "Institución archivística"@es, "Dépôt"@fr, "Entidade detentora"@pt, "Archiv"@de, "Archiefinstelling"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-researcher-manage keeps it."@en ;
     skos:definition "A new repository."@en .
 
 v:creator a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Creator"@en, "Skepper"@af ;
+    skos:prefLabel "Creator"@en, "Skepper"@af, "Creador"@es, "Producteur"@fr, "Produtor"@pt, "Urheber/Bestandsbildner"@de, "Archiefvormer"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-researcher-manage keeps it."@en ;
     skos:definition "A new authority record of a creator."@en .

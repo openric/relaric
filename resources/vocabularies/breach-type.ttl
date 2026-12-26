@@ -18,20 +18,20 @@ v: a skos:ConceptScheme ;
 v:confidentiality a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Confidentiality"@en, "Vertroulikheid"@af ;
+    skos:prefLabel "Confidentiality"@en, "Vertroulikheid"@af, "Confidencialidad"@es, "Confidentialité"@fr, "Confidencialidade"@pt, "Vertraulichkeit"@de, "Vertrouwelijkheid"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "Personal information was disclosed to or reached by someone not entitled to it."@en .
 
 v:integrity a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Integrity"@en, "Integriteit"@af ;
+    skos:prefLabel "Integrity"@en, "Integriteit"@af, "Integridad"@es, "Intégrité"@fr, "Integridade"@pt, "Integrität"@de, "Integriteit"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "Personal information was altered or corrupted."@en .
 
 v:availability a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Availability"@en, "Beskikbaarheid"@af ;
+    skos:prefLabel "Availability"@en, "Beskikbaarheid"@af, "Disponibilidad"@es, "Disponibilité"@fr, "Disponibilidade"@pt, "Verfügbarkeit"@de, "Beschikbaarheid"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "Personal information was lost or made unavailable."@en .

@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:storage a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "In storage"@en, "In bewaring"@af ;
+    skos:prefLabel "In storage"@en, "In bewaring"@af, "En depósito"@es, "En magasin"@fr, "Em depósito"@pt, "Im Depot"@de, "In bewaring"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "In its place in storage."@en .
 
 v:transit a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "In transit"@en, "Onderweg"@af ;
+    skos:prefLabel "In transit"@en, "Onderweg"@af, "En tránsito"@es, "En transit"@fr, "Em trânsito"@pt, "In Überführung"@de, "In transport"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "On its way to or from the reading room."@en .
 
 v:reading-room a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "In the reading room"@en, "In die leeskamer"@af ;
+    skos:prefLabel "In the reading room"@en, "In die leeskamer"@af, "En la sala de lectura"@es, "En salle de lecture"@fr, "Na sala de leitura"@pt, "Im Studiensaal"@de, "In de studiezaal"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "In the reading room."@en .
 
 v:returned a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Returned"@en, "Terugbesorg"@af ;
+    skos:prefLabel "Returned"@en, "Terugbesorg"@af, "Devuelto"@es, "Retourné"@fr, "Devolvido"@pt, "Zurückgegeben"@de, "Teruggegeven"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Back in storage."@en .

@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:informed-consent a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Informed consent"@en, "Ingeligte toestemming"@af ;
+    skos:prefLabel "Informed consent"@en, "Ingeligte toestemming"@af, "Consentimiento informado"@es, "Consentement éclairé"@fr, "Consentimento esclarecido"@pt, "Informierte Einwilligung"@de, "Gemachtigde toestemming"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "The people concerned agreed."@en .
 
 v:legitimate-interest a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Legitimate interest"@en, "Regmatige belang"@af ;
+    skos:prefLabel "Legitimate interest"@en, "Regmatige belang"@af, "Interés legítimo"@es, "Intérêt légitime"@fr, "Interesse legítimo"@pt, "Berechtigtes Interesse"@de, "Gerechtvaardigd belang"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A legitimate interest."@en .
 
 v:public-task a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Public task"@en, "Openbare taak"@af ;
+    skos:prefLabel "Public task"@en, "Openbare taak"@af, "Misión pública"@es, "Mission d'intérêt public"@fr, "Tarefa de interesse público"@pt, "Öffentliche Aufgabe"@de, "Publieke taak"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A task in the public interest."@en .
 
 v:anonymised a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Anonymised data"@en, "Geanonimiseerde data"@af ;
+    skos:prefLabel "Anonymised data"@en, "Geanonimiseerde data"@af, "Datos anonimizados"@es, "Données anonymisées"@fr, "Dados anonimizados"@pt, "Anonymisierte Daten"@de, "Geanonimiseerde gegevens"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "The data names no one."@en .
 
 v:not-applicable a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Not applicable"@en, "Nie van toepassing nie"@af ;
+    skos:prefLabel "Not applicable"@en, "Nie van toepassing nie"@af, "No aplicable"@es, "Sans objet"@fr, "Não aplicável"@pt, "Nicht zutreffend"@de, "Niet van toepassing"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "No personal information."@en .

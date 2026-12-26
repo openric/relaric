@@ -18,20 +18,20 @@ v: a skos:ConceptScheme ;
 v:documented a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Documented"@en, "Gedokumenteer"@af ;
+    skos:prefLabel "Documented"@en, "Gedokumenteer"@af, "Documentado"@es, "Documenté"@fr, "Documentado"@pt, "Dokumentiert"@de, "Gedocumenteerd"@nl ;
     skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of RelaRiC (ADR 0026)."@en ;
     skos:definition "A person described it, or an import brought a description of it."@en .
 
 v:inferred a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Inferred"@en, "Afgelei"@af ;
+    skos:prefLabel "Inferred"@en, "Afgelei"@af, "Deducido"@es, "Déduit"@fr, "Inferido"@pt, "Abgeleitet"@de, "Afgeleid"@nl ;
     skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of RelaRiC (ADR 0026)."@en ;
     skos:definition "Only a model asserted it, as openricx:assertionStatus marks it; a person may have accepted it."@en .
 
 v:unknown a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Unknown"@en, "Onbekend"@af ;
+    skos:prefLabel "Unknown"@en, "Onbekend"@af, "Desconocido"@es, "Inconnu"@fr, "Desconhecido"@pt, "Unbekannt"@de, "Onbekend"@nl ;
     skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of RelaRiC (ADR 0026)."@en ;
     skos:definition "No assertion says where it came from."@en .

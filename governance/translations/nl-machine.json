@@ -3966,7 +3966,6 @@
  "One repository": "Eén archiefinstelling",
  "One row for each language a unit is described in": "Eén regel voor elke taal waarin een eenheid is beschreven",
  "One row for each language a unit is described in, each holding only that language's values (the culture column)": "Eén regel voor elke taal waarin een eenheid is beschreven, elk met alleen de waarden in die taal (de cultuurkolom)",
- "One step out": "Eén stap terug",
  "One was merged into :iri": "Een is samengevoegd in :iri",
  "One-time link to set the password": "Eenmalige link om het wachtwoord in te stellen",
  "Only a class of an approved schedule is given to records.": "Aan archiefstukken wordt alleen een classificatie uit een goedgekeurde selectielijst gegeven.",
@@ -6146,7 +6145,6 @@
  "Turtle": "Turtle",
  "Two people review each output": "Twee personen beoordelen elke output",
  "Two people review each output.": "Twee personen beoordelen elke output.",
- "Two steps out": "Twee stappen verwijderd",
  "Two-factor sign-in": "Tweefactorauthenticatie",
  "Two-factor sign-in is not on.": "Tweefactorauthenticatie is niet ingeschakeld.",
  "Two-factor sign-in is off.": "Tweefactorauthenticatie is uitgeschakeld.",
@@ -7603,5 +7601,7 @@
  "{1} For :count entity or relation the catalogue does not say whether its date is in the period; it counted.|[2,*] For :count entities or relations the catalogue does not say whether their date is in the period; they counted.": "{1} Voor :count entiteit of relatie zegt de catalogus niet of de datum in de periode valt; die is meegeteld.|[2,*] Voor :count entiteiten of relaties zegt de catalogus niet of hun datum in de periode valt; die zijn meegeteld.",
  "{1} The lens also selected :count entity that is not a unit of description; the table has it.|[2,*] The lens also selected :count entities that are not units of description; the table has them.": "{1} Het perspectief selecteerde ook :count entiteit die geen beschrijvingseenheid is; de tabel bevat die.|[2,*] Het perspectief selecteerde ook :count entiteiten die geen beschrijvingseenheden zijn; de tabel bevat die.",
  "{1} Your request has been submitted.|[2,*] Your :count requests have been submitted.": "{1} Uw verzoek is ingediend.|[2,*] Uw :count verzoeken zijn ingediend.",
- "· fixity failed": "· integriteitscontrole mislukt"
+ "· fixity failed": "· integriteitscontrole mislukt",
+ "These texts in other languages": "Deze teksten in andere talen",
+ "A visitor who chooses one of the interface languages below sees the heading, introduction, credits and footer text written for it; where one is empty, the text above is shown.": "Een bezoeker die een van de onderstaande interfacetalen kiest, ziet de kop, de inleiding, de vermeldingen en de voettekst die daarvoor zijn geschreven; waar een veld leeg is, wordt de tekst hierboven getoond."
 }

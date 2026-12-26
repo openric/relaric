@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:accepted a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Accepted"@en, "Aanvaar"@af ;
+    skos:prefLabel "Accepted"@en, "Aanvaar"@af, "Aceptado"@es, "Accepté"@fr, "Aceite"@pt, "Angenommen"@de, "Geaccepteerd"@nl ;
     skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of RelaRiC (ADR 0026)."@en ;
     skos:definition "Asserted or accepted by a person, and disputed by none."@en .
 
 v:disputed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Disputed"@en, "Betwis"@af ;
+    skos:prefLabel "Disputed"@en, "Betwis"@af, "En disputa"@es, "Contesté"@fr, "Contestado"@pt, "Angefochten"@de, "Betwist"@nl ;
     skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of RelaRiC (ADR 0026)."@en ;
     skos:definition "Some accept it and some reject it."@en .
 
 v:unreviewed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Not yet reviewed"@en, "Nog nie hersien nie"@af ;
+    skos:prefLabel "Not yet reviewed"@en, "Nog nie hersien nie"@af, "Aún no revisado"@es, "Pas encore examiné"@fr, "Ainda não revisto"@pt, "Noch nicht geprüft"@de, "Nog niet beoordeeld"@nl ;
     skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of RelaRiC (ADR 0026)."@en ;
     skos:definition "Proposed, and waiting for a person."@en .
 
 v:rejected a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Rejected"@en, "Verwerp"@af ;
+    skos:prefLabel "Rejected"@en, "Verwerp"@af, "Rechazado"@es, "Rejeté"@fr, "Rejeitado"@pt, "Abgelehnt"@de, "Afgewezen"@nl ;
     skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of RelaRiC (ADR 0026)."@en ;
     skos:definition "Rejected, and accepted by none."@en .

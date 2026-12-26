@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:draft a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Draft"@en, "Konsep"@af ;
+    skos:prefLabel "Draft"@en, "Konsep"@af, "Borrador"@es, "Ébauche"@fr, "Preliminar"@pt, "Entwurf"@de, "Concept"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the records of the National Archives of Zimbabwe Act [Chapter 25:06], as Heratio's ahg-naz keeps it."@en ;
     skos:definition "Being written."@en .
 
 v:pending a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Pending"@en, "Hangende"@af ;
+    skos:prefLabel "Pending"@en, "Hangende"@af, "Pendiente"@es, "En attente"@fr, "Pendente"@pt, "Ausstehend"@de, "In behandeling"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the records of the National Archives of Zimbabwe Act [Chapter 25:06], as Heratio's ahg-naz keeps it."@en ;
     skos:definition "Waiting for approval."@en .
 
 v:approved a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Approved"@en, "Goedgekeur"@af ;
+    skos:prefLabel "Approved"@en, "Goedgekeur"@af, "Aprobado"@es, "Approuvé"@fr, "Aprovado"@pt, "Genehmigt"@de, "Goedgekeurd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the records of the National Archives of Zimbabwe Act [Chapter 25:06], as Heratio's ahg-naz keeps it."@en ;
     skos:definition "In force."@en .
 
 v:superseded a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Superseded"@en, "Vervang"@af ;
+    skos:prefLabel "Superseded"@en, "Vervang"@af, "Sustituido"@es, "Remplacé"@fr, "Substituído"@pt, "Ersetzt"@de, "Vervangen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the records of the National Archives of Zimbabwe Act [Chapter 25:06], as Heratio's ahg-naz keeps it."@en ;
     skos:definition "Replaced by a later schedule."@en .
 
 v:archived a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Archived"@en, "Geargiveer"@af ;
+    skos:prefLabel "Archived"@en, "Geargiveer"@af, "Archivado"@es, "Archivé"@fr, "Arquivado"@pt, "Archiviert"@de, "Gearchiveerd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the records of the National Archives of Zimbabwe Act [Chapter 25:06], as Heratio's ahg-naz keeps it."@en ;
     skos:definition "No longer used."@en .

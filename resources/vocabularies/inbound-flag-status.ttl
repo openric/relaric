@@ -18,20 +18,20 @@ v: a skos:ConceptScheme ;
 v:pending a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Pending review"@en, "Wag op hersiening"@af ;
+    skos:prefLabel "Pending review"@en, "Wag op hersiening"@af, "Pendiente de revisión"@es, "En attente d'examen"@fr, "Pendente de revisão"@pt, "Ausstehend"@de, "In afwachting van beoordeling"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's register of heritage at risk, as Heratio's ahg-semantic-search keeps it. A flag is a prioritisation aid, not a prediction of loss."@en ;
     skos:definition "Received from a peer, not yet reviewed, and not shown."@en .
 
 v:accepted a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Accepted"@en, "Aanvaar"@af ;
+    skos:prefLabel "Accepted"@en, "Aanvaar"@af, "Aceptado"@es, "Accepté"@fr, "Aceite"@pt, "Angenommen"@de, "Geaccepteerd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's register of heritage at risk, as Heratio's ahg-semantic-search keeps it. A flag is a prioritisation aid, not a prediction of loss."@en ;
     skos:definition "Shown on the network board, marked as pushed by its peer."@en .
 
 v:declined a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Declined"@en, "Afgewys"@af ;
+    skos:prefLabel "Declined"@en, "Afgewys"@af, "Rechazado"@es, "Refusé"@fr, "Recusado"@pt, "Abgelehnt"@de, "Geweigerd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's register of heritage at risk, as Heratio's ahg-semantic-search keeps it. A flag is a prioritisation aid, not a prediction of loss."@en ;
     skos:definition "Not shown."@en .

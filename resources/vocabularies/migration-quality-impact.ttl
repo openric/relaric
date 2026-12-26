@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:lossless a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Lossless"@en, "Verliesloos"@af ;
+    skos:prefLabel "Lossless"@en, "Verliesloos"@af, "Sin pérdidas"@es, "Sans perte"@fr, "Sem perdas"@pt, "Verlustfrei"@de, "Verliesvrij"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's preservation planning, as Heratio's ahg-preservation keeps it."@en ;
     skos:definition "Nothing is lost."@en .
 
 v:minimal a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Minimal"@en, "Minimaal"@af ;
+    skos:prefLabel "Minimal"@en, "Minimaal"@af, "Mínimo"@es, "Minimal"@fr, "Mínimo"@pt, "Minimal"@de, "Minimaal"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's preservation planning, as Heratio's ahg-preservation keeps it."@en ;
     skos:definition "Little is lost, and nothing of the content."@en .
 
 v:moderate a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Moderate"@en, "Matig"@af ;
+    skos:prefLabel "Moderate"@en, "Matig"@af, "Moderado"@es, "Modéré"@fr, "Moderado"@pt, "Mäßig"@de, "Matig"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's preservation planning, as Heratio's ahg-preservation keeps it."@en ;
     skos:definition "Some appearance or behaviour is lost."@en .
 
 v:significant a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Significant"@en, "Beduidend"@af ;
+    skos:prefLabel "Significant"@en, "Beduidend"@af, "Significativo"@es, "Significatif"@fr, "Significativo"@pt, "Erheblich"@de, "Aanzienlijk"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's preservation planning, as Heratio's ahg-preservation keeps it."@en ;
     skos:definition "Much is lost: keep the source."@en .

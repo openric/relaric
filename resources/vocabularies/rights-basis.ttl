@@ -18,41 +18,41 @@ v: a skos:ConceptScheme ;
 v:copyright a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Copyright"@en ;
+    skos:prefLabel "Copyright"@en, "Derechos de autor"@es, "Droit d'auteur"@fr, "Direitos de autor"@pt, "Copyright"@de, "Auteursrecht"@nl ;
     skos:scopeNote "Exported as the rico:RuleType of the rico:Rule, by rico:hasOrHadRuleType; PREMIS rightsBasis."@en ;
     skos:definition "The right comes from copyright in the material."@en .
 
 v:licence a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Licence"@en ;
+    skos:prefLabel "Licence"@en, "Licencia"@es, "Licence"@fr, "Licença"@pt, "Lizenz"@de, "Licentie"@nl ;
     skos:scopeNote "Exported as the rico:RuleType of the rico:Rule, by rico:hasOrHadRuleType; PREMIS rightsBasis."@en ;
     skos:definition "The right comes from a licence granted by the rights holder."@en .
 
 v:statute a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Statute"@en ;
+    skos:prefLabel "Statute"@en, "Estatuto"@es, "Statut"@fr, "Estatuto"@pt, "Gesetz"@de, "Statuut"@nl ;
     skos:scopeNote "Exported as the rico:RuleType of the rico:Rule, by rico:hasOrHadRuleType; PREMIS rightsBasis."@en ;
     skos:definition "The right comes from a law or regulation."@en .
 
 v:donor a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Donor agreement"@en ;
+    skos:prefLabel "Donor agreement"@en, "Acuerdo de donación"@es, "Convention de don"@fr, "Acordo de doação"@pt, "Vereinbarung mit Geber"@de, "Schenkingsovereenkomst"@nl ;
     skos:scopeNote "Exported as the rico:RuleType of the rico:Rule, by rico:hasOrHadRuleType; PREMIS rightsBasis."@en ;
     skos:definition "The right comes from the terms of a donation or deposit."@en .
 
 v:policy a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Policy"@en ;
+    skos:prefLabel "Policy"@en, "Política"@es, "Politique"@fr, "Política"@pt, "Richtlinie"@de, "Beleid"@nl ;
     skos:scopeNote "Exported as the rico:RuleType of the rico:Rule, by rico:hasOrHadRuleType; PREMIS rightsBasis."@en ;
     skos:definition "The right comes from a policy of the institution."@en .
 
 v:other a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Other"@en ;
+    skos:prefLabel "Other"@en, "Otro"@es, "Autre"@fr, "Outro"@pt, "Andere"@de, "Overig"@nl ;
     skos:scopeNote "Exported as the rico:RuleType of the rico:Rule, by rico:hasOrHadRuleType; PREMIS rightsBasis."@en ;
     skos:definition "The right rests on another basis, given in its note."@en .

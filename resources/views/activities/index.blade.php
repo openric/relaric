@@ -12,12 +12,12 @@
         <div><label for="type" style="margin-top: 0">{{ __('Activity type') }}</label>
             <select id="type" name="type" style="font: inherit; padding: .5rem">
                 <option value="">{{ __('Any') }}</option>
-                @foreach($types as $t)<option value="{{ $t->id }}" @selected($type === $t->id)>{{ $t->anyLabel(['en']) }}</option>@endforeach
+                @foreach($types as $t)<option value="{{ $t->id }}" @selected($type === $t->id)>{{ $t->anyLabel(\App\Support\Vocab::languages()) }}</option>@endforeach
             </select></div>
         <button type="submit" style="margin-top: 0">{{ __('Search') }}</button>
     </form>
     @forelse($activities as $activity)
-        <p><a href="{{ route('activities.show', $activity) }}">{{ $activity->described('activity-name', [app()->getLocale(), 'en']) }}</a>{{ collect([$activity->activityType?->anyLabel(['en']), $activity->dates->first()?->display(), $activity->identifier])->filter()->map(fn ($s) => ', '.$s)->join('') }}
+        <p><a href="{{ route('activities.show', $activity) }}">{{ $activity->described('activity-name', [app()->getLocale(), 'en']) }}</a>{{ collect([$activity->activityType?->anyLabel(\App\Support\Vocab::languages()), $activity->dates->first()?->display(), $activity->identifier])->filter()->map(fn ($s) => ', '.$s)->join('') }}
             @include('description._row-actions', ['entity' => $activity])</p>
     @empty
         <p>{{ __($query !== '' || $type !== '' ? 'No activity matches.' : 'No activities yet.') }}</p>

@@ -18,13 +18,13 @@ v: a skos:ConceptScheme ;
 v:intended a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Intended use"@en, "Bedoelde gebruik"@af ;
+    skos:prefLabel "Intended use"@en, "Bedoelde gebruik"@af, "Uso previsto"@es, "Usage prévu"@fr, "Utilização pretendida"@pt, "Beabsichtigte Nutzung"@de, "Beoogd gebruik"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's register of its AI systems, as Heratio's ahg-ai-compliance keeps it (EU AI Act; POPIA's accountability principle in South Africa)."@en ;
     skos:definition "Arises when the system is used as intended."@en .
 
 v:misuse a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Foreseeable misuse"@en, "Voorsienbare misbruik"@af ;
+    skos:prefLabel "Foreseeable misuse"@en, "Voorsienbare misbruik"@af, "Uso indebido previsible"@es, "Mésusage prévisible"@fr, "Utilização indevida previsível"@pt, "Absehbare Fehlverwendung"@de, "Voorziene misbruik"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's register of its AI systems, as Heratio's ahg-ai-compliance keeps it (EU AI Act; POPIA's accountability principle in South Africa)."@en ;
     skos:definition "Arises when the system is used in a way it is not meant for, but that can be foreseen."@en .

@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:prohibited a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Prohibited"@en, "Verbode"@af ;
+    skos:prefLabel "Prohibited"@en, "Verbode"@af, "Prohibido"@es, "Interdit"@fr, "Proibido"@pt, "Verboten"@de, "Verboden"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's register of its AI systems, as Heratio's ahg-ai-compliance keeps it (EU AI Act; POPIA's accountability principle in South Africa)."@en ;
     skos:definition "A practice the EU AI Act forbids; such a system is never used."@en .
 
 v:high a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "High risk"@en, "Hoë risiko"@af ;
+    skos:prefLabel "High risk"@en, "Hoë risiko"@af, "Riesgo alto"@es, "Risque élevé"@fr, "Risco elevado"@pt, "Hohes Risiko"@de, "Hoog risico"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's register of its AI systems, as Heratio's ahg-ai-compliance keeps it (EU AI Act; POPIA's accountability principle in South Africa)."@en ;
     skos:definition "A system the EU AI Act lists as high risk, with its full obligations."@en .
 
 v:limited a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Limited risk"@en, "Beperkte risiko"@af ;
+    skos:prefLabel "Limited risk"@en, "Beperkte risiko"@af, "Riesgo limitado"@es, "Risque limité"@fr, "Risco limitado"@pt, "Begrenztes Risiko"@de, "Beperkt risico"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's register of its AI systems, as Heratio's ahg-ai-compliance keeps it (EU AI Act; POPIA's accountability principle in South Africa)."@en ;
     skos:definition "A system with transparency obligations: people are told they deal with AI, as a chatbot does."@en .
 
 v:minimal a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Minimal risk"@en, "Minimale risiko"@af ;
+    skos:prefLabel "Minimal risk"@en, "Minimale risiko"@af, "Riesgo mínimo"@es, "Risque minimal"@fr, "Risco mínimo"@pt, "Minimales Risiko"@de, "Minimaal risico"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's register of its AI systems, as Heratio's ahg-ai-compliance keeps it (EU AI Act; POPIA's accountability principle in South Africa)."@en ;
     skos:definition "A system with no specific obligations, such as one whose every output a person reviews."@en .

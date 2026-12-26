@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:circa a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Circa"@en ;
+    skos:prefLabel "Circa"@en, "Circa"@es, "Vers"@fr, "Cerca de"@pt, "Um"@de, "Ca."@nl ;
     skos:scopeNote "Exported as rico:dateQualifier; EDTF ~."@en ;
     skos:definition "About this date."@en .
 
 v:probably a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Probably"@en ;
+    skos:prefLabel "Probably"@en, "Probablemente"@es, "Probablement"@fr, "Provavelmente"@pt, "Vermutlich"@de, "Waarschijnlijk"@nl ;
     skos:scopeNote "Exported as rico:dateQualifier; EDTF ?."@en ;
     skos:definition "Probably this date, not certain."@en .
 
 v:before a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Before"@en ;
+    skos:prefLabel "Before"@en, "Antes de"@es, "Avant"@fr, "Antes de"@pt, "Vor"@de, "Voor"@nl ;
     skos:scopeNote "Exported as rico:dateQualifier; EDTF open start (../date)."@en ;
     skos:definition "On or before this date."@en .
 
 v:after a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "After"@en ;
+    skos:prefLabel "After"@en, "Después de"@es, "Après"@fr, "Depois de"@pt, "Nach"@de, "Na"@nl ;
     skos:scopeNote "Exported as rico:dateQualifier; EDTF open end (date/..)."@en ;
     skos:definition "On or after this date."@en .

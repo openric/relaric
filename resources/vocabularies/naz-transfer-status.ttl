@@ -18,48 +18,48 @@ v: a skos:ConceptScheme ;
 v:proposed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Proposed"@en, "Voorgestel"@af ;
+    skos:prefLabel "Proposed"@en, "Voorgestel"@af, "Propuesto"@es, "Proposé"@fr, "Proposto"@pt, "Vorgeschlagen"@de, "Vorgesteld"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the records of the National Archives of Zimbabwe Act [Chapter 25:06], as Heratio's ahg-naz keeps it."@en ;
     skos:definition "Proposed by the agency."@en .
 
 v:scheduled a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Scheduled"@en, "Geskeduleer"@af ;
+    skos:prefLabel "Scheduled"@en, "Geskeduleer"@af, "Programado"@es, "Planifié"@fr, "Agendado"@pt, "Geplant"@de, "Gescheduled"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the records of the National Archives of Zimbabwe Act [Chapter 25:06], as Heratio's ahg-naz keeps it."@en ;
     skos:definition "A date is set."@en .
 
 v:in-transit a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "In transit"@en, "Onderweg"@af ;
+    skos:prefLabel "In transit"@en, "Onderweg"@af, "En tránsito"@es, "En cours de transfert"@fr, "Em trânsito"@pt, "In Übermittlung"@de, "In transport"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the records of the National Archives of Zimbabwe Act [Chapter 25:06], as Heratio's ahg-naz keeps it."@en ;
     skos:definition "On its way."@en .
 
 v:received a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Received"@en, "Ontvang"@af ;
+    skos:prefLabel "Received"@en, "Ontvang"@af, "Recibido"@es, "Reçu"@fr, "Recebido"@pt, "Empfangen"@de, "Ontvangen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the records of the National Archives of Zimbabwe Act [Chapter 25:06], as Heratio's ahg-naz keeps it."@en ;
     skos:definition "Received by the National Archives."@en .
 
 v:accessioned a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Accessioned"@en, "Opgeneem"@af ;
+    skos:prefLabel "Accessioned"@en, "Opgeneem"@af, "Ingresado"@es, "Versé"@fr, "Incorporado"@pt, "Akzessiert"@de, "Geannexeerd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the records of the National Archives of Zimbabwe Act [Chapter 25:06], as Heratio's ahg-naz keeps it."@en ;
     skos:definition "Given its accession number."@en .
 
 v:rejected a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Rejected"@en, "Afgekeur"@af ;
+    skos:prefLabel "Rejected"@en, "Afgekeur"@af, "Rechazado"@es, "Refusé"@fr, "Rejeitado"@pt, "Abgelehnt"@de, "Afgewezen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the records of the National Archives of Zimbabwe Act [Chapter 25:06], as Heratio's ahg-naz keeps it."@en ;
     skos:definition "Not accepted."@en .
 
 v:cancelled a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Cancelled"@en, "Gekanselleer"@af ;
+    skos:prefLabel "Cancelled"@en, "Gekanselleer"@af, "Cancelado"@es, "Annulé"@fr, "Cancelado"@pt, "Abgebrochen"@de, "Geannuleerd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the records of the National Archives of Zimbabwe Act [Chapter 25:06], as Heratio's ahg-naz keeps it."@en ;
     skos:definition "Not going ahead."@en .

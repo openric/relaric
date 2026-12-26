@@ -18,48 +18,48 @@ v: a skos:ConceptScheme ;
 v:scope-change a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Scope change"@en, "Omvangverandering"@af ;
+    skos:prefLabel "Scope change"@en, "Omvangverandering"@af, "Cambio de alcance"@es, "Changement de périmètre"@fr, "Alteração de âmbito"@pt, "Änderung des Umfangs"@de, "Wijziging van bereik"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "The scope changed."@en .
 
 v:exclusion a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Exclusion"@en, "Uitsluiting"@af ;
+    skos:prefLabel "Exclusion"@en, "Uitsluiting"@af, "Exclusión"@es, "Exclusion"@fr, "Exclusão"@pt, "Ausschluss"@de, "Uitsluiting"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Something was left out."@en .
 
 v:hypothesis-revision a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Hypothesis revision"@en, "Hipotese-hersiening"@af ;
+    skos:prefLabel "Hypothesis revision"@en, "Hipotese-hersiening"@af, "Revisión de hipótesis"@es, "Révision de l'hypothèse"@fr, "Revisão de hipótese"@pt, "Überarbeitung der Hypothese"@de, "Herziening van hypothese"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A hypothesis was revised."@en .
 
 v:method-pivot a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Method pivot"@en, "Metodewending"@af ;
+    skos:prefLabel "Method pivot"@en, "Metodewending"@af, "Giro metodológico"@es, "Changement de méthode"@fr, "Mudança de método"@pt, "Methodenwechsel"@de, "Wijziging van methode"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "The method changed."@en .
 
 v:question-reformulation a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Question reformulation"@en, "Herformulering van die vraag"@af ;
+    skos:prefLabel "Question reformulation"@en, "Herformulering van die vraag"@af, "Reformulación de la pregunta"@es, "Reformulation de la question"@fr, "Reformulação da questão"@pt, "Umformulierung der Frage"@de, "Hertordering van vraag"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "The question was put differently."@en .
 
 v:supervisor-instruction a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Supervisor instruction"@en, "Opdrag van studieleier"@af ;
+    skos:prefLabel "Supervisor instruction"@en, "Opdrag van studieleier"@af, "Instrucción del supervisor"@es, "Instruction du directeur de recherche"@fr, "Instrução do orientador"@pt, "Anweisung des Betreuers"@de, "Instructie van promotor"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "The supervisor said so."@en .
 
 v:other a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Other"@en, "Ander"@af ;
+    skos:prefLabel "Other"@en, "Ander"@af, "Otro"@es, "Autre"@fr, "Outro"@pt, "Andere"@de, "Overige"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Something else."@en .

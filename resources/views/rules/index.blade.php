@@ -11,12 +11,12 @@
         <div><label for="type" style="margin-top: 0">{{ __('Rule type') }}</label>
             <select id="type" name="type" style="font: inherit; padding: .5rem">
                 <option value="">{{ __('Any') }}</option>
-                @foreach($types as $t)<option value="{{ $t->id }}" @selected($type === $t->id)>{{ $t->anyLabel(['en']) }}</option>@endforeach
+                @foreach($types as $t)<option value="{{ $t->id }}" @selected($type === $t->id)>{{ $t->anyLabel(\App\Support\Vocab::languages()) }}</option>@endforeach
             </select></div>
         <button type="submit" style="margin-top: 0">{{ __('Search') }}</button>
     </form>
     @forelse($rules as $rule)
-        <p><a href="{{ route('rules.show', $rule) }}">{{ $rule->described('rule-name', [app()->getLocale(), 'en']) }}</a>{{ collect([$rule->ruleType?->anyLabel(['en']), $rule->dates->first()?->display(), $rule->identifier])->filter()->map(fn ($s) => ', '.$s)->join('') }}
+        <p><a href="{{ route('rules.show', $rule) }}">{{ $rule->described('rule-name', [app()->getLocale(), 'en']) }}</a>{{ collect([$rule->ruleType?->anyLabel(\App\Support\Vocab::languages()), $rule->dates->first()?->display(), $rule->identifier])->filter()->map(fn ($s) => ', '.$s)->join('') }}
             @include('description._row-actions', ['entity' => $rule])</p>
     @empty
         <p>{{ __($query !== '' || $type !== '' ? 'No rule matches.' : 'No rules yet.') }}</p>

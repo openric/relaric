@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:building a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Building"@en, "Word gebou"@af ;
+    skos:prefLabel "Building"@en, "Word gebou"@af, "Edificio"@es, "Bâtiment"@fr, "Edifício"@pt, "Gebäude"@de, "Bouw"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's preservation packages, as Heratio's ahg-preservation keeps them."@en ;
     skos:definition "Being put together."@en .
 
 v:complete a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Complete"@en, "Voltooi"@af ;
+    skos:prefLabel "Complete"@en, "Voltooi"@af, "Completo"@es, "Complet"@fr, "Completo"@pt, "Vollständig"@de, "Volledig"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's preservation packages, as Heratio's ahg-preservation keeps them."@en ;
     skos:definition "Put together and kept."@en .
 
 v:validated a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Validated"@en, "Gevalideer"@af ;
+    skos:prefLabel "Validated"@en, "Gevalideer"@af, "Validado"@es, "Validé"@fr, "Validado"@pt, "Validiert"@de, "Gevalideerd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's preservation packages, as Heratio's ahg-preservation keeps them."@en ;
     skos:definition "Checked as a valid BagIt bag, every file against its manifest."@en .
 
 v:exported a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Exported"@en, "Uitgevoer"@af ;
+    skos:prefLabel "Exported"@en, "Uitgevoer"@af, "Exportado"@es, "Exporté"@fr, "Exportado"@pt, "Exportiert"@de, "Geëxporteerd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's preservation packages, as Heratio's ahg-preservation keeps them."@en ;
     skos:definition "Downloaded or sent on."@en .
 
 v:error a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Error"@en, "Fout"@af ;
+    skos:prefLabel "Error"@en, "Fout"@af, "Error"@es, "Erreur"@fr, "Erro"@pt, "Fehler"@de, "Fout"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's preservation packages, as Heratio's ahg-preservation keeps them."@en ;
     skos:definition "Could not be built, or did not validate; the reason is kept."@en .

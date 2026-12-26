@@ -18,13 +18,13 @@ v: a skos:ConceptScheme ;
 v:metadata a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "The description only"@en, "Slegs die beskrywing"@af ;
+    skos:prefLabel "The description only"@en, "Slegs die beskrywing"@af, "Solo la descripción"@es, "La description uniquement"@fr, "Apenas a descrição"@pt, "Nur die Beschreibung"@de, "Alleen de beschrijving"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy screening, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "The record's description and its files' embedded metadata; a file with no transcript was not read."@en .
 
 v:files a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "The description and the files"@en, "Die beskrywing en die lêers"@af ;
+    skos:prefLabel "The description and the files"@en, "Die beskrywing en die lêers"@af, "La descripción y los archivos"@es, "La description et les pièces"@fr, "A descrição e os ficheiros"@pt, "Die Beschreibung und die Dateien"@de, "De beschrijving en de bestanden"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy screening, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "The record's description, its files' embedded metadata and the transcript of every file."@en .

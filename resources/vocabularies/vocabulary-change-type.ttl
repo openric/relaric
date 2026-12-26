@@ -18,20 +18,20 @@ v: a skos:ConceptScheme ;
 v:created a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Created"@en, "Geskep"@af ;
+    skos:prefLabel "Created"@en, "Geskep"@af, "Creado"@es, "Ajouté"@fr, "Produzido"@pt, "Erstellt"@de, "Aangemaakt"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's federation with its peers, as Heratio's ahg-federation keeps it."@en ;
     skos:definition "A new concept."@en .
 
 v:updated a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Updated"@en, "Bygewerk"@af ;
+    skos:prefLabel "Updated"@en, "Bygewerk"@af, "Actualizado"@es, "Mis à jour"@fr, "Atualizado"@pt, "Aktualisiert"@de, "Bijgewerkt"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's federation with its peers, as Heratio's ahg-federation keeps it."@en ;
     skos:definition "Its notation or standing changed."@en .
 
 v:deprecated a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Deprecated"@en, "Verouderd"@af ;
+    skos:prefLabel "Deprecated"@en, "Verouderd"@af, "Obsoleto"@es, "Obsolète"@fr, "Obsoleto"@pt, "Veraltet"@de, "Afgekeurd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's federation with its peers, as Heratio's ahg-federation keeps it."@en ;
     skos:definition "No longer to be used."@en .

@@ -18,55 +18,55 @@ v: a skos:ConceptScheme ;
 v:building a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Building"@en ;
+    skos:prefLabel "Building"@en, "Edificio"@es, "Bâtiment"@fr, "Edifício"@pt, "Gebäude"@de, "Pand"@nl ;
     skos:scopeNote "Exported as a rico:PlaceType (rico:hasOrHadPlaceType); RiC-CM counts man-made structures as places."@en ;
     skos:definition "A building in which records are kept."@en .
 
 v:floor a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Floor"@en ;
+    skos:prefLabel "Floor"@en, "Planta"@es, "Étage"@fr, "Piso"@pt, "Etage"@de, "Verdieping"@nl ;
     skos:scopeNote "Exported as a rico:PlaceType."@en ;
     skos:definition "A floor or level of a building."@en .
 
 v:room a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Room"@en ;
+    skos:prefLabel "Room"@en, "Sala"@es, "Salle"@fr, "Sala"@pt, "Raum"@de, "Kamer"@nl ;
     skos:scopeNote "Exported as a rico:PlaceType."@en ;
     skos:definition "A room of a building."@en .
 
 v:strongroom a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Strongroom"@en ;
+    skos:prefLabel "Strongroom"@en, "Depósito"@es, "Magasin"@fr, "Depósito"@pt, "Magazin"@de, "Depot"@nl ;
     skos:scopeNote "Exported as a rico:PlaceType."@en ;
     skos:definition "A room built and controlled for keeping records: fire, water, climate and access."@en .
 
 v:aisle a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Aisle"@en ;
+    skos:prefLabel "Aisle"@en, "Pasillo"@es, "Allée"@fr, "Corredor"@pt, "Gang"@de, "Gang"@nl ;
     skos:scopeNote "Exported as a rico:PlaceType."@en ;
     skos:definition "An aisle or row of shelving in a room."@en .
 
 v:bay a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Bay"@en ;
+    skos:prefLabel "Bay"@en, "Bahía"@es, "Travée"@fr, "Baía"@pt, "Regalabschnitt"@de, "Travee"@nl ;
     skos:scopeNote "Exported as a rico:PlaceType."@en ;
     skos:definition "A bay or section of shelving in an aisle."@en .
 
 v:rack a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Rack"@en ;
+    skos:prefLabel "Rack"@en, "Estantería"@es, "Rayonnage"@fr, "Estante"@pt, "Regalwerk"@de, "Stelling"@nl ;
     skos:scopeNote "Exported as a rico:PlaceType."@en ;
     skos:definition "A rack, cabinet or plan chest."@en .
 
 v:shelf a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Shelf"@en ;
+    skos:prefLabel "Shelf"@en, "Estante"@es, "Étagère"@fr, "Prateleira"@pt, "Regalbrett"@de, "Plank"@nl ;
     skos:scopeNote "Exported as a rico:PlaceType."@en ;
     skos:definition "A shelf, the place a container stands."@en .

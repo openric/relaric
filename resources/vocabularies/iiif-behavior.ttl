@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:individuals a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Individuals"@en, "Afsonderlik"@af ;
+    skos:prefLabel "Individuals"@en, "Afsonderlik"@af, "Individuos"@es, "Individus"@fr, "Indivíduos"@pt, "Einzelpersonen"@de, "Individualen"@nl ;
     skos:scopeNote "Not a RiC-O term: a IIIF Presentation 3 behavior value, written as the collection's behavior."@en ;
     skos:definition "Each item is shown on its own."@en .
 
 v:paged a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Paged"@en, "Bladsygewys"@af ;
+    skos:prefLabel "Paged"@en, "Bladsygewys"@af, "Paginado"@es, "Paginé"@fr, "Paginado"@pt, "Seitgezählt"@de, "Gepagineerd"@nl ;
     skos:scopeNote "Not a RiC-O term: a IIIF Presentation 3 behavior value, written as the collection's behavior."@en ;
     skos:definition "The items are pages, shown as facing pairs."@en .
 
 v:continuous a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Continuous"@en, "Aaneenlopend"@af ;
+    skos:prefLabel "Continuous"@en, "Aaneenlopend"@af, "Continuo"@es, "Continu"@fr, "Contínuo"@pt, "Fortlaufend"@de, "Doorlopend"@nl ;
     skos:scopeNote "Not a RiC-O term: a IIIF Presentation 3 behavior value, written as the collection's behavior."@en ;
     skos:definition "The items are parts of one surface, shown joined, as a scroll."@en .
 
 v:multi-part a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Multi-part"@en, "Meerdelig"@af ;
+    skos:prefLabel "Multi-part"@en, "Meerdelig"@af, "Multiparte"@es, "Multi-partie"@fr, "Multi-parte"@pt, "Mehrteilig"@de, "Multi-part"@nl ;
     skos:scopeNote "Not a RiC-O term: a IIIF Presentation 3 behavior value, written as the collection's behavior."@en ;
     skos:definition "The items are parts of one logical whole, such as volumes of a set."@en .
 
 v:unordered a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Unordered"@en, "Ongeorden"@af ;
+    skos:prefLabel "Unordered"@en, "Ongeorden"@af, "Sin orden"@es, "Non ordonné"@fr, "Não ordenado"@pt, "Ungeordnet"@de, "ongeordend"@nl ;
     skos:scopeNote "Not a RiC-O term: a IIIF Presentation 3 behavior value, written as the collection's behavior."@en ;
     skos:definition "The items have no inherent order."@en .

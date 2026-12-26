@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:provenance a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Provenance knowledge"@en, "Herkomskennis"@af ;
+    skos:prefLabel "Provenance knowledge"@en, "Herkomskennis"@af, "Conocimiento sobre la procedencia"@es, "Connaissance de la provenance"@fr, "Conhecimento da proveniência"@pt, "Herkunftswissen"@de, "Herkomstkennis"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's repatriation claims, as Heratio's ahg-semantic-search keeps them. A claim documents a request and where the dialogue around it stands; it is not a legal determination."@en ;
     skos:definition "Documented history of how, when and by whom this object moved."@en .
 
 v:oral-history a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Oral history"@en, "Mondelinge geskiedenis"@af ;
+    skos:prefLabel "Oral history"@en, "Mondelinge geskiedenis"@af, "Historia oral"@es, "Histoire orale"@fr, "História oral"@pt, "Mündliche Geschichte"@de, "Mondelinge geschiedenis"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's repatriation claims, as Heratio's ahg-semantic-search keeps them. A claim documents a request and where the dialogue around it stands; it is not a legal determination."@en ;
     skos:definition "Testimony, memory or story connected to this object."@en .
 
 v:correction a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Correction"@en, "Regstelling"@af ;
+    skos:prefLabel "Correction"@en, "Regstelling"@af, "Corrección"@es, "Correction"@fr, "Correção"@pt, "Korrektur"@de, "Correctie"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's repatriation claims, as Heratio's ahg-semantic-search keeps them. A claim documents a request and where the dialogue around it stands; it is not a legal determination."@en ;
     skos:definition "Correct something the record currently gets wrong."@en .
 
 v:source-community a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Source community"@en, "Brongemeenskap"@af ;
+    skos:prefLabel "Source community"@en, "Brongemeenskap"@af, "Comunidad de origen"@es, "Collectivité source"@fr, "Comunidade de origem"@pt, "Quellgemeinschaft"@de, "Bron gemeenschap"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's repatriation claims, as Heratio's ahg-semantic-search keeps them. A claim documents a request and where the dialogue around it stands; it is not a legal determination."@en ;
     skos:definition "Identify, or point to, the community this object belongs with."@en .
 
 v:other a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Other knowledge"@en, "Ander kennis"@af ;
+    skos:prefLabel "Other knowledge"@en, "Ander kennis"@af, "Otros conocimientos"@es, "Autre connaissance"@fr, "Outro conhecimento"@pt, "Anderes Wissen"@de, "Overige kennis"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's repatriation claims, as Heratio's ahg-semantic-search keeps them. A claim documents a request and where the dialogue around it stands; it is not a legal determination."@en ;
     skos:definition "Any other knowledge that helps understand this object."@en .

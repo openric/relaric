@@ -18,20 +18,20 @@ v: a skos:ConceptScheme ;
 v:captured a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Captured"@en, "Vasgelê"@af ;
+    skos:prefLabel "Captured"@en, "Vasgelê"@af, "Capturado"@es, "Capturé"@fr, "Capturado"@pt, "Erfasst"@de, "Vastgelegd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the captured e-mail, as Heratio's ahg-records-manage keeps it."@en ;
     skos:definition "Captured, not yet classified."@en .
 
 v:classified a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Classified"@en, "Geklassifiseer"@af ;
+    skos:prefLabel "Classified"@en, "Geklassifiseer"@af, "Clasificado"@es, "Classé"@fr, "Classificado"@pt, "Klassifiziert"@de, "Ingedeeld"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the captured e-mail, as Heratio's ahg-records-manage keeps it."@en ;
     skos:definition "Placed in the file plan."@en .
 
 v:declared a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Declared"@en, "Verklaar"@af ;
+    skos:prefLabel "Declared"@en, "Verklaar"@af, "Declarado"@es, "Déclaré"@fr, "Declarado"@pt, "Erklärt"@de, "Aangekondigd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the captured e-mail, as Heratio's ahg-records-manage keeps it."@en ;
     skos:definition "Made a record."@en .

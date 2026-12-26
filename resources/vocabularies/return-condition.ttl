@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:excellent a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Excellent"@en, "Uitstekend"@af ;
+    skos:prefLabel "Excellent"@en, "Uitstekend"@af, "Excelente"@es, "Excellent"@fr, "Excelente"@pt, "Ausgezeichnet"@de, "Uitstekend"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "As it went out, or better."@en .
 
 v:good a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Good"@en, "Goed"@af ;
+    skos:prefLabel "Good"@en, "Goed"@af, "Bueno"@es, "Bon"@fr, "Bom"@pt, "Gut"@de, "Goed"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "As it went out."@en .
 
 v:fair a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Fair"@en, "Redelik"@af ;
+    skos:prefLabel "Fair"@en, "Redelik"@af, "Regular"@es, "Moyen"@fr, "Razoável"@pt, "Mäßig"@de, "Redelijk"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Some wear."@en .
 
 v:damaged a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Damaged"@en, "Beskadig"@af ;
+    skos:prefLabel "Damaged"@en, "Beskadig"@af, "Dañado"@es, "Endommagé"@fr, "Danificado"@pt, "Beschädigt"@de, "Beschadigd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Damaged; the damage is described."@en .

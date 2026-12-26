@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:call-slip a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Call slip"@en, "Aanvraagstrokie"@af ;
+    skos:prefLabel "Call slip"@en, "Aanvraagstrokie"@af, "Hojilla de solicitud"@es, "Fiche de communication"@fr, "Ficha de consulta"@pt, "Ausleihzettel"@de, "Oproepbon"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A request for material, to fetch it."@en .
 
 v:paging-slip a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Paging slip"@en, "Haalstrokie"@af ;
+    skos:prefLabel "Paging slip"@en, "Haalstrokie"@af, "Hojilla de aviso"@es, "Fiche de prêt"@fr, "Ficha de requisição"@pt, "Bestellzettel"@de, "Ophaalbon"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A slip that goes with the material."@en .
 
 v:receipt a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Receipt"@en, "Kwitansie"@af ;
+    skos:prefLabel "Receipt"@en, "Kwitansie"@af, "Recibo"@es, "Reçu"@fr, "Recibo"@pt, "Empfangsbestätigung"@de, "Ontvangstbewijs"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A receipt."@en .
 
 v:badge a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Badge"@en, "Kenteken"@af ;
+    skos:prefLabel "Badge"@en, "Kenteken"@af, "Credencial"@es, "Badge"@fr, "Crachá"@pt, "Ausweis"@de, "Pasje"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A reader's badge."@en .
 
 v:label a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Label"@en, "Etiket"@af ;
+    skos:prefLabel "Label"@en, "Etiket"@af, "Etiqueta"@es, "Étiquette"@fr, "Etiqueta"@pt, "Etikett"@de, "Label"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A label."@en .

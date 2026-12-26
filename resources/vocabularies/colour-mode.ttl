@@ -18,20 +18,20 @@ v: a skos:ConceptScheme ;
 v:colour a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Colour"@en, "Kleur"@af ;
+    skos:prefLabel "Colour"@en, "Kleur"@af, "Color"@es, "Couleur"@fr, "Cor"@pt, "Farbe"@de, "Kleur"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "In colour; costs half as much again."@en .
 
 v:greyscale a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Greyscale"@en, "Grysskaal"@af ;
+    skos:prefLabel "Greyscale"@en, "Grysskaal"@af, "Escala de grises"@es, "Niveaux de gris"@fr, "Escala de cinzentos"@pt, "Graustufen"@de, "Grijstinten"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "In shades of grey."@en .
 
 v:black-and-white a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Black and white"@en, "Swart en wit"@af ;
+    skos:prefLabel "Black and white"@en, "Swart en wit"@af, "Blanco y negro"@es, "Noir et blanc"@fr, "Preto e branco"@pt, "Schwarz-Weiß"@de, "Zwart-wit"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "In black and white only."@en .

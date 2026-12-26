@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:draft a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Draft"@en, "Konsep"@af ;
+    skos:prefLabel "Draft"@en, "Konsep"@af, "Borrador"@es, "Ébauche"@fr, "Preliminar"@pt, "Entwurf"@de, "Concept"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Being prepared."@en .
 
 v:scheduled a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Scheduled"@en, "Geskeduleer"@af ;
+    skos:prefLabel "Scheduled"@en, "Geskeduleer"@af, "Programado"@es, "Planifié"@fr, "Agendado"@pt, "Geplant"@de, "Gepland"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Set for a date."@en .
 
 v:delivered a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Delivered"@en, "Gelewer"@af ;
+    skos:prefLabel "Delivered"@en, "Gelewer"@af, "Entregado"@es, "Livré"@fr, "Entregue"@pt, "Übergeben"@de, "Opgeleverd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Given."@en .
 
 v:published a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Published"@en, "Gepubliseer"@af ;
+    skos:prefLabel "Published"@en, "Gepubliseer"@af, "Publicado"@es, "Publié"@fr, "Publicado"@pt, "Veröffentlicht"@de, "Gepubliceerd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Open to every signed-in reader."@en .
 
 v:archived a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Archived"@en, "Geargiveer"@af ;
+    skos:prefLabel "Archived"@en, "Geargiveer"@af, "Archivado"@es, "Archivé"@fr, "Arquivado"@pt, "Archiviert"@de, "Gearchiveerd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Kept, no longer offered."@en .

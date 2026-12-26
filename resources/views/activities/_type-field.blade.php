@@ -4,7 +4,7 @@
     <option value="">{{ __('Not set') }}</option>
     @foreach($types->groupBy(fn ($t) => $t->vocabulary->title) as $vocabulary => $inIt)
         <optgroup label="{{ $vocabulary }}">
-            @foreach($inIt as $t)<option value="{{ $t->id }}" @selected(old('type', $current) === $t->id)>{{ $t->anyLabel(['en']) }}</option>@endforeach
+            @foreach($inIt as $t)<option value="{{ $t->id }}" @selected(old('type', $current) === $t->id)>{{ $t->anyLabel(\App\Support\Vocab::languages()) }}</option>@endforeach
         </optgroup>
     @endforeach
 </select>

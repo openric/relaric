@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:low a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Low"@en, "Laag"@af ;
+    skos:prefLabel "Low"@en, "Laag"@af, "Bajo"@es, "Faible"@fr, "Baixo"@pt, "Niedrig"@de, "Laag"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "Little risk to data subjects."@en .
 
 v:medium a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Medium"@en, "Medium"@af ;
+    skos:prefLabel "Medium"@en, "Medium"@af, "Medio"@es, "Moyen"@fr, "Médio"@pt, "Mittel"@de, "Gemiddeld"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "Some risk to data subjects."@en .
 
 v:high a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "High"@en, "Hoog"@af ;
+    skos:prefLabel "High"@en, "Hoog"@af, "Alto"@es, "Élevé"@fr, "Alto"@pt, "Hoch"@de, "Hoog"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "A real risk of harm to data subjects."@en .
 
 v:critical a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Critical"@en, "Kritiek"@af ;
+    skos:prefLabel "Critical"@en, "Kritiek"@af, "Crítico"@es, "Critique"@fr, "Crítico"@pt, "Kritisch"@de, "Kritiek"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "Serious harm to data subjects is likely."@en .

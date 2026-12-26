@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:passport a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Passport"@en, "Paspoort"@af ;
+    skos:prefLabel "Passport"@en, "Paspoort"@af, "Pasaporte"@es, "Passeport"@fr, "Passaporte"@pt, "Reisepass"@de, "Paspoort"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A passport."@en .
 
 v:national-id a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "National identity document"@en, "Nasionale identiteitsdokument"@af ;
+    skos:prefLabel "National identity document"@en, "Nasionale identiteitsdokument"@af, "Documento nacional de identidad"@es, "Carte nationale d'identité"@fr, "Documento de identificação nacional"@pt, "Nationaler Ausweis"@de, "Identiteitsbewijs"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A national identity document or card."@en .
 
 v:drivers-licence a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Driver's licence"@en, "Rybewys"@af ;
+    skos:prefLabel "Driver's licence"@en, "Rybewys"@af, "Licencia de conducir"@es, "Permis de conduire"@fr, "Carta de condução"@pt, "Führerschein"@de, "Rijbewijs"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A driver's licence."@en .
 
 v:student-card a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Student card"@en, "Studentekaart"@af ;
+    skos:prefLabel "Student card"@en, "Studentekaart"@af, "Credencial de estudiante"@es, "Carte étudiante"@fr, "Cartão de estudante"@pt, "Studentenausweis"@de, "Studentenpas"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A student card."@en .
 
 v:other a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Other"@en, "Ander"@af ;
+    skos:prefLabel "Other"@en, "Ander"@af, "Otro"@es, "Autre"@fr, "Outro"@pt, "Andere"@de, "Overige"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Another document."@en .

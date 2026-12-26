@@ -686,7 +686,7 @@
     "One container per barcode, so scanning it finds this one.": "Ein Träger pro Barcode, damit das Scannen dieses findet.",
     "One row for each language a unit is described in": "Eine Zeile für jede Sprache, in der eine Einheit beschrieben wird",
     "One row for each language a unit is described in, each holding only that language's values (the culture column)": "Eine Zeile für jede Sprache, in der eine Unterlage beschrieben wird, wobei jede nur die Werte dieser Sprache enthält (Spalte \"Kultur\")",
-    "One step out": "Einen Schritt zurück",
+    "One step out": "Einen Schritt entfernt",
     "One-time link to set the password": "Einmaliger Link zum Festlegen des Passworts",
     "Only an account that has never acted in RelaRiC can be deleted: one that has signed in, imported or made assertions is kept, so the audit log still says who did what. Disable such an account instead.": "Nur ein Konto, das in RelaRiC noch nie gehandelt hat, kann gelöscht werden: ein Konto, das sich angemeldet, importiert oder Behauptungen aufgestellt hat, wird beibehalten, damit das Prüfprotokoll weiterhin angibt, wer was getan hat. Deaktivieren Sie ein solches Konto stattdessen.",
     "Only if you may see the drafts of every unit; otherwise only published values and names.": "Nur wenn Sie die Entwürfe jeder Einheit einsehen dürfen; andernfalls nur veröffentlichte Werte und Namen.",
@@ -937,7 +937,7 @@
     "Translation": "Übersetzung",
     "Translation languages saved.": "Übersetzungssprachen gespeichert.",
     "Turtle": "Turtle",
-    "Two steps out": "Zwei Schritte zurück",
+    "Two steps out": "Zwei Schritte entfernt",
     "Type": "Art",
     "Type and location": "Art und Ort",
     "Type of entity": "Typ des Rechtsträgers",
@@ -7749,5 +7749,7 @@
     "Representation type": "Darstellungsform",
     "Add a representation type, such as text or sound": "Fügen Sie eine Darstellungsform hinzu, z. B. Text oder Ton",
     "Creation and accumulation": "Entstehung und Akkumulation",
-    "The demonstration does not connect to :host: on the demonstration, settings that reach other servers are kept but not used.": "Die Demonstration verbindet sich nicht mit :host: In der Demonstration werden Einstellungen, die andere Server erreichen, gespeichert, aber nicht verwendet."
+    "The demonstration does not connect to :host: on the demonstration, settings that reach other servers are kept but not used.": "Die Demonstration verbindet sich nicht mit :host: In der Demonstration werden Einstellungen, die andere Server erreichen, gespeichert, aber nicht verwendet.",
+    "These texts in other languages": "Diese Texte in anderen Sprachen",
+    "A visitor who chooses one of the interface languages below sees the heading, introduction, credits and footer text written for it; where one is empty, the text above is shown.": "Wer eine der folgenden Oberflächensprachen wählt, sieht die dafür geschriebene Überschrift, Einleitung, Quellenangaben und Fußzeile; ist ein Feld leer, wird der Text oben angezeigt."
 }

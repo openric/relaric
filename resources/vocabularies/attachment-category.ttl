@@ -18,41 +18,41 @@ v: a skos:ConceptScheme ;
 v:general a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "General"@en, "Algemeen"@af ;
+    skos:prefLabel "General"@en, "Algemeen"@af, "General"@es, "Général"@fr, "Geral"@pt, "Allgemein"@de, "Algemeen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession's intake, as PSIS and Heratio keep it."@en ;
     skos:definition "Any other file about the accession."@en .
 
 v:deed-of-gift a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Deed of gift"@en, "Skenkingsakte"@af ;
+    skos:prefLabel "Deed of gift"@en, "Skenkingsakte"@af, "Escritura de donación"@es, "Acte de donation"@fr, "Escritura de doação"@pt, "Schenkungsurkunde"@de, "Schenkingsakte"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession's intake, as PSIS and Heratio keep it."@en ;
     skos:definition "A deed of gift or transfer form."@en .
 
 v:photograph a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Photograph"@en, "Foto"@af ;
+    skos:prefLabel "Photograph"@en, "Foto"@af, "Fotografía"@es, "Photographie"@fr, "Fotografia"@pt, "Fotografie"@de, "Foto"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession's intake, as PSIS and Heratio keep it."@en ;
     skos:definition "A photograph of the material as received."@en .
 
 v:correspondence a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Correspondence"@en, "Korrespondensie"@af ;
+    skos:prefLabel "Correspondence"@en, "Korrespondensie"@af, "Correspondencia"@es, "Correspondance"@fr, "Correspondência"@pt, "Schriftverkehr"@de, "Correspondentie"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession's intake, as PSIS and Heratio keep it."@en ;
     skos:definition "Letters and messages about the accession."@en .
 
 v:inventory a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Inventory"@en, "Inventaris"@af ;
+    skos:prefLabel "Inventory"@en, "Inventaris"@af, "Inventario"@es, "Inventaire"@fr, "Inventário"@pt, "Inventar"@de, "Inventaris"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession's intake, as PSIS and Heratio keep it."@en ;
     skos:definition "A list of what was received."@en .
 
 v:other a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Other"@en, "Ander"@af ;
+    skos:prefLabel "Other"@en, "Ander"@af, "Otro"@es, "Autre"@fr, "Outro"@pt, "Andere"@de, "Overig"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession's intake, as PSIS and Heratio keep it."@en ;
     skos:definition "Another kind of file."@en .

@@ -686,7 +686,7 @@
     "One container per barcode, so scanning it finds this one.": "Eén container per barcode, zodat scannen deze vindt.",
     "One row for each language a unit is described in": "Eén regel voor elke taal waarin een eenheid is beschreven",
     "One row for each language a unit is described in, each holding only that language's values (the culture column)": "Eén regel voor elke taal waarin een eenheid is beschreven, elk met alleen de waarden in die taal (de cultuurkolom)",
-    "One step out": "Eén stap terug",
+    "One step out": "Eén stap verwijderd",
     "One-time link to set the password": "Eenmalige link om het wachtwoord in te stellen",
     "Only an account that has never acted in RelaRiC can be deleted: one that has signed in, imported or made assertions is kept, so the audit log still says who did what. Disable such an account instead.": "Alleen een account dat nog nooit in RelaRiC heeft gehandeld kan worden verwijderd: een account dat heeft ingelogd, heeft geïmporteerd of beweringen heeft gedaan wordt bewaard, zodat het auditlogboek nog zegt wie wat heeft gedaan. Schakel dergelijk account in plaats daarvan uit.",
     "Only if you may see the drafts of every unit; otherwise only published values and names.": "Alleen als je de concepten van elke eenheid mag zien; anders alleen gepubliceerde waarden en namen.",
@@ -7749,5 +7749,7 @@
     "Representation type": "Soort weergave",
     "Add a representation type, such as text or sound": "Voeg een soort weergave toe, zoals tekst of geluid",
     "Creation and accumulation": "Ontstaan en verzameling",
-    "The demonstration does not connect to :host: on the demonstration, settings that reach other servers are kept but not used.": "De demonstratie maakt geen verbinding met :host: in de demonstratie worden instellingen die andere servers bereiken bewaard maar niet gebruikt."
+    "The demonstration does not connect to :host: on the demonstration, settings that reach other servers are kept but not used.": "De demonstratie maakt geen verbinding met :host: in de demonstratie worden instellingen die andere servers bereiken bewaard maar niet gebruikt.",
+    "These texts in other languages": "Deze teksten in andere talen",
+    "A visitor who chooses one of the interface languages below sees the heading, introduction, credits and footer text written for it; where one is empty, the text above is shown.": "Een bezoeker die een van de onderstaande interfacetalen kiest, ziet de kop, de inleiding, de vermeldingen en de voettekst die daarvoor zijn geschreven; waar een veld leeg is, wordt de tekst hierboven getoond."
 }

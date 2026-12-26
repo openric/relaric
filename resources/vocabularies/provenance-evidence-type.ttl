@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:documentary a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Documentary"@en, "Dokumentêr"@af ;
+    skos:prefLabel "Documentary"@en, "Dokumentêr"@af, "Documental"@es, "Documentaire"@fr, "Documentar"@pt, "Dokumentarisch"@de, "Documentair"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the provenance step, as Heratio keeps it."@en ;
     skos:definition "Documents."@en .
 
 v:physical a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Physical"@en, "Fisies"@af ;
+    skos:prefLabel "Physical"@en, "Fisies"@af, "Físico"@es, "Physique"@fr, "Física"@pt, "Materiell"@de, "Fysiek"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the provenance step, as Heratio keeps it."@en ;
     skos:definition "Marks, labels or the object itself."@en .
 
 v:oral a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Oral"@en, "Mondeling"@af ;
+    skos:prefLabel "Oral"@en, "Mondeling"@af, "Oral"@es, "Oral"@fr, "Oral"@pt, "Mündlich"@de, "Mondeling"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the provenance step, as Heratio keeps it."@en ;
     skos:definition "Oral testimony."@en .
 
 v:circumstantial a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Circumstantial"@en, "Omstandigheid"@af ;
+    skos:prefLabel "Circumstantial"@en, "Omstandigheid"@af, "Circunstancial"@es, "Circonstanciel"@fr, "Circunstancial"@pt, "Kontextuell"@de, "Contextueel"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the provenance step, as Heratio keeps it."@en ;
     skos:definition "Circumstances."@en .
 
 v:none a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "None"@en, "Geen"@af ;
+    skos:prefLabel "None"@en, "Geen"@af, "Ningún resultado"@es, "Aucun"@fr, "Nenhum"@pt, "Keine"@de, "Niets"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the provenance step, as Heratio keeps it."@en ;
     skos:definition "No evidence."@en .

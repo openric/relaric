@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:detected a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Detected"@en, "Bespeur"@af ;
+    skos:prefLabel "Detected"@en, "Bespeur"@af, "Detectado"@es, "Détecté"@fr, "Detetado"@pt, "Erkannt"@de, "Gedetecteerd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "Found, not yet investigated."@en .
 
 v:investigating a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Investigating"@en, "Word ondersoek"@af ;
+    skos:prefLabel "Investigating"@en, "Word ondersoek"@af, "En investigación"@es, "En cours d'investigation"@fr, "Em investigação"@pt, "In Bearbeitung"@de, "Onderzocht"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "Being investigated."@en .
 
 v:contained a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Contained"@en, "Ingeperk"@af ;
+    skos:prefLabel "Contained"@en, "Ingeperk"@af, "Contenido"@es, "Contenu"@fr, "Contido"@pt, "Enthalten"@de, "Bevat"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "Stopped from going further."@en .
 
 v:resolved a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Resolved"@en, "Opgelos"@af ;
+    skos:prefLabel "Resolved"@en, "Opgelos"@af, "Resuelto"@es, "Résolu"@fr, "Resolvido"@pt, "Gelöst"@de, "Opgelost"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "Its effects put right."@en .
 
 v:closed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Closed"@en, "Gesluit"@af ;
+    skos:prefLabel "Closed"@en, "Gesluit"@af, "Cerrado"@es, "Fermé"@fr, "Fechado"@pt, "Abgeschlossen"@de, "Gesloten"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "Closed, its lessons recorded."@en .

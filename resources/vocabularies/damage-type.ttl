@@ -18,132 +18,132 @@ v: a skos:ConceptScheme ;
 v:tear a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Tear"@en, "Skeur"@af ;
+    skos:prefLabel "Tear"@en, "Skeur"@af, "Desgarro"@es, "Déchirure"@fr, "Rasgo"@pt, "Einriss"@de, "Scheur"@nl ;
     skos:scopeNote "Not a RiC-O term: a kind of damage, after Heratio's damage_type dropdown (ADR 0030)."@en ;
     skos:definition "Torn paper, film or binding."@en .
 
 v:loss a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Loss"@en, "Verlies"@af ;
+    skos:prefLabel "Loss"@en, "Verlies"@af, "Pérdida"@es, "Perte"@fr, "Perda"@pt, "Verlust"@de, "Verlies"@nl ;
     skos:scopeNote "Not a RiC-O term: a kind of damage, after Heratio's damage_type dropdown (ADR 0030)."@en ;
     skos:definition "A part is missing."@en .
 
 v:stain a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Stain"@en, "Vlek"@af ;
+    skos:prefLabel "Stain"@en, "Vlek"@af, "Mancha"@es, "Tache"@fr, "Mancha"@pt, "Fleck"@de, "Vlek"@nl ;
     skos:scopeNote "Not a RiC-O term: a kind of damage, after Heratio's damage_type dropdown (ADR 0030)."@en ;
     skos:definition "A mark from liquid, adhesive or handling."@en .
 
 v:foxing a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Foxing"@en, "Bruinvlekke"@af ;
+    skos:prefLabel "Foxing"@en, "Bruinvlekke"@af, "Rojeces"@es, "Rousseurs"@fr, "Foxing"@pt, "Foxing"@de, "Roestvlekken"@nl ;
     skos:scopeNote "Not a RiC-O term: a kind of damage, after Heratio's damage_type dropdown (ADR 0030)."@en ;
     skos:definition "Brown spots in paper."@en .
 
 v:mould a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Mould"@en, "Skimmel"@af ;
+    skos:prefLabel "Mould"@en, "Skimmel"@af, "Moho"@es, "Moisissure"@fr, "Bolor"@pt, "Schimmel"@de, "Schimmel"@nl ;
     skos:scopeNote "Not a RiC-O term: a kind of damage, after Heratio's damage_type dropdown (ADR 0030)."@en ;
     skos:definition "Mould, active or not."@en .
 
 v:insect-damage a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Insect damage"@en, "Insekskade"@af ;
+    skos:prefLabel "Insect damage"@en, "Insekskade"@af, "Daño por insectos"@es, "Dégâts d'insectes"@fr, "Danos de insetos"@pt, "Schädigung durch Insekten"@de, "Insectenschade"@nl ;
     skos:scopeNote "Not a RiC-O term: a kind of damage, after Heratio's damage_type dropdown (ADR 0030)."@en ;
     skos:definition "Holes, grazing or droppings."@en .
 
 v:water-damage a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Water damage"@en, "Waterskade"@af ;
+    skos:prefLabel "Water damage"@en, "Waterskade"@af, "Daño por agua"@es, "Dégâts d'eau"@fr, "Danos de água"@pt, "Wasserschaden"@de, "Waterschade"@nl ;
     skos:scopeNote "Not a RiC-O term: a kind of damage, after Heratio's damage_type dropdown (ADR 0030)."@en ;
     skos:definition "Tide lines, cockling or run ink."@en .
 
 v:fire-damage a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Fire or smoke damage"@en, "Brand- of rookskade"@af ;
+    skos:prefLabel "Fire or smoke damage"@en, "Brand- of rookskade"@af, "Daño por fuego o humo"@es, "Dégâts de feu ou de fumée"@fr, "Danos de fogo ou fumo"@pt, "Feuer- oder Rauchschaden"@de, "Vuur- of rookschade"@nl ;
     skos:scopeNote "Not a RiC-O term: a kind of damage, after Heratio's damage_type dropdown (ADR 0030)."@en ;
     skos:definition "Charring, soot or heat."@en .
 
 v:fading a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Fading"@en, "Verbleiking"@af ;
+    skos:prefLabel "Fading"@en, "Verbleiking"@af, "Decoloración"@es, "Décoloration par la lumière"@fr, "Desbotamento"@pt, "Verblassen"@de, "Verbleking"@nl ;
     skos:scopeNote "Not a RiC-O term: a kind of damage, after Heratio's damage_type dropdown (ADR 0030)."@en ;
     skos:definition "Ink, dye or image weakened by light."@en .
 
 v:discolouration a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Discolouration"@en, "Verkleuring"@af ;
+    skos:prefLabel "Discolouration"@en, "Verkleuring"@af, "Decoloración"@es, "Décoloration"@fr, "Descoloração"@pt, "Verfärbung"@de, "Verkleuring"@nl ;
     skos:scopeNote "Not a RiC-O term: a kind of damage, after Heratio's damage_type dropdown (ADR 0030)."@en ;
     skos:definition "Yellowing or another change of colour."@en .
 
 v:brittleness a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Brittleness"@en, "Brosheid"@af ;
+    skos:prefLabel "Brittleness"@en, "Brosheid"@af, "Fragilidad"@es, "Fragilité"@fr, "Fragilidade"@pt, "Sprödigkeit"@de, "Sporigheid"@nl ;
     skos:scopeNote "Not a RiC-O term: a kind of damage, after Heratio's damage_type dropdown (ADR 0030)."@en ;
     skos:definition "Breaks or flakes when it is handled."@en .
 
 v:deformation a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Deformation"@en, "Vervorming"@af ;
+    skos:prefLabel "Deformation"@en, "Vervorming"@af, "Deformación"@es, "Déformation"@fr, "Deformação"@pt, "Verformung"@de, "Vervorming"@nl ;
     skos:scopeNote "Not a RiC-O term: a kind of damage, after Heratio's damage_type dropdown (ADR 0030)."@en ;
     skos:definition "Warped, creased, cockled or rolled."@en .
 
 v:abrasion a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Abrasion or scratch"@en, "Skuur of krap"@af ;
+    skos:prefLabel "Abrasion or scratch"@en, "Skuur of krap"@af, "Abrasión o arañazo"@es, "Abrasion ou rayure"@fr, "Abrasião ou risco"@pt, "Abrieb oder Kratzer"@de, "Slijtage of kras"@nl ;
     skos:scopeNote "Not a RiC-O term: a kind of damage, after Heratio's damage_type dropdown (ADR 0030)."@en ;
     skos:definition "The surface is rubbed or scratched."@en .
 
 v:crack a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Crack"@en, "Kraak"@af ;
+    skos:prefLabel "Crack"@en, "Kraak"@af, "Grieta"@es, "Fissure"@fr, "Fissura"@pt, "Riss"@de, "Barst"@nl ;
     skos:scopeNote "Not a RiC-O term: a kind of damage, after Heratio's damage_type dropdown (ADR 0030)."@en ;
     skos:definition "A crack in glass, emulsion, seal or board."@en .
 
 v:binding a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Damaged binding"@en, "Beskadigde bindwerk"@af ;
+    skos:prefLabel "Damaged binding"@en, "Beskadigde bindwerk"@af, "Encuadernación dañada"@es, "Reliure endommagée"@fr, "Encadernação danificada"@pt, "Beschädigter Einband"@de, "Beschadigde binding"@nl ;
     skos:scopeNote "Not a RiC-O term: a kind of damage, after Heratio's damage_type dropdown (ADR 0030)."@en ;
     skos:definition "Loose boards, broken sewing or spine."@en .
 
 v:vinegar-syndrome a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Vinegar syndrome"@en, "Asynsindroom"@af ;
+    skos:prefLabel "Vinegar syndrome"@en, "Asynsindroom"@af, "Síndrome del vinagre"@es, "Syndrome du vinaigre"@fr, "Síndrome do vinagre"@pt, "Essigsyndrom"@de, "Azijnsyndroom"@nl ;
     skos:scopeNote "Not a RiC-O term: a kind of damage, after Heratio's damage_type dropdown (ADR 0030)."@en ;
     skos:definition "Acetate film breaking down."@en .
 
 v:corrosion a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Corrosion"@en, "Korrosie"@af ;
+    skos:prefLabel "Corrosion"@en, "Korrosie"@af, "Corrosión"@es, "Corrosion"@fr, "Corrosão"@pt, "Korrosion"@de, "Corrosie"@nl ;
     skos:scopeNote "Not a RiC-O term: a kind of damage, after Heratio's damage_type dropdown (ADR 0030)."@en ;
     skos:definition "Rust from clips, staples or cases, or iron gall ink."@en .
 
 v:carrier-failure a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Carrier fails to read"@en, "Draer lees nie"@af ;
+    skos:prefLabel "Carrier fails to read"@en, "Draer lees nie"@af, "El soporte no se lee"@es, "Support illisible"@fr, "O suporte não é legível"@pt, "Datenträger nicht lesbar"@de, "Drager kan niet gelezen worden"@nl ;
     skos:scopeNote "Not a RiC-O term: a kind of damage, after Heratio's damage_type dropdown (ADR 0030)."@en ;
     skos:definition "A tape, disc or drive that cannot be read in full."@en .
 
 v:other a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Other"@en, "Ander"@af ;
+    skos:prefLabel "Other"@en, "Ander"@af, "Otro"@es, "Autre"@fr, "Outro"@pt, "Andere"@de, "Overig"@nl ;
     skos:scopeNote "Not a RiC-O term: a kind of damage, after Heratio's damage_type dropdown (ADR 0030)."@en ;
     skos:definition "Any other damage."@en .

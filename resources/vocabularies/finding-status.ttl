@@ -18,20 +18,20 @@ v: a skos:ConceptScheme ;
 v:open a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Open"@en, "Oop"@af ;
+    skos:prefLabel "Open"@en, "Oop"@af, "Abierto"@es, "Ouvert"@fr, "Aberto"@pt, "Geöffnet"@de, "Open"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "To look at."@en .
 
 v:dismissed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Dismissed"@en, "Afgewys"@af ;
+    skos:prefLabel "Dismissed"@en, "Afgewys"@af, "Descartado"@es, "Rejeté"@fr, "Descartado"@pt, "Verworfen"@de, "Afgehandeld"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Not a contradiction."@en .
 
 v:resolved a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Resolved"@en, "Opgelos"@af ;
+    skos:prefLabel "Resolved"@en, "Opgelos"@af, "Resuelto"@es, "Résolu"@fr, "Resolvido"@pt, "Behoben"@de, "Opgelost"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Dealt with."@en .

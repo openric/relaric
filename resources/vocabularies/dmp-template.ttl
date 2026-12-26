@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:generic a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Generic"@en, "Generies"@af ;
+    skos:prefLabel "Generic"@en, "Generies"@af, "Genérico"@es, "Générique"@fr, "Genérico"@pt, "Allgemein"@de, "Generiek"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "The RDA and Science Europe common sections, jurisdiction-neutral."@en .
 
 v:horizon-europe a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Horizon Europe"@en, "Horizon Europe"@af ;
+    skos:prefLabel "Horizon Europe"@en, "Horizon Europe"@af, "Horizonte Europa"@es, "Horizon Europe"@fr, "Horizonte Europa"@pt, "Horizon Europe"@de, "Horizon Europe"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "For the European Commission."@en .
 
 v:nsf a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "NSF"@en, "NSF"@af ;
+    skos:prefLabel "NSF"@en, "NSF"@af, "NSF"@es, "NSF"@fr, "NSF"@pt, "NSF"@de, "NSF"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "For the US National Science Foundation."@en .
 
 v:wellcome a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Wellcome"@en, "Wellcome"@af ;
+    skos:prefLabel "Wellcome"@en, "Wellcome"@af, "Wellcome"@es, "Wellcome"@fr, "Wellcome"@pt, "Wellcome"@de, "Wellcome"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "For the Wellcome Trust."@en .
 
 v:nrf a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "NRF"@en, "NNS"@af ;
+    skos:prefLabel "NRF"@en, "NNS"@af, "NRF"@es, "NRF"@fr, "NRF"@pt, "NRF"@de, "NRF"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "For the National Research Foundation of South Africa."@en .

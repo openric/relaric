@@ -19,19 +19,19 @@ v: a skos:ConceptScheme ;
 v:manage-institution a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Manage institution"@en ;
+    skos:prefLabel "Manage institution"@en, "Gestionar institución"@es, "Gérer l'institution"@fr, "Gerir entidade"@pt, "Archiv verwalten"@de, "Beheer instelling"@nl ;
     skos:definition "Change the institution settings."@en .
 
 v:manage-accounts a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Manage accounts"@en ;
+    skos:prefLabel "Manage accounts"@en, "Gestionar cuentas"@es, "Gérer les comptes"@fr, "Gerir contas"@pt, "Konten verwalten"@de, "Beheer accounts"@nl ;
     skos:definition "Create accounts, change them, and grant or revoke roles."@en .
 
 v:view-audit-log a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "View audit log"@en ;
+    skos:prefLabel "View audit log"@en, "Ver registro de auditoría"@es, "Consulter le journal d'audit"@fr, "Ver registo de auditoria"@pt, "Prüfprotokoll anzeigen"@de, "Bekijk auditlogboek"@nl ;
     skos:definition "Read the audit log of the institution."@en .
 
 v:describe a skos:Concept ;
@@ -39,7 +39,7 @@ v:describe a skos:Concept ;
     skos:topConceptOf v: ;
     owl:deprecated true ;
     dcterms:isReplacedBy v:update ;
-    skos:prefLabel "Describe"@en ;
+    skos:prefLabel "Describe"@en, "Describir"@es, "Décrire"@fr, "Descrever"@pt, "Beschreiben"@de, "Beschrijf"@nl ;
     skos:definition "Create and edit descriptions, relations and their evidence."@en .
 
 v:review a skos:Concept ;
@@ -47,144 +47,144 @@ v:review a skos:Concept ;
     skos:topConceptOf v: ;
     owl:deprecated true ;
     dcterms:isReplacedBy v:view-draft ;
-    skos:prefLabel "Review"@en ;
+    skos:prefLabel "Review"@en, "Revisar"@es, "Réviser"@fr, "Rever"@pt, "Überprüfen"@de, "Beoordeel"@nl ;
     skos:definition "Approve or return described material."@en .
 
 v:publish a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Publish"@en ;
+    skos:prefLabel "Publish"@en, "Publicar"@es, "Publier"@fr, "Publicar"@pt, "Veröffentlichen"@de, "Publiceer"@nl ;
     skos:definition "Publish or withdraw approved material."@en .
 
 v:manage-roles a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Manage roles"@en ;
+    skos:prefLabel "Manage roles"@en, "Gestionar roles"@es, "Gérer les rôles"@fr, "Gerir funções"@pt, "Rollen verwalten"@de, "Beheer rollen"@nl ;
     skos:scopeNote "Administrative; Heratio admin ACL pages."@en ;
     skos:definition "Create and change roles, their members and their permissions."@en .
 
 v:manage-workflows a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Manage workflows"@en ;
+    skos:prefLabel "Manage workflows"@en, "Gestionar flujos de trabajo"@es, "Gérer les flux de travail"@fr, "Gerir fluxos de trabalho"@pt, "Abläufe verwalten"@de, "Beheer workflows"@nl ;
     skos:scopeNote "Administrative; Heratio's workflow administration (ahg-workflow, admin only)."@en ;
     skos:definition "Create and change workflows and their steps."@en .
 
 v:manage-privacy a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Manage privacy"@en, "Bestuur privaatheid"@af ;
+    skos:prefLabel "Manage privacy"@en, "Bestuur privaatheid"@af, "Gestionar privacidad"@es, "Gérer la confidentialité"@fr, "Gerir privacidade"@pt, "Datenschutz verwalten"@de, "Beheer privacy"@nl ;
     skos:scopeNote "Administrative; Heratio's privacy administration (ahg-privacy): the Information Officer's work."@en ;
     skos:definition "Keep the privacy registers: Information Officers, processing, impact assessments, consent, requests, complaints and security compromises."@en .
 
 v:manage-shop a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Manage shop"@en, "Bestuur winkel"@af ;
+    skos:prefLabel "Manage shop"@en, "Bestuur winkel"@af, "Gestionar tienda"@es, "Gérer la boutique"@fr, "Gerir loja"@pt, "Shop verwalten"@de, "Beheer winkel"@nl ;
     skos:scopeNote "Administrative; Heratio's e-commerce administration (ahg-cart, admin only)."@en ;
     skos:definition "Set up the shop, its products and prices and PayFast, and handle its orders."@en .
 
 v:manage-reading-room a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Manage the reading room"@en, "Bestuur die leeskamer"@af ;
+    skos:prefLabel "Manage the reading room"@en, "Bestuur die leeskamer"@af, "Gestionar la sala de lectura"@es, "Gérer la salle de lecture"@fr, "Gerir a sala de leitura"@pt, "Lesesaal verwalten"@de, "Beheer studiezaal"@nl ;
     skos:scopeNote "Administrative; Heratio's research administration (ahg-research, research staff)."@en ;
     skos:definition "Approve researchers, run the reading rooms, their seats, bookings, walk-ins, equipment, retrieval and custody of what is asked for."@en .
 
 v:review-submissions a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Review researcher submissions"@en, "Hersien navorserinsendings"@af ;
+    skos:prefLabel "Review researcher submissions"@en, "Hersien navorserinsendings"@af, "Revisar solicitudes de investigadores"@es, "Réviser les soumissions des chercheurs"@fr, "Rever submissões de investigadores"@pt, "Einreichungen von Forschenden prüfen"@de, "Beoordeel inzendingen van onderzoekers"@nl ;
     skos:scopeNote "Administrative; Heratio's researcher submissions (ahg-researcher-manage)."@en ;
     skos:definition "Review what researchers submit: comment, return, approve or reject it, and publish what is approved into the catalogue."@en .
 
 v:read a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Read"@en ;
+    skos:prefLabel "Read"@en, "Leer"@es, "Lire"@fr, "Consultar"@pt, "Lesen"@de, "Lees"@nl ;
     skos:scopeNote "Heratio ACL action read."@en ;
     skos:definition "See a record."@en .
 
 v:create a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Create"@en ;
+    skos:prefLabel "Create"@en, "Crear"@es, "Ajouter"@fr, "Criar"@pt, "Erstellen"@de, "Aanmaken"@nl ;
     skos:scopeNote "Heratio ACL action create."@en ;
     skos:definition "Create a record of this kind."@en .
 
 v:update a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Update"@en ;
+    skos:prefLabel "Update"@en, "Actualizar"@es, "Mettre à jour"@fr, "Atualizar"@pt, "Aktualisieren"@de, "Werk bij"@nl ;
     skos:scopeNote "Heratio ACL action update."@en ;
     skos:definition "Change a record in its original language."@en .
 
 v:delete a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Delete"@en ;
+    skos:prefLabel "Delete"@en, "Borrar"@es, "Supprimer"@fr, "Apagar"@pt, "Löschen"@de, "Verwijderen"@nl ;
     skos:scopeNote "Heratio ACL action delete."@en ;
     skos:definition "Remove a record."@en .
 
 v:view-draft a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "View draft"@en ;
+    skos:prefLabel "View draft"@en, "Ver borrador"@es, "Afficher l'ébauche"@fr, "Ver versão preliminar"@pt, "Entwurf anzeigen"@de, "Bekijk concept"@nl ;
     skos:scopeNote "Heratio ACL action viewDraft."@en ;
     skos:definition "See values that are not yet published."@en .
 
 v:read-master a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Access master"@en ;
+    skos:prefLabel "Access master"@en, "Acceder al máster"@es, "Accéder au maître"@fr, "Aceder ao master"@pt, "Master zugreifen"@de, "Toegang master"@nl ;
     skos:scopeNote "Heratio ACL action readMaster."@en ;
     skos:definition "Open the master file of a digital object."@en .
 
 v:read-reference a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Access reference"@en ;
+    skos:prefLabel "Access reference"@en, "Acceder a la referencia"@es, "Accès de référence"@fr, "Aceder à cópia de referência"@pt, "Referenz zugreifen"@de, "Toegang referentie"@nl ;
     skos:scopeNote "Heratio ACL action readReference."@en ;
     skos:definition "Open the reference copy of a digital object."@en .
 
 v:read-thumbnail a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Access thumbnail"@en ;
+    skos:prefLabel "Access thumbnail"@en, "Acceder a la miniatura"@es, "Accéder à la vignette"@fr, "Aceder à miniatura"@pt, "Miniaturbild zugreifen"@de, "Toegang thumbnail"@nl ;
     skos:scopeNote "Heratio ACL action readThumbnail."@en ;
     skos:definition "See the thumbnail of a digital object."@en .
 
 v:translate a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Translate"@en ;
+    skos:prefLabel "Translate"@en, "Traducir"@es, "Traduire"@fr, "Traduzir"@pt, "Übersetze"@de, "Vertaal"@nl ;
     skos:scopeNote "Heratio ACL action translate."@en ;
     skos:definition "Add or change values in another language than the original, in the languages the role may translate into."@en .
 
 v:review-proposals a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Review proposals"@en ;
+    skos:prefLabel "Review proposals"@en, "Revisar propuestas"@es, "Réviser les propositions"@fr, "Rever propostas"@pt, "Vorschläge prüfen"@de, "Beoordeel voorstellen"@nl ;
     skos:scopeNote "Heratio's AI review screens, and the API's list of everyone's proposals (ADR 0007). Not the deprecated Review, which meant approving described material."@en ;
     skos:definition "See everyone's proposals for a record, and accept, change or reject them."@en .
 
 v:review-access-requests a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Review access requests"@en ;
+    skos:prefLabel "Review access requests"@en, "Revisar solicitudes de acceso"@es, "Réviser les demandes d'accès"@fr, "Rever pedidos de acesso"@pt, "Zugriffsanfragen prüfen"@de, "Beoordeel toegangsaanvragen"@nl ;
     skos:scopeNote "Heratio's access request approvers (access_request_approver, ahg-access-request): those who hold it are told of each new request for a file of the records they may review, and approve or refuse it (roadmap phase 7)."@en ;
     skos:definition "See the requests for files that are available on request, and approve them for a time or refuse them."@en .
 
 v:manage-repatriation a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Manage repatriation claims"@en, "Bestuur repatriasie-eise"@af ;
+    skos:prefLabel "Manage repatriation claims"@en, "Bestuur repatriasie-eise"@af, "Gestionar reclamaciones de repatriación"@es, "Gérer les demandes de rapatriement"@fr, "Gerir reclamações de repatriação"@pt, "Repatriierungsansprüche verwalten"@de, "Beheer repatriëringsclaims"@nl ;
     skos:scopeNote "Administrative; Heratio's repatriation claims, dialogue and community knowledge (ahg-semantic-search, admin only). Those who hold it are told of each new claim (roadmap phase 17d2)."@en ;
     skos:definition "Register and update repatriation claims, hold the dialogue with claimants, give and revoke links to a claim's shared record, and review the knowledge people contribute."@en .
 
 v:make-offline-catalogues a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Make offline catalogues"@en, "Maak aflyn-katalogusse"@af ;
+    skos:prefLabel "Make offline catalogues"@en, "Maak aflyn-katalogusse"@af, "Crear catálogos sin conexión"@es, "Créer des catalogues hors ligne"@fr, "Criar catálogos offline"@pt, "Offline-Kataloge erstellen"@de, "Maak offline catalogi"@nl ;
     skos:scopeNote "Administrative; Heratio's portable export (ahg-portable-export, admin only). A package holds only what its mode lets it hold: the public's view for read-only and editable packages, the maker's for an archive (roadmap phase 11c)."@en ;
     skos:definition "Make offline catalogues of the institution's descriptions and files, give and revoke links to them, and delete them."@en .

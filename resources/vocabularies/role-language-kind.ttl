@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:kinship a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Kinship"@en, "Verwantskap"@af ;
+    skos:prefLabel "Kinship"@en, "Verwantskap"@af, "Parentesco"@es, "Lien de parenté"@fr, "Afinidade"@pt, "Verwandtschaft"@de, "Familie"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the review of a name a description mentions, as Heratio's ahg-authority-resolution keeps it; what is decided is exported as the relation it makes, with its assertions."@en ;
     skos:definition "Son of, daughter of, widow of, and the like."@en .
 
 v:witness a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Witness"@en, "Getuie"@af ;
+    skos:prefLabel "Witness"@en, "Getuie"@af, "Testigo"@es, "Témoin"@fr, "Testemunha"@pt, "Zeuge"@de, "Weduwnaar"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the review of a name a description mentions, as Heratio's ahg-authority-resolution keeps it; what is decided is exported as the relation it makes, with its assertions."@en ;
     skos:definition "Witnessed by, in the presence of."@en .
 
 v:location a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Location"@en, "Ligging"@af ;
+    skos:prefLabel "Location"@en, "Ligging"@af, "Localización"@es, "Localisation"@fr, "Localização"@pt, "Standort"@de, "Locatie"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the review of a name a description mentions, as Heratio's ahg-authority-resolution keeps it; what is decided is exported as the relation it makes, with its assertions."@en ;
     skos:definition "Of, residing at, born in."@en .
 
 v:movement a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Movement"@en, "Beweging"@af ;
+    skos:prefLabel "Movement"@en, "Beweging"@af, "Movimiento"@es, "Mouvement"@fr, "Movimento"@pt, "Bewegung"@de, "Verhuizing"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the review of a name a description mentions, as Heratio's ahg-authority-resolution keeps it; what is decided is exported as the relation it makes, with its assertions."@en ;
     skos:definition "Moved to, arrived from, emigrated."@en .
 
 v:other a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Other"@en, "Ander"@af ;
+    skos:prefLabel "Other"@en, "Ander"@af, "Otro"@es, "Autre"@fr, "Outro"@pt, "Andere"@de, "Overig"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the review of a name a description mentions, as Heratio's ahg-authority-resolution keeps it; what is decided is exported as the relation it makes, with its assertions."@en ;
     skos:definition "Any other role."@en .

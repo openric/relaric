@@ -18,62 +18,62 @@ v: a skos:ConceptScheme ;
 v:digital-file a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Digital file"@en ;
+    skos:prefLabel "Digital file"@en, "Archivo digital"@es, "Fichier numérique"@fr, "Ficheiro digital"@pt, "Digitale Datei"@de, "Digitaal bestand"@nl ;
     skos:scopeNote "Exported as a rico:CarrierType, linked by rico:hasCarrierType."@en ;
     skos:definition "A file held in digital storage."@en .
 
 v:paper a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Paper"@en ;
+    skos:prefLabel "Paper"@en, "Papel"@es, "Papier"@fr, "Papel"@pt, "Papier"@de, "Papier"@nl ;
     skos:scopeNote "Exported as a rico:CarrierType, linked by rico:hasCarrierType."@en ;
     skos:definition "Sheets or volumes of paper."@en .
 
 v:parchment a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Parchment"@en ;
+    skos:prefLabel "Parchment"@en, "Pergamino"@es, "Parchemin"@fr, "Pergaminho"@pt, "Pergament"@de, "Parchment"@nl ;
     skos:scopeNote "Exported as a rico:CarrierType, linked by rico:hasCarrierType."@en ;
     skos:definition "Prepared animal skin."@en .
 
 v:photographic-print a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Photographic print"@en ;
+    skos:prefLabel "Photographic print"@en, "Copia fotográfica"@es, "Tirage photographique"@fr, "Cópia fotográfica"@pt, "Fotografischer Abzug"@de, "Foto afdruk"@nl ;
     skos:scopeNote "Exported as a rico:CarrierType, linked by rico:hasCarrierType."@en ;
     skos:definition "A photograph printed on paper or card."@en .
 
 v:photographic-negative a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Photographic negative"@en ;
+    skos:prefLabel "Photographic negative"@en, "Negativo fotográfico"@es, "Négatif photographique"@fr, "Negativo fotográfico"@pt, "Fotografisches Negativ"@de, "Negatief"@nl ;
     skos:scopeNote "Exported as a rico:CarrierType, linked by rico:hasCarrierType."@en ;
     skos:definition "A negative on film or glass."@en .
 
 v:microform a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Microform"@en ;
+    skos:prefLabel "Microform"@en, "Microforma"@es, "Microforme"@fr, "Microforma"@pt, "Mikroform"@de, "Microform"@nl ;
     skos:scopeNote "Exported as a rico:CarrierType, linked by rico:hasCarrierType."@en ;
     skos:definition "Microfilm or microfiche."@en .
 
 v:magnetic-tape a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Magnetic tape"@en ;
+    skos:prefLabel "Magnetic tape"@en, "Cinta magnética"@es, "Bande magnétique"@fr, "Fita magnética"@pt, "Magnetband"@de, "Magnetische band"@nl ;
     skos:scopeNote "Exported as a rico:CarrierType, linked by rico:hasCarrierType."@en ;
     skos:definition "Audio, video or data tape."@en .
 
 v:optical-disc a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Optical disc"@en ;
+    skos:prefLabel "Optical disc"@en, "Disco óptico"@es, "Disque optique"@fr, "Disco ótico"@pt, "Optische Platte"@de, "Optische schijf"@nl ;
     skos:scopeNote "Exported as a rico:CarrierType, linked by rico:hasCarrierType."@en ;
     skos:definition "A CD, DVD or similar disc."@en .
 
 v:motion-picture-film a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Motion picture film"@en ;
+    skos:prefLabel "Motion picture film"@en, "Película cinematográfica"@es, "Film cinématographique"@fr, "Filme cinematográfico"@pt, "Film"@de, "Beeld en geluid"@nl ;
     skos:scopeNote "Exported as a rico:CarrierType, linked by rico:hasCarrierType."@en ;
     skos:definition "Film for moving images."@en .

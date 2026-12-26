@@ -18,13 +18,13 @@ v: a skos:ConceptScheme ;
 v:portrait a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Portrait"@en, "Staande"@af ;
+    skos:prefLabel "Portrait"@en, "Staande"@af, "Retrato"@es, "Portrait"@fr, "Retrato"@pt, "Hochformat"@de, "Portret"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's print templates for the reading room, as Heratio's ahg-research keeps them."@en ;
     skos:definition "Taller than wide."@en .
 
 v:landscape a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Landscape"@en, "Liggende"@af ;
+    skos:prefLabel "Landscape"@en, "Liggende"@af, "Paisaje"@es, "Paysage"@fr, "Paisagem"@pt, "Querformat"@de, "Landschap"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's print templates for the reading room, as Heratio's ahg-research keeps them."@en ;
     skos:definition "Wider than tall."@en .

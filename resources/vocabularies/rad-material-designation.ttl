@@ -18,59 +18,59 @@ v: a skos:ConceptScheme ;
 v:architectural-drawing a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Architectural drawing"@en, "Argitektoniese tekening"@af ;
+    skos:prefLabel "Architectural drawing"@en, "Argitektoniese tekening"@af, "Dibujo arquitectónico"@es, "Dessin d'architecture"@fr, "Desenho arquitetónico"@pt, "Bauzeichnung"@de, "Bouwtkening"@nl ;
     skos:scopeNote "RAD 1.1C general material designation; not a RiC-O term, not exported in RiC."@en .
 
 v:cartographic-material a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Cartographic material"@en, "Kartografiese materiaal"@af ;
+    skos:prefLabel "Cartographic material"@en, "Kartografiese materiaal"@af, "Material cartográfico"@es, "Document cartographique"@fr, "Material cartográfico"@pt, "Kartenmaterial"@de, "Cartografisch materiaal"@nl ;
     skos:scopeNote "RAD 1.1C general material designation; not a RiC-O term, not exported in RiC."@en .
 
 v:graphic-material a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Graphic material"@en, "Grafiese materiaal"@af ;
+    skos:prefLabel "Graphic material"@en, "Grafiese materiaal"@af, "Material gráfico"@es, "Document graphique"@fr, "Material gráfico"@pt, "Bildmaterial"@de, "Grafisch materiaal"@nl ;
     skos:scopeNote "RAD 1.1C general material designation; not a RiC-O term, not exported in RiC."@en .
 
 v:moving-images a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Moving images"@en, "Bewegende beelde"@af ;
+    skos:prefLabel "Moving images"@en, "Bewegende beelde"@af, "Imágenes en movimiento"@es, "Document filmique"@fr, "Imagens em movimento"@pt, "Bewegte Bilder"@de, "Beeldmateriaal"@nl ;
     skos:scopeNote "RAD 1.1C general material designation; not a RiC-O term, not exported in RiC."@en .
 
 v:multiple-media a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Multiple media"@en, "Veelvuldige media"@af ;
+    skos:prefLabel "Multiple media"@en, "Veelvuldige media"@af, "Multimedia"@es, "Multimédia"@fr, "Multimeios"@pt, "Multimedia"@de, "Multi media"@nl ;
     skos:scopeNote "RAD 1.1C general material designation; not a RiC-O term, not exported in RiC."@en .
 
 v:object a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Object"@en, "Voorwerp"@af ;
+    skos:prefLabel "Object"@en, "Voorwerp"@af, "Objeto"@es, "Objet"@fr, "Objeto"@pt, "Objekt"@de, "Object"@nl ;
     skos:scopeNote "RAD 1.1C general material designation; not a RiC-O term, not exported in RiC."@en .
 
 v:philatelic-record a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Philatelic record"@en, "Filatelistiese rekord"@af ;
+    skos:prefLabel "Philatelic record"@en, "Filatelistiese rekord"@af, "Registro filatélico"@es, "Document philatélique"@fr, "Documento filatélico"@pt, "Philatelie"@de, "Postzegelrecord"@nl ;
     skos:scopeNote "RAD 1.1C general material designation; not a RiC-O term, not exported in RiC."@en .
 
 v:sound-recording a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Sound recording"@en, "Klankopname"@af ;
+    skos:prefLabel "Sound recording"@en, "Klankopname"@af, "Grabación de sonido"@es, "Document sonore"@fr, "Gravação sonora"@pt, "Tonaufnahme"@de, "Geluidsopname"@nl ;
     skos:scopeNote "RAD 1.1C general material designation; not a RiC-O term, not exported in RiC."@en .
 
 v:technical-drawing a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Technical drawing"@en, "Tegniese tekening"@af ;
+    skos:prefLabel "Technical drawing"@en, "Tegniese tekening"@af, "Dibujo técnico"@es, "Dessin technique"@fr, "Desenho técnico"@pt, "Technische Zeichnung"@de, "Technische tekening"@nl ;
     skos:scopeNote "RAD 1.1C general material designation; not a RiC-O term, not exported in RiC."@en .
 
 v:textual-record a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Textual record"@en, "Tekstuele rekord"@af ;
+    skos:prefLabel "Textual record"@en, "Tekstuele rekord"@af, "Documento textual"@es, "Document textuel"@fr, "Documento textual"@pt, "Schriftliches Dokument"@de, "Tekstueel record"@nl ;
     skos:scopeNote "RAD 1.1C general material designation; not a RiC-O term, not exported in RiC."@en .

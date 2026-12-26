@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:certain a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Certain - Documented evidence"@en, "Seker - Gedokumenteerde bewyse"@af ;
+    skos:prefLabel "Certain - Documented evidence"@en, "Seker - Gedokumenteerde bewyse"@af, "Cierta - Evidencia documentada"@es, "Certain - Preuve documentée"@fr, "Certaine - Evidência documentada"@pt, "Sicher - Dokumentierter Beleg"@de, "Zeker - Gedocumenteerd bewijs"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the record's provenance overview, as Heratio keeps it."@en ;
     skos:definition "Documented evidence."@en .
 
 v:probable a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Probable - Strong circumstantial evidence"@en, "Waarskynlik - Sterk omstandigheidsgetuienis"@af ;
+    skos:prefLabel "Probable - Strong circumstantial evidence"@en, "Waarskynlik - Sterk omstandigheidsgetuienis"@af, "Probable - Evidencia circunstancial sólida"@es, "Probable - Forte preuve indirecte"@fr, "Provável - Forte evidência indiciária"@pt, "Wahrscheinlich - Starke Indizien"@de, "Waarschijnlijk - Sterk indirect bewijs"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the record's provenance overview, as Heratio keeps it."@en ;
     skos:definition "Strong circumstantial evidence."@en .
 
 v:possible a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Possible - Some supporting evidence"@en, "Moontlik - Enkele stawende bewyse"@af ;
+    skos:prefLabel "Possible - Some supporting evidence"@en, "Moontlik - Enkele stawende bewyse"@af, "Posible - Alguna evidencia de apoyo"@es, "Possible - Quelques preuves corroborantes"@fr, "Possível - Alguma evidência de suporte"@pt, "Möglich - Einzelne Belege"@de, "Mogelijk - Enig ondersteunend bewijs"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the record's provenance overview, as Heratio keeps it."@en ;
     skos:definition "Some supporting evidence."@en .
 
 v:uncertain a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Uncertain - Limited evidence"@en, "Onseker - Beperkte bewyse"@af ;
+    skos:prefLabel "Uncertain - Limited evidence"@en, "Onseker - Beperkte bewyse"@af, "Incierta - Evidencia limitada"@es, "Incertain - Preuves limitées"@fr, "Incierta - Evidência limitada"@pt, "Ungewiss - Begrenzte Belege"@de, "Onzeker - Beperkt bewijs"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the record's provenance overview, as Heratio keeps it."@en ;
     skos:definition "Limited evidence."@en .
 
 v:unknown a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Unknown - No evidence"@en, "Onbekend - Geen bewyse"@af ;
+    skos:prefLabel "Unknown - No evidence"@en, "Onbekend - Geen bewyse"@af, "Desconocida - Sin evidencia"@es, "Inconnu - Aucune preuve"@fr, "Desconhecido - Sem evidência"@pt, "Unbekannt - Keine Belege"@de, "Onbekend - Geen bewijs"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the record's provenance overview, as Heratio keeps it."@en ;
     skos:definition "No evidence."@en .

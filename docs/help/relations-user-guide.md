@@ -21,6 +21,8 @@ On the page of any entity, open its relations and choose **Add a relation**:
 
 The relation shows on both entities, read the right way from each: *created* on one, *was created by* on the other.
 
+**A position and who held it.** A position, such as *Conductor, Riverside Choral Society*, is an agent of its own. To say who held it and when, open the person's page, choose **Add a relation**, choose **Position holding**, find the position, and give the dates. The export then shows it as a `rico:PositionHoldingRelation` with those dates (shortcut `rico:occupiesOrOccupied`). The body the position belongs to is joined to the position with **Position in a group**.
+
 ## Relation types
 
 The relation types are a vocabulary. The bundled types map to RiC-O properties; an institution can add narrower types of its own, such as *is the godparent of* under a family relation, which are exported as the bundled type they narrow. See [Working with concepts](/help/article/term-taxonomy-user-guide).

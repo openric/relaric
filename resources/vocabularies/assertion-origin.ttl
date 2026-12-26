@@ -18,20 +18,20 @@ v: a skos:ConceptScheme ;
 v:account a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Account"@en ;
+    skos:prefLabel "Account"@en, "Cuenta"@es, "Compte"@fr, "Conta"@pt, "Konto"@de, "Account"@nl ;
     skos:scopeNote "Asserted fact."@en ;
     skos:definition "A person, signed in with an account."@en .
 
 v:import a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Import"@en ;
+    skos:prefLabel "Import"@en, "Importar"@es, "Importer"@fr, "Importar"@pt, "Importieren"@de, "import"@nl ;
     skos:scopeNote "Exported with openricx: assertion provenance markers."@en ;
     skos:definition "An import from another system."@en .
 
 v:model a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Model"@en ;
+    skos:prefLabel "Model"@en, "Modelo"@es, "Modèle"@fr, "Modelo"@pt, "Modell"@de, "Model"@nl ;
     skos:scopeNote "Exported as inferred (Inferred-Provenance profile)."@en ;
     skos:definition "A machine model, such as a suggestion service."@en .

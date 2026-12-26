@@ -22,623 +22,623 @@ v: a skos:ConceptScheme ;
 v:dacs a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "DACS elements"@en ;
+    skos:prefLabel "DACS elements"@en, "Elementos DACS"@es, "Éléments DACS"@fr, "Elementos DACS"@pt, "DACS-Elemente"@de, "DACS-elementen"@nl ;
     skos:scopeNote "The elements the DACS display standard shows."@en .
 
 v:dacs-title a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:dacs ;
-    skos:prefLabel "Title"@en ;
+    skos:prefLabel "Title"@en, "Título"@es, "Intitulé"@fr, "Título"@pt, "Titel"@de, "Titel"@nl ;
     skos:scopeNote "DACS 2.3; shows title."@en .
 
 v:dacs-alternate-title a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:dacs ;
-    skos:prefLabel "Alternate title"@en ;
+    skos:prefLabel "Alternate title"@en, "Título alternativo"@es, "Intitulé parallèle"@fr, "Título alternativo"@pt, "Alternativer Titel"@de, "Alternatieve titel"@nl ;
     skos:scopeNote "DACS 2.3; shows alternate-title."@en .
 
 v:dacs-dates-expressed a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:dacs ;
-    skos:prefLabel "Date"@en ;
+    skos:prefLabel "Date"@en, "Fecha"@es, "Date"@fr, "Datas"@pt, "Datum"@de, "Datum"@nl ;
     skos:scopeNote "DACS 2.4; shows dates-expressed."@en .
 
 v:dacs-extent a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:dacs ;
-    skos:prefLabel "Extent"@en ;
+    skos:prefLabel "Extent"@en, "Extensión"@es, "Importance matérielle"@fr, "Dimensão"@pt, "Umfang"@de, "Omvang"@nl ;
     skos:scopeNote "DACS 2.5; shows extent."@en .
 
 v:dacs-creator-history a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:dacs ;
-    skos:prefLabel "Administrative / biographical history"@en ;
+    skos:prefLabel "Administrative / biographical history"@en, "Historia administrativa / biográfica"@es, "Histoire administrative / biographique"@fr, "História administrativa / biográfica"@pt, "Verwaltungs- oder Biographische Geschichte"@de, "Administratieve / biografische geschiedenis"@nl ;
     skos:scopeNote "DACS 2.7; shows creator-history."@en .
 
 v:dacs-scope-and-content a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:dacs ;
-    skos:prefLabel "Scope and content"@en ;
+    skos:prefLabel "Scope and content"@en, "Alcance y contenido"@es, "Présentation du contenu"@fr, "Âmbito e conteúdo"@pt, "Umfangs- und Inhaltsangabe"@de, "Bereik en inhoud"@nl ;
     skos:scopeNote "DACS 3.1; shows scope-and-content."@en .
 
 v:dacs-arrangement a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:dacs ;
-    skos:prefLabel "System of arrangement"@en ;
+    skos:prefLabel "System of arrangement"@en, "Sistema de ordenación"@es, "Système de classement"@fr, "Sistema de arrumação"@pt, "Systematik"@de, "Ordningsstelsel"@nl ;
     skos:scopeNote "DACS 3.2; shows arrangement."@en .
 
 v:dacs-conditions-governing-access a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:dacs ;
-    skos:prefLabel "Conditions governing access"@en ;
+    skos:prefLabel "Conditions governing access"@en, "Condiciones de acceso"@es, "Conditions de consultation"@fr, "Condições de acesso"@pt, "Bedingungen für den Zugang"@de, "Voorwaarden voor raadpleging"@nl ;
     skos:scopeNote "DACS 4.1; shows conditions-governing-access."@en .
 
 v:dacs-physical-characteristics a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:dacs ;
-    skos:prefLabel "Physical access"@en ;
+    skos:prefLabel "Physical access"@en, "Acceso físico"@es, "Accès physique"@fr, "Acesso físico"@pt, "Physischer Zugang"@de, "Fysieke ontsluiting"@nl ;
     skos:scopeNote "DACS 4.2; shows physical-characteristics."@en .
 
 v:dacs-technical-access a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:dacs ;
-    skos:prefLabel "Technical access"@en ;
+    skos:prefLabel "Technical access"@en, "Acceso técnico"@es, "Accès technique"@fr, "Acesso técnico"@pt, "Technischer Zugang"@de, "Technische ontsluiting"@nl ;
     skos:scopeNote "DACS 4.3; shows technical-access."@en .
 
 v:dacs-conditions-governing-reproduction a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:dacs ;
-    skos:prefLabel "Conditions governing reproduction and use"@en ;
+    skos:prefLabel "Conditions governing reproduction and use"@en, "Condiciones de reproducción y uso"@es, "Conditions de reproduction et d'utilisation"@fr, "Condições de reprodução e utilização"@pt, "Reproduktions- und Nutzungsbedingungen"@de, "Voorwaarden voor reproductie en gebruik"@nl ;
     skos:scopeNote "DACS 4.4; shows conditions-governing-reproduction."@en .
 
 v:dacs-languages-of-material-codes a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:dacs ;
-    skos:prefLabel "Languages and scripts of the material"@en ;
+    skos:prefLabel "Languages and scripts of the material"@en, "Idiomas y escrituras del material"@es, "Langues et écritures des documents"@fr, "Línguas e escritas do material"@pt, "Sprachen und Schriften des Materials"@de, "Talen en schriften van het materiaal"@nl ;
     skos:scopeNote "DACS 4.5; shows languages-of-material-codes."@en .
 
 v:dacs-scripts-of-material-codes a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:dacs ;
-    skos:prefLabel "Script of material"@en ;
+    skos:prefLabel "Script of material"@en, "Escritura del material"@es, "Écriture des documents"@fr, "Escrita do material"@pt, "Schrift des Materials"@de, "Schrift van het materiaal"@nl ;
     skos:scopeNote "DACS 4.5; shows scripts-of-material-codes."@en .
 
 v:dacs-languages-of-material a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:dacs ;
-    skos:prefLabel "Language and script notes"@en ;
+    skos:prefLabel "Language and script notes"@en, "Notas sobre idioma y escritura"@es, "Notes sur la langue et l'écriture"@fr, "Notas sobre língua e escrita"@pt, "Anmerkungen zu Sprache und Schrift"@de, "Aantekeningen over taal en schrift"@nl ;
     skos:scopeNote "DACS 4.5; shows languages-of-material."@en .
 
 v:dacs-finding-aids-note a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:dacs ;
-    skos:prefLabel "Finding aids"@en ;
+    skos:prefLabel "Finding aids"@en, "Instrumentos de descripción"@es, "Instruments de recherche"@fr, "Instrumentos de descrição documental"@pt, "Findmittel"@de, "Toegangen"@nl ;
     skos:scopeNote "DACS 4.6; shows finding-aids-note."@en .
 
 v:dacs-archival-history a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:dacs ;
-    skos:prefLabel "Custodial history"@en ;
+    skos:prefLabel "Custodial history"@en, "Historia de custodia"@es, "Histoire de la conservation"@fr, "História de custódia"@pt, "Verwahrungsgeschichte"@de, "Bewaringsgeschiedenis"@nl ;
     skos:scopeNote "DACS 5.1; shows archival-history."@en .
 
 v:dacs-acquisition a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:dacs ;
-    skos:prefLabel "Immediate source of acquisition"@en ;
+    skos:prefLabel "Immediate source of acquisition"@en, "Fuente inmediata de adquisición"@es, "Source immédiate d'acquisition"@fr, "Fonte imediata de aquisição"@pt, "Unmittelbare Erwerbsquelle"@de, "Directe bron van verwerving"@nl ;
     skos:scopeNote "DACS 5.2; shows acquisition."@en .
 
 v:dacs-appraisal a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:dacs ;
-    skos:prefLabel "Appraisal, destruction and scheduling"@en ;
+    skos:prefLabel "Appraisal, destruction and scheduling"@en, "Valoración, eliminación y calendarización"@es, "Évaluation, élimination et calendrier de conservation"@fr, "Avaliação, eliminação e quadros de classificação"@pt, "Bewertung, Vernichtung und Erschließung"@de, "Selectie, vernietiging en rubriekering"@nl ;
     skos:scopeNote "DACS 5.3; shows appraisal."@en .
 
 v:dacs-accruals a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:dacs ;
-    skos:prefLabel "Accruals"@en ;
+    skos:prefLabel "Accruals"@en, "Nuevos ingresos"@es, "Accroissements"@fr, "Incorporações"@pt, "Zuwächse"@de, "Aanvullingen"@nl ;
     skos:scopeNote "DACS 5.4; shows accruals."@en .
 
 v:dacs-location-of-originals a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:dacs ;
-    skos:prefLabel "Existence and location of originals"@en ;
+    skos:prefLabel "Existence and location of originals"@en, "Existencia y localización de originales"@es, "Existence et localisation des originaux"@fr, "Existência e localização dos originais"@pt, "Existenz und Standort der Originale"@de, "Bestaan en locatie van originalen"@nl ;
     skos:scopeNote "DACS 6.1; shows location-of-originals."@en .
 
 v:dacs-location-of-copies a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:dacs ;
-    skos:prefLabel "Existence and location of copies"@en ;
+    skos:prefLabel "Existence and location of copies"@en, "Existencia y localización de copias"@es, "Existence et localisation des copies"@fr, "Existência e localização de cópias"@pt, "Existenz und Standort der Kopien"@de, "Bestaan en locatie van kopieën"@nl ;
     skos:scopeNote "DACS 6.2; shows location-of-copies."@en .
 
 v:dacs-related-units a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:dacs ;
-    skos:prefLabel "Related archival materials"@en ;
+    skos:prefLabel "Related archival materials"@en, "Materiales de archivo relacionados"@es, "Documents archivistiques connexes"@fr, "Materiais de arquivo relacionados"@pt, "Verwandte Archivalien"@de, "Verwante archiefmaterialen"@nl ;
     skos:scopeNote "DACS 6.3; shows related-units."@en .
 
 v:dacs-publication-note a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:dacs ;
-    skos:prefLabel "Publication note"@en ;
+    skos:prefLabel "Publication note"@en, "Nota de publicación"@es, "Note de publication"@fr, "Nota de publicação"@pt, "Veröffentlichungsanmerkung"@de, "Publicatieaantekening"@nl ;
     skos:scopeNote "DACS 6.4; shows publication-note."@en .
 
 v:dacs-note a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:dacs ;
-    skos:prefLabel "General notes"@en ;
+    skos:prefLabel "General notes"@en, "Notas generales"@es, "Notes générales"@fr, "Notas gerais"@pt, "Allgemeine Anmerkungen"@de, "Algemene aantekeningen"@nl ;
     skos:scopeNote "DACS 7.1; shows note."@en .
 
 v:dacs-sources-of-description a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:dacs ;
-    skos:prefLabel "Sources used"@en ;
+    skos:prefLabel "Sources used"@en, "Fuentes utilizadas"@es, "Sources utilisées"@fr, "Fontes utilizadas"@pt, "Benutzte Quellen"@de, "Gebruikte bronnen"@nl ;
     skos:scopeNote "DACS 8.1.1; shows sources-of-description."@en .
 
 v:dacs-archivists-note a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:dacs ;
-    skos:prefLabel "Archivist and date"@en ;
+    skos:prefLabel "Archivist and date"@en, "Archivista y fecha"@es, "Archiviste et date"@fr, "Arquivista e data"@pt, "Archivar und Datum"@de, "Archivaris en datum"@nl ;
     skos:scopeNote "DACS 8.1.2; shows archivists-note."@en .
 
 v:dacs-rules-or-conventions a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:dacs ;
-    skos:prefLabel "Rules or conventions"@en ;
+    skos:prefLabel "Rules or conventions"@en, "Normas o convenciones"@es, "Règles ou conventions"@fr, "Regras ou convenções"@pt, "Regeln oder Konventionen"@de, "Regels of conventies"@nl ;
     skos:scopeNote "DACS 8.1.3; shows rules-or-conventions."@en .
 
 v:dacs-dates-of-descriptions a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:dacs ;
-    skos:prefLabel "Date(s) of description(s)"@en ;
+    skos:prefLabel "Date(s) of description(s)"@en, "Fecha(s) de la(s) descripción(es)"@es, "Date(s) de la ou des descriptions"@fr, "Data(s) da(s) descrição(ões)"@pt, "Datum/laufzeiten der Beschreibung/en"@de, "Datum(s) van beschrijving(en)"@nl ;
     skos:scopeNote "DACS 8.1.5; shows dates-of-descriptions."@en .
 
 v:dacs-institution-identifier a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:dacs ;
-    skos:prefLabel "Institution identifier"@en ;
+    skos:prefLabel "Institution identifier"@en, "Identificador de la institución"@es, "Identifiant de l'institution"@fr, "Identificador da instituição"@pt, "Identifikator der Institution"@de, "Instellingsidentificatie"@nl ;
     skos:scopeNote "DACS 8.1; shows institution-identifier."@en .
 
 v:dacs-languages-of-description a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:dacs ;
-    skos:prefLabel "Language(s) of description"@en ;
+    skos:prefLabel "Language(s) of description"@en, "Idioma(s) de la descripción"@es, "Langue(s) de la description"@fr, "Língua(s) da descrição"@pt, "Sprache/n der Beschreibung"@de, "Taal van beschrijving"@nl ;
     skos:scopeNote "DACS 8.1; shows languages-of-description."@en .
 
 v:dacs-scripts-of-description a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:dacs ;
-    skos:prefLabel "Script(s) of description"@en ;
+    skos:prefLabel "Script(s) of description"@en, "Escritura(s) de la descripción"@es, "Écriture(s) de la description"@fr, "Escrita(s) da descrição"@pt, "Schrift/en der Beschreibung"@de, "Schrift van beschrijving"@nl ;
     skos:scopeNote "DACS 8.1; shows scripts-of-description."@en .
 
 v:rad a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "RAD elements"@en ;
+    skos:prefLabel "RAD elements"@en, "Elementos RAD"@es, "Éléments RAD"@fr, "Elementos RAD"@pt, "RAD-Elemente"@de, "RAD-elementen"@nl ;
     skos:scopeNote "The elements the RAD display standard shows."@en .
 
 v:rad-title a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:rad ;
-    skos:prefLabel "Title proper"@en ;
+    skos:prefLabel "Title proper"@en, "Título propiamente dicho"@es, "Intitulé proprement dit"@fr, "Título próprio"@pt, "Eigentlicher Titel"@de, "Eigenlijke titel"@nl ;
     skos:scopeNote "RAD 1.1B; shows title."@en .
 
 v:rad-alternate-title a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:rad ;
-    skos:prefLabel "Parallel titles"@en ;
+    skos:prefLabel "Parallel titles"@en, "Títulos paralelos"@es, "Titres parallèles"@fr, "Títulos paralelos"@pt, "Paralleltitel"@de, "Paralleltitels"@nl ;
     skos:scopeNote "RAD 1.1D; shows alternate-title."@en .
 
 v:rad-other-title-information a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:rad ;
-    skos:prefLabel "Other title information"@en ;
+    skos:prefLabel "Other title information"@en, "Otra información sobre el título"@es, "Autres informations sur l'intitulé"@fr, "Informação complementar do título"@pt, "Weitere Titelangaben"@de, "Overige titelinformatie"@nl ;
     skos:scopeNote "RAD 1.1E; shows other-title-information."@en .
 
 v:rad-title-statement-of-responsibility a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:rad ;
-    skos:prefLabel "Statements of responsibility"@en ;
+    skos:prefLabel "Statements of responsibility"@en, "Menciones de responsabilidad"@es, "Mentions de responsabilité"@fr, "Declarações de responsabilidade"@pt, "Verantwortlichkeitsangaben"@de, "Verantwoordelijkheidsvermelding"@nl ;
     skos:scopeNote "RAD 1.1F; shows title-statement-of-responsibility."@en .
 
 v:rad-edition a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:rad ;
-    skos:prefLabel "Edition statement"@en ;
+    skos:prefLabel "Edition statement"@en, "Mención de edición"@es, "Mention d'édition"@fr, "Menção de edição"@pt, "Ausgabeangabe"@de, "Editievermelding"@nl ;
     skos:scopeNote "RAD 1.2B; shows edition."@en .
 
 v:rad-edition-statement-of-responsibility a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:rad ;
-    skos:prefLabel "Statements of responsibility relating to the edition"@en ;
+    skos:prefLabel "Statements of responsibility relating to the edition"@en, "Menciones de responsabilidad relativas a la edición"@es, "Mentions de responsabilité relatives à l'édition"@fr, "Declarações de responsabilidade relativas à edição"@pt, "Verantwortlichkeitsangaben zur Ausgabe"@de, "Verantwoordelijkheidsvermeldingen met betrekking tot de editie"@nl ;
     skos:scopeNote "RAD 1.2C; shows edition-statement-of-responsibility."@en .
 
 v:rad-statement-of-scale-cartographic a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:rad ;
-    skos:prefLabel "Statement of scale (cartographic)"@en ;
+    skos:prefLabel "Statement of scale (cartographic)"@en, "Mención de escala (cartográfica)"@es, "Mention d'échelle (cartographique)"@fr, "Declaração de escala (cartográfica)"@pt, "Maßstabsangabe (kartografisch)"@de, "Schaalvermelding (cartografisch)"@nl ;
     skos:scopeNote "RAD 1.3; shows statement-of-scale-cartographic."@en .
 
 v:rad-statement-of-projection a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:rad ;
-    skos:prefLabel "Statement of projection (cartographic)"@en ;
+    skos:prefLabel "Statement of projection (cartographic)"@en, "Declaración de proyección (cartográfica)"@es, "Énoncé de projection (cartographique)"@fr, "Declaração de projeção (cartográfica)"@pt, "Angabe zur Projektion (kartografisch)"@de, "Verklaring van projectie (cartografisch)"@nl ;
     skos:scopeNote "RAD 1.3; shows statement-of-projection."@en .
 
 v:rad-statement-of-coordinates a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:rad ;
-    skos:prefLabel "Statement of coordinates (cartographic)"@en ;
+    skos:prefLabel "Statement of coordinates (cartographic)"@en, "Declaración de coordenadas (cartográfica)"@es, "Énoncé de coordonnées (cartographique)"@fr, "Declaração de coordenadas (cartográfica)"@pt, "Angabe zu den Koordinaten (kartografisch)"@de, "Verklaring van coördinaten (cartografisch)"@nl ;
     skos:scopeNote "RAD 1.3; shows statement-of-coordinates."@en .
 
 v:rad-statement-of-scale-architectural a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:rad ;
-    skos:prefLabel "Statement of scale (architectural)"@en ;
+    skos:prefLabel "Statement of scale (architectural)"@en, "Declaración de escala (arquitectónica)"@es, "Énoncé d'échelle (architecturale)"@fr, "Declaração de escala (arquitetónica)"@pt, "Angabe zum Maßstab (bautechnisch)"@de, "Verklaring van schaal (architectonisch)"@nl ;
     skos:scopeNote "RAD 1.3; shows statement-of-scale-architectural."@en .
 
 v:rad-issuing-jurisdiction-and-denomination a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:rad ;
-    skos:prefLabel "Issuing jurisdiction and denomination (philatelic)"@en ;
+    skos:prefLabel "Issuing jurisdiction and denomination (philatelic)"@en, "Jurisdicción de emisión y denominación (filatélica)"@es, "Juridiction d'émission et dénomination (philatélique)"@fr, "Jurisdição emissora e denominação (filatélica)"@pt, "Ausgabeland und -zuordnung (philatelistisch)"@de, "Bevoegd gezag en denominatie (filatelistisch)"@nl ;
     skos:scopeNote "RAD 1.3; shows issuing-jurisdiction-and-denomination."@en .
 
 v:rad-dates-expressed a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:rad ;
-    skos:prefLabel "Dates of creation"@en ;
+    skos:prefLabel "Dates of creation"@en, "Fechas de creación"@es, "Dates de production"@fr, "Datas de produção"@pt, "Entstehungsdaten"@de, "Datering"@nl ;
     skos:scopeNote "RAD 1.4; shows dates-expressed."@en .
 
 v:rad-extent a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:rad ;
-    skos:prefLabel "Physical description"@en ;
+    skos:prefLabel "Physical description"@en, "Descripción física"@es, "Description matérielle"@fr, "Descrição física"@pt, "Physische Beschreibung"@de, "Fysieke beschrijving"@nl ;
     skos:scopeNote "RAD 1.5; shows extent."@en .
 
 v:rad-title-proper-of-publishers-series a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:rad ;
-    skos:prefLabel "Title proper of publisher's series"@en ;
+    skos:prefLabel "Title proper of publisher's series"@en, "Título propiamente dicho de la colección editorial"@es, "Intitulé propre de la collection de l'éditeur"@fr, "Título próprio da série do produtor"@pt, "Eigentlicher Titel der Verlagsreihe"@de, "Eigenlijke titel van de reeks van de uitgever"@nl ;
     skos:scopeNote "RAD 1.6B; shows title-proper-of-publishers-series."@en .
 
 v:rad-parallel-titles-of-publishers-series a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:rad ;
-    skos:prefLabel "Parallel titles of publisher's series"@en ;
+    skos:prefLabel "Parallel titles of publisher's series"@en, "Títulos paralelos de la colección editorial"@es, "Intitulés parallèles de la collection de l'éditeur"@fr, "Títulos paralelos da série do produtor"@pt, "Paralleltitel der Verlagsreihe"@de, "Paralleltitels van de reeks van de uitgever"@nl ;
     skos:scopeNote "RAD 1.6C; shows parallel-titles-of-publishers-series."@en .
 
 v:rad-other-title-information-of-publishers-series a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:rad ;
-    skos:prefLabel "Other title information of publisher's series"@en ;
+    skos:prefLabel "Other title information of publisher's series"@en, "Otra información de título de la colección editorial"@es, "Autres informations de titre de la collection de l'éditeur"@fr, "Outra informação de título da série do produtor"@pt, "Weitere Titelinformation der Verlagsreihe"@de, "Overige titelinformatie van de reeks van de uitgever"@nl ;
     skos:scopeNote "RAD 1.6D; shows other-title-information-of-publishers-series."@en .
 
 v:rad-statement-of-responsibility-of-publishers-series a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:rad ;
-    skos:prefLabel "Statement of responsibility relating to publisher's series"@en ;
+    skos:prefLabel "Statement of responsibility relating to publisher's series"@en, "Declaración de responsabilidad relativa a la colección editorial"@es, "Mention de responsabilité relative à la collection de l'éditeur"@fr, "Declaração de responsabilidade relativa à série do produtor"@pt, "Verantwortlichkeitsangabe zur Verlagsreihe"@de, "Verklaring van verantwoordelijkheid met betrekking tot de reeks van de uitgever"@nl ;
     skos:scopeNote "RAD 1.6E; shows statement-of-responsibility-of-publishers-series."@en .
 
 v:rad-numbering-within-publishers-series a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:rad ;
-    skos:prefLabel "Numbering within publisher's series"@en ;
+    skos:prefLabel "Numbering within publisher's series"@en, "Numeración dentro de la colección editorial"@es, "Numérotation dans la collection de l'éditeur"@fr, "Numeração dentro da série do produtor"@pt, "Nummerierung innerhalb der Verlagsreihe"@de, "Numbering binnen de reeks van de uitgever"@nl ;
     skos:scopeNote "RAD 1.6F; shows numbering-within-publishers-series."@en .
 
 v:rad-note-on-publishers-series a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:rad ;
-    skos:prefLabel "Note on publisher's series"@en ;
+    skos:prefLabel "Note on publisher's series"@en, "Nota sobre la colección editorial"@es, "Note sur la collection de l'éditeur"@fr, "Nota sobre a série do produtor"@pt, "Anmerkung zur Verlagsreihe"@de, "Aantekening bij de reeks van de uitgever"@nl ;
     skos:scopeNote "RAD 1.6G; shows note-on-publishers-series."@en .
 
 v:rad-creator-history a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:rad ;
-    skos:prefLabel "Administrative history / Biographical sketch"@en ;
+    skos:prefLabel "Administrative history / Biographical sketch"@en, "Historia administrativa / Esbozo biográfico"@es, "Histoire administrative / Notice biographique"@fr, "História administrativa / Esboço biográfico"@pt, "Verwaltungsgeschichte/Biografische Skizze"@de, "Administratieve geschiedenis / Biografische schets"@nl ;
     skos:scopeNote "RAD 1.7B; shows creator-history."@en .
 
 v:rad-archival-history a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:rad ;
-    skos:prefLabel "Custodial history"@en ;
+    skos:prefLabel "Custodial history"@en, "Historia custodial"@es, "Histoire de la conservation"@fr, "História de custódia"@pt, "Bewahrungsgeschichte"@de, "Bewaringsgeschiedenis"@nl ;
     skos:scopeNote "RAD 1.7C; shows archival-history."@en .
 
 v:rad-scope-and-content a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:rad ;
-    skos:prefLabel "Scope and content"@en ;
+    skos:prefLabel "Scope and content"@en, "Alcance y contenido"@es, "Présentation du contenu"@fr, "Âmbito e conteúdo"@pt, "Umfang und Inhalt"@de, "Bereik en inhoud"@nl ;
     skos:scopeNote "RAD 1.7D; shows scope-and-content."@en .
 
 v:rad-physical-characteristics a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:rad ;
-    skos:prefLabel "Physical condition"@en ;
+    skos:prefLabel "Physical condition"@en, "Estado físico"@es, "État du document"@fr, "Estado físico"@pt, "Physischer Zustand"@de, "Fysieke toestand"@nl ;
     skos:scopeNote "RAD 1.8; shows physical-characteristics."@en .
 
 v:rad-acquisition a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:rad ;
-    skos:prefLabel "Immediate source of acquisition"@en ;
+    skos:prefLabel "Immediate source of acquisition"@en, "Fuente inmediata de adquisición"@es, "Première justification de l'acquisition"@fr, "Fonte imediata de aquisição"@pt, "Unmittelbare Erwerbsquelle"@de, "Onmiddellijke bron van verwerving"@nl ;
     skos:scopeNote "RAD 1.8; shows acquisition."@en .
 
 v:rad-arrangement a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:rad ;
-    skos:prefLabel "Arrangement"@en ;
+    skos:prefLabel "Arrangement"@en, "Organización"@es, "Classement"@fr, "Organização"@pt, "Ordnung"@de, "Ordening"@nl ;
     skos:scopeNote "RAD 1.8; shows arrangement."@en .
 
 v:rad-languages-of-material-codes a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:rad ;
-    skos:prefLabel "Language of material"@en ;
+    skos:prefLabel "Language of material"@en, "Idioma del material"@es, "Langue du document"@fr, "Idioma do material"@pt, "Sprache des Materials"@de, "Taal van het materiaal"@nl ;
     skos:scopeNote "RAD 1.8; shows languages-of-material-codes."@en .
 
 v:rad-scripts-of-material-codes a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:rad ;
-    skos:prefLabel "Script of material"@en ;
+    skos:prefLabel "Script of material"@en, "Escritura del material"@es, "Système d'écriture du document"@fr, "Escrita do material"@pt, "Schrift des Materials"@de, "Script van het materiaal"@nl ;
     skos:scopeNote "RAD 1.8; shows scripts-of-material-codes."@en .
 
 v:rad-languages-of-material a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:rad ;
-    skos:prefLabel "Language and script note"@en ;
+    skos:prefLabel "Language and script note"@en, "Nota sobre idioma y escritura"@es, "Note sur la langue et l'écriture"@fr, "Nota sobre idioma e escrita"@pt, "Anmerkung zu Sprache und Schrift"@de, "Aantekening taal en script"@nl ;
     skos:scopeNote "RAD 1.8; shows languages-of-material."@en .
 
 v:rad-location-of-originals a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:rad ;
-    skos:prefLabel "Location of originals"@en ;
+    skos:prefLabel "Location of originals"@en, "Localización de los originales"@es, "Localisation des originaux"@fr, "Localização dos originais"@pt, "Standort der Originale"@de, "Lokatie van originalen"@nl ;
     skos:scopeNote "RAD 1.8; shows location-of-originals."@en .
 
 v:rad-location-of-copies a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:rad ;
-    skos:prefLabel "Availability of other formats"@en ;
+    skos:prefLabel "Availability of other formats"@en, "Disponibilidad de otros formatos"@es, "Disponibilité d'autres formats"@fr, "Disponibilidade de outros formatos"@pt, "Verfügbarkeit anderer Formate"@de, "Beschikbaarheid van andere formaten"@nl ;
     skos:scopeNote "RAD 1.8; shows location-of-copies."@en .
 
 v:rad-conditions-governing-access a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:rad ;
-    skos:prefLabel "Restrictions on access"@en ;
+    skos:prefLabel "Restrictions on access"@en, "Restricciones de acceso"@es, "Restrictions d'accès"@fr, "Restrições de acesso"@pt, "Zugangsbeschränkungen"@de, "Beperkingen op raadpleging"@nl ;
     skos:scopeNote "RAD 1.8; shows conditions-governing-access."@en .
 
 v:rad-conditions-governing-reproduction a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:rad ;
-    skos:prefLabel "Terms governing use, reproduction, and publication"@en ;
+    skos:prefLabel "Terms governing use, reproduction, and publication"@en, "Condiciones que rigen el uso, la reproducción y la publicación"@es, "Conditions régissant l'usage, la reproduction et la publication"@fr, "Condições que regem o uso, reprodução e publicação"@pt, "Nutzungs-, Vervielfältigungs- und Publikationsbedingungen"@de, "Voorwaarden voor gebruik, reproductie en publicatie"@nl ;
     skos:scopeNote "RAD 1.8; shows conditions-governing-reproduction."@en .
 
 v:rad-finding-aids-note a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:rad ;
-    skos:prefLabel "Finding aids"@en ;
+    skos:prefLabel "Finding aids"@en, "Instrumentos de descripción"@es, "Instruments de recherche"@fr, "Instrumentos de descrição documental"@pt, "Findmittel"@de, "Toegangen"@nl ;
     skos:scopeNote "RAD 1.8; shows finding-aids-note."@en .
 
 v:rad-related-units a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:rad ;
-    skos:prefLabel "Associated materials"@en ;
+    skos:prefLabel "Associated materials"@en, "Materiales asociados"@es, "Matériaux connexes"@fr, "Materiais associados"@pt, "Verwandte Materialien"@de, "Verwante materialen"@nl ;
     skos:scopeNote "RAD 1.8; shows related-units."@en .
 
 v:rad-accruals a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:rad ;
-    skos:prefLabel "Accruals"@en ;
+    skos:prefLabel "Accruals"@en, "Nuevos ingresos"@es, "Accroissements"@fr, "Incorporações"@pt, "Zuwächse"@de, "Aanvullingen"@nl ;
     skos:scopeNote "RAD 1.8; shows accruals."@en .
 
 v:rad-appraisal a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:rad ;
-    skos:prefLabel "Appraisal, destruction and scheduling"@en ;
+    skos:prefLabel "Appraisal, destruction and scheduling"@en, "Valoración, eliminación y tabla de seriación"@es, "Évaluation, élimination et calendrier de conservation"@fr, "Avaliação, eliminação e calendários de arrumação"@pt, "Bewertung, Vernichtung und Erschließung"@de, "Selectie, vernietiging en thusiastiek"@nl ;
     skos:scopeNote "RAD 1.8; shows appraisal."@en .
 
 v:rad-publication-note a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:rad ;
-    skos:prefLabel "Publication note"@en ;
+    skos:prefLabel "Publication note"@en, "Nota de publicación"@es, "Note de publication"@fr, "Nota de publicação"@pt, "Publikationsanmerkung"@de, "Publicatieaantekening"@nl ;
     skos:scopeNote "RAD 1.8; shows publication-note."@en .
 
 v:rad-note a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:rad ;
-    skos:prefLabel "Other notes"@en ;
+    skos:prefLabel "Other notes"@en, "Otras notas"@es, "Autres notes"@fr, "Outras notas"@pt, "Weitere Anmerkungen"@de, "Overige aantekeningen"@nl ;
     skos:scopeNote "RAD 1.8; shows note."@en .
 
 v:rad-standard-number a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:rad ;
-    skos:prefLabel "Standard number"@en ;
+    skos:prefLabel "Standard number"@en, "Número normalizado"@es, "Numéro normalisé"@fr, "Número normalizado"@pt, "Standardnummer"@de, "Standaardnummer"@nl ;
     skos:scopeNote "RAD 1.9; shows standard-number."@en .
 
 v:rad-rules-or-conventions a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:rad ;
-    skos:prefLabel "Rules or conventions"@en ;
+    skos:prefLabel "Rules or conventions"@en, "Normas o convenciones"@es, "Règles ou conventions"@fr, "Regras ou convenções"@pt, "Regeln oder Konventionen"@de, "Regels of conventies"@nl ;
     skos:scopeNote "RAD, control area; shows rules-or-conventions."@en .
 
 v:rad-sources-of-description a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:rad ;
-    skos:prefLabel "Sources"@en ;
+    skos:prefLabel "Sources"@en, "Fuentes"@es, "Sources"@fr, "Fontes"@pt, "Quellen"@de, "Bronnen"@nl ;
     skos:scopeNote "RAD, control area; shows sources-of-description."@en .
 
 v:rad-dates-of-descriptions a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:rad ;
-    skos:prefLabel "Dates of creation, revision and deletion"@en ;
+    skos:prefLabel "Dates of creation, revision and deletion"@en, "Fechas de creación, revisión y supresión"@es, "Dates de création, de révision et de suppression"@fr, "Datas de criação, revisão e eliminação"@pt, "Daten der Entstehung, Überarbeitung und Löschung"@de, "Data van creatie, revisie en delete"@nl ;
     skos:scopeNote "RAD, control area; shows dates-of-descriptions."@en .
 
 v:rad-archivists-note a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:rad ;
-    skos:prefLabel "Archivist's note"@en ;
+    skos:prefLabel "Archivist's note"@en, "Nota del archivista"@es, "Note de l'archiviste"@fr, "Nota do arquivista"@pt, "Anmerkung des Archivariers"@de, "Aantekening archivaris"@nl ;
     skos:scopeNote "RAD, control area; shows archivists-note."@en .
 
 v:rad-institution-identifier a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:rad ;
-    skos:prefLabel "Institution identifier"@en ;
+    skos:prefLabel "Institution identifier"@en, "Identificador de la institución"@es, "Identifiant de l'institution de conservation"@fr, "Identificador da instituição"@pt, "Identifikator der Institution"@de, "Instellingsidentificatie"@nl ;
     skos:scopeNote "RAD, control area; shows institution-identifier."@en .
 
 v:rad-languages-of-description a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:rad ;
-    skos:prefLabel "Language(s) of description"@en ;
+    skos:prefLabel "Language(s) of description"@en, "Idioma(s) de descripción"@es, "Langue(s) de la description"@fr, "Língua(s) da descrição"@pt, "Sprache(n) der Beschreibung"@de, "Taal van beschrijving"@nl ;
     skos:scopeNote "RAD, control area; shows languages-of-description."@en .
 
 v:rad-scripts-of-description a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:rad ;
-    skos:prefLabel "Script(s) of description"@en ;
+    skos:prefLabel "Script(s) of description"@en, "Escritura(s) de descripción"@es, "Système(s) d'écriture de la description"@fr, "Escrita(s) da descrição"@pt, "Schrift(en) der Beschreibung"@de, "Script van beschrijving"@nl ;
     skos:scopeNote "RAD, control area; shows scripts-of-description."@en .
 
 v:dc a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Dublin Core elements"@en ;
+    skos:prefLabel "Dublin Core elements"@en, "Elementos Dublin Core"@es, "Éléments Dublin Core"@fr, "Elementos Dublin Core"@pt, "Dublin-Core-Elemente"@de, "Dublin Core elementen"@nl ;
     skos:scopeNote "The elements the Dublin Core display standard shows."@en .
 
 v:dc-title a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:dc ;
-    skos:prefLabel "Title"@en ;
+    skos:prefLabel "Title"@en, "Título"@es, "Intitulé"@fr, "Título"@pt, "Titel"@de, "Titel"@nl ;
     skos:scopeNote "Dublin Core title; shows title."@en .
 
 v:dc-dates-expressed a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:dc ;
-    skos:prefLabel "Date"@en ;
+    skos:prefLabel "Date"@en, "Fecha"@es, "Date"@fr, "Datas"@pt, "Datum"@de, "Datum"@nl ;
     skos:scopeNote "Dublin Core date; shows dates-expressed."@en .
 
 v:dc-scope-and-content a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:dc ;
-    skos:prefLabel "Description"@en ;
+    skos:prefLabel "Description"@en, "Descripción"@es, "Description"@fr, "Descrição"@pt, "Beschreibung"@de, "Beschrijving"@nl ;
     skos:scopeNote "Dublin Core description; shows scope-and-content."@en .
 
 v:dc-extent a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:dc ;
-    skos:prefLabel "Format"@en ;
+    skos:prefLabel "Format"@en, "Formato"@es, "Format"@fr, "Formato"@pt, "Format"@de, "Formaat"@nl ;
     skos:scopeNote "Dublin Core format; shows extent."@en .
 
 v:dc-location-of-originals a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:dc ;
-    skos:prefLabel "Source"@en ;
+    skos:prefLabel "Source"@en, "Fuente"@es, "Source"@fr, "Fonte"@pt, "Quelle"@de, "Bron"@nl ;
     skos:scopeNote "Dublin Core source; shows location-of-originals."@en .
 
 v:dc-languages-of-material-codes a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:dc ;
-    skos:prefLabel "Language"@en ;
+    skos:prefLabel "Language"@en, "Idioma"@es, "Langue"@fr, "Idioma"@pt, "Sprache"@de, "Taal"@nl ;
     skos:scopeNote "Dublin Core language; shows languages-of-material-codes."@en .
 
 v:dc-related-units a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:dc ;
-    skos:prefLabel "Relation"@en ;
+    skos:prefLabel "Relation"@en, "Relación"@es, "Relation"@fr, "Relação"@pt, "Beziehung"@de, "Relatie"@nl ;
     skos:scopeNote "Dublin Core relation; shows related-units."@en .
 
 v:dc-conditions-governing-access a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:dc ;
-    skos:prefLabel "Rights"@en ;
+    skos:prefLabel "Rights"@en, "Derechos"@es, "Droits"@fr, "Direitos"@pt, "Rechte"@de, "Rechten"@nl ;
     skos:scopeNote "Dublin Core rights; shows conditions-governing-access."@en .
 
 v:mods a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "MODS elements"@en ;
+    skos:prefLabel "MODS elements"@en, "Elementos MODS"@es, "Éléments MODS"@fr, "Elementos MODS"@pt, "MODS-Elemente"@de, "MODS-elementen"@nl ;
     skos:scopeNote "The elements the MODS display standard shows."@en .
 
 v:mods-title a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:mods ;
-    skos:prefLabel "title"@en ;
+    skos:prefLabel "title"@en, "título"@es, "intitulé"@fr, "título"@pt, "Titel"@de, "titel"@nl ;
     skos:scopeNote "MODS titleInfo/title; shows title."@en .
 
 v:mods-alternate-title a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:mods ;
-    skos:prefLabel "alternative title"@en ;
+    skos:prefLabel "alternative title"@en, "título alternativo"@es, "intitulé parallèle"@fr, "título alternativo"@pt, "Alternativer Titel"@de, "alternatieve titel"@nl ;
     skos:scopeNote "MODS titleInfo type alternative; shows alternate-title."@en .
 
 v:mods-publisher a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:mods ;
-    skos:prefLabel "publisher"@en ;
+    skos:prefLabel "publisher"@en, "editorial"@es, "éditeur"@fr, "editor"@pt, "Verlag"@de, "uitgever"@nl ;
     skos:scopeNote "MODS originInfo/publisher; shows publisher."@en .
 
 v:mods-dates-expressed a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:mods ;
-    skos:prefLabel "dateCreated / dateIssued"@en ;
+    skos:prefLabel "dateCreated / dateIssued"@en, "dataProdução / dataPublicação"@pt ;
     skos:scopeNote "MODS originInfo/dateCreated; shows dates-expressed."@en .
 
 v:mods-edition a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:mods ;
-    skos:prefLabel "edition"@en ;
+    skos:prefLabel "edition"@en, "edición"@es, "édition"@fr, "edição"@pt, "Ausgabe"@de, "editie"@nl ;
     skos:scopeNote "MODS originInfo/edition; shows edition."@en .
 
 v:mods-languages-of-material-codes a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:mods ;
-    skos:prefLabel "languageTerm"@en ;
+    skos:prefLabel "languageTerm"@en, "languageTerm"@es, "languageTerm"@fr, "termo de língua"@pt, "languageTerm"@de, "languageTerm"@nl ;
     skos:scopeNote "MODS language/languageTerm; shows languages-of-material-codes."@en .
 
 v:mods-extent a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:mods ;
-    skos:prefLabel "extent"@en ;
+    skos:prefLabel "extent"@en, "extensión"@es, "étendue"@fr, "dimensão"@pt, "Umfang"@de, "omvang"@nl ;
     skos:scopeNote "MODS physicalDescription/extent; shows extent."@en .
 
 v:mods-physical-characteristics a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:mods ;
-    skos:prefLabel "note (physical)"@en ;
+    skos:prefLabel "note (physical)"@en, "nota (física)"@es, "note (matérialité)"@fr, "nota (física)"@pt, "Anmerkung (physisch)"@de, "aantekening (fysiek)"@nl ;
     skos:scopeNote "MODS physicalDescription/note; shows physical-characteristics."@en .
 
 v:mods-scope-and-content a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:mods ;
-    skos:prefLabel "abstract"@en ;
+    skos:prefLabel "abstract"@en, "resumen"@es, "résumé"@fr, "resumo"@pt, "Zusammenfassung"@de, "samenvatting"@nl ;
     skos:scopeNote "MODS abstract; shows scope-and-content."@en .
 
 v:mods-note a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:mods ;
-    skos:prefLabel "note"@en ;
+    skos:prefLabel "note"@en, "nota"@es, "note"@fr, "nota"@pt, "Anmerkung"@de, "aantekening"@nl ;
     skos:scopeNote "MODS note; shows note."@en .
 
 v:mods-related-units a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:mods ;
-    skos:prefLabel "related"@en ;
+    skos:prefLabel "related"@en, "relacionado"@es, "relation"@fr, "relacionado"@pt, "Verwandt"@de, "gerelateerd"@nl ;
     skos:scopeNote "MODS relatedItem; shows related-units."@en .
 
 v:mods-location-of-originals a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:mods ;
-    skos:prefLabel "physicalLocation"@en ;
+    skos:prefLabel "physicalLocation"@en, "physicalLocation"@es, "localisation physique"@fr, "localização física"@pt, "physicalLocation"@de, "physicalLocation"@nl ;
     skos:scopeNote "MODS location/physicalLocation; shows location-of-originals."@en .
 
 v:mods-conditions-governing-access a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:mods ;
-    skos:prefLabel "restrictionOnAccess"@en ;
+    skos:prefLabel "restrictionOnAccess"@en, "restrictionOnAccess"@es, "restrictionOnAccess"@fr, "restrição de acesso"@pt, "restrictionOnAccess"@de, "restrictionOnAccess"@nl ;
     skos:scopeNote "MODS accessCondition restrictionOnAccess; shows conditions-governing-access."@en .
 
 v:mods-conditions-governing-reproduction a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:mods ;
-    skos:prefLabel "useAndReproduction"@en ;
+    skos:prefLabel "useAndReproduction"@en, "useAndReproduction"@es, "conditions d'usage et de reproduction"@fr, "utilização e reprodução"@pt, "useAndReproduction"@de, "useAndReproduction"@nl ;
     skos:scopeNote "MODS accessCondition useAndReproduction; shows conditions-governing-reproduction."@en .
 
 v:mods-institution-identifier a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:mods ;
-    skos:prefLabel "recordContentSource"@en ;
+    skos:prefLabel "recordContentSource"@en, "recordContentSource"@es, "recordContentSource"@fr, "fonte do conteúdo do documento de arquivo"@pt, "recordContentSource"@de, "recordContentSource"@nl ;
     skos:scopeNote "MODS recordInfo/recordContentSource; shows institution-identifier."@en .

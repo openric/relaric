@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:standard a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Standard"@en, "Standaard"@af ;
+    skos:prefLabel "Standard"@en, "Standaard"@af, "Estándar"@es, "Standard"@fr, "Padrão"@pt, "Standard"@de, "Standaard"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the records of the National Archives of Zimbabwe Act [Chapter 25:06], as Heratio's ahg-naz keeps it."@en ;
     skos:definition "Closed for the usual 25 years."@en .
 
 v:extended a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Extended"@en, "Verleng"@af ;
+    skos:prefLabel "Extended"@en, "Verleng"@af, "Ampliado"@es, "Étendu"@fr, "Alargado"@pt, "Erweitert"@de, "Uitgebreid"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the records of the National Archives of Zimbabwe Act [Chapter 25:06], as Heratio's ahg-naz keeps it."@en ;
     skos:definition "Closed for longer than usual."@en .
 
 v:indefinite a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Indefinite"@en, "Onbepaald"@af ;
+    skos:prefLabel "Indefinite"@en, "Onbepaald"@af, "Indefinido"@es, "Indéterminé"@fr, "Indefinido"@pt, "Unbestimmt"@de, "Onbepaald"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the records of the National Archives of Zimbabwe Act [Chapter 25:06], as Heratio's ahg-naz keeps it."@en ;
     skos:definition "Closed with no end date."@en .
 
 v:ministerial a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Ministerial"@en, "Ministerieel"@af ;
+    skos:prefLabel "Ministerial"@en, "Ministerieel"@af, "Ministerial"@es, "Ministériel"@fr, "Ministerial"@pt, "Ministerial"@de, "Ministerieel"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the records of the National Archives of Zimbabwe Act [Chapter 25:06], as Heratio's ahg-naz keeps it."@en ;
     skos:definition "Closed by order of the Minister."@en .

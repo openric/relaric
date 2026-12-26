@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:flagged a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Flagged"@en, "Gemerk"@af ;
+    skos:prefLabel "Flagged"@en, "Gemerk"@af, "Marcado"@es, "Signalé"@fr, "Sinalizado"@pt, "Markiert"@de, "Gemarkeerd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's register of heritage at risk, as Heratio's ahg-semantic-search keeps it. A flag is a prioritisation aid, not a prediction of loss."@en ;
     skos:definition "Identified as at-risk and awaiting capture."@en .
 
 v:in-progress a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Capture in progress"@en, "Vaslegging aan die gang"@af ;
+    skos:prefLabel "Capture in progress"@en, "Vaslegging aan die gang"@af, "Captura en curso"@es, "Capture en cours"@fr, "Captura em curso"@pt, "Erfassung läuft"@de, "Bezig met vastleggen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's register of heritage at risk, as Heratio's ahg-semantic-search keeps it. A flag is a prioritisation aid, not a prediction of loss."@en ;
     skos:definition "Digitisation or capture work is under way."@en .
 
 v:captured a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Captured"@en, "Vasgelê"@af ;
+    skos:prefLabel "Captured"@en, "Vasgelê"@af, "Capturado"@es, "Capturé"@fr, "Capturado"@pt, "Erfasst"@de, "Vastgelegd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's register of heritage at risk, as Heratio's ahg-semantic-search keeps it. A flag is a prioritisation aid, not a prediction of loss."@en ;
     skos:definition "A durable digital surrogate has been produced."@en .
 
 v:unflagged a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Unflagged"@en, "Ongemerk"@af ;
+    skos:prefLabel "Unflagged"@en, "Ongemerk"@af, "Sin marcar"@es, "Non signalé"@fr, "Não sinalizado"@pt, "Nicht markiert"@de, "Niet gemarkeerd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's register of heritage at risk, as Heratio's ahg-semantic-search keeps it. A flag is a prioritisation aid, not a prediction of loss."@en ;
     skos:definition "No longer treated as at-risk for capture purposes."@en .

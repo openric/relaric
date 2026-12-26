@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:archival a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Archival"@en, "Argivaal"@af ;
+    skos:prefLabel "Archival"@en, "Argivaal"@af, "Archivo"@es, "Archivistique"@fr, "Arquivístico"@pt, "Archivisch"@de, "Archief"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession's appraisal and valuation, as PSIS and Heratio keep it."@en ;
     skos:definition "Its archival value: whether it belongs in the holdings."@en .
 
 v:monetary a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Monetary"@en, "Geldelik"@af ;
+    skos:prefLabel "Monetary"@en, "Geldelik"@af, "Monetario"@es, "Monétaire"@fr, "Monetário"@pt, "Finanziell"@de, "Monetair"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession's appraisal and valuation, as PSIS and Heratio keep it."@en ;
     skos:definition "What it is worth in money."@en .
 
 v:insurance a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Insurance"@en, "Versekering"@af ;
+    skos:prefLabel "Insurance"@en, "Versekering"@af, "Seguro"@es, "Assurance"@fr, "Seguro"@pt, "Versicherung"@de, "Verzekerings"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession's appraisal and valuation, as PSIS and Heratio keep it."@en ;
     skos:definition "What it should be insured for."@en .
 
 v:historical a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Historical"@en, "Histories"@af ;
+    skos:prefLabel "Historical"@en, "Histories"@af, "Histórico"@es, "Historique"@fr, "Histórico"@pt, "Historisch"@de, "Historisch"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession's appraisal and valuation, as PSIS and Heratio keep it."@en ;
     skos:definition "Its historical significance."@en .
 
 v:research a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Research"@en, "Navorsing"@af ;
+    skos:prefLabel "Research"@en, "Navorsing"@af, "Investigación"@es, "Recherche"@fr, "Investigação"@pt, "Forschung"@de, "Onderzoek"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession's appraisal and valuation, as PSIS and Heratio keep it."@en ;
     skos:definition "Its value for research."@en .

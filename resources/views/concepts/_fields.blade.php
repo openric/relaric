@@ -20,7 +20,7 @@
 <label for="broader">{{ __('Broader concept') }}</label> @include('description._ric', ['term' => 'skos:broader'])
 <select id="broader" name="broader" style="font: inherit; padding: .5rem">
     <option value="">{{ __('None: a top concept') }}</option>
-    @foreach($choices as $choice)<option value="{{ $choice->id }}" @selected(old('broader', $concept?->broader_id ?? $broader?->id) === $choice->id)>{{ $choice->anyLabel(['en']) }}</option>@endforeach
+    @foreach($choices as $choice)<option value="{{ $choice->id }}" @selected(old('broader', $concept?->broader_id ?? $broader?->id) === $choice->id)>{{ $choice->anyLabel(\App\Support\Vocab::languages()) }}</option>@endforeach
 </select>
 <label for="narrower">{{ __('Add narrower concepts, one per line, in this language') }}</label> @include('description._ric', ['term' => 'skos:narrower'])
 <textarea id="narrower" name="narrower" rows="2" style="{{ $area }}">{{ old('narrower') }}</textarea>

@@ -18,48 +18,48 @@ v: a skos:ConceptScheme ;
 v:archival a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Archival material"@en, "Argiefmateriaal"@af ;
+    skos:prefLabel "Archival material"@en, "Argiefmateriaal"@af, "Material de archivo"@es, "Document d'archives"@fr, "Material de arquivo"@pt, "Archivmaterial"@de, "Archiefmateriaal"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A record of an archive."@en .
 
 v:book a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Book"@en, "Boek"@af ;
+    skos:prefLabel "Book"@en, "Boek"@af, "Libro"@es, "Livre"@fr, "Livro"@pt, "Buch"@de, "Boek"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A book."@en .
 
 v:article a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Article"@en, "Artikel"@af ;
+    skos:prefLabel "Article"@en, "Artikel"@af, "Artículo"@es, "Article"@fr, "Artigo"@pt, "Artikel"@de, "Artikel"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A journal article."@en .
 
 v:chapter a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Chapter"@en, "Hoofstuk"@af ;
+    skos:prefLabel "Chapter"@en, "Hoofstuk"@af, "Capítulo"@es, "Chapitre"@fr, "Capítulo"@pt, "Kapitel"@de, "Hoofdstuk"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A chapter of a book."@en .
 
 v:thesis a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Thesis"@en, "Tesis"@af ;
+    skos:prefLabel "Thesis"@en, "Tesis"@af, "Tesis"@es, "Mémoire"@fr, "Tese"@pt, "Abschlussarbeit"@de, "Scriptie"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A thesis or dissertation."@en .
 
 v:website a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Website"@en, "Webwerf"@af ;
+    skos:prefLabel "Website"@en, "Webwerf"@af, "Sitio web"@es, "Site web"@fr, "Sítio Web"@pt, "Website"@de, "Website"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A web page."@en .
 
 v:other a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Other"@en, "Ander"@af ;
+    skos:prefLabel "Other"@en, "Ander"@af, "Otro"@es, "Autre"@fr, "Outro"@pt, "Andere"@de, "Overige"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Anything else."@en .

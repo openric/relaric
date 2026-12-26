@@ -18,41 +18,41 @@ v: a skos:ConceptScheme ;
 v:research-summary a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Research summary"@en, "Navorsingsopsomming"@af ;
+    skos:prefLabel "Research summary"@en, "Navorsingsopsomming"@af, "Resumen de investigación"@es, "Résumé de recherche"@fr, "Resumo de investigação"@pt, "Rechercheübersicht"@de, "Onderzoeks samenvatting"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A summary of a project."@en .
 
 v:genealogical a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Genealogical"@en, "Genealogies"@af ;
+    skos:prefLabel "Genealogical"@en, "Genealogies"@af, "Genealógico"@es, "Généalogique"@fr, "Genealógico"@pt, "Genealogisch"@de, "Genealogisch"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A family history."@en .
 
 v:historical a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Historical"@en, "Histories"@af ;
+    skos:prefLabel "Historical"@en, "Histories"@af, "Histórico"@es, "Historique"@fr, "Histórico"@pt, "Historisch"@de, "Historisch"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A historical account."@en .
 
 v:source-analysis a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Source analysis"@en, "Bronontleding"@af ;
+    skos:prefLabel "Source analysis"@en, "Bronontleding"@af, "Análisis de fuentes"@es, "Analyse des sources"@fr, "Análise de fontes"@pt, "Quellenanalyse"@de, "Bronnenonderzoek"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "An analysis of sources."@en .
 
 v:finding-aid a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Finding aid"@en, "Vindhulp"@af ;
+    skos:prefLabel "Finding aid"@en, "Vindhulp"@af, "Instrumento de descripción"@es, "Instrument de recherche"@fr, "Instrumento de descrição documental"@pt, "Findbuch"@de, "Toegang"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A finding aid."@en .
 
 v:custom a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Custom"@en, "Eie"@af ;
+    skos:prefLabel "Custom"@en, "Eie"@af, "Personalizado"@es, "Personnalisé"@fr, "Personalizado"@pt, "Benutzerdefiniert"@de, "Aangepast"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Sections of one's own."@en .

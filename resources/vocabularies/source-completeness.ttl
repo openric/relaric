@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:complete a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Complete"@en, "Volledig"@af ;
+    skos:prefLabel "Complete"@en, "Volledig"@af, "Completo"@es, "Complet"@fr, "Completo"@pt, "Vollständig"@de, "Volledig"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "All of it."@en .
 
 v:partial a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Partial"@en, "Gedeeltelik"@af ;
+    skos:prefLabel "Partial"@en, "Gedeeltelik"@af, "Parcial"@es, "Partiel"@fr, "Parcial"@pt, "Teilweise"@de, "Gedeeltelijk"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Part of it."@en .
 
 v:fragment a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Fragment"@en, "Fragment"@af ;
+    skos:prefLabel "Fragment"@en, "Fragment"@af, "Fragmento"@es, "Fragment"@fr, "Fragmento"@pt, "Fragment"@de, "Fragment"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A fragment."@en .
 
 v:missing-pages a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Missing pages"@en, "Bladsye ontbreek"@af ;
+    skos:prefLabel "Missing pages"@en, "Bladsye ontbreek"@af, "Páginas faltantes"@es, "Pages manquantes"@fr, "Páginas em falta"@pt, "Fehlende Seiten"@de, "Ontbrekende pagina's"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Pages are missing."@en .
 
 v:redacted a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Redacted"@en, "Geredigeer"@af ;
+    skos:prefLabel "Redacted"@en, "Geredigeer"@af, "Redactado"@es, "Caviardé"@fr, "Redigido"@pt, "Geschwärzt"@de, "Gezwartgemaakt"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Parts are withheld."@en .

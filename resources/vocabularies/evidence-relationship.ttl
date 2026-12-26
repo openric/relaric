@@ -18,13 +18,13 @@ v: a skos:ConceptScheme ;
 v:supports a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Supports"@en, "Steun"@af ;
+    skos:prefLabel "Supports"@en, "Steun"@af, "Respalda"@es, "Supports"@fr, "Apoia"@pt, "Unterstützt"@de, "Ondersteunt"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "It bears the claim out."@en .
 
 v:refutes a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Refutes"@en, "Weerlê"@af ;
+    skos:prefLabel "Refutes"@en, "Weerlê"@af, "Refuta"@es, "Réfutations"@fr, "Refuta"@pt, "Widerspricht"@de, "Weerspreekt"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "It goes against the claim."@en .

@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:generic a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Generic"@en, "Generies"@af ;
+    skos:prefLabel "Generic"@en, "Generies"@af, "Genérico"@es, "Générique"@fr, "Genérico"@pt, "Allgemein"@de, "Generiek"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Jurisdiction-neutral."@en .
 
 v:nrf a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "NRF-style (research foundation)"@en, "NNS-styl (navorsingstigting)"@af ;
+    skos:prefLabel "NRF-style (research foundation)"@en, "NNS-styl (navorsingstigting)"@af, "Estilo NRF (fundación de investigación)"@es, "Style NRF (fondation de recherche)"@fr, "Estilo NRF (fundação de investigação)"@pt, "NRF-Stil (Forschungsstiftung)"@de, "NRF-stijl (onderzoeksstichting)"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "After a national research foundation."@en .
 
 v:erc a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "ERC-style (frontier research)"@en, "ERC-styl (grensnavorsing)"@af ;
+    skos:prefLabel "ERC-style (frontier research)"@en, "ERC-styl (grensnavorsing)"@af, "Estilo ERC (investigación de frontera)"@es, "Style ERC (recherche d'avant-garde)"@fr, "Estilo ERC (investigação de fronteira)"@pt, "ERC-Stil (Frontier-Forschung)"@de, "ERC-stijl (fundamenteel onderzoek)"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "After the European Research Council."@en .
 
 v:nih a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "NIH-style (health research)"@en, "NIH-styl (gesondheidsnavorsing)"@af ;
+    skos:prefLabel "NIH-style (health research)"@en, "NIH-styl (gesondheidsnavorsing)"@af, "Estilo NIH (investigación en salud)"@es, "Style NIH (recherche médicale)"@fr, "Estilo NIH (investigação em saúde)"@pt, "NIH-Stil (Gesundheitsforschung)"@de, "NIH-stijl (gezondheidsonderzoek)"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "After the US National Institutes of Health."@en .
 
 v:wellcome a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Wellcome-style (discovery and health)"@en, "Wellcome-styl (ontdekking en gesondheid)"@af ;
+    skos:prefLabel "Wellcome-style (discovery and health)"@en, "Wellcome-styl (ontdekking en gesondheid)"@af, "Estilo Wellcome (descubrimiento y salud)"@es, "Style Wellcome (découverte et santé)"@fr, "Estilo Wellcome (descoberta e saúde)"@pt, "Wellcome-Stil (Entdeckung und Gesundheit)"@de, "Wellcome-stijl (onderzoek en gezondheid)"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "After the Wellcome Trust."@en .

@@ -18,20 +18,20 @@ v: a skos:ConceptScheme ;
 v:public-body a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "A public body's record"@en, "Rekord van 'n openbare liggaam"@af ;
+    skos:prefLabel "A public body's record"@en, "Rekord van 'n openbare liggaam"@af, "Documento de archivo de un organismo público"@es, "Le document d'archives d'un organisme public"@fr, "O registo de uma entidade coletiva pública"@pt, "Unterlage einer Körperschaft des öffentlichen Rechts"@de, "Een openbare lichamen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "A record of a public body (PAIA s.18, Form A)."@en .
 
 v:private-body a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "A private body's record"@en, "Rekord van 'n private liggaam"@af ;
+    skos:prefLabel "A private body's record"@en, "Rekord van 'n private liggaam"@af, "Documento de archivo de un organismo privado"@es, "Le document d'archives d'un organisme privé"@fr, "O registo de uma entidade coletiva privada"@pt, "Unterlage einer Privatperson"@de, "Een particulair lichaam"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "A record of a private body (PAIA s.53, Form C)."@en .
 
 v:own-information a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Own personal information"@en, "Eie persoonlike inligting"@af ;
+    skos:prefLabel "Own personal information"@en, "Eie persoonlike inligting"@af, "Información personal propia"@es, "Informations personnelles"@fr, "Informação pessoal própria"@pt, "Eigene persönliche Informationen"@de, "Eigen persoonlijke informatie"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "The requester's own personal information."@en .

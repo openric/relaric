@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:global a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Everyone"@en, "Almal"@af ;
+    skos:prefLabel "Everyone"@en, "Almal"@af, "Todos"@es, "Tout le monde"@fr, "Todos"@pt, "Alle"@de, "Iedereen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Every researcher of the institution."@en .
 
 v:role a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Kind of researcher"@en, "Soort navorser"@af ;
+    skos:prefLabel "Kind of researcher"@en, "Soort navorser"@af, "Tipo de investigador"@es, "Type de chercheur"@fr, "Tipo de investigador"@pt, "Art des Forschers"@de, "Soort onderzoeker"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Researchers of one kind."@en .
 
 v:user a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Researcher"@en, "Navorser"@af ;
+    skos:prefLabel "Researcher"@en, "Navorser"@af, "Investigador"@es, "Chercheur"@fr, "Investigador"@pt, "Forscher"@de, "Onderzoeker"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "One researcher."@en .
 
 v:project a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Project"@en, "Projek"@af ;
+    skos:prefLabel "Project"@en, "Projek"@af, "Proyecto"@es, "Projet"@fr, "Projeto"@pt, "Projekt"@de, "Project"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "One research project."@en .

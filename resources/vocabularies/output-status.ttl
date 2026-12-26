@@ -18,20 +18,20 @@ v: a skos:ConceptScheme ;
 v:planned a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Planned"@en, "Beplan"@af ;
+    skos:prefLabel "Planned"@en, "Beplan"@af, "Planificado"@es, "Prévu"@fr, "Planeado"@pt, "Geplant"@de, "Gepland"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Planned."@en .
 
 v:in-progress a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "In progress"@en, "Aan die gang"@af ;
+    skos:prefLabel "In progress"@en, "Aan die gang"@af, "En curso"@es, "En cours"@fr, "Em curso"@pt, "In Bearbeitung"@de, "Bezig"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Being written or made."@en .
 
 v:published a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Published"@en, "Gepubliseer"@af ;
+    skos:prefLabel "Published"@en, "Gepubliseer"@af, "Publicado"@es, "Publié"@fr, "Publicado"@pt, "Veröffentlicht"@de, "Gepubliceerd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Out."@en .

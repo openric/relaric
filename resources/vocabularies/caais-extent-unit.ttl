@@ -18,65 +18,65 @@ v: a skos:ConceptScheme ;
 v:linear-metres a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Linear metres"@en, "Strekkende meter"@af ;
+    skos:prefLabel "Linear metres"@en, "Strekkende meter"@af, "Metros lineales"@es, "Mètres linéaires"@fr, "Metros lineares"@pt, "Laufende Meter"@de, "Lopende meters"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession, as AtoM and Heratio keep it; given in the CAAIS export."@en .
 
 v:centimetres a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Centimetres"@en, "Sentimeter"@af ;
+    skos:prefLabel "Centimetres"@en, "Sentimeter"@af, "Centímetros"@es, "Centimètres"@fr, "Centímetros"@pt, "Zentimeter"@de, "Centimeters"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession, as AtoM and Heratio keep it; given in the CAAIS export."@en .
 
 v:boxes a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Boxes"@en, "Bokse"@af ;
+    skos:prefLabel "Boxes"@en, "Bokse"@af, "Cajas"@es, "Boîtes"@fr, "Caixas"@pt, "Kisten"@de, "Kartonnen dozen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession, as AtoM and Heratio keep it; given in the CAAIS export."@en .
 
 v:folders a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Folders"@en, "Lêers"@af ;
+    skos:prefLabel "Folders"@en, "Lêers"@af, "Carpetas"@es, "Dossiers"@fr, "Pastas"@pt, "Mappen"@de, "Mappen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession, as AtoM and Heratio keep it; given in the CAAIS export."@en .
 
 v:items a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Items"@en, "Items"@af ;
+    skos:prefLabel "Items"@en, "Items"@af, "Unidades documentales simples"@es, "Pièces"@fr, "Unidades de instalação"@pt, "Objekte"@de, "Stukken"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession, as AtoM and Heratio keep it; given in the CAAIS export."@en .
 
 v:volumes a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Volumes"@en, "Volumes"@af ;
+    skos:prefLabel "Volumes"@en, "Volumes"@af, "Volúmenes"@es, "Volumes"@fr, "Volumes"@pt, "Bände"@de, "Delen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession, as AtoM and Heratio keep it; given in the CAAIS export."@en .
 
 v:carriers a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Carriers"@en, "Draers"@af ;
+    skos:prefLabel "Carriers"@en, "Draers"@af, "Soportes"@es, "Supports"@fr, "Suportes"@pt, "Datenträger"@de, "Dragers"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession, as AtoM and Heratio keep it; given in the CAAIS export."@en .
 
 v:files a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Digital files"@en, "Digitale lêers"@af ;
+    skos:prefLabel "Digital files"@en, "Digitale lêers"@af, "Archivos digitales"@es, "Fichiers numériques"@fr, "Ficheiros digitais"@pt, "Digitale Dateien"@de, "Digitale bestanden"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession, as AtoM and Heratio keep it; given in the CAAIS export."@en .
 
 v:megabytes a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Megabytes"@en, "Megagrepe"@af ;
+    skos:prefLabel "Megabytes"@en, "Megagrepe"@af, "Megabytes"@es, "Mégaoctets"@fr, "Megabytes"@pt, "Megabyte"@de, "Megabytes"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession, as AtoM and Heratio keep it; given in the CAAIS export."@en .
 
 v:gigabytes a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Gigabytes"@en, "Gigagrepe"@af ;
+    skos:prefLabel "Gigabytes"@en, "Gigagrepe"@af, "Gigabytes"@es, "Gigaoctets"@fr, "Gigabytes"@pt, "Gigabyte"@de, "Gigabytes"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession, as AtoM and Heratio keep it; given in the CAAIS export."@en .
 
 v:terabytes a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Terabytes"@en, "Teragrepe"@af ;
+    skos:prefLabel "Terabytes"@en, "Teragrepe"@af, "Terabytes"@es, "Téraoctets"@fr, "Terabytes"@pt, "Terabyte"@de, "Terabytes"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession, as AtoM and Heratio keep it; given in the CAAIS export."@en .

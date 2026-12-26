@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:running a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Running"@en, "Aan die gang"@af ;
+    skos:prefLabel "Running"@en, "Aan die gang"@af, "En ejecución"@es, "En cours"@fr, "Em execução"@pt, "Laufend"@de, "Bezig"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's federation with its peers, as Heratio's ahg-federation keeps it."@en ;
     skos:definition "Being harvested."@en .
 
 v:success a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Success"@en, "Sukses"@af ;
+    skos:prefLabel "Success"@en, "Sukses"@af, "Correcto"@es, "Réussi"@fr, "Sucesso"@pt, "Erfolgreich"@de, "Geslaagd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's federation with its peers, as Heratio's ahg-federation keeps it."@en ;
     skos:definition "Every record taken in."@en .
 
 v:partial a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Partial"@en, "Gedeeltelik"@af ;
+    skos:prefLabel "Partial"@en, "Gedeeltelik"@af, "Parcial"@es, "Partiel"@fr, "Parcial"@pt, "Teilweise"@de, "Gedeeltelijk"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's federation with its peers, as Heratio's ahg-federation keeps it."@en ;
     skos:definition "Done, with records that could not be taken in."@en .
 
 v:failed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Failed"@en, "Misluk"@af ;
+    skos:prefLabel "Failed"@en, "Misluk"@af, "Fallido"@es, "Échoué"@fr, "Falhado"@pt, "Fehlgeschlagen"@de, "Mislukt"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's federation with its peers, as Heratio's ahg-federation keeps it."@en ;
     skos:definition "The peer could not be harvested; the reason is kept."@en .

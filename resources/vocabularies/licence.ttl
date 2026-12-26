@@ -19,7 +19,7 @@ v: a skos:ConceptScheme ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:notation "CC0-1.0" ;
-    skos:prefLabel "CC0 1.0 Universal (public domain dedication)"@en ;
+    skos:prefLabel "CC0 1.0 Universal (public domain dedication)"@en, "CC0 1.0 Universal (renuncia a los derechos)"@es, "CC0 1.0 Universel (dédicace au domaine public)"@fr, "CC0 1.0 Universal (dedicação de domínio público)"@pt, "CC0 1.0 Universal (Widmung auf dem Gebiet der Gemeinfreiheit)"@de, "CC0 1.0 Universeel (vrijgave ten behoeve van publiek domein)"@nl ;
     skos:scopeNote "Exported by its Creative Commons IRI, as the rico:Rule a record or instantiation is associated with (rico:isAssociatedWithRule), and as dcterms:license."@en ;
     skos:definition "No rights reserved."@en .
 
@@ -27,7 +27,7 @@ v: a skos:ConceptScheme ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:notation "CC-BY-4.0" ;
-    skos:prefLabel "Attribution 4.0 International"@en ;
+    skos:prefLabel "Attribution 4.0 International"@en, "Reconocimiento 4.0 Internacional"@es, "Atribuição 4.0 Internacional"@pt, "Naamsvermelding 4.0 Internationaal"@nl ;
     skos:scopeNote "Exported by its Creative Commons IRI, as the rico:Rule a record or instantiation is associated with (rico:isAssociatedWithRule), and as dcterms:license."@en ;
     skos:definition "Reuse with credit."@en .
 
@@ -35,7 +35,7 @@ v: a skos:ConceptScheme ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:notation "CC-BY-SA-4.0" ;
-    skos:prefLabel "Attribution-ShareAlike 4.0 International"@en ;
+    skos:prefLabel "Attribution-ShareAlike 4.0 International"@en, "Reconocimiento-CompartirIgual 4.0 Internacional"@es, "Attribution - Partage dans les mêmes conditions 4.0 International"@fr, "Atribuição-CompartilhaIgual 4.0 Internacional"@pt, "Naamsvermelding-GelijkDelen 4.0 Internationaal"@nl ;
     skos:scopeNote "Exported by its Creative Commons IRI, as the rico:Rule a record or instantiation is associated with (rico:isAssociatedWithRule), and as dcterms:license."@en ;
     skos:definition "Reuse with credit, shared alike."@en .
 
@@ -43,7 +43,7 @@ v: a skos:ConceptScheme ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:notation "CC-BY-NC-4.0" ;
-    skos:prefLabel "Attribution-NonCommercial 4.0 International"@en ;
+    skos:prefLabel "Attribution-NonCommercial 4.0 International"@en, "Reconocimiento-NoComercial 4.0 Internacional"@es, "Attribution - Pas d’Utilisation Commerciale 4.0 International"@fr, "Atribuição-NãoComercial 4.0 Internacional"@pt, "Naamsvermelding-NietCommercieel 4.0 Internationaal"@nl ;
     skos:scopeNote "Exported by its Creative Commons IRI, as the rico:Rule a record or instantiation is associated with (rico:isAssociatedWithRule), and as dcterms:license."@en ;
     skos:definition "Reuse with credit, not commercially."@en .
 
@@ -51,7 +51,7 @@ v: a skos:ConceptScheme ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:notation "CC-BY-NC-SA-4.0" ;
-    skos:prefLabel "Attribution-NonCommercial-ShareAlike 4.0 International"@en ;
+    skos:prefLabel "Attribution-NonCommercial-ShareAlike 4.0 International"@en, "Reconocimiento-NoComercial-CompartirIgual 4.0 Internacional"@es, "Attribution - Pas d’Utilisation Commerciale - Partage dans les mêmes conditions 4.0 International"@fr, "Atribuição-NãoComercial-CompartilhaIgual 4.0 Internacional"@pt, "Naamsvermelding-NietCommercieel-GelijkDelen 4.0 Internationaal"@nl ;
     skos:scopeNote "Exported by its Creative Commons IRI, as the rico:Rule a record or instantiation is associated with (rico:isAssociatedWithRule), and as dcterms:license."@en ;
     skos:definition "Reuse with credit, not commercially, shared alike."@en .
 
@@ -59,7 +59,7 @@ v: a skos:ConceptScheme ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:notation "CC-BY-ND-4.0" ;
-    skos:prefLabel "Attribution-NoDerivatives 4.0 International"@en ;
+    skos:prefLabel "Attribution-NoDerivatives 4.0 International"@en, "Reconocimiento-SinObraDerivada 4.0 Internacional"@es, "Attribution - Pas de Modification 4.0 International"@fr, "Atribuição-SemDerivações 4.0 Internacional"@pt, "Naamsvermelding-GeenAfgeleideWerken 4.0 Internationaal"@nl ;
     skos:scopeNote "Exported by its Creative Commons IRI, as the rico:Rule a record or instantiation is associated with (rico:isAssociatedWithRule), and as dcterms:license."@en ;
     skos:definition "Reuse with credit, unchanged."@en .
 
@@ -67,7 +67,7 @@ v: a skos:ConceptScheme ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:notation "CC-BY-NC-ND-4.0" ;
-    skos:prefLabel "Attribution-NonCommercial-NoDerivatives 4.0 International"@en ;
+    skos:prefLabel "Attribution-NonCommercial-NoDerivatives 4.0 International"@en, "Reconocimiento-NoComercial-SinObraDerivada 4.0 Internacional"@es, "Attribution - Pas d’Utilisation Commerciale - Pas de Modification 4.0 International"@fr, "Atribuição-NãoComercial-SemDerivações 4.0 Internacional"@pt, "Naamsvermelding-NietCommercieel-GeenAfgeleideWerken 4.0 Internationaal"@nl ;
     skos:scopeNote "Exported by its Creative Commons IRI, as the rico:Rule a record or instantiation is associated with (rico:isAssociatedWithRule), and as dcterms:license."@en ;
     skos:definition "Reuse with credit, not commercially, unchanged."@en .
 
@@ -75,6 +75,6 @@ v: a skos:ConceptScheme ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:notation "PDM-1.0" ;
-    skos:prefLabel "Public Domain Mark 1.0"@en ;
+    skos:prefLabel "Public Domain Mark 1.0"@en, "Marca de Dominio Público 1.0"@es, "Marque Domaine public 1.0"@fr, "Marca de Domínio Público 1.0"@pt, "Publiek Domein Markering 1.0"@nl ;
     skos:scopeNote "Exported by its Creative Commons IRI, as the rico:Rule a record or instantiation is associated with (rico:isAssociatedWithRule), and as dcterms:license."@en ;
     skos:definition "Known to be free of copyright restrictions."@en .

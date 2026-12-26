@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:retrieval a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Retrieval"@en, "Haal"@af ;
+    skos:prefLabel "Retrieval"@en, "Haal"@af, "Recuperación"@es, "Consultation"@fr, "Aquisição"@pt, "Erschließung"@de, "Raadpleging"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Items to fetch from storage."@en .
 
 v:paging a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Paging"@en, "Oproep"@af ;
+    skos:prefLabel "Paging"@en, "Oproep"@af, "Paginación"@es, "Versement"@fr, "Paginação"@pt, "Paginierung"@de, "Vermiddeling"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Items to page to the reading room."@en .
 
 v:return a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Return"@en, "Terugbesorg"@af ;
+    skos:prefLabel "Return"@en, "Terugbesorg"@af, "Devolución"@es, "Retour"@fr, "Retorno"@pt, "Rückgabe"@de, "Retourzending"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Items to return to storage."@en .
 
 v:curatorial a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Curatorial"@en, "Kuratories"@af ;
+    skos:prefLabel "Curatorial"@en, "Kuratories"@af, "Curatorial"@es, "Conservation"@fr, "Curadoria"@pt, "Kuratierung"@de, "Curatorium"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Items a curator must approve."@en .
 
 v:reproduction a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Reproduction"@en, "Reproduksie"@af ;
+    skos:prefLabel "Reproduction"@en, "Reproduksie"@af, "Reproducción"@es, "Reproduction"@fr, "Reprodução"@pt, "Reproduktion"@de, "Reproductie"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Items to copy."@en .

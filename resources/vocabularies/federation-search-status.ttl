@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:success a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Answered"@en, "Geantwoord"@af ;
+    skos:prefLabel "Answered"@en, "Geantwoord"@af, "Respondido"@es, "Répondu"@fr, "Respondido"@pt, "Beantwortet"@de, "Beantwoord"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's federation with its peers, as Heratio's ahg-federation keeps it."@en ;
     skos:definition "The peer answered with its results."@en .
 
 v:timeout a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Timed out"@en, "Tyd verstryk"@af ;
+    skos:prefLabel "Timed out"@en, "Tyd verstryk"@af, "Tiempo de espera agotado"@es, "Expiré"@fr, "Tempo esgotado"@pt, "Zeitüberschreitung"@de, "Time-out"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's federation with its peers, as Heratio's ahg-federation keeps it."@en ;
     skos:definition "The peer did not answer in time."@en .
 
 v:error a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Error"@en, "Fout"@af ;
+    skos:prefLabel "Error"@en, "Fout"@af, "Error"@es, "Erreur"@fr, "Erro"@pt, "Fehler"@de, "Fout"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's federation with its peers, as Heratio's ahg-federation keeps it."@en ;
     skos:definition "The peer answered with an error, or could not be reached."@en .
 
 v:skipped a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Skipped"@en, "Oorgeslaan"@af ;
+    skos:prefLabel "Skipped"@en, "Oorgeslaan"@af, "Omitido"@es, "Ignoré"@fr, "Ignorado"@pt, "Übersprungen"@de, "Overgeslagen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's federation with its peers, as Heratio's ahg-federation keeps it."@en ;
     skos:definition "Not asked: its address is not a public one, or it is switched off."@en .

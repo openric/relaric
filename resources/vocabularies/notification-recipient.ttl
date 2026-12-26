@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:regulator a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Information Regulator"@en, "Inligtingsreguleerder"@af ;
+    skos:prefLabel "Information Regulator"@en, "Inligtingsreguleerder"@af, "Autoridad de protección de datos"@es, "Responsable du traitement"@fr, "Entidade responsável pela fiscalização"@pt, "Datenschutzbeauftragter"@de, "Informatieregulator"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "The regulator (POPIA s.22(1)(a))."@en .
 
 v:data-subject a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Data subjects"@en, "Datasubjekte"@af ;
+    skos:prefLabel "Data subjects"@en, "Datasubjekte"@af, "Interesados"@es, "Personnes concernées"@fr, "Titulares dos dados"@pt, "Betroffene Personen"@de, "Betrokkenen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "The data subjects affected (s.22(1)(b))."@en .
 
 v:internal a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Internal"@en, "Intern"@af ;
+    skos:prefLabel "Internal"@en, "Intern"@af, "Interno"@es, "Interne"@fr, "Interno"@pt, "Intern"@de, "Intern"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "Within the institution."@en .
 
 v:other a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Other"@en, "Ander"@af ;
+    skos:prefLabel "Other"@en, "Ander"@af, "Otro"@es, "Autre"@fr, "Outro"@pt, "Andere"@de, "Overige"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "Another body, such as the police."@en .

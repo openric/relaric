@@ -18,13 +18,13 @@ v: a skos:ConceptScheme ;
 v:to-archivematica a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "To Archivematica"@en, "Na Archivematica"@af ;
+    skos:prefLabel "To Archivematica"@en, "Na Archivematica"@af, "A Archivematica"@es, "Vers Archivematica"@fr, "Para o Archivematica"@pt, "Zu Archivematica"@de, "Naar Archivematica"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's link to Archivematica, as Heratio's ahg-archivematica keeps it."@en ;
     skos:definition "A unit sent as a transfer."@en .
 
 v:from-archivematica a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "From Archivematica"@en, "Van Archivematica"@af ;
+    skos:prefLabel "From Archivematica"@en, "Van Archivematica"@af, "Desde Archivematica"@es, "Depuis Archivematica"@fr, "Do Archivematica"@pt, "Von Archivematica"@de, "Vanaf Archivematica"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's link to Archivematica, as Heratio's ahg-archivematica keeps it."@en ;
     skos:definition "A package fetched from the Storage Service, or deposited by SWORD."@en .

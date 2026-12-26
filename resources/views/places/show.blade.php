@@ -8,7 +8,7 @@
     @if(session('status'))<p role="status">{{ session('status') }}</p>@endif
     @if($errors->any())<div class="error" role="alert">@foreach($errors->all() as $e)<p>{{ $e }}</p>@endforeach</div>@endif
     <p><strong>{{ __('Persistent IRI') }}:</strong> <code>{{ $place->iri }}</code>
-        <br><strong>{{ __('Place type') }}:</strong> {{ $place->placeType?->anyLabel(['en']) ?? __('not set') }}
+        <br><strong>{{ __('Place type') }}:</strong> {{ $place->placeType?->anyLabel(\App\Support\Vocab::languages()) ?? __('not set') }}
         <br><strong>{{ __('Coordinates') }}:</strong>
         @if($place->latitude !== null){{ $place->latitude }}, {{ $place->longitude }}@if($place->altitude !== null), {{ $place->altitude }} m @endif (WGS 84)
             · <a href="https://www.openstreetmap.org/?mlat={{ $place->latitude }}&amp;mlon={{ $place->longitude }}#map=12/{{ $place->latitude }}/{{ $place->longitude }}" rel="noopener noreferrer">{{ __('Show on OpenStreetMap') }}</a>
@@ -22,7 +22,7 @@
 
     <h2>{{ __('Places in it') }}</h2>
     @forelse($place->children->sortBy(fn ($c) => mb_strtolower($c->described('place-name', [app()->getLocale(), 'en']))) as $child)
-        <p><a href="{{ route('places.show', $child) }}">{{ $child->described('place-name', [app()->getLocale(), 'en']) }}</a>@if($child->placeType), {{ $child->placeType->anyLabel(['en']) }}@endif</p>
+        <p><a href="{{ route('places.show', $child) }}">{{ $child->described('place-name', [app()->getLocale(), 'en']) }}</a>@if($child->placeType), {{ $child->placeType->anyLabel(\App\Support\Vocab::languages()) }}@endif</p>
     @empty
         <p>{{ __('None.') }}</p>
     @endforelse

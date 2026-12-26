@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:draft a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Draft"@en, "Konsep"@af ;
+    skos:prefLabel "Draft"@en, "Konsep"@af, "Borrador"@es, "Ébauche"@fr, "Preliminar"@pt, "Entwurf"@de, "Concept"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "Being written."@en .
 
 v:in-review a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "In review"@en, "In hersiening"@af ;
+    skos:prefLabel "In review"@en, "In hersiening"@af, "En revisión"@es, "En cours de révision"@fr, "Em revisão"@pt, "In Prüfung"@de, "In beoordeling"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "With the Information Officer."@en .
 
 v:signed-off a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Signed off"@en, "Afgeteken"@af ;
+    skos:prefLabel "Signed off"@en, "Afgeteken"@af, "Aprobado"@es, "Approuvé"@fr, "Aprovado"@pt, "Abgenommen"@de, "Goedgekeurd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "Signed off; the processing may go ahead under its measures."@en .
 
 v:archived a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Archived"@en, "Geargiveer"@af ;
+    skos:prefLabel "Archived"@en, "Geargiveer"@af, "Archivado"@es, "Archivé"@fr, "Arquivado"@pt, "Archiviert"@de, "Gearchiveerd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "No longer current."@en .

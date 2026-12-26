@@ -3901,7 +3901,6 @@
  "One repository": "Ein Archiv",
  "One row for each language a unit is described in": "Eine Zeile für jede Sprache, in der eine Einheit beschrieben wird",
  "One row for each language a unit is described in, each holding only that language's values (the culture column)": "Eine Zeile für jede Sprache, in der eine Unterlage beschrieben wird, wobei jede nur die Werte dieser Sprache enthält (Spalte \"Kultur\")",
- "One step out": "Einen Schritt zurück",
  "One was merged into :iri": "Eine wurde in :iri zusammengeführt",
  "One-time link to set the password": "Einmaliger Link zum Festlegen des Passworts",
  "Only a class of an approved schedule is given to records.": "Nur eine Klasse eines genehmigten Plans wird Unterlagen zugewiesen.",
@@ -6051,7 +6050,6 @@
  "Turtle": "Turtle",
  "Two people review each output": "Zwei Personen überprüfen jede Ausgabe",
  "Two people review each output.": "Zwei Personen prüfen jede Ausgabe.",
- "Two steps out": "Zwei Schritte zurück",
  "Two-factor sign-in": "Zwei-Faktor-Anmeldung",
  "Two-factor sign-in is not on.": "Die Zwei-Faktor-Anmeldung ist deaktiviert.",
  "Two-factor sign-in is off.": "Die Zwei-Faktor-Anmeldung ist deaktiviert.",
@@ -7476,5 +7474,7 @@
  "{1} For :count entity or relation the catalogue does not say whether its date is in the period; it counted.|[2,*] For :count entities or relations the catalogue does not say whether their date is in the period; they counted.": "{1} Für :count Entität oder Beziehung gibt der Katalog nicht an, ob ihr Datum in den Zeitraum fällt; sie wurde mitgezählt.|[2,*] Für :count Entitäten oder Beziehungen gibt der Katalog nicht an, ob ihre Daten in den Zeitraum fallen; sie wurden mitgezählt.",
  "{1} The lens also selected :count entity that is not a unit of description; the table has it.|[2,*] The lens also selected :count entities that are not units of description; the table has them.": "{1} Die Perspektive hat außerdem :count Entität ausgewählt, die keine Beschreibungseinheit ist; die Tabelle enthält sie.|[2,*] Die Perspektive hat außerdem :count Entitäten ausgewählt, die keine Beschreibungseinheiten sind; die Tabelle enthält sie.",
  "{1} Your request has been submitted.|[2,*] Your :count requests have been submitted.": "{1} Ihre Anfrage wurde übermittelt.|[2,*] Ihre :count Anfragen wurden übermittelt.",
- "· fixity failed": "· Integritätsprüfung fehlgeschlagen"
+ "· fixity failed": "· Integritätsprüfung fehlgeschlagen",
+ "These texts in other languages": "Diese Texte in anderen Sprachen",
+ "A visitor who chooses one of the interface languages below sees the heading, introduction, credits and footer text written for it; where one is empty, the text above is shown.": "Wer eine der folgenden Oberflächensprachen wählt, sieht die dafür geschriebene Überschrift, Einleitung, Quellenangaben und Fußzeile; ist ein Feld leer, wird der Text oben angezeigt."
 }

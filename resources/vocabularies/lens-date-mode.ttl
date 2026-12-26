@@ -18,13 +18,13 @@ v: a skos:ConceptScheme ;
 v:overlap a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "At least partly in the period"@en, "Ten minste deels in die tydperk"@af ;
+    skos:prefLabel "At least partly in the period"@en, "Ten minste deels in die tydperk"@af, "Al menos parcialmente en el período"@es, "Au moins partiellement dans la période"@fr, "Pelo menos parcialmente no período"@pt, "Mindestens teilweise in der Periode"@de, "Ten minste gedeeltelijk in de periode"@nl ;
     skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of RelaRiC (ADR 0026, ADR 0029)."@en ;
     skos:definition "The date and the period share at least one day."@en .
 
 v:containment a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Wholly in the period"@en, "Heeltemal in die tydperk"@af ;
+    skos:prefLabel "Wholly in the period"@en, "Heeltemal in die tydperk"@af, "Totalmente en el período"@es, "Entièrement dans la période"@fr, "Totalmente no período"@pt, "Vollständig in der Periode"@de, "Volledig in de periode"@nl ;
     skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of RelaRiC (ADR 0026, ADR 0029)."@en ;
     skos:definition "No part of the date lies outside the period."@en .

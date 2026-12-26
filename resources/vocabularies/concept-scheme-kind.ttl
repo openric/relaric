@@ -18,104 +18,104 @@ v: a skos:ConceptScheme ;
 v:subject a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Subjects"@en ;
+    skos:prefLabel "Subjects"@en, "Materias"@es, "Sujets"@fr, "Assuntos"@pt, "Themen"@de, "Onderwerpen"@nl ;
     skos:scopeNote "Concepts exported as rico:Concept (and skos:Concept); a unit of description is linked to one by rico:hasOrHadSubject."@en ;
     skos:definition "Topics that units of description are about."@en .
 
 v:occupation-type a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Occupation types"@en ;
+    skos:prefLabel "Occupation types"@en, "Tipos de ocupación"@es, "Types d'occupation"@fr, "Tipos de ocupação"@pt, "Berufsgruppen"@de, "Soorten beroepen"@nl ;
     skos:scopeNote "Concepts exported as rico:OccupationType; a person is linked to one by rico:hasOrHadOccupationOfType."@en ;
     skos:definition "Professions, trades and crafts pursued by persons."@en .
 
 v:place-type a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Place types"@en ;
+    skos:prefLabel "Place types"@en, "Tipos de lugar"@es, "Types de lieu"@fr, "Tipos de local"@pt, "Ortsarten"@de, "Soorten plaatsen"@nl ;
     skos:scopeNote "Concepts exported as rico:PlaceType; a place is linked to one by rico:hasOrHadPlaceType."@en ;
     skos:definition "Kinds of place, such as country, province, town or farm."@en .
 
 v:documentary-form-type a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Documentary form types"@en ;
+    skos:prefLabel "Documentary form types"@en, "Tipos de forma documental"@es, "Types de forme documentaire"@fr, "Tipos de forma documental"@pt, "Dokumentenarten"@de, "Soorten documentvormen"@nl ;
     skos:scopeNote "Concepts exported as rico:DocumentaryFormType; a record or record part is linked to one by rico:hasDocumentaryFormType. AtoM and Heratio call these genres."@en ;
     skos:definition "Kinds of document, such as letters, minutes, maps or photographs."@en .
 
 v:legal-status a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Legal statuses"@en ;
+    skos:prefLabel "Legal statuses"@en, "Estatus jurídicos"@es, "Statuts juridiques"@fr, "Estatutos legais"@pt, "Rechtsformen"@de, "Juridische statussen"@nl ;
     skos:scopeNote "Concepts exported as rico:LegalStatus; an agent is linked to one by rico:hasOrHadLegalStatus. ISAAR(CPF) 5.2.4."@en ;
     skos:definition "Legal statuses of agents, such as a company, a trust or a statutory body."@en .
 
 v:activity-type a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Activity types"@en ;
+    skos:prefLabel "Activity types"@en, "Tipos de actividad"@es, "Types d'activité"@fr, "Tipos de atividade"@pt, "Aktivitätsarten"@de, "Soorten activiteiten"@nl ;
     skos:scopeNote "Concepts exported as rico:ActivityType; an activity is linked to one by rico:hasActivityType. The institution's own kinds of activity, such as marriage, beside the OpenRiC activity-type vocabulary (mapping section 6.5)."@en ;
     skos:definition "Kinds of activity, such as marriage or appointment."@en .
 
 v:container-type a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Container types"@en ;
+    skos:prefLabel "Container types"@en, "Tipos de contenedor"@es, "Types de contenant"@fr, "Tipos de unidades de instalação"@pt, "Behälterarten"@de, "Soorten verpakkingen"@nl ;
     skos:scopeNote "Concepts exported as openricx:ContainerType (extension ontology 1.6.0); a container is linked to one by openricx:hasContainerType. They add to the bundled container-type vocabulary."@en ;
     skos:definition "Kinds of storage container, such as box, folder or map drawer."@en .
 
 v:storage-place-type a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Storage place types"@en ;
+    skos:prefLabel "Storage place types"@en, "Tipos de lugar de conservación"@es, "Types de lieu de stockage"@fr, "Tipos de local de conservação"@pt, "Aufbewahrungsortarten"@de, "Soorten opslagplaatsen"@nl ;
     skos:scopeNote "Concepts exported as rico:PlaceType; a storage place is linked to one by rico:hasOrHadPlaceType. They add to the bundled storage-place-type vocabulary, and a place of one of these types is a storage place."@en ;
     skos:definition "Kinds of place in which containers are kept, such as strongroom, aisle or shelf."@en .
 
 v:level-of-description a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Levels of description"@en ;
+    skos:prefLabel "Levels of description"@en, "Niveles de descripción"@es, "Niveaux de description"@fr, "Níveis de descrição"@pt, "Erschließungsstufen"@de, "Beschrijvingsniveaus"@nl ;
     skos:scopeNote "The institution's own levels, beside the bundled level-of-description vocabulary (ISAD(G) 3.1.4), as AtoM's levels of description taxonomy allows. Each level's scope note names what its units are, rico:RecordSet, rico:Record or rico:RecordPart (rico:RecordResource where it names none); a record set is linked to its level by rico:hasRecordSetType, and EAD carries the level as otherlevel."@en ;
     skos:definition "Levels of arrangement an institution uses that the bundled list does not have, such as volume or document."@en .
 
 v:relation-type a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Relation types"@en ;
+    skos:prefLabel "Relation types"@en, "Tipos de relación"@es, "Types de relation"@fr, "Tipos de relação"@pt, "Beziehungsarten"@de, "Soorten relaties"@nl ;
     skos:scopeNote "The institution's own relation types, as AtoM's and Heratio's relation type taxonomies allow, each narrowing a bundled relation type (relation-type vocabulary) with its own wording and converse term. A relation of a local type connects what its bundled type connects and is exported as that type's rico:Relation subclass and shortcut properties, with its own IRI as the relation's type."@en ;
     skos:definition "Kinds of relation an institution uses that the bundled list does not have, such as is the godparent of under guardianship."@en .
 
 v:rule-type a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Rule types"@en ;
+    skos:prefLabel "Rule types"@en, "Tipos de norma"@es, "Types de règle"@fr, "Tipos de regra"@pt, "Regelarten"@de, "Soorten regels"@nl ;
     skos:scopeNote "Concepts exported as rico:RuleType; a rule is linked to one by rico:hasOrHadRuleType. The institution's own kinds of rule, such as a municipal by-law, beside the OpenRiC rule-type vocabulary (law, regulation, mandate, policy, custom)."@en ;
     skos:definition "Kinds of rule, such as by-law or standing order."@en .
 
 v:demographic-group a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Demographic groups"@en ;
+    skos:prefLabel "Demographic groups"@en, "Grupos demográficos"@es, "Groupes démographiques"@fr, "Grupos demográficos"@pt, "Demografische Gruppen"@de, "Demografische groepen"@nl ;
     skos:scopeNote "Concepts exported as rico:DemographicGroup; a person or group is linked to one by rico:hasOrHadDemographicGroup. RiC-CM RiC-A15."@en ;
     skos:definition "Groups of people by age, community, language or another shared trait. Describe people as they describe themselves."@en .
 
 v:family-type a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Family types"@en ;
+    skos:prefLabel "Family types"@en, "Tipos de familia"@es, "Types de famille"@fr, "Tipos de família"@pt, "Familienarten"@de, "Soorten families"@nl ;
     skos:scopeNote "Concepts exported as rico:FamilyType; a family is linked to one by rico:hasFamilyType. RiC-CM RiC-A20."@en ;
     skos:definition "Kinds of family, such as a nuclear family, a clan or a dynasty."@en .
 
 v:representation-type a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Representation types"@en ;
+    skos:prefLabel "Representation types"@en, "Tipos de representación"@es, "Types de représentation"@fr, "Tipos de representação"@pt, "Darstellungsarten"@de, "Soorten vertegenwoordiging"@nl ;
     skos:scopeNote "Concepts exported as rico:RepresentationType; an instantiation is linked to one by rico:hasRepresentationType. RiC-CM RiC-A37."@en ;
     skos:definition "Ways an instantiation represents its content, such as text, still image, sound or braille."@en .
 
 v:mandate-type a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Mandate types"@en ;
+    skos:prefLabel "Mandate types"@en, "Tipos de mandato"@es, "Types de mandat"@fr, "Tipos de mandato"@pt, "Mandatarten"@de, "Soorten mandaten"@nl ;
     skos:scopeNote "Concepts exported as rico:MandateType; a mandate is linked to one by rico:hasOrHadMandateType. RiC-CM RiC-A44."@en ;
     skos:definition "Kinds of mandate, such as an act, a charter, a delegation or a warrant."@en .

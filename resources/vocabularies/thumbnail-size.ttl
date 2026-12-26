@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:none a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "None"@en, "Geen"@af ;
+    skos:prefLabel "None"@en, "Geen"@af, "Ningún resultado"@es, "Aucun"@fr, "Nenhum"@pt, "Keine"@de, "Niets"@nl ;
     skos:scopeNote "Not a RiC-O term: how RelaRiC shows a description to the public under a display profile, as Heratio's ahg-display does; not exported."@en ;
     skos:definition "No image is shown."@en .
 
 v:small a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Small"@en, "Klein"@af ;
+    skos:prefLabel "Small"@en, "Klein"@af, "Pequeño"@es, "Petit"@fr, "Pequeno"@pt, "Klein"@de, "Klein"@nl ;
     skos:scopeNote "Not a RiC-O term: how RelaRiC shows a description to the public under a display profile, as Heratio's ahg-display does; not exported."@en ;
     skos:definition "About 100 pixels wide."@en .
 
 v:medium a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Medium"@en, "Medium"@af ;
+    skos:prefLabel "Medium"@en, "Medium"@af, "Mediano"@es, "Moyen"@fr, "Médio"@pt, "Mittel"@de, "Gemiddeld"@nl ;
     skos:scopeNote "Not a RiC-O term: how RelaRiC shows a description to the public under a display profile, as Heratio's ahg-display does; not exported."@en ;
     skos:definition "About 200 pixels wide."@en .
 
 v:large a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Large"@en, "Groot"@af ;
+    skos:prefLabel "Large"@en, "Groot"@af, "Grande"@es, "Grand"@fr, "Grande"@pt, "Groß"@de, "Groot"@nl ;
     skos:scopeNote "Not a RiC-O term: how RelaRiC shows a description to the public under a display profile, as Heratio's ahg-display does; not exported."@en ;
     skos:definition "About 400 pixels wide."@en .

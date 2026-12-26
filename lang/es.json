@@ -686,7 +686,7 @@
     "One container per barcode, so scanning it finds this one.": "Un contenedor por código de barras, para que al escanearlo se encuentre este.",
     "One row for each language a unit is described in": "Una fila por cada idioma en el que se describe una unidad documental simple",
     "One row for each language a unit is described in, each holding only that language's values (the culture column)": "Una fila por cada idioma en el que se describe una unidad, conteniendo solo los valores de ese idioma (la columna de cultura)",
-    "One step out": "Un paso atrás",
+    "One step out": "A un paso",
     "One-time link to set the password": "Enlace de un solo uso para establecer la contraseña",
     "Only an account that has never acted in RelaRiC can be deleted: one that has signed in, imported or made assertions is kept, so the audit log still says who did what. Disable such an account instead.": "Solo se puede eliminar una cuenta que nunca ha actuado en RelaRiC: una que ha iniciado sesión, importado o realizado afirmaciones se conserva, para que el registro de auditoría indique quién hizo qué. Desactive dicha cuenta en su lugar.",
     "Only if you may see the drafts of every unit; otherwise only published values and names.": "Solo si puede ver los borradores de cada unidad documental simple; de lo contrario, solo los valores y nombres publicados.",
@@ -937,7 +937,7 @@
     "Translation": "Traducción",
     "Translation languages saved.": "Idiomas de traducción guardados.",
     "Turtle": "Turtle",
-    "Two steps out": "Dos pasos por delante",
+    "Two steps out": "A dos pasos",
     "Type": "Tipo",
     "Type and location": "Tipo y ubicación",
     "Type of entity": "Tipo de entidad",
@@ -7749,5 +7749,7 @@
     "Representation type": "Tipo de representación",
     "Add a representation type, such as text or sound": "Agregar un tipo de representación, como texto o sonido",
     "Creation and accumulation": "Producción y acumulación",
-    "The demonstration does not connect to :host: on the demonstration, settings that reach other servers are kept but not used.": "La demostración no se conecta a :host: en la demostración, los ajustes que llegan a otros servidores se guardan pero no se usan."
+    "The demonstration does not connect to :host: on the demonstration, settings that reach other servers are kept but not used.": "La demostración no se conecta a :host: en la demostración, los ajustes que llegan a otros servidores se guardan pero no se usan.",
+    "These texts in other languages": "Estos textos en otros idiomas",
+    "A visitor who chooses one of the interface languages below sees the heading, introduction, credits and footer text written for it; where one is empty, the text above is shown.": "Un visitante que elige uno de los idiomas de la interfaz que figuran a continuación ve el encabezado, la introducción, los créditos y el texto del pie de página escritos para ese idioma; cuando uno está vacío, se muestra el texto anterior."
 }

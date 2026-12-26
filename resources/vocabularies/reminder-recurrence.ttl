@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:daily a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Daily"@en, "Daagliks"@af ;
+    skos:prefLabel "Daily"@en, "Daagliks"@af, "Diario"@es, "Quotidien"@fr, "Diário"@pt, "Täglich"@de, "Dagelijks"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the donor agreement, as Heratio keeps it."@en ;
     skos:definition "Every day."@en .
 
 v:weekly a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Weekly"@en, "Weekliks"@af ;
+    skos:prefLabel "Weekly"@en, "Weekliks"@af, "Semanal"@es, "Hebdomadaire"@fr, "Semanal"@pt, "Wöchentlich"@de, "Wekelijks"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the donor agreement, as Heratio keeps it."@en ;
     skos:definition "Every week."@en .
 
 v:monthly a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Monthly"@en, "Maandeliks"@af ;
+    skos:prefLabel "Monthly"@en, "Maandeliks"@af, "Mensual"@es, "Mensuel"@fr, "Mensal"@pt, "Monatlich"@de, "Maandelijks"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the donor agreement, as Heratio keeps it."@en ;
     skos:definition "Every month."@en .
 
 v:quarterly a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Quarterly"@en, "Kwartaalliks"@af ;
+    skos:prefLabel "Quarterly"@en, "Kwartaalliks"@af, "Trimestral"@es, "Trimestriel"@fr, "Trimestral"@pt, "Vierteljährlich"@de, "Per kwartaal"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the donor agreement, as Heratio keeps it."@en ;
     skos:definition "Every three months."@en .
 
 v:yearly a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Yearly"@en, "Jaarliks"@af ;
+    skos:prefLabel "Yearly"@en, "Jaarliks"@af, "Anual"@es, "Annuel"@fr, "Anual"@pt, "Jährlich"@de, "Jaarlijks"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the donor agreement, as Heratio keeps it."@en ;
     skos:definition "Every year."@en .

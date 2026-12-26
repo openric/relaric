@@ -18,139 +18,139 @@ v: a skos:ConceptScheme ;
 v:signed-agreement a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Signed agreement"@en, "Getekende ooreenkoms"@af ;
+    skos:prefLabel "Signed agreement"@en, "Getekende ooreenkoms"@af, "Acuerdo firmado"@es, "Accord signé"@fr, "Acordo assinado"@pt, "Unterzeichnete Vereinbarung"@de, "Ondertekende overeenkomst"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the document of the donor agreement, as Heratio keeps it."@en ;
     skos:definition "The agreement as signed."@en .
 
 v:draft a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Draft"@en, "Konsep"@af ;
+    skos:prefLabel "Draft"@en, "Konsep"@af, "Borrador"@es, "Ébauche"@fr, "Preliminar"@pt, "Entwurf"@de, "Concept"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the document of the donor agreement, as Heratio keeps it."@en ;
     skos:definition "A draft of the agreement."@en .
 
 v:amendment a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Amendment"@en, "Wysiging"@af ;
+    skos:prefLabel "Amendment"@en, "Wysiging"@af, "Enmienda"@es, "Avenant"@fr, "Alteração"@pt, "Änderung"@de, "Wijziging"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the document of the donor agreement, as Heratio keeps it."@en ;
     skos:definition "A change to the agreement."@en .
 
 v:addendum a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Addendum"@en, "Byvoegsel"@af ;
+    skos:prefLabel "Addendum"@en, "Byvoegsel"@af, "Addendum"@es, "Additif"@fr, "Adenda"@pt, "Nachtrag"@de, "Addendum"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the document of the donor agreement, as Heratio keeps it."@en ;
     skos:definition "An addition to the agreement."@en .
 
 v:schedule a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Schedule"@en, "Bylae"@af ;
+    skos:prefLabel "Schedule"@en, "Bylae"@af, "Calendario"@es, "Barème"@fr, "Anexo"@pt, "Verzeichnis"@de, "Schema"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the document of the donor agreement, as Heratio keeps it."@en ;
     skos:definition "A schedule to the agreement, such as a list of items."@en .
 
 v:correspondence a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Correspondence"@en, "Korrespondensie"@af ;
+    skos:prefLabel "Correspondence"@en, "Korrespondensie"@af, "Correspondencia"@es, "Correspondance"@fr, "Correspondência"@pt, "Schriftverkehr"@de, "Correspondentie"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the document of the donor agreement, as Heratio keeps it."@en ;
     skos:definition "Letters and messages about the agreement."@en .
 
 v:appraisal-report a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Appraisal report"@en, "Beoordelingsverslag"@af ;
+    skos:prefLabel "Appraisal report"@en, "Beoordelingsverslag"@af, "Informe de valoración"@es, "Rapport d'évaluation"@fr, "Relatório de avaliação"@pt, "Erschließungsbericht"@de, "Selectierapport"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the document of the donor agreement, as Heratio keeps it."@en ;
     skos:definition "A report on the material's archival value."@en .
 
 v:inventory a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Inventory"@en, "Inventaris"@af ;
+    skos:prefLabel "Inventory"@en, "Inventaris"@af, "Inventario"@es, "Inventaire"@fr, "Inventário"@pt, "Inventar"@de, "Inventaris"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the document of the donor agreement, as Heratio keeps it."@en ;
     skos:definition "A list of what is covered."@en .
 
 v:deed-of-gift a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Deed of gift"@en, "Skenkingsakte"@af ;
+    skos:prefLabel "Deed of gift"@en, "Skenkingsakte"@af, "Escritura de donación"@es, "Acte de donation"@fr, "Escritura de doação"@pt, "Schenkungsvertrag"@de, "Scheningsakte"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the document of the donor agreement, as Heratio keeps it."@en ;
     skos:definition "The deed of gift itself."@en .
 
 v:transfer-form a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Transfer form"@en, "Oordragvorm"@af ;
+    skos:prefLabel "Transfer form"@en, "Oordragvorm"@af, "Formulario de transferencia"@es, "Formulaire de transfert"@fr, "Formulário de transferência"@pt, "Übertragungsformular"@de, "Overdrachtsformulier"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the document of the donor agreement, as Heratio keeps it."@en ;
     skos:definition "The form that transferred the material."@en .
 
 v:receipt a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Receipt"@en, "Ontvangsbewys"@af ;
+    skos:prefLabel "Receipt"@en, "Ontvangsbewys"@af, "Recibo"@es, "Reçu"@fr, "Recibo"@pt, "Empfangsbestätigung"@de, "Ontvangstbewijs"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the document of the donor agreement, as Heratio keeps it."@en ;
     skos:definition "A receipt for the material."@en .
 
 v:payment-record a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Payment record"@en, "Betalingsrekord"@af ;
+    skos:prefLabel "Payment record"@en, "Betalingsrekord"@af, "Comprobante de pago"@es, "Justificatif de paiement"@fr, "Comprovativo de pagamento"@pt, "Zahlungsbeleg"@de, "Betalingsregistratie"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the document of the donor agreement, as Heratio keeps it."@en ;
     skos:definition "A record of a payment."@en .
 
 v:legal-opinion a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Legal opinion"@en, "Regsmening"@af ;
+    skos:prefLabel "Legal opinion"@en, "Regsmening"@af, "Dictamen jurídico"@es, "Avis juridique"@fr, "Parecer jurídico"@pt, "Rechtsgutachten"@de, "Juridisch advies"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the document of the donor agreement, as Heratio keeps it."@en ;
     skos:definition "A legal opinion on the agreement."@en .
 
 v:board-resolution a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Board resolution"@en, "Raadsbesluit"@af ;
+    skos:prefLabel "Board resolution"@en, "Raadsbesluit"@af, "Resolución de la junta directiva"@es, "Résolution du conseil d'administration"@fr, "Deliberação do conselho"@pt, "Vorstandsbeschluss"@de, "Bestuursbesluit"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the document of the donor agreement, as Heratio keeps it."@en ;
     skos:definition "A resolution approving the agreement."@en .
 
 v:donor-identification a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Donor identification"@en, "Skenker se identifikasie"@af ;
+    skos:prefLabel "Donor identification"@en, "Skenker se identifikasie"@af, "Identificación del donante"@es, "Identification du donateur"@fr, "Identificação do doador"@pt, "Identifikation des Gebers"@de, "Identificatie donor"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the document of the donor agreement, as Heratio keeps it."@en ;
     skos:definition "Proof of the donor's identity."@en .
 
 v:provenance-evidence a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Provenance evidence"@en, "Herkomsbewys"@af ;
+    skos:prefLabel "Provenance evidence"@en, "Herkomsbewys"@af, "Evidencia de procedencia"@es, "Preuve de provenance"@fr, "Prova de proveniência"@pt, "Provenienznachweis"@de, "Herkomstbewijs"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the document of the donor agreement, as Heratio keeps it."@en ;
     skos:definition "Evidence of where the material came from."@en .
 
 v:valuation a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Valuation"@en, "Waardasie"@af ;
+    skos:prefLabel "Valuation"@en, "Waardasie"@af, "Tasación"@es, "Estimation"@fr, "Avaliação"@pt, "Bewertung"@de, "Waardering"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the document of the donor agreement, as Heratio keeps it."@en ;
     skos:definition "A valuation of the material."@en .
 
 v:insurance a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Insurance"@en, "Versekering"@af ;
+    skos:prefLabel "Insurance"@en, "Versekering"@af, "Seguro"@es, "Assurance"@fr, "Seguro"@pt, "Versicherung"@de, "Verzekering"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the document of the donor agreement, as Heratio keeps it."@en ;
     skos:definition "Insurance of the material."@en .
 
 v:photograph a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Photograph"@en, "Foto"@af ;
+    skos:prefLabel "Photograph"@en, "Foto"@af, "Fotografía"@es, "Photographie"@fr, "Fotografia"@pt, "Fotografie"@de, "Foto"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the document of the donor agreement, as Heratio keeps it."@en ;
     skos:definition "A photograph of the material."@en .
 
 v:other a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Other"@en, "Ander"@af ;
+    skos:prefLabel "Other"@en, "Ander"@af, "Otro"@es, "Autre"@fr, "Outro"@pt, "Andere"@de, "Overig"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the document of the donor agreement, as Heratio keeps it."@en ;
     skos:definition "Another kind of document."@en .

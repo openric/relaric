@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:active a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Active"@en, "Aktief"@af ;
+    skos:prefLabel "Active"@en, "Aktief"@af, "Activo"@es, "Actif"@fr, "Ativo"@pt, "Aktiv"@de, "Dynamisch"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's register of its AI systems, as Heratio's ahg-ai-compliance keeps it (EU AI Act; POPIA's accountability principle in South Africa)."@en ;
     skos:definition "The risk is present and watched."@en .
 
 v:mitigated a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Mitigated"@en, "Versag"@af ;
+    skos:prefLabel "Mitigated"@en, "Versag"@af, "Atenuado"@es, "Atténué"@fr, "Atenuado"@pt, "Abgemildert"@de, "Bezwaarschrift"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's register of its AI systems, as Heratio's ahg-ai-compliance keeps it (EU AI Act; POPIA's accountability principle in South Africa)."@en ;
     skos:definition "Measures bring it down to its residual level."@en .
 
 v:accepted a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Accepted"@en, "Aanvaar"@af ;
+    skos:prefLabel "Accepted"@en, "Aanvaar"@af, "Aceptado"@es, "Accepté"@fr, "Aceite"@pt, "Akzeptiert"@de, "Geaccepteerd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's register of its AI systems, as Heratio's ahg-ai-compliance keeps it (EU AI Act; POPIA's accountability principle in South Africa)."@en ;
     skos:definition "Kept at its residual level, knowingly."@en .
 
 v:closed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Closed"@en, "Gesluit"@af ;
+    skos:prefLabel "Closed"@en, "Gesluit"@af, "Cerrado"@es, "Fermé"@fr, "Fechado"@pt, "Geschlossen"@de, "Gesloten"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's register of its AI systems, as Heratio's ahg-ai-compliance keeps it (EU AI Act; POPIA's accountability principle in South Africa)."@en ;
     skos:definition "No longer a risk."@en .

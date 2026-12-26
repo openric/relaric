@@ -18,71 +18,71 @@ v: a skos:ConceptScheme ;
 v:collection a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Collection"@en, "Versameling"@af ;
+    skos:prefLabel "Collection"@en, "Versameling"@af, "Colección"@es, "Collection"@fr, "Coleção"@pt, "Sammlung"@de, "Collectie"@nl ;
     skos:scopeNote "Exported as dc:type, by its label; not exported in RiC, which keeps no such list."@en .
 
 v:dataset a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Dataset"@en, "Datastel"@af ;
+    skos:prefLabel "Dataset"@en, "Datastel"@af, "Conjunto de datos"@es, "Jeu de données"@fr, "Conjunto de dados"@pt, "Datensatz"@de, "Dataset"@nl ;
     skos:scopeNote "Exported as dc:type, by its label; not exported in RiC, which keeps no such list."@en .
 
 v:event a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Event"@en, "Gebeurtenis"@af ;
+    skos:prefLabel "Event"@en, "Gebeurtenis"@af, "Evento"@es, "Événement"@fr, "Evento"@pt, "Ereignis"@de, "Gebeurtenis"@nl ;
     skos:scopeNote "Exported as dc:type, by its label; not exported in RiC, which keeps no such list."@en .
 
 v:image a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Image"@en, "Beeld"@af ;
+    skos:prefLabel "Image"@en, "Beeld"@af, "Imagen"@es, "Image"@fr, "Imagem"@pt, "Bild"@de, "Beeld"@nl ;
     skos:scopeNote "Exported as dc:type, by its label; not exported in RiC, which keeps no such list."@en .
 
 v:interactive-resource a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Interactive resource"@en, "Interaktiewe hulpbron"@af ;
+    skos:prefLabel "Interactive resource"@en, "Interaktiewe hulpbron"@af, "Recurso interactivo"@es, "Ressource interactive"@fr, "Recurso interativo"@pt, "Interaktive Ressource"@de, "Interactieve bron"@nl ;
     skos:scopeNote "Exported as dc:type, by its label; not exported in RiC, which keeps no such list."@en .
 
 v:moving-image a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Moving image"@en, "Bewegende beeld"@af ;
+    skos:prefLabel "Moving image"@en, "Bewegende beeld"@af, "Imagen en movimiento"@es, "Image animée"@fr, "Imagem em movimento"@pt, "Standbild"@de, "Beeld en geluid"@nl ;
     skos:scopeNote "Exported as dc:type, by its label; not exported in RiC, which keeps no such list."@en .
 
 v:physical-object a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Physical object"@en, "Fisiese voorwerp"@af ;
+    skos:prefLabel "Physical object"@en, "Fisiese voorwerp"@af, "Objeto físico"@es, "Objet physique"@fr, "Objeto físico"@pt, "Physisches Objekt"@de, "Fysiek object"@nl ;
     skos:scopeNote "Exported as dc:type, by its label; not exported in RiC, which keeps no such list."@en .
 
 v:service a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Service"@en, "Diens"@af ;
+    skos:prefLabel "Service"@en, "Diens"@af, "Servicio"@es, "Service"@fr, "Serviço"@pt, "Dienst"@de, "Dienst"@nl ;
     skos:scopeNote "Exported as dc:type, by its label; not exported in RiC, which keeps no such list."@en .
 
 v:software a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Software"@en, "Sagteware"@af ;
+    skos:prefLabel "Software"@en, "Sagteware"@af, "Software"@es, "Logiciel"@fr, "Software"@pt, "Software"@de, "Software"@nl ;
     skos:scopeNote "Exported as dc:type, by its label; not exported in RiC, which keeps no such list."@en .
 
 v:sound a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Sound"@en, "Klank"@af ;
+    skos:prefLabel "Sound"@en, "Klank"@af, "Sonido"@es, "Son"@fr, "Som"@pt, "Ton"@de, "Geluid"@nl ;
     skos:scopeNote "Exported as dc:type, by its label; not exported in RiC, which keeps no such list."@en .
 
 v:still-image a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Still image"@en, "Stilbeeld"@af ;
+    skos:prefLabel "Still image"@en, "Stilbeeld"@af, "Imagen fija"@es, "Image fixe"@fr, "Imagem fixa"@pt, "Standbild"@de, "Statisch beeld"@nl ;
     skos:scopeNote "Exported as dc:type, by its label; not exported in RiC, which keeps no such list."@en .
 
 v:text a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Text"@en, "Teks"@af ;
+    skos:prefLabel "Text"@en, "Teks"@af, "Texto"@es, "Texte"@fr, "Texto"@pt, "Text"@de, "Tekst"@nl ;
     skos:scopeNote "Exported as dc:type, by its label; not exported in RiC, which keeps no such list."@en .

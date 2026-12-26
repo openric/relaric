@@ -18,20 +18,20 @@ v: a skos:ConceptScheme ;
 v:success a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Success"@en, "Sukses"@af ;
+    skos:prefLabel "Success"@en, "Sukses"@af, "Éxito"@es, "Succès"@fr, "Sucesso"@pt, "Erfolg"@de, "Succes"@nl ;
     skos:scopeNote "Not a RiC-O term: a PREMIS 3 event type, exported in PREMIS with the Library of Congress preservation vocabulary term it matches."@en ;
     skos:definition "It did what it set out to do."@en .
 
 v:failure a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Failure"@en, "Mislukking"@af ;
+    skos:prefLabel "Failure"@en, "Mislukking"@af, "Fallo"@es, "Échec"@fr, "Falha"@pt, "Fehlschlag"@de, "Mislukt"@nl ;
     skos:scopeNote "Not a RiC-O term: a PREMIS 3 event type, exported in PREMIS with the Library of Congress preservation vocabulary term it matches."@en ;
     skos:definition "It did not."@en .
 
 v:warning a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Warning"@en, "Waarskuwing"@af ;
+    skos:prefLabel "Warning"@en, "Waarskuwing"@af, "Advertencia"@es, "Avertissement"@fr, "Aviso"@pt, "Warnung"@de, "Waarschuwing"@nl ;
     skos:scopeNote "Not a RiC-O term: a PREMIS 3 event type, exported in PREMIS with the Library of Congress preservation vocabulary term it matches."@en ;
     skos:definition "It did, with something to look at."@en .

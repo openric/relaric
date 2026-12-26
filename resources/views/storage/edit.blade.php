@@ -24,7 +24,7 @@
                 <select id="{{ $field }}" name="{{ $field }}" style="font: inherit; padding: .5rem">
                     <option value="">{{ __('Not set') }}</option>
                     @php($current = ['status' => $container->status?->notation, 'security_level' => $container->securityLevel?->notation, 'condition' => $container->condition?->notation][$field])
-                    @foreach($choices as $c)<option value="{{ $c->notation }}" @selected(old($field, $current) === $c->notation)>{{ $c->label(['en']) }}</option>@endforeach
+                    @foreach($choices as $c)<option value="{{ $c->notation }}" @selected(old($field, $current) === $c->notation)>{{ $c->label(\App\Support\Vocab::languages()) }}</option>@endforeach
                 </select>
             @endforeach
             <div style="display: flex; gap: .75rem; flex-wrap: wrap">
@@ -38,7 +38,7 @@
                 <div><label for="capacity_unit">{{ __('Counted in') }}</label>
                     <select id="capacity_unit" name="capacity_unit" style="font: inherit; padding: .5rem">
                         <option value="">{{ __('Not set') }}</option>
-                        @foreach($units as $u)<option value="{{ $u->notation }}" @selected(old('capacity_unit', $container->capacityUnit?->notation) === $u->notation)>{{ $u->label(['en']) }}</option>@endforeach
+                        @foreach($units as $u)<option value="{{ $u->notation }}" @selected(old('capacity_unit', $container->capacityUnit?->notation) === $u->notation)>{{ $u->label(\App\Support\Vocab::languages()) }}</option>@endforeach
                     </select></div>
             </div>
             <div style="display: flex; gap: .75rem; flex-wrap: wrap">

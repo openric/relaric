@@ -18,13 +18,13 @@ v: a skos:ConceptScheme ;
 v:view a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "View"@en ;
+    skos:prefLabel "View"@en, "Ver"@es, "Affichage"@fr, "Ver"@pt, "Ansicht"@de, "Weergeven"@nl ;
     skos:scopeNote "Operational: usage statistics, not part of any RiC description."@en ;
     skos:definition "A page of the public catalogue was opened."@en .
 
 v:download a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Download"@en ;
+    skos:prefLabel "Download"@en, "Descargas"@es, "Télécharger"@fr, "Download"@pt, "Herunterladen"@de, "Downloaden"@nl ;
     skos:scopeNote "Operational: usage statistics, not part of any RiC description."@en ;
     skos:definition "A file was downloaded, or opened on its own rather than shown as a picture in a page."@en .

@@ -18,20 +18,20 @@ v: a skos:ConceptScheme ;
 v:pass a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Unchanged"@en, "Onveranderd"@af ;
+    skos:prefLabel "Unchanged"@en, "Onveranderd"@af, "Sin cambios"@es, "Inchangé"@fr, "Inalterado"@pt, "Unverändert"@de, "Onge wijzigd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's fixity checks, as Heratio's ahg-integrity keeps them; a check is a PREMIS fixity check event."@en ;
     skos:definition "The file has the size and SHA-256 it came in with."@en .
 
 v:mismatch a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Changed"@en, "Verander"@af ;
+    skos:prefLabel "Changed"@en, "Verander"@af, "Modificado"@es, "Modifié"@fr, "Alterado"@pt, "Geändert"@de, "Gewijzigd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's fixity checks, as Heratio's ahg-integrity keeps them; a check is a PREMIS fixity check event."@en ;
     skos:definition "The file is there but its size or SHA-256 differs."@en .
 
 v:missing a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Missing"@en, "Ontbreek"@af ;
+    skos:prefLabel "Missing"@en, "Ontbreek"@af, "Faltante"@es, "Manquant"@fr, "Em falta"@pt, "Fehlend"@de, "Ontbreekt"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's fixity checks, as Heratio's ahg-integrity keeps them; a check is a PREMIS fixity check event."@en ;
     skos:definition "The file is not in the object store."@en .

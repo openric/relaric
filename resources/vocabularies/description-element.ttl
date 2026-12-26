@@ -18,1229 +18,1229 @@ v: a skos:ConceptScheme ;
 v:authorised-name a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isdiah ;
-    skos:prefLabel "Authorised form of name"@en ;
+    skos:prefLabel "Authorised form of name"@en, "Forma autorizada del nombre"@es, "Forme autorisée du nom"@fr, "Forma autorizada do nome"@pt, "Autorisierte Form des Namens"@de, "Geautoriseerde naamsvorm"@nl ;
     skos:scopeNote "ISDIAH 5.1.2; kept as a rico:AgentName entity of name type authorised, one in each language: a repository is a rico:CorporateBody."@en ;
     skos:definition "The standardised name of the institution."@en .
 
 v:parallel-name a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isdiah ;
-    skos:prefLabel "Parallel form of name"@en ;
+    skos:prefLabel "Parallel form of name"@en, "Forma paralela del nombre"@es, "Forme parallèle du nom"@fr, "Forma paralela do nome"@pt, "Parallele Form des Namens"@de, "Parallelle naamsvorm"@nl ;
     skos:scopeNote "ISDIAH 5.1.3; kept as rico:AgentName entities of name type parallel."@en ;
     skos:definition "The authorised form of name in another language or script, one per line."@en .
 
 v:other-name a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isdiah ;
-    skos:prefLabel "Other form of name"@en ;
+    skos:prefLabel "Other form of name"@en, "Otra forma del nombre"@es, "Autre forme du nom"@fr, "Outra forma do nome"@pt, "Andere Form des Namens"@de, "Overige naamsvorm"@nl ;
     skos:scopeNote "ISDIAH 5.1.4; kept as rico:AgentName entities of name type other."@en ;
     skos:definition "Any other name by which the institution is or was known, such as an abbreviation or an earlier name, one per line."@en .
 
 v:history a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isdiah ;
-    skos:prefLabel "History"@en ;
+    skos:prefLabel "History"@en, "Historia"@es, "Histoire"@fr, "Histórico"@pt, "Geschichte"@de, "Geschiedenis"@nl ;
     skos:scopeNote "ISDIAH 5.3.1; exported as rico:history."@en ;
     skos:definition "The history of the institution."@en .
 
 v:geocultural-context a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isdiah ;
-    skos:prefLabel "Geographical and cultural context"@en ;
+    skos:prefLabel "Geographical and cultural context"@en, "Contexto geográfico y cultural"@es, "Contexte géographique et culturel"@fr, "Contexto geográfico e cultural"@pt, "Geografischer und kultureller Kontext"@de, "Geografische en culturele context"@nl ;
     skos:scopeNote "ISDIAH 5.3.2; exported as openricx:generalContext."@en ;
     skos:definition "The geographical and cultural context of the institution."@en .
 
 v:mandates a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isdiah ;
-    skos:prefLabel "Mandates or sources of authority"@en ;
+    skos:prefLabel "Mandates or sources of authority"@en, "Mandatos o fuentes de autoridad"@es, "Mandats ou sources d'autorité"@fr, "Mandatos ou fontes de autoridade"@pt, "Mandate oder Quellen der Autorität"@de, "Mandaten of autorheidsbronnen"@nl ;
     skos:scopeNote "ISDIAH 5.3.3; exported as rico:authorizingMandate."@en ;
     skos:definition "The legal or other sources of the institution's authority."@en .
 
 v:administrative-structure a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isdiah ;
-    skos:prefLabel "Administrative structure"@en ;
+    skos:prefLabel "Administrative structure"@en, "Estructura administrativa"@es, "Structure administrative"@fr, "Estrutura administrativa"@pt, "Verwaltungstruktur"@de, "Administratieve structuur"@nl ;
     skos:scopeNote "ISDIAH 5.3.4; exported as openricx:hasInternalStructure."@en ;
     skos:definition "How the institution is organised."@en .
 
 v:records-policies a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isdiah ;
-    skos:prefLabel "Records management and collecting policies"@en ;
+    skos:prefLabel "Records management and collecting policies"@en, "Gestión documental y políticas de adquisición"@es, "Gestion des archives et politiques de collecte"@fr, "Gestão de documentos e políticas de recolha"@pt, "Records Management und Erwerbungspolitiken"@de, "Records management en verzamelbeleid"@nl ;
     skos:scopeNote "ISDIAH 5.3.5; exported as openricx:hasOrHadPolicy."@en ;
     skos:definition "The institution's records management and collecting policies."@en .
 
 v:buildings a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isdiah ;
-    skos:prefLabel "Buildings"@en ;
+    skos:prefLabel "Buildings"@en, "Edificios"@es, "Bâtiments"@fr, "Edifícios"@pt, "Gebäude"@de, "Gebouwen"@nl ;
     skos:scopeNote "ISDIAH 5.3.6; exported as rico:note, until the buildings are rico:Place entities linked by rico:hasOrHadLocation."@en ;
     skos:definition "The buildings of the institution and their facilities."@en .
 
 v:holdings a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isdiah ;
-    skos:prefLabel "Archival and other holdings"@en ;
+    skos:prefLabel "Archival and other holdings"@en, "Fondos de archivo y otras colecciones"@es, "Fonds d'archives et autres fonds"@fr, "Acervos documentais de arquivo e outros"@pt, "Archivalische und andere Bestände"@de, "Archieven en andere collecties"@nl ;
     skos:scopeNote "ISDIAH 5.3.7; the narrative, exported as rico:note; each unit held is linked by rico:isOrWasHolderOf."@en ;
     skos:definition "A summary of the institution's holdings."@en .
 
 v:finding-aids a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isdiah ;
-    skos:prefLabel "Finding aids, guides and publications"@en ;
+    skos:prefLabel "Finding aids, guides and publications"@en, "Instrumentos de descripción, guías y publicaciones"@es, "Instruments de recherche, guides et publications"@fr, "Instrumentos de descrição, guias e publicações"@pt, "Findmittel, Führer und Publikationen"@de, "Toegangen, gidsen en publicaties"@nl ;
     skos:scopeNote "ISDIAH 5.3.8; the narrative, exported as rico:note; a finding aid described as a unit is linked by rico:isOrWasDescribedBy."@en ;
     skos:definition "The finding aids, guides and publications of the institution."@en .
 
 v:opening-times a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isdiah ;
-    skos:prefLabel "Opening times"@en ;
+    skos:prefLabel "Opening times"@en, "Horarios de apertura"@es, "Heures d'ouverture"@fr, "Horários de abertura"@pt, "Öffnungszeiten"@de, "Openingstijden"@nl ;
     skos:scopeNote "ISDIAH 5.4.1; exported as openricx:openingHours."@en ;
     skos:definition "When the institution is open to the public."@en .
 
 v:access-conditions a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isdiah ;
-    skos:prefLabel "Conditions and requirements for access"@en ;
+    skos:prefLabel "Conditions and requirements for access"@en, "Condiciones y requisitos de acceso"@es, "Conditions et modalités d'accès"@fr, "Condições e requisitos de acesso"@pt, "Zugangsbedingungen und Anforderungen"@de, "Voorwaarden en vereisten voor raadpleging"@nl ;
     skos:scopeNote "ISDIAH 5.4.2; exported as rico:conditionsOfAccess."@en ;
     skos:definition "What a visitor needs to consult the holdings."@en .
 
 v:accessibility a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isdiah ;
-    skos:prefLabel "Accessibility"@en ;
+    skos:prefLabel "Accessibility"@en, "Accesibilidad"@es, "Accessibilité"@fr, "Acessibilidade"@pt, "Zugänglichkeit"@de, "Toegankelijkheid"@nl ;
     skos:scopeNote "ISDIAH 5.4.3; exported as openricx:accessibility."@en ;
     skos:definition "How to reach the institution and the access it offers to people with disabilities."@en .
 
 v:research-services a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isdiah ;
-    skos:prefLabel "Research services"@en ;
+    skos:prefLabel "Research services"@en, "Servicios de investigación"@es, "Services de recherche"@fr, "Serviços de investigação"@pt, "Benutzungsdienste"@de, "Onderzoeksdiensten"@nl ;
     skos:scopeNote "ISDIAH 5.5.1; exported as rico:note; RiC-O 1.1 has no property for services."@en ;
     skos:definition "The research services the institution offers."@en .
 
 v:reproduction-services a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isdiah ;
-    skos:prefLabel "Reproduction services"@en ;
+    skos:prefLabel "Reproduction services"@en, "Servicios de reproducción"@es, "Services de reproduction"@fr, "Serviços de reprodução"@pt, "Reproduktionsdienste"@de, "Reproductiediensten"@nl ;
     skos:scopeNote "ISDIAH 5.5.2; exported as rico:note; RiC-O 1.1 has no property for services."@en ;
     skos:definition "The reproduction services the institution offers."@en .
 
 v:public-areas a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isdiah ;
-    skos:prefLabel "Public areas"@en ;
+    skos:prefLabel "Public areas"@en, "Espacios públicos"@es, "Espaces publics"@fr, "Áreas públicas"@pt, "Öffentliche Bereiche"@de, "Publieke ruimtes"@nl ;
     skos:scopeNote "ISDIAH 5.5.3; exported as rico:note; RiC-O 1.1 has no property for services."@en ;
     skos:definition "The areas of the institution open to the public."@en .
 
 v:rules-conventions a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isdiah ;
-    skos:prefLabel "Rules and conventions"@en ;
+    skos:prefLabel "Rules and conventions"@en, "Normas y convenciones"@es, "Règles et conventions"@fr, "Regras e convenções"@pt, "Regeln und Konventionen"@de, "Regels en conventies"@nl ;
     skos:scopeNote "ISDIAH 5.6.3; exported as rico:isOrWasRegulatedBy a rico:Rule."@en ;
     skos:definition "The rules or conventions followed in writing the description."@en .
 
 v:description-dates a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isdiah ;
-    skos:prefLabel "Dates of creation, revision or deletion"@en ;
+    skos:prefLabel "Dates of creation, revision or deletion"@en, "Fechas de creación, revisión o eliminación"@es, "Dates de création, de révision ou de suppression"@fr, "Datas de produção, revisão ou eliminação"@pt, "Daten der Anlage, Überarbeitung oder Löschung"@de, "Data van creatie, revisie of verwijdering"@nl ;
     skos:scopeNote "ISDIAH 5.6.6; the dates as written, exported as rico:expressedDate of the rico:Date linked by rico:hasModificationDate."@en ;
     skos:definition "When the description was created, revised or deleted."@en .
 
 v:description-sources a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isdiah ;
-    skos:prefLabel "Sources"@en ;
+    skos:prefLabel "Sources"@en, "Fuentes"@es, "Sources"@fr, "Fontes"@pt, "Quellen"@de, "Bronnen"@nl ;
     skos:scopeNote "ISDIAH 5.6.8; exported as rico:generalDescription."@en ;
     skos:definition "The sources used in writing the description."@en .
 
 v:maintenance-notes a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isdiah ;
-    skos:prefLabel "Maintenance notes"@en ;
+    skos:prefLabel "Maintenance notes"@en, "Notas sobre conservación"@es, "Notes sur la conservation"@fr, "Notas de manutenção"@pt, "Anmerkungen zur Bearbeitung"@de, "Onderhoudsaantekeningen"@nl ;
     skos:scopeNote "ISDIAH 5.6.9; exported as rico:generalDescription."@en ;
     skos:definition "Notes on how the description was created and maintained."@en .
 
 v:isdiah a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "ISDIAH"@en ;
+    skos:prefLabel "ISDIAH"@en, "ISDIAH"@es, "ISDIAH"@fr, "ISDIAH"@pt, "ISDIAH"@de, "ISDIAH"@nl ;
     skos:definition "Elements of ISDIAH, the International Standard for Describing Institutions with Archival Holdings (2008), used to describe repositories."@en .
 
 v:isad-g a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "ISAD(G)"@en ;
+    skos:prefLabel "ISAD(G)"@en, "ISAD(G)"@es, "ISAD(G)"@fr, "ISAD(G)"@pt, "ISAD(G)"@de, "ISAD(G)"@nl ;
     skos:definition "Elements of ISAD(G), the General International Standard Archival Description (second edition, 2000), used to describe record sets, records and record parts."@en .
 
 v:title a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isad-g ;
-    skos:prefLabel "Title"@en ;
+    skos:prefLabel "Title"@en, "Título"@es, "Intitulé"@fr, "Título"@pt, "Titel"@de, "Titel"@nl ;
     skos:scopeNote "ISAD(G) 3.1.2; kept as a rico:Title entity of name type authorised, one in each language."@en ;
     skos:definition "The name of the unit of description."@en .
 
 v:dates-expressed a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isad-g ;
-    skos:prefLabel "Dates as written"@en ;
+    skos:prefLabel "Dates as written"@en, "Fechas tal como aparecen escritas"@es, "Dates telles qu'écrites"@fr, "Datas conforme escritas"@pt, "Daten wie geschrieben"@de, "Datums zoals geschreven"@nl ;
     skos:scopeNote "ISAD(G) 3.1.3, the written form, exported as rico:expressedDate; the structured dates are kept separately as rico:Date entities."@en ;
     skos:definition "The dates of the unit as the archivist writes them, such as circa 1902-1950."@en .
 
 v:extent a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isad-g ;
-    skos:prefLabel "Extent and medium"@en ;
+    skos:prefLabel "Extent and medium"@en, "Extensión y soporte"@es, "Importance matérielle et support"@fr, "Dimensão e suporte"@pt, "Umfang und Medium"@de, "Omvang en medium"@nl ;
     skos:scopeNote "ISAD(G) 3.1.5; exported as rico:hasExtent, a rico:RecordResourceExtent whose rico:textualValue is the text (mapping 7.1)."@en ;
     skos:definition "The extent and medium of the unit."@en .
 
 v:creator-history a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isad-g ;
-    skos:prefLabel "Administrative or biographical history"@en ;
+    skos:prefLabel "Administrative or biographical history"@en, "Historia administrativa o biográfica"@es, "Histoire administrative ou biographique"@fr, "Histórico administrativo ou biográfico"@pt, "Verwaltungs- oder Biografische Geschichte"@de, "Administratieve of biografische geschiedenis"@nl ;
     skos:scopeNote "ISAD(G) 3.2.2; exported as rico:history of the creator (rico:hasCreator); the authority record of the creator holds it too."@en ;
     skos:definition "The history of the creator, where it is described with the unit."@en .
 
 v:archival-history a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isad-g ;
-    skos:prefLabel "Archival history"@en ;
+    skos:prefLabel "Archival history"@en, "Historia archivística"@es, "Histoire archivistique"@fr, "Histórico do arquivo"@pt, "Archivalische Geschichte"@de, "Archiefgeschiedenis"@nl ;
     skos:scopeNote "ISAD(G) 3.2.3; exported as rico:history."@en ;
     skos:definition "The custodial history of the unit."@en .
 
 v:acquisition a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isad-g ;
-    skos:prefLabel "Immediate source of acquisition or transfer"@en ;
+    skos:prefLabel "Immediate source of acquisition or transfer"@en, "Fuente inmediata de adquisición o transferencia"@es, "Critères de classement ou mode de classification"@fr, "Fonte imediata de aquisição ou transferência"@pt, "Unmittelbare Erwerbsquelle oder Übertragung"@de, "Onmiddellijke bron van verwerving of overdracht"@nl ;
     skos:scopeNote "ISAD(G) 3.2.4; exported as rico:history, after the archival history; the source becomes a relation once accessions are kept."@en ;
     skos:definition "Where and how the unit came to the repository."@en .
 
 v:scope-and-content a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isad-g ;
-    skos:prefLabel "Scope and content"@en ;
+    skos:prefLabel "Scope and content"@en, "Alcance y contenido"@es, "Présentation du contenu et structure"@fr, "Âmbito e conteúdo"@pt, "Inhalt und Reichweite"@de, "Bereik en inhoud"@nl ;
     skos:scopeNote "ISAD(G) 3.3.1; exported as rico:scopeAndContent."@en ;
     skos:definition "What the unit is about and what it contains."@en .
 
 v:appraisal a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isad-g ;
-    skos:prefLabel "Appraisal, destruction and scheduling"@en ;
+    skos:prefLabel "Appraisal, destruction and scheduling"@en, "Valoración, eliminación y cuadro de clasificación"@es, "Évaluation, élimination et calendrier de conservation"@fr, "Avaliação, eliminação e calendários de classificação"@pt, "Bewertung, Vernichtung und Erschließungsplan"@de, "Selectie, vernietiging en registratie"@nl ;
     skos:scopeNote "ISAD(G) 3.3.2; exported as openricx:hasAppraisalInformation."@en ;
     skos:definition "Appraisal decisions and retention schedules."@en .
 
 v:accruals a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isad-g ;
-    skos:prefLabel "Accruals"@en ;
+    skos:prefLabel "Accruals"@en, "Nuevos ingresos"@es, "Accroissements"@fr, "Incorporações"@pt, "Zuwächse"@de, "Aanvullingen"@nl ;
     skos:scopeNote "ISAD(G) 3.3.3; exported as rico:accruals."@en ;
     skos:definition "Expected additions to the unit."@en .
 
 v:arrangement a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isad-g ;
-    skos:prefLabel "System of arrangement"@en ;
+    skos:prefLabel "System of arrangement"@en, "Sistema de ordenación"@es, "Système de classement"@fr, "Sistema de arrumação"@pt, "Systematik"@de, "Ordesysteem"@nl ;
     skos:scopeNote "ISAD(G) 3.3.4; exported as rico:structure."@en ;
     skos:definition "How the unit is arranged."@en .
 
 v:conditions-governing-access a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isad-g ;
-    skos:prefLabel "Conditions governing access"@en ;
+    skos:prefLabel "Conditions governing access"@en, "Condiciones de acceso"@es, "Conditions d'accès"@fr, "Condições que regem o acesso"@pt, "Zugangsbedingungen"@de, "Voorwaarden voor raadpleging"@nl ;
     skos:scopeNote "ISAD(G) 3.4.1; exported as rico:conditionsOfAccess."@en ;
     skos:definition "The legal or other conditions on access."@en .
 
 v:conditions-governing-reproduction a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isad-g ;
-    skos:prefLabel "Conditions governing reproduction"@en ;
+    skos:prefLabel "Conditions governing reproduction"@en, "Condiciones de reproducción"@es, "Conditions de reproduction"@fr, "Condições que regem a reprodução"@pt, "Reproduktionsbedingungen"@de, "Voorwaarden voor reproductie"@nl ;
     skos:scopeNote "ISAD(G) 3.4.2; exported as rico:conditionsOfUse."@en ;
     skos:definition "The conditions on reproducing the unit."@en .
 
 v:languages-of-material a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isad-g ;
-    skos:prefLabel "Language/scripts of material"@en ;
+    skos:prefLabel "Language/scripts of material"@en, "Idioma y escritura del material"@es, "Langue et écriture des documents"@fr, "Línguas/escritas do material"@pt, "Sprachen/Schriften des Materials"@de, "Talen/schriften van het materiaal"@nl ;
     skos:scopeNote "ISAD(G) 3.4.3; the narrative, exported as rico:note until the languages are linked as rico:Language entities (rico:hasOrHadLanguage)."@en ;
     skos:definition "The languages, scripts and symbol systems the material is written in."@en .
 
 v:physical-characteristics a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isad-g ;
-    skos:prefLabel "Physical characteristics and technical requirements"@en ;
+    skos:prefLabel "Physical characteristics and technical requirements"@en, "Características físicas y requisitos técnicos"@es, "Caractéristiques matérielles et contraintes techniques"@fr, "Características físicas e requisitos técnicos"@pt, "Physische Merkmale und technische Anforderungen"@de, "Fysieke kenmerken en technische vereisten"@nl ;
     skos:scopeNote "ISAD(G) 3.4.4; exported as rico:physicalCharacteristicsNote."@en ;
     skos:definition "Physical conditions or technical needs that affect use."@en .
 
 v:finding-aids-note a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isad-g ;
-    skos:prefLabel "Finding aids"@en ;
+    skos:prefLabel "Finding aids"@en, "Instrumentos de descripción"@es, "Instruments de recherche"@fr, "Instrumentos de descrição"@pt, "Findmittel"@de, "Toegangen"@nl ;
     skos:scopeNote "ISAD(G) 3.4.5; the narrative, exported as rico:note; a finding aid described as a unit is linked by rico:isOrWasDescribedBy."@en ;
     skos:definition "The finding aids that describe the unit."@en .
 
 v:location-of-originals a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isad-g ;
-    skos:prefLabel "Existence and location of originals"@en ;
+    skos:prefLabel "Existence and location of originals"@en, "Existencia y localización de originales"@es, "Existence et localisation des originaux"@fr, "Existência e localização dos originais"@pt, "Existenz und Standort der Originale"@de, "Bestaan en locatie van originalen"@nl ;
     skos:scopeNote "ISAD(G) 3.5.1; the narrative, exported as rico:note; an original described as a unit is linked by rico:hasOriginal."@en ;
     skos:definition "Where the originals are, when the unit is a copy."@en .
 
 v:location-of-copies a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isad-g ;
-    skos:prefLabel "Existence and location of copies"@en ;
+    skos:prefLabel "Existence and location of copies"@en, "Existencia y localización de copias"@es, "Existence et localisation des copies"@fr, "Existência e localização de cópias"@pt, "Existenz und Standort der Kopien"@de, "Bestaan en locatie van kopieën"@nl ;
     skos:scopeNote "ISAD(G) 3.5.2; the narrative, exported as rico:note; a copy described as a unit is linked by rico:hasCopy."@en ;
     skos:definition "Where copies of the unit are."@en .
 
 v:related-units a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isad-g ;
-    skos:prefLabel "Related units of description"@en ;
+    skos:prefLabel "Related units of description"@en, "Unidades de descripción relacionadas"@es, "Unités de description liées"@fr, "Unidades de descrição relacionadas"@pt, "Verwandte Beschreibungseinheiten"@de, "Verwante beschrijvingen"@nl ;
     skos:scopeNote "ISAD(G) 3.5.3; the narrative, exported as rico:note; each related unit is linked by rico:isRecordResourceAssociatedWithRecordResource."@en ;
     skos:definition "Related material held elsewhere or in the same repository."@en .
 
 v:publication-note a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isad-g ;
-    skos:prefLabel "Publication note"@en ;
+    skos:prefLabel "Publication note"@en, "Nota de publicación"@es, "Note de publication"@fr, "Nota de publicação"@pt, "Anmerkung zur Publikation"@de, "Publicatie notitie"@nl ;
     skos:scopeNote "ISAD(G) 3.5.4; exported as openricx:publicationInformation (mapping 7.1)."@en ;
     skos:definition "Publications about or based on the unit."@en .
 
 v:note a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isad-g ;
-    skos:prefLabel "Note"@en ;
+    skos:prefLabel "Note"@en, "Nota"@es, "Note"@fr, "Nota"@pt, "Anmerkung"@de, "Aantekening"@nl ;
     skos:scopeNote "ISAD(G) 3.6.1; exported as rico:generalDescription."@en ;
     skos:definition "Anything that fits no other element."@en .
 
 v:archivists-note a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isad-g ;
-    skos:prefLabel "Archivist's note"@en ;
+    skos:prefLabel "Archivist's note"@en, "Nota del archivista"@es, "Note de l'archiviste"@fr, "Nota do arquivo"@pt, "Anmerkung des Archivariers"@de, "Archivarist's notitie"@nl ;
     skos:scopeNote "ISAD(G) 3.7.1; exported as openricx:descriptiveNote (mapping 7.1)."@en ;
     skos:definition "How the description was prepared and by whom."@en .
 
 v:rules-or-conventions a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isad-g ;
-    skos:prefLabel "Rules or conventions"@en ;
+    skos:prefLabel "Rules or conventions"@en, "Normas o convenciones"@es, "Règles ou conventions"@fr, "Regras ou convenções"@pt, "Regeln oder Konventionen"@de, "Regels of conventies"@nl ;
     skos:scopeNote "ISAD(G) 3.7.2; exported as rico:isOrWasRegulatedBy a rico:Rule."@en ;
     skos:definition "The rules the description follows."@en .
 
 v:dates-of-descriptions a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isad-g ;
-    skos:prefLabel "Dates of descriptions"@en ;
+    skos:prefLabel "Dates of descriptions"@en, "Fechas de la descripción"@es, "Dates de la description"@fr, "Datas da descrição"@pt, "Daten der Beschreibungen"@de, "Datums van beschrijvingen"@nl ;
     skos:scopeNote "ISAD(G) 3.7.3; the dates as written, exported as rico:expressedDate of the rico:Date linked by rico:hasModificationDate."@en ;
     skos:definition "When the description was prepared or revised."@en .
 
 v:place a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Place"@en ;
+    skos:prefLabel "Place"@en, "Lugar"@es, "Lieu"@fr, "Local"@pt, "Ort"@de, "Plaats"@nl ;
     skos:scopeNote "The elements of a place (rico:Place, RiC-CM 1.0). No ICA description standard covers places."@en ;
     skos:definition "The elements a place is described with."@en .
 
 v:place-name a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:place ;
-    skos:prefLabel "Authorised name"@en ;
+    skos:prefLabel "Authorised name"@en, "Nombre autorizado"@es, "Forme autorisée du nom"@fr, "Nome autorizado"@pt, "Autorisierter Name"@de, "Geautoriseerde naam"@nl ;
     skos:scopeNote "Kept as a rico:PlaceName entity of name type authorised, one in each language (rico:hasOrHadPlaceName)."@en ;
     skos:definition "The name by which the place is known in this institution's descriptions."@en .
 
 v:place-parallel-name a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:place ;
-    skos:prefLabel "Parallel name"@en ;
+    skos:prefLabel "Parallel name"@en, "Nombre paralelo"@es, "Forme parallèle du nom"@fr, "Nome paralelo"@pt, "Paralleler Name"@de, "Parallelle naam"@nl ;
     skos:scopeNote "Kept as rico:PlaceName entities of name type parallel."@en ;
     skos:definition "The authorised name in another language or script, one per line."@en .
 
 v:place-other-name a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:place ;
-    skos:prefLabel "Other name"@en ;
+    skos:prefLabel "Other name"@en, "Otro nombre"@es, "Autre forme du nom"@fr, "Outro nome"@pt, "Weiterer Name"@de, "Overige naam"@nl ;
     skos:scopeNote "Kept as rico:PlaceName entities of name type other; the dates each was used are kept with the name."@en ;
     skos:definition "Any other name the place has or had, such as an earlier name, one per line."@en .
 
 v:place-description a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:place ;
-    skos:prefLabel "Description"@en ;
+    skos:prefLabel "Description"@en, "Descripción"@es, "Description"@fr, "Descrição"@pt, "Beschreibung"@de, "Beschrijving"@nl ;
     skos:scopeNote "Exported as rico:generalDescription."@en ;
     skos:definition "General information about the place."@en .
 
 v:place-history a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:place ;
-    skos:prefLabel "History"@en ;
+    skos:prefLabel "History"@en, "Historia"@es, "Histoire"@fr, "Histórico"@pt, "Geschichte"@de, "Geschiedenis"@nl ;
     skos:scopeNote "RiC-CM 1.0.1 RiC-A21. Exported as rico:history, whose domain in RiC-O 1.1 includes rico:Place (from v0.0.161; earlier releases held it back on a mistaken reading of the ontology, corrected in openric/spec#73)."@en ;
     skos:definition "How the place developed over time, such as changes of boundary or jurisdiction."@en .
 
 v:place-location a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:place ;
-    skos:prefLabel "Location"@en ;
+    skos:prefLabel "Location"@en, "Localización"@es, "Localisation"@fr, "Localização"@pt, "Standort"@de, "Lokatie"@nl ;
     skos:scopeNote "RiC-CM 1.0.1 RiC-A27; exported as rico:location, and as openricx:streetAddress in the Authority & Context profile's shape."@en ;
     skos:definition "Where the place is, in words: an address, or a description such as 'on the north bank of the river, east of the bridge'."@en .
 
 v:isaar-cpf a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "ISAAR(CPF)"@en ;
+    skos:prefLabel "ISAAR(CPF)"@en, "ISAAR(CPF)"@es, "ISAAR(CPF)"@fr, "ISAAR(CPF)"@pt, "ISAAR(CPF)"@de, "ISAAR(CPF)"@nl ;
     skos:scopeNote "International Standard Archival Authority Record for Corporate Bodies, Persons and Families, 2nd edition (ICA, 2004)."@en ;
     skos:definition "The elements of an authority record."@en .
 
 v:agent-authorised-name a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isaar-cpf ;
-    skos:prefLabel "Authorised form(s) of name"@en ;
+    skos:prefLabel "Authorised form(s) of name"@en, "Forma(s) autorizada(s) del nombre"@es, "Forme(s) autorisée(s) du nom"@fr, "Forma(s) autorizada(s) do nome"@pt, "Autorisierte Namensform/en"@de, "Geautoriseerde naamvorm(en)"@nl ;
     skos:scopeNote "ISAAR(CPF) 5.1.2; kept as a rico:AgentName entity of name type authorised, one in each language."@en ;
     skos:definition "The standardised name of the entity, with qualifiers such as dates, place or occupation to tell it from others of the same name."@en .
 
 v:agent-parallel-name a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isaar-cpf ;
-    skos:prefLabel "Parallel forms of name"@en ;
+    skos:prefLabel "Parallel forms of name"@en, "Formas paralelas del nombre"@es, "Formes parallèles du nom"@fr, "Formas paralelas do nome"@pt, "Parallele Namensformen"@de, "Parallelle naamvormen"@nl ;
     skos:scopeNote "ISAAR(CPF) 5.1.3; kept as rico:AgentName entities of name type parallel."@en ;
     skos:definition "The authorised form of name in another language or script, one per line."@en .
 
 v:agent-standardised-name a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isaar-cpf ;
-    skos:prefLabel "Standardised forms of name according to other rules"@en ;
+    skos:prefLabel "Standardised forms of name according to other rules"@en, "Formas normalizadas del nombre según otras normas"@es, "Formes normalisées du nom selon d'autres règles"@fr, "Formas normalizadas do nome segundo outras regras"@pt, "Standardisierte Namensformen nach anderen Regeln"@de, "Gestandaardiseerde naamvormen volgens andere regels"@nl ;
     skos:scopeNote "ISAAR(CPF) 5.1.4; kept as rico:AgentName entities of name type standardised."@en ;
     skos:definition "The name as other rules give it, such as those of another agency, one per line."@en .
 
 v:agent-other-name a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isaar-cpf ;
-    skos:prefLabel "Other forms of name"@en ;
+    skos:prefLabel "Other forms of name"@en, "Otras formas del nombre"@es, "Autres formes du nom"@fr, "Outras formas do nome"@pt, "Andere Namensformen"@de, "Overige naamvormen"@nl ;
     skos:scopeNote "ISAAR(CPF) 5.1.5; kept as rico:AgentName entities of name type other; the dates each was used are kept with the name."@en ;
     skos:definition "Any other name the entity is or was known by, such as a maiden name, a pseudonym or an earlier name of a corporate body, one per line."@en .
 
 v:agent-dates-of-existence a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isaar-cpf ;
-    skos:prefLabel "Dates of existence"@en ;
+    skos:prefLabel "Dates of existence"@en, "Fechas de existencia"@es, "Dates d'existence"@fr, "Datas de existência"@pt, "Daten des Bestehens"@de, "Bestaansperiode"@nl ;
     skos:scopeNote "ISAAR(CPF) 5.2.1; the dates as written, exported as rico:expressedDate; the normalised existence, birth and death dates are rico:Date entities of the agent."@en ;
     skos:definition "When the entity existed: birth and death, or establishment and dissolution."@en .
 
 v:agent-history a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isaar-cpf ;
-    skos:prefLabel "History"@en ;
+    skos:prefLabel "History"@en, "Historia"@es, "Histoire"@fr, "Histórico"@pt, "Geschichte"@de, "Geschiedenis"@nl ;
     skos:scopeNote "ISAAR(CPF) 5.2.2; exported as rico:history."@en ;
     skos:definition "The main events, activities, achievements and roles of the entity in its life or existence."@en .
 
 v:agent-places a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isaar-cpf ;
-    skos:prefLabel "Places"@en ;
+    skos:prefLabel "Places"@en, "Lugares"@es, "Lieux"@fr, "Locais"@pt, "Orte"@de, "Plaatsen"@nl ;
     skos:scopeNote "ISAAR(CPF) 5.2.3; the narrative; each place is a rico:PlaceRelation to a rico:Place. Exported as rico:note."@en ;
     skos:definition "The places and jurisdictions the entity was based in, lived in or connected with, and when."@en .
 
 v:agent-legal-status a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isaar-cpf ;
-    skos:prefLabel "Legal status"@en ;
+    skos:prefLabel "Legal status"@en, "Estatus legal"@es, "Statut juridique"@fr, "Estatuto legal"@pt, "Rechtlicher Status"@de, "Juridische status"@nl ;
     skos:scopeNote "ISAAR(CPF) 5.2.4; the narrative; each legal status is a relation to a legal-status concept (rico:hasOrHadLegalStatus). Exported as rico:note."@en ;
     skos:definition "The legal status of a corporate body, with the dates it held."@en .
 
 v:agent-functions a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isaar-cpf ;
-    skos:prefLabel "Functions, occupations and activities"@en ;
+    skos:prefLabel "Functions, occupations and activities"@en, "Funciones, ocupaciones y actividades"@es, "Fonctions, métiers et activités"@fr, "Funções, ocupações e atividades"@pt, "Funktionen, Berufe und Aktivitäten"@de, "Functies, beroepen en activiteiten"@nl ;
     skos:scopeNote "ISAAR(CPF) 5.2.5; the narrative; a person's occupations are relations to occupation types (rico:hasOrHadOccupationOfType, openricx:Occupation). Exported as rico:note."@en ;
     skos:definition "What the entity did: its functions, occupations and activities, with their dates."@en .
 
 v:agent-mandates a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isaar-cpf ;
-    skos:prefLabel "Mandates or sources of authority"@en ;
+    skos:prefLabel "Mandates or sources of authority"@en, "Mandatos o fuentes de autoridad"@es, "Mandats ou sources d'autorité"@fr, "Mandatos ou fontes de autoridade"@pt, "Mandate oder Quellen der Autorität"@de, "Mandaten of bronnen van gezag"@nl ;
     skos:scopeNote "ISAAR(CPF) 5.2.6; exported as rico:authorizingMandate."@en ;
     skos:definition "The documents, laws or other sources of the entity's power, functions and responsibilities."@en .
 
 v:agent-internal-structure a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isaar-cpf ;
-    skos:prefLabel "Internal structures or genealogy"@en ;
+    skos:prefLabel "Internal structures or genealogy"@en, "Estructuras internas o genealogía"@es, "Structures internes ou généalogie"@fr, "Estruturas internas ou genealogia"@pt, "Interne Strukturen oder Genealogie"@de, "Interne structuren of genealogie"@nl ;
     skos:scopeNote "ISAAR(CPF) 5.2.7; exported as openricx:hasInternalStructure."@en ;
     skos:definition "The internal structure of a corporate body, or the genealogy of a family."@en .
 
 v:agent-general-context a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isaar-cpf ;
-    skos:prefLabel "General context"@en ;
+    skos:prefLabel "General context"@en, "Contexto general"@es, "Contexte général"@fr, "Contexto geral"@pt, "Allgemeiner Kontext"@de, "Algemene context"@nl ;
     skos:scopeNote "ISAAR(CPF) 5.2.8; exported as openricx:generalContext."@en ;
     skos:definition "The social, cultural, economic, political or historical context the entity lived or worked in."@en .
 
 v:agent-institution-identifiers a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isaar-cpf ;
-    skos:prefLabel "Institution identifiers"@en ;
+    skos:prefLabel "Institution identifiers"@en, "Identificadores de la institución"@es, "Identifiants de l'institution"@fr, "Identificadores da entidade"@pt, "Institutionskennungen"@de, "Instellingsidentificaties"@nl ;
     skos:scopeNote "ISAAR(CPF) 5.4.2; description control, exported as rico:note of the agent's authority record (a rico:Record, its documentary form Authority record); the maintaining repository is kept as a link, the record's rico:hasOrHadHolder."@en ;
     skos:definition "The agency or agencies responsible for the authority record."@en .
 
 v:agent-rules-conventions a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isaar-cpf ;
-    skos:prefLabel "Rules or conventions"@en ;
+    skos:prefLabel "Rules or conventions"@en, "Normas o convenciones"@es, "Règles ou conventions"@fr, "Regras ou convenções"@pt, "Regeln oder Konventionen"@de, "Regels of conventies"@nl ;
     skos:scopeNote "ISAAR(CPF) 5.4.3; description control, exported as rico:isOrWasRegulatedBy a rico:Rule, of the agent's authority record (a rico:Record) and of the activity of describing it."@en ;
     skos:definition "The national or international conventions or rules the authority record follows."@en .
 
 v:agent-description-dates a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isaar-cpf ;
-    skos:prefLabel "Dates of creation, revision or deletion"@en ;
+    skos:prefLabel "Dates of creation, revision or deletion"@en, "Fechas de creación, revisión o supresión"@es, "Dates de création, de révision ou de suppression"@fr, "Datas de criação, revisão ou eliminação"@pt, "Daten der Anlage, Überarbeitung oder Löschung"@de, "Datums van aanmaak, revisie of verwijdering"@nl ;
     skos:scopeNote "ISAAR(CPF) 5.4.6; description control, the dates as written, exported as rico:expressedDate of the rico:Date linked by rico:hasModificationDate from the agent's authority record (a rico:Record)."@en ;
     skos:definition "When the authority record was prepared, revised or deleted."@en .
 
 v:agent-languages-scripts a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isaar-cpf ;
-    skos:prefLabel "Languages and scripts"@en ;
+    skos:prefLabel "Languages and scripts"@en, "Idiomas y escrituras"@es, "Langues et écritures"@fr, "Línguas e escritas"@pt, "Sprachen und Schriftsysteme"@de, "Talen en schriftsystemen"@nl ;
     skos:scopeNote "ISAAR(CPF) 5.4.7; description control, exported as rico:note of the agent's authority record (a rico:Record) until the languages are linked as rico:Language entities (rico:hasOrHadLanguage)."@en ;
     skos:definition "The languages and scripts the authority record is written in."@en .
 
 v:agent-sources a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isaar-cpf ;
-    skos:prefLabel "Sources"@en ;
+    skos:prefLabel "Sources"@en, "Fuentes"@es, "Sources"@fr, "Fontes"@pt, "Quellen"@de, "Bronnen"@nl ;
     skos:scopeNote "ISAAR(CPF) 5.4.8; description control, exported as rico:note of the agent's authority record (a rico:Record)."@en ;
     skos:definition "The sources consulted in writing the authority record."@en .
 
 v:agent-maintenance-notes a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isaar-cpf ;
-    skos:prefLabel "Maintenance notes"@en ;
+    skos:prefLabel "Maintenance notes"@en, "Notas de mantenimiento"@es, "Notes sur la maintenance"@fr, "Notas de manutenção"@pt, "Anmerkungen zur Bearbeitung"@de, "Onderhoudsuitingenoot"@nl ;
     skos:scopeNote "ISAAR(CPF) 5.4.9; description control, exported as rico:note of the agent's authority record (a rico:Record)."@en ;
     skos:definition "Notes on how the authority record was made and changed."@en .
 
 v:activity a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Activity"@en ;
+    skos:prefLabel "Activity"@en, "Actividad"@es, "Activité"@fr, "Atividade"@pt, "Aktivität"@de, "Activiteit"@nl ;
     skos:scopeNote "The elements of an activity (rico:Activity, RiC-CM 1.0), numbered after ISDF where ISDF has the element."@en ;
     skos:definition "The elements an activity is described with."@en .
 
 v:activity-name a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:activity ;
-    skos:prefLabel "Authorised name"@en ;
+    skos:prefLabel "Authorised name"@en, "Nombre autorizado"@es, "Forme autorisée du nom"@fr, "Nome autorizado"@pt, "Autorisierter Name"@de, "Geautoriseerde naam"@nl ;
     skos:scopeNote "ISDF 5.1.2; kept as a rico:Name entity of name type authorised, one in each language (rico:hasOrHadName)."@en ;
     skos:definition "The name by which the activity is known in this institution's descriptions."@en .
 
 v:activity-parallel-name a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:activity ;
-    skos:prefLabel "Parallel forms of name"@en ;
+    skos:prefLabel "Parallel forms of name"@en, "Formas paralelas del nombre"@es, "Formes parallèles du nom"@fr, "Formas paralelas do nome"@pt, "Parallele Namensformen"@de, "Parallelle naamvormen"@nl ;
     skos:scopeNote "ISDF 5.1.3; kept as rico:Name entities of name type parallel."@en ;
     skos:definition "The name of the activity in another language."@en .
 
 v:activity-other-name a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:activity ;
-    skos:prefLabel "Other forms of name"@en ;
+    skos:prefLabel "Other forms of name"@en, "Otras formas del nombre"@es, "Autres formes du nom"@fr, "Outras formas do nome"@pt, "Andere Namensformen"@de, "Overige naamvormen"@nl ;
     skos:scopeNote "ISDF 5.1.4; kept as rico:Name entities of name type other."@en ;
     skos:definition "Any other name by which the activity is known."@en .
 
 v:activity-description a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:activity ;
-    skos:prefLabel "Description"@en ;
+    skos:prefLabel "Description"@en, "Descripción"@es, "Description"@fr, "Descrição"@pt, "Beschreibung"@de, "Beschrijving"@nl ;
     skos:scopeNote "ISDF 5.2.2; exported as rico:generalDescription."@en ;
     skos:definition "What the activity was or is: its purpose, and what it involved."@en .
 
 v:activity-history a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:activity ;
-    skos:prefLabel "History"@en ;
+    skos:prefLabel "History"@en, "Historia"@es, "Histoire"@fr, "Histórico"@pt, "Geschichte"@de, "Geschiedenis"@nl ;
     skos:scopeNote "ISDF 5.2.3; exported as rico:history."@en ;
     skos:definition "How the activity came about and developed."@en .
 
 v:activity-legislation a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:activity ;
-    skos:prefLabel "Legislation"@en ;
+    skos:prefLabel "Legislation"@en, "Legislación"@es, "Législation"@fr, "Legislação"@pt, "Gesetzgebung"@de, "Wet- en regelgeving"@nl ;
     skos:scopeNote "ISDF 5.2.4; exported as rico:isOrWasRegulatedBy a rico:Rule."@en ;
     skos:definition "The laws, regulations or other rules the activity followed."@en .
 
 v:instantiation a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Instantiation"@en ;
+    skos:prefLabel "Instantiation"@en, "Instanciación"@es, "Instanciation"@fr, "Instanciação"@pt, "Instantiierung"@de, "Instantiatie"@nl ;
     skos:scopeNote "The elements of an instantiation (rico:Instantiation, RiC-CM 1.0): one carrier of a unit of description, such as a digital file or a paper copy. No ICA description standard covers instantiations."@en ;
     skos:definition "The elements an instantiation is described with."@en .
 
 v:instantiation-title a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:instantiation ;
-    skos:prefLabel "Title"@en ;
+    skos:prefLabel "Title"@en, "Título"@es, "Intitulé"@fr, "Título"@pt, "Titel"@de, "Titel"@nl ;
     skos:scopeNote "Kept as a rico:Title entity of name type authorised, one in each language; RiC-O 1.1 gives an instantiation a rico:title."@en ;
     skos:definition "The name of this carrier of the unit, such as the scan of the minute book."@en .
 
 v:instantiation-description a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:instantiation ;
-    skos:prefLabel "Description"@en ;
+    skos:prefLabel "Description"@en, "Descripción"@es, "Description"@fr, "Descrição"@pt, "Beschreibung"@de, "Beschrijving"@nl ;
     skos:scopeNote "Exported as rico:generalDescription."@en ;
     skos:definition "What this instantiation is and how it came to be."@en .
 
 v:instantiation-production-technique a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:instantiation ;
-    skos:prefLabel "Production technique"@en ;
+    skos:prefLabel "Production technique"@en, "Técnica de producción"@es, "Production technique"@fr, "Técnica de produção"@pt, "Herstellungstechnik"@de, "Vervaardigingstechniek"@nl ;
     skos:scopeNote "Exported as rico:productionTechnique."@en ;
     skos:definition "How the information was put on the carrier, such as a 600 dpi colour scan."@en .
 
 v:instantiation-physical-characteristics a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:instantiation ;
-    skos:prefLabel "Physical characteristics"@en ;
+    skos:prefLabel "Physical characteristics"@en, "Características físicas"@es, "Caractéristiques matérielles"@fr, "Características físicas"@pt, "Physische Merkmale"@de, "Fysieke kenmerken"@nl ;
     skos:scopeNote "Exported as rico:physicalCharacteristicsNote."@en ;
     skos:definition "The physical features, completeness or condition of the carrier."@en .
 
 v:instantiation-quality a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:instantiation ;
-    skos:prefLabel "Quality of representation"@en ;
+    skos:prefLabel "Quality of representation"@en, "Calidad de la representación"@es, "Qualité de la représentation"@fr, "Qualidade da representação"@pt, "Darstellungsqualität"@de, "Kwaliteit van weergave"@nl ;
     skos:scopeNote "Exported as rico:qualityOfRepresentationNote."@en ;
     skos:definition "What affects how well the content can be recovered from it, such as missing pages in the scan."@en .
 
 v:instantiation-conditions-of-access a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:instantiation ;
-    skos:prefLabel "Conditions of access"@en ;
+    skos:prefLabel "Conditions of access"@en, "Condiciones de acceso"@es, "Conditions d'accès"@fr, "Condições de acesso"@pt, "Zugangsbedingungen"@de, "Raadpleegvoorwaarden"@nl ;
     skos:scopeNote "Exported as rico:conditionsOfAccess."@en ;
     skos:definition "Terms affecting who may see this carrier, beside its availability."@en .
 
 v:instantiation-rights a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:instantiation ;
-    skos:prefLabel "Rights and conditions of use"@en ;
+    skos:prefLabel "Rights and conditions of use"@en, "Derechos y condiciones de uso"@es, "Droits et conditions de reproduction"@fr, "Direitos e condições de utilização"@pt, "Rechte und Nutzungsbedingungen"@de, "Rechten en gebruiksvoorwaarden"@nl ;
     skos:scopeNote "Exported as rico:conditionsOfUse."@en ;
     skos:definition "The rights in this carrier and the terms of its use, such as a licence."@en .
 
 v:instantiation-transcript a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:instantiation ;
-    skos:prefLabel "Transcript"@en ;
+    skos:prefLabel "Transcript"@en, "Transcripción"@es, "Transcription"@fr, "Transcrição"@pt, "Transkription"@de, "Transcriptie"@nl ;
     skos:scopeNote "Kept as openricx:transcript, proposed in openric/spec#65: RiC-O 1.1 has no property for the text of an instantiation, so it is not exported until the extension ontology defines one. The text read from the carrier, such as an OCR or a transcription accepted from a proposal (ADR 0007); Heratio's transcript property of a digital object."@en ;
     skos:definition "The text of this carrier, as read from it."@en .
 
 v:instantiation-alt-text a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:instantiation ;
-    skos:prefLabel "Alternative text"@en ;
+    skos:prefLabel "Alternative text"@en, "Texto alternativo"@es, "Texte alternatif"@fr, "Texto alternativo"@pt, "Alternativtext"@de, "Alternatief"@nl ;
     skos:scopeNote "Kept as openricx:alternativeText, proposed in openric/spec#66: RiC-O 1.1 has no property for it, so it is not exported in RiC until the extension ontology defines one. Written by staff, never by a model (WCAG 2.1 success criterion 1.1.1); shown as the image's alternative text in the catalogue and the viewer. Heratio's image_alt_text (ahg-core) and PSIS's ahgAccessibilityPlugin."@en ;
     skos:definition "What the image shows, said in words for those who cannot see it, such as the council on the town hall steps."@en .
 
 v:container a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Container"@en ;
+    skos:prefLabel "Container"@en, "Contenedor"@es, "Contenant"@fr, "Unidade de instalação"@pt, "Behälter"@de, "Container"@nl ;
     skos:scopeNote "The elements of a container (openricx:Container, extension ontology 1.6.0). No ICA description standard covers containers."@en ;
     skos:definition "The elements a storage container is described with."@en .
 
 v:container-name a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:container ;
-    skos:prefLabel "Name"@en ;
+    skos:prefLabel "Name"@en, "Nombre"@es, "Nom"@fr, "Nome"@pt, "Name"@de, "Naam"@nl ;
     skos:scopeNote "Kept as a rico:Name entity of name type authorised, one in each language (rico:hasOrHadName)."@en ;
     skos:definition "What the container is called on its label and in finding aids, such as Box 12."@en .
 
 v:container-other-name a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:container ;
-    skos:prefLabel "Other name"@en ;
+    skos:prefLabel "Other name"@en, "Otro nombre"@es, "Autre nom"@fr, "Outro nome"@pt, "Anderer Name"@de, "Andere naam"@nl ;
     skos:scopeNote "Kept as rico:Name entities of name type other."@en ;
     skos:definition "Any other name the container has or had, such as an earlier box number, one per line."@en .
 
 v:container-description a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:container ;
-    skos:prefLabel "Description"@en ;
+    skos:prefLabel "Description"@en, "Descripción"@es, "Description"@fr, "Descrição"@pt, "Beschreibung"@de, "Beschrijving"@nl ;
     skos:scopeNote "Exported as rico:generalDescription."@en ;
     skos:definition "What the container is and holds, in general."@en .
 
 v:container-access a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:container ;
-    skos:prefLabel "Who may open it"@en ;
+    skos:prefLabel "Who may open it"@en, "Quién puede abrirlo"@es, "Personnes autorisées à consulter"@fr, "Quem pode abri-lo"@pt, "Wer darf es öffnen"@de, "Wie mag het openen"@nl ;
     skos:scopeNote "Exported as rico:note: a statement on one feature of the container, who may open it. Who may read the records is decided by their own conditions and permissions, not by this."@en ;
     skos:definition "Keys, registers and who may open the container."@en .
 
 v:container-location-as-written a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:container ;
-    skos:prefLabel "Location as written"@en ;
+    skos:prefLabel "Location as written"@en, "Localización tal como se escribe"@es, "Localisation telle qu'inscrite"@fr, "Localização conforme escrito"@pt, "Standort wie geschrieben"@de, "Plaats zoals vermeld"@nl ;
     skos:scopeNote "Exported as rico:note. AtoM keeps a physical object location as free text; it is kept here as written, not made into places."@en ;
     skos:definition "The location as an earlier system wrote it, such as Floor 1, before the container was placed in a storage place."@en .
 
 v:container-note a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:container ;
-    skos:prefLabel "Note"@en ;
+    skos:prefLabel "Note"@en, "Notas"@es, "Note"@fr, "Nota"@pt, "Anmerkung"@de, "Aantekening"@nl ;
     skos:scopeNote "Exported as rico:note."@en ;
     skos:definition "Anything else about the container."@en .
 
 v:alternate-title a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isad-g ;
-    skos:prefLabel "Alternate title"@en ;
+    skos:prefLabel "Alternate title"@en, "Título alternativo"@es, "Autre intitulé"@fr, "Título alternativo"@pt, "Alternativer Titel"@de, "Alternatieve titel"@nl ;
     skos:scopeNote "ISAD(G) 3.1.2, AtoM's alternate title beside the title proper; kept as a name of the other type and exported as rico:hasOrHadTitle a rico:Title."@en ;
     skos:definition "Another title the unit is known by, such as a parallel or former title."@en .
 
 v:edition a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isad-g ;
-    skos:prefLabel "Edition"@en ;
+    skos:prefLabel "Edition"@en, "Edición"@es, "Édition"@fr, "Edição"@pt, "Edition"@de, "Editie"@nl ;
     skos:scopeNote "ISAD(G) 3.1, AtoM's edition statement (RAD 1.2, DACS); exported as rico:generalDescription."@en ;
     skos:definition "The edition of a published unit, as the unit states it."@en .
 
 v:languages-of-material-codes a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isad-g ;
-    skos:prefLabel "Language(s) of material"@en ;
+    skos:prefLabel "Language(s) of material"@en, "Idioma(s) del material"@es, "Langue(s) du document"@fr, "Língua(s) do documento"@pt, "Sprache(n) des Materials"@de, "Taal van het materiaal"@nl ;
     skos:scopeNote "ISAD(G) 3.4.3, AtoM's languages of material from ISO 639; ISO codes, named in each interface language; exported as rico:hasOrHadLanguage."@en ;
     skos:definition "The languages the unit is written in, chosen from ISO 639."@en .
 
 v:scripts-of-material-codes a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isad-g ;
-    skos:prefLabel "Script(s) of material"@en ;
+    skos:prefLabel "Script(s) of material"@en, "Sistema(s) de escritura del material"@es, "Système(s) d'écriture du document"@fr, "Sistema(s) de escrita do documento"@pt, "Schrift(en) des Materials"@de, "Schrijfstelsel van het materiaal"@nl ;
     skos:scopeNote "ISAD(G) 3.4.3, AtoM's scripts of material from ISO 15924; ISO codes, named in each interface language; exported as rico:generalDescription."@en ;
     skos:definition "The scripts the unit is written in, chosen from ISO 15924."@en .
 
 v:institution-identifier a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isad-g ;
-    skos:prefLabel "Institution identifier"@en ;
+    skos:prefLabel "Institution identifier"@en, "Identificador de la institución"@es, "Identifiant de l'institution"@fr, "Identificador da entidade"@pt, "Identifikator der Einrichtung"@de, "Instellingsidentificatie"@nl ;
     skos:scopeNote "ISAD(G) 3.7, AtoM's institution identifier in the control area; exported as rico:generalDescription."@en ;
     skos:definition "The institution responsible for the description, by its code or name."@en .
 
 v:languages-of-description a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isad-g ;
-    skos:prefLabel "Language(s) of description"@en ;
+    skos:prefLabel "Language(s) of description"@en, "Idioma(s) de la descripción"@es, "Langue(s) de la description"@fr, "Língua(s) da descrição"@pt, "Sprache(n) der Beschreibung"@de, "Taal van de beschrijving"@nl ;
     skos:scopeNote "ISAD(G) 3.7, AtoM's languages of description from ISO 639; ISO codes; exported as rico:generalDescription."@en ;
     skos:definition "The languages the description is written in."@en .
 
 v:scripts-of-description a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isad-g ;
-    skos:prefLabel "Script(s) of description"@en ;
+    skos:prefLabel "Script(s) of description"@en, "Sistema(s) de escritura de la descripción"@es, "Système(s) d'écriture de la description"@fr, "Sistema(s) de escrita da descrição"@pt, "Schrift(en) der Beschreibung"@de, "Schrijfstelsel van de beschrijving"@nl ;
     skos:scopeNote "ISAD(G) 3.7, AtoM's scripts of description from ISO 15924; ISO codes; exported as rico:generalDescription."@en ;
     skos:definition "The scripts the description is written in."@en .
 
 v:sources-of-description a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isad-g ;
-    skos:prefLabel "Sources"@en ;
+    skos:prefLabel "Sources"@en, "Fuentes"@es, "Sources"@fr, "Fontes"@pt, "Quellen"@de, "Bronnen"@nl ;
     skos:scopeNote "ISAD(G) 3.7, AtoM's sources in the control area; exported as openricx:descriptiveNote."@en ;
     skos:definition "The sources the description was prepared from."@en .
 
 v:repository-institution-identifier a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isdiah ;
-    skos:prefLabel "Institution identifier"@en ;
+    skos:prefLabel "Institution identifier"@en, "Identificador de la institución"@es, "Identifiant de l'institution"@fr, "Identificador da entidade"@pt, "Identifikator der Einrichtung"@de, "Instellingsidentificatie"@nl ;
     skos:scopeNote "ISDIAH 5.6.2; exported as rico:generalDescription."@en ;
     skos:definition "The institution responsible for the description, by its code or name."@en .
 
 v:repository-languages a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isdiah ;
-    skos:prefLabel "Language(s)"@en ;
+    skos:prefLabel "Language(s)"@en, "Idioma(s)"@es, "Langue(s)"@fr, "Língua(s)"@pt, "Sprache(n)"@de, "Taal"@nl ;
     skos:scopeNote "ISDIAH 5.6.7, languages of the description from ISO 639; ISO codes; exported as rico:generalDescription."@en ;
     skos:definition "The languages the description is written in."@en .
 
 v:repository-scripts a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isdiah ;
-    skos:prefLabel "Script(s)"@en ;
+    skos:prefLabel "Script(s)"@en, "Sistema(s) de escritura"@es, "Système(s) d'écriture"@fr, "Sistema(s) de escrita"@pt, "Schrift(en)"@de, "Schrijfstelsel"@nl ;
     skos:scopeNote "ISDIAH 5.6.7, scripts of the description from ISO 15924; ISO codes; exported as rico:generalDescription."@en ;
     skos:definition "The scripts the description is written in."@en .
 
 v:geographic-subregion a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isdiah ;
-    skos:prefLabel "Geographic subregion"@en ;
+    skos:prefLabel "Geographic subregion"@en, "Subregión geográfica"@es, "Sous-région géographique"@fr, "Sub-região geográfica"@pt, "Geografische Teilregion"@de, "Geografisch subgebied"@nl ;
     skos:scopeNote "AtoM's geographic subregion access point of a repository; exported as rico:generalDescription."@en ;
     skos:definition "The geographic subregion the repository serves or lies in."@en .
 
 v:thematic-area a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isdiah ;
-    skos:prefLabel "Thematic area"@en ;
+    skos:prefLabel "Thematic area"@en, "Área temática"@es, "Domaine thématique"@fr, "Área temática"@pt, "Thematischer Bereich"@de, "Thatisch gebied"@nl ;
     skos:scopeNote "AtoM's thematic area access point of a repository; exported as rico:generalDescription."@en ;
     skos:definition "The subjects the repository's holdings centre on."@en .
 
 v:agent-languages a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isaar-cpf ;
-    skos:prefLabel "Language(s)"@en ;
+    skos:prefLabel "Language(s)"@en, "Idioma(s)"@es, "Langue(s)"@fr, "Língua(s)"@pt, "Sprache(n)"@de, "Taal"@nl ;
     skos:scopeNote "ISAAR(CPF) 5.4.7, languages of the description from ISO 639; ISO codes; exported as rico:generalDescription."@en ;
     skos:definition "The languages the description is written in."@en .
 
 v:agent-scripts a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isaar-cpf ;
-    skos:prefLabel "Script(s)"@en ;
+    skos:prefLabel "Script(s)"@en, "Sistema(s) de escritura"@es, "Système(s) d'écriture"@fr, "Sistema(s) de escrita"@pt, "Schrift(en)"@de, "Schrijfstelsel"@nl ;
     skos:scopeNote "ISAAR(CPF) 5.4.7, scripts of the description from ISO 15924; ISO codes; exported as rico:generalDescription."@en ;
     skos:definition "The scripts the description is written in."@en .
 
 v:activity-classification a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:activity ;
-    skos:prefLabel "Classification"@en ;
+    skos:prefLabel "Classification"@en, "Clasificación"@es, "Cotation"@fr, "Classificação"@pt, "Klassifikation"@de, "Classificatie"@nl ;
     skos:scopeNote "ISDF 5.1.5; exported as rico:generalDescription."@en ;
     skos:definition "Where the function sits in the institution's classification scheme."@en .
 
 v:activity-institution-identifier a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:activity ;
-    skos:prefLabel "Institution identifiers"@en ;
+    skos:prefLabel "Institution identifiers"@en, "Identificadores de la institución"@es, "Identifiants de l'institution"@fr, "Identificadores da entidade"@pt, "Identifikatoren der Einrichtung"@de, "Instellingsidentificaties"@nl ;
     skos:scopeNote "ISDF 5.4.2; exported as rico:generalDescription."@en ;
     skos:definition "The institution responsible for the description, by its code or name."@en .
 
 v:activity-rules-conventions a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:activity ;
-    skos:prefLabel "Rules and/or conventions used"@en ;
+    skos:prefLabel "Rules and/or conventions used"@en, "Normas y/o convenciones utilizadas"@es, "Règles et/ou conventions utilisées"@fr, "Regras e/ou convenções utilizadas"@pt, "Verwendete Regeln und/oder Konventionen"@de, "Gebruikte regels en/of afspraken"@nl ;
     skos:scopeNote "ISDF 5.4.3; exported as rico:isOrWasRegulatedBy a rico:Rule."@en ;
     skos:definition "The rules the description follows."@en .
 
 v:activity-description-dates a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:activity ;
-    skos:prefLabel "Dates of creation, revision or deletion"@en ;
+    skos:prefLabel "Dates of creation, revision or deletion"@en, "Fechas de creación, revisión o eliminación"@es, "Dates de création, de révision ou de suppression"@fr, "Datas de produção, revisão ou eliminação"@pt, "Daten der Anlage, Überarbeitung oder Löschung"@de, "Data van creatie, revisie of vernietiging"@nl ;
     skos:scopeNote "ISDF 5.4.6; exported as rico:generalDescription."@en ;
     skos:definition "When the description was made, revised or deleted."@en .
 
 v:activity-languages a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:activity ;
-    skos:prefLabel "Language(s)"@en ;
+    skos:prefLabel "Language(s)"@en, "Idioma(s)"@es, "Langue(s)"@fr, "Língua(s)"@pt, "Sprache(n)"@de, "Taal"@nl ;
     skos:scopeNote "ISDF 5.4.7, languages of the description from ISO 639; ISO codes; exported as rico:generalDescription."@en ;
     skos:definition "The languages the description is written in."@en .
 
 v:activity-scripts a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:activity ;
-    skos:prefLabel "Script(s)"@en ;
+    skos:prefLabel "Script(s)"@en, "Sistema(s) de escritura"@es, "Système(s) d'écriture"@fr, "Sistema(s) de escrita"@pt, "Schrift(en)"@de, "Schrijfstelsel"@nl ;
     skos:scopeNote "ISDF 5.4.7, scripts of the description from ISO 15924; ISO codes; exported as rico:generalDescription."@en ;
     skos:definition "The scripts the description is written in."@en .
 
 v:activity-sources a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:activity ;
-    skos:prefLabel "Sources"@en ;
+    skos:prefLabel "Sources"@en, "Fuentes"@es, "Sources"@fr, "Fontes"@pt, "Quellen"@de, "Bronnen"@nl ;
     skos:scopeNote "ISDF 5.4.8; exported as openricx:descriptiveNote."@en ;
     skos:definition "The sources the description was prepared from."@en .
 
 v:activity-maintenance-notes a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:activity ;
-    skos:prefLabel "Maintenance notes"@en ;
+    skos:prefLabel "Maintenance notes"@en, "Notas sobre conservación"@es, "Notes sur la maintenance"@fr, "Notas de manutenção"@pt, "Anmerkungen zur Bearbeitung"@de, "Onderhoudsaantekeningen"@nl ;
     skos:scopeNote "ISDF 5.4.9; exported as rico:generalDescription."@en ;
     skos:definition "Notes on how the description was created and maintained."@en .
 
 v:other-standards a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Other description standards"@en ;
+    skos:prefLabel "Other description standards"@en, "Otros estándares de descripción"@es, "Autres normes de description"@fr, "Outros esquemas de descrição"@pt, "Andere Beschreibungsstandards"@de, "Andere beschrijvingsnormen"@nl ;
     skos:scopeNote "Elements of an archival description (rico:RecordResource) that DACS, RAD or MODS have and ISAD(G) does not, as AtoM's and Heratio's templates keep them; shown only where the description's display standard has them (display-element vocabulary)."@en ;
     skos:definition "Elements of the other display standards."@en .
 
 v:technical-access a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:other-standards ;
-    skos:prefLabel "Technical access"@en ;
+    skos:prefLabel "Technical access"@en, "Acceso técnico"@es, "Accès technique"@fr, "Acesso técnico"@pt, "Technischer Zugang"@de, "Technische toegang"@nl ;
     skos:scopeNote "DACS 4.3, Heratio's technicalAccess; exported as rico:generalDescription."@en ;
     skos:definition "Information about any special equipment required to view or access the material."@en .
 
 v:other-title-information a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:other-standards ;
-    skos:prefLabel "Other title information"@en ;
+    skos:prefLabel "Other title information"@en, "Información complementaria del título"@es, "Mention complémentaire du titre"@fr, "Outra informação de título"@pt, "Weitere Titelangaben"@de, "Overige titelinformatie"@nl ;
     skos:scopeNote "RAD 1.1E, AtoM's otherTitleInformation; exported as rico:generalDescription."@en ;
     skos:definition "A subtitle or other words that complete the title proper."@en .
 
 v:title-statement-of-responsibility a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:other-standards ;
-    skos:prefLabel "Statements of responsibility"@en ;
+    skos:prefLabel "Statements of responsibility"@en, "Menciones de responsabilidad"@es, "Mention de responsabilité"@fr, "Menções de responsabilidade"@pt, "Verantwortlichkeitsangaben"@de, "Verantwoordingsvermelding"@nl ;
     skos:scopeNote "RAD 1.1F, AtoM's titleStatementOfResponsibility; exported as rico:generalDescription."@en ;
     skos:definition "Who is responsible for the intellectual content of the unit, as the title shows it."@en .
 
 v:edition-statement-of-responsibility a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:other-standards ;
-    skos:prefLabel "Statements of responsibility relating to the edition"@en ;
+    skos:prefLabel "Statements of responsibility relating to the edition"@en, "Menciones de responsabilidad relativas a la edición"@es, "Mention de responsabilité relative à l'édition"@fr, "Menções de responsabilidade relativas à edição"@pt, "Verantwortlichkeitsangaben zur Edition"@de, "Verantwoordingsvermelding met betrekking tot de editie"@nl ;
     skos:scopeNote "RAD 1.2C, AtoM's editionStatementOfResponsibility; exported as rico:generalDescription."@en ;
     skos:definition "Who is responsible for the edition."@en .
 
 v:statement-of-scale-cartographic a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:other-standards ;
-    skos:prefLabel "Statement of scale (cartographic)"@en ;
+    skos:prefLabel "Statement of scale (cartographic)"@en, "Indicación de escala (cartográfica)"@es, "Mention d'échelle (cartographique)"@fr, "Declaração de escala (cartográfica)"@pt, "Maßstabsangabe (kartografisch)"@de, "Schaalvermelding (cartografisch)"@nl ;
     skos:scopeNote "RAD 5.3B, AtoM's statementOfScaleCartographic; exported as rico:generalDescription."@en ;
     skos:definition "The scale of cartographic material, such as 1:50 000."@en .
 
 v:statement-of-projection a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:other-standards ;
-    skos:prefLabel "Statement of projection (cartographic)"@en ;
+    skos:prefLabel "Statement of projection (cartographic)"@en, "Indicación de proyección (cartográfica)"@es, "Mention de projection (cartographique)"@fr, "Declaração de projeção (cartográfica)"@pt, "Projektionsangabe (kartografisch)"@de, "Projectievermelding (cartografisch)"@nl ;
     skos:scopeNote "RAD 5.3C, AtoM's statementOfProjection; exported as rico:generalDescription."@en ;
     skos:definition "The projection of cartographic material."@en .
 
 v:statement-of-coordinates a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:other-standards ;
-    skos:prefLabel "Statement of coordinates (cartographic)"@en ;
+    skos:prefLabel "Statement of coordinates (cartographic)"@en, "Indicación de coordenadas (cartográfica)"@es, "Mention de coordonnées (cartographique)"@fr, "Declaração de coordenadas (cartográfica)"@pt, "Koordinatenangabe (kartografisch)"@de, "Coördinatenvermelding (cartografisch)"@nl ;
     skos:scopeNote "RAD 5.3D, AtoM's statementOfCoordinates; exported as rico:generalDescription."@en ;
     skos:definition "The coordinates of cartographic material."@en .
 
 v:statement-of-scale-architectural a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:other-standards ;
-    skos:prefLabel "Statement of scale (architectural)"@en ;
+    skos:prefLabel "Statement of scale (architectural)"@en, "Indicación de escala (arquitectónica)"@es, "Mention d'échelle (architecturale)"@fr, "Declaração de escala (arquitetónica)"@pt, "Maßstabsangabe (architektonisch)"@de, "Schaalvermelding (architectonisch)"@nl ;
     skos:scopeNote "RAD 6.3B, AtoM's statementOfScaleArchitectural; exported as rico:generalDescription."@en ;
     skos:definition "The scale of architectural and technical drawings."@en .
 
 v:issuing-jurisdiction-and-denomination a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:other-standards ;
-    skos:prefLabel "Issuing jurisdiction and denomination (philatelic)"@en ;
+    skos:prefLabel "Issuing jurisdiction and denomination (philatelic)"@en, "Jurisdicción de emisión y denominación (filatélica)"@es, "Autorité d'émission et dénomination (philatélique)"@fr, "Jurisdição emissora e denominação (filatélico)"@pt, "Ausgabeland und -bezeichnung (philatelistisch)"@de, "Nominale waarde en uitgevende autoriteit (filatelistisch)"@nl ;
     skos:scopeNote "RAD 12.3B, AtoM's issuingJurisdictionAndDenomination; exported as rico:generalDescription."@en ;
     skos:definition "The jurisdiction that issued philatelic records, and their denomination."@en .
 
 v:title-proper-of-publishers-series a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:other-standards ;
-    skos:prefLabel "Title proper of publisher's series"@en ;
+    skos:prefLabel "Title proper of publisher's series"@en, "Título propiamente dicho de la serie del editor"@es, "Titre propre de la collection de l'éditeur"@fr, "Título próprio da série do editor"@pt, "Eigentitel der Verlagsreihe"@de, "Eigenlijke titel van de reeks"@nl ;
     skos:scopeNote "RAD 1.6B, AtoM's titleProperOfPublishersSeries; exported as rico:generalDescription."@en ;
     skos:definition "The title of the published series the unit belongs to."@en .
 
 v:parallel-titles-of-publishers-series a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:other-standards ;
-    skos:prefLabel "Parallel titles of publisher's series"@en ;
+    skos:prefLabel "Parallel titles of publisher's series"@en, "Títulos paralelos de la serie del editor"@es, "Titres parallèles de la collection de l'éditeur"@fr, "Títulos paralelos da série do editor"@pt, "Paralleltitel der Verlagsreihe"@de, "Paralleltitel van de reeks"@nl ;
     skos:scopeNote "RAD 1.6C, AtoM's parallelTitleOfPublishersSeries; exported as rico:generalDescription."@en ;
     skos:definition "The title of the publisher's series in another language or script."@en .
 
 v:other-title-information-of-publishers-series a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:other-standards ;
-    skos:prefLabel "Other title information of publisher's series"@en ;
+    skos:prefLabel "Other title information of publisher's series"@en, "Información complementaria del título de la serie del editor"@es, "Mention complémentaire du titre de la collection de l'éditeur"@fr, "Outra informação de título da série do editor"@pt, "Weitere Titelangaben der Verlagsreihe"@de, "Overige titelinformatie van de reeks"@nl ;
     skos:scopeNote "RAD 1.6D, AtoM's otherTitleInformationOfPublishersSeries; exported as rico:generalDescription."@en ;
     skos:definition "Other words that complete the title of the publisher's series."@en .
 
 v:statement-of-responsibility-of-publishers-series a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:other-standards ;
-    skos:prefLabel "Statement of responsibility relating to publisher's series"@en ;
+    skos:prefLabel "Statement of responsibility relating to publisher's series"@en, "Mención de responsabilidad relativa a la serie del editor"@es, "Mention de responsabilité relative à la collection de l'éditeur"@fr, "Menção de responsabilidade relativa à série do editor"@pt, "Verantwortlichkeitsangabe zur Verlagsreihe"@de, "Verantwoordingsvermelding met betrekking tot de reeks"@nl ;
     skos:scopeNote "RAD 1.6E, AtoM's statementOfResponsibilityRelatingToPublishersSeries; exported as rico:generalDescription."@en ;
     skos:definition "Who is responsible for the publisher's series."@en .
 
 v:numbering-within-publishers-series a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:other-standards ;
-    skos:prefLabel "Numbering within publisher's series"@en ;
+    skos:prefLabel "Numbering within publisher's series"@en, "Numeración dentro de la serie del editor"@es, "Numérotation dans la collection de l'éditeur"@fr, "Numeração dentro da série do editor"@pt, "Nummerierung innerhalb der Verlagsreihe"@de, "Nummering binnen de reeks"@nl ;
     skos:scopeNote "RAD 1.6F, AtoM's numberingWithinPublishersSeries; exported as rico:generalDescription."@en ;
     skos:definition "The number of the unit within the publisher's series."@en .
 
 v:note-on-publishers-series a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:other-standards ;
-    skos:prefLabel "Note on publisher's series"@en ;
+    skos:prefLabel "Note on publisher's series"@en, "Nota sobre la serie del editor"@es, "Note sur la collection de l'éditeur"@fr, "Nota sobre a série do editor"@pt, "Anmerkung zur Verlagsreihe"@de, "Aantekening over de reeks"@nl ;
     skos:scopeNote "RAD 1.8B, AtoM's noteOnPublishersSeries; exported as rico:generalDescription."@en ;
     skos:definition "Anything else to say about the publisher's series."@en .
 
 v:standard-number a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:other-standards ;
-    skos:prefLabel "Standard number"@en ;
+    skos:prefLabel "Standard number"@en, "Número estándar"@es, "Numéro normalisé"@fr, "Número normalizado"@pt, "Standardnummer"@de, "Standaardnummer"@nl ;
     skos:scopeNote "RAD 1.9B, AtoM's standardNumber; exported as rico:generalDescription."@en ;
     skos:definition "An internationally agreed number, such as an ISBN or ISSN."@en .
 
 v:publisher a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:other-standards ;
-    skos:prefLabel "Publisher"@en ;
+    skos:prefLabel "Publisher"@en, "Editorial"@es, "Editeur"@fr, "Editor"@pt, "Verlag"@de, "Uitgever"@nl ;
     skos:scopeNote "MODS originInfo/publisher, Heratio's publisher_name; exported as rico:generalDescription."@en ;
     skos:definition "Who published the unit."@en .
 
 v:accession a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Accession"@en ;
+    skos:prefLabel "Accession"@en, "Ingreso"@es, "Acquisition"@fr, "Incorporação"@pt, "Zugang"@de, "Aanwinst"@nl ;
     skos:scopeNote "The elements of an accession (exported as a rico:Activity of the OpenRiC activity type transfer), numbered after the Canadian Archival Accession Information Standard (CAAIS) 1.0, as AtoM and Heratio keep them."@en ;
     skos:definition "Elements of an accession record."@en .
 
 v:accession-title a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:accession ;
-    skos:prefLabel "Title"@en ;
+    skos:prefLabel "Title"@en, "Título"@es, "Intitulé"@fr, "Título"@pt, "Titel"@de, "Titel"@nl ;
     skos:scopeNote "CAAIS 1.3; kept as a rico:Name entity of name type authorised, one in each language (rico:hasOrHadName)."@en ;
     skos:definition "The title of the accession, as AtoM gives it; optional, as the accession number names it."@en .
 
 v:accession-source-of-acquisition a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:accession ;
-    skos:prefLabel "Immediate source of acquisition"@en ;
+    skos:prefLabel "Immediate source of acquisition"@en, "Fuente inmediata de adquisición"@es, "Modalités immédiates de l'acquisition"@fr, "Fonte imediata de aquisição"@pt, "Unmittelbare Erwerbsquelle"@de, "Bron van verwerving"@nl ;
     skos:scopeNote "CAAIS 2.1, AtoM's source of acquisition; exported as rico:generalDescription."@en ;
     skos:definition "Who the material came from, where no donor is linked, and how."@en .
 
 v:accession-archival-history a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:accession ;
-    skos:prefLabel "Archival/Custodial history"@en ;
+    skos:prefLabel "Archival/Custodial history"@en, "Historia archivística o custodia"@es, "Histoire des archives/conservation"@fr, "História arquivística/fundo"@pt, "Archivalische/Vergleichbare Geschichte"@de, "Archief-/bewaringsgeschiedenis"@nl ;
     skos:scopeNote "CAAIS 2.2 preliminary custodial history; exported as rico:generalDescription."@en ;
     skos:definition "Who held the material before it came, as far as is known."@en .
 
 v:accession-received-extent-units a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:accession ;
-    skos:prefLabel "Received extent units"@en ;
+    skos:prefLabel "Received extent units"@en, "Unidades de extensión recibidas"@es, "Unités d'importance matérielle reçues"@fr, "Unidades de extensão recebidas"@pt, "Erhaltene Umfangseinheiten"@de, "Ontvangen eenheidenaantallen"@nl ;
     skos:scopeNote "CAAIS 3.2, AtoM's received extent units, the extent note where no extent statement is recorded; exported as rico:generalDescription."@en ;
     skos:definition "How much material was received, in words."@en .
 
 v:accession-scope-and-content a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:accession ;
-    skos:prefLabel "Scope and content"@en ;
+    skos:prefLabel "Scope and content"@en, "Alcance y contenido"@es, "Présentation du contenu"@fr, "Âmbito e conteúdo"@pt, "Umfang und Inhalt"@de, "Bereik en inhoud"@nl ;
     skos:scopeNote "CAAIS 3.3 preliminary scope and content; exported as rico:generalDescription."@en ;
     skos:definition "What the material is about and what it holds, as first seen."@en .
 
 v:accession-location-information a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:accession ;
-    skos:prefLabel "Location information"@en ;
+    skos:prefLabel "Location information"@en, "Información de localización"@es, "Localisation"@fr, "Informação de localização"@pt, "Standortinformation"@de, "Lokatie-informatie"@nl ;
     skos:scopeNote "CAAIS 4.1 storage location; exported as rico:generalDescription."@en ;
     skos:definition "Where the material is kept until it is processed."@en .
 
 v:accession-physical-characteristics a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:accession ;
-    skos:prefLabel "Physical condition"@en ;
+    skos:prefLabel "Physical condition"@en, "Estado de conservación"@es, "État matériel"@fr, "Estado físico"@pt, "Physischer Zustand"@de, "Fysieke toestand"@nl ;
     skos:scopeNote "CAAIS 4.3, AtoM's physical characteristics, the preservation note where no requirement is recorded; exported as rico:generalDescription."@en ;
     skos:definition "The physical condition of the material on arrival."@en .
 
 v:accession-appraisal a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:accession ;
-    skos:prefLabel "Appraisal, destruction and scheduling"@en ;
+    skos:prefLabel "Appraisal, destruction and scheduling"@en, "Valoración, eliminación y calendario de conservación"@es, "Évaluation, élimination et calendrier de conservation"@fr, "Avaliação, eliminação e quadro de classificação"@pt, "Bewertung, Vernichtung und Erschließung"@de, "Selectie, vernietiging en schema's"@nl ;
     skos:scopeNote "CAAIS 4.4 appraisal statement; exported as rico:generalDescription."@en ;
     skos:definition "What was appraised, destroyed or scheduled, and why."@en .
 
 v:accession-processing-notes a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:accession ;
-    skos:prefLabel "Processing notes"@en ;
+    skos:prefLabel "Processing notes"@en, "Notas de tratamiento"@es, "Notes de traitement"@fr, "Notas de processamento"@pt, "Verarbeitungsanmerkungen"@de, "Bewerkingsaantekeningen"@nl ;
     skos:scopeNote "CAAIS 6.1 general note, AtoM's processing notes; exported as rico:generalDescription."@en ;
     skos:definition "Notes on the processing of the accession."@en .
 
 v:accession-rules-or-conventions a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:accession ;
-    skos:prefLabel "Rules or conventions"@en ;
+    skos:prefLabel "Rules or conventions"@en, "Normas o convenciones"@es, "Règles ou conventions"@fr, "Regras ou convenções"@pt, "Regeln oder Konventionen"@de, "Regels of conventies"@nl ;
     skos:scopeNote "CAAIS 7.1; exported as rico:generalDescription."@en ;
     skos:definition "The rules or conventions the accession record follows, such as CAAIS 1.0."@en .
 
 v:agreement a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Donor agreement"@en ;
+    skos:prefLabel "Donor agreement"@en, "Acuerdo con el donante"@es, "Accord du donateur"@fr, "Acordo do doador"@pt, "Vereinbarung mit dem Geber"@de, "Schenkingsovereenkomst"@nl ;
     skos:scopeNote "The elements of a donor agreement (exported as a rico:Record), as Heratio keeps them (donor_agreement and donor_agreement_i18n)."@en ;
     skos:definition "Elements of a donor agreement."@en .
 
 v:agreement-title a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:agreement ;
-    skos:prefLabel "Title"@en ;
+    skos:prefLabel "Title"@en, "Título"@es, "Intitulé"@fr, "Título"@pt, "Titel"@de, "Titel"@nl ;
     skos:scopeNote "Heratio's donor_agreement; kept as a rico:Title entity of name type authorised, one in each language (rico:hasOrHadTitle)."@en ;
     skos:definition "The title of the agreement, such as Deed of gift: papers of the Botha family."@en .
 
 v:agreement-description a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:agreement ;
-    skos:prefLabel "Description"@en ;
+    skos:prefLabel "Description"@en, "Descripción"@es, "Description"@fr, "Descrição"@pt, "Beschreibung"@de, "Beschrijving"@nl ;
     skos:scopeNote "Heratio's donor_agreement; exported as rico:generalDescription."@en ;
     skos:definition "What the agreement is."@en .
 
 v:agreement-scope a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:agreement ;
-    skos:prefLabel "Scope of the material"@en ;
+    skos:prefLabel "Scope of the material"@en, "Alcance del material"@es, "Présentation du contenu"@fr, "Âmbito do material"@pt, "Umfang des Materials"@de, "Omvang van het materiaal"@nl ;
     skos:scopeNote "Heratio's donor_agreement; exported as rico:scopeAndContent."@en ;
     skos:definition "The material the agreement covers."@en .
 
 v:agreement-extent a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:agreement ;
-    skos:prefLabel "Extent statement"@en ;
+    skos:prefLabel "Extent statement"@en, "Indicación de extensión"@es, "Étendue"@fr, "Declaração de extensão"@pt, "Umfangsangabe"@de, "Omvangvermelding"@nl ;
     skos:scopeNote "Heratio's donor_agreement; exported as rico:generalDescription."@en ;
     skos:definition "How much material the agreement covers."@en .
 
 v:agreement-general-terms a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:agreement ;
-    skos:prefLabel "General terms"@en ;
+    skos:prefLabel "General terms"@en, "Condiciones generales"@es, "Conditions générales"@fr, "Termos gerais"@pt, "Allgemeine Bedingungen"@de, "Algemene voorwaarden"@nl ;
     skos:scopeNote "Heratio's donor_agreement; exported as rico:generalDescription."@en ;
     skos:definition "The terms of the agreement."@en .
 
 v:agreement-special-conditions a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:agreement ;
-    skos:prefLabel "Special conditions"@en ;
+    skos:prefLabel "Special conditions"@en, "Condiciones especiales"@es, "Conditions spéciales"@fr, "Condições especiais"@pt, "Besondere Bedingungen"@de, "Bijzondere voorwaarden"@nl ;
     skos:scopeNote "Heratio's donor_agreement; exported as rico:generalDescription."@en ;
     skos:definition "Conditions particular to this agreement."@en .
 
 v:agreement-restrictions a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:agreement ;
-    skos:prefLabel "Restrictions"@en ;
+    skos:prefLabel "Restrictions"@en, "Restricciones"@es, "Restrictions"@fr, "Restrições"@pt, "Beschränkungen"@de, "Beperkingen"@nl ;
     skos:scopeNote "Heratio's donor_agreement_i18n; exported as rico:generalDescription."@en ;
     skos:definition "The restrictions in words, as the agreement states them."@en .
 
 v:agreement-conditions a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:agreement ;
-    skos:prefLabel "Conditions"@en ;
+    skos:prefLabel "Conditions"@en, "Condiciones"@es, "Conditions"@fr, "Condições"@pt, "Bedingungen"@de, "Voorwaarden"@nl ;
     skos:scopeNote "Heratio's donor_agreement_i18n; exported as rico:generalDescription."@en ;
     skos:definition "The conditions in words, as the agreement states them."@en .
 
 v:agreement-attribution a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:agreement ;
-    skos:prefLabel "Attribution text"@en ;
+    skos:prefLabel "Attribution text"@en, "Texto de atribución"@es, "Texte d'attribution"@fr, "Texto de atribuição"@pt, "Herkunftstext"@de, "Attributietekst"@nl ;
     skos:scopeNote "Heratio's donor_agreement_i18n; exported as rico:generalDescription."@en ;
     skos:definition "The credit line the donor asks for, such as Gift of the Botha family."@en .
 
 v:agreement-payment-terms a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:agreement ;
-    skos:prefLabel "Payment terms"@en ;
+    skos:prefLabel "Payment terms"@en, "Condiciones de pago"@es, "Conditions de paiement"@fr, "Termos de pagamento"@pt, "Zahlungsbedingungen"@de, "Betalingsvoorwaarden"@nl ;
     skos:scopeNote "Heratio's donor_agreement; exported as rico:generalDescription."@en ;
     skos:definition "When and how a purchase is paid."@en .
 
 v:agreement-termination-reason a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:agreement ;
-    skos:prefLabel "Termination reason"@en ;
+    skos:prefLabel "Termination reason"@en, "Motivo de terminación"@es, "Motif de résiliation"@fr, "Razão de cessação"@pt, "Beendigungsgrund"@de, "Reden van beëindiging"@nl ;
     skos:scopeNote "Heratio's donor_agreement; exported as rico:generalDescription."@en ;
     skos:definition "Why the agreement was terminated."@en .
 
 v:agreement-donor-contact a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:agreement ;
-    skos:prefLabel "Donor contact information"@en ;
+    skos:prefLabel "Donor contact information"@en, "Información de contacto del donante"@es, "Coordonnées du donateur"@fr, "Contacto do doador"@pt, "Kontaktdaten der abgebenden Stelle"@de, "Contactinformatie schenker"@nl ;
     skos:scopeNote "Heratio's donor_agreement; exported as rico:generalDescription."@en ;
     skos:definition "The donor's contact details as the agreement gives them; the donor's own contact points are on the authority record."@en .
 
 v:agreement-institution-contact a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:agreement ;
-    skos:prefLabel "Institution contact information"@en ;
+    skos:prefLabel "Institution contact information"@en, "Información de contacto de la institución archivística"@es, "Coordonnées de l'institution de conservation"@fr, "Contacto da entidade"@pt, "Kontaktdaten der Einrichtung"@de, "Contactinformatie instelling"@nl ;
     skos:scopeNote "Heratio's donor_agreement; exported as rico:generalDescription."@en ;
     skos:definition "The institution's contact details as the agreement gives them."@en .
 
 v:agreement-legal-representative-contact a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:agreement ;
-    skos:prefLabel "Legal representative contact"@en ;
+    skos:prefLabel "Legal representative contact"@en, "Contacto del representante legal"@es, "Contact du représentant légal"@fr, "Contacto do representante legal"@pt, "Kontakt des gesetzlichen Vertreters"@de, "Contact juridisch vertegenwoordiger"@nl ;
     skos:scopeNote "Heratio's donor_agreement; exported as rico:generalDescription."@en ;
     skos:definition "The contact details of the donor's legal representative."@en .
 
 v:agreement-internal-notes a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:agreement ;
-    skos:prefLabel "Internal notes"@en ;
+    skos:prefLabel "Internal notes"@en, "Notas internas"@es, "Notes internes"@fr, "Notas internas"@pt, "Interne Anmerkungen"@de, "Interne aantekeningen"@nl ;
     skos:scopeNote "Heratio's donor_agreement; exported as rico:generalDescription, never outside the institution."@en ;
     skos:definition "Notes for staff."@en .
 
 v:rule a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Rule"@en ;
+    skos:prefLabel "Rule"@en, "Norma"@es, "Règle"@fr, "Regra"@pt, "Regel"@de, "Regel"@nl ;
     skos:scopeNote "The elements of a rule or mandate (rico:Rule, rico:Mandate when its rule type is mandate; RiC-CM 1.0.1), after Heratio's ric_rule. No ICA description standard covers rules; ISAAR(CPF) 5.2.6 and ISDF 5.2.4 name them as text."@en ;
     skos:definition "The elements a rule or mandate is described with."@en .
 
 v:rule-name a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:rule ;
-    skos:prefLabel "Authorised name"@en ;
+    skos:prefLabel "Authorised name"@en, "Nombre autorizado"@es, "Nom autorisé"@fr, "Nome autorizado"@pt, "Autorisierter Name"@de, "Geautoriseerde naam"@nl ;
     skos:scopeNote "Kept as a rico:Name entity of name type authorised, one in each language (rico:hasOrHadName); exported as rico:name."@en ;
     skos:definition "The name by which the rule is known, such as the title of an act or a resolution."@en .
 
 v:rule-parallel-name a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:rule ;
-    skos:prefLabel "Parallel forms of name"@en ;
+    skos:prefLabel "Parallel forms of name"@en, "Formas paralelas del nombre"@es, "Formes parallèles du nom"@fr, "Formas paralelas do nome"@pt, "Parallele Namensformen"@de, "Parallelle vormen van naam"@nl ;
     skos:scopeNote "Kept as rico:Name entities of name type parallel."@en ;
     skos:definition "The name of the rule in another language."@en .
 
 v:rule-other-name a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:rule ;
-    skos:prefLabel "Other forms of name"@en ;
+    skos:prefLabel "Other forms of name"@en, "Otras formas del nombre"@es, "Autres formes du nom"@fr, "Outras formas do nome"@pt, "Andere Namensformen"@de, "Overige vormen van naam"@nl ;
     skos:scopeNote "Kept as rico:Name entities of name type other, such as a short title or a number."@en ;
     skos:definition "Any other name by which the rule is known."@en .
 
 v:rule-description a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:rule ;
-    skos:prefLabel "Description"@en ;
+    skos:prefLabel "Description"@en, "Descripción"@es, "Description"@fr, "Descrição"@pt, "Beschreibung"@de, "Beschrijving"@nl ;
     skos:scopeNote "Exported as rico:generalDescription; Heratio's description and legislation."@en ;
     skos:definition "What the rule says or provides, and who issued it."@en .
 
 v:rule-sources a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:rule ;
-    skos:prefLabel "Sources"@en ;
+    skos:prefLabel "Sources"@en, "Fuentes"@es, "Sources"@fr, "Fontes"@pt, "Quellen"@de, "Bronnen"@nl ;
     skos:scopeNote "Where the text of the rule is published, such as a government gazette; Heratio's sources. Exported in rico:generalDescription, as RiC-O 1.1 has no property for it."@en ;
     skos:definition "Where the rule is published or can be read."@en .
 
 v:rule-history a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:rule ;
-    skos:prefLabel "History"@en, "Geskiedenis"@af ;
+    skos:prefLabel "History"@en, "Geskiedenis"@af, "Historia"@es, "Histoire"@fr, "Histórico"@pt, "Geschichte"@de, "Geschiedenis"@nl ;
     skos:scopeNote "Exported as rico:history, which RiC-O 1.1 gives a rico:Rule. How the rule came to be made, and how it was amended, superseded or repealed (roadmap step 12d)."@en ;
     skos:definition "How the rule came about and changed."@en .
 
 v:authenticity-note a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isad-g ;
-    skos:prefLabel "Authenticity note"@en ;
+    skos:prefLabel "Authenticity note"@en, "Nota sobre autenticidad"@es, "Note sur l'authenticité"@fr, "Nota de autenticidade"@pt, "Anmerkung zur Echtheit"@de, "Authenticiteitsaantekening"@nl ;
     skos:scopeNote "ISAD(G) 3.6, where RiC-CM has RiC-A03; exported as rico:authenticityNote."@en ;
     skos:definition "What is known of whether the unit is what it claims to be: seals, signatures, certified copies, doubts."@en .
 
 v:integrity-note a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isad-g ;
-    skos:prefLabel "Integrity note"@en ;
+    skos:prefLabel "Integrity note"@en, "Nota sobre integridad"@es, "Note sur l'intégrité"@fr, "Nota de integridade"@pt, "Anmerkung zur Integrität"@de, "Integriteitsaantekening"@nl ;
     skos:scopeNote "ISAD(G) 3.6, where RiC-CM has RiC-A24; exported as rico:integrityNote."@en ;
     skos:definition "Whether the information is complete and unaltered, such as pages lost or text struck out."@en .
 
 v:agent-technical-characteristics a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:isaar-cpf ;
-    skos:prefLabel "Technical characteristics"@en ;
+    skos:prefLabel "Technical characteristics"@en, "Características técnicas"@es, "Caractéristiques techniques"@fr, "Características técnicas"@pt, "Technische Merkmale"@de, "Technische kenmerken"@nl ;
     skos:scopeNote "ISAAR(CPF) 5.2, where RiC-CM has RiC-A41; exported as rico:technicalCharacteristics of a rico:Mechanism, the one kind of agent that has them."@en ;
     skos:definition "For a mechanism, such as a camera, a sensor or a program: its make, version and settings."@en .
 
 v:instantiation-carrier-extent a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:instantiation ;
-    skos:prefLabel "Carrier extent"@en ;
+    skos:prefLabel "Carrier extent"@en, "Extensión del soporte"@es, "Importance matérielle du support"@fr, "Dimensão do suporte"@pt, "Umfang und Datenträgerart"@de, "Omvang van het draagmedium"@nl ;
     skos:scopeNote "Exported as rico:carrierExtent. RiC-CM RiC-A04."@en ;
     skos:definition "The number and size of the carriers, such as 3 reels or 24 leaves of 210 x 297 mm."@en .
 
 v:instantiation-authenticity a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:instantiation ;
-    skos:prefLabel "Authenticity note"@en ;
+    skos:prefLabel "Authenticity note"@en, "Nota sobre autenticidad"@es, "Note sur l'authenticité"@fr, "Nota de autenticidade"@pt, "Anmerkung zur Echtheit"@de, "Authenticiteitsaantekening"@nl ;
     skos:scopeNote "Exported as rico:authenticityNote. RiC-CM RiC-A03."@en ;
     skos:definition "What is known of whether this carrier is what it claims to be, such as a certified copy or a checked signature."@en .

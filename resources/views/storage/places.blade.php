@@ -15,7 +15,7 @@
         $html = '<ul>';
         foreach ($items as $place) {
             $count = $storage->containersIn($place)->count();
-            $html .= '<li><a href="'.e(route('storage.place', $place)).'">'.e($place->described('place-name', ['en'])).'</a> ('.e(mb_strtolower((string) $place->placeType?->anyLabel(['en']))).($count ? ', '.$count.' '.($count === 1 ? 'container' : 'containers') : '').')'.$tree($place->id).'</li>';
+            $html .= '<li><a href="'.e(route('storage.place', $place)).'">'.e($place->described('place-name', ['en'])).'</a> ('.e(mb_strtolower((string) $place->placeType?->anyLabel(\App\Support\Vocab::languages()))).($count ? ', '.$count.' '.($count === 1 ? 'container' : 'containers') : '').')'.$tree($place->id).'</li>';
         }
 
         return $html.'</ul>';
@@ -34,7 +34,7 @@
             @include('description._language-select', ['id' => 'language', 'name' => 'language', 'value' => old('language', 'en')])
             <label for="type">{{ __('Storage place type') }}</label> @include('description._ric', ['term' => 'rico:hasOrHadPlaceType'])
             <select id="type" name="type" required style="font: inherit; padding: .5rem">
-                @foreach($types as $t)<option value="{{ $t->id }}" @selected(old('type') === $t->id)>{{ $t->anyLabel(['en']) }}</option>@endforeach
+                @foreach($types as $t)<option value="{{ $t->id }}" @selected(old('type') === $t->id)>{{ $t->anyLabel(\App\Support\Vocab::languages()) }}</option>@endforeach
             </select>
             <label for="parent">{{ __('In') }}</label> @include('description._ric', ['term' => 'rico:hasOrHadLocation'])
             <select id="parent" name="parent" style="font: inherit; padding: .5rem">

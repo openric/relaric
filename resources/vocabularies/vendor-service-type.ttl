@@ -18,111 +18,111 @@ v: a skos:ConceptScheme ;
 v:conservation a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Conservation"@en, "Konservering"@af ;
+    skos:prefLabel "Conservation"@en, "Konservering"@af, "Conservación"@es, "Conservation"@fr, "Conservação"@pt, "Restaurierung"@de, "Conservatie"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's vendors and the work they do on its records, as Heratio's ahg-vendor keeps it."@en ;
     skos:definition "Treatment to stabilise records."@en .
 
 v:restoration a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Restoration"@en, "Restourasie"@af ;
+    skos:prefLabel "Restoration"@en, "Restourasie"@af, "Restauración"@es, "Restauration"@fr, "Restauro"@pt, "Instandsetzung"@de, "Restauratie"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's vendors and the work they do on its records, as Heratio's ahg-vendor keeps it."@en ;
     skos:definition "Repair towards a former state."@en .
 
 v:framing a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Framing"@en, "Raamwerk"@af ;
+    skos:prefLabel "Framing"@en, "Raamwerk"@af, "Enmarcado"@es, "Encadrement"@fr, "Moldura"@pt, "Rahmen"@de, "Lijsten"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's vendors and the work they do on its records, as Heratio's ahg-vendor keeps it."@en ;
     skos:definition "Framing for display."@en .
 
 v:digitisation a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Digitisation"@en, "Digitalisering"@af ;
+    skos:prefLabel "Digitisation"@en, "Digitalisering"@af, "Digitalización"@es, "Numérisation"@fr, "Digitalização"@pt, "Digitalisierung"@de, "Digitalisering"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's vendors and the work they do on its records, as Heratio's ahg-vendor keeps it."@en ;
     skos:definition "Scanning or imaging for digital copies."@en .
 
 v:photography a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Photography"@en, "Fotografie"@af ;
+    skos:prefLabel "Photography"@en, "Fotografie"@af, "Fotografía"@es, "Photographie"@fr, "Fotografia"@pt, "Fotografie"@de, "Fotografie"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's vendors and the work they do on its records, as Heratio's ahg-vendor keeps it."@en ;
     skos:definition "Photographs of the records."@en .
 
 v:binding a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Binding"@en, "Bindwerk"@af ;
+    skos:prefLabel "Binding"@en, "Bindwerk"@af, "Encuadernación"@es, "Reliure"@fr, "Encadernação"@pt, "Einband"@de, "Binding"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's vendors and the work they do on its records, as Heratio's ahg-vendor keeps it."@en ;
     skos:definition "Binding or rebinding volumes."@en .
 
 v:cleaning a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Cleaning"@en, "Skoonmaak"@af ;
+    skos:prefLabel "Cleaning"@en, "Skoonmaak"@af, "Limpieza"@es, "Nettoyage"@fr, "Limpeza"@pt, "Reinigung"@de, "Reiniging"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's vendors and the work they do on its records, as Heratio's ahg-vendor keeps it."@en ;
     skos:definition "Surface cleaning."@en .
 
 v:pest-treatment a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Pest treatment"@en, "Plaagbehandeling"@af ;
+    skos:prefLabel "Pest treatment"@en, "Plaagbehandeling"@af, "Tratamiento contra plagas"@es, "Traitement antiparasitaire"@fr, "Tratamento antipragas"@pt, "Schädlingsbekämpfung"@de, "Plagenbestrijding"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's vendors and the work they do on its records, as Heratio's ahg-vendor keeps it."@en ;
     skos:definition "Treatment against insects or mould."@en .
 
 v:storage-materials a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Storage materials"@en, "Bergingsmateriaal"@af ;
+    skos:prefLabel "Storage materials"@en, "Bergingsmateriaal"@af, "Materiales de almacenamiento"@es, "Matériaux d'emballage"@fr, "Materiais de armazenamento"@pt, "Lagerungsmaterialien"@de, "Opslagmaterialen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's vendors and the work they do on its records, as Heratio's ahg-vendor keeps it."@en ;
     skos:definition "Boxes, folders and other housing."@en .
 
 v:transport a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Transport"@en, "Vervoer"@af ;
+    skos:prefLabel "Transport"@en, "Vervoer"@af, "Transporte"@es, "Transport"@fr, "Transporte"@pt, "Transport"@de, "Vervoer"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's vendors and the work they do on its records, as Heratio's ahg-vendor keeps it."@en ;
     skos:definition "Moving records."@en .
 
 v:valuation a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Valuation"@en, "Waardasie"@af ;
+    skos:prefLabel "Valuation"@en, "Waardasie"@af, "Valoración"@es, "Évaluation"@fr, "Avaliação"@pt, "Bewertung"@de, "Waardering"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's vendors and the work they do on its records, as Heratio's ahg-vendor keeps it."@en ;
     skos:definition "A valuation of the records."@en .
 
 v:insurance a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Insurance"@en, "Versekering"@af ;
+    skos:prefLabel "Insurance"@en, "Versekering"@af, "Seguro"@es, "Assurance"@fr, "Seguro"@pt, "Versicherung"@de, "Verzekering"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's vendors and the work they do on its records, as Heratio's ahg-vendor keeps it."@en ;
     skos:definition "Insurance cover."@en .
 
 v:mounting a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Mounting"@en, "Montering"@af ;
+    skos:prefLabel "Mounting"@en, "Montering"@af, "Montaje"@es, "Montage"@fr, "Montagem"@pt, "Montage"@de, "Montage"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's vendors and the work they do on its records, as Heratio's ahg-vendor keeps it."@en ;
     skos:definition "Mounting for display or storage."@en .
 
 v:deacidification a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Deacidification"@en, "Ontsuring"@af ;
+    skos:prefLabel "Deacidification"@en, "Ontsuring"@af, "Desacidificación"@es, "Déacidification"@fr, "Desacidificação"@pt, "Entsäuerung"@de, "Ontzuurdering"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's vendors and the work they do on its records, as Heratio's ahg-vendor keeps it."@en ;
     skos:definition "Neutralising acid in paper."@en .
 
 v:encapsulation a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Encapsulation"@en, "Enkapsulering"@af ;
+    skos:prefLabel "Encapsulation"@en, "Enkapsulering"@af, "Encapsulación"@es, "Encapsulation"@fr, "Encapsulamento"@pt, "Einkapselung"@de, "Encapsulation"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's vendors and the work they do on its records, as Heratio's ahg-vendor keeps it."@en ;
     skos:definition "Sealing between sheets of polyester."@en .
 
 v:other a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Other"@en, "Ander"@af ;
+    skos:prefLabel "Other"@en, "Ander"@af, "Otro"@es, "Autre"@fr, "Outro"@pt, "Andere"@de, "Overig"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's vendors and the work they do on its records, as Heratio's ahg-vendor keeps it."@en ;
     skos:definition "Other work."@en .

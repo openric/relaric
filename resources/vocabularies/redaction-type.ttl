@@ -18,20 +18,20 @@ v: a skos:ConceptScheme ;
 v:full a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Full"@en, "Volledig"@af ;
+    skos:prefLabel "Full"@en, "Volledig"@af, "Completo"@es, "Complet"@fr, "Completo"@pt, "Vollständig"@de, "Volledig"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy screening, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "The value is replaced by a notice that personal information was removed."@en .
 
 v:partial a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Partial"@en, "Gedeeltelik"@af ;
+    skos:prefLabel "Partial"@en, "Gedeeltelik"@af, "Parcial"@es, "Partiel"@fr, "Parcial"@pt, "Teilweise"@de, "Gedeeltelijk"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy screening, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "Part of the value is kept, by the pattern chosen."@en .
 
 v:pseudonymised a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Pseudonymised"@en, "Gepseudonimiseer"@af ;
+    skos:prefLabel "Pseudonymised"@en, "Gepseudonimiseer"@af, "Pseudonimizado"@es, "Pseudonymisé"@fr, "Pseudonimizado"@pt, "Pseudonymisiert"@de, "Geanimeerd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy screening, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "The value is replaced by a stable pseudonym, the same for the same value, that cannot be reversed."@en .

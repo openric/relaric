@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:none a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "None"@en, "Geen"@af ;
+    skos:prefLabel "None"@en, "Geen"@af, "Ningún resultado"@es, "Aucun"@fr, "Nenhum"@pt, "Keine"@de, "Niets"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's preservation planning, as Heratio's ahg-preservation keeps it."@en ;
     skos:definition "Kept as it is."@en .
 
 v:monitor a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Monitor"@en, "Monitor"@af ;
+    skos:prefLabel "Monitor"@en, "Monitor"@af, "Monitor"@es, "Surveiller"@fr, "Monitorizar"@pt, "Überwachen"@de, "Monitor"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's preservation planning, as Heratio's ahg-preservation keeps it."@en ;
     skos:definition "Kept, and watched for obsolescence."@en .
 
 v:migrate a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Migrate"@en, "Migreer"@af ;
+    skos:prefLabel "Migrate"@en, "Migreer"@af, "Migrar"@es, "Migrer"@fr, "Migrar"@pt, "Migrieren"@de, "Migreer"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's preservation planning, as Heratio's ahg-preservation keeps it."@en ;
     skos:definition "Its files to be carried into another format."@en .
 
 v:normalise a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Normalise"@en, "Normaliseer"@af ;
+    skos:prefLabel "Normalise"@en, "Normaliseer"@af, "Normalizar"@es, "Normaliser"@fr, "Normalizar"@pt, "Normalisieren"@de, "Normaliseer"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's preservation planning, as Heratio's ahg-preservation keeps it."@en ;
     skos:definition "A preservation copy to be made in a preferred format."@en .

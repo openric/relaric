@@ -18,13 +18,13 @@ v: a skos:ConceptScheme ;
 v:url a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Its page"@en, "Sy bladsy"@af ;
+    skos:prefLabel "Its page"@en, "Sy bladsy"@af, "Su página"@es, "Sa page"@fr, "A sua página"@pt, "Seine Seite"@de, "De pagina ervan"@nl ;
     skos:scopeNote "Not a RiC-O term: how RelaRiC prints labels, as Heratio's ahg-label keeps it."@en ;
     skos:definition "The record or container's persistent IRI, which opens its page."@en .
 
 v:identifier a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Its identifier"@en, "Sy identifiseerder"@af ;
+    skos:prefLabel "Its identifier"@en, "Sy identifiseerder"@af, "Su identificador"@es, "Son identifiant"@fr, "O seu identificador"@pt, "Sein Identifikator"@de, "De identificatie ervan"@nl ;
     skos:scopeNote "Not a RiC-O term: how RelaRiC prints labels, as Heratio's ahg-label keeps it."@en ;
     skos:definition "The identifier as text."@en .

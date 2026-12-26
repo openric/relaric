@@ -18,11 +18,11 @@ v: a skos:ConceptScheme ;
 v:public-transfer a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Public transfer"@en, "Openbare oordrag"@af ;
+    skos:prefLabel "Public transfer"@en, "Openbare oordrag"@af, "Transferencia pública"@es, "Transfert public"@fr, "Transferência pública"@pt, "Öffentliche Übertragung"@de, "Openbare overdracht"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession, as AtoM and Heratio keep it; given in the CAAIS export."@en .
 
 v:private-transfer a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Private transfer"@en, "Private oordrag"@af ;
+    skos:prefLabel "Private transfer"@en, "Private oordrag"@af, "Transferencia privada"@es, "Transfert privé"@fr, "Transferência privada"@pt, "Private Übertragung"@de, "Privé-overdracht"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession, as AtoM and Heratio keep it; given in the CAAIS export."@en .

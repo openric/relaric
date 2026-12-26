@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:cabinet a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Cabinet"@en, "Kabinet"@af ;
+    skos:prefLabel "Cabinet"@en, "Kabinet"@af, "Gabinete"@es, "Cabinet"@fr, "Gabinete"@pt, "Kabinett"@de, "Kabinet"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the records of the National Archives of Zimbabwe Act [Chapter 25:06], as Heratio's ahg-naz keeps it."@en ;
     skos:definition "Cabinet records."@en .
 
 v:security a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Security"@en, "Sekuriteit"@af ;
+    skos:prefLabel "Security"@en, "Sekuriteit"@af, "Seguridad"@es, "Sécurité"@fr, "Segurança"@pt, "Sicherheit"@de, "Beveiliging"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the records of the National Archives of Zimbabwe Act [Chapter 25:06], as Heratio's ahg-naz keeps it."@en ;
     skos:definition "State security."@en .
 
 v:personal a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Personal"@en, "Persoonlik"@af ;
+    skos:prefLabel "Personal"@en, "Persoonlik"@af, "Personal"@es, "Personnel"@fr, "Pessoal"@pt, "Personal"@de, "Privaat"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the records of the National Archives of Zimbabwe Act [Chapter 25:06], as Heratio's ahg-naz keeps it."@en ;
     skos:definition "Personal information."@en .
 
 v:legal a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Legal"@en, "Regs"@af ;
+    skos:prefLabel "Legal"@en, "Regs"@af, "Legal"@es, "Juridique"@fr, "Legal"@pt, "Rechtliches"@de, "Juridisch"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the records of the National Archives of Zimbabwe Act [Chapter 25:06], as Heratio's ahg-naz keeps it."@en ;
     skos:definition "Legal privilege or proceedings."@en .
 
 v:commercial a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Commercial"@en, "Kommersieel"@af ;
+    skos:prefLabel "Commercial"@en, "Kommersieel"@af, "Comercial"@es, "Commercial"@fr, "Comercial"@pt, "Kommerzielles"@de, "Commercieel"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the records of the National Archives of Zimbabwe Act [Chapter 25:06], as Heratio's ahg-naz keeps it."@en ;
     skos:definition "Commercial confidentiality."@en .

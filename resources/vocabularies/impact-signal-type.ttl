@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:citation a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Citation"@en, "Sitering"@af ;
+    skos:prefLabel "Citation"@en, "Sitering"@af, "Cita"@es, "Citation"@fr, "Citação"@pt, "Zitat"@de, "Verwijzing"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A work cites it."@en .
 
 v:mention a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Mention"@en, "Vermelding"@af ;
+    skos:prefLabel "Mention"@en, "Vermelding"@af, "Mención"@es, "Mention"@fr, "Menção"@pt, "Erwähnung"@de, "Vermelding"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "It is mentioned, as in news, a blog or social media."@en .
 
 v:dataset-reuse a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Dataset reuse"@en, "Hergebruik van datastel"@af ;
+    skos:prefLabel "Dataset reuse"@en, "Hergebruik van datastel"@af, "Reutilización de datos"@es, "Réutilisation du jeu de données"@fr, "Reutilização de dados"@pt, "Wiederverwendung des Datensatzes"@de, "Hergebruik van dataset"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Its data is reused."@en .
 
 v:policy a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Policy citation"@en, "Beleidsitering"@af ;
+    skos:prefLabel "Policy citation"@en, "Beleidsitering"@af, "Cita de política"@es, "Citation de la politique"@fr, "Citação de política"@pt, "Richtlinienzitat"@de, "Beleidsverwijzing"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A policy document cites it."@en .
 
 v:other a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Other"@en, "Ander"@af ;
+    skos:prefLabel "Other"@en, "Ander"@af, "Otro"@es, "Autre"@fr, "Outro"@pt, "Andere"@de, "Overige"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Some other sign."@en .

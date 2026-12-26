@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:narssa a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Transfers to the National Archives and Records Service of South Africa"@en, "Oordragte aan die Nasionale Argief- en Rekorddiens van Suid-Afrika"@af ;
+    skos:prefLabel "Transfers to the National Archives and Records Service of South Africa"@en, "Oordragte aan die Nasionale Argief- en Rekorddiens van Suid-Afrika"@af, "Transferencias a los Archivos Nacionales y Servicio de Registro de Sudáfrica"@es, "Transferts aux Archives nationales et au Service du patrimoine de l'Afrique du Sud"@fr, "Transferências para os Arquivos Nacionais e Serviço de Registo da África do Sul"@pt, "Übertragungen an den National Archives and Records Service of South Africa"@de, "Overdrachten aan de National Archives and Records Service van Zuid-Afrika"@nl ;
     skos:scopeNote "Not a RiC-O term: which of RelaRiC's jurisdiction packs an institution uses, chosen in its settings."@en ;
     skos:definition "Packages records for transfer to the National Archives of South Africa."@en .
 
 v:export-permits a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Export permits (National Heritage Resources Act, s.32)"@en, "Uitvoerpermitte (Wet op Nasionale Erfenishulpbronne, a.32)"@af ;
+    skos:prefLabel "Export permits (National Heritage Resources Act, s.32)"@en, "Uitvoerpermitte (Wet op Nasionale Erfenishulpbronne, a.32)"@af, "Permisos de exportación (Ley de Recursos del Patrimonio Nacional, s.32)"@es, "Permis d'exportation (Loi sur les ressources patrimoniales nationales, art. 32)"@fr, "Licenças de exportação (Lei dos Recursos Patrimoniais Nacionais, s.32)"@pt, "Ausfuhrgenehmigungen (National Heritage Resources Act, § 32)"@de, "Uitvoervergunningen (National Heritage Resources Act, art. 32)"@nl ;
     skos:scopeNote "Not a RiC-O term: which of RelaRiC's jurisdiction packs an institution uses, chosen in its settings."@en ;
     skos:definition "Applications to SAHRA or a provincial authority to export heritage objects from South Africa."@en .
 
 v:naz a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "National Archives of Zimbabwe"@en, "Nasionale Argief van Zimbabwe"@af ;
+    skos:prefLabel "National Archives of Zimbabwe"@en, "Nasionale Argief van Zimbabwe"@af, "Archivos Nacionales de Zimbabue"@es, "Archives nationales du Zimbabwe"@fr, "Arquivos Nacionais do Zimbabué"@pt, "Nationalarchiv von Simbabwe"@de, "Nationaal Archief van Zimbabwe"@nl ;
     skos:scopeNote "Not a RiC-O term: which of RelaRiC's jurisdiction packs an institution uses, chosen in its settings."@en ;
     skos:definition "Closure periods, protected records, research permits, records schedules and transfers under the National Archives of Zimbabwe Act."@en .
 
 v:cdpa a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Cyber and Data Protection Act (Zimbabwe)"@en, "Wet op Kuber- en Databeskerming (Zimbabwe)"@af ;
+    skos:prefLabel "Cyber and Data Protection Act (Zimbabwe)"@en, "Wet op Kuber- en Databeskerming (Zimbabwe)"@af, "Ley de Ciberseguridad y Protección de Datos (Zimbabue)"@es, "Loi sur la cybersécurité et la protection des données (Zimbabwe)"@fr, "Lei da Cibersegurança e Proteção de Dados (Zimbabué)"@pt, "Cyber and Data Protection Act (Simbabwe)"@de ;
     skos:scopeNote "Not a RiC-O term: which of RelaRiC's jurisdiction packs an institution uses, chosen in its settings."@en ;
     skos:definition "The Act as a jurisdiction of the privacy registers, with its data controller licences."@en .

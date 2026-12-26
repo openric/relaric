@@ -18,13 +18,13 @@ v: a skos:ConceptScheme ;
 v:ascending a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Ascending"@en, "Stygend"@af ;
+    skos:prefLabel "Ascending"@en, "Stygend"@af, "Clasificación en orden ascendente"@es, "Croissant"@fr, "Ascendente"@pt, "Aufsteigend"@de, "Oplopend"@nl ;
     skos:scopeNote "Not a RiC-O term: how RelaRiC lists units of description when browsing, as Heratio's ahg-display browse settings do; not exported."@en ;
     skos:definition "A to Z, oldest first."@en .
 
 v:descending a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Descending"@en, "Dalend"@af ;
+    skos:prefLabel "Descending"@en, "Dalend"@af, "Descendente"@es, "Décroissant"@fr, "Descendente"@pt, "Absteigend"@de, "Aflopend"@nl ;
     skos:scopeNote "Not a RiC-O term: how RelaRiC lists units of description when browsing, as Heratio's ahg-display browse settings do; not exported."@en ;
     skos:definition "Z to A, newest first."@en .

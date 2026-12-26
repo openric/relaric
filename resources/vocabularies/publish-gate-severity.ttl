@@ -18,13 +18,13 @@ v: a skos:ConceptScheme ;
 v:blocker a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Blocker"@en, "Blokkeerder"@af ;
+    skos:prefLabel "Blocker"@en, "Blokkeerder"@af, "Bloqueante"@es, "Blocage"@fr, "Bloqueio"@pt, "Blocker"@de, "Blokkeer"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the workflow, as Heratio's ahg-workflow keeps it."@en ;
     skos:definition "Publishing is refused until it passes."@en .
 
 v:warning a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Warning"@en, "Waarskuwing"@af ;
+    skos:prefLabel "Warning"@en, "Waarskuwing"@af, "Advertencia"@es, "Avertissement"@fr, "Aviso"@pt, "Warnung"@de, "Waarschuwing"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the workflow, as Heratio's ahg-workflow keeps it."@en ;
     skos:definition "Publishing goes ahead, with a warning."@en .

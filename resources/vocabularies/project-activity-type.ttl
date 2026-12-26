@@ -18,125 +18,125 @@ v: a skos:ConceptScheme ;
 v:create a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Created"@en, "Geskep"@af ;
+    skos:prefLabel "Created"@en, "Geskep"@af, "Creado"@es, "Ajouté"@fr, "Produzido"@pt, "Erstellt"@de, "Aangemaakt"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "The project made."@en .
 
 v:update a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Changed"@en, "Verander"@af ;
+    skos:prefLabel "Changed"@en, "Verander"@af, "Modificado"@es, "Modifié"@fr, "Alterado"@pt, "Geändert"@de, "Gewijzigd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "The project changed."@en .
 
 v:share a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Shared"@en, "Gedeel"@af ;
+    skos:prefLabel "Shared"@en, "Gedeel"@af, "Compartido"@es, "Partagé"@fr, "Partilhado"@pt, "Geteilt"@de, "Gedeeld"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A collaborator invited, or a link made."@en .
 
 v:collect a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Resource added"@en, "Hulpbron bygevoeg"@af ;
+    skos:prefLabel "Resource added"@en, "Hulpbron bygevoeg"@af, "Recurso agregado"@es, "Ressource ajoutée"@fr, "Recurso adicionado"@pt, "Ressource hinzugefügt"@de, "Bron toegevoegd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A resource added."@en .
 
 v:remove a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Removed"@en, "Verwyder"@af ;
+    skos:prefLabel "Removed"@en, "Verwyder"@af, "Eliminado"@es, "Retiré"@fr, "Removido"@pt, "Entfernt"@de, "Verwijderd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Something removed."@en .
 
 v:milestone a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Milestone"@en, "Mylpaal"@af ;
+    skos:prefLabel "Milestone"@en, "Mylpaal"@af, "Hito"@es, "Jalon"@fr, "Marco"@pt, "Meilenstein"@de, "Mijlpaal"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A milestone added or changed."@en .
 
 v:output a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Output"@en, "Uitset"@af ;
+    skos:prefLabel "Output"@en, "Uitset"@af, "Salida"@es, "Résultat"@fr, "Resultado"@pt, "Ergebnis"@de, "Output"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "An output added or changed."@en .
 
 v:team a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Team"@en, "Span"@af ;
+    skos:prefLabel "Team"@en, "Span"@af, "Equipo"@es, "Équipe"@fr, "Equipa"@pt, "Team"@de, "Team"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A team member added or changed."@en .
 
 v:discuss a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Discussion"@en, "Bespreking"@af ;
+    skos:prefLabel "Discussion"@en, "Bespreking"@af, "Discusión"@es, "Discussion"@fr, "Discussão"@pt, "Diskussion"@de, "Overleg"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A discussion or comment."@en .
 
 v:clipboard-add a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Clipboard"@en, "Knipbord"@af ;
+    skos:prefLabel "Clipboard"@en, "Knipbord"@af, "Portapapeles"@es, "Presse-papier"@fr, "Área de transferência"@pt, "Zwischenablage"@de, "Klembord"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Records put on the project's clipboard."@en .
 
 v:export a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Exported"@en, "Uitgevoer"@af ;
+    skos:prefLabel "Exported"@en, "Uitgevoer"@af, "Exportado"@es, "Exporté"@fr, "Exportado"@pt, "Exportiert"@de, "Geëxporteerd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "The project exported."@en .
 
 v:funding a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Funding recorded"@en, "Befondsing aangeteken"@af ;
+    skos:prefLabel "Funding recorded"@en, "Befondsing aangeteken"@af, "Financiación registrada"@es, "Financement enregistré"@fr, "Financiamento registado"@pt, "Finanzierung erfasst"@de, "Financiering geregistreerd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A grant or award recorded or changed."@en .
 
 v:grant a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Grant application"@en, "Toelaagaansoek"@af ;
+    skos:prefLabel "Grant application"@en, "Toelaagaansoek"@af, "Solicitud de subvención"@es, "Demande de subvention"@fr, "Candidatura a subsídio"@pt, "Förderantrag"@de, "Subsidieaanvraag"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A grant application started or changed."@en .
 
 v:dmp a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Data management plan"@en, "Databestuursplan"@af ;
+    skos:prefLabel "Data management plan"@en, "Databestuursplan"@af, "Plan de gestión de datos"@es, "Plan de gestion des données"@fr, "Plano de gestão de dados"@pt, "Datenmanagementplan"@de, "Data managementplan"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A data management plan started or changed."@en .
 
 v:ethics a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Ethics approval"@en, "Etiekgoedkeuring"@af ;
+    skos:prefLabel "Ethics approval"@en, "Etiekgoedkeuring"@af, "Aprobación ética"@es, "Approbation éthique"@fr, "Aprovação ética"@pt, "Ethikgenehmigung"@de, "Ethische goedkeuring"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "An ethics approval recorded or changed."@en .
 
 v:impact a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Impact scanned"@en, "Impak nagegaan"@af ;
+    skos:prefLabel "Impact scanned"@en, "Impak nagegaan"@af, "Impacto evaluado"@es, "Impact analysé"@fr, "Impacto verificado"@pt, "Wirkung erfasst"@de, "Impact geanalyseerd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Signs of impact looked for."@en .
 
 v:replication a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Replication pack built"@en, "Replikasiepakket gebou"@af ;
+    skos:prefLabel "Replication pack built"@en, "Replikasiepakket gebou"@af, "Paquete de replicación generado"@es, "Pack de réplication créé"@fr, "Pacote de replicação criado"@pt, "Replikationspaket erstellt"@de, "Replicatiepakket opgebouwd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A replication pack built."@en .
 
 v:doi a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "DOI registered"@en, "DOI geregistreer"@af ;
+    skos:prefLabel "DOI registered"@en, "DOI geregistreer"@af, "DOI registrado"@es, "DOI enregistré"@fr, "DOI registado"@pt, "DOI registriert"@de, "DOI geregistreerd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A DOI registered at DataCite."@en .

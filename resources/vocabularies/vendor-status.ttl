@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:active a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Active"@en, "Aktief"@af ;
+    skos:prefLabel "Active"@en, "Aktief"@af, "Activo"@es, "Actif"@fr, "Ativo"@pt, "Aktiv"@de, "Dynamisch"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's vendors and the work they do on its records, as Heratio's ahg-vendor keeps it."@en ;
     skos:definition "Work may be sent."@en .
 
 v:inactive a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Inactive"@en, "Onaktief"@af ;
+    skos:prefLabel "Inactive"@en, "Onaktief"@af, "Inactivo"@es, "Inactif"@fr, "Inativo"@pt, "Inaktiv"@de, "Inactief"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's vendors and the work they do on its records, as Heratio's ahg-vendor keeps it."@en ;
     skos:definition "No longer used."@en .
 
 v:suspended a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Suspended"@en, "Opgeskort"@af ;
+    skos:prefLabel "Suspended"@en, "Opgeskort"@af, "Suspendido"@es, "Suspendu"@fr, "Suspenso"@pt, "Ausgesetzt"@de, "Opgeschort"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's vendors and the work they do on its records, as Heratio's ahg-vendor keeps it."@en ;
     skos:definition "Not to be used until reinstated."@en .
 
 v:pending-approval a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Pending approval"@en, "Wag op goedkeuring"@af ;
+    skos:prefLabel "Pending approval"@en, "Wag op goedkeuring"@af, "Pendiente de aprobación"@es, "En attente d'approbation"@fr, "Pendente de aprovação"@pt, "Ausstehende Genehmigung"@de, "In afwachting van goedkeuring"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's vendors and the work they do on its records, as Heratio's ahg-vendor keeps it."@en ;
     skos:definition "Not yet approved for use."@en .

@@ -18,139 +18,139 @@ v: a skos:ConceptScheme ;
 v:row-1-col a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "1 column row"@en, "Ry met 1 kolom"@af ;
+    skos:prefLabel "1 column row"@en, "Ry met 1 kolom"@af, "Fila de 1 columna"@es, "Ligne à 1 colonne"@fr, "Linha de 1 coluna"@pt, "1-spaltige Zeile"@de, "1-koloms regel"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's landing pages on its public site, as Heratio's ahg-landing-page keeps them."@en ;
     skos:definition "A row holding blocks in one column."@en .
 
 v:row-2-col a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "2 column row"@en, "Ry met 2 kolomme"@af ;
+    skos:prefLabel "2 column row"@en, "Ry met 2 kolomme"@af, "Fila de 2 columnas"@es, "Ligne à 2 colonnes"@fr, "Linha de 2 colunas"@pt, "2-spaltige Zeile"@de, "2-koloms regel"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's landing pages on its public site, as Heratio's ahg-landing-page keeps them."@en ;
     skos:definition "A row holding blocks in two columns."@en .
 
 v:row-3-col a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "3 column row"@en, "Ry met 3 kolomme"@af ;
+    skos:prefLabel "3 column row"@en, "Ry met 3 kolomme"@af, "Fila de 3 columnas"@es, "Ligne à 3 colonnes"@fr, "Linha de 3 colunas"@pt, "3-spaltige Zeile"@de, "3-koloms regel"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's landing pages on its public site, as Heratio's ahg-landing-page keeps them."@en ;
     skos:definition "A row holding blocks in three columns."@en .
 
 v:hero-banner a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Hero banner"@en, "Hoofbanier"@af ;
+    skos:prefLabel "Hero banner"@en, "Hoofbanier"@af, "Cabecera destacada"@es, "Bannière principale"@fr, "Faixa de destaque"@pt, "Hero-Banner"@de, "Hero banner"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's landing pages on its public site, as Heratio's ahg-landing-page keeps them."@en ;
     skos:definition "A large banner with an image, a heading and a button."@en .
 
 v:text-content a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Text"@en, "Teks"@af ;
+    skos:prefLabel "Text"@en, "Teks"@af, "Texto"@es, "Texte"@fr, "Texto"@pt, "Text"@de, "Tekst"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's landing pages on its public site, as Heratio's ahg-landing-page keeps them."@en ;
     skos:definition "Text written in Markdown."@en .
 
 v:image-carousel a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Image carousel"@en, "Beeldkarrousel"@af ;
+    skos:prefLabel "Image carousel"@en, "Beeldkarrousel"@af, "Carrusel de imágenes"@es, "Carrousel d'images"@fr, "Carrossel de imagens"@pt, "Bildkarussell"@de, "Beeldencarrousel"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's landing pages on its public site, as Heratio's ahg-landing-page keeps them."@en ;
     skos:definition "A slideshow of images, chosen or from published records."@en .
 
 v:search-box a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Search box"@en, "Soekblokkie"@af ;
+    skos:prefLabel "Search box"@en, "Soekblokkie"@af, "Cuadro de búsqueda"@es, "Zone de recherche"@fr, "Caixa de pesquisa"@pt, "Suchfeld"@de, "Zoekvak"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's landing pages on its public site, as Heratio's ahg-landing-page keeps them."@en ;
     skos:definition "A search of the catalogue."@en .
 
 v:statistics a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Statistics"@en, "Statistiek"@af ;
+    skos:prefLabel "Statistics"@en, "Statistiek"@af, "Estadísticas"@es, "Statistiques"@fr, "Estatísticas"@pt, "Statistiken"@de, "Statistieken"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's landing pages on its public site, as Heratio's ahg-landing-page keeps them."@en ;
     skos:definition "How much of each kind is published."@en .
 
 v:browse-panels a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Browse panels"@en, "Bladsypanele"@af ;
+    skos:prefLabel "Browse panels"@en, "Bladsypanele"@af, "Paneles de exploración"@es, "Panneaux de consultation"@fr, "Painéis de navegação"@pt, "Browse-Bereiche"@de, "Bladerpanelen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's landing pages on its public site, as Heratio's ahg-landing-page keeps them."@en ;
     skos:definition "Cards leading to each part of the catalogue, with how much each holds."@en .
 
 v:recent-items a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Recent items"@en, "Onlangse items"@af ;
+    skos:prefLabel "Recent items"@en, "Onlangse items"@af, "Unidades documentales recientes"@es, "Pièces récentes"@fr, "Itens recentes"@pt, "Neueste Objekte"@de, "Recente stukken"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's landing pages on its public site, as Heratio's ahg-landing-page keeps them."@en ;
     skos:definition "The descriptions published most recently."@en .
 
 v:holdings-list a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Holdings list"@en, "Lys van bestande"@af ;
+    skos:prefLabel "Holdings list"@en, "Lys van bestande"@af, "Lista de fondos"@es, "Liste des fonds"@fr, "Lista de acervo"@pt, "Bestandsliste"@de, "Lijst met archieven en collecties"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's landing pages on its public site, as Heratio's ahg-landing-page keeps them."@en ;
     skos:definition "The top-level descriptions, of a repository or of all."@en .
 
 v:featured-items a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Featured items"@en, "Uitgeligte items"@af ;
+    skos:prefLabel "Featured items"@en, "Uitgeligte items"@af, "Unidades documentales destacadas"@es, "Pièces en vedette"@fr, "Itens em destaque"@pt, "Ausgewählte Objekte"@de, "Uitgelichte stukken"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's landing pages on its public site, as Heratio's ahg-landing-page keeps them."@en ;
     skos:definition "Descriptions chosen to be shown."@en .
 
 v:repository-spotlight a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Repository spotlight"@en, "Bewaarplek in die kollig"@af ;
+    skos:prefLabel "Repository spotlight"@en, "Bewaarplek in die kollig"@af, "Institución archivística destacada"@es, "Institution de conservation en vedette"@fr, "Entidade detentora em destaque"@pt, "Archiv im Fokus"@de, "Archiefinstelling in de schijnwerpers"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's landing pages on its public site, as Heratio's ahg-landing-page keeps them."@en ;
     skos:definition "A repository with its holdings and how to reach it."@en .
 
 v:map a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Map"@en, "Kaart"@af ;
+    skos:prefLabel "Map"@en, "Kaart"@af, "Mapa"@es, "Carte"@fr, "Mapa"@pt, "Karte"@de, "Map"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's landing pages on its public site, as Heratio's ahg-landing-page keeps them."@en ;
     skos:definition "A map of the published places and repositories."@en .
 
 v:header-section a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Header"@en, "Opskrif"@af ;
+    skos:prefLabel "Header"@en, "Opskrif"@af, "Encabezado"@es, "En-tête"@fr, "Cabeçalho"@pt, "Kopfbereich"@de, "Kop"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's landing pages on its public site, as Heratio's ahg-landing-page keeps them."@en ;
     skos:definition "A heading and subheading for the page."@en .
 
 v:footer-section a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Footer"@en, "Voetskrif"@af ;
+    skos:prefLabel "Footer"@en, "Voetskrif"@af, "Pie de página"@es, "Pied de page"@fr, "Rodapé"@pt, "Fußbereich"@de, "Voet"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's landing pages on its public site, as Heratio's ahg-landing-page keeps them."@en ;
     skos:definition "Columns of links at the foot of the page."@en .
 
 v:quick-links a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Quick links"@en, "Vinnige skakels"@af ;
+    skos:prefLabel "Quick links"@en, "Vinnige skakels"@af, "Enlaces rápidos"@es, "Liens rapides"@fr, "Links rápidos"@pt, "Schnellzugriffslinks"@de, "Snelle links"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's landing pages on its public site, as Heratio's ahg-landing-page keeps them."@en ;
     skos:definition "A row of buttons to other pages."@en .
 
 v:copyright-bar a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Copyright bar"@en, "Kopieregstrook"@af ;
+    skos:prefLabel "Copyright bar"@en, "Kopieregstrook"@af, "Barra de derechos de autor"@es, "Barre de droits d'auteur"@fr, "Barra de direitos de autor"@pt, "Copyright-Leiste"@de, "Copyrightbalk"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's landing pages on its public site, as Heratio's ahg-landing-page keeps them."@en ;
     skos:definition "A copyright notice with the year."@en .
 
 v:spacer a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Spacer"@en, "Spasie"@af ;
+    skos:prefLabel "Spacer"@en, "Spasie"@af, "Espaciador"@es, "Espacement"@fr, "Espaçador"@pt, "Abstandhalter"@de, "Tussenruimte"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's landing pages on its public site, as Heratio's ahg-landing-page keeps them."@en ;
     skos:definition "Space between blocks."@en .
 
 v:divider a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Divider"@en, "Skeidslyn"@af ;
+    skos:prefLabel "Divider"@en, "Skeidslyn"@af, "Separador"@es, "Séparateur"@fr, "Divisor"@pt, "Trennlinie"@de, "Scheiding"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's landing pages on its public site, as Heratio's ahg-landing-page keeps them."@en ;
     skos:definition "A line between blocks."@en .

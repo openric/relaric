@@ -53,6 +53,12 @@ class SettingsController extends Controller
             'interface_languages.*' => ['string', Rule::in(InterfaceLanguages::available())],
             'jurisdiction_packs' => ['nullable', 'array'],
             'jurisdiction_packs.*' => ['nullable', 'string', 'max:64'],
+            'text_translations' => ['nullable', 'array'],
+            'text_translations.*' => ['array:'.implode(',', Institution::TRANSLATED)],
+            'text_translations.*.catalogue_heading' => ['nullable', 'string', 'max:255'],
+            'text_translations.*.catalogue_introduction' => ['nullable', 'string', 'max:5000'],
+            'text_translations.*.catalogue_credits' => ['nullable', 'string', 'max:5000'],
+            'text_translations.*.footer_text' => ['nullable', 'string', 'max:2000'],
             'lens_limits' => ['nullable', 'array:nodes,edges,seconds'],
             'lens_limits.nodes' => ['nullable', 'integer', 'min:1', 'max:'.config('workspace.lenses.ceiling.nodes')],
             'lens_limits.edges' => ['nullable', 'integer', 'min:1', 'max:'.config('workspace.lenses.ceiling.edges')],
@@ -69,6 +75,18 @@ class SettingsController extends Controller
             'registration_open' => $request->boolean('registration_open'),
             'currency' => $request->has('currency') ? $blank('currency') : $institution->currency,
             'interface_languages' => array_values(array_unique(['en', ...($data['interface_languages'] ?? [])]))];
+        // Field => language => text, for the offered languages only and without the empty ones; only where the form asked.
+        if (array_key_exists('text_translations', $data)) {
+            $translations = [];
+            foreach (array_intersect_key($data['text_translations'] ?? [], array_flip(InterfaceLanguages::offered($institution))) as $tag => $fields) {
+                foreach (array_intersect_key((array) $fields, array_flip(Institution::TRANSLATED)) as $field => $text) {
+                    if (trim((string) $text) !== '') {
+                        $translations[$field][$tag] = trim((string) $text);
+                    }
+                }
+            }
+            $changes['text_translations'] = $translations ?: null;
+        }
         // Only where the form asked (the lenses module).
         if (array_key_exists('lens_limits', $data)) {
             $changes['lens_limits'] = array_map(intval(...), array_filter($data['lens_limits'] ?? [])) ?: null;

@@ -18,13 +18,13 @@ v: a skos:ConceptScheme ;
 v:email a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "By verified email"@en, "Volgens geverifieerde e-pos"@af ;
+    skos:prefLabel "By verified email"@en, "Volgens geverifieerde e-pos"@af, "Por correo electrónico verificado"@es, "Par courriel vérifié"@fr, "Por email verificado"@pt, "Durch verifizierte E-Mail"@de, "Op geverifieerde e-mail"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's sign-in settings, as Heratio's ahg-user-manage and ahg-security-clearance keep them."@en ;
     skos:definition "The provider's verified email address is the account's email address."@en .
 
 v:subject a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "By subject"@en, "Volgens subjek"@af ;
+    skos:prefLabel "By subject"@en, "Volgens subjek"@af, "Por materia"@es, "Par sujet"@fr, "Por assunto"@pt, "Nach Gegenstand"@de, "Op onderwerp"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's sign-in settings, as Heratio's ahg-user-manage and ahg-security-clearance keep them."@en ;
     skos:definition "The provider's subject identifier, linked to the account once, after an administrator approved it."@en .

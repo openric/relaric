@@ -36,6 +36,24 @@
         <label for="footer_text">{{ __('Text in the footer') }}</label>
         <small id="footer-help">{{ __('Shown in the footer of every page: an address, contact details, opening hours. Plain text; a new line starts a new line. The footer\'s links are the static pages given a place in it, under Public site, Static pages.') }}</small>
         <textarea id="footer_text" name="footer_text" rows="4" aria-describedby="footer-help">{{ old('footer_text', $institution->footer_text) }}</textarea>
+        @php($otherLanguages = array_values(array_diff(\App\Support\InterfaceLanguages::offered($institution), ['en'])))
+        @if($otherLanguages !== [])
+            <h3>{{ __('These texts in other languages') }}</h3>
+            <p><small>{{ __('A visitor who chooses one of the interface languages below sees the heading, introduction, credits and footer text written for it; where one is empty, the text above is shown.') }}</small></p>
+            @foreach($otherLanguages as $tag)
+                <details @if(collect($institution->text_translations ?? [])->contains(fn ($byLanguage) => isset($byLanguage[$tag]))) open @endif>
+                    <summary lang="{{ $tag }}">{{ \App\Support\InterfaceLanguages::name($tag) }}</summary>
+                    @foreach(['catalogue_heading' => __('Heading on the catalogue\'s home page'), 'catalogue_introduction' => __('Introduction on the catalogue\'s home page'), 'catalogue_credits' => __('Credits for data reused from others'), 'footer_text' => __('Text in the footer')] as $field => $label)
+                        <label for="t-{{ $tag }}-{{ $field }}">{{ $label }}</label>
+                        @if($field === 'catalogue_heading')
+                            <input id="t-{{ $tag }}-{{ $field }}" name="text_translations[{{ $tag }}][{{ $field }}]" lang="{{ $tag }}" maxlength="255" value="{{ old("text_translations.$tag.$field", $institution->text_translations[$field][$tag] ?? '') }}">
+                        @else
+                            <textarea id="t-{{ $tag }}-{{ $field }}" name="text_translations[{{ $tag }}][{{ $field }}]" lang="{{ $tag }}" rows="{{ $field === 'footer_text' ? 4 : 6 }}">{{ old("text_translations.$tag.$field", $institution->text_translations[$field][$tag] ?? '') }}</textarea>
+                        @endif
+                    @endforeach
+                </details>
+            @endforeach
+        @endif
         <h2>{{ __('Images') }}</h2>
         <p><a href="{{ route('watermark.edit') }}">{{ __('Watermark on the reference copies of images') }}</a></p>
         <h2>{{ __('Users') }}</h2>

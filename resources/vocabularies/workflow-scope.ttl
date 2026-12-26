@@ -18,20 +18,20 @@ v: a skos:ConceptScheme ;
 v:global a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Global"@en, "Globaal"@af ;
+    skos:prefLabel "Global"@en, "Globaal"@af, "Global"@es, "Général"@fr, "Global"@pt, "Global"@de, "Globaal"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the workflow, as Heratio's ahg-workflow keeps it."@en ;
     skos:definition "Everywhere in the institution, as its default."@en .
 
 v:repository a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Repository"@en, "Bewaarplek"@af ;
+    skos:prefLabel "Repository"@en, "Bewaarplek"@af, "Institución archivística"@es, "Dépôt"@fr, "Entidade detentora"@pt, "Archiv"@de, "Archiefinstelling"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the workflow, as Heratio's ahg-workflow keeps it."@en ;
     skos:definition "The descriptions a repository holds."@en .
 
 v:collection a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Collection"@en, "Versameling"@af ;
+    skos:prefLabel "Collection"@en, "Versameling"@af, "Colección"@es, "Collection"@fr, "Coleção"@pt, "Sammlung"@de, "Collectie"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the workflow, as Heratio's ahg-workflow keeps it."@en ;
     skos:definition "A unit of description and everything inside it."@en .

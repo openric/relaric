@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:exact a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Exact match"@en ;
+    skos:prefLabel "Exact match"@en, "Coincidencia exacta"@es, "Correspondance exacte"@fr, "Correspondência exata"@pt, "Exakte Übereinstimmung"@de, "Exacte match"@nl ;
     skos:scopeNote "Exported as skos:exactMatch."@en ;
     skos:definition "The two concepts can be used interchangeably."@en .
 
 v:close a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Close match"@en ;
+    skos:prefLabel "Close match"@en, "Coincidencia aproximada"@es, "Correspondance proche"@fr, "Correspondência aproximada"@pt, "Nahe Übereinstimmung"@de, "Nauwe match"@nl ;
     skos:scopeNote "Exported as skos:closeMatch."@en ;
     skos:definition "The two concepts are similar enough to be used interchangeably in some applications."@en .
 
 v:broad a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Broader match"@en ;
+    skos:prefLabel "Broader match"@en, "Coincidencia más amplia"@es, "Correspondance plus large"@fr, "Correspondência mais ampla"@pt, "Oberbegriffliche Übereinstimmung"@de, "Broidere match"@nl ;
     skos:scopeNote "Exported as skos:broadMatch."@en ;
     skos:definition "The other concept is broader than this one."@en .
 
 v:narrow a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Narrower match"@en ;
+    skos:prefLabel "Narrower match"@en, "Coincidencia más específica"@es, "Correspondance plus étroite"@fr, "Correspondência mais específica"@pt, "Unterbegriffliche Übereinstimmung"@de, "smallere match"@nl ;
     skos:scopeNote "Exported as skos:narrowMatch."@en ;
     skos:definition "The other concept is narrower than this one."@en .
 
 v:related a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Related match"@en ;
+    skos:prefLabel "Related match"@en, "Coincidencia relacionada"@es, "Correspondance associée"@fr, "Correspondência relacionada"@pt, "Verwandte Übereinstimmung"@de, "Gerelateerde match"@nl ;
     skos:scopeNote "Exported as skos:relatedMatch."@en ;
     skos:definition "The two concepts are associated."@en .

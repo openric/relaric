@@ -18,48 +18,48 @@ v: a skos:ConceptScheme ;
 v:primary-source a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Primary source"@en, "Primêre bron"@af ;
+    skos:prefLabel "Primary source"@en, "Primêre bron"@af, "Fuente primaria"@es, "Source primaire"@fr, "Fonte primária"@pt, "Primärquelle"@de, "Primaire bron"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A primary source."@en .
 
 v:secondary-source a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Secondary source"@en, "Sekondêre bron"@af ;
+    skos:prefLabel "Secondary source"@en, "Sekondêre bron"@af, "Fuente secundaria"@es, "Source secondaire"@fr, "Fonte secundária"@pt, "Sekundärquelle"@de, "Secundaire bron"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A secondary source."@en .
 
 v:archival-record a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Archival record"@en, "Argiefrekord"@af ;
+    skos:prefLabel "Archival record"@en, "Argiefrekord"@af, "Documento de archivo"@es, "Document d'archives"@fr, "Documento de arquivo"@pt, "Archivalische Unterlage"@de, "Archiefstuk"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "An archival record."@en .
 
 v:oral-testimony a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Oral testimony"@en, "Mondelinge getuienis"@af ;
+    skos:prefLabel "Oral testimony"@en, "Mondelinge getuienis"@af, "Testimonio oral"@es, "Témoignage oral"@fr, "Testemunho oral"@pt, "Mündliche Überlieferung"@de, "Mondelinge getuigenis"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Oral testimony."@en .
 
 v:material-object a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Material object"@en, "Materiële voorwerp"@af ;
+    skos:prefLabel "Material object"@en, "Materiële voorwerp"@af, "Objeto material"@es, "Objet matériel"@fr, "Objeto material"@pt, "Materialobjekt"@de, "Materiaal object"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A material object."@en .
 
 v:observation a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Observation"@en, "Waarneming"@af ;
+    skos:prefLabel "Observation"@en, "Waarneming"@af, "Observación"@es, "Observation"@fr, "Observação"@pt, "Beobachtung"@de, "Observatie"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "An observation."@en .
 
 v:derived-analysis a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Derived analysis"@en, "Afgeleide ontleding"@af ;
+    skos:prefLabel "Derived analysis"@en, "Afgeleide ontleding"@af, "Análisis derivado"@es, "Analyse dérivée"@fr, "Análise derivada"@pt, "Abgeleitete Analyse"@de, "Afgeleide analyse"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "An analysis derived from other evidence."@en .

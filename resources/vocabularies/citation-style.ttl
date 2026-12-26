@@ -18,41 +18,41 @@ v: a skos:ConceptScheme ;
 v:chicago a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Chicago (17th edition)"@en, "Chicago (17de uitgawe)"@af ;
+    skos:prefLabel "Chicago (17th edition)"@en, "Chicago (17de uitgawe)"@af, "Chicago (17.ª edición)"@es, "Chicago (17e édition)"@fr, "Chicago (17.ª edição)"@pt, "Chicago (17. Auflage)"@de, "Chicago (17e druk)"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Chicago Manual of Style, notes and bibliography."@en .
 
 v:apa a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "APA (7th edition)"@en, "APA (7de uitgawe)"@af ;
+    skos:prefLabel "APA (7th edition)"@en, "APA (7de uitgawe)"@af, "APA (7.ª edición)"@es, "APA (7e édition)"@fr, "APA (7.ª edição)"@pt, "APA (7. Auflage)"@de, "APA (7e druk)"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "American Psychological Association."@en .
 
 v:mla a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "MLA (9th edition)"@en, "MLA (9de uitgawe)"@af ;
+    skos:prefLabel "MLA (9th edition)"@en, "MLA (9de uitgawe)"@af, "MLA (9.ª edición)"@es, "MLA (9e édition)"@fr, "MLA (9.ª edição)"@pt, "MLA (9. Auflage)"@de, "MLA (9e druk)"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Modern Language Association."@en .
 
 v:harvard a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Harvard"@en, "Harvard"@af ;
+    skos:prefLabel "Harvard"@en, "Harvard"@af, "Harvard"@es, "Harvard"@fr, "Harvard"@pt, "Harvard"@de, "Harvard"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Harvard referencing."@en .
 
 v:turabian a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Turabian"@en, "Turabian"@af ;
+    skos:prefLabel "Turabian"@en, "Turabian"@af, "Turabian"@es, "Turabian"@fr, "Turabian"@pt, "Turabian"@de, "Turabian"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Turabian, notes and bibliography."@en .
 
 v:isadg a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "ISAD(G) reference"@en, "ISAD(G)-verwysing"@af ;
+    skos:prefLabel "ISAD(G) reference"@en, "ISAD(G)-verwysing"@af, "Referencia ISAD(G)"@es, "Référence ISAD(G)"@fr, "Referência ISAD(G)"@pt, "ISAD(G)-Referenz"@de, "ISAD(G)-referentie"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Repository, reference code, title, dates and extent, as ISAD(G) has them."@en .

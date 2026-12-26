@@ -19,62 +19,62 @@ v: a skos:ConceptScheme ;
 v:fonds a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Fonds"@en ;
+    skos:prefLabel "Fonds"@en, "Fondo"@es, "Fonds"@fr, "Fundo"@pt, "Bestand"@de, "Archief"@nl ;
     skos:scopeNote "ISAD(G) 3.1.4; exported as rico:RecordSet."@en ;
     skos:definition "The whole of the records created or accumulated by one creator."@en .
 
 v:collection a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Collection"@en ;
+    skos:prefLabel "Collection"@en, "Colección"@es, "Collection"@fr, "Coleção"@pt, "Kollektion"@de, "Collectie"@nl ;
     skos:scopeNote "A level of AtoM and EAD beside the ISAD(G) levels; exported as rico:RecordSet."@en ;
     skos:definition "Records brought together on the basis of some common characteristic, without regard to their provenance; not a fonds."@en .
 
 v:record-group a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Record group"@en ;
+    skos:prefLabel "Record group"@en, "Grupo documental"@es, "Groupe de documents"@fr, "Grupo de documentos de arquivo"@pt, "Recordgruppe"@de, "Archiefgroep"@nl ;
     skos:scopeNote "A level of AtoM, after the North American practice (RAD, DACS), beside the ISAD(G) levels; exported as rico:RecordSet."@en ;
     skos:definition "The records of an organisation, or of a part of it, kept together as one body for arrangement and control, in the way a fonds is."@en .
 
 v:subfonds a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Subfonds"@en ;
+    skos:prefLabel "Subfonds"@en, "Subfondo"@es, "Sous-fonds"@fr, "Subfundo"@pt, "Teilbestand"@de, "Deelarchief"@nl ;
     skos:scopeNote "ISAD(G) 3.1.4; exported as rico:RecordSet."@en ;
     skos:definition "A subdivision of a fonds, such as the records of one office."@en .
 
 v:series a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Series"@en ;
+    skos:prefLabel "Series"@en, "Serie"@es, "Série"@fr, "Série"@pt, "Serie"@de, "Reeks"@nl ;
     skos:scopeNote "ISAD(G) 3.1.4; exported as rico:RecordSet."@en ;
     skos:definition "Records kept together because they share a function, form or subject."@en .
 
 v:subseries a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Subseries"@en ;
+    skos:prefLabel "Subseries"@en, "Subserie"@es, "Sous-série"@fr, "Subsérie"@pt, "Unterserie"@de, "Onderreeks"@nl ;
     skos:scopeNote "ISAD(G) 3.1.4; exported as rico:RecordSet."@en ;
     skos:definition "A subdivision of a series."@en .
 
 v:file a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "File"@en ;
+    skos:prefLabel "File"@en, "Unidad documental compuesta"@es, "Dossier"@fr, "Unidade de instalação"@pt, "Akte"@de, "Dossier"@nl ;
     skos:scopeNote "ISAD(G) 3.1.4; exported as rico:RecordSet."@en ;
     skos:definition "Records put together for use, usually about one matter."@en .
 
 v:item a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Item"@en ;
+    skos:prefLabel "Item"@en, "Unidad documental simple"@es, "Pièce"@fr, "Item"@pt, "Objekt"@de, "Stuk"@nl ;
     skos:scopeNote "ISAD(G) 3.1.4; exported as rico:Record."@en ;
     skos:definition "The smallest unit managed as a whole, such as a letter."@en .
 
 v:part a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Part"@en ;
+    skos:prefLabel "Part"@en, "Componente documental"@es, "Partie"@fr, "Parte"@pt, "Teil"@de, "Onderdeel"@nl ;
     skos:scopeNote "ISAD(G) 3.1.4; exported as rico:RecordPart."@en ;
     skos:definition "A component of an item, such as one page of a minute book."@en .

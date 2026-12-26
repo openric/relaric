@@ -18,35 +18,35 @@ v: a skos:ConceptScheme ;
 v:physical-condition a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Physical condition"@en, "Fisiese toestand"@af ;
+    skos:prefLabel "Physical condition"@en, "Fisiese toestand"@af, "Estado material"@es, "État matériel"@fr, "Estado físico"@pt, "Physischer Zustand"@de, "Fysieke toestand"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession, as AtoM and Heratio keep it; given in the CAAIS export."@en .
 
 v:conservation a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Conservation"@en, "Konservering"@af ;
+    skos:prefLabel "Conservation"@en, "Konservering"@af, "Conservación"@es, "Conservation"@fr, "Conservação"@pt, "Restaurierung"@de, "Conservatie"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession, as AtoM and Heratio keep it; given in the CAAIS export."@en .
 
 v:supplies a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Supplies"@en, "Voorrade"@af ;
+    skos:prefLabel "Supplies"@en, "Voorrade"@af, "Suministros"@es, "Fournitures"@fr, "Materiais"@pt, "Material"@de, "Verbruiksartikelen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession, as AtoM and Heratio keep it; given in the CAAIS export."@en .
 
 v:labour a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Labour"@en, "Arbeid"@af ;
+    skos:prefLabel "Labour"@en, "Arbeid"@af, "Mano de obra"@es, "Main-d'œuvre"@fr, "Mão de obra"@pt, "Personalaufwand"@de, "Arbeidsinzet"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession, as AtoM and Heratio keep it; given in the CAAIS export."@en .
 
 v:software-dependency a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Software dependency"@en, "Sagteware-afhanklikheid"@af ;
+    skos:prefLabel "Software dependency"@en, "Sagteware-afhanklikheid"@af, "Dependencia de software"@es, "Dépendance logicielle"@fr, "Dependência de software"@pt, "Softwareabhängigkeit"@de, "Software-afhankelijkheid"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession, as AtoM and Heratio keep it; given in the CAAIS export."@en .
 
 v:technical-access a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Technical access"@en, "Tegniese toegang"@af ;
+    skos:prefLabel "Technical access"@en, "Tegniese toegang"@af, "Acceso técnico"@es, "Accès technique"@fr, "Acesso técnico"@pt, "Technischer Zugang"@de, "Technische toegang"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession, as AtoM and Heratio keep it; given in the CAAIS export."@en .

@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:proposed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Proposed"@en, "Voorgestel"@af ;
+    skos:prefLabel "Proposed"@en, "Voorgestel"@af, "Propuesto"@es, "Proposé"@fr, "Proposto"@pt, "Vorgeschlagen"@de, "Vorgesteld"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Put forward."@en .
 
 v:testing a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Testing"@en, "Word getoets"@af ;
+    skos:prefLabel "Testing"@en, "Word getoets"@af, "En prueba"@es, "En test"@fr, "Em testes"@pt, "In Prüfung"@de, "Test"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Being tested."@en .
 
 v:supported a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Supported"@en, "Gestaaf"@af ;
+    skos:prefLabel "Supported"@en, "Gestaaf"@af, "Confirmado"@es, "Confirmé"@fr, "Apoiado"@pt, "Unterstützt"@de, "Ondersteund"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Borne out."@en .
 
 v:refuted a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Refuted"@en, "Weerlê"@af ;
+    skos:prefLabel "Refuted"@en, "Weerlê"@af, "Refutado"@es, "Réfuté"@fr, "Refutado"@pt, "Widerlegt"@de, "Weersproken"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Shown not to hold."@en .

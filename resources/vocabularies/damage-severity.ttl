@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:minor a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Minor"@en, "Gering"@af ;
+    skos:prefLabel "Minor"@en, "Gering"@af, "Menor"@es, "Mineur"@fr, "Minor"@pt, "Gering"@de, "Licht"@nl ;
     skos:scopeNote "Not a RiC-O term: how bad damage is, after Heratio's damage_severity dropdown (ADR 0030)."@en ;
     skos:definition "Does not affect use."@en .
 
 v:moderate a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Moderate"@en, "Matig"@af ;
+    skos:prefLabel "Moderate"@en, "Matig"@af, "Moderado"@es, "Modéré"@fr, "Moderado"@pt, "Mäßig"@de, "Matig"@nl ;
     skos:scopeNote "Not a RiC-O term: how bad damage is, after Heratio's damage_severity dropdown (ADR 0030)."@en ;
     skos:definition "Handle with care."@en .
 
 v:severe a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Severe"@en, "Ernstig"@af ;
+    skos:prefLabel "Severe"@en, "Ernstig"@af, "Grave"@es, "Sévère"@fr, "Grave"@pt, "Erheblich"@de, "Ernstig"@nl ;
     skos:scopeNote "Not a RiC-O term: how bad damage is, after Heratio's damage_severity dropdown (ADR 0030)."@en ;
     skos:definition "Content or use is at risk."@en .
 
 v:critical a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Critical"@en, "Kritiek"@af ;
+    skos:prefLabel "Critical"@en, "Kritiek"@af, "Crítico"@es, "Critique"@fr, "Crítico"@pt, "Kritisch"@de, "Kritiek"@nl ;
     skos:scopeNote "Not a RiC-O term: how bad damage is, after Heratio's damage_severity dropdown (ADR 0030)."@en ;
     skos:definition "Content is being lost now."@en .

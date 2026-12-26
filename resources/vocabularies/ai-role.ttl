@@ -18,13 +18,13 @@ v: a skos:ConceptScheme ;
 v:deployer a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Deployer"@en, "Ontplooier"@af ;
+    skos:prefLabel "Deployer"@en, "Ontplooier"@af, "Desplegador"@es, "Déployer"@fr, "Implementador"@pt, "Bereitsteller"@de, "Implementeerder"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's register of its AI systems, as Heratio's ahg-ai-compliance keeps it (EU AI Act; POPIA's accountability principle in South Africa)."@en ;
     skos:definition "Uses an AI system under its own authority, as an archive using RelaRiC's AI does."@en .
 
 v:provider a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Provider"@en, "Verskaffer"@af ;
+    skos:prefLabel "Provider"@en, "Verskaffer"@af, "Proveedor"@es, "Fournisseur"@fr, "Fornecedor"@pt, "Anbieter"@de, "Provider"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's register of its AI systems, as Heratio's ahg-ai-compliance keeps it (EU AI Act; POPIA's accountability principle in South Africa)."@en ;
     skos:definition "Develops an AI system and places it on the market or puts it into service."@en .

@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:destroy a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Destroy"@en, "Vernietig"@af ;
+    skos:prefLabel "Destroy"@en, "Vernietig"@af, "Eliminar"@es, "Éliminer"@fr, "Eliminar"@pt, "Vernichten"@de, "Vernietigen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the retention schedule, as Heratio's ahg-records-manage keeps it."@en ;
     skos:definition "Its files are erased and a certificate of destruction issued; its description is kept as evidence."@en .
 
 v:transfer a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Transfer"@en, "Oordrag"@af ;
+    skos:prefLabel "Transfer"@en, "Oordrag"@af, "Transferir"@es, "Transférer"@fr, "Transferir"@pt, "Transferieren"@de, "Overdragen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the retention schedule, as Heratio's ahg-records-manage keeps it."@en ;
     skos:definition "It is handed to another archive or body, named in the disposal."@en .
 
 v:retain a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Retain permanently"@en, "Behou permanent"@af ;
+    skos:prefLabel "Retain permanently"@en, "Behou permanent"@af, "Conservar permanentemente"@es, "Conserver définitivement"@fr, "Conservar permanentemente"@pt, "Dauerhaft bewahren"@de, "Permanent bewaren"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the retention schedule, as Heratio's ahg-records-manage keeps it."@en ;
     skos:definition "It is kept for good: it has archival value."@en .
 
 v:review a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Review"@en, "Hersien"@af ;
+    skos:prefLabel "Review"@en, "Hersien"@af, "Revisar"@es, "Examiner"@fr, "Rever"@pt, "Überprüfen"@de, "Beoordelen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the retention schedule, as Heratio's ahg-records-manage keeps it."@en ;
     skos:definition "Someone looks at it again and decides."@en .

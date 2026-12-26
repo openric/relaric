@@ -18,20 +18,20 @@ v: a skos:ConceptScheme ;
 v:active a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Active"@en, "Aktief"@af ;
+    skos:prefLabel "Active"@en, "Aktief"@af, "Activo"@es, "Actif"@fr, "Ativo"@pt, "Aktiv"@de, "Dynamisch"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "On the team."@en .
 
 v:inactive a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Inactive"@en, "Onaktief"@af ;
+    skos:prefLabel "Inactive"@en, "Onaktief"@af, "Inactivo"@es, "Inactif"@fr, "Inativo"@pt, "Inaktiv"@de, "Inactief"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "On the team, not working now."@en .
 
 v:former a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Former"@en, "Voormalig"@af ;
+    skos:prefLabel "Former"@en, "Voormalig"@af, "Anterior"@es, "Ancien"@fr, "Anterior"@pt, "Ehemals"@de, "Voormalig"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "No longer on the team."@en .

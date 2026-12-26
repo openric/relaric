@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:low a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Low"@en, "Laag"@af ;
+    skos:prefLabel "Low"@en, "Laag"@af, "Bajo"@es, "Faible"@fr, "Baixa"@pt, "Niedrig"@de, "Laag"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the donor agreement, as Heratio keeps it."@en ;
     skos:definition "It can wait."@en .
 
 v:normal a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Normal"@en, "Normaal"@af ;
+    skos:prefLabel "Normal"@en, "Normaal"@af, "Normal"@es, "Normal"@fr, "Normal"@pt, "Normal"@de, "Normaal"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the donor agreement, as Heratio keeps it."@en ;
     skos:definition "In the ordinary course."@en .
 
 v:high a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "High"@en, "Hoog"@af ;
+    skos:prefLabel "High"@en, "Hoog"@af, "Alto"@es, "Élevé"@fr, "Alta"@pt, "Hoch"@de, "Hoog"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the donor agreement, as Heratio keeps it."@en ;
     skos:definition "Soon."@en .
 
 v:urgent a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Urgent"@en, "Dringend"@af ;
+    skos:prefLabel "Urgent"@en, "Dringend"@af, "Urgente"@es, "Urgent"@fr, "Urgente"@pt, "Dringend"@de, "Urgent"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the donor agreement, as Heratio keeps it."@en ;
     skos:definition "At once."@en .

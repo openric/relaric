@@ -18,13 +18,13 @@ v: a skos:ConceptScheme ;
 v:prefer-local a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Keep ours"@en, "Behou ons s'n"@af ;
+    skos:prefLabel "Keep ours"@en, "Behou ons s'n"@af, "Conservar el nuestro"@es, "Conserver la nôtre"@fr, "Manter o nosso"@pt, "Unsere beibehalten"@de, "Behoud de onze"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's federation with its peers, as Heratio's ahg-federation keeps it."@en ;
     skos:definition "A concept the institution has stays as it is; only new concepts come in."@en .
 
 v:prefer-remote a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Take theirs"@en, "Neem hulle s'n"@af ;
+    skos:prefLabel "Take theirs"@en, "Neem hulle s'n"@af, "Adoptar el suyo"@es, "Prendre la leur"@fr, "Adotar o deles"@pt, "Ihre übernehmen"@de, "Neem die van hen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's federation with its peers, as Heratio's ahg-federation keeps it."@en ;
     skos:definition "A concept the institution has takes the peer's labels and notes."@en .

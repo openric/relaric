@@ -18,20 +18,20 @@ v: a skos:ConceptScheme ;
 v:draft a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Draft"@en, "Konsep"@af ;
+    skos:prefLabel "Draft"@en, "Konsep"@af, "Borrador"@es, "Ébauche"@fr, "Preliminar"@pt, "Entwurf"@de, "Concept"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Reserved at DataCite; it does not resolve yet."@en .
 
 v:registered a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Registered"@en, "Geregistreer"@af ;
+    skos:prefLabel "Registered"@en, "Geregistreer"@af, "Registrado"@es, "Enregistré"@fr, "Registado"@pt, "Registriert"@de, "Geregistreerd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Resolves, but is not in DataCite's search."@en .
 
 v:findable a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Findable"@en, "Vindbaar"@af ;
+    skos:prefLabel "Findable"@en, "Vindbaar"@af, "Localizable"@es, "Repérable"@fr, "Encontrável"@pt, "Auffindbar"@de, "Vindbaar"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Resolves and is in DataCite's search."@en .

@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:none a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "None - no concern"@en, "Geen - geen kommer"@af ;
+    skos:prefLabel "None - no concern"@en, "Geen - geen kommer"@af, "Ninguno - sin incidencia"@es, "Aucun - sans objet"@fr, "Nenhum - sem preocupação"@pt, "Keine - keine Relevanz"@de, "Geen - geen betrokkenheid"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the record's provenance overview, as Heratio keeps it."@en ;
     skos:definition "No concern."@en .
 
 v:flagged a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Flagged for review"@en, "Gemerk vir hersiening"@af ;
+    skos:prefLabel "Flagged for review"@en, "Gemerk vir hersiening"@af, "Marcado para revisión"@es, "Signalé pour examen"@fr, "Sinalizado para revisão"@pt, "Zur Prüfung markiert"@de, "Gemarkeerd voor beoordeling"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the record's provenance overview, as Heratio keeps it."@en ;
     skos:definition "To be reviewed."@en .
 
 v:claimed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Subject to a restitution claim"@en, "Onderhewig aan 'n restitusie-eis"@af ;
+    skos:prefLabel "Subject to a restitution claim"@en, "Onderhewig aan 'n restitusie-eis"@af, "Sujeto a reclamación de restitución"@es, "Faisant l'objet d'une demande de restitution"@fr, "Sujeito a reclamação de restituição"@pt, "Von einem Restitutionsanspruch betroffen"@de, "Onderworpen aan een restitutieclaim"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the record's provenance overview, as Heratio keeps it."@en ;
     skos:definition "A restitution claim has been made."@en .
 
 v:restituted a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Restituted / repatriated"@en, "Gerestitueer / gerepatrieer"@af ;
+    skos:prefLabel "Restituted / repatriated"@en, "Gerestitueer / gerepatrieer"@af, "Restituido / repatriado"@es, "Restitué / rapatrié"@fr, "Restituído / repatriado"@pt, "Restituiert / repatriiert"@de, "Gerestitueerd / gerepatrieerd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the record's provenance overview, as Heratio keeps it."@en ;
     skos:definition "Returned to its owners or community."@en .
 
 v:cleared a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Reviewed - cleared"@en, "Hersien - goedgekeur"@af ;
+    skos:prefLabel "Reviewed - cleared"@en, "Hersien - goedgekeur"@af, "Revisado - autorizado"@es, "Examiné - autorisé"@fr, "Revisado - autorizado"@pt, "Geprüft - freigegeben"@de, "Beoordeeld - gemachtigd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the record's provenance overview, as Heratio keeps it."@en ;
     skos:definition "Reviewed and cleared."@en .

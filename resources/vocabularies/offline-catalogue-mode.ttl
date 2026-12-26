@@ -18,20 +18,20 @@ v: a skos:ConceptScheme ;
 v:read-only a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Read only"@en, "Slegs lees"@af ;
+    skos:prefLabel "Read only"@en, "Slegs lees"@af, "Solo lectura"@es, "Lecture seule"@fr, "Só de leitura"@pt, "Nur lesen"@de, "Alleen lezen"@nl ;
     skos:scopeNote "Not a RiC-O term: how the institution hands its catalogue out, as Heratio's ahg-portable-export does. Built as the public sees the catalogue: published descriptions and the files the public may receive, never a master."@en ;
     skos:definition "A catalogue to browse and search offline, on a USB stick or a reading-room computer."@en .
 
 v:editable a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Editable"@en, "Wysigbaar"@af ;
+    skos:prefLabel "Editable"@en, "Wysigbaar"@af, "Editable"@es, "Modifiable"@fr, "Editável"@pt, "Bearbeitbar"@de, "Bewerkbaar"@nl ;
     skos:scopeNote "Not a RiC-O term: how the institution hands its catalogue out, as Heratio's ahg-portable-export does. Built as the public sees the catalogue; what a researcher writes is saved as PSIS's researcher exchange file (format 1.0), which RelaRiC takes back as a draft submission (phase 19j)."@en ;
     skos:definition "A read-only catalogue in which a researcher may also write notes, sources, suggested corrections and files about each record, offline, and save them to bring back."@en .
 
 v:archive a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Archive"@en, "Argief"@af ;
+    skos:prefLabel "Archive"@en, "Argief"@af, "Archivo"@es, "Archive"@fr, "Arquivo"@pt, "Archiv"@de, "Archief"@nl ;
     skos:scopeNote "Not a RiC-O term: how the institution hands its catalogue out, as Heratio's ahg-portable-export does. Built as the account that makes it may read the catalogue, drafts too where it may see them, and with masters where it may download them; never shared by link."@en ;
     skos:definition "A copy for the institution's own staff, as the account that made it reads the catalogue."@en .

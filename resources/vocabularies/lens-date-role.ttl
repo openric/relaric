@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:creation a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "When records were created"@en, "Wanneer rekords geskep is"@af ;
+    skos:prefLabel "When records were created"@en, "Wanneer rekords geskep is"@af, "Cuándo se crearon los documentos"@es, "Quand les documents d'archives ont été créés"@fr, "Quando os documentos de arquivo foram produzidos"@pt, "Wann die Unterlagen entstanden"@de, "Wanneer archiefstukken werden vervaardigd"@nl ;
     skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of RelaRiC (ADR 0026, ADR 0029)."@en ;
     skos:definition "The date of creation of a unit of description. It says nothing of other entities."@en .
 
 v:accumulation a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "When records were accumulated"@en, "Wanneer rekords versamel is"@af ;
+    skos:prefLabel "When records were accumulated"@en, "Wanneer rekords versamel is"@af, "Cuándo se acumularon los documentos"@es, "Quand les documents d'archives ont été accumulés"@fr, "Quando os documentos de arquivo foram acumulados"@pt, "Wann die Unterlagen angefallen sind"@de, "Wanneer archiefstukken werden verzameld"@nl ;
     skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of RelaRiC (ADR 0026, ADR 0029)."@en ;
     skos:definition "The date of accumulation of a unit of description. It says nothing of other entities."@en .
 
 v:existence a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "When a person, body, activity or rule existed"@en, "Wanneer 'n persoon, liggaam, aktiwiteit of reël bestaan het"@af ;
+    skos:prefLabel "When a person, body, activity or rule existed"@en, "Wanneer 'n persoon, liggaam, aktiwiteit of reël bestaan het"@af, "Cuándo existió una persona, organismo, actividad o norma"@es, "Quand une personne, une collectivité, une activité ou une règle a existé"@fr, "Quando uma pessoa, entidade, atividade ou regra existiu"@pt, "Wann eine Person, ein Rechtsträger, eine Aktivität oder eine Regel bestand"@de, "Wanneer een persoon, orgaan, activiteit of regel bestond"@nl ;
     skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of RelaRiC (ADR 0026, ADR 0029)."@en ;
     skos:definition "The dates of existence of an agent, activity, rule or repository, or else from its birth or beginning to its death or end. It says nothing of records."@en .
 
 v:assertion-validity a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "When a relation held"@en, "Wanneer 'n verhouding gegeld het"@af ;
+    skos:prefLabel "When a relation held"@en, "Wanneer 'n verhouding gegeld het"@af, "Cuándo se mantuvo una relación"@es, "Quand une relation s'est maintenue"@fr, "Quando uma relação se manteve"@pt, "Wann eine Beziehung bestand"@de, "Wanneer een betrekking gold"@nl ;
     skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of RelaRiC (ADR 0026, ADR 0029)."@en ;
     skos:definition "The dates of a relation, such as the years somebody held a position. It says nothing of the entities, nor of how records are arranged."@en .

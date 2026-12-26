@@ -18,41 +18,41 @@ v: a skos:ConceptScheme ;
 v:requested a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Requested"@en, "Aangevra"@af ;
+    skos:prefLabel "Requested"@en, "Aangevra"@af, "Solicitado"@es, "Demandé"@fr, "Solicitado"@pt, "Angefordert"@de, "Aangevraagd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's loans between union members, as Heratio's ahg-federation keeps them."@en ;
     skos:definition "Asked for, waiting for the holder."@en .
 
 v:approved a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Approved"@en, "Goedgekeur"@af ;
+    skos:prefLabel "Approved"@en, "Goedgekeur"@af, "Aprobado"@es, "Approuvé"@fr, "Aprovado"@pt, "Genehmigt"@de, "Goedgekeurd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's loans between union members, as Heratio's ahg-federation keeps them."@en ;
     skos:definition "The holder agreed to lend it."@en .
 
 v:declined a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Declined"@en, "Afgekeur"@af ;
+    skos:prefLabel "Declined"@en, "Afgekeur"@af, "Rechazado"@es, "Refusé"@fr, "Recusado"@pt, "Abgelehnt"@de, "Geweigerd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's loans between union members, as Heratio's ahg-federation keeps them."@en ;
     skos:definition "The holder will not lend it."@en .
 
 v:in-transit a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "In transit"@en, "Onderweg"@af ;
+    skos:prefLabel "In transit"@en, "Onderweg"@af, "En tránsito"@es, "En cours de transfert"@fr, "Em trânsito"@pt, "In Bearbeitung"@de, "Onderweg"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's loans between union members, as Heratio's ahg-federation keeps them."@en ;
     skos:definition "On loan: sent, or with the borrower."@en .
 
 v:returned a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Returned"@en, "Terugbesorg"@af ;
+    skos:prefLabel "Returned"@en, "Terugbesorg"@af, "Devuelto"@es, "Retourné"@fr, "Devolvido"@pt, "Zurückgegeben"@de, "Teruggestuurd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's loans between union members, as Heratio's ahg-federation keeps them."@en ;
     skos:definition "Back with the holder."@en .
 
 v:cancelled a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Cancelled"@en, "Gekanselleer"@af ;
+    skos:prefLabel "Cancelled"@en, "Gekanselleer"@af, "Cancelado"@es, "Annulé"@fr, "Cancelado"@pt, "Storniert"@de, "Geannuleerd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's loans between union members, as Heratio's ahg-federation keeps them."@en ;
     skos:definition "Withdrawn before it was lent."@en .

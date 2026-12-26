@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:draft a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Draft"@en ;
+    skos:prefLabel "Draft"@en, "Borrador"@es, "Ébauche"@fr, "Preliminar"@pt, "Entwurf"@de, "Concept"@nl ;
     skos:scopeNote "Operational: the report builder, not part of any RiC description."@en ;
     skos:definition "Being built."@en .
 
 v:in-review a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "In review"@en ;
+    skos:prefLabel "In review"@en, "En revisión"@es, "En cours de révision"@fr, "Em revisão"@pt, "In Prüfung"@de, "In beoordeling"@nl ;
     skos:scopeNote "Operational: the report builder, not part of any RiC description."@en ;
     skos:definition "Ready for someone to check."@en .
 
 v:approved a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Approved"@en ;
+    skos:prefLabel "Approved"@en, "Aprobado"@es, "Approuvé"@fr, "Aprovado"@pt, "Genehmigt"@de, "Goedgekeurd"@nl ;
     skos:scopeNote "Operational: the report builder, not part of any RiC description."@en ;
     skos:definition "Checked and accepted."@en .
 
 v:published a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Published"@en ;
+    skos:prefLabel "Published"@en, "Publicado"@es, "Publié"@fr, "Publicado"@pt, "Veröffentlicht"@de, "Gepubliceerd"@nl ;
     skos:scopeNote "Operational: the report builder, not part of any RiC description."@en ;
     skos:definition "Issued to those it is for."@en .
 
 v:archived a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Archived"@en ;
+    skos:prefLabel "Archived"@en, "Archivado"@es, "Archivé"@fr, "Arquivado"@pt, "Archiviert"@de, "Gearchiveerd"@nl ;
     skos:scopeNote "Operational: the report builder, not part of any RiC description."@en ;
     skos:definition "No longer in use, kept for the record."@en .

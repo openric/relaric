@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:a4 a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "A4"@en, "A4"@af ;
+    skos:prefLabel "A4"@en, "A4"@af, "A4"@es, "A4"@fr, "A4"@pt, "A4"@de, "A4"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's print templates for the reading room, as Heratio's ahg-research keeps them."@en ;
     skos:definition "210 by 297 millimetres."@en .
 
 v:a5 a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "A5"@en, "A5"@af ;
+    skos:prefLabel "A5"@en, "A5"@af, "A5"@es, "A5"@fr, "A5"@pt, "A5"@de, "A5"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's print templates for the reading room, as Heratio's ahg-research keeps them."@en ;
     skos:definition "148 by 210 millimetres."@en .
 
 v:a6 a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "A6"@en, "A6"@af ;
+    skos:prefLabel "A6"@en, "A6"@af, "A6"@es, "A6"@fr, "A6"@pt, "A6"@de, "A6"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's print templates for the reading room, as Heratio's ahg-research keeps them."@en ;
     skos:definition "105 by 148 millimetres."@en .
 
 v:letter a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Letter"@en, "Letter"@af ;
+    skos:prefLabel "Letter"@en, "Letter"@af, "Carta"@es, "Lettre"@fr, "Carta"@pt, "Letter"@de, "Letter"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's print templates for the reading room, as Heratio's ahg-research keeps them."@en ;
     skos:definition "8.5 by 11 inches."@en .

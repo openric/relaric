@@ -18,48 +18,48 @@ v: a skos:ConceptScheme ;
 v:general a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "General view"@en, "Algemene aansig"@af ;
+    skos:prefLabel "General view"@en, "Algemene aansig"@af, "Vista general"@es, "Vue générale"@fr, "Vista geral"@pt, "Gesamtansicht"@de, "Algemeen overzicht"@nl ;
     skos:scopeNote "Not a RiC-O term: a kind of condition photograph, after Heratio's condition_image types (ADR 0030)."@en ;
     skos:definition "The whole object."@en .
 
 v:detail a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Detail"@en, "Detail"@af ;
+    skos:prefLabel "Detail"@en, "Detail"@af, "Detalle"@es, "Détail"@fr, "Pormenor"@pt, "Detail"@de, "Detail"@nl ;
     skos:scopeNote "Not a RiC-O term: a kind of condition photograph, after Heratio's condition_image types (ADR 0030)."@en ;
     skos:definition "A part of it."@en .
 
 v:damage a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Damage"@en, "Skade"@af ;
+    skos:prefLabel "Damage"@en, "Skade"@af, "Daños"@es, "Dommages"@fr, "Danos"@pt, "Schaden"@de, "Schade"@nl ;
     skos:scopeNote "Not a RiC-O term: a kind of condition photograph, after Heratio's condition_image types (ADR 0030)."@en ;
     skos:definition "The damage itself."@en .
 
 v:before a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Before treatment"@en, "Voor behandeling"@af ;
+    skos:prefLabel "Before treatment"@en, "Voor behandeling"@af, "Antes del tratamiento"@es, "Avant traitement"@fr, "Antes do tratamento"@pt, "Vor der Restaurierung"@de, "Voor behandeling"@nl ;
     skos:scopeNote "Not a RiC-O term: a kind of condition photograph, after Heratio's condition_image types (ADR 0030)."@en ;
     skos:definition "As it was before treatment."@en .
 
 v:after a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "After treatment"@en, "Na behandeling"@af ;
+    skos:prefLabel "After treatment"@en, "Na behandeling"@af, "Después del tratamiento"@es, "Après traitement"@fr, "Após o tratamento"@pt, "Nach der Restaurierung"@de, "Na behandeling"@nl ;
     skos:scopeNote "Not a RiC-O term: a kind of condition photograph, after Heratio's condition_image types (ADR 0030)."@en ;
     skos:definition "As it was after treatment."@en .
 
 v:raking a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Raking light"@en, "Strykende lig"@af ;
+    skos:prefLabel "Raking light"@en, "Strykende lig"@af, "Luz rasante"@es, "Lumière rasante"@fr, "Luz rasante"@pt, "Seitenlicht"@de, "Strelicht"@nl ;
     skos:scopeNote "Not a RiC-O term: a kind of condition photograph, after Heratio's condition_image types (ADR 0030)."@en ;
     skos:definition "Lit from the side to show the surface."@en .
 
 v:uv a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Ultraviolet"@en, "Ultraviolet"@af ;
+    skos:prefLabel "Ultraviolet"@en, "Ultraviolet"@af, "Ultravioleta"@es, "Ultraviolet"@fr, "Ultravioleta"@pt, "Ultraviolett"@de, "Ultraviolet"@nl ;
     skos:scopeNote "Not a RiC-O term: a kind of condition photograph, after Heratio's condition_image types (ADR 0030)."@en ;
     skos:definition "Under ultraviolet light."@en .

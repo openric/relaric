@@ -18,174 +18,174 @@ v: a skos:ConceptScheme ;
 v:started a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Started"@en, "Begin"@af ;
+    skos:prefLabel "Started"@en, "Begin"@af, "Iniciado"@es, "Démarré"@fr, "Iniciado"@pt, "Begonnen"@de, "Gestart"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the workflow, as Heratio's ahg-workflow keeps it."@en ;
     skos:definition "A workflow was started."@en .
 
 v:created a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Created"@en, "Geskep"@af ;
+    skos:prefLabel "Created"@en, "Geskep"@af, "Creado"@es, "Ajouté"@fr, "Criado"@pt, "Erstellt"@de, "Aangemaakt"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the workflow, as Heratio's ahg-workflow keeps it."@en ;
     skos:definition "A task was created for the next step."@en .
 
 v:claimed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Claimed"@en, "Geëis"@af ;
+    skos:prefLabel "Claimed"@en, "Geëis"@af, "Reclamado"@es, "Réclamé"@fr, "Reivindicado"@pt, "In Anspruch genommen"@de, "Geclaimd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the workflow, as Heratio's ahg-workflow keeps it."@en ;
     skos:definition "A task was claimed."@en .
 
 v:released a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Released"@en, "Vrygestel"@af ;
+    skos:prefLabel "Released"@en, "Vrygestel"@af, "Publicado"@es, "Publié"@fr, "Divulgado"@pt, "Freigegeben"@de, "Vrijgegeven"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the workflow, as Heratio's ahg-workflow keeps it."@en ;
     skos:definition "A task was released to the pool."@en .
 
 v:reassigned a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Reassigned"@en, "Hertoegewys"@af ;
+    skos:prefLabel "Reassigned"@en, "Hertoegewys"@af, "Reasignado"@es, "Réassigné"@fr, "Reatribuído"@pt, "Neu zugewiesen"@de, "Hertoegewezen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the workflow, as Heratio's ahg-workflow keeps it."@en ;
     skos:definition "A task was assigned to someone."@en .
 
 v:approved a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Approved"@en, "Goedgekeur"@af ;
+    skos:prefLabel "Approved"@en, "Goedgekeur"@af, "Aprobado"@es, "Approuvé"@fr, "Aprovado"@pt, "Genehmigt"@de, "Goedgekeurd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the workflow, as Heratio's ahg-workflow keeps it."@en ;
     skos:definition "A task was approved."@en .
 
 v:rejected a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Rejected"@en, "Afgekeur"@af ;
+    skos:prefLabel "Rejected"@en, "Afgekeur"@af, "Rechazado"@es, "Rejeté"@fr, "Rejeitado"@pt, "Abgelehnt"@de, "Afgewezen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the workflow, as Heratio's ahg-workflow keeps it."@en ;
     skos:definition "A task was rejected."@en .
 
 v:returned a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Returned"@en, "Teruggestuur"@af ;
+    skos:prefLabel "Returned"@en, "Teruggestuur"@af, "Devuelto"@es, "Retourné"@fr, "Devolvido"@pt, "Zurückgegeben"@de, "Teruggestuurd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the workflow, as Heratio's ahg-workflow keeps it."@en ;
     skos:definition "A task was returned for revision."@en .
 
 v:resubmitted a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Resubmitted"@en, "Herindien"@af ;
+    skos:prefLabel "Resubmitted"@en, "Herindien"@af, "Reenviado"@es, "Représenté"@fr, "Reenviado"@pt, "Erneut eingereicht"@de, "Opnieuw ingediend"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the workflow, as Heratio's ahg-workflow keeps it."@en ;
     skos:definition "A returned task was submitted again."@en .
 
 v:escalated a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Escalated"@en, "Ge-eskaleer"@af ;
+    skos:prefLabel "Escalated"@en, "Ge-eskaleer"@af, "Escalado"@es, "Escaladé"@fr, "Escalado"@pt, "Eskaliert"@de, "Geëscaleerd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the workflow, as Heratio's ahg-workflow keeps it."@en ;
     skos:definition "A task was escalated."@en .
 
 v:cancelled a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Cancelled"@en, "Gekanselleer"@af ;
+    skos:prefLabel "Cancelled"@en, "Gekanselleer"@af, "Cancelado"@es, "Annulé"@fr, "Cancelado"@pt, "Abgebrochen"@de, "Geannuleerd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the workflow, as Heratio's ahg-workflow keeps it."@en ;
     skos:definition "A task was cancelled."@en .
 
 v:completed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Completed"@en, "Voltooi"@af ;
+    skos:prefLabel "Completed"@en, "Voltooi"@af, "Completado"@es, "Terminé"@fr, "Concluído"@pt, "Abgeschlossen"@de, "Voltooid"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the workflow, as Heratio's ahg-workflow keeps it."@en ;
     skos:definition "A workflow was completed."@en .
 
 v:comment a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Comment"@en, "Kommentaar"@af ;
+    skos:prefLabel "Comment"@en, "Kommentaar"@af, "Comentario"@es, "Commentaire"@fr, "Comentário"@pt, "Kommentar"@de, "Opmerking"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the workflow, as Heratio's ahg-workflow keeps it."@en ;
     skos:definition "A comment."@en .
 
 v:note-added a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Note Added"@en, "Nota bygevoeg"@af ;
+    skos:prefLabel "Note Added"@en, "Nota bygevoeg"@af, "Nota agregada"@es, "Note ajoutée"@fr, "Nota adicionada"@pt, "Anmerkung hinzugefügt"@de, "Notitie toegevoegd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the workflow, as Heratio's ahg-workflow keeps it."@en ;
     skos:definition "A note was added."@en .
 
 v:attachment-added a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Attachment Added"@en, "Aanhangsel bygevoeg"@af ;
+    skos:prefLabel "Attachment Added"@en, "Aanhangsel bygevoeg"@af, "Adjunto agregado"@es, "Pièce jointe ajoutée"@fr, "Anexo adicionado"@pt, "Anhang hinzugefügt"@de, "Bijlage toegevoegd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the workflow, as Heratio's ahg-workflow keeps it."@en ;
     skos:definition "An attachment was added."@en .
 
 v:attachment-removed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Attachment Removed"@en, "Aanhangsel verwyder"@af ;
+    skos:prefLabel "Attachment Removed"@en, "Aanhangsel verwyder"@af, "Adjunto eliminado"@es, "Pièce jointe retirée"@fr, "Anexo removido"@pt, "Anhang entfernt"@de, "Bijlage verwijderd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the workflow, as Heratio's ahg-workflow keeps it."@en ;
     skos:definition "An attachment was removed."@en .
 
 v:rights-decision a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Rights Decision"@en, "Regtebesluit"@af ;
+    skos:prefLabel "Rights Decision"@en, "Regtebesluit"@af, "Decisión sobre derechos"@es, "Décision de droits"@fr, "Decisão de direitos"@pt, "Rechtsentscheidung"@de, "Rechtenbeslissing"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the workflow, as Heratio's ahg-workflow keeps it."@en ;
     skos:definition "A decision on rights."@en .
 
 v:publish a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Published"@en, "Gepubliseer"@af ;
+    skos:prefLabel "Published"@en, "Gepubliseer"@af, "Publicado"@es, "Publié"@fr, "Publicado"@pt, "Veröffentlicht"@de, "Gepubliceerd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the workflow, as Heratio's ahg-workflow keeps it."@en ;
     skos:definition "It was published."@en .
 
 v:unpublish a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Unpublished"@en, "Onttrek"@af ;
+    skos:prefLabel "Unpublished"@en, "Onttrek"@af, "No publicado"@es, "Dépublié"@fr, "Não publicado"@pt, "Nicht veröffentlicht"@de, "Niet gepubliceerd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the workflow, as Heratio's ahg-workflow keeps it."@en ;
     skos:definition "It was unpublished."@en .
 
 v:priority-changed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Priority Changed"@en, "Prioriteit verander"@af ;
+    skos:prefLabel "Priority Changed"@en, "Prioriteit verander"@af, "Prioridad modificada"@es, "Priorité modifiée"@fr, "Prioridade alterada"@pt, "Priorität geändert"@de, "Prioriteit gewijzigd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the workflow, as Heratio's ahg-workflow keeps it."@en ;
     skos:definition "The priority was changed."@en .
 
 v:due-date-changed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Due Date Changed"@en, "Sperdatum verander"@af ;
+    skos:prefLabel "Due Date Changed"@en, "Sperdatum verander"@af, "Fecha límite modificada"@es, "Date d'échéance modifiée"@fr, "Data limite alterada"@pt, "Fälligkeitsdatum geändert"@de, "Uiterste datum gewijzigd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the workflow, as Heratio's ahg-workflow keeps it."@en ;
     skos:definition "The due date was changed."@en .
 
 v:sla-breach a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "SLA Breach"@en, "Diensvlakbreuk"@af ;
+    skos:prefLabel "SLA Breach"@en, "Diensvlakbreuk"@af, "Incumplimiento de SLA"@es, "Violation du SLM"@fr, "Violação de SLA"@pt, "SLA-Verletzung"@de, "SLA-schending"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the workflow, as Heratio's ahg-workflow keeps it."@en ;
     skos:definition "The service level was breached."@en .
 
 v:sla-policy-applied a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "SLA Policy Applied"@en, "Diensvlakbeleid toegepas"@af ;
+    skos:prefLabel "SLA Policy Applied"@en, "Diensvlakbeleid toegepas"@af, "Norma SLA aplicada"@es, "Politique de SLM appliquée"@fr, "Política de SLA aplicada"@pt, "SLA-Richtlinie angewendet"@de, "SLA-beleid toegepast"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the workflow, as Heratio's ahg-workflow keeps it."@en ;
     skos:definition "A service level policy was applied."@en .
 
 v:sla-due-overridden a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "SLA Due Date Overridden"@en, "Diensvlak-sperdatum oorheers"@af ;
+    skos:prefLabel "SLA Due Date Overridden"@en, "Diensvlak-sperdatum oorheers"@af, "Fecha límite SLA sobrescrita"@es, "Date d'échéance du SLM remplacée"@fr, "Data limite de SLA substituída"@pt, "SLA-Fälligkeitsdatum außer Kraft gesetzt"@de, "SLA-uiterste datum overschreven"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the workflow, as Heratio's ahg-workflow keeps it."@en ;
     skos:definition "The service level due date was overridden."@en .
 
 v:sla-warning a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "SLA Warning"@en, "Diensvlakwaarskuwing"@af ;
+    skos:prefLabel "SLA Warning"@en, "Diensvlakwaarskuwing"@af, "Advertencia de SLA"@es, "Avertissement SLM"@fr, "Alerta de SLA"@pt, "SLA-Warnung"@de, "SLA-waarschuwing"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the workflow, as PSIS's ahgWorkflowPlugin keeps it (sla_warning)."@en ;
     skos:definition "The task is at risk of missing its service level."@en .

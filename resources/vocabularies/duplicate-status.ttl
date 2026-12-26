@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:pending a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Waiting for review"@en, "Wag op hersiening"@af ;
+    skos:prefLabel "Waiting for review"@en, "Wag op hersiening"@af, "En espera de revisión"@es, "En attente de révision"@fr, "A aguardar revisão"@pt, "Warten auf Prüfung"@de, "Wacht op beoordeling"@nl ;
     skos:scopeNote "Not a RiC-O term: how RelaRiC finds and resolves duplicate archival descriptions, as Heratio's ahg-dedupe keeps it."@en ;
     skos:definition "Found, not yet looked at."@en .
 
 v:confirmed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Confirmed"@en, "Bevestig"@af ;
+    skos:prefLabel "Confirmed"@en, "Bevestig"@af, "Confirmado"@es, "Confirmé"@fr, "Confirmado"@pt, "Bestätigt"@de, "Bevestigd"@nl ;
     skos:scopeNote "Not a RiC-O term: how RelaRiC finds and resolves duplicate archival descriptions, as Heratio's ahg-dedupe keeps it."@en ;
     skos:definition "The same; to be merged."@en .
 
 v:dismissed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Not duplicates"@en, "Nie duplikate nie"@af ;
+    skos:prefLabel "Not duplicates"@en, "Nie duplikate nie"@af, "No duplicados"@es, "Non-doublons"@fr, "Não duplicados"@pt, "Keine Duplikate"@de, "Geen duplicaten"@nl ;
     skos:scopeNote "Not a RiC-O term: how RelaRiC finds and resolves duplicate archival descriptions, as Heratio's ahg-dedupe keeps it."@en ;
     skos:definition "Looked at and found to be different."@en .
 
 v:merged a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Merged"@en, "Saamgevoeg"@af ;
+    skos:prefLabel "Merged"@en, "Saamgevoeg"@af, "Fusionado"@es, "Fusionné"@fr, "Fundido"@pt, "Zusammengeführt"@de, "Samengevoegd"@nl ;
     skos:scopeNote "Not a RiC-O term: how RelaRiC finds and resolves duplicate archival descriptions, as Heratio's ahg-dedupe keeps it."@en ;
     skos:definition "One was merged into the other."@en .

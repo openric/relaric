@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:untrusted a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Untrusted"@en, "Onvertroud"@af ;
+    skos:prefLabel "Untrusted"@en, "Onvertroud"@af, "No confiable"@es, "Non fiable"@fr, "Não confiável"@pt, "Nicht vertrauenswürdig"@de, "Niet-vertrouwd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's federation with its peers, as Heratio's ahg-federation keeps it."@en ;
     skos:definition "Not asked at all."@en .
 
 v:basic a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Basic"@en, "Basies"@af ;
+    skos:prefLabel "Basic"@en, "Basies"@af, "Básico"@es, "Basique"@fr, "Básico"@pt, "Einfach"@de, "Basis"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's federation with its peers, as Heratio's ahg-federation keeps it."@en ;
     skos:definition "Asked; what it answers is shown as unverified unless signed."@en .
 
 v:trusted a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Trusted"@en, "Vertrou"@af ;
+    skos:prefLabel "Trusted"@en, "Vertrou"@af, "Confiable"@es, "Fiable"@fr, "Confiável"@pt, "Vertrauenswürdig"@de, "Vertrouwd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's federation with its peers, as Heratio's ahg-federation keeps it."@en ;
     skos:definition "Asked, and its answers shown beside the institution's own."@en .
 
 v:verified a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Verified"@en, "Geverifieer"@af ;
+    skos:prefLabel "Verified"@en, "Geverifieer"@af, "Verificado"@es, "Vérifié"@fr, "Verificado"@pt, "Verifiziert"@de, "Geverifieerd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's federation with its peers, as Heratio's ahg-federation keeps it."@en ;
     skos:definition "Trusted, and expected to sign every answer: an unsigned one is dropped."@en .

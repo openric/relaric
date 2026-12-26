@@ -34,3 +34,7 @@ Any HTML typed into the text is stripped when the page is shown, so a page can n
 ## Deleting
 
 **Delete page** removes it in every language at once. Remember to remove any links to it.
+
+## On a demonstration installation
+
+An operator fills a demonstration's static pages and footer notice with `php artisan relaric:demo:pages`, run as the web server's user. It also adds machine translations of those pages, and of the institution's introduction, credits and footer text, in Spanish, French, Portuguese, German and Dutch. It never writes over text a person has written or changed: a page that already has a language keeps it, and a page or text whose English differs from the one that was translated gets no translation. Take a new baseline afterwards (`bin/demo-snapshot`), or the next nightly reset removes them.

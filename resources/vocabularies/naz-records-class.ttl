@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:vital a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Vital"@en, "Lewensbelangrik"@af ;
+    skos:prefLabel "Vital"@en, "Lewensbelangrik"@af, "Vital"@es, "Vital"@fr, "Vital"@pt, "Lebenswichtig"@de, "Levensbelangrijk"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the records of the National Archives of Zimbabwe Act [Chapter 25:06], as Heratio's ahg-naz keeps it."@en ;
     skos:definition "Needed to go on working."@en .
 
 v:important a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Important"@en, "Belangrik"@af ;
+    skos:prefLabel "Important"@en, "Belangrik"@af, "Importante"@es, "Important"@fr, "Importante"@pt, "Wichtig"@de, "Important"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the records of the National Archives of Zimbabwe Act [Chapter 25:06], as Heratio's ahg-naz keeps it."@en ;
     skos:definition "Costly to replace."@en .
 
 v:useful a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Useful"@en, "Nuttig"@af ;
+    skos:prefLabel "Useful"@en, "Nuttig"@af, "Útil"@es, "Utile"@fr, "Útil"@pt, "Nützlich"@de, "Nuttig"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the records of the National Archives of Zimbabwe Act [Chapter 25:06], as Heratio's ahg-naz keeps it."@en ;
     skos:definition "Of use."@en .
 
 v:non-essential a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Non-essential"@en, "Nie noodsaaklik nie"@af ;
+    skos:prefLabel "Non-essential"@en, "Nie noodsaaklik nie"@af, "No esencial"@es, "Non essentiel"@fr, "Não essencial"@pt, "Nicht wesentlich"@de, "Niet essentieel"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the records of the National Archives of Zimbabwe Act [Chapter 25:06], as Heratio's ahg-naz keeps it."@en ;
     skos:definition "Of little lasting use."@en .

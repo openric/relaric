@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:image a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Image"@en, "Beeld"@af ;
+    skos:prefLabel "Image"@en, "Beeld"@af, "Imagen"@es, "Image"@fr, "Imagem"@pt, "Bild"@de, "Beeld"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A picture."@en .
 
 v:video a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Video"@en, "Video"@af ;
+    skos:prefLabel "Video"@en, "Video"@af, "Vídeo"@es, "Vidéo"@fr, "Vídeo"@pt, "Video"@de, "Video"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A video."@en .
 
 v:audio a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Audio"@en, "Klank"@af ;
+    skos:prefLabel "Audio"@en, "Klank"@af, "Audio"@es, "Audio"@fr, "Áudio"@pt, "Audio"@de, "Audio"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A recording of sound."@en .
 
 v:embed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Embedded page"@en, "Ingebedde blad"@af ;
+    skos:prefLabel "Embedded page"@en, "Ingebedde blad"@af, "Página incrustada"@es, "Page intégrée"@fr, "Página incorporada"@pt, "Eingebettete Seite"@de, "Ingesloten pagina"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A page shown within the lecture."@en .

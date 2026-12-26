@@ -18,69 +18,69 @@ v: a skos:ConceptScheme ;
 v:received a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Received"@en, "Ontvang"@af ;
+    skos:prefLabel "Received"@en, "Ontvang"@af, "Recibido"@es, "Reçu"@fr, "Recebido"@pt, "Eingegangen"@de, "Ontvangen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "Received, not yet started."@en .
 
 v:verifying a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Verifying identity"@en, "Identiteit word bevestig"@af ;
+    skos:prefLabel "Verifying identity"@en, "Identiteit word bevestig"@af, "Verificando identidad"@es, "Vérification d'identité"@fr, "A verificar identidade"@pt, "Identität wird überprüft"@de, "Identiteit geverifieerd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "The requester's identity is being confirmed."@en .
 
 v:in-progress a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "In progress"@en, "Aan die gang"@af ;
+    skos:prefLabel "In progress"@en, "Aan die gang"@af, "En curso"@es, "En cours"@fr, "Em progresso"@pt, "In Bearbeitung"@de, "Bezig"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "Being handled."@en .
 
 v:extended a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Extended"@en, "Verleng"@af ;
+    skos:prefLabel "Extended"@en, "Verleng"@af, "Ampliado"@es, "Prolongé"@fr, "Prolongado"@pt, "Verlängert"@de, "Verlengd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "The period was extended, with notice to the requester (PAIA s.26)."@en .
 
 v:granted a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Granted"@en, "Toegestaan"@af ;
+    skos:prefLabel "Granted"@en, "Toegestaan"@af, "Concedido"@es, "Accordé"@fr, "Concedido"@pt, "Gewährt"@de, "Verleend"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "Granted in full."@en .
 
 v:partly-granted a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Partly granted"@en, "Gedeeltelik toegestaan"@af ;
+    skos:prefLabel "Partly granted"@en, "Gedeeltelik toegestaan"@af, "Parcialmente concedido"@es, "Partiellement accordé"@fr, "Parcialmente concedido"@pt, "Teilweise gewährt"@de, "Gedeeltelijk verleend"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "Granted in part, the rest refused on grounds given."@en .
 
 v:refused a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Refused"@en, "Geweier"@af ;
+    skos:prefLabel "Refused"@en, "Geweier"@af, "Denegado"@es, "Refusé"@fr, "Recusado"@pt, "Verweigert"@de, "Geweigerd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "Refused, on grounds given."@en .
 
 v:transferred a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Transferred"@en, "Oorgeplaas"@af ;
+    skos:prefLabel "Transferred"@en, "Oorgeplaas"@af, "Transferido"@es, "Transféré"@fr, "Transferido"@pt, "Übertragen"@de, "Overgedragen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "Transferred to the body that holds the record (PAIA s.20)."@en .
 
 v:completed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Completed"@en, "Voltooi"@af ;
+    skos:prefLabel "Completed"@en, "Voltooi"@af, "Completado"@es, "Terminé"@fr, "Concluído"@pt, "Abgeschlossen"@de, "Voltooid"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "Done, the outcome given."@en .
 
 v:withdrawn a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Withdrawn"@en, "Teruggetrek"@af ;
+    skos:prefLabel "Withdrawn"@en, "Teruggetrek"@af, "Retirado"@es, "Retiré"@fr, "Retirado"@pt, "Zurückgezogen"@de, "Ingetrokken"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "Withdrawn by the requester."@en .

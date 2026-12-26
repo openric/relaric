@@ -18,35 +18,35 @@ v: a skos:ConceptScheme ;
 v:institution a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Institution on this installation"@en, "Instelling op hierdie installasie"@af ;
+    skos:prefLabel "Institution on this installation"@en, "Instelling op hierdie installasie"@af, "Institución en esta instalación"@es, "Institution sur cette installation"@fr, "Instituição nesta instalação"@pt, "Institution auf dieser Installation"@de, "Instelling op deze installatie"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's federation with its peers, as Heratio's ahg-federation keeps it."@en ;
     skos:definition "Another institution on the same installation, searched in this server as its public catalogue."@en .
 
 v:workspace a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "RelaRiC"@en, "RelaRiC"@af ;
+    skos:prefLabel "RelaRiC"@en, "RelaRiC"@af, "RelaRiC"@es, "RelaRiC"@fr, "RelaRiC"@pt, "RelaRiC"@de, "RelaRiC"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's federation with its peers, as Heratio's ahg-federation keeps it."@en ;
     skos:definition "Another RelaRiC, searched by its signed federation API."@en .
 
 v:heratio a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Heratio"@en, "Heratio"@af ;
+    skos:prefLabel "Heratio"@en, "Heratio"@af, "Heratio"@es, "Heratio"@fr, "Heratio"@pt, "Heratio"@de, "Heratio"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's federation with its peers, as Heratio's ahg-federation keeps it."@en ;
     skos:definition "A Heratio instance, searched by its signed federation API."@en .
 
 v:oai-pmh a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "OAI-PMH repository"@en, "OAI-PMH-bewaarplek"@af ;
+    skos:prefLabel "OAI-PMH repository"@en, "OAI-PMH-bewaarplek"@af, "Repositorio OAI-PMH"@es, "Dépôt OAI-PMH"@fr, "Repositório OAI-PMH"@pt, "OAI-PMH-Archiv"@de, "OAI-PMH archiefbewaarplaats"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's federation with its peers, as Heratio's ahg-federation keeps it."@en ;
     skos:definition "Any OAI-PMH 2.0 repository, harvested (phase 16b)."@en .
 
 v:dspace a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "DSpace"@en, "DSpace"@af ;
+    skos:prefLabel "DSpace"@en, "DSpace"@af, "DSpace"@es, "DSpace"@fr, "DSpace"@pt, "DSpace"@de, "DSpace"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's federation with its peers, as Heratio's ahg-federation keeps it."@en ;
     skos:definition "A DSpace 7 or later repository, searched by its REST discovery API (phase 16b)."@en .
 

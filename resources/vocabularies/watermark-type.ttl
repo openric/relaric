@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:copyright a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Copyright"@en ;
+    skos:prefLabel "Copyright"@en, "Derechos de autor"@es, "Droits d'auteur"@fr, "Direitos de autor"@pt, "Urheberrecht"@de, "Copyright"@nl ;
     skos:scopeNote "Operational: how a viewing copy is marked, not part of any RiC description."@en ;
     skos:definition "The copyright sign and the name of the institution, written across the image."@en .
 
 v:confidential a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Confidential"@en ;
+    skos:prefLabel "Confidential"@en, "Confidencial"@es, "Confidentiel"@fr, "Confidencial"@pt, "Vertraulich"@de, "Vertrouwelijk"@nl ;
     skos:scopeNote "Operational: how a viewing copy is marked, not part of any RiC description."@en ;
     skos:definition "The word Confidential, written across the image."@en .
 
 v:draft a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Draft"@en ;
+    skos:prefLabel "Draft"@en, "Borrador"@es, "Ébauche"@fr, "Preliminar"@pt, "Entwurf"@de, "Concept"@nl ;
     skos:scopeNote "Operational: how a viewing copy is marked, not part of any RiC description."@en ;
     skos:definition "The word Draft, written across the image."@en .
 
 v:custom a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Custom image"@en ;
+    skos:prefLabel "Custom image"@en, "Imagen personalizada"@es, "Image personnalisée"@fr, "Imagem personalizada"@pt, "Benutzerdefiniertes Bild"@de, "Aangepaste afbeelding"@nl ;
     skos:scopeNote "Operational: how a viewing copy is marked, not part of any RiC description."@en ;
     skos:definition "An image the institution uploads, such as its logo."@en .

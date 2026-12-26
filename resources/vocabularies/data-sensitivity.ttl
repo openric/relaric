@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:none a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "None"@en, "Geen"@af ;
+    skos:prefLabel "None"@en, "Geen"@af, "Ningún resultado"@es, "Aucun"@fr, "Nenhum"@pt, "Keine"@de, "Niets"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Not sensitive."@en .
 
 v:personal a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Personal"@en, "Persoonlik"@af ;
+    skos:prefLabel "Personal"@en, "Persoonlik"@af, "Personal"@es, "Personnel"@fr, "Pessoal"@pt, "Personenbezogen"@de, "Persoonlijk"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Personal information."@en .
 
 v:special-category a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Special category"@en, "Spesiale kategorie"@af ;
+    skos:prefLabel "Special category"@en, "Spesiale kategorie"@af, "Categoría especial"@es, "Catégorie spéciale"@fr, "Categoria especial"@pt, "Besondere Kategorie"@de, "Specifieke categorie"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Special personal information, such as health or beliefs."@en .
 
 v:restricted a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Restricted"@en, "Beperk"@af ;
+    skos:prefLabel "Restricted"@en, "Beperk"@af, "Restringido"@es, "Restreint"@fr, "Restrito"@pt, "Eingeschränkt"@de, "Beperkt"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Restricted by law or agreement."@en .

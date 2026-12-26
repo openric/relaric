@@ -19,7 +19,7 @@ v: a skos:ConceptScheme ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:notation "InC" ;
-    skos:prefLabel "In Copyright"@en ;
+    skos:prefLabel "In Copyright"@en, "Con derechos de autor"@es, "Sous droits d'auteur"@fr, "Protegido por direitos de autor"@pt, "Urheberrechtlich geschützt"@de, "Auteursrecht van toepassing"@nl ;
     skos:scopeNote "Exported by its RightsStatements.org IRI, as the rico:Rule a record or instantiation is associated with (rico:isAssociatedWithRule)."@en ;
     skos:definition "This Item is protected by copyright and/or related rights."@en .
 
@@ -27,7 +27,7 @@ v: a skos:ConceptScheme ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:notation "InC-OW-EU" ;
-    skos:prefLabel "In Copyright - EU Orphan Work"@en ;
+    skos:prefLabel "In Copyright - EU Orphan Work"@en, "Con derechos de autor - Obra huérfana de la UE"@es, "Sous droits d'auteur - Œuvre orpheline UE"@fr, "Protegido por direitos de autor - Obra órfã da UE"@pt, "Urheberrechtlich geschützt - EU-Waisenwerk"@de, "Auteursrecht van toepassing - EU weeswerk"@nl ;
     skos:scopeNote "Exported by its RightsStatements.org IRI, as the rico:Rule a record or instantiation is associated with (rico:isAssociatedWithRule)."@en ;
     skos:definition "This Item has been identified as an orphan work in the EU."@en .
 
@@ -35,7 +35,7 @@ v: a skos:ConceptScheme ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:notation "InC-EDU" ;
-    skos:prefLabel "In Copyright - Educational Use Permitted"@en ;
+    skos:prefLabel "In Copyright - Educational Use Permitted"@en, "Con derechos de autor - Uso educativo permitido"@es, "Sous droits d'auteur - Usage pédagogique autorisé"@fr, "Protegido por direitos de autor - Uso educacional permitido"@pt, "Urheberrechtlich geschützt - Bildungsnutzung gestattet"@de, "Auteursrecht van toepassing - Onderwijsgebruik toegestaan"@nl ;
     skos:scopeNote "Exported by its RightsStatements.org IRI, as the rico:Rule a record or instantiation is associated with (rico:isAssociatedWithRule)."@en ;
     skos:definition "This Item is protected by copyright; educational use is permitted."@en .
 
@@ -43,7 +43,7 @@ v: a skos:ConceptScheme ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:notation "InC-NC" ;
-    skos:prefLabel "In Copyright - Non-Commercial Use Permitted"@en ;
+    skos:prefLabel "In Copyright - Non-Commercial Use Permitted"@en, "Con derechos de autor - Uso no comercial permitido"@es, "Sous droits d'auteur - Usage non commercial autorisé"@fr, "Protegido por direitos de autor - Uso não comercial permitido"@pt, "Urheberrechtlich geschützt - Nichtkommerzielle Nutzung gestattet"@de, "Auteursrecht van toepassing - Niet-commercieel gebruik toegestaan"@nl ;
     skos:scopeNote "Exported by its RightsStatements.org IRI, as the rico:Rule a record or instantiation is associated with (rico:isAssociatedWithRule)."@en ;
     skos:definition "This Item is protected by copyright; non-commercial use is permitted."@en .
 
@@ -51,7 +51,7 @@ v: a skos:ConceptScheme ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:notation "InC-RUU" ;
-    skos:prefLabel "In Copyright - Rights-holder(s) Unlocatable or Unidentifiable"@en ;
+    skos:prefLabel "In Copyright - Rights-holder(s) Unlocatable or Unidentifiable"@en, "Con derechos de autor - Titular(es) de derechos no localizable o no identificable"@es, "Sous droits d'auteur - Titulaire(s) de droits introuvable ou non identifiable"@fr, "Protegido por direitos de autor - Titular(es) dos direitos não localizável(is) ou não identificável(is)"@pt, "Urheberrechtlich geschützt - Rechteinhaber nicht auffindbar oder nicht identifizierbar"@de, "Auteursrecht van toepassing - Rechthebbende(n) niet lokaliseerbaar of niet identificeerbaar"@nl ;
     skos:scopeNote "Exported by its RightsStatements.org IRI, as the rico:Rule a record or instantiation is associated with (rico:isAssociatedWithRule)."@en ;
     skos:definition "This Item is protected by copyright, but its rights-holder cannot be found."@en .
 
@@ -59,7 +59,7 @@ v: a skos:ConceptScheme ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:notation "NoC-CR" ;
-    skos:prefLabel "No Copyright - Contractual Restrictions"@en ;
+    skos:prefLabel "No Copyright - Contractual Restrictions"@en, "Sin derechos de autor - Restricciones contractuales"@es, "Pas de droits d'auteur - Restrictions contractuelles"@fr, "Sem direitos de autor - Restrições contratuais"@pt, "Nicht urheberrechtlich geschützt - Vertragliche Beschränkungen"@de, "Geen auteursrecht - Contractuele beperkingen"@nl ;
     skos:scopeNote "Exported by its RightsStatements.org IRI, as the rico:Rule a record or instantiation is associated with (rico:isAssociatedWithRule)."@en ;
     skos:definition "Use of this Item is not restricted by copyright, but contractual restrictions apply."@en .
 
@@ -67,7 +67,7 @@ v: a skos:ConceptScheme ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:notation "NoC-NC" ;
-    skos:prefLabel "No Copyright - Non-Commercial Use Only"@en ;
+    skos:prefLabel "No Copyright - Non-Commercial Use Only"@en, "Sin derechos de autor - Solo uso no comercial"@es, "Pas de droits d'auteur - Usage non commercial uniquement"@fr, "Sem direitos de autor - Apenas uso não comercial"@pt, "Nicht urheberrechtlich geschützt - Nur nichtkommerzielle Nutzung"@de, "Geen auteursrecht - Alleen niet-commercieel gebruik"@nl ;
     skos:scopeNote "Exported by its RightsStatements.org IRI, as the rico:Rule a record or instantiation is associated with (rico:isAssociatedWithRule)."@en ;
     skos:definition "This Item is not protected by copyright; it may be used for non-commercial purposes only."@en .
 
@@ -75,7 +75,7 @@ v: a skos:ConceptScheme ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:notation "NoC-OKLR" ;
-    skos:prefLabel "No Copyright - Other Known Legal Restrictions"@en ;
+    skos:prefLabel "No Copyright - Other Known Legal Restrictions"@en, "Sin derechos de autor - Otras restricciones legales conocidas"@es, "Pas de droits d'auteur - Autres restrictions juridiques connues"@fr, "Sem direitos de autor - Outras restrições legais conhecidas"@pt, "Nicht urheberrechtlich geschützt - Andere bekannte rechtliche Beschränkungen"@de, "Geen auteursrecht - Andere bekende wettelijke beperkingen"@nl ;
     skos:scopeNote "Exported by its RightsStatements.org IRI, as the rico:Rule a record or instantiation is associated with (rico:isAssociatedWithRule)."@en ;
     skos:definition "Use of this Item is not restricted by copyright, but other legal restrictions apply."@en .
 
@@ -83,7 +83,7 @@ v: a skos:ConceptScheme ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:notation "NoC-US" ;
-    skos:prefLabel "No Copyright - United States"@en ;
+    skos:prefLabel "No Copyright - United States"@en, "Sin derechos de autor - Estados Unidos"@es, "Pas de droits d'auteur - États-Unis"@fr, "Sem direitos de autor - Estados Unidos"@pt, "Nicht urheberrechtlich geschützt - Vereinigte Staaten"@de, "Geen auteursrecht - Verenigde Staten"@nl ;
     skos:scopeNote "Exported by its RightsStatements.org IRI, as the rico:Rule a record or instantiation is associated with (rico:isAssociatedWithRule)."@en ;
     skos:definition "This Item is not protected by copyright in the United States."@en .
 
@@ -91,7 +91,7 @@ v: a skos:ConceptScheme ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:notation "CNE" ;
-    skos:prefLabel "Copyright Not Evaluated"@en ;
+    skos:prefLabel "Copyright Not Evaluated"@en, "Derechos de autor no evaluados"@es, "Droits d'auteur non évalués"@fr, "Direitos de autor não avaliados"@pt, "Urheberrechtsstatus nicht bewertet"@de, "Auteursrecht niet beoordeeld"@nl ;
     skos:scopeNote "Exported by its RightsStatements.org IRI, as the rico:Rule a record or instantiation is associated with (rico:isAssociatedWithRule)."@en ;
     skos:definition "The copyright status of this Item has not been evaluated."@en .
 
@@ -99,7 +99,7 @@ v: a skos:ConceptScheme ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:notation "UND" ;
-    skos:prefLabel "Copyright Undetermined"@en ;
+    skos:prefLabel "Copyright Undetermined"@en, "Derechos de autor indeterminados"@es, "Droits d'auteur indéterminés"@fr, "Direitos de autor indeterminados"@pt, "Urheberrechtsstatus nicht bestimmt"@de, "Auteursrecht onbepaald"@nl ;
     skos:scopeNote "Exported by its RightsStatements.org IRI, as the rico:Rule a record or instantiation is associated with (rico:isAssociatedWithRule)."@en ;
     skos:definition "The copyright status of this Item could not be determined."@en .
 
@@ -107,6 +107,6 @@ v: a skos:ConceptScheme ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:notation "NKC" ;
-    skos:prefLabel "No Known Copyright"@en ;
+    skos:prefLabel "No Known Copyright"@en, "Sin derechos de autor conocidos"@es, "Aucun droit d'auteur connu"@fr, "Sem direitos de autor conhecidos"@pt, "Kein bekanntes Urheberrecht"@de, "Geen bekend auteursrecht"@nl ;
     skos:scopeNote "Exported by its RightsStatements.org IRI, as the rico:Rule a record or instantiation is associated with (rico:isAssociatedWithRule)."@en ;
     skos:definition "No copyright or related rights are known to apply to this Item."@en .
