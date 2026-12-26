@@ -23,6 +23,7 @@ This page lists each RelaRiC release since 1.5.0 with its kind and, for a featur
 | 1.10.5 | 23 Dec 2026 | defect | The shop's Orders and Settings pages say it is removed in 2.0.0, as MODULES.md already said | Given by Dr Pieterse, 23 Dec 2026 |
 | 1.10.6 | 24 Dec 2026 | defect | Short queries no longer wait on PostgreSQL's JIT compiling, which made lists and lenses slow on a large catalogue | Given by Dr Pieterse, 24 Dec 2026 |
 | 1.10.7 | 25 Dec 2026 | defect | The RiC-O export (API, RiC-O and Turtle downloads) keeps a body that holds a unit by a holding relation, beside the unit's repository (#51) | Given by Dr Pieterse, 25 Dec 2026 |
+| 1.10.8 | 26 Dec 2026 | defect | Day and month boundaries in the workspace timezone go into queries as UTC, no longer two hours late (#50); the import check of an XML file is no longer misled by a comment or processing instruction before its document type (#52) | Given by Dr Pieterse, 26 Dec 2026 |
 
 : RelaRiC releases from 1.5.0, their kind and approval
 
