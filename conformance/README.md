@@ -23,7 +23,7 @@ Test method: the OpenRiC conformance probe (`conformance/probe.sh` in openric/sp
 
 ## Changes from the v0.63.0 pin
 
-v0.64.0 (23 December 2026) adds messages to seven shapes (already in the copies pinned on 21 December), raises Digital Object Linkage to 0.9.0, adds the lens terms, rows for every AtoM field and a draft dcterms crosswalk. Digital Object Linkage 0.9.0 adds how a server refuses an upload type (`415`, `type_not_allowed`); RelaRiC implements no `POST /upload`, so the profile moves to 0.9.0 with nothing to change. The probe at v0.64.0 against 1.10.3 passed 76 checks, none failed, 6 skipped ([23 December 2026](../docs/conformance/2026-12-23-spec-v0.64.0.md)).
+v0.64.0 (23 December 2026) adds messages to seven shapes (already in the copies pinned on 21 December), raises Digital Object Linkage to 0.9.0, adds the lens terms, rows for every AtoM field and a draft dcterms crosswalk. Digital Object Linkage 0.9.0 adds how a server refuses an upload type (`415`, `type_not_allowed`); RelaRiC implements no `POST /upload`, so the profile moves to 0.9.0 with nothing to change. The probe at v0.64.0 against 1.10.3 passed 76 checks, none failed, 6 skipped ([23 December 2026](../docs/conformance/2026-12-23-spec-v0.64.0.md)). Run again on 1.10.7, after the defect releases 1.10.5 to 1.10.7, it passed the same 76 checks, none failed, 6 skipped ([26 December 2026](../docs/conformance/2026-12-26-v1.10.7.md)).
 
 ## Changes from the v0.61.13 pin
 
