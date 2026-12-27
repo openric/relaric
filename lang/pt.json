@@ -899,7 +899,7 @@
     "The date as the description gives it, such as \"early 20th century\". Give a normalised date, a written form, or both.": "A data tal como a descrição a apresenta, por exemplo \"inícios do século XX\". Indique uma data normalizada, uma forma escrita, ou ambas.",
     "The email or password is not correct, or the account is disabled.": "O email ou a palavra-passe não está correto, ou a conta está desativada.",
     "The first 100; the CSV has them all.": "Os primeiros 100; o CSV tem todos.",
-    "The graph as a list": "O gráfico como uma lista",
+    "The graph as a list": "O grafo como lista",
     "The institution has no place types yet; add them under": "A instituição ainda não tem tipos de local; adicione-os em",
     "The institution's own vocabularies, for access points and types. Every concept has a persistent IRI and is deprecated, never deleted.": "Os vocabulários próprios da instituição, para pontos de acesso e tipos. Cada conceito tem um IRI persistente e é descontinuado, nunca eliminado.",
     "The key is revoked. Anything using it is refused from now on.": "A chave foi revogada. Tudo o que a utilizar é recusado de agora em diante.",
