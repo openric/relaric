@@ -3,13 +3,13 @@
 {{-- Optional: $heading; $types, the relation types to show (default: all but access points, App\Relations\RelationTypes); $section, a prefix that keeps
      element ids apart when the partial is included more than once; $add, the relate value (type|side) the add link starts from; $addLabel. --}}
 @php($choices = \App\Http\Controllers\RelationController::choices())
-@php($standingLabels = ['accepted' => 'accepted', 'disputed' => 'disputed', 'proposed' => 'proposed, awaiting review', 'rejected' => 'rejected'])
+@php($standingLabels = ['accepted' => mb_strtolower(__('Accepted')), 'disputed' => __('disputed'), 'proposed' => mb_strtolower(__('Proposed')).', awaiting review', 'rejected' => mb_strtolower(__('Rejected'))])
 @php($heading ??= 'Relations')
 @php($types ??= null)
 @php($section ??= 'rel')
 @php($add ??= null)
 @php($addLabel ??= 'Add a relation')
-<h2>{{ $heading }}</h2>
+<h2>{{ __($heading) }}</h2>
 @php($shown = $relations->filter(fn ($r) => $types === null ? ! ((\App\Relations\RelationTypes::of($r)['access_point'] ?? false) || (\App\Relations\RelationTypes::of($r)['own_section'] ?? false)) : in_array($r->kind(), $types, true))
     ->filter(fn ($r) => $canUpdate || in_array($r->standing(), ['accepted', 'disputed'], true))
     // What the account may not read at the other end, such as an accession, is not shown.
@@ -18,8 +18,8 @@
     @php($from = $relation->datedAs('beginning')?->normalized_value)
     @php($to = $relation->datedAs('end')?->normalized_value)
     @php($summary = ucfirst($relation->phrase()).' '.\App\Relations\EntityKinds::label($relation->other)
-        .($relation->role ? ', as '.$relation->role->label(\App\Support\Vocab::languages()) : '')
-        .(($from || $to) ? ', '.($from ?? '?').' to '.($to ?? '?') : '')
+        .($relation->role ? ', '.__('as :role', ['role' => $relation->role->label(\App\Support\Vocab::languages())]) : '')
+        .(($from || $to) ? ', '.__(':from to :to', ['from' => $from ?? '?', 'to' => $to ?? '?']) : '')
         .' ('.$standingLabels[$relation->standing()].')')
     <details>
         <summary>{{ $summary }} @include('description._ric', ['term' => $relation->ricTerm(), 'plain' => true])@if($canUpdate) <small lang="en">{{ __('- assert, edit or remove') }}</small>@endif</summary>
@@ -93,4 +93,4 @@
 @empty
     <p>{{ __('None yet.') }}</p>
 @endforelse
-@if($canUpdate)<p><a href="{{ route('relations.create', [$kind, $subject->getKey(), ...($add ? ['relate' => $add] : [])]) }}">{{ $addLabel }}</a></p>@endif
+@if($canUpdate)<p><a href="{{ route('relations.create', [$kind, $subject->getKey(), ...($add ? ['relate' => $add] : [])]) }}">{{ __($addLabel) }}</a></p>@endif

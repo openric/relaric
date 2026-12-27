@@ -270,7 +270,11 @@ class SparqlAndResourceSyncTest extends TestCase
         $graph = app(SparnaturalConfig::class)->build();
         $entities = collect($graph->allOfType('http://www.w3.org/ns/shacl#NodeShape'))->mapWithKeys(fn ($s) => [str_replace('https://www.ica.org/standards/RiC/ontology#', '', $s->getResource('sh:targetClass')->getUri()) => $s]);
         $this->assertSame(['CorporateBody', 'Person', 'Record'], $entities->keys()->sort()->values()->all());
-        $this->assertSame('organisation', (string) $entities['CorporateBody']->getLiteral('rdfs:label'));
+        $this->assertSame('organisation', (string) $entities['CorporateBody']->getLiteral('rdfs:label', 'en'));
+        // The builder speaks the page's language: each kind and link is named in each interface language (27 December 2026).
+        $this->assertSame('organización', (string) $entities['CorporateBody']->getLiteral('rdfs:label', 'es'));
+        $member = collect($entities['CorporateBody']->allResources('sh:property'))->first(fn ($p) => $p->getResource('sh:path')->getUri() === 'https://www.ica.org/standards/RiC/ontology#hasOrHadMember');
+        $this->assertSame('tiene o tenía como miembro', (string) $member->getLiteral('sh:name', 'es'));
         $this->assertLessThan((int) (string) $entities['Record']->getLiteral('sh:order'), (int) (string) $entities['Person']->getLiteral('sh:order'), 'people before records');
         $links = collect($entities['CorporateBody']->allResources('sh:property'))->filter(fn ($p) => $p->getResource('sh:node') !== null);
         $this->assertSame(['https://www.ica.org/standards/RiC/ontology#hasOrHadMember'], $links->map(fn ($p) => $p->getResource('sh:path')->getUri())->values()->all());

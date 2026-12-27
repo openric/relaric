@@ -960,7 +960,7 @@ class ImportService
             return $this->byKey[$draft->parentKey] ?? $this->keyed(RecordResource::class, $draft->parentKey)
                 ?? throw new InvalidArgumentException('the unit it is inside ('.$draft->parentKey.') is not earlier in the file nor imported before from this source');
         }
-        if ($draft->parentIri !== null && ($found = $this->existing(RecordResource::where('iri', $draft->parentIri)))) {
+        if ($draft->parentIri !== null && ($found = $this->existing(RecordResource::where('iri', $draft->parentIri)) ?? $this->keyed(RecordResource::class, $draft->parentIri))) {
             return $found;
         }
 
@@ -1001,9 +1001,19 @@ class ImportService
     private function keyed(string $class, string $key): ?Model
     {
         $table = (new $class)->getTable();
-        $id = DB::table('import_keys')->where(['institution_id' => $this->institution->id, 'source' => $this->import->source, 'subject_table' => $table, 'key' => $key])->value('subject_id');
+        // A key that is an IRI names one thing whatever file brought it, so it is found from any source: RiC-O after
+        // EAC-CPF of the same agents, a series in a file of its own, the same file under another name (#65). Other
+        // keys (a CSV's legacyId, an EAD path) mean something only in their own source.
+        $ids = DB::table('import_keys')->where(['institution_id' => $this->institution->id, 'subject_table' => $table, 'key' => $key])
+            ->when(! preg_match('~^https?://~', $key), fn ($q) => $q->where('source', $this->import->source))
+            ->orderByRaw('source = ? desc', [$this->import->source])->orderByDesc('updated_at')->pluck('subject_id');
+        foreach ($ids as $id) {
+            if ($found = $class::whereKey($id)->where('institution_id', $this->institution->id)->whereNull('deleted_at')->first()) {
+                return $found;
+            }
+        }
 
-        return $id ? $class::whereKey($id)->where('institution_id', $this->institution->id)->whereNull('deleted_at')->first() : null;
+        return null;
     }
 
     private function existing($query): ?RecordResource
@@ -1497,8 +1507,10 @@ class ImportService
     private function agent(UnitDraft|EntityDraft $draft, string $name, ?string $type, ?string $iri, string $language, ?string $history, string $field): ?Model
     {
         if ($iri !== null) {
+            // By its IRI here, or by the IRI it was imported under: an import gives what it makes IRIs of its own (#65).
             $found = Agent::where('iri', $iri)->where('institution_id', $this->institution->id)->whereNull('deleted_at')->first()
-                ?? Repository::where('iri', $iri)->where('institution_id', $this->institution->id)->whereNull('deleted_at')->first();
+                ?? Repository::where('iri', $iri)->where('institution_id', $this->institution->id)->whereNull('deleted_at')->first()
+                ?? $this->keyed(Agent::class, $iri) ?? $this->keyed(Repository::class, $iri);
             if ($found && EntityKinds::readable($this->user, $found)) {
                 return $found->mergedInto ?? $found;
             }
