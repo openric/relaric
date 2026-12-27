@@ -403,7 +403,7 @@ class RicScenariosTest extends TestCase
         $this->assertSame([-25.7479, 28.2293, 1339.0, 'On the Apies River, north of the Magaliesberg.'],
             [(float) $there->latitude, (float) $there->longitude, (float) $there->altitude, $there->described('place-location', ['en'])]);
         $this->assertSame(['Pretoria' => '1855', 'Tshwane' => '2005'], $there->names()->with('dates.property')->get()
-            ->mapWithKeys(fn ($n) => [$n->value => $n->dates->first(fn ($d) => $d->property->notation === 'used-from')?->normalized_value])->all());
+            ->mapWithKeys(fn ($n) => [$n->value => $n->dates->first(fn ($d) => $d->property->notation === 'used-from')?->normalized_value])->sortKeys()->all());
     }
 
     public function test_design_b_a_repository_that_moves_and_changes_its_parent_body_keeps_each_period(): void
