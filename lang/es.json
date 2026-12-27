@@ -7751,5 +7751,8 @@
     "Creation and accumulation": "Producción y acumulación",
     "The demonstration does not connect to :host: on the demonstration, settings that reach other servers are kept but not used.": "La demostración no se conecta a :host: en la demostración, los ajustes que llegan a otros servidores se guardan pero no se usan.",
     "These texts in other languages": "Estos textos en otros idiomas",
-    "A visitor who chooses one of the interface languages below sees the heading, introduction, credits and footer text written for it; where one is empty, the text above is shown.": "Un visitante que elige uno de los idiomas de la interfaz que figuran a continuación ve el encabezado, la introducción, los créditos y el texto del pie de página escritos para ese idioma; cuando uno está vacío, se muestra el texto anterior."
+    "A visitor who chooses one of the interface languages below sees the heading, introduction, credits and footer text written for it; where one is empty, the text above is shown.": "Un visitante que elige uno de los idiomas de la interfaz que figuran a continuación ve el encabezado, la introducción, los créditos y el texto del pie de página escritos para ese idioma; cuando uno está vacío, se muestra el texto anterior.",
+    "has or had holder": "tiene o tenía como conservador a",
+    "name": "nombre",
+    "title": "título"
 }

@@ -7751,5 +7751,8 @@
     "Creation and accumulation": "Ontstaan en verzameling",
     "The demonstration does not connect to :host: on the demonstration, settings that reach other servers are kept but not used.": "De demonstratie maakt geen verbinding met :host: in de demonstratie worden instellingen die andere servers bereiken bewaard maar niet gebruikt.",
     "These texts in other languages": "Deze teksten in andere talen",
-    "A visitor who chooses one of the interface languages below sees the heading, introduction, credits and footer text written for it; where one is empty, the text above is shown.": "Een bezoeker die een van de onderstaande interfacetalen kiest, ziet de kop, de inleiding, de vermeldingen en de voettekst die daarvoor zijn geschreven; waar een veld leeg is, wordt de tekst hierboven getoond."
+    "A visitor who chooses one of the interface languages below sees the heading, introduction, credits and footer text written for it; where one is empty, the text above is shown.": "Een bezoeker die een van de onderstaande interfacetalen kiest, ziet de kop, de inleiding, de vermeldingen en de voettekst die daarvoor zijn geschreven; waar een veld leeg is, wordt de tekst hierboven getoond.",
+    "has or had holder": "heeft of had als houder",
+    "name": "naam",
+    "title": "titel"
 }
