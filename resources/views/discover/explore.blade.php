@@ -78,7 +78,8 @@
                     if (!focused || focused === document.body || !focused.getClientRects().length) { document.getElementById('explore-run').focus(); }
                 }
                 function keyboard() {
-                    element.querySelectorAll('.htmlBreadCrumPathHome').forEach(function (home) { if (home.textContent === 'Tout') { home.textContent = @json(__('All')); } });
+                    // Only where the reader's word differs: in French it is Tout itself, and writing it again would wake this observer for ever.
+                    element.querySelectorAll('.htmlBreadCrumPathHome').forEach(function (home) { if (home.textContent === 'Tout' && @json(__('All')) !== 'Tout') { home.textContent = @json(__('All')); } });
                     controls.forEach(function ([selector, name]) {
                         element.querySelectorAll(selector + ':not([tabindex="0"])').forEach(function (control) {
                             control.tabIndex = 0;
