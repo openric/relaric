@@ -1,0 +1,58 @@
+#!/usr/bin/env python3
+# European to Brazilian Portuguese for RelaRiC's interface: word swaps, then the progressive "estar a fazer".
+# RelaRiC - make lang/pt-BR.json (Portuguese of Brazil) from lang/pt.json (Portugal); see lang/README.md.
+# Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Usage: bin/lang-pt-br lang/pt.json lang/pt-BR.json
+import json, re, sys
+src, dst = sys.argv[1], sys.argv[2]
+W = [  # (European, Brazilian), whole words, case kept on the first letter
+ ('ficheiros','arquivos'),('ficheiro','arquivo'),('gerir','gerenciar'),('gerido','gerenciado'),('gerida','gerenciada'),
+ ('registos','registros'),('registo','registro'),('registar','registrar'),('registado','registrado'),('registada','registrada'),('registados','registrados'),('registadas','registradas'),
+ ('secções','seções'),('secção','seção'),('utilizadores','usuários'),('utilizador','usuário'),('utilizar','usar'),('utilizado','usado'),('utilizada','usada'),('utilizados','usados'),('utilizadas','usadas'),('utiliza','usa'),('utilize','use'),
+ ('ecrãs','telas'),('ecrã','tela'),('equipas','equipes'),('equipa','equipe'),('telemóvel','celular'),('palavras-passe','senhas'),('palavra-passe','senha'),
+ ('definições','configurações'),('contactos','contatos'),('contacto','contato'),('contactar','contatar'),('facto','fato'),('factos','fatos'),('objecto','objeto'),('objectos','objetos'),
+ ('grelha','grade'),('grelhas','grades'),('previsualizar','pré-visualizar'),('previsualização','pré-visualização'),('connosco','conosco'),('controlo','controle'),('controlos','controles'),
+ ('planeamento','planejamento'),('receção','recepção'),('excecional','excepcional'),('excecionais','excepcionais'),('exceção','exceção'),('detetar','detectar'),('detetado','detectado'),('detetada','detectada'),
+ ('ação','ação'),('acções','ações'),('acção','ação'),('actual','atual'),('actuais','atuais'),('actualizar','atualizar'),('direcção','direção'),('selecção','seleção'),('seleccionar','selecionar'),
+ ('partilhar','compartilhar'),('partilhado','compartilhado'),('partilhada','compartilhada'),('partilha','compartilhamento'),
+ 
+ ('autenticação','autenticação'),('iniciar sessão','entrar'),('terminar sessão','sair'),('sessão iniciada','conectado'),
+ ('noutros','em outros'),('noutras','em outras'),('noutro','em outro'),('noutra','em outra'),('duma','de uma'),('dum','de um'),
+ ('equipamento','equipamento'),('casa de banho','banheiro'),('autocarro','ônibus'),('pequeno-almoço','café da manhã'),
+ ('incorporação','entrada'),('incorporações','entradas'),('entidade detentora','entidade custodiadora'),('entidades detentoras','entidades custodiadoras'),
+ ('instrumento de descrição documental','instrumento de pesquisa'),('instrumentos de descrição documental','instrumentos de pesquisa'),
+ ('registo de autoridade','registro de autoridade'),('cópia de segurança','backup'),('cópias de segurança','backups'),
+ ('aceder','acessar'),('registe','registre'),('regista','registra'),('registam','registram'),('registou','registrou'),('encriptado','criptografado'),('encriptada','criptografada'),('encriptados','criptografados'),('introduza','digite'),('acedido','acessado'),('acedida','acessada'),('leitores de ecrã','leitores de tela'),('leitor de ecrã','leitor de tela'),('os ecrãs','as telas'),('dos ecrãs','das telas'),('nos ecrãs','nas telas'),('ao ecrã','à tela'),('do ecrã','da tela'),('no ecrã','na tela'),('pelo ecrã','pela tela'),('o ecrã','a tela'),('um ecrã','uma tela'),('este ecrã','esta tela'),('neste ecrã','nesta tela'),('subsecção','subseção'),('projecto','projeto'),('projectos','projetos'),
+ ('óptimo','ótimo'),('adoptar','adotar'),('colecção','coleção'),('colecções','coleções'),('electrónico','eletrônico'),('electrónica','eletrônica'),('electrónicos','eletrônicos'),('electrónicas','eletrônicas'),
+ ('económico','econômico'),('anónimo','anônimo'),('anónima','anônima'),('género','gênero'),('génese','gênese'),('fenómeno','fenômeno'),('académico','acadêmico'),('académica','acadêmica'),('polémica','polêmica'),('ténico','técnico'),('ténue','tênue'),('tónico','tônico'),('cómodo','cômodo'),('António','Antônio'),
+]
+EUR_ACUTE = re.compile(r'\b(\w*?)([éó])(n|m)(i\w*|o\w*|a\w*|e\w*)\b')  # left for review, not auto-changed
+def keepcase(src, rep):
+    return rep[0].upper() + rep[1:] if src[0].isupper() else rep
+pats = [(re.compile(r'(?<![\w-])' + re.escape(e) + r'(?![\w-])', re.I), b) for e, b in sorted(W, key=lambda x: -len(x[0]))]
+GER = {'ar': 'ando', 'er': 'endo', 'ir': 'indo', 'or': 'ondo'}
+prog = re.compile(r'\b(est(?:á|ão|ou|amos|ava|avam|ar|e|ejam?)|fica(?:m|r)?|continua(?:m|r)?|anda(?:m)?) a (\w+?)(ar|er|ir|or)\b', re.I)
+BYKEY = [(r'download', [('a transferência','o download'),('da transferência','do download'),('na transferência','no download'),('uma transferência','um download'),('transferir','baixar'),('transfira','baixe'),('transferência','download'),('transferências','downloads')]),
+         (r'upload', [('carregar','enviar'),('carregue','envie'),('carregado','enviado'),('carregada','enviada'),('carregamento','envio'),('carregamentos','envios')]),
+         (r'\bsave', [('guardar','salvar'),('guarde','salve'),('guardado','salvo'),('guardada','salva'),('guardados','salvos'),('guardadas','salvas')]),
+         (r'\bdelet', [('eliminar','excluir'),('elimine','exclua'),('eliminado','excluído'),('eliminada','excluída'),('eliminados','excluídos'),('eliminadas','excluídas')])]
+BYKEY = [(re.compile(k, re.I), [(re.compile(r'(?<![\w-])' + re.escape(e) + r'(?![\w-])', re.I), b) for e, b in ws]) for k, ws in BYKEY]
+def conv(s, key=''):
+    for kp, ws in BYKEY:
+        if kp.search(key):
+            for p, b in ws: s = p.sub(lambda m: keepcase(m.group(0), b), s)
+    for p, b in pats:
+        s = p.sub(lambda m: keepcase(m.group(0), b), s)
+    s = prog.sub(lambda m: m.group(1) + ' ' + m.group(2) + GER[m.group(3).lower()], s)
+    s = re.sub(r'^A (\w+?)(ar|er|ir)\b', lambda m: (m.group(1) + GER[m.group(2)]).capitalize(), s)
+    for a, b in [('ónimo','ônimo'),('ónima','ônima'),('ómeno','ômeno'),('ónic','ônic'),('ómic','ômic'),('énero','ênero'),('ónio','ônio'),('émic','êmic'),('ómetro','ômetro'),('énio','ênio'),('ómodo','ômodo'),('ónom','ônom')]:
+        s = s.replace(a, b)
+    s = s.replace('coleção, série ou seção', 'coleção, série ou dossiê')
+    return s
+FIX = {'Upload': 'Enviar', 'Delete': 'Excluir'}
+d = json.load(open(src))
+out = {k: FIX.get(k) or (conv(v, k) if isinstance(v, str) else v) for k, v in d.items()}
+json.dump(out, open(dst, 'w'), ensure_ascii=False, indent=4)
+open(dst, 'a').write('\n')
+print(sum(1 for k in d if d[k] != out[k]), 'of', len(d), 'changed')

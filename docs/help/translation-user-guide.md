@@ -38,7 +38,7 @@ The institution's wording is shown only to its own staff and on its own public c
 
 ## Reviewing the machine translations
 
-French, German, Dutch, Spanish and Portuguese were translated by machine in RelaRiC 1.8.0, where neither the ICA's own terms nor AtoM's translators had a wording. Those strings have not been read by a native speaker, and RelaRiC says so:
+French, German, Dutch, Spanish and Portuguese were translated by machine in RelaRiC 1.8.0 (the Portuguese of Brazil, added in 2.0.0, is made from the Portuguese of Portugal with the Brazilian words and archival terms), where neither the ICA's own terms nor AtoM's translators had a wording. Those strings have not been read by a native speaker, and RelaRiC says so:
 
 - under **Settings**, Interface languages, each such language shows *partly by machine, not reviewed* until every one of its machine strings is reviewed here;
 - on **Interface wording**, choose the language and tick **Machine translations not yet reviewed**. The page says how many are left, and each string is marked *Machine translation, not reviewed*.
