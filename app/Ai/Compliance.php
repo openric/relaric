@@ -54,6 +54,7 @@ class Compliance
         'chat' => ['Language model', 'Writes the summaries, condition assessments, search widening and research leads the other services propose.', 'minimal'],
         'annif' => ['Suggesting subjects', 'Proposes subjects from a vocabulary for a record, with Annif.', 'minimal'],
         'condition' => ['Assessing condition', 'Proposes a condition grade for an object from its picture, with the damage it sees as evidence.', 'minimal'],
+        'reparative' => ['Suggesting revised wording', 'Suggests a revision of wording a reparative description scan found, only when a reviewer asks; never applied without the reviewer.', 'minimal'],
         'chatbot' => ['The catalogue\'s assistant', 'Answers a reader\'s questions about the collection from the records they may read, citing them.', 'limited'],
     ];
 

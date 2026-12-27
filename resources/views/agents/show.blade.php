@@ -121,5 +121,6 @@
         {{ __('Level of detail') }}: {{ $agent->descriptionDetail?->label(\App\Support\Vocab::languages()) ?? __('not set') }}.
         @if($agent->source_standard){{ __('Source standard') }}: {{ $agent->source_standard }}.@endif
         {{ __('ICIP sensitivity') }}: {{ $agent->icipSensitivity?->label(\App\Support\Vocab::languages()) ?? __('not classified') }}.</p>
+    @if($canUpdate)@include('reparative._scan', ['subject' => $agent, 'route' => 'reparative.scan-agent'])@endif
     @include('custom-fields._panel', ['entity' => $agent, 'kind' => 'agents'])
 @endsection

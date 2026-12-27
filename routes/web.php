@@ -102,6 +102,7 @@ use App\Http\Controllers\RecordMembershipController;
 use App\Http\Controllers\RecordsManagementController;
 use App\Http\Controllers\RegistrationController;
 use App\Http\Controllers\RelationController;
+use App\Http\Controllers\ReparativeController;
 use App\Http\Controllers\RepatriationController;
 use App\Http\Controllers\ReportBuilderController;
 use App\Http\Controllers\ReportController;
@@ -1560,6 +1561,19 @@ Route::middleware(['auth', 'active'])->group(function () {
 
     // Rights of a unit of description, an instantiation (roadmap phase 2) or an accession (phase 9d), and Local Contexts
     // Labels of the first two; each controller checks update on it.
+    // Reparative description review (roadmap 2, #72): wording a scan found, decisions, guideline packs.
+    Route::prefix('reparative')->name('reparative.')->group(function () {
+        Route::get('/', [ReparativeController::class, 'index'])->name('index');
+        Route::get('/findings/{finding}', [ReparativeController::class, 'show'])->name('show');
+        Route::post('/findings/{finding}/decide', [ReparativeController::class, 'decide'])->name('decide');
+        Route::post('/findings/{finding}/suggest', [ReparativeController::class, 'suggest'])->middleware('throttle:20,1')->name('suggest');
+        Route::post('/records/{record}/scan', [ReparativeController::class, 'scanRecord'])->name('scan-record');
+        Route::post('/agents/{agent}/scan', [ReparativeController::class, 'scanAgent'])->name('scan-agent');
+        Route::get('/guidelines', [ReparativeController::class, 'packs'])->name('packs');
+        Route::post('/guidelines', [ReparativeController::class, 'importPack'])->name('packs.import');
+        Route::get('/guidelines/{pack}/export.{format}', [ReparativeController::class, 'exportPack'])->whereIn('format', ['json', 'csv'])->name('packs.export');
+        Route::post('/guidelines/{pack}/toggle', [ReparativeController::class, 'togglePack'])->name('packs.toggle');
+    });
     // Privacy: POPIA governance (roadmap phase 18a, ADR 0016).
     Route::prefix('privacy')->name('privacy.')->group(function () {
         $registers = implode('|', array_keys(Registers::ALL));

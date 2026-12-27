@@ -34,6 +34,7 @@
                 'ai.attestation' => [__('Reviewing AI output'), $user->mayAnywhere('review-proposals', 'description') && app(\App\Ai\Gateway::class)->available($user->institution_id), 'ai.attest*'],
                 'translation.strings' => [__('Interface wording'), $user->mayAnywhere('translate', 'description'), 'translation.*'],
                 'authority.queue' => [__('Names to resolve'), $user->mayAnywhere('review-proposals', 'description'), 'authority.queue|authority.review|authority.parked|authority.create-form'],
+                'reparative.index' => [__('Wording to review'), $user->mayAnywhere('review-proposals', 'description'), 'reparative.*'],
                 'agents.duplicates' => [__('Duplicate authority records'), $user->may('update', 'authority'), 'agents.duplicates'],
                 'alt-text.index' => [__('Alternative text'), $user->mayAnywhere('update', 'description'), 'alt-text.*'],
             ],

@@ -25,6 +25,7 @@ use App\Models\Activity;
 use App\Models\Agent;
 use App\Models\Instantiation;
 use App\Models\Institution;
+use App\Models\LanguageFinding;
 use App\Models\Place;
 use App\Models\ProvenanceEntry;
 use App\Models\RecordResource;
@@ -218,6 +219,8 @@ class JsonLd
         if ($this->view->user === null && (new Presentation(new PublicCatalogue(Institution::findOrFail($unit->institution_id))))->hasManifest($unit)) {
             $out['rdfs:seeAlso'] = ['@id' => route('iiif.manifest', $unit->id)];
         }
+
+        $out += $this->revisions($unit);
 
         return $out;
     }
@@ -487,6 +490,8 @@ class JsonLd
         if (isset($out['rico:isOrWasPerformedBy'])) {
             $out['rico:hasOrHadParticipant'] = collect([...($out['rico:hasOrHadParticipant'] ?? []), ...$out['rico:isOrWasPerformedBy']])->unique('@id')->values()->all();
         }
+
+        $out += $this->revisions($agent);
 
         return $out;
     }
@@ -903,5 +908,29 @@ class JsonLd
             preg_match('/^\d{4}-\d{2}$/', $part) === 1 => ['@value' => $part, '@type' => 'xsd:gYearMonth'],
             default => ['@value' => $day->format('Y-m-d'), '@type' => 'xsd:date'],
         };
+    }
+
+    /**
+     * Reparative revisions (roadmap 2, #72): each revision a reviewer made after a scan, as a rico:Activity and a
+     * prov:Activity that generated the later version, which prov:wasRevisionOf the earlier one, carried out under the
+     * guideline rule used (prov:hadPlan: pack, version, rule id) on behalf of the institution. The reviewer's name and
+     * the reason stay staff-side.
+     */
+    private function revisions(Model $subject): array
+    {
+        $revised = LanguageFinding::where(['subject_table' => $subject->getTable(), 'subject_id' => $subject->getKey()])->whereNotNull('version_after')
+            ->whereHas('status', fn ($q) => $q->where('notation', 'revised'))->orderBy('decided_at')->get();
+        if ($revised->isEmpty()) {
+            return [];
+        }
+        $iri = $subject->getAttribute('iri');
+
+        return ['prov:wasInfluencedBy' => $revised->map(fn ($f) => ['@id' => "$iri#reparative-revision-$f->version_after", '@type' => ['rico:Activity', 'prov:Activity'],
+            'rico:hasActivityType' => ['@type' => 'rico:ActivityType', 'rdfs:label' => 'reparative description revision'],
+            'prov:endedAtTime' => ['@value' => $f->decided_at->toIso8601String(), '@type' => 'xsd:dateTime'],
+            'prov:used' => ['@id' => "$iri#version-$f->version_before"],
+            'prov:generated' => ['@id' => "$iri#version-$f->version_after", '@type' => 'prov:Entity', 'prov:wasRevisionOf' => ['@id' => "$iri#version-$f->version_before"]],
+            'prov:qualifiedAssociation' => ['@type' => 'prov:Association', 'prov:agent' => ['@id' => rtrim((string) (Institution::findOrFail($subject->institution_id)->base_iri ?: url('/')), '/')],
+                'prov:hadPlan' => ['@type' => 'prov:Plan', 'rdfs:label' => "$f->pack_name $f->pack_version, rule $f->rule_key"]]])->values()->all()];
     }
 }

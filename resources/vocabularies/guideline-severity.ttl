@@ -1,0 +1,40 @@
+# RelaRiC - OpenRiC Workspace Guideline Severities.
+# Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
+# SPDX-License-Identifier: AGPL-3.0-or-later
+#
+# How serious a term in a reparative description guideline pack is (roadmap 2, #72; the severities of the MicroPasts guideline format, which Heratio's packs share).
+
+@prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix v:       <https://workspace.openric.org/vocab/guideline-severity/> .
+
+v: a skos:ConceptScheme ;
+    dcterms:title "RelaRiC Guideline Severities"@en ;
+    dcterms:description "How serious a term in a reparative description guideline pack is (the severities of the MicroPasts guideline format, which Heratio's packs share)."@en ;
+    dcterms:issued "2026-12-27"^^xsd:date ;
+    skos:hasTopConcept v:high, v:medium, v:low .
+
+v:high a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:notation "high" ;
+    skos:prefLabel "High"@en, "Hoog"@af, "Alta"@es, "Élevée"@fr, "Alta"@pt, "Hoch"@de, "Hoog"@nl ;
+    skos:scopeNote "Not a RiC-O term: kept with the institution's guideline packs."@en ;
+    skos:definition "A term that dehumanises or demeans; reviewers may blur it on screen until clicked."@en .
+
+v:medium a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:notation "medium" ;
+    skos:prefLabel "Medium"@en, "Medium"@af, "Media"@es, "Moyenne"@fr, "Média"@pt, "Mittel"@de, "Gemiddeld"@nl ;
+    skos:scopeNote "Not a RiC-O term: kept with the institution's guideline packs."@en ;
+    skos:definition "A term that is outdated or frames people or cultures unfairly."@en .
+
+v:low a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:notation "low" ;
+    skos:prefLabel "Low"@en, "Laag"@af, "Baja"@es, "Faible"@fr, "Baixa"@pt, "Niedrig"@de, "Laag"@nl ;
+    skos:scopeNote "Not a RiC-O term: kept with the institution's guideline packs."@en ;
+    skos:definition "A term worth a second look, often fine in context."@en .

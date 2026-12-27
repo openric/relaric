@@ -247,7 +247,7 @@ class ChatbotAndComplianceTest extends TestCase
         $this->offer();
         $compliance = app(Compliance::class);
         $systems = $compliance->systems($this->institution);
-        $this->assertCount(10, $systems, 'one for each AI service');
+        $this->assertCount(11, $systems, 'one for each AI service');
         $this->assertSame('limited', $systems->firstWhere('service.notation', 'chatbot')->riskClass->notation);
 
         $this->actingAs($this->admin)->post(route('ai.systems.halt', $systems->firstWhere('service.notation', 'summarize')), ['reason' => 'Summaries invent dates.'])->assertRedirect();

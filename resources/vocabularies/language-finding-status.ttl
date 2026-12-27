@@ -1,0 +1,48 @@
+# RelaRiC - OpenRiC Workspace Language Finding Statuses.
+# Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
+# SPDX-License-Identifier: AGPL-3.0-or-later
+#
+# Where a term a reparative description scan found stands (roadmap 2, #72, after heratio#1862): waiting, revised, kept as is with a reason, or put off.
+
+@prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix v:       <https://workspace.openric.org/vocab/language-finding-status/> .
+
+v: a skos:ConceptScheme ;
+    dcterms:title "RelaRiC Language Finding Statuses"@en ;
+    dcterms:description "Where a term a reparative description scan found stands: waiting, revised, kept as is with a reason, or put off."@en ;
+    dcterms:issued "2026-12-27"^^xsd:date ;
+    skos:hasTopConcept v:open, v:revised, v:kept, v:deferred .
+
+v:open a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:notation "open" ;
+    skos:prefLabel "Waiting for review"@en, "Wag op hersiening"@af, "Pendiente de revisión"@es, "En attente de révision"@fr, "Aguardando revisão"@pt, "Wartet auf Prüfung"@de, "Wacht op beoordeling"@nl ;
+    skos:scopeNote "Not a RiC-O term: kept with the institution's reparative description review."@en ;
+    skos:definition "Found by a scan; nobody has decided yet."@en .
+
+v:revised a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:notation "revised" ;
+    skos:prefLabel "Revised"@en, "Hersien"@af, "Revisado"@es, "Révisé"@fr, "Revisto"@pt, "Überarbeitet"@de, "Herzien"@nl ;
+    skos:scopeNote "Not a RiC-O term: kept with the institution's reparative description review."@en ;
+    skos:definition "The wording was changed; the earlier text stays in the version history."@en .
+
+v:kept a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:notation "kept" ;
+    skos:prefLabel "Kept as is"@en, "Behou soos dit is"@af, "Se mantiene tal cual"@es, "Conservé tel quel"@fr, "Mantido como está"@pt, "Unverändert belassen"@de, "Ongewijzigd gelaten"@nl ;
+    skos:scopeNote "Not a RiC-O term: kept with the institution's reparative description review."@en ;
+    skos:definition "The wording stays, for a reason recorded, such as a title the creator gave or a quoted historical name."@en .
+
+v:deferred a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:notation "deferred" ;
+    skos:prefLabel "Put off"@en, "Uitgestel"@af, "Aplazado"@es, "Reporté"@fr, "Adiado"@pt, "Zurückgestellt"@de, "Uitgesteld"@nl ;
+    skos:scopeNote "Not a RiC-O term: kept with the institution's reparative description review."@en ;
+    skos:definition "Left for later, for example to consult a source community."@en .

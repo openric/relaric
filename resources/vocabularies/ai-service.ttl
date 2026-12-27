@@ -13,7 +13,7 @@ v: a skos:ConceptScheme ;
     dcterms:title "RelaRiC AI Services"@en ;
     dcterms:description "What a model was asked to do, through the AI gateway (Heratio's ahg_ai_inference.service_name)."@en ;
     dcterms:issued "2026-11-04"^^xsd:date ;
-    skos:hasTopConcept v:ocr, v:htr, v:ner, v:summarize, v:translate, v:embed, v:chat, v:annif, v:condition, v:chatbot .
+    skos:hasTopConcept v:ocr, v:htr, v:ner, v:summarize, v:translate, v:embed, v:chat, v:annif, v:condition, v:chatbot, v:reparative .
 
 v:ocr a skos:Concept ;
     skos:inScheme v: ;
@@ -84,3 +84,10 @@ v:chatbot a skos:Concept ;
     skos:prefLabel "Answering questions about the catalogue"@en, "Beantwoord vrae oor die katalogus"@af, "Respuesta a preguntas sobre el catálogo"@es, "Réponse aux questions sur le catalogue"@fr, "Responder a perguntas sobre o catálogo"@pt, "Beantworten von Fragen zum Katalog"@de, "Beantwoorden van vragen over de catalogus"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with each call a model answered, in RelaRiC's chained and signed log of inferences, as Heratio's ahg-provenance-ai keeps them."@en ;
     skos:definition "A reader's question answered from the records they may read, citing them, by the catalogue's assistant (phase 17f)."@en .
+
+v:reparative a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Suggesting revised wording"@en, "Stel hersiene bewoording voor"@af, "Sugerencia de redacción revisada"@es, "Suggestion de formulation révisée"@fr, "Sugestão de redação revista"@pt, "Vorschlag einer überarbeiteten Formulierung"@de, "Voorstel voor herziene formulering"@nl ;
+    skos:scopeNote "Not a RiC-O term: kept with each call a model answered, in RelaRiC's chained and signed log of inferences, as Heratio's ahg-provenance-ai keeps them."@en ;
+    skos:definition "A revision of wording a reparative description scan found, suggested only when a reviewer asks, and never applied without the reviewer (roadmap 2, #72)."@en .
