@@ -686,7 +686,7 @@
     "One container per barcode, so scanning it finds this one.": "Ein Träger pro Barcode, damit das Scannen dieses findet.",
     "One row for each language a unit is described in": "Eine Zeile für jede Sprache, in der eine Einheit beschrieben wird",
     "One row for each language a unit is described in, each holding only that language's values (the culture column)": "Eine Zeile für jede Sprache, in der eine Unterlage beschrieben wird, wobei jede nur die Werte dieser Sprache enthält (Spalte \"Kultur\")",
-    "One step out": "Einen Schritt zurück",
+    "One step out": "Einen Schritt entfernt",
     "One-time link to set the password": "Einmaliger Link zum Festlegen des Passworts",
     "Only an account that has never acted in RelaRiC can be deleted: one that has signed in, imported or made assertions is kept, so the audit log still says who did what. Disable such an account instead.": "Nur ein Konto, das in RelaRiC noch nie gehandelt hat, kann gelöscht werden: ein Konto, das sich angemeldet, importiert oder Behauptungen aufgestellt hat, wird beibehalten, damit das Prüfprotokoll weiterhin angibt, wer was getan hat. Deaktivieren Sie ein solches Konto stattdessen.",
     "Only if you may see the drafts of every unit; otherwise only published values and names.": "Nur wenn Sie die Entwürfe jeder Einheit einsehen dürfen; andernfalls nur veröffentlichte Werte und Namen.",
@@ -937,7 +937,7 @@
     "Translation": "Übersetzung",
     "Translation languages saved.": "Übersetzungssprachen gespeichert.",
     "Turtle": "Turtle",
-    "Two steps out": "Zwei Schritte zurück",
+    "Two steps out": "Zwei Schritte entfernt",
     "Type": "Art",
     "Type and location": "Art und Ort",
     "Type of entity": "Typ des Rechtsträgers",
@@ -7892,5 +7892,8 @@
     ":n relations recorded in the catalogue": ":n Beziehungen im Katalog erfasst",
     "From :records of :total matching record.|From :records of :total matching records.": "Von :records von :total passender Unterlage.|Von :records von :total passenden Unterlagen.",
     ":name: :n relation in the catalogue|:name: :n relations in the catalogue": ":name: :n Beziehung im Katalog|:name: :n Beziehungen im Katalog",
-    ":n relation has no date.|:n relations have no date.": ":n Beziehung hat kein Datum.|:n Beziehungen haben kein Datum."
+    ":n relation has no date.|:n relations have no date.": ":n Beziehung hat kein Datum.|:n Beziehungen haben kein Datum.",
+    "has or had holder": "hat oder hatte als Inhaber",
+    "name": "Name",
+    "title": "Titel"
 }

@@ -686,7 +686,7 @@
     "One container per barcode, so scanning it finds this one.": "Un contenedor por código de barras, para que al escanearlo se encuentre este.",
     "One row for each language a unit is described in": "Una fila por cada idioma en el que se describe una unidad documental simple",
     "One row for each language a unit is described in, each holding only that language's values (the culture column)": "Una fila por cada idioma en el que se describe una unidad, conteniendo solo los valores de ese idioma (la columna de cultura)",
-    "One step out": "Un paso atrás",
+    "One step out": "A un paso",
     "One-time link to set the password": "Enlace de un solo uso para establecer la contraseña",
     "Only an account that has never acted in RelaRiC can be deleted: one that has signed in, imported or made assertions is kept, so the audit log still says who did what. Disable such an account instead.": "Solo se puede eliminar una cuenta que nunca ha actuado en RelaRiC: una que ha iniciado sesión, importado o realizado afirmaciones se conserva, para que el registro de auditoría indique quién hizo qué. Desactive dicha cuenta en su lugar.",
     "Only if you may see the drafts of every unit; otherwise only published values and names.": "Solo si puede ver los borradores de cada unidad documental simple; de lo contrario, solo los valores y nombres publicados.",
@@ -937,7 +937,7 @@
     "Translation": "Traducción",
     "Translation languages saved.": "Idiomas de traducción guardados.",
     "Turtle": "Turtle",
-    "Two steps out": "Dos pasos por delante",
+    "Two steps out": "A dos pasos",
     "Type": "Tipo",
     "Type and location": "Tipo y ubicación",
     "Type of entity": "Tipo de entidad",
@@ -7892,5 +7892,8 @@
     ":n relations recorded in the catalogue": ":n relaciones registradas en el catálogo",
     "From :records of :total matching record.|From :records of :total matching records.": "De :records de :total documento coincidente.|De :records de :total documentos coincidentes.",
     ":name: :n relation in the catalogue|:name: :n relations in the catalogue": ":name: :n relación en el catálogo|:name: :n relaciones en el catálogo",
-    ":n relation has no date.|:n relations have no date.": ":n relación no tiene fecha.|:n relaciones no tienen fecha."
+    ":n relation has no date.|:n relations have no date.": ":n relación no tiene fecha.|:n relaciones no tienen fecha.",
+    "has or had holder": "tiene o tenía como conservador a",
+    "name": "nombre",
+    "title": "título"
 }
