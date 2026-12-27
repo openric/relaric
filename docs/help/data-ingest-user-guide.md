@@ -62,6 +62,8 @@ RiC-O is checked in your own browser, so the result appears a moment after the p
 
 An import does not make a second copy of what already exists. Units are matched by their identifier under the same parent; authority records and repositories by their authorised name. A match is updated rather than duplicated.
 
+An entry a file names by an IRI (a web address, as RiC-O, EAC-CPF and EAD from RelaRiC and many other systems give) is found again by that IRI in any later import, whatever the later file is called. So you can bring the authority records in from EAC-CPF first and the records from RiC-O afterwards, or a fonds and its series in separate files: the records find their creators and the series finds its fonds. The same file uploaded again under another name updates what it made, rather than making it twice. RelaRiC gives what it imports addresses of its own, and keeps the file's IRI only to find the entry again.
+
 ## Undoing an import
 
 **Undo** deletes what an import made, children before their parents, each as any entity is deleted, so its IRI is kept and answers as deprecated. An entry anyone has changed since, or that holds something the import did not make, is kept and named in the report, so undoing never loses later work. What the import only updated is not put back; the audit log keeps what it was. Agents, places and terms the import made for access points stay.

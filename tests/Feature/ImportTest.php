@@ -182,6 +182,34 @@ class ImportTest extends TestCase
         $this->assertSame("One.\n\nTwo, changed.", $fonds->fresh()->described('scope-and-content', ['en']));
     }
 
+    public function test_rico_files_imported_one_after_another_meet_by_their_iris(): void
+    {
+        // A round trip of another system's (or this one's) RiC-O, as after a demonstration reset (#65): the agents in one
+        // file, the fonds in a second, the series in a third. Each import gives what it makes IRIs of its own, so the
+        // later files find the earlier entities by the IRIs they were imported under, whatever each file is called.
+        $rico = "@prefix rico: <https://www.ica.org/standards/RiC/ontology#> .\n";
+        $society = '<https://other.example.org/agents/society> a rico:CorporateBody ; rico:name "Riverside Choral Society" .';
+        $agents = $rico.$society."\n".'<https://other.example.org/agents/priya> a rico:Person ; rico:name "Naidoo, Priya" .';
+        $fonds = $rico.'<https://other.example.org/units/fonds> a rico:RecordSet ; rico:hasRecordSetType <'.self::LEVEL.'fonds> ; rico:title "Riverside Choral Society records" ;'
+            .' rico:hasCreator <https://other.example.org/agents/society> .'."\n".str_replace(' .', ' ; rico:history "Founded in 1948." .', $society);
+        $series = $rico.'<https://other.example.org/units/programmes> a rico:RecordSet ; rico:hasRecordSetType <'.self::LEVEL.'series> ; rico:title "Concert programmes" ;'
+            .' rico:isOrWasIncludedIn <https://other.example.org/units/fonds> .';
+
+        $this->commit($this->upload($agents, 'ric-o', [], 'agents'));
+        $this->commit($this->upload($fonds, 'ric-o', [], 'fonds'));
+        $this->commit($this->upload($series, 'ric-o', [], 'series'));
+
+        $this->assertSame(2, Agent::count(), 'the society is not made again by the fonds file');
+        $made = RecordResource::all()->keyBy(fn ($u) => $u->described('title', ['en']));
+        $this->assertTrue(Relation::where(['source_id' => $made['Riverside Choral Society records']->id, 'target_id' => Agent::whereIn('id', DB::table('import_keys')
+            ->where('key', 'https://other.example.org/agents/society')->select('subject_id'))->value('id')])->exists(), 'the fonds has its creator');
+        $this->assertSame($made['Riverside Choral Society records']->id, $made['Concert programmes']->parent_id, 'the series is inside the fonds');
+
+        $again = $this->commit($this->upload($fonds, 'ric-o', [], 'fonds-copy'));
+        $this->assertSame(0, $again->report['actions']['created'], 'the same file under another name makes nothing again');
+        $this->assertSame([2, 2], [RecordResource::count(), Agent::count()]);
+    }
+
     public function test_a_finding_aid_larger_than_a_part_is_checked_and_imported_whole_with_every_unit_in_its_parent(): void
     {
         // 1 + 3 series + 3 x 40 files = 124 units: seven parts of 20, files whose series is in an earlier part, a new
