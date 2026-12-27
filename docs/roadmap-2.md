@@ -4,6 +4,15 @@
 
 This follows his decision of 23 December 2026: stop at the current version, keep `main` as the stable line, and do all new work on a branch `relaric-2` (called `next` until 23 December 2026) that is released at the end of March 2027 as RelaRiC 2.0.0.
 
+## Order of work
+
+Set by Dr Johan Pieterse on 27 December 2026:
+
+1. #72 reparative description review, #64 transfer offer and selection, #63 community and Indigenous vocabularies, #59 AI history panel and evidence bundle.
+2. Then #60 decision records (once he decides where it ships), #66 3D presentation and #70 headset mode, #67 depth pop-out (needs the AI gateway).
+3. Stretch, moved past 2.0.0 if not done by 1 March 2027: #61, #62, #68, #69; #28 waits for a real Mimsy XG export.
+4. From 1 March 2027: #40, the proof for 2.0.0 and its release.
+
 ## Progress
 
 Each item links to its issue on GitHub, which holds its requirements; the badge shows whether the issue is open or closed now. Updated with each piece of work. **Done** items are built and tested on `relaric-2` and reach installations with 2.0.0, unless a release is named. Last updated 26 December 2026.
