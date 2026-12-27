@@ -1,6 +1,6 @@
 {{-- RelaRiC - the dates of a described entity, as rico:Date entities (ADR 0006). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 {{-- Needs: $subject (HasDates), $kind (URL segment), $heading, $canUpdate, $choices (DateService::choices). --}}
-<h2>{{ $heading }} @include('description._ric', ['term' => 'rico:Date'])</h2>
+<h2>{{ __($heading) }} @include('description._ric', ['term' => 'rico:Date'])</h2>
 @forelse($subject->dates as $date)
     @php($summary = $date->property->label(\App\Support\Vocab::languages()).': '.$date->display().($date->expressed && $date->normalized_value ? ' ('.$date->normalized_value.')' : '').($date->dateType ? ', '.$date->dateType->label(\App\Support\Vocab::languages()) : ''))
     @unless($canUpdate)
