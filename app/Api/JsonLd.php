@@ -263,7 +263,7 @@ class JsonLd
             $out['rico:isOrWasDescribedBy'] = $record;
         }
 
-        return $out + $this->relations($agent);
+        return $out + $this->revisions($agent) + $this->relations($agent);
     }
 
     /**
@@ -490,8 +490,6 @@ class JsonLd
         if (isset($out['rico:isOrWasPerformedBy'])) {
             $out['rico:hasOrHadParticipant'] = collect([...($out['rico:hasOrHadParticipant'] ?? []), ...$out['rico:isOrWasPerformedBy']])->unique('@id')->values()->all();
         }
-
-        $out += $this->revisions($agent);
 
         return $out;
     }

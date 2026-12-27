@@ -75,6 +75,7 @@ use App\Models\Institution;
 use App\Models\InterfaceStringChange;
 use App\Models\InventoryEdition;
 use App\Models\InventoryReading;
+use App\Models\LanguageFinding;
 use App\Models\MigrationPathway;
 use App\Models\ModelBookmark;
 use App\Models\ModelHotspot;
@@ -102,6 +103,8 @@ use App\Preservation\MigrationPlans;
 use App\Preservation\Replication;
 use App\Proposals\ProposalService;
 use App\Relations\RelationService;
+use App\Reparative\GuidelinePacks;
+use App\Reparative\Review;
 use App\Repatriation\Dialogue;
 use App\Repatriation\Knowledge;
 use App\Reports\ReportBuilder;
@@ -305,6 +308,14 @@ class AccessMatrixTest extends TestCase
         $make('finding aid reading', fn () => InventoryReading::create(['inventory_edition_id' => InventoryEdition::create(['institution_id' => $institution->id, 'record_resource_id' => $fonds->id,
             'sha256' => str_repeat('a', 64), 'created_at' => now()])->id, 'record_resource_id' => $letter->id, 'element_id' => Concept::where('iri', Vocab::BASE.'description-element/scope-and-content')->value('id'),
             'language' => 'en', 'value' => 'About the bridge', 'locator' => 'c01 Letter', 'created_at' => now()]));
+        // Roadmap 2, #72: a guideline pack, and a term a scan found in a description.
+        $make('reparative review', function () use ($institution, $fonds, $admin) {
+            $pack = app(GuidelinePacks::class)->importStarter($admin);
+            $notes = app(RecordService::class)->create($institution, self::LEVEL.'file', 'Notes on Bushman rock art', 'en', $fonds, null, '2');
+            app(Review::class)->scan($notes, $admin);
+
+            return [$pack, LanguageFinding::where('subject_id', $notes->id)->firstOrFail()];
+        });
         $make('condition report', fn () => [$report = app(ConditionReports::class)->save($letter, null, ['examined_on' => '2026-12-01', 'examiner' => 'P. Naidoo', 'grade' => 'good'], $admin),
             app(ConditionReports::class)->addDamage($report, ['type' => 'tear'], $admin), app(ConditionReports::class)->addPhoto($report, $path, 'letter.png', 'general', 'The letter', $admin)]);
         $make('lens', fn () => [$lens = app(Lenses::class)->save($admin, ['schemaVersion' => '1', 'title' => 'The letter and its author', 'purpose' => '', 'seeds' => [$letter->iri],
