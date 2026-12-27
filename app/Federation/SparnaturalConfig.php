@@ -14,6 +14,7 @@
 namespace App\Federation;
 
 use App\Relations\RelationTypes;
+use App\Support\InterfaceLanguages;
 use EasyRdf\Graph;
 use EasyRdf\RdfNamespace;
 use EasyRdf\Resource;
@@ -141,7 +142,7 @@ class SparnaturalConfig
         foreach ($classes as $class => $properties) {
             $entity = $out->resource('https://workspace.openric.org/sparnatural#'.self::local($class), 'sh:NodeShape');
             $entity->add('sh:targetClass', $out->resource($class));
-            $entity->addLiteral('rdfs:label', self::KIND_LABELS[self::local($class)] ?? self::words(self::local($class)), 'en');
+            self::named($entity, 'rdfs:label', self::KIND_LABELS[self::local($class)] ?? self::words(self::local($class)));
             $entity->addLiteral('sh:order', ++$order);
             $seen = [];
             foreach ($properties as $property) {
@@ -162,7 +163,7 @@ class SparnaturalConfig
                 $seen[$path->getUri()] = true;
                 $shape = $out->newBNode();
                 $shape->add('sh:path', $out->resource($path->getUri()));
-                $shape->addLiteral('sh:name', self::words(self::local($path->getUri())), 'en');
+                self::named($shape, 'sh:name', self::words(self::local($path->getUri())));
                 if ($target !== null && isset($classes[$target])) {
                     $shape->add('sh:node', $out->resource('https://workspace.openric.org/sparnatural#'.self::local($target)));
                 } else {
@@ -176,7 +177,7 @@ class SparnaturalConfig
                 // Every entity has its name or title to be shown and searched by.
                 $label = $out->newBNode();
                 $label->add('sh:path', $out->resource(in_array(self::local($class), ['Record', 'RecordSet', 'RecordPart', 'Instantiation'], true) ? self::LABELS[0] : self::LABELS[1]));
-                $label->addLiteral('sh:name', in_array(self::local($class), ['Record', 'RecordSet', 'RecordPart', 'Instantiation'], true) ? 'title' : 'name', 'en');
+                self::named($label, 'sh:name', in_array(self::local($class), ['Record', 'RecordSet', 'RecordPart', 'Instantiation'], true) ? 'title' : 'name');
                 $label->add('sh:datatype', $out->resource('http://www.w3.org/2001/XMLSchema#string'));
                 $label->add('dash:searchWidget', $out->resource(self::NS['core'].'SearchProperty'));
                 $label->add('dash:propertyRole', $out->resource(self::NS['dash'].'LabelRole'));
@@ -189,13 +190,28 @@ class SparnaturalConfig
                 $seen[$path.' '.$target] = true;
                 $link = $out->newBNode();
                 $link->add('sh:path', $out->resource($path));
-                $link->addLiteral('sh:name', $name, 'en');
+                self::named($link, 'sh:name', $name);
                 $link->add('sh:node', $out->resource('https://workspace.openric.org/sparnatural#'.self::local($target)));
                 $entity->add('sh:property', $link);
             }
         }
 
         return $out;
+    }
+
+    /**
+     * Name a kind or link in English and in each interface language, so the builder speaks the
+     * language of the page it is on (it showed CorporateBody and RecordSet in Spanish, found 27 December 2026).
+     */
+    private static function named(Resource $node, string $property, string $text): void
+    {
+        $node->addLiteral($property, $text, 'en');
+        foreach (InterfaceLanguages::available() as $language) {
+            // Each language gets a name, its translation or else the English, as Sparnatural falls back to the IRI's last part.
+            if ($language !== 'en') {
+                $node->addLiteral($property, trans($text, [], $language), $language);
+            }
+        }
     }
 
     private static function local(string $iri): string
