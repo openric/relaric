@@ -1,6 +1,6 @@
 # RelaRiC: the 1.10 line and the road to 2.0.0
 
-**Status: approved by Dr Johan Pieterse on 23 December 2026, with `3d` kept as Preview; #54 to #64 added with his approval on 26 December 2026; #66 to #70 (3D presentation) added with his approval on 27 December 2026, #68 and #69 as stretch.** The features listed under "In scope" may be built on `relaric-2` without a separate approval for each; anything not listed still needs his yes.
+**Status: approved by Dr Johan Pieterse on 23 December 2026, with `3d` kept as Preview; #54 to #64 added with his approval on 26 December 2026; #66 to #70 (3D presentation) added with his approval on 27 December 2026, #68 and #69 as stretch; #72 (reparative description review) added with his approval on 27 December 2026.** The features listed under "In scope" may be built on `relaric-2` without a separate approval for each; anything not listed still needs his yes.
 
 This follows his decision of 23 December 2026: stop at the current version, keep `main` as the stable line, and do all new work on a branch `relaric-2` (called `next` until 23 December 2026) that is released at the end of March 2027 as RelaRiC 2.0.0.
 
@@ -39,6 +39,7 @@ Each item links to its issue on GitHub, which holds its requirements; the badge 
 | Kiosk window mode: a head-tracked view, worked out on the device only, so an object seems to come out of the screen (heratio#1858). Stretch: after the rest, as RelaRiC is archival only | [#68 ![issue 68: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/68)](https://github.com/openric/relaric/issues/68) | Stretch |  |
 | Hologram export: Pepper's ghost, pyramid and LED fan turntable videos, and export for light-field displays (heratio#1859). Stretch: after the rest, as RelaRiC is archival only | [#69 ![issue 69: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/69)](https://github.com/openric/relaric/issues/69) | Stretch |  |
 | Immersive headset mode (WebXR) for 3D models and Gaussian splats at true scale (heratio#1860) | [#70 ![issue 70: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/70)](https://github.com/openric/relaric/issues/70) | Outstanding |  |
+| Reparative description review: guideline packs (MicroPasts JSON/CSV, same format as Heratio's), a deterministic harmful-language scan into the review queue, original kept, decisions recorded with reviewer, reason and rule, a public content note, RiC-O and PROV-O export of each revision; AI suggestion through the gateway only, off by default (heratio#1862) | [#72 ![issue 72: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/72)](https://github.com/openric/relaric/issues/72) | Outstanding |  |
 | Proof for 2.0.0 and its release | [#40 ![issue 40: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/40)](https://github.com/openric/relaric/issues/40) | Outstanding | |
 
 ## 1. The 1.10 line
@@ -110,6 +111,7 @@ The world plan's advice stands: a week of evidence is worth more than a week of 
 - A review path for the five languages translated by machine in 1.8.0, so a native reader can correct them.
 - Passkeys and security keys (WebAuthn) as a second factor, beside authenticator-app codes (#41; added by Dr Pieterse on 23 December 2026).
 - 3D presentation, twins of Heratio 2.0.0's (added by Dr Pieterse on 27 December 2026): #66 presentation mode and View in your room, #67 depth pop-out for photographs (needs the AI gateway), #70 headset mode (WebXR); #68 kiosk window mode and #69 hologram export as stretch, built after the rest or moved past 2.0.0. Each builds only what the existing 3D support (Preview) lacks.
+- Reparative description review, twin of Heratio 2.0.0's (added by Dr Pieterse on 27 December 2026): #72. It builds on what RelaRiC already has (version history, the review queue, the privacy scanner, AI through the gateway) and adds only the gap.
 
 ### Mimsy XG: whom it serves
 
