@@ -31,3 +31,29 @@ jobs:
             --data-urlencode 'query=ASK { ?s ?p ?o }' https://workspace.openric.org/sparql)"
           echo "$answer"
           echo "$answer" | grep -q '"boolean" *: *true'
+      - name: The graph explorer names every kind and link in each full interface language
+        # Five releases in a row (1.10.12 to 1.10.16) fixed words shown in English, or class names, on non-English
+        # screens of the explorer. Its names come from one file, so a name left in English is caught here.
+        run: |
+          curl --silent --show-error --fail --max-time 60 -o config.ttl https://demo.relaric.com/sparnatural/config.ttl
+          python3 - <<'PY'
+          import re, sys, collections
+          FULL = ['af', 'de', 'es', 'fr', 'nl', 'pt', 'pt-BR']
+          SAME = {('fr', 'organisation'), ('fr', 'documents'), ('fr', 'collection'), ('de', 'Name'), ('nl', 'documenten')}
+          text = open('config.ttl').read()
+          left = collections.defaultdict(set)
+          for block in re.split(r'\s\.\s*\n', text):
+              names = collections.defaultdict(list)
+              for value, tag in re.findall(r'"([^"]*)"@([A-Za-z-]+)', block):
+                  names[tag].append(value)
+              for english in names.get('en', []):
+                  for tag in FULL:
+                      if english in names.get(tag, []) and (tag, english) not in SAME:
+                          left[tag].add(english)
+          for tag in FULL:
+              if not any(f'@{tag}' in text for _ in [0]):
+                  left[tag].add('(no names in this language at all)')
+          for tag, words in sorted(left.items()):
+              print(f'{tag}: still in English: {", ".join(sorted(words))}')
+          sys.exit(1 if left else 0)
+          PY
