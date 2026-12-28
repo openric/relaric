@@ -7750,6 +7750,7 @@
     "Add a representation type, such as text or sound": "Ajouter un type de représentation, tel que texte ou son",
     "Creation and accumulation": "Production et accumulation",
     "The demonstration does not connect to :host: on the demonstration, settings that reach other servers are kept but not used.": "La démonstration ne se connecte pas à :host : sur la démonstration, les réglages qui atteignent d’autres serveurs sont conservés mais pas utilisés.",
+    "The :module module will be removed in RelaRiC :release. It works until then; plan to take its work elsewhere before you upgrade. MODULES.md gives the reason.": "Le module :module sera supprimé dans RelaRiC :release. Il fonctionne jusqu'alors ; prévoyez de déplacer son travail ailleurs avant de mettre à niveau. MODULES.md en donne la raison.",
     "These texts in other languages": "Ces textes dans d'autres langues",
     "A visitor who chooses one of the interface languages below sees the heading, introduction, credits and footer text written for it; where one is empty, the text above is shown.": "Un visiteur qui choisit l'une des langues de l'interface ci-dessous voit le titre, l'introduction, les crédits et le texte du pied de page rédigés pour cette langue ; lorsqu'un champ est vide, le texte ci-dessus s'affiche.",
     "where it is: :place": "lieu de conservation : :place",
@@ -7817,7 +7818,6 @@
     "Renamed :field (:language) by the pattern \":pattern\"": "Renommage de :field (:language) selon le modèle « :pattern »",
     "Sorted children by identifier": "Tri des enfants par identifiant",
     "the unit it should stand beside is not under that parent": "l'unité à côté de laquelle elle devrait se trouver n'est pas sous ce parent",
-    "The :module module will be removed in RelaRiC :release. It works until then; plan to take its work elsewhere before you upgrade. MODULES.md gives the reason.": "Le module :module sera supprimé dans RelaRiC :release. Il fonctionne jusqu'alors ; prévoyez de déplacer son travail ailleurs avant de mettre à niveau. MODULES.md en donne la raison.",
     "As Linked Data:": "Sous forme de données liées :",
     "Import a lens definition": "Importer une définition de perspective",
     "A lens downloaded as JSON, from here or from another catalogue. It is checked like a new lens and opened in the form to be looked over before it is saved.": "Une perspective téléchargée au format JSON, depuis ici ou depuis un autre catalogue. Elle est vérifiée comme une nouvelle perspective et ouverte dans le formulaire pour être examinée avant d'être sauvegardée.",
@@ -7888,12 +7888,15 @@
     "Also searched as: :names.": "Aussi recherché sous : :names.",
     "and :n more dated events": "et :n autres événements datés",
     "Relations of :name in the catalogue": "Relations de :name dans le catalogue",
+    ":record, page :page": ":record, page :page",
     ":n relations recorded in the catalogue": ":n relations enregistrées dans le catalogue",
     "From :records of :total matching record.|From :records of :total matching records.": "À partir de :records sur :total document d'archives correspondant.|À partir de :records sur :total documents d'archives correspondants.",
     ":name: :n relation in the catalogue|:name: :n relations in the catalogue": ":name : :n relation dans le catalogue|:name : :n relations dans le catalogue",
     ":n relation has no date.|:n relations have no date.": ":n relation n'a pas de date.|:n relations n'ont pas de date.",
-    ":record, page :page": ":record, page :page",
+    "Look up": "Rechercher",
+    "No decisions in this period.": "Aucune décision pendant cette période.",
+    "Decision recorded.": "Décision enregistrée.",
     "has or had holder": "est ou a été détenu par",
     "name": "nom",
-    "title": "intitulé"
+    "title": "titre"
 }
