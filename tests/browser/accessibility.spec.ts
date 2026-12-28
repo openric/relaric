@@ -146,7 +146,9 @@ test.describe('Accessibility (WCAG 2.2 AA, automated), staff pages', () => {
     ['accessions', '/accessions'], ['new accession', '/accessions/new'], ['settings', '/settings'], ['watermark settings', '/settings/watermark'],
     ['dropdowns', '/admin/dropdowns'], ['reading room desk', '/reading-room/desk'], ['researchers', '/reading-room/researchers'],
     // Roadmap 25c: the grid over a search.
-    ['grid', '/records/grid?scope=search&q=minutes']]) {
+    ['grid', '/records/grid?scope=search&q=minutes'],
+    // relaric-2: the reparative description review (#72) and transfer offers (#64).
+    ['reparative review', '/reparative'], ['guideline packs', '/reparative/guidelines'], ['transfer offers', '/accessions/offers']]) {
     test(`staff ${name} has no new critical or serious violations`, async ({ page }) => {
       await page.goto(url, { waitUntil: 'domcontentloaded' });
       expect(await scan(page, `staff ${name}`)).toEqual([]);
