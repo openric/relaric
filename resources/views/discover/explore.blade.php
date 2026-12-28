@@ -39,7 +39,8 @@
                 @foreach($examples as $example)<button type="button" class="chip" data-query="{{ $example['query'] }}">{{ __($example['question']) }}</button>@endforeach
             </div>
         @endif
-        <spar-natural id="sparnatural" src="{{ route('sparnatural.config') }}" endpoint="{{ route('sparql') }}" lang="{{ app()->getLocale() === 'af' ? 'en' : app()->getLocale() }}" distinct="true" limit="100"></spar-natural>
+        {{-- Sparnatural matches language tags in lower case, as its RDF parser stores them: given pt-BR it showed the class names (28 December 2026). --}}
+        <spar-natural id="sparnatural" src="{{ route('sparnatural.config') }}" endpoint="{{ route('sparql') }}" lang="{{ app()->getLocale() === 'af' ? 'en' : strtolower(app()->getLocale()) }}" distinct="true" limit="100"></spar-natural>
         <div class="actions">
             <button type="button" class="button" id="explore-run">{{ __('Search') }}</button>
             <button type="button" class="button-secondary" id="explore-clear">{{ __('Start again') }}</button>
@@ -54,7 +55,7 @@
                 const element = document.getElementById('sparnatural');
                 const results = document.getElementById('explore-results');
                 const status = document.getElementById('explore-status');
-                const kinds = @json($kinds), language = @json(app()->getLocale()), limit = 100;
+                const kinds = @json($kinds), language = @json(strtolower(app()->getLocale())), limit = 100;
                 const names = ['https://www.ica.org/standards/RiC/ontology#title', 'https://www.ica.org/standards/RiC/ontology#name', 'http://www.w3.org/2000/01/rdf-schema#label'];
                 let latest = 0;
                 // Sparnatural writes its query in the configuration's own names (a shape, a property shape); expandSparql gives
@@ -112,7 +113,7 @@
                     return ask('SELECT ?s ?l WHERE { VALUES ?s { ' + [...iris].map(function (i) { return '<' + i + '>'; }).join(' ') + ' } VALUES ?p { ' + names.map(function (n) { return '<' + n + '>'; }).join(' ') + ' } ?s ?p ?l }')
                         .then(function (data) {
                             const found = {};
-                            data.results.bindings.forEach(function (b) { if (!found[b.s.value] || b.l['xml:lang'] === language) { found[b.s.value] = b.l.value; } });
+                            data.results.bindings.forEach(function (b) { if (!found[b.s.value] || (b.l['xml:lang'] || '').toLowerCase() === language) { found[b.s.value] = b.l.value; } });
                             return found;
                         }).catch(function () { return {}; });
                 }
