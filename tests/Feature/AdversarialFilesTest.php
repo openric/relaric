@@ -14,7 +14,10 @@ use App\Accounts\AccountService;
 use App\Description\InstantiationService;
 use App\Description\RecordService;
 use App\Description\RepositoryService;
+use App\Exchange\Import\EacCpfReader;
+use App\Exchange\Import\EacFReader;
 use App\Exchange\Import\EadReader;
+use App\Exchange\Import\FileCheck;
 use App\Exchange\Import\Report;
 use App\Files\FileStore;
 use App\Models\Concept;
@@ -355,5 +358,48 @@ class AdversarialFilesTest extends TestCase
             $this->assertLessThan(64 * 1024 * 1024, memory_get_usage() - $memory);
         }
         $this->assertSame('', $this->hits(), 'an address was fetched through an entity');
+    }
+
+    public function test_an_external_dtd_or_a_second_declaration_reads_no_file_and_fetches_no_address_in_any_xml_reader(): void
+    {
+        // The readers parse without loading a DTD (LIBXML_NONET, no DTDLOAD or NOENT), and the file check swaps the
+        // file's own document type for the published DTD before it validates. These variants try to get past both.
+        $address = $this->listen();
+        $doctypes = [
+            'external file' => fn ($root) => '<!DOCTYPE '.$root.' SYSTEM "file:///etc/passwd">',
+            'external address' => fn ($root) => '<!DOCTYPE '.$root.' SYSTEM "'.$address.'/dtd-by-system">',
+            'public identifier' => fn ($root) => '<!DOCTYPE '.$root.' PUBLIC "+//ISBN 1-931666-00-8//DTD ead.dtd (EAD)//EN" "'.$address.'/dtd-by-public">',
+            'after a comment' => fn ($root) => '<!-- a note --><!DOCTYPE '.$root.' SYSTEM "'.$address.'/dtd-after-comment">',
+            'after a processing instruction' => fn ($root) => '<?xml-stylesheet href="x.xsl"?><!DOCTYPE '.$root.' SYSTEM "file:///etc/passwd">',
+            'a second declaration' => fn ($root) => '<!DOCTYPE '.$root.'><!DOCTYPE '.$root.' SYSTEM "'.$address.'/second-dtd">',
+            'entity from an external subset' => fn ($root) => '<!DOCTYPE '.$root.' SYSTEM "'.$address.'/subset" [<!ENTITY % p SYSTEM "file:///etc/passwd"> %p;]>',
+        ];
+        $documents = [
+            'ead' => ['ead', fn ($d) => '<?xml version="1.0"?>'.$d.'<ead xmlns="urn:isbn:1-931666-22-9"><eadheader><eadid>x</eadid></eadheader><archdesc level="fonds"><did><unittitle>Bridge</unittitle></did></archdesc></ead>', fn ($c) => (new EadReader)->read($c, 'en', new Report)],
+            'ead 2002 without a namespace' => ['ead', fn ($d) => '<?xml version="1.0"?>'.$d.'<ead><eadheader><eadid>x</eadid></eadheader><archdesc level="fonds"><did><unittitle>Bridge</unittitle></did></archdesc></ead>', fn ($c) => (new EadReader)->read($c, 'en', new Report)],
+            'ead3' => ['ead', fn ($d) => '<?xml version="1.0"?>'.$d.'<ead xmlns="http://ead3.archivists.org/schema/"><control><recordid>x</recordid></control><archdesc level="fonds"><did><unittitle>Bridge</unittitle></did></archdesc></ead>', fn ($c) => (new EadReader)->read($c, 'en', new Report)],
+            'eac-cpf' => ['eac-cpf', fn ($d) => '<?xml version="1.0"?>'.$d.'<eac-cpf xmlns="urn:isbn:1-931666-33-4"><control><recordId>X1</recordId></control><cpfDescription><identity><entityType>person</entityType><nameEntry><part>Botha, Anna</part></nameEntry></identity></cpfDescription></eac-cpf>', fn ($c) => (new EacCpfReader)->read($c, 'en', new Report)],
+            'eac-f' => ['eaf', fn ($d) => '<?xml version="1.0"?>'.$d.'<eaf><control><recordId>F1</recordId></control><functionDescription><identity><nameEntry><part>Presenting concerts</part></nameEntry></identity></functionDescription></eaf>', fn ($c) => (new EacFReader)->read($c, 'en', new Report)],
+        ];
+        $formats = ['ead' => 'ead', 'ead 2002 without a namespace' => 'ead', 'ead3' => 'ead', 'eac-cpf' => 'eac-cpf', 'eac-f' => 'eac-f'];
+
+        foreach ($documents as $kind => [$root, $make, $read]) {
+            foreach ($doctypes as $variant => $doctype) {
+                $content = $make($doctype($root));
+                $results = [];
+                foreach ([fn () => $read($content), fn () => app(FileCheck::class)->check($formats[$kind], $content)] as $step) {
+                    try {
+                        $results[] = json_encode($step());
+                    } catch (Throwable $e) {
+                        $results[] = $e->getMessage();
+                    }
+                }
+                foreach ($results as $result) {
+                    $this->assertStringNotContainsString('root:', (string) $result, "$kind, $variant: a file was read");
+                    $this->assertStringNotContainsString('/bin/', (string) $result, "$kind, $variant: a file was read");
+                }
+            }
+        }
+        $this->assertSame('', $this->hits(), 'an address was fetched through a document type');
     }
 }
