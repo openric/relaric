@@ -7754,5 +7754,5 @@
     "A visitor who chooses one of the interface languages below sees the heading, introduction, credits and footer text written for it; where one is empty, the text above is shown.": "Un visiteur qui choisit l'une des langues de l'interface ci-dessous voit le titre, l'introduction, les crédits et le texte du pied de page rédigés pour cette langue ; lorsqu'un champ est vide, le texte ci-dessus s'affiche.",
     "has or had holder": "est ou a été détenu par",
     "name": "nom",
-    "title": "intitulé"
+    "title": "titre"
 }
