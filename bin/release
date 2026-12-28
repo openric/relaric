@@ -57,6 +57,13 @@ printf '%s' "$subject" | grep -q "^v$v " || { echo "HEAD ($sha) is not v$v"; exi
 [ "${v%%.*}" = 1 ] || [ "${v%%.*}" = "${RELARIC_ALLOW_MAJOR:-}" ] || { echo "RELEASE REFUSED: main releases 1.x until 2.0.0 is approved (docs/roadmap-2.md)."; exit 1; }
 ! git rev-parse -q --verify "refs/tags/v$v" > /dev/null || { echo "v$v is already tagged"; exit 1; }
 [ -z "$note" ] || [ -f "$note" ] || { echo "No KM note at $note"; exit 1; }
+# Evidence of conformance keeps up: from 1.10.8 to 1.10.14 nine releases went out with no report (found 28 Dec 2026).
+# A warning, not a refusal: the probe runs against the demonstration after the release that it reports on.
+reported=$(ls docs/conformance/ 2>/dev/null | sed -n 's/^[0-9-]*-v\([0-9.]*\)\.md$/\1/p' | sort -V | tail -1)
+running=$(tr -d '[:space:]' < "$LIVE/VERSION" 2>/dev/null || true)
+if [ -n "$running" ] && [ "$(printf '%s\n%s\n' "${reported:-0}" "$running" | sort -V | tail -1)" != "${reported:-0}" ]; then
+  echo "WARNING: the newest conformance report is for ${reported:-no release}, but $running runs; after this release, run the probe on the demonstration and add docs/conformance/<date>-v$v.md."
+fi
 
 # 3. The live instance and the translations.
 # From v0.0.144 an experimental module is off unless named; the demonstration instance offers them all (MODULES.md).
