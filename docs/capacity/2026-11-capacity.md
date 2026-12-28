@@ -217,6 +217,10 @@ No request failed (0 of 147, 708 and 1,846). The pages are where they were on 15
 
 Every job finished, none ran short of memory, and the audit chain was intact. The EAD exports and the import dry run were faster than on 15 December and the rest about the same; with the host's other load varying this much, a difference of this size is not evidence of a change in RelaRiC.
 
+## PostgreSQL JIT off (1.10.6, 24 December 2026)
+
+The visibility rules made PostgreSQL's planner expect millions of rows, so it compiled each short query with JIT: about 1.4 s of compiling for 5 ms of work. From 1.10.6 RelaRiC turns JIT off for each of its connections (main 2ebbcf0). On the 100,000-unit capacity dataset, one contextual lens traversal went from 27.6 s to 1.0 s. The pages and background work above were not measured again after the change; the next full run should be.
+
 ## Not measured
 
 - The Fuseki rebuild for SPARQL, which is off in the capacity Workspace.
