@@ -11,7 +11,7 @@
     <h1>{{ $r->subject ?? __('Access to :file', ['file' => $title]) }}</h1>
     @if(session('status'))<p role="status">{{ session('status') }}</p>@endif
     @if($errors->any())<div class="error" role="alert">@foreach($errors->all() as $e)<p>{{ $e }}</p>@endforeach</div>@endif
-    <p>@if($r->instantiation)<strong>{{ __('File') }}:</strong> <a href="{{ route('instantiations.show', $r->instantiation) }}">{{ $title }}</a> {{ __('of') }} <a href="{{ route('records.show', $r->record) }}">{{ $r->record->described('title', [app()->getLocale(), 'en']) }}</a>
+    <p>@if($r->instantiation)<strong>{{ __('File') }}:</strong> <a href="{{ route('instantiations.show', $r->instantiation) }}">{{ $title }}</a> {{ __('of') }} <a href="{{ route('records.show', $r->record) }}">{{ $r->record->described('title', \App\Support\Vocab::languages()) }}</a>
         @else<strong>{{ __('What do you need access to?') }}</strong> {{ $r->covers->label($lang) }}@if($r->record): <a href="{{ route('records.show', $r->record) }}">{{ $title }}</a>@endif @endif
         @if($r->requestType)<br><strong>{{ __('Request type') }}:</strong> {{ $r->requestType->label($lang) }}@endif
         @if($r->accessType)<br><strong>{{ __('Access type') }}:</strong> {{ $r->accessType->label($lang) }}@endif

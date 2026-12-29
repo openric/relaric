@@ -1,10 +1,10 @@
 {{-- RelaRiC - one concept of the institution's own vocabularies. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
-@section('title', $concept->anyLabel([app()->getLocale(), 'en']))
+@section('title', $concept->anyLabel(\App\Support\Vocab::languages()))
 @section('content')
     @php($vocabulary = $concept->vocabulary)
     <p><a href="{{ route('vocabularies.show', $vocabulary) }}">{{ $vocabulary->title }}</a>@foreach($concept->ancestors() as $above) › <a href="{{ route('concepts.show', $above) }}">{{ $above->anyLabel(\App\Support\Vocab::languages()) }}</a>@endforeach</p>
-    <h1>{{ $concept->anyLabel([app()->getLocale(), 'en']) }}</h1>
+    <h1>{{ $concept->anyLabel(\App\Support\Vocab::languages()) }}</h1>
     @if(session('status'))<p role="status">{{ session('status') }}</p>@endif
     @if($errors->any())<div class="error" role="alert">@foreach($errors->all() as $e)<p>{{ $e }}</p>@endforeach</div>@endif
     @if($concept->deprecated_at)
@@ -33,7 +33,7 @@
     <h2>{{ __('Narrower concepts') }}</h2>
     @php($narrower = $concept->narrower->whereNull('deprecated_at')->sortBy(fn ($c) => mb_strtolower($c->anyLabel(\App\Support\Vocab::languages()))))
     @forelse($narrower as $child)
-        <p><a href="{{ route('concepts.show', $child) }}">{{ $child->anyLabel([app()->getLocale(), 'en']) }}</a></p>
+        <p><a href="{{ route('concepts.show', $child) }}">{{ $child->anyLabel(\App\Support\Vocab::languages()) }}</a></p>
     @empty
         <p>{{ __('None.') }}</p>
     @endforelse
@@ -41,7 +41,7 @@
 
     <h2>{{ __('Related concepts') }}</h2>
     @forelse($related as $other)
-        <p><a href="{{ route('concepts.show', $other) }}">{{ $other->anyLabel([app()->getLocale(), 'en']) }}</a>@if($other->vocabulary_id !== $concept->vocabulary_id), in {{ $other->vocabulary->title }}@endif
+        <p><a href="{{ route('concepts.show', $other) }}">{{ $other->anyLabel(\App\Support\Vocab::languages()) }}</a>@if($other->vocabulary_id !== $concept->vocabulary_id), in {{ $other->vocabulary->title }}@endif
             @if($canUpdate)<form method="post" action="{{ route('concepts.related.destroy', [$concept, $other]) }}" style="display: inline">@csrf<button type="submit">{{ __('Remove') }}</button></form>@endif</p>
     @empty
         <p>{{ __('None.') }}</p>
@@ -89,7 +89,7 @@
     @if($protocol)
         <p><strong>{{ __('Access condition') }}:</strong> {{ $protocol->accessCondition->label($lang) }}@if($protocol->accessCondition->broader?->notation === 'withheld') ({{ __('withheld from the public, with every unit of description tagged with it') }})@endif
             @if($protocol->label)<br><strong>{{ __('Label') }}:</strong> {{ $protocol->label->label($lang) }}@endif
-            @if($protocol->community)<br><strong>{{ __('Owning community') }}:</strong> <a href="{{ route('agents.show', $protocol->community) }}">{{ $protocol->community->described('agent-authorised-name', [app()->getLocale(), 'en']) }}</a>@endif
+            @if($protocol->community)<br><strong>{{ __('Owning community') }}:</strong> <a href="{{ route('agents.show', $protocol->community) }}">{{ $protocol->community->described('agent-authorised-name', \App\Support\Vocab::languages()) }}</a>@endif
             @if($protocol->region)<br><strong>{{ __('Region') }}:</strong> {{ $protocol->region }}@endif</p>
     @else
         <p>{{ __('None: the term is open.') }}</p>
@@ -112,7 +112,7 @@
                 <label for="p-community">{{ __('Owning community') }}</label> @include('description._ric', ['term' => null])
                 <select id="p-community" name="community" style="font: inherit; padding: .5rem">
                     <option value="">{{ __('None') }}</option>
-                    @foreach($communities as $a)<option value="{{ $a->id }}" @selected($protocol?->community_id === $a->id)>{{ $a->described('agent-authorised-name', [app()->getLocale(), 'en']) }}</option>@endforeach
+                    @foreach($communities as $a)<option value="{{ $a->id }}" @selected($protocol?->community_id === $a->id)>{{ $a->described('agent-authorised-name', \App\Support\Vocab::languages()) }}</option>@endforeach
                 </select>
                 <label for="p-region">{{ __('Region') }}</label> @include('description._ric', ['term' => null])
                 <input id="p-region" name="region" maxlength="255" placeholder="southern_africa" value="{{ $protocol?->region }}">
@@ -161,7 +161,7 @@
     @if($vocabulary->kind->notation === 'place-type')
         <h2>{{ __('Places of this type') }}</h2>
         @forelse($places as $place)
-            <p><a href="{{ route('places.show', $place) }}">{{ $place->described('place-name', [app()->getLocale(), 'en']) }}</a></p>
+            <p><a href="{{ route('places.show', $place) }}">{{ $place->described('place-name', \App\Support\Vocab::languages()) }}</a></p>
         @empty
             <p>{{ __('None.') }}</p>
         @endforelse

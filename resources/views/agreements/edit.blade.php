@@ -25,14 +25,14 @@
             <label for="repository">{{ __('Repository') }}</label> @include('description._ric', ['term' => null])
             <select id="repository" name="repository" style="font: inherit; padding: .5rem">
                 <option value="">{{ __('Not set') }}</option>
-                @foreach($repositories as $r)<option value="{{ $r->id }}" @selected(old('repository', $agreement->repository_id) === $r->id)>{{ $r->described('authorised-name', [app()->getLocale(), 'en']) }}</option>@endforeach
+                @foreach($repositories as $r)<option value="{{ $r->id }}" @selected(old('repository', $agreement->repository_id) === $r->id)>{{ $r->described('authorised-name', \App\Support\Vocab::languages()) }}</option>@endforeach
             </select>
             @foreach(['parent' => ['Part of', 'parent_id', 'The agreement this one belongs to, such as the deed an addendum amends.'], 'supersedes' => ['Supersedes', 'supersedes_id', 'The agreement this one replaces.']] as $field => [$what, $column, $help])
                 <label for="{{ $field }}">{{ __($what) }}</label> @include('description._ric', ['term' => null])
                 <small id="{{ $field }}-help">{{ __($help) }}</small>
                 <select id="{{ $field }}" name="{{ $field }}" aria-describedby="{{ $field }}-help" style="font: inherit; padding: .5rem">
                     <option value="">{{ __('None') }}</option>
-                    @foreach($others as $o)<option value="{{ $o->id }}" @selected(old($field, $agreement->{$column}) === $o->id)>{{ $o->heading([app()->getLocale(), 'en']) }}</option>@endforeach
+                    @foreach($others as $o)<option value="{{ $o->id }}" @selected(old($field, $agreement->{$column}) === $o->id)>{{ $o->heading(\App\Support\Vocab::languages()) }}</option>@endforeach
                 </select>
             @endforeach
             <input type="hidden" name="is_template" value="0">

@@ -8,6 +8,7 @@
 namespace App\Models;
 
 use App\Audit\Audited;
+use App\Support\Vocab;
 use Illuminate\Database\Eloquent\Attributes\Fillable;
 use Illuminate\Database\Eloquent\Concerns\HasUuids;
 use Illuminate\Database\Eloquent\Model;
@@ -59,7 +60,7 @@ class AccessRequest extends Model
     /** What is asked for, in words: the instantiation, the collection or item, or everything. */
     public function target(): string
     {
-        $languages = [app()->getLocale(), 'en'];
+        $languages = Vocab::languages();
 
         return match (true) {
             $this->instantiation !== null => (string) $this->instantiation->described('instantiation-title', $languages),

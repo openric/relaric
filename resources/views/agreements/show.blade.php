@@ -1,12 +1,12 @@
 {{-- RelaRiC - one donor agreement: its details, parties, dates and terms, its donor, the accessions it documents and the units it covers, its rights, restrictions, reminders and documents (Heratio's agreement view and edit). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
-@section('title', $agreement->heading([app()->getLocale(), 'en']))
+@section('title', $agreement->heading(\App\Support\Vocab::languages()))
 @section('content')
     @php($lang = \App\Support\Vocab::languages())
     @php($label = fn ($c) => $c?->label($lang))
     @php($day = fn ($d) => $d?->format('Y-m-d'))
     <p><a href="{{ route('agreements.index') }}">{{ __('Donor agreements') }}</a></p>
-    <h1>{{ $agreement->heading([app()->getLocale(), 'en']) }}</h1>
+    <h1>{{ $agreement->heading(\App\Support\Vocab::languages()) }}</h1>
     <p>{{ __('Donor agreement') }} @include('description._ric', ['term' => 'rico:Record'])</p>
     @if(session('status'))<p role="status">{{ session('status') }}</p>@endif
     @if($errors->any())<div class="error" role="alert">@foreach($errors->all() as $e)<p>{{ $e }}</p>@endforeach</div>@endif
@@ -22,9 +22,9 @@
     <p><strong>{{ __('Agreement number') }}:</strong> {{ $agreement->number() }}
         <br><strong>{{ __('Agreement type') }}:</strong> {{ $label($agreement->type) }} @include('description._ric', ['term' => 'rico:hasDocumentaryFormType'])
         <br><strong>{{ __('Status') }}:</strong> {{ $label($agreement->status) }}
-        <br><strong>{{ __('Repository') }}:</strong> @if($agreement->repository)<a href="{{ route('repositories.show', $agreement->repository) }}">{{ $agreement->repository->described('authorised-name', [app()->getLocale(), 'en']) }}</a>@else{{ __('not set') }}@endif
-        @if($agreement->parent)<br><strong>{{ __('Part of') }}:</strong> <a href="{{ route('agreements.show', $agreement->parent) }}">{{ $agreement->parent->heading([app()->getLocale(), 'en']) }}</a>@endif
-        @if($agreement->supersedes)<br><strong>{{ __('Supersedes') }}:</strong> <a href="{{ route('agreements.show', $agreement->supersedes) }}">{{ $agreement->supersedes->heading([app()->getLocale(), 'en']) }}</a>@endif
+        <br><strong>{{ __('Repository') }}:</strong> @if($agreement->repository)<a href="{{ route('repositories.show', $agreement->repository) }}">{{ $agreement->repository->described('authorised-name', \App\Support\Vocab::languages()) }}</a>@else{{ __('not set') }}@endif
+        @if($agreement->parent)<br><strong>{{ __('Part of') }}:</strong> <a href="{{ route('agreements.show', $agreement->parent) }}">{{ $agreement->parent->heading(\App\Support\Vocab::languages()) }}</a>@endif
+        @if($agreement->supersedes)<br><strong>{{ __('Supersedes') }}:</strong> <a href="{{ route('agreements.show', $agreement->supersedes) }}">{{ $agreement->supersedes->heading(\App\Support\Vocab::languages()) }}</a>@endif
         @if($agreement->is_template)<br><strong>{{ __('Template') }}:</strong> {{ __('Yes') }}@endif</p>
 
     <h2>{{ __('Dates') }}</h2>
@@ -38,7 +38,7 @@
             'heading' => __('Donor'), 'types' => ['creation'], 'section' => 'dn', 'add' => 'creation|source', 'addLabel' => 'Add the donor, in the donor role'])
         @foreach($donors as $donor)
             @php($contact = $donor->contactPoints()->orderByDesc('is_primary')->first())
-            <p style="margin: .2rem 0">{{ $donor->described('agent-authorised-name', [app()->getLocale(), 'en']) }}: {{ __('Primary contact information') }}: @if($contact){{ collect([$contact->person(), $contact->street_address, $contact->city, $contact->region, $contact->postal_code, $contact->country_code, $contact->telephone, $contact->cellphone, $contact->email])->filter()->join(', ') }}@else{{ __('none') }}@endif
+            <p style="margin: .2rem 0">{{ $donor->described('agent-authorised-name', \App\Support\Vocab::languages()) }}: {{ __('Primary contact information') }}: @if($contact){{ collect([$contact->person(), $contact->street_address, $contact->city, $contact->region, $contact->postal_code, $contact->country_code, $contact->telephone, $contact->cellphone, $contact->email])->filter()->join(', ') }}@else{{ __('none') }}@endif
                 (<a href="{{ route('agents.show', $donor) }}">{{ __('Related donor record') }}</a>)</p>
         @endforeach
     </section>

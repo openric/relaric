@@ -538,7 +538,7 @@ final class WorkflowService
     public function title(Model $subject): string
     {
         $kind = EntityKinds::of($subject);
-        $languages = [app()->getLocale(), 'en'];
+        $languages = Vocab::languages();
 
         return (string) match ($kind) {
             'record' => $subject->described('title', $languages),

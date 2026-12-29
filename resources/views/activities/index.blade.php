@@ -17,7 +17,7 @@
         <button type="submit" style="margin-top: 0">{{ __('Search') }}</button>
     </form>
     @forelse($activities as $activity)
-        <p><a href="{{ route('activities.show', $activity) }}">{{ $activity->described('activity-name', [app()->getLocale(), 'en']) }}</a>{{ collect([$activity->activityType?->anyLabel(\App\Support\Vocab::languages()), $activity->dates->first()?->display(), $activity->identifier])->filter()->map(fn ($s) => ', '.$s)->join('') }}
+        <p><a href="{{ route('activities.show', $activity) }}">{{ $activity->described('activity-name', \App\Support\Vocab::languages()) }}</a>{{ collect([$activity->activityType?->anyLabel(\App\Support\Vocab::languages()), $activity->dates->first()?->display(), $activity->identifier])->filter()->map(fn ($s) => ', '.$s)->join('') }}
             @include('description._row-actions', ['entity' => $activity])</p>
     @empty
         <p>{{ __($query !== '' || $type !== '' ? 'No activity matches.' : 'No activities yet.') }}</p>

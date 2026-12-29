@@ -86,7 +86,7 @@
 
     <h2>{{ __('Numbering sequences') }}</h2>
     @forelse($sequences as $s)
-        <p style="margin: .2rem 0">{{ __($s->kind === 'agreement' ? 'Agreements' : 'Accessions') }}@if($s->repository_id) ({{ \App\Models\Repository::find($s->repository_id)?->described('authorised-name', [app()->getLocale(), 'en']) }})@endif:
+        <p style="margin: .2rem 0">{{ __($s->kind === 'agreement' ? 'Agreements' : 'Accessions') }}@if($s->repository_id) ({{ \App\Models\Repository::find($s->repository_id)?->described('authorised-name', \App\Support\Vocab::languages()) }})@endif:
             {{ __('last :sequence in :year', ['sequence' => $s->last_sequence, 'year' => $s->last_year]) }}</p>
     @empty
         <p>{{ __('No number has been given yet.') }}</p>

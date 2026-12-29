@@ -14,7 +14,7 @@
                 .($u->id === $record->id ? '</strong>' : '').' <small>'.e($meta).'</small>';
         };
     @endphp
-    <p>{!! $line($top, $top->described('title', [app()->getLocale(), 'en']), $top->identifier) !!}</p>
+    <p>{!! $line($top, $top->described('title', \App\Support\Vocab::languages()), $top->identifier) !!}</p>
     {{-- Depth first: each unit indented by its depth below the top, the level of description saying what it is. --}}
     <ul class="outline" style="list-style: none; padding-left: 0">
         @foreach($units as ['unit' => $unit, 'depth' => $depth])

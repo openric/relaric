@@ -18,7 +18,7 @@
     </form>
     @forelse($reminders as $r)
         <p style="margin: .6rem 0 .2rem"><strong>{{ $r->remind_on->format('Y-m-d') }}</strong> {{ $r->subject }}:
-            <a href="{{ route('agreements.show', $r->agreement) }}#reminders">{{ $r->agreement->heading([app()->getLocale(), 'en']) }}</a>{{ collect([$r->type->label($lang), $r->priority->label($lang), $r->status->label($lang),
+            <a href="{{ route('agreements.show', $r->agreement) }}#reminders">{{ $r->agreement->heading(\App\Support\Vocab::languages()) }}</a>{{ collect([$r->type->label($lang), $r->priority->label($lang), $r->status->label($lang),
                 $r->agreement->expires_on ? __('expires :date', ['date' => $r->agreement->expires_on->format('Y-m-d')]) : null])->filter()->map(fn ($s) => ', '.$s)->join('') }}</p>
         @if(auth()->user()->may('update', 'agreement', $r->agreement))@include('agreements._reminder-actions', ['reminder' => $r, 'back' => 'reminders'])@endif
     @empty

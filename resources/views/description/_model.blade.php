@@ -7,7 +7,7 @@
     $reader = auth()->user();
     // In the public catalogue everyone sees what is published, staff too.
     $mayEdit = ! ($public ?? false) && ! $embed && $instantiation && $reader && $reader->institution_id === $instantiation->institution_id && $reader->may('update', 'description', $instantiation->record);
-    $languages = array_values(array_unique([app()->getLocale(), 'en']));
+    $languages = array_values(array_unique(\App\Support\Vocab::languages()));
     $hotspots = $hotspots ?? ($instantiation ? app(\App\Files\ModelViews::class)->hotspots($instantiation, $mayEdit, $languages) : collect());
     $viewerId = 'm3d-'.($instantiation?->id ?? substr(md5($src), 0, 12));
     $turntable = $instantiation?->files?->first(fn ($f) => $f->use?->notation === 'access' && $f->mime_type === 'video/mp4');

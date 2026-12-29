@@ -1,9 +1,9 @@
 {{-- RelaRiC - one rule or mandate, with whom it gives authority to and what it regulates (roadmap phase 23b). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
-@section('title', $rule->described('rule-name', [app()->getLocale(), 'en']))
+@section('title', $rule->described('rule-name', \App\Support\Vocab::languages()))
 @section('content')
     <p><a href="{{ route('rules.index') }}">{{ __('Rules and mandates') }}</a></p>
-    <h1>{{ $rule->described('rule-name', [app()->getLocale(), 'en']) }}</h1>
+    <h1>{{ $rule->described('rule-name', \App\Support\Vocab::languages()) }}</h1>
     <p>{{ __($rule->isMandate() ? 'Mandate' : 'Rule') }} @include('description._ric', ['term' => $rule->isMandate() ? 'rico:Mandate' : 'rico:Rule'])</p>
     @if(session('status'))<p role="status">{{ session('status') }}</p>@endif
     @if($errors->any())<div class="error" role="alert">@foreach($errors->all() as $e)<p>{{ $e }}</p>@endforeach</div>@endif

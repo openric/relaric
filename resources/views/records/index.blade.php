@@ -36,7 +36,7 @@
         <div><input type="hidden" name="top" value="0"><label style="margin-top: 0"><input type="checkbox" name="top" value="1" style="width: auto" @checked($filters['top'])> {{ __('Top-level only') }}</label></div>
         <button type="submit" style="margin-top: 0">{{ __('Show') }}</button>
     </form>
-    @php($lang = [app()->getLocale(), 'en'])
+    @php($lang = \App\Support\Vocab::languages())
     @if($units->isEmpty())
         <p>{{ __($query !== '' ? 'No unit of description matches.' : 'No archival descriptions yet.') }}</p>
     @else

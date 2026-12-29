@@ -5,7 +5,7 @@
     <h1>{{ __('Repositories') }}</h1>
     @if(session('status'))<p role="status">{{ session('status') }}</p>@endif
     @if(auth()->user()->may('create', 'repository'))<p><a href="{{ route('repositories.create') }}">{{ __('New repository') }}</a> · <a href="{{ route('imports.create') }}">{{ __('Import') }}</a></p>@endif
-    @php($lang = [app()->getLocale(), 'en'])
+    @php($lang = \App\Support\Vocab::languages())
     @if($repositories->isEmpty())
         <p>{{ __('No repositories yet.') }}</p>
     @else

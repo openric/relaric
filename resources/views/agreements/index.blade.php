@@ -25,8 +25,8 @@
         <button type="submit" style="margin-top: 0">{{ __('Filter') }}</button>
     </form>
     @forelse($agreements as $agreement)
-        <p><a href="{{ route('agreements.show', $agreement) }}">{{ $agreement->heading([app()->getLocale(), 'en']) }}</a>{{ collect([
-            $donors[$agreement->id]->map(fn ($d) => $d->described('agent-authorised-name', [app()->getLocale(), 'en']))->join('; '),
+        <p><a href="{{ route('agreements.show', $agreement) }}">{{ $agreement->heading(\App\Support\Vocab::languages()) }}</a>{{ collect([
+            $donors[$agreement->id]->map(fn ($d) => $d->described('agent-authorised-name', \App\Support\Vocab::languages()))->join('; '),
             $agreement->type->label($lang), $agreement->status->label($lang),
             $agreement->agreed_on ? __('agreed :date', ['date' => $agreement->agreed_on->format('Y-m-d')]) : null,
             $agreement->expires_on ? __('expires :date', ['date' => $agreement->expires_on->format('Y-m-d')]) : null])->filter()->map(fn ($s) => ', '.$s)->join('') }}</p>

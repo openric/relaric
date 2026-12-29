@@ -25,7 +25,7 @@
         <button type="submit" style="margin-top: 0">{{ __('Filter') }}</button>
     </form>
     @forelse($accessions as $accession)
-        <p><a href="{{ route('accessions.show', $accession) }}#intake">{{ $accession->heading([app()->getLocale(), 'en']) }}</a>{{ collect([$accession->intakeStatus->label($lang), $accession->intakePriority->label($lang),
+        <p><a href="{{ route('accessions.show', $accession) }}#intake">{{ $accession->heading(\App\Support\Vocab::languages()) }}</a>{{ collect([$accession->intakeStatus->label($lang), $accession->intakePriority->label($lang),
             $accession->assignedTo?->name, $accession->submitted_at ? __('submitted :date', ['date' => $accession->submitted_at->format('Y-m-d')]) : null,
             __('added :date', ['date' => $accession->created_at->format('Y-m-d')])])->filter()->map(fn ($s) => ', '.$s)->join('') }}</p>
     @empty

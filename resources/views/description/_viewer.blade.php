@@ -37,7 +37,7 @@
     // With no alternative text, the title; but a title that is only a file name (marble_statue.tiff) tells a screen-reader
     // user nothing (WCAG 1.1.1, openric/workspace#16), so then the record's title.
     $alt = ($alt ?? null) ?: (preg_match('/^\S+\.[A-Za-z0-9]{2,5}$/', (string) $title) && $instantiation->record
-        ? \App\Relations\EntityKinds::label($instantiation->record, [app()->getLocale(), 'en']) : $title);
+        ? \App\Relations\EntityKinds::label($instantiation->record, \App\Support\Vocab::languages()) : $title);
 @endphp
 @if($kind === 'glb')
     @include('description._model', ['src' => $url($reference ?? $master), 'alt' => $alt, 'instantiation' => $instantiation, 'fileRoute' => $fileRoute, 'public' => $fileRoute === 'discover.file'])

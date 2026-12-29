@@ -13,7 +13,7 @@
         return new \Illuminate\Support\HtmlString($html.'</select>');
     })
     <p><a href="{{ route('records.show', $record) }}">{{ __('Back to the description') }}</a></p>
-    <h1>{{ __('Provenance') }}: {{ $record->described('title', [app()->getLocale(), 'en']) }}</h1>
+    <h1>{{ __('Provenance') }}: {{ $record->described('title', \App\Support\Vocab::languages()) }}</h1>
     <p>{{ __('Its ownership and custody history. Each step is a rico:Activity that affects the record, with its owner or holder taking part.') }} @include('description._ric', ['term' => 'rico:isOrWasAffectedBy'])
         <a href="{{ route('records.provenance.csv', $record) }}">{{ __('Export CSV') }}</a></p>
     @if(session('status'))<p role="status">{{ session('status') }}</p>@endif

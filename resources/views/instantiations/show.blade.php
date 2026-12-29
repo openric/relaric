@@ -1,9 +1,9 @@
 {{-- RelaRiC - one instantiation and its files. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
-@section('title', $instantiation->described('instantiation-title', [app()->getLocale(), 'en']))
+@section('title', $instantiation->described('instantiation-title', \App\Support\Vocab::languages()))
 @section('content')
     <p><a href="{{ route('records.show', $unit) }}#instantiations">{{ __('Back to :name', ['name' => $unit->described('title', ['en'])]) }}</a></p>
-    <h1>{{ $instantiation->described('instantiation-title', [app()->getLocale(), 'en']) }}</h1>
+    <h1>{{ $instantiation->described('instantiation-title', \App\Support\Vocab::languages()) }}</h1>
     <p>{{ __('Instantiation') }} @include('description._ric', ['term' => 'rico:Instantiation']) of <a href="{{ route('records.show', $unit) }}">{{ $unit->described('title', ['en']) }}</a> @include('description._ric', ['term' => 'rico:isOrWasInstantiationOf'])</p>
     @if(session('status'))<p role="status">{{ session('status') }}</p>@endif
     @if($errors->any())<div class="error" role="alert">@foreach($errors->all() as $e)<p>{{ $e }}</p>@endforeach</div>@endif
@@ -15,7 +15,7 @@
     @endif
 
     @include('description._viewer', ['instantiation' => $instantiation, 'files' => $instantiation->files->filter(fn ($f) => $deliverable[$f->id])->keyBy(fn ($f) => $f->use->notation),
-        'title' => $instantiation->described('instantiation-title', ['en']), 'alt' => $instantiation->described('instantiation-alt-text', [app()->getLocale(), 'en']), 'fileRoute' => 'files.show'])
+        'title' => $instantiation->described('instantiation-title', ['en']), 'alt' => $instantiation->described('instantiation-alt-text', \App\Support\Vocab::languages()), 'fileRoute' => 'files.show'])
     <h2>{{ __('Files') }}</h2>
     @if(! $canUpdate && $instantiation->availability->notation === 'on-request')
         @php($accessRequests = app(\App\AccessRequests\AccessRequestService::class))

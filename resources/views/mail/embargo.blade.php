@@ -1,5 +1,5 @@
 {{-- RelaRiC - EmbargoMail body. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
-@php($lang = [app()->getLocale(), 'en'])
+@php($lang = \App\Support\Vocab::languages())
 <p>{{ __('Dear :name,', ['name' => $recipient->name]) }}</p>
 <p>@switch($event)
     @case('ending'){{ __('The embargo on :record ends on :date. From then it is no longer withheld, unless the embargo is extended.', ['record' => \App\Relations\EntityKinds::label($embargo->record), 'date' => $embargo->ends_on->format('Y-m-d')]) }}@break

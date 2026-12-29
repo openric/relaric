@@ -119,7 +119,7 @@ class Funding
         $sections = ResearchTemplateSection::where('template_id', $templateId)->orderBy('sort_order')->get();
 
         return DB::transaction(fn () => AuditLog::actingAs($actor, function () use ($actor, $project, $templateId, $sections, $title) {
-            $label = Concept::find($templateId)->label([app()->getLocale(), 'en']);
+            $label = Concept::find($templateId)->label(Vocab::languages());
             $draft = $project->grantDrafts()->create(['template_id' => $templateId, 'title' => mb_substr(trim((string) $title) ?: __(':template application for :project', ['template' => $label, 'project' => $project->title]), 0, 255),
                 'status_id' => $this->concept('grant-draft-status', 'draft'), 'created_by_id' => $actor->id]);
             foreach ($sections as $s) {
@@ -169,7 +169,7 @@ class Funding
     {
         $project->loadMissing('milestones.status', 'teamMembers.role', 'outputs.outputType');
         $text = fn (iterable $items, callable $line) => collect($items)->map($line)->filter()->implode("\n");
-        $label = fn (Concept $c) => $c->label([app()->getLocale(), 'en']);
+        $label = fn (Concept $c) => $c->label(Vocab::languages());
         $brief = DB::table('research_question_briefs as b')->join('research_question_brief_versions as v', fn ($j) => $j->on('v.brief_id', '=', 'b.id')->on('v.version_no', '=', 'b.current_version'))
             ->where('b.project_id', $project->id)->first();
 

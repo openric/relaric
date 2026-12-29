@@ -76,7 +76,7 @@ class LocalVocabularyController extends Controller
                 ->orWhere('notation', 'ilike', $like));
         }
         // ponytail: every matching concept on one page, sorted in PHP; a vocabulary past some thousands of concepts wants paging in SQL.
-        $concepts = $concepts->get()->sortBy(fn (Concept $c) => mb_strtolower($c->anyLabel([app()->getLocale(), 'en'])))->values();
+        $concepts = $concepts->get()->sortBy(fn (Concept $c) => mb_strtolower($c->anyLabel(Vocab::languages())))->values();
         $uses = DB::table('relations')->where('target_table', 'concepts')->whereIn('target_id', $concepts->pluck('id'))
             ->groupBy('target_id')->selectRaw('target_id, count(*) as n')->pluck('n', 'target_id');
 

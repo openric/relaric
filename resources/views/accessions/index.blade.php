@@ -17,7 +17,7 @@
         <button type="submit" style="margin-top: 0">{{ __('Search') }}</button>
     </form>
     @forelse($accessions as $accession)
-        <p><a href="{{ route('accessions.show', $accession) }}">{{ $accession->heading([app()->getLocale(), 'en']) }}</a>{{ collect([$accession->dates->first(fn ($d) => $d->property->notation === 'acquisition')?->display(), $accession->processingStatus?->label(\App\Support\Vocab::languages()), $accession->processingPriority?->label(\App\Support\Vocab::languages())])->filter()->map(fn ($s) => ', '.$s)->join('') }}</p>
+        <p><a href="{{ route('accessions.show', $accession) }}">{{ $accession->heading(\App\Support\Vocab::languages()) }}</a>{{ collect([$accession->dates->first(fn ($d) => $d->property->notation === 'acquisition')?->display(), $accession->processingStatus?->label(\App\Support\Vocab::languages()), $accession->processingPriority?->label(\App\Support\Vocab::languages())])->filter()->map(fn ($s) => ', '.$s)->join('') }}</p>
     @empty
         <p>{{ __($query !== '' || $status !== '' ? 'No accession matches.' : 'No accessions yet.') }}</p>
     @endforelse

@@ -10,7 +10,7 @@ W = [  # (European, Brazilian), whole words, case kept on the first letter
  ('ficheiros','arquivos'),('ficheiro','arquivo'),('gerir','gerenciar'),('gerido','gerenciado'),('gerida','gerenciada'),
  ('registos','registros'),('registo','registro'),('registar','registrar'),('registado','registrado'),('registada','registrada'),('registados','registrados'),('registadas','registradas'),
  ('secções','seções'),('secção','seção'),('utilizadores','usuários'),('utilizador','usuário'),('utilizar','usar'),('utilizado','usado'),('utilizada','usada'),('utilizados','usados'),('utilizadas','usadas'),('utiliza','usa'),('utilize','use'),
- ('ecrãs','telas'),('ecrã','tela'),('equipas','equipes'),('equipa','equipe'),('telemóvel','celular'),('palavras-passe','senhas'),('palavra-passe','senha'),
+ ('perspetivas','perspectivas'),('perspetiva','perspectiva'),('ecrãs','telas'),('ecrã','tela'),('equipas','equipes'),('equipa','equipe'),('telemóvel','celular'),('palavras-passe','senhas'),('palavra-passe','senha'),
  ('definições','configurações'),('contactos','contatos'),('contacto','contato'),('contactar','contatar'),('facto','fato'),('factos','fatos'),('objecto','objeto'),('objectos','objetos'),
  ('grelha','grade'),('grelhas','grades'),('previsualizar','pré-visualizar'),('previsualização','pré-visualização'),('connosco','conosco'),('controlo','controle'),('controlos','controles'),
  ('planeamento','planejamento'),('receção','recepção'),('excecional','excepcional'),('excecionais','excepcionais'),('exceção','exceção'),('detetar','detectar'),('detetado','detectado'),('detetada','detectada'),

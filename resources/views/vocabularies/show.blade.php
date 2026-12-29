@@ -24,7 +24,7 @@
     </form>
     @php
         $canEdit = auth()->user()->may('update', 'vocabulary');
-        $line = fn ($c) => '<a href="'.e(route('concepts.show', $c)).'">'.e($c->anyLabel([app()->getLocale(), 'en'])).'</a>'
+        $line = fn ($c) => '<a href="'.e(route('concepts.show', $c)).'">'.e($c->anyLabel(\App\Support\Vocab::languages())).'</a>'
             .($c->notation !== null ? ' <small>'.e($c->notation).'</small>' : '')
             .($c->deprecated_at ? ' <small>deprecated</small>' : '')
             .(($uses[$c->id] ?? 0) > 0 ? ' <small>'.$uses[$c->id].' '.($uses[$c->id] === 1 ? 'use' : 'uses').'</small>' : '')

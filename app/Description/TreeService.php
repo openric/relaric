@@ -80,7 +80,7 @@ class TreeService
     {
         return [
             'id' => $unit->id,
-            'title' => (string) ($this->public ? $this->public->view->label($unit) : $unit->described('title', [app()->getLocale(), 'en'])) ?: '[Untitled]',
+            'title' => (string) ($this->public ? $this->public->view->label($unit) : $unit->described('title', Vocab::languages())) ?: '[Untitled]',
             'meta' => collect([$unit->level?->label(Vocab::languages()), $unit->identifier])->filter()->join(', '),
             'url' => $this->public ? route('discover.record', $unit->id) : route('records.show', $unit),
             // Most units have nothing inside them, which an index answers at once; only those that do ask what the public may read.

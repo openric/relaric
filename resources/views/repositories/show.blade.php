@@ -1,9 +1,9 @@
 {{-- RelaRiC - one repository. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
-@section('title', $repository->described('authorised-name', [app()->getLocale(), 'en']))
+@section('title', $repository->described('authorised-name', \App\Support\Vocab::languages()))
 @section('content')
     <p><a href="{{ route('repositories.index') }}">{{ __('All repositories') }}</a></p>
-    <h1>{{ $repository->described('authorised-name', [app()->getLocale(), 'en']) }}</h1>
+    <h1>{{ $repository->described('authorised-name', \App\Support\Vocab::languages()) }}</h1>
     @include('clipboard._button', ['type' => 'repositories', 'id' => $repository->id])
     @include('favourites._button', ['entity' => $repository])
     <p>{{ __('Repository') }} @include('description._ric', ['term' => 'rico:CorporateBody'])</p>

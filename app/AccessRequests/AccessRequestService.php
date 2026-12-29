@@ -172,7 +172,7 @@ class AccessRequestService
         return RecordResource::where('institution_id', $user->institution_id)->whereNull('deleted_at')
             ->whereHas('level', fn ($q) => $q->whereIn('notation', self::COLLECTION_LEVELS))->with('level.labels')->get()
             ->filter(fn (RecordResource $r) => EntityKinds::readable($user, $r))
-            ->sortBy(fn (RecordResource $r) => mb_strtolower((string) $r->described('title', [app()->getLocale(), 'en'])))->values();
+            ->sortBy(fn (RecordResource $r) => mb_strtolower((string) $r->described('title', Vocab::languages())))->values();
     }
 
     /** Tell the requester (acknowledgement) and everyone who may review it (review queue heads-up). */

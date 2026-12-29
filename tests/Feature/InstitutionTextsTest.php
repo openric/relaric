@@ -54,6 +54,15 @@ class InstitutionTextsTest extends TestCase
         $this->get(self::SITE.'/discover?lang=en')->assertSee('Archival management, built around context.');
     }
 
+    public function test_a_regional_language_shows_the_text_written_in_its_base_language(): void
+    {
+        // pt-BR read the introduction in English where only pt was written (found on the demonstration, 29 December 2026).
+        $this->institution->update(['interface_languages' => ['en', 'pt', 'pt-BR'],
+            'text_translations' => ['catalogue_introduction' => ['pt' => 'Gestão de arquivos, construída em torno do contexto.']]]);
+        $this->get(self::SITE.'/discover?lang=pt-BR')->assertOk()->assertSee('Gestão de arquivos, construída em torno do contexto.')
+            ->assertDontSee('Archival management, built around context.');
+    }
+
     public function test_a_demonstration_is_translated_but_never_over_what_a_person_wrote(): void
     {
         config(['workspace.demo_account.email' => 'admin@example.org']);

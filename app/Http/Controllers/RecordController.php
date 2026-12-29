@@ -114,7 +114,7 @@ class RecordController extends Controller
     /** The browse list as CSV, with a byte order mark for spreadsheets, under Heratio's GLAM export columns. */
     private function browseCsv(Collection $units): StreamedResponse
     {
-        $lang = [app()->getLocale(), 'en'];
+        $lang = Vocab::languages();
 
         return response()->streamDownload(function () use ($units, $lang) {
             $out = fopen('php://output', 'w');
@@ -205,7 +205,7 @@ class RecordController extends Controller
 
         $page = max(1, (int) $request->query('page', 1));
 
-        return view('records.tree', ['record' => $record, 'top' => $top, 'page' => $page, ...$this->records->outline($top, $request->user(), [app()->getLocale(), 'en'], $page)]);
+        return view('records.tree', ['record' => $record, 'top' => $top, 'page' => $page, ...$this->records->outline($top, $request->user(), Vocab::languages(), $page)]);
     }
 
     /** Every unit inside this one, in order, with its reference code, level, dates and extent. */

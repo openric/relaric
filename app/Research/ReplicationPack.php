@@ -21,6 +21,7 @@ use App\Discovery\Lens\LensView;
 use App\Models\LensEdition;
 use App\Models\ResearchProject;
 use App\Models\User;
+use App\Support\Vocab;
 use Illuminate\Support\Facades\DB;
 
 class ReplicationPack
@@ -45,7 +46,7 @@ class ReplicationPack
             }
             $included[$name] = ['what' => $what, 'count' => $rows->count()];
         };
-        $label = fn ($c) => $c?->label([app()->getLocale(), 'en']);
+        $label = fn ($c) => $c?->label(Vocab::languages());
 
         $part('method-protocols', __('Method protocols'), $project->methodProtocols()->with('template', 'status')->get(),
             fn ($p) => ['title' => $p->title, 'template' => $p->template->name ?? null, 'status' => $label($p->status), 'fields' => $p->fields, 'updated' => $p->updated_at?->toIso8601String()]);

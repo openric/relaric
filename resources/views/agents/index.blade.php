@@ -29,7 +29,7 @@
             </select></div>
         <button type="submit" style="margin-top: 0">{{ __('Show') }}</button>
     </form>
-    @php($lang = [app()->getLocale(), 'en'])
+    @php($lang = \App\Support\Vocab::languages())
     @if($agents->isEmpty())
         <p>{{ __($query !== '' || $type !== '' || $status !== '' ? 'No authority record matches.' : 'No authority records yet.') }}</p>
     @else

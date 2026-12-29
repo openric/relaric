@@ -95,7 +95,7 @@ final class ProvenanceService
         $text = fn (string $key) => ($v = trim((string) ($fields[$key] ?? ''))) === '' ? null : $v;
         $owner = $text('owner') === null ? null : (Agent::where('institution_id', $record->institution_id)->whereNull('deleted_at')->find($text('owner'))
             ?? throw new InvalidArgumentException(__('the owner is an authority record of the institution')));
-        $name = $text('owner_name') ?? $owner?->described('agent-authorised-name', [app()->getLocale(), 'en']) ?? throw new InvalidArgumentException(__('give the owner\'s name'));
+        $name = $text('owner_name') ?? $owner?->described('agent-authorised-name', Vocab::languages()) ?? throw new InvalidArgumentException(__('give the owner\'s name'));
         $values = ['owner_id' => $owner?->id, 'owner_name' => $name];
         foreach (self::ENTRY_TERMS as $field => $vocabulary) {
             $values[$field.'_id'] = $text($field) === null ? null : $this->term($vocabulary, $text($field))->id;
@@ -196,7 +196,7 @@ final class ProvenanceService
         [$transfer, $acquisition, $custody, $status] = self::FROM_ACQUISITION[$accession->acquisitionType?->notation] ?? ['unknown', null, null, null];
         $day = $accession->dates->first(fn ($d) => $d->property->notation === 'acquisition')?->normalized_value;
         $source = __('Accession :number', ['number' => $accession->number()]);
-        $languages = [app()->getLocale(), 'en'];
+        $languages = Vocab::languages();
         foreach (app(AccessionService::class)->donors($accession) as $donor) {
             $this->saveEntry($record, null, ['owner' => $donor->id, 'transfer_type' => $transfer, 'end_date' => $day, 'sources' => $source, 'evidence_type' => 'documentary'], $actor);
         }

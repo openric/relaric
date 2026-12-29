@@ -16,7 +16,7 @@
             @foreach($rows as $v)
                 <tr>
                     <td style="padding-right: 1rem"><a href="{{ route('accessions.show', $v->accession) }}#valuation">{{ $v->accession->number() }}</a></td>
-                    <td style="padding-right: 1rem">{{ $v->accession->described('accession-title', [app()->getLocale(), 'en']) }}</td>
+                    <td style="padding-right: 1rem">{{ $v->accession->described('accession-title', \App\Support\Vocab::languages()) }}</td>
                     <td style="padding-right: 1rem">{{ $v->valued_on->format('Y-m-d') }}</td>
                     <td style="padding-right: 1rem">{{ $v->type->label($lang) }}</td>
                     <td style="padding-right: 1rem">{{ $v->method?->label($lang) }}</td>
