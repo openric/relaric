@@ -50,6 +50,13 @@ Each item links to its issue on GitHub, which holds its requirements; the badge 
 | Immersive headset mode (WebXR) for 3D models and Gaussian splats at true scale (heratio#1860) | [#70 ![issue 70: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/70)](https://github.com/openric/relaric/issues/70) | Outstanding |  |
 | Reparative description review: guideline packs (MicroPasts JSON/CSV, same format as Heratio's), a deterministic harmful-language scan into the review queue, original kept, decisions recorded with reviewer, reason and rule, a public content note, RiC-O and PROV-O export of each revision; AI suggestion through the gateway only, off by default (heratio#1862) | [#72 ![issue 72: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/72)](https://github.com/openric/relaric/issues/72) | Done | 27 December 2026 |
 | Interface in the Portuguese of Brazil (pt-BR), beside the Portuguese of Portugal; added at Dr Johan Pieterse's request; also released on main as 1.10.15 | [#73 ![issue 73: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/73)](https://github.com/openric/relaric/issues/73) | Done | 27 December 2026 |
+| SAML 2.0 sign-on beside OpenID Connect, for SAFIRE and other Shibboleth federations; off until an identity provider is added (added 29 December 2026) | [#75 ![issue 75: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/75)](https://github.com/openric/relaric/issues/75) | Planned | 2.0.0 |
+| Transfer from SharePoint or Microsoft 365 into an accession, through the transfer offer and selection of #65, copied from Heratio's ahg-sharepoint; off until the institution's app registration is set up (added 29 December 2026) | [#76 ![issue 76: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/76)](https://github.com/openric/relaric/issues/76) | Planned | 2.0.0 |
+| Lenses, intake and offline catalogues moved from Preview to Stable, each after a test on representative data, the accessibility scan and help (added 29 December 2026) | [#78 ![issue 78: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/78)](https://github.com/openric/relaric/issues/78) | Planned | 2.0.0 |
+| Digital asset management | [#45 ![issue 45: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/45)](https://github.com/openric/relaric/issues/45) | Planned | 2.1.0, May 2027 |
+| Museum: objects, Spectrum procedures, loans and a CIDOC CRM export | [#43 ![issue 43: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/43)](https://github.com/openric/relaric/issues/43) | Planned | 2.2.0, July 2027 |
+| Gallery: artworks, their display, artwork requests and exhibitions | [#44 ![issue 44: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/44)](https://github.com/openric/relaric/issues/44) | Planned | 2.3.0, September 2027 |
+| Library: catalogue, BIBFRAME and FRBR, exchange of published material | [#42 ![issue 42: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/42)](https://github.com/openric/relaric/issues/42) | Planned | 2.4.0, November 2027 |
 | Proof for 2.0.0 and its release | [#40 ![issue 40: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/40)](https://github.com/openric/relaric/issues/40) | Outstanding | |
 
 ## 1. The 1.10 line
@@ -127,6 +134,10 @@ The world plan's advice stands: a week of evidence is worth more than a week of 
 ### Mimsy XG: whom it serves
 
 Mimsy XG is a museum collections system, and Axiell ends its support on 31 December 2026. Its museum users, and their objects, are Heratio's market today. RelaRiC's share in 2.0.0 is the archives some of those institutions keep in Mimsy XG beside their objects: an institution that wants a dedicated, RiC-native archival system for those holdings when it leaves Mimsy XG. The 2.0.0 import therefore takes archival records, and reports objects as left out, naming them. When the museum part comes in a release after 2.0.0, the same import is extended to take the objects. Whether Mimsy XG exports carry Dublin Core, and how they mark archives apart from objects, is the first thing #28 must find out.
+
+### Deferred
+
+An operator screen to add an institution to an installation ([#77](https://github.com/openric/relaric/issues/77)) waits until a hosting offer for several small archives on one installation is decided (Dr Johan Pieterse, 29 December 2026).
 
 ### Kept on main, not on relaric-2
 
