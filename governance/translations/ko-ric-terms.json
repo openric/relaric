@@ -24,5 +24,13 @@
  "Level of description": "기술계층",
  "Archival description": "기록물 기술",
  "Creator": "생산자",
- "Dates": "일자"
+ "Dates": "일자",
+ "Instantiations": "구현물",
+ "Group": "집단",
+ "Groups": "집단",
+ "Events": "사건",
+ "Positions": "직위",
+ "Jurisdictions": "관할권",
+ "Repositories": "기록보존소",
+ "Archival descriptions": "기록물 기술"
 }
