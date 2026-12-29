@@ -49,7 +49,11 @@ final class Vocab
     /** The languages to show a concept's label in: the interface's, then English, then undetermined (WS-005). */
     public static function languages(): array
     {
-        return array_values(array_unique([app()->getLocale(), 'en', 'und']));
+        $locale = app()->getLocale();
+
+        // A regional language falls back to its base before English (pt-BR to pt): the vocabularies carry pt only, so
+        // every label showed in English in the Portuguese of Brazil (found 29 December 2026).
+        return array_values(array_unique([$locale, explode('-', $locale)[0], 'en', 'und']));
     }
 
     public static function role(string $notation): string
