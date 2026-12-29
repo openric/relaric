@@ -22,9 +22,27 @@ jobs:
     steps:
       - name: The catalogue answers
         run: |
-          curl --silent --show-error --fail --max-time 30 -o /dev/null https://demo.relaric.com/discover
-          # The address identifiers were published under keeps answering.
-          curl --silent --show-error --fail --max-time 30 -o /dev/null https://workspace.openric.org/discover
+          # The failure names its cause (29 December 2026: a 503 overnight read as a bare curl exit 22).
+          bad=0
+          # workspace.openric.org: the address identifiers were published under keeps answering.
+          for url in https://demo.relaric.com/discover https://workspace.openric.org/discover; do
+            code=$(curl --silent --output /dev/null --max-time 30 --write-out '%{http_code}' "$url" || true)
+            case $code in
+              200) echo "$url answers 200" ;;
+              000) echo "::error::$url gave no answer within 30 seconds: the host or the network is down"; bad=1 ;;
+              503) echo "::error::$url answers 503: the site is in maintenance mode, so a deploy is still running or stopped at a failed check (the deploy log says which; bring it up as it is with: cd /usr/share/nginx/openric-workspace-live && sudo -u www-data php artisan up)"; bad=1 ;;
+              5*)  echo "::error::$url answers $code: the application fails; see Operations, Error log"; bad=1 ;;
+              *)   echo "::error::$url answers $code"; bad=1 ;;
+            esac
+          done
+          exit $bad
+      - name: The demonstration runs the latest release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          latest=$(gh release view --repo "$GITHUB_REPOSITORY" --json tagName --jq .tagName)
+          running=$(curl --silent --fail --max-time 30 -H 'Accept: application/json' https://demo.relaric.com/api/ric/v1/ | jq -r '.version // empty')
+          if [ "v$running" = "$latest" ]; then echo "The demonstration runs $latest"; else echo "::error::The demonstration runs ${running:-an unknown version}, but the latest release is $latest: a deploy did not finish"; exit 1; fi
       - name: The public SPARQL endpoint answers a question
         run: |
           answer="$(curl --silent --show-error --fail --max-time 60 -H 'Accept: application/sparql-results+json' \

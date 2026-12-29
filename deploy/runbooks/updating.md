@@ -33,6 +33,8 @@ Migrations that load vocabularies or grant new permissions to the default roles 
 
 The site stays in maintenance mode and the script prints two commands: one that deploys the previous release again, and one that brings the site up as it is. A migration that failed inside PostgreSQL has already rolled back. To undo a migration that completed, restore the dump the script named:
 
+Each step prints the time it started (UTC), and `bin/release` lists those times after a deploy, so a slow step can be found. The requests the checks make give up after 60 seconds. The scheduled Live Workspace check (`.github/workflows/live-check.yml`, twice a day) names its cause when it fails: no answer within 30 seconds (host or network down), 503 (maintenance mode: a deploy still running or stopped at a failed check), another error, or a demonstration running an older version than the latest release. From 29 December 2026, after 1.10.17 kept the demonstration in maintenance mode for 8.7 hours.
+
     pg_restore --clean --if-exists --no-owner -h 127.0.0.1 -U relaric -d relaric <backup.dump>
 
 and deploy the previous tag. Files are not touched by a deploy, so the object store needs no restore.
