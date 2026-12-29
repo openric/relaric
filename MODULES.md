@@ -38,6 +38,7 @@ An address of a module that is not offered answers 404, as if it did not exist. 
 | `federation` | Federation peers, federated and union search, harvesting (phase 16) | Depends on other installations |
 | `archivematica` | The Archivematica connection (phase 15) | Depends on an outside Archivematica |
 | `sword` | SWORD deposit (phase 15d) | Used only with Archivematica |
+| `decisions` | Decision records of other systems: capture API, review bundles, legal holds, disposal and handover (relaric-2, #60) | New in 2.0.0, Preview; an institution turns it on when a decision system is ready to post to it |
 | `dois` | DOIs through DataCite, a record's DOI and funding panel, and the DataCite account in the research services' settings (phase 20c) | Needs a DataCite account; test service first |
 | `3d` | 3D model settings, hotspots, saved views and the IIIF 3D manifest (phase 21, v0.0.141); a model file still shows in the viewer without it | The rest of phase 21 is parked |
 | `webhooks` | Outgoing webhooks (phase 22) | An integration point an institution sets up deliberately |

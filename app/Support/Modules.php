@@ -32,6 +32,8 @@ final class Modules
         'dashboards' => ['dashboards*'],
         'articles' => ['site.article*', 'site.comments*', 'site.attachments*', 'site.images*', 'site.links*'],
         'iiif-extras' => ['iiif-collections.*', 'iiif-workspaces.*', 'iiif-validation.*'],
+        // Decision records of other systems (openric/relaric#60): Preview in 2.0.0, off until named.
+        'decisions' => ['decisions.*', 'api.decisions.*'],
     ];
 
     /**

@@ -19,6 +19,8 @@ use App\Ai\Inferences;
 use App\Authority\Mentions;
 use App\CustomFields\CustomFields;
 use App\CustomFields\FormTemplates;
+use App\Decisions\DecisionCapture;
+use App\Decisions\DecisionRetention;
 use App\Dedupe\Duplicates;
 use App\Description\AccessionService;
 use App\Description\ActivityService;
@@ -59,6 +61,7 @@ use App\Models\CaptionTrack;
 use App\Models\ChatConversation;
 use App\Models\Concept;
 use App\Models\Container;
+use App\Models\DecisionSystem;
 use App\Models\DuplicateDetection;
 use App\Models\EndangeredInboundFlag;
 use App\Models\EuropeanaExport;
@@ -610,6 +613,16 @@ class AccessMatrixTest extends TestCase
 
             return [$body, $destination, $offer, $offer->lines[0], $issue, app(SharePoint::class)->saveConnection($institution, ['label' => 'Tenant', 'tenant_id' => 'example.onmicrosoft.com',
                 'client_id' => '11111111-2222-3333-4444-555555555555', 'client_secret' => 'not-a-secret'], $admin)];
+        });
+        // #60: a decision system with a decided request and a legal hold on it.
+        $make('decision record', function () use ($institution, $admin) {
+            $system = DecisionSystem::create(['institution_id' => $institution->id, 'code' => 'LIC', 'name' => 'Licence screening', 'operator_name' => 'Licensing board',
+                'authority' => 'Licensing Act s.1', 'decision_period_days' => 30]);
+            $record = app(DecisionCapture::class)->decision($admin, ['system' => 'LIC', 'request_ref' => 'L-1', 'subject_ref' => 'person-1', 'decided_at' => '2026-12-20T10:00:00Z',
+                'outcome' => ['class' => 'refused'], 'inputs' => [['name' => 'form', 'value' => 'x']], 'versions' => ['ruleset' => 'r1'], 'trace' => [['step' => 'check']],
+                'human_step' => ['involved' => false, 'statement' => 'No person reviewed it.'], 'reasons' => ['sent' => false]], null);
+
+            return [$system, $record->request, $record, app(DecisionRetention::class)->hold($admin, ['scope' => 'request', 'request' => $record->request_id, 'reason' => 'Inquiry'])];
         });
     }
 

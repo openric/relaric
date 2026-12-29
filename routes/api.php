@@ -6,6 +6,7 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
 use App\Http\Controllers\Api\DatasetController;
+use App\Http\Controllers\Api\DecisionApiController;
 use App\Http\Controllers\Api\DiscoveryController;
 use App\Http\Controllers\Api\GraphController;
 use App\Http\Controllers\Api\OaiController;
@@ -64,6 +65,13 @@ Route::middleware([ServeRicApi::class, 'throttle:600,1'])->group(function () {
     Route::get('/proposals', [ProposalController::class, 'index'])->middleware(AuthenticateApiKey::class.':read')->name('api.proposals');
     // A scanner's or capture station's files made a record (roadmap phase 22a, Heratio's scan API).
     Route::post('/intake', [IntakeController::class, 'api'])->middleware(AuthenticateApiKey::class.':write')->name('api.intake');
+    // Decision records: a decision system posts each request and decision as it happens (openric/relaric#60, Heratio's
+    // /api/v2/decision-records, heratio#1851); a module off until named.
+    Route::prefix('decision-records')->name('api.decisions.')->group(function () {
+        Route::post('/requests', [DecisionApiController::class, 'intake'])->middleware(AuthenticateApiKey::class.':write')->name('intake');
+        Route::post('/decisions', [DecisionApiController::class, 'decision'])->middleware(AuthenticateApiKey::class.':write')->name('decision');
+        Route::get('/requests/{system}/{ref}', [DecisionApiController::class, 'show'])->middleware(AuthenticateApiKey::class.':read')->where('ref', '.+')->name('show');
+    });
     // Transfer offers from a department's own system (openric/relaric#64, Heratio's /api/v2/transfer, heratio#1855).
     Route::prefix('transfer/offers')->name('api.transfer.')->where(['reference' => '[A-Za-z0-9_-]+', 'lineNo' => '[0-9]+'])->group(function () {
         Route::post('/', [TransferApiController::class, 'submit'])->middleware(AuthenticateApiKey::class.':write')->name('submit');

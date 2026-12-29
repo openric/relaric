@@ -35,6 +35,7 @@ use App\Http\Controllers\ConditionController;
 use App\Http\Controllers\CspReportController;
 use App\Http\Controllers\CustomFieldController;
 use App\Http\Controllers\DateController;
+use App\Http\Controllers\DecisionController;
 use App\Http\Controllers\DeletionController;
 use App\Http\Controllers\DiscoverController;
 use App\Http\Controllers\DisplayController;
@@ -684,6 +685,26 @@ Route::middleware(['auth', 'active'])->group(function () {
         Route::post('/{vendor}/delete', [VendorController::class, 'destroy'])->whereUuid('vendor')->name('destroy');
         Route::get('/{vendor}/request', [VendorController::class, 'requestWork'])->whereUuid('vendor')->name('request');
         Route::post('/{vendor}/request', [VendorController::class, 'storeTransaction'])->whereUuid('vendor')->name('transactions.store');
+    });
+
+    // Decision records of other systems (openric/relaric#60, heratio#1851): records managers; a module off until named.
+    Route::prefix('decisions')->name('decisions.')->whereUuid(['decisionRequest', 'decisionRecord', 'decisionSystem', 'decisionHold'])->group(function () {
+        Route::get('/', [DecisionController::class, 'index'])->name('index');
+        Route::get('/requests/{decisionRequest}', [DecisionController::class, 'show'])->name('show');
+        Route::get('/requests/{decisionRequest}/bundle', [DecisionController::class, 'bundle'])->name('bundle');
+        Route::post('/subject-bundle', [DecisionController::class, 'subjectBundle'])->name('subject-bundle');
+        Route::get('/records/{decisionRecord}/linked-data', [DecisionController::class, 'linkedData'])->name('linked-data');
+        Route::post('/records/{decisionRecord}/dispose', [DecisionController::class, 'dispose'])->name('dispose');
+        Route::get('/systems', [DecisionController::class, 'systems'])->name('systems');
+        Route::get('/systems/{decisionSystem}/edit', [DecisionController::class, 'systems'])->name('systems.edit');
+        Route::post('/systems', [DecisionController::class, 'saveSystem'])->name('systems.store');
+        Route::post('/systems/{decisionSystem}', [DecisionController::class, 'saveSystem'])->name('systems.update');
+        Route::get('/holds', [DecisionController::class, 'holds'])->name('holds');
+        Route::post('/holds', [DecisionController::class, 'hold'])->name('holds.store');
+        Route::post('/holds/{decisionHold}/release', [DecisionController::class, 'release'])->name('holds.release');
+        Route::get('/handover', [DecisionController::class, 'handoverForm'])->name('handover');
+        Route::post('/handover', [DecisionController::class, 'handover'])->name('handover.store');
+        Route::post('/verify', [DecisionController::class, 'verify'])->name('verify');
     });
 
     // Transfer offers and selection (openric/relaric#64, heratio#1855): records officers for their bodies, archive staff for all; each action checks who may.
