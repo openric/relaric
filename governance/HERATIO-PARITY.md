@@ -1,16 +1,16 @@
 # Heratio parity register
 
-Where each Heratio package stands in the OpenRiC Workspace. The end product has Heratio's functionality on the Workspace's RiC-native model (ROADMAP.md, Next phases); a package is at parity when its functions work here, whether its code was ported, written fresh or replaced by something the Workspace already does. Status is an assessment of 26 October 2026, against heratio-dev's 120 general packages (`ahg-mva-claims`, one client's claims intake, is not part of parity); it is updated with each phase.
+Where each Heratio package stands in the RelaRiC. The end product has Heratio's functionality on RelaRiC's RiC-native model (ROADMAP.md, Next phases); a package is at parity when its functions work here, whether its code was ported, written fresh or replaced by something RelaRiC already does. Status is an assessment of 26 October 2026, against heratio-dev's 120 general packages (`ahg-mva-claims`, one client's claims intake, is not part of parity); it is updated with each phase.
 
-- **Covered**: the Workspace does what the package does, to be confirmed against Heratio function by function as each area is finished.
+- **Covered**: RelaRiC does what the package does, to be confirmed against Heratio function by function as each area is finished.
 - **Partial**: some of it exists; the phase completes it.
 - **Planned**: nothing yet; the phase brings it.
 - **Not carried**: decided against, for the reason given.
-- **Out of scope**: gallery, library, museum and digital asset management. Dr Johan Pieterse, 14 December 2026: the Workspace is to be Heratio without them, for archives only.
+- **Out of scope**: gallery, library, museum and digital asset management. Dr Johan Pieterse, 14 December 2026: RelaRiC is to be Heratio without them, for archives only.
 
 Scope and size are from the G1 audit (`g1-heratio-packages-74239a1.csv`).
 
-| Package | Lines | G1 scope | Status | Phase | PSIS plugins | Workspace today |
+| Package | Lines | G1 scope | Status | Phase | PSIS plugins | RelaRiC today |
 |---|---|---|---|---|---|---|
 | `ahg-3d-model` | 7687 | out: GLAM sector | Done | 21 (3D only) | `ahg3DModelPlugin` | From v0.0.141, chosen by Dr Johan Pieterse on 7 November 2026 ahead of the rest of phase 21: GLB, glTF, OBJ, STL, PLY and USDZ with Blender viewing copies, thumbnails and turntables; settings, hotspots, saved views, measuring, cross-section, splats, embed and the IIIF 3D manifest; TripoSR (image to 3D) goes to phase 17 |
 | `ahg-access-request` | 1928 | V0.1 candidate | Partial | 7 | `ahgAccessRequestPlugin` | Requests for files on request, approved for some days or refused, each step emailed (v0.0.65); security clearance requests in phase 18 |
@@ -35,8 +35,8 @@ Scope and size are from the G1 audit (`g1-heratio-packages-74239a1.csv`).
 | `ahg-c2pa` | 17272 | V0.1 candidate | Planned | 17 (last) | `ahgC2paPlugin` | Moved to phase 17 with the AI services its manifests describe, on Dr Johan Pieterse's choice 1B of 3 November 2026 (ADR 0020) |
 | `ahg-cart` | 2166 | later: V1.0+ | Covered | 19a | `ahgCartPlugin` | The cart, the shop with PayFast, orders and paid downloads; with the shop closed, requests to publish (ADR 0017). Not Stripe, which Heratio never charges with |
 | `ahg-cdpa` | 2774 | later: jurisdiction | Covered | 18e | `ahgCDPAPlugin` | The Cyber and Data Protection Act as a jurisdiction of the privacy registers, with data controller licences and the Data Protection Officer's certificate and form DP2, from v0.0.101 (ADR 0016); a pack switched on in the settings |
-| `ahg-condition` | 1690 | later: V1.0+ | Covered |  | `ahgConditionPlugin` | Dated condition reports on a unit or an instantiation, with damage, photographs, advice, what is due for a check and what is at risk, for staff only, from v0.0.193 (openric/workspace#20, ADR 0030); not the Spectrum checks and templates (museum procedures), drawing on photographs or comparing them |
-| `ahg-core` | 60173 | V0.1 candidate | Covered |  | `ahgAccessibilityPlugin`, `ahgCorePlugin` | Framework, not a function: the Workspace has its own (Laravel, PostgreSQL); its alternative text for images, with the worklist, is the instantiation's alternative-text element (v0.0.64) |
+| `ahg-condition` | 1690 | later: V1.0+ | Covered |  | `ahgConditionPlugin` | Dated condition reports on a unit or an instantiation, with damage, photographs, advice, what is due for a check and what is at risk, for staff only, from v0.0.193 (openric/relaric#20, ADR 0030); not the Spectrum checks and templates (museum procedures), drawing on photographs or comparing them |
+| `ahg-core` | 60173 | V0.1 candidate | Covered |  | `ahgAccessibilityPlugin`, `ahgCorePlugin` | Framework, not a function: RelaRiC has its own (Laravel, PostgreSQL); its alternative text for images, with the worklist, is the instantiation's alternative-text element (v0.0.64) |
 | `ahg-custom-fields` | 1338 | later: V1.0+ | Covered | 22b | `ahgCustomFieldsPlugin` | The institution's own fields on five kinds of entity, from v0.0.107 (ADR 0020) |
 | `ahg-dacs-manage` | 1084 | V0.1 candidate | Covered |  | `ahgDacsManagePlugin`, `arDacsPlugin` | DACS display standard, from v0.0.76 |
 | `ahg-dam` | 4736 | out: GLAM sector | Out of scope | 21 | `ahgDAMPlugin` |  |
@@ -56,7 +56,7 @@ Scope and size are from the G1 audit (`g1-heratio-packages-74239a1.csv`).
 | `ahg-federation` | 15815 | later: V1.0+ | Done | 16a, 16b, 16c, 16d | `ahgFederationPlugin` | Peers and signed federated search from v0.0.118; OAI-PMH harvest, the union catalogue and the DSpace and Alma connectors from v0.0.119; governance, discovery, vocabulary sync, the network directory and join requests from v0.0.120; the Europeana EDM export and loans from v0.0.121 (ADR 0023) |
 | `ahg-feedback` | 879 | later: V1.0+ | Covered | 19a | `ahgFeedbackPlugin` | Feedback from anyone on the catalogue or a record, handled by staff (ADR 0017) |
 | `ahg-forms` | 2541 | later: V1.0+ | Covered | 22b | `ahgFormsPlugin` | Form templates of elements and own fields, assigned by repository, level or collection, from v0.0.107 (ADR 0020) |
-| `ahg-ftp-upload` | 2301 | later: V1.0+ | Covered | 22a | `ahgFtpPlugin` | An FTP or SFTP account kept to a watched folder, from v0.0.106 (ADR 0020): files go to the Workspace's own store, not to an FTP server for later fetching |
+| `ahg-ftp-upload` | 2301 | later: V1.0+ | Covered | 22a | `ahgFtpPlugin` | An FTP or SFTP account kept to a watched folder, from v0.0.106 (ADR 0020): files go to RelaRiC's own store, not to an FTP server for later fetching |
 | `ahg-function-manage` | 2606 | V0.1 candidate | Covered |  | `ahgFunctionManagePlugin` | Activities with ISDF elements |
 | `ahg-functions-docs` | 716 | later: V1.0+ | Done | 20d | `ahgFunctionsDocsPlugin` | The code reference, read from the code: PHP classes and methods, Blade templates, routes, console commands and bundled vocabularies, from v0.0.126 (ADR 0024) |
 | `ahg-gallery` | 7210 | out: GLAM sector | Out of scope | 21 | `ahgGalleryPlugin` |  |
@@ -64,7 +64,7 @@ Scope and size are from the G1 audit (`g1-heratio-packages-74239a1.csv`).
 | `ahg-graphql` | 764 | later: V1.0+ | Covered | 22c | `ahgGraphQLPlugin` | Read-only GraphQL over what the public may read, from v0.0.108 (ADR 0020) |
 | `ahg-harris-matrix` | 1343 | out: GLAM sector | Out of scope | 21 | none |  |
 | `ahg-help` | 5771 | later: V1.0+ | Done | 20b | `ahgHelpPlugin` | The Help Center: guides from Markdown with search, categories, sections, links, help in context, the system map and breakdown, from v0.0.124; 73 guides now, each phase adding its own (ADR 0024) |
-| `ahg-heritage-manage` | 12679 | V0.1 candidate | Out of scope | 21 | `ahgHeritagePlugin`, `ahgHeritageAccountingPlugin` | Heritage asset register and heritage accounting (GRAP 103 / IPSAS 45), with the museum domain; parked on 9 November 2026. Its public heritage portal is covered by the Workspace's own: the public catalogue and its ways in (v0.0.131), Sparnatural (v0.0.122), the landing page builder (phase 20), reviewed community contributions (v0.0.135), access requests and embargoes; not its leaderboard, trending or custodian batch pages. Unpark with `ahg-ipsas` if an institution must report heritage assets under GRAP 103 |
+| `ahg-heritage-manage` | 12679 | V0.1 candidate | Out of scope | 21 | `ahgHeritagePlugin`, `ahgHeritageAccountingPlugin` | Heritage asset register and heritage accounting (GRAP 103 / IPSAS 45), with the museum domain; parked on 9 November 2026. Its public heritage portal is covered by RelaRiC's own: the public catalogue and its ways in (v0.0.131), Sparnatural (v0.0.122), the landing page builder (phase 20), reviewed community contributions (v0.0.135), access requests and embargoes; not its leaderboard, trending or custodian batch pages. Unpark with `ahg-ipsas` if an institution must report heritage assets under GRAP 103 |
 | `ahg-icip` | 6793 | later: jurisdiction | Partial | 18 | `ahgICIPPlugin` | Traditional Knowledge and Biocultural labels (v0.0.59); the rest of ICIP in phase 18 |
 | `ahg-iiif-collection` | 8745 | out: GLAM sector | Partial | 14 | `ahgIiifPlugin` | Presentation 3 manifests (PSIS's manifest, Heratio's audio and video canvases), fonds collections, curated collections, Change Discovery, Content State, the Mirador viewer and the IIIF-ready gate from v0.0.87 (14a, ADR 0014); Content Search 2.0, Auth Flow 2.0, saved viewer layouts and validation from v0.0.88 (14b); clearance levels on the probe from v0.0.101 (18c); sound and video lengths read by ffprobe and their viewing copies (Heratio's MediaDerivativeService) from v0.0.102; NER annotations in phase 17, 3D reports in phase 21 |
 | `ahg-image-ar` | 896 | out: GLAM sector | Out of scope | 21 | `ahgImageArPlugin` |  |
@@ -75,7 +75,7 @@ Scope and size are from the G1 audit (`g1-heratio-packages-74239a1.csv`).
 | `ahg-ipsas` | 2129 | later: jurisdiction | Out of scope | 21 | `ahgIPSASPlugin` | The valuation of accessions is built (9d) and stays as it is; full heritage accounting is not carried |
 | `ahg-jobs` | 950 | later: V1.0+ | Covered | 5 | none | Background jobs and their screen (v0.0.63) |
 | `ahg-jobs-manage` | 691 | later: V1.0+ | Covered | 12a | `ahgJobsManagePlugin` | The jobs page since phase 5; failed queue jobs on the operations page from v0.0.110 (ADR 0021) |
-| `ahg-label` | 1383 | later: V1.0+ | Covered | 22a | `ahgLabelPlugin` | Templates and sheets for records and containers, Code 128 and QR drawn by the Workspace, from v0.0.106 (ADR 0020) |
+| `ahg-label` | 1383 | later: V1.0+ | Covered | 22a | `ahgLabelPlugin` | Templates and sheets for records and containers, Code 128 and QR drawn by RelaRiC, from v0.0.106 (ADR 0020) |
 | `ahg-landing-page` | 3557 | later: V1.0+ | Done | 20a | `ahgLandingPagePlugin` | Landing pages of 20 kinds of block from what the public may read, the default one the catalogue's home, and users' dashboards, from v0.0.123 (ADR 0024) |
 | `ahg-library` | 45610 | out: GLAM sector | Out of scope | 21 | `ahgLibraryPlugin` |  |
 | `ahg-loan` | 3798 | out: GLAM sector | Out of scope | 21 | `ahgLoanPlugin` | Loans between member institutions are built (16d) and stay as they are; the rest is not carried |
@@ -133,7 +133,7 @@ Scope and size are from the G1 audit (`g1-heratio-packages-74239a1.csv`).
 | `ahg-workflow` | 7830 | later: V1.0+ | Covered | 10 | `ahgWorkflowPlugin` | Workflows, steps, tasks, pool, assignment, decisions, team work, history and bulk operations from v0.0.82 (10a); queues, service levels, overdue notices, publish gates, readiness and the diagram from v0.0.84 (10b); Spectrum procedures in phase 21 |
 | `ahg-z3950` | 5243 | out: GLAM sector | Out of scope | 21 | none |  |
 
-: Heratio packages and their Workspace status
+: Heratio packages and their RelaRiC status
 
 Totals: 23 covered, 25 partial, 72 planned, of 120 (27 October 2026).
 
@@ -152,7 +152,7 @@ Checked on 27 October 2026 against PSIS (`archive/plugins`, 143 plugins: 124 of 
 | `arCasPlugin` | CAS single sign-on | Not planned; OIDC in phase 12 |
 | `arOpenSearchPlugin` | OpenSearch description of the catalogue search | Not planned; small, can follow phase 6 if asked |
 | `arDominionB5Plugin`, `sfWebBrowserPlugin`, `sfPluginAdminPlugin`, `sfDrupalPlugin` | AtoM's theme, browser and plugin plumbing | Not needed |
-| `sfIsadPlugin`, `sfIsaarPlugin`, `sfIsdiahPlugin`, `sfIsdfPlugin`, `sfEadPlugin`, `sfEacPlugin`, `sfSkosPlugin`, `sfHistoryPlugin`, `sfThumbnailPlugin`, `sfTranslatePlugin` | AtoM's standards templates, exports, SKOS, history, thumbnails, translation | Covered by the Workspace's own descriptions, exports, vocabularies, audit log, reference copies and interface languages |
+| `sfIsadPlugin`, `sfIsaarPlugin`, `sfIsdiahPlugin`, `sfIsdfPlugin`, `sfEadPlugin`, `sfEacPlugin`, `sfSkosPlugin`, `sfHistoryPlugin`, `sfThumbnailPlugin`, `sfTranslatePlugin` | AtoM's standards templates, exports, SKOS, history, thumbnails, translation | Covered by RelaRiC's own descriptions, exports, vocabularies, audit log, reference copies and interface languages |
 
 : PSIS plugins without a Heratio package
 
@@ -160,11 +160,11 @@ Where PSIS does more than Heratio (count of screens and actions): IIIF 81 agains
 
 ## Field by field
 
-Asked for by Dr Johan Pieterse on 28 October 2026: each Workspace screen has a place for every field of the matching Heratio screen. Heratio's fields are the input names of its edit forms (`packages/ahg-*/resources/views/edit.blade.php` and their partials, at `1aa1bb0b5`). "Same" means the same field under the same label; "modelled" means RiC keeps it as a name, identifier, date or relation row, shown on the same page; "missing" is a gap to close or to agree with Dr Johan Pieterse.
+Asked for by Dr Johan Pieterse on 28 October 2026: each RelaRiC screen has a place for every field of the matching Heratio screen. Heratio's fields are the input names of its edit forms (`packages/ahg-*/resources/views/edit.blade.php` and their partials, at `1aa1bb0b5`). "Same" means the same field under the same label; "modelled" means RiC keeps it as a name, identifier, date or relation row, shown on the same page; "missing" is a gap to close or to agree with Dr Johan Pieterse.
 
 ### Archival description (`ahg-information-object-manage`)
 
-| Heratio field | Workspace | Status |
+| Heratio field | RelaRiC | Status |
 |---|---|---|
 | `identifier` | Identifier | Same |
 | `altIds[label, value]` (alternative identifiers) | Identifiers, with a type (previous, barcode, other) | Modelled |
@@ -190,7 +190,7 @@ Asked for by Dr Johan Pieterse on 28 October 2026: each Workspace screen has a p
 | `languagesOfDescription[]`, `scriptsOfDescription[]` | Language(s) and Script(s) of description, from ISO 639 and ISO 15924 | Same, from v0.0.73 |
 | `sources` | Sources | Same, from v0.0.73 |
 | `publication_status_id`, `updateDescendants` | Publication of each value and name, with "and everything inside" | Modelled |
-| `display_standard_id`, `update_descendants` | Display standard (ISAD(G), DACS, RAD, Dublin Core, MODS, under AtoM's names) and "Make this selection the new default for existing children"; the description is shown and edited, in the Workspace and the public catalogue, under the standard's own numbers, labels and areas, over the same values | Same, from v0.0.76 |
+| `display_standard_id`, `update_descendants` | Display standard (ISAD(G), DACS, RAD, Dublin Core, MODS, under AtoM's names) and "Make this selection the new default for existing children"; the description is shown and edited, in RelaRiC and the public catalogue, under the standard's own numbers, labels and areas, over the same values | Same, from v0.0.76 |
 | DACS `technicalAccess` | Technical access (DACS 4.3) | Same, from v0.0.76 |
 | RAD `otherTitleInformation`, `titleStatementOfResponsibility`, `editionStatementOfResponsibility`, `statementOfScaleCartographic`, `statementOfProjection`, `statementOfCoordinates`, `statementOfScaleArchitectural`, `issuingJurisdictionAndDenomination`, `titleProperOfPublishersSeries`, `parallelTitleOfPublishersSeries`, `otherTitleInformationOfPublishersSeries`, `statementOfResponsibilityRelatingToPublishersSeries`, `numberingWithinPublishersSeries`, `noteOnPublishersSeries`, `standardNumber` | The RAD elements of the same names, under RAD's numbers (1.1E to 1.9) | Same, from v0.0.76 |
 | RAD `materialTypeIds`, DC `dcTypeIds`, MODS `modsTypeIds` | General material designation, Type (DCMI) and Type of resource, from bundled lists; Dublin Core and MODS export them as dc:type and typeOfResource | Same, from v0.0.76 |
@@ -207,12 +207,12 @@ Asked for by Dr Johan Pieterse on 28 October 2026: each Workspace screen has a p
 
 ### Authority record (`ahg-actor-manage`)
 
-| Heratio field | Workspace | Status |
+| Heratio field | RelaRiC | Status |
 |---|---|---|
 | `entity_type_id` | Type of entity | Same |
 | `authorized_form_of_name` | Authorised form(s) of name | Same |
 | `other_names[parallel, standardized, other]` | Parallel, standardised and other forms of name | Same |
-| none | Historical and abbreviated forms of name, kinds of other form (Croatia's eArhiv) | Workspace only, from v0.0.105 |
+| none | Historical and abbreviated forms of name, kinds of other form (Croatia's eArhiv) | RelaRiC only, from v0.0.105 |
 | `corporate_body_identifiers` | Identifiers | Modelled |
 | `dates_of_existence` | Dates of existence, with existence, birth and death dates | Same |
 | `history`, `places`, `legal_status`, `functions`, `mandates`, `internal_structures`, `general_context` | The ISAAR(CPF) elements of the same names | Same |
@@ -235,7 +235,7 @@ Asked for by Dr Johan Pieterse on 28 October 2026: each Workspace screen has a p
 
 ### Repository (`ahg-repository-manage`)
 
-| Heratio field | Workspace | Status |
+| Heratio field | RelaRiC | Status |
 |---|---|---|
 | `identifier`, `authorized_form_of_name`, `parallel_name`, `other_name` | Identifier, Authorised, parallel and other forms of name | Same |
 | `repository_type` (ISDIAH 5.1.5) | Type, from AtoM's repository types | Same, from v0.0.73 |
@@ -250,13 +250,13 @@ Asked for by Dr Johan Pieterse on 28 October 2026: each Workspace screen has a p
 | `upload_limit` | Upload limit (GB), set by who may manage the institution; empty for no limit (AtoM's -1), 0 switches uploads off; refused uploads and the usage on the repository's page | Same, from v0.0.74 |
 | Theme (`edit-theme`: logo, banner, colours) | Edit theme: background colour, banner, logo and page content on the public repository page | Same, from v0.0.75; the page content is Markdown with HTML removed, where AtoM takes HTML and inline CSS |
 | Custom fields | none | Missing |
-| none | Complete reference codes | Workspace only |
+| none | Complete reference codes | RelaRiC only |
 
 : Repository, field by field
 
 ### Function (`ahg-function-manage`) and activity
 
-| Heratio field | Workspace | Status |
+| Heratio field | RelaRiC | Status |
 |---|---|---|
 | `type_id` | Type of activity | Same |
 | `authorized_form_of_name`, `parallel_name`, `other_name` | Authorised, parallel and other forms of name | Same |
@@ -269,7 +269,7 @@ Asked for by Dr Johan Pieterse on 28 October 2026: each Workspace screen has a p
 
 ### Term (`ahg-term-taxonomy`) and concept
 
-| Heratio field | Workspace | Status |
+| Heratio field | RelaRiC | Status |
 |---|---|---|
 | `taxonomy_id`, `code`, `name` | Vocabulary, Notation, Label in each language | Same |
 | `use_for` | Alternative and hidden labels | Same |
@@ -283,7 +283,7 @@ Asked for by Dr Johan Pieterse on 28 October 2026: each Workspace screen has a p
 
 ### Physical storage (`ahg-storage-manage`) and container
 
-| Heratio field | Workspace | Status |
+| Heratio field | RelaRiC | Status |
 |---|---|---|
 | `name`, `type_id`, `barcode`, `reference_code` | Name, Type, Barcode and other identifiers | Same |
 | `building`, `floor`, `room`, `aisle`, `bay`, `rack`, `shelf`, `position`, `location` | Storage places (building to shelf) with their place types, and Location as written | Modelled |
@@ -297,7 +297,7 @@ Asked for by Dr Johan Pieterse on 28 October 2026: each Workspace screen has a p
 
 ### Digital object and instantiation
 
-| Heratio field | Workspace | Status |
+| Heratio field | RelaRiC | Status |
 |---|---|---|
 | Upload, `replace_file` | Upload to an instantiation; a new file beside the old | Same |
 | `media_type_id` | Carrier type and media type | Same |
@@ -308,7 +308,7 @@ Asked for by Dr Johan Pieterse on 28 October 2026: each Workspace screen has a p
 
 ### Rights (`ahg-extended-rights`)
 
-| Heratio field | Workspace | Status |
+| Heratio field | RelaRiC | Status |
 |---|---|---|
 | `basis`, `rights_statement_id`, `cc_license_id`, `copyright_status` | Basis, Rights statement, Licence, Copyright status | Same |
 | `acts[]`, `restrictions[]` | Grants: act and restriction | Same |
@@ -328,7 +328,7 @@ Asked for by Dr Johan Pieterse on 28 October 2026: each Workspace screen has a p
 
 ### Access request (`ahg-access-request`)
 
-| Heratio field | Workspace | Status |
+| Heratio field | RelaRiC | Status |
 |---|---|---|
 | `reason`, `justification`, `urgency` | Reason, Justification, Urgency | Same |
 | `scope_type` (all, collection, item) | What do you need access to? (Everything, A collection, A single item), a concept | Same, from v0.0.74 |
@@ -342,9 +342,9 @@ Asked for by Dr Johan Pieterse on 28 October 2026: each Workspace screen has a p
 
 ### Accession (`ahg-accession-manage`)
 
-Heratio's accession edit form and CAAIS partial (`edit.blade.php`, `partials/_caais-edit.blade.php`) and its show page; the CAAIS numbers are the Workspace's section numbers (ADR 0010).
+Heratio's accession edit form and CAAIS partial (`edit.blade.php`, `partials/_caais-edit.blade.php`) and its show page; the CAAIS numbers are RelaRiC's section numbers (ADR 0010).
 
-| Heratio field | Workspace | Status |
+| Heratio field | RelaRiC | Status |
 |---|---|---|
 | The add form (`edit.blade.php` with no accession): every field below on one page | Add new accession record: basic info, an alternative identifier, the acquisition date, the donor or a new donor with their primary contact, the administration area, a date of the material, an event, creators, the CAAIS elements and the descriptions made from it | Same, from v0.0.80; more dates, events, extents, languages and preservation requirements are added on the accession's page |
 | `identifier` (Accession number) | Accession number (CAAIS 1.2), unique in the institution | Same, from v0.0.77 |
@@ -403,7 +403,7 @@ Heratio's accession edit form and CAAIS partial (`edit.blade.php`, `partials/_ca
 | Valuation report (current value per accession, totals by currency, counts by type) | Valuation report | Same, from v0.0.80 |
 | `accession_container` (type, label, barcode, location, condition, item count, weight, dimensions, notes) | Containers: storage containers linked to the accession, added from its page | Modelled: one container in storage, not a second list; dimensions and notes on the container |
 | `accession_container_item` (lines in a container not yet described) | none: the descriptions placed in the container | Modelled |
-| `accession_rights` (basis, holder, start, end, restriction, conditions, grant act and restriction, notes, inherit) | Rights of the accession: the Workspace's rights, with Restriction, Conditions and Passes to the descriptions | Same, from v0.0.80 |
+| `accession_rights` (basis, holder, start, end, restriction, conditions, grant act and restriction, notes, inherit) | Rights of the accession: RelaRiC's rights, with Restriction, Conditions and Passes to the descriptions | Same, from v0.0.80 |
 | `accession_rights_inherited` | A description's right copied from the accession's, naming its source | Modelled: a copy, so it can change on its own |
 | Print | none: the browser prints the page | Missing |
 
@@ -413,7 +413,7 @@ Heratio's accession edit form and CAAIS partial (`edit.blade.php`, `partials/_ca
 
 Heratio's provenance page (`provenance/index.blade.php`), its ProvenanceService and ProvenanceController; PSIS's ahgProvenancePlugin before them.
 
-| Heratio field | Workspace | Status |
+| Heratio field | RelaRiC | Status |
 |---|---|---|
 | `provenance_overview`: `provenance_summary` | Provenance Statement | Same, from v0.0.81 |
 | `current_status`, `custody_type`, `acquisition_type`, `certainty_level`, `research_status`, `cultural_property_status` | The same, each a vocabulary | Same, from v0.0.81 |
@@ -439,7 +439,7 @@ Heratio's provenance page (`provenance/index.blade.php`), its ProvenanceService 
 
 Heratio's workflow screens and WorkflowService; PSIS's ahgWorkflowPlugin where Heratio's are placeholders (my work, team work, timeline, the step forms). Spectrum procedures are out (phase 21).
 
-| Heratio field | Workspace | Status |
+| Heratio field | RelaRiC | Status |
 |---|---|---|
 | `ahg_workflow`: `name`, `description`, `scope_type`, `scope_id`, `trigger_event`, `applies_to` | Name, Description, Scope (with its repository or collection), Trigger, Applies to | Same, from v0.0.82 |
 | `is_active`, `is_default`, `require_all_steps`, `allow_parallel`, `auto_archive_days`, `notification_enabled` | The same | Same, from v0.0.82; parallel steps and archiving are kept, not yet applied |
@@ -479,7 +479,7 @@ Heratio's workflow screens and WorkflowService; PSIS's ahgWorkflowPlugin where H
 
 ### Donor (`ahg-donor-manage`)
 
-| Heratio field | Workspace | Status |
+| Heratio field | RelaRiC | Status |
 |---|---|---|
 | Donor name (an actor) | An authority record (person, family or corporate body) | Modelled |
 | Contact information (contact person, street address, city, region, country, postal code, telephone, fax, email, website, latitude, longitude, note, contact type) | Contact points of the authority record | Modelled |
@@ -492,7 +492,7 @@ Heratio's workflow screens and WorkflowService; PSIS's ahgWorkflowPlugin where H
 
 Heratio's `donor_agreement` and its child tables, its agreement dashboard, add, edit, view and reminders pages, and its `ahg:donor-reminders` command. A donor agreement is a kind of its own, exported as a rico:Record (ADR 0010).
 
-| Heratio field | Workspace | Status |
+| Heratio field | RelaRiC | Status |
 |---|---|---|
 | `agreement_number` | Agreement number, unique in the institution | Same, from v0.0.78 |
 | `agreement_type_id` (`agreement_type`: name, slug, description, prefix) | Agreement type, a concept (the 14 types, with Heratio's prefix in the scope note), exported as the record's documentary form type | Same, from v0.0.78 |
@@ -515,14 +515,14 @@ Heratio's `donor_agreement` and its child tables, its agreement dashboard, add, 
 | `donor_signature_name`, `donor_signature_date`, `repository_signature_name`, `repository_signature_date`, `witness_name`, `witness_date` | Signatures | Same, from v0.0.78 |
 | `is_template` | A template for new agreements | Same, from v0.0.78 |
 | `parent_agreement_id`, `supersedes_agreement_id` | Part of, Supersedes | Same, from v0.0.78 |
-| `logo_path`, `logo_filename` | none: the Workspace prints no agreement | Missing |
+| `logo_path`, `logo_filename` | none: RelaRiC prints no agreement | Missing |
 | `created_by`, `updated_by`, `created_at`, `updated_at`, `donor_agreement_history` | History, from the audit log | Modelled |
 | `donor_agreement_right` (right type, permission, conditions, digital, physical, metadata, start and end, donor approval, fee, fee structure, notes) | Rights | Same, from v0.0.78 |
 | `donor_agreement_restriction` (type, all or specific materials, box list, start and end, auto release, release date and trigger, override and authority, reason, legal basis, POPIA category, data subject consent, security clearance level, notes, active) | Restrictions | Same, from v0.0.78 |
 | `donor_agreement_reminder` (type, subject, description, date, advance days, recurring and pattern, recurrence end, priority, status, snooze, completion, action required) | Reminders, completed, snoozed, cancelled or made active again | Same, from v0.0.78 |
 | `donor_agreement_reminder.notification_recipients` (email addresses) | Accounts of the institution that may read agreements; with none, the account that made it | Modelled: never to an outside address or the donor |
 | `notify_email`, `is_sent`, `sent_at`, `donor_agreement_reminder_log` | Send by email; sent once for each date; the sent-mail log | Modelled |
-| `notify_system`, `action_url` | none: the Workspace has no notification bell; the mail links the agreement | Missing |
+| `notify_system`, `action_url` | none: RelaRiC has no notification bell; the mail links the agreement | Missing |
 | `donor_agreement_document` (type, file, title, description, date, version, signed, signature date, signed by, confidential, access restriction, uploaded by) | Documents, kept by SHA-256 and scanned through the file store | Same, from v0.0.78 |
 | `donor_agreement_document.checksum_md5` | none: SHA-256 only | Modelled |
 | Agreement dashboard filters (search, status, type, expiring within 7, 30 or 90 days) | The same filters | Same, from v0.0.78 |
@@ -535,7 +535,7 @@ Heratio's `donor_agreement` and its child tables, its agreement dashboard, add, 
 
 Added on 31 October 2026, after the form audit of that day.
 
-| Heratio field | Workspace | Status |
+| Heratio field | RelaRiC | Status |
 |---|---|---|
 | `name` | Name | Same |
 | `description` | Description | Same |
@@ -553,7 +553,7 @@ Added on 31 October 2026, after the form audit of that day.
 
 Added on 31 October 2026.
 
-| Heratio field | Workspace | Status |
+| Heratio field | RelaRiC | Status |
 |---|---|---|
 | `name` | Title | Renamed: IIIF's label |
 | `description` | Summary | Renamed: IIIF's summary |
@@ -561,7 +561,7 @@ Added on 31 October 2026.
 | `attribution` | Attribution | Same |
 | `viewing_hint` | How a viewer shows it | Renamed: IIIF 3's behavior replaces 2's viewingHint |
 | `is_public` | Public | Same |
-| none | Language of the title and summary; Date for a timeline (navDate) | Workspace only: IIIF 3 |
+| none | Language of the title and summary; Date for a timeline (navDate) | RelaRiC only: IIIF 3 |
 | `manifest_uri`, `label` (an item from elsewhere) | Another institution's IIIF manifest or collection URI, and its label in the collection | Same |
 | `object_ids[]` (records found by search) | A record's persistent IRI, one at a time | Modelled |
 | `include_children[]` | none: a record with parts is itself a IIIF collection of them | Modelled |
@@ -573,7 +573,7 @@ Added on 31 October 2026.
 
 Added on 31 October 2026.
 
-| Heratio field | Workspace | Status |
+| Heratio field | RelaRiC | Status |
 |---|---|---|
 | `embargo_type` | What it withholds | Renamed |
 | `reason` | Reason | Same |
@@ -596,7 +596,7 @@ Added on 31 October 2026.
 
 Added on 31 October 2026.
 
-| Heratio field | Workspace | Status |
+| Heratio field | RelaRiC | Status |
 |---|---|---|
 | `schedule_ref`, `title`, `description` | Reference, Title, Description | Same |
 | `authority`, `jurisdiction` | Disposal authority, Jurisdiction | Same |
@@ -611,11 +611,11 @@ Added on 31 October 2026.
 | `sort_order` | none: classes keep the order they were added in | Modelled |
 | `disposal_confirmation_required` | none: every disposal is approved by someone other than who initiated it, then cleared | Modelled |
 | `disposal_class_id`, `retention_start_date` (assign) | Disposal class; Day of the event it runs from | Same |
-| none | Due on another day, Why | Workspace only |
+| none | Due on another day, Why | RelaRiC only |
 | `action_type`, `reason` (initiate) | Action, Reason | Same |
 | `transfer_destination` | Transferred to, asked when the transfer is carried out | Modelled |
 | `comment`, rejection and cancellation `reason` | Reason, at each step | Same |
-| none | Method, Witness (destruction) | Workspace only |
+| none | Method, Witness (destruction) | RelaRiC only |
 | `decision`, `decision_notes`, `next_review_due_date` | Decision, Notes, Next review | Same |
 
 : Retention and disposal, field by field
@@ -624,9 +624,9 @@ Added on 31 October 2026.
 
 Added with 13c.
 
-| Heratio field | Workspace | Status |
+| Heratio field | RelaRiC | Status |
 |---|---|---|
-| `rm_fileplan_node` (`parent_id`, `function_object_id`, `node_type`, `code`, `title`, `description`, `disposal_class_id`, `retention_period`, `disposal_action`, `status`, `source_department`, `source_agency_code`, `import_session_id`) | File plan nodes | Same; `function_object_id` is a function or activity of the Workspace; the nested set is not kept, the tree is read from the parents |
+| `rm_fileplan_node` (`parent_id`, `function_object_id`, `node_type`, `code`, `title`, `description`, `disposal_class_id`, `retention_period`, `disposal_action`, `status`, `source_department`, `source_agency_code`, `import_session_id`) | File plan nodes | Same; `function_object_id` is a function or activity of RelaRiC; the nested set is not kept, the tree is read from the parents |
 | A node's records, by disposal class or identifier prefix | `file_plan_placements`, one node a record | Changed: placed explicitly (Dr Johan Pieterse, 2 November 2026) |
 | `rm_fileplan_import_session` (`source_type`, `source_filename`, `department`, `agency_code`, `status`, `total_nodes`, `imported_nodes`, `linked_records`, `errors_json`, `column_mapping_json`) | File plan imports | Same; a folder listing is uploaded, not read from the server |
 | `rm_email_capture` (`message_id`, `from_address`, `to_addresses`, `cc_addresses`, `subject`, `sent_at`, `received_at`, `body_text`, `body_html`, `attachment_count`, `eml_storage_path`, `information_object_id`, `fileplan_node_id`, `disposal_class_id`, `capture_source`, `status`) | Captured e-mail | Same, with the attachments listed and the original kept in the object store with its checksum; IMAP and SMTP drop sources not yet |
@@ -642,17 +642,17 @@ Added with 13c.
 
 Added on 31 October 2026.
 
-| Heratio field | Workspace | Status |
+| Heratio field | RelaRiC | Status |
 |---|---|---|
 | Officer: `name`, `title`, `email`, `phone`, `jurisdiction`, `registration_number`, `appointed_date`, `is_active` | Name, Office, Email, Telephone, Jurisdiction, Registration with the Regulator, Appointed on, In office | Same |
-| none | Deputy Information Officer, Account | Workspace only |
+| none | Deputy Information Officer, Account | RelaRiC only |
 | RoPA: `name`, `purpose`, `lawful_basis`, `data_subjects`, `data_categories`, `recipients`, `retention_period`, `security_measures`, `department`, `jurisdiction`, `next_review_date` | The same | Same |
 | `responsible_person`, `assigned_officer_id` | Owner, Information Officer | Renamed |
 | `cross_border_safeguards`, `third_countries` | Transfers across borders (POPIA s.72) | Modelled: one field |
 | `dpia_required` | Impact assessment required | Same |
 | `dpia_completed`, `dpia_date` | none: read from its signed-off impact assessment | Modelled |
 | `status` | Submitted, then approved or rejected by someone else | Modelled |
-| none | Special personal information, children's information | Workspace only: POPIA s.26, s.34 |
+| none | Special personal information, children's information | RelaRiC only: POPIA s.26, s.34 |
 | DPIA: `name`, `processing_activity_id`, `description`, `necessity_proportionality`, `risks_to_subjects`, `measures_to_mitigate`, `residual_risks`, `dpo_opinion`, `dpo_consulted_at` | The same, the officer's opinion and when consulted | Same |
 | `status`, `signoff_note`, `step` | Signed off once its measures are recorded; one form | Modelled |
 | Consent: `subject_name`, `subject_email`, `purpose`, `consent_date`, `consent_method`, `source` | Data subject, Contact, Purpose consented to, Given on, How it was given | Same |
@@ -672,7 +672,7 @@ Added on 31 October 2026.
 
 Added on 31 October 2026 with 18b.
 
-| Heratio field | Workspace | Status |
+| Heratio field | RelaRiC | Status |
 |---|---|---|
 | PII scan of an object (`ahg_pii_scan_report`: jurisdiction, hits by type, findings, coverage, status, notes) | Scan for personal information, under a jurisdiction; what was found and where; what it read; the decision | Same, from v0.0.94 |
 | `ahg_pii_finding_embedded` (findings in a file's metadata, each with its resolution) | Findings in a file's embedded metadata, among the scan's; the decision is on the record's latest scan | Modelled |
@@ -689,7 +689,7 @@ Added on 31 October 2026 with 18b.
 
 Added on 2 November 2026 with 18c.
 
-| Heratio field | Workspace | Status |
+| Heratio field | RelaRiC | Status |
 |---|---|---|
 | `security_classification`: `code`, `level`, `name`, `description`, `requires_justification`, `requires_approval`, `max_session_hours`, `watermark_required`, `download_allowed`, `print_allowed`, `copy_allowed`, `active` | The same, per institution, Heratio's six seeded | Same, from v0.0.101 |
 | `color`, `icon`, `watermark_image` | Colour; no icon or watermark image | Modelled: the look is not carried |
@@ -709,7 +709,7 @@ Added on 2 November 2026 with 18c.
 
 Added on 2 November 2026 with 18d.
 
-| Heratio field | Workspace | Status |
+| Heratio field | RelaRiC | Status |
 |---|---|---|
 | `narssa_transfer`: `transfer_reference`, `title`, `description`, `schedule_codes`, `initiated_by`, `item_count`, `total_size_bytes`, `package_path`, `status`, `transmitted_at`, `accepted_at`, `narssa_receipt_reference`, `notes` | Reference (NARSSA-YYYY-NNN), Title, Description, disposal classes, by, records, bytes, the package with its SHA-256, Status, Transmitted, Accepted, Receipt, Notes | Same, from v0.0.101 |
 | `narssa_transfer_item`: `information_object_id`, `disposal_action_id`, `archival_reference`, `title_snapshot`, `schedule_code`, `digital_object_count`, `digital_object_bytes` | Record, its disposal, Reference code, Title, Disposal class, files, bytes, and a SHA-256 for each | Same |
@@ -721,14 +721,14 @@ Added on 2 November 2026 with 18d.
 
 Added on 2 November 2026 with 18d.
 
-| PSIS field | Workspace | Status |
+| PSIS field | RelaRiC | Status |
 |---|---|---|
 | `application_ref`, `sahra_permit_number`, `issuing_authority` | Application (SAHRA-APP-YYYY-NNNN), Permit number, Issuing authority | Same, from v0.0.101 |
 | `applicant_user_id`, `applicant_name`, `applicant_email`, `institution` | The applicant's account | Modelled |
 | `supervisor_user_id`, `supervisor_decision_date`, `supervisor_notes` | Approved by (someone other than the applicant, who may change every record), when, Notes | Same |
 | `project_title`, `project_description` | Purpose, Description | Renamed |
 | `linked_object_id` | The records to be exported, by IRI, any number | Changed |
-| none | Destination institution, Country (ISO code) | Workspace only |
+| none | Destination institution, Country (ISO code) | RelaRiC only |
 | `start_date`, `end_date`, `conditions`, `fee_amount`, `fee_paid`, `fee_receipt` | The same | Same |
 | `sahra_submitted_date`, `sahra_reference`, `sahra_decision_date`, `sahra_notes` | Lodged, The authority's reference, Decided, The authority's notes | Same |
 | `status` | Draft, Pending approval, Approved, Returned, Lodged, Issued, Declined, Revoked, Expired, Closed: vocabulary rows | Same |
@@ -741,18 +741,18 @@ Added on 2 November 2026 with 18d.
 
 Added on 2 November 2026 with 18e.
 
-| Heratio field | Workspace | Status |
+| Heratio field | RelaRiC | Status |
 |---|---|---|
 | `naz_closure_period`: `closure_type`, `closure_reason`, `start_date`, `end_date`, `years`, `authority_reference`, `review_date` | Type, Reason, From, to, Years, Authority reference, Review; kept as an embargo on the record, and on what is inside it if asked | Modelled, from v0.0.101 |
 | `status`, `release_notes`, `released_by`, `released_at` | Released: the embargo lifted, with who, when and why | Modelled |
 | `naz_protected_record`: `protection_type`, `protection_reason`, `authority_reference`, `protection_start`, `protection_end`, `review_date`, `status`, `lifted_by`, `lifted_date`, `lifted_reason` | Type, Reason, Authority reference, From, to, Review; lifted as its embargo is | Modelled |
 | `naz_research_permit`: `permit_number`, `researcher_id`, `permit_type`, `research_topic`, `research_purpose`, `start_date`, `end_date`, `fee_amount`, `fee_currency`, `fee_paid`, `fee_receipt`, `payment_date`, `approved_by`, `approved_date`, `status`, `rejection_reason`, `restrictions` | The same; approved by someone other than who entered it; active and expired by the daily run | Same |
 | `collections_access` | Repositories it opens | Renamed |
-| `naz_researcher` | The Workspace's researchers (phase 19b) | Modelled |
+| `naz_researcher` | RelaRiC's researchers (phase 19b) | Modelled |
 | `naz_research_visit` | Reading room bookings (phase 19b) | Modelled |
 | `naz_records_schedule`: `schedule_number`, `agency_name`, `agency_code`, `record_series`, `description`, `disposal_action`, `legal_authority`, `access_restriction`, `approved_by`, `approval_date`, `effective_date`, `review_date`, `status`, `notes` | The same | Same |
 | `retention_period_active`, `retention_period_semi`, `classification` | Years active, Years semi-active, Records class | Renamed |
-| none | A disposal class of the institution's own schedule | Workspace only |
+| none | A disposal class of the institution's own schedule | RelaRiC only |
 | `naz_transfer`: `transfer_number`, `transferring_agency`, `agency_contact`, `agency_email`, `agency_phone`, `schedule_id`, `transfer_type`, `description`, `date_range_start`, `date_range_end`, `quantity_linear_metres`, `quantity_boxes`, `quantity_items`, `contains_restricted`, `restriction_details`, `accession_number`, `proposed_date`, `actual_date`, `received_by`, `status`, `rejection_reason`, `location_assigned`, `notes` | The same | Same |
 | `naz_transfer_item` (series, dates, quantity, format, condition, restriction, the record) | none | Not carried in 18e: the transfer's description and quantities stand for its items |
 | `naz_config`, `naz_audit_log` | The settings; the audit log | Modelled |
@@ -761,7 +761,7 @@ Added on 2 November 2026 with 18e.
 | `cdpa_dpo`: `qualifications`, `hit_cert_number`, `term_end_date`, `form_dp2_submitted`, `form_dp2_date`, `form_dp2_ref` | The officer's Qualifications, Certificate number, Term ends on, Form DP2 on, its reference | Same |
 | `cdpa_data_subject_request`, `cdpa_processing_activity`, `cdpa_dpia`, `cdpa_consent`, `cdpa_breach` | The privacy registers, under the CDPA jurisdiction (30 days to answer, 72 hours to notify POTRAZ) | Modelled: one set of registers for every jurisdiction |
 | `cdpa_config`, `cdpa_audit_log` | The jurisdiction's row; the audit log | Modelled |
-| none | Each pack switched on or off in the settings | Workspace only |
+| none | Each pack switched on or off in the settings | RelaRiC only |
 
 : The National Archives of Zimbabwe and the CDPA, field by field
 
@@ -769,7 +769,7 @@ Added on 2 November 2026 with 18e.
 
 Added on 4 November 2026 with 15b.
 
-| Heratio field | Workspace | Status |
+| Heratio field | RelaRiC | Status |
 |---|---|---|
 | `ahg_ocfl_object_map`: `information_object_id`, `ocfl_object_id` | The instantiation, whose IRI is its object's id | Modelled |
 | `storage_root` | One storage root, the object store | Same |
@@ -780,7 +780,7 @@ Added on 4 November 2026 with 15b.
 
 Added on 4 November 2026 with 16a.
 
-| Heratio field | Workspace | Status |
+| Heratio field | RelaRiC | Status |
 |---|---|---|
 | `federation_peer`: `name`, `peer_type`, `base_url`, `api_key`, `description`, `contact_email`, `is_active` | The same, per institution; the type a vocabulary row, the key encrypted | Same, from v0.0.118 |
 | `config`, `default_metadata_prefix`, `default_set`, `harvest_interval_hours`, `last_harvest_at`, `last_harvest_status`, `last_harvest_records` | The same, from v0.0.119; the repository harvested records are kept in | Same |
@@ -792,7 +792,7 @@ Added on 4 November 2026 with 16a.
 | `federation_union_record`: `member_id`, `record_ref`, `title`, `level`, `dates`, `repository`, `url`, `indexed_at` | The same | Same |
 | `peer_type` dspace, alma (`DSpaceConnector`, `AlmaConnector`) | The same | Same |
 | `peer_type` atom_local (`AtomElasticsearchConnector`) | Not carried: it reads AtoM's own index | Not carried |
-| `oai_heritage`, `oai_ead` harvest formats | Not carried: Dublin Core, and the signed API for Workspace and Heratio peers | Not carried |
+| `oai_heritage`, `oai_ead` harvest formats | Not carried: Dublin Core, and the signed API for RelaRiC and Heratio peers | Not carried |
 | Governance columns: `trust_level`, `rate_limit_seconds`, `allowed_entity_types` | The same, the surfaces a peer may be asked for (search, union, vocabularies) | Same, from v0.0.120 |
 | `federation_enabled` | The peer's `is_active` | Modelled |
 | Discovery columns: `discovery_status`, `protocol_version`, `declared_surfaces`, `maturity_grade`, `capabilities_json`, `last_probed_at` | The same | Same |
@@ -823,7 +823,7 @@ Added on 4 November 2026 with 16a.
 
 Added on 4 November 2026 with 15d.
 
-| Heratio or AtoM field | Workspace | Status |
+| Heratio or AtoM field | RelaRiC | Status |
 |---|---|---|
 | `preservation_package`: `uuid`, `name`, `description`, `package_type`, `status`, `package_format`, `bagit_version`, `object_count`, `total_size`, `manifest_algorithm`, `package_checksum`, `originator`, `submission_agreement`, `retention_period`, `parent_package_id`, `information_object_id`, `created_by`, `built_at`, `validated_at`, `exported_at`, `metadata` | The same, type, status and format as vocabulary rows; the id a UUID | Same, from v0.0.117 |
 | `source_path`, `export_path` | The serialised bag's place in its own OCFL object | Modelled |
@@ -833,7 +833,7 @@ Added on 4 November 2026 with 15d.
 | `am_link`: `object_id`, `transfer_uuid`, `sip_uuid`, `aip_uuid`, `dip_uuid`, `am_pipeline_uuid`, `status` | The same, with the files taken in and a note | Same |
 | Settings `am_dashboard_*`, `am_ss_*`, `am_default_pipeline_uuid`, `am_transfer_source_location_uuid`, `am_transfer_source_path`, `am_transfer_staging_path` | One row, set by operators, the API keys encrypted | Same |
 | `am_dip_match_strategy` uuid, identifier | The AIP's UUID first, then the IRI or identifier in `dc:identifier` | Same |
-| `am_dip_match_strategy` slug | No slugs in the Workspace; the IRI instead | Modelled |
+| `am_dip_match_strategy` slug | No slugs in RelaRiC; the IRI instead | Modelled |
 | AtoM `qtSwordPlugin` service document, deposit, `X-Packaging`, `Content-Location`, `Content-MD5`, `Content-Disposition` | The same, SWORD 1.3 | Same |
 | AtoM SWORD HTTP Basic with the password | An API key with the write scope instead | Modelled |
 | AtoM SWORD child descriptions made from a DIP's structMap | The DIP's files kept as instantiations of the unit deposited to | Modelled |
@@ -842,7 +842,7 @@ Added on 4 November 2026 with 15d.
 
 Added on 4 November 2026 with 15a.
 
-| Heratio field | Workspace | Status |
+| Heratio field | RelaRiC | Status |
 |---|---|---|
 | `preservation_event`: `digital_object_id`, `information_object_id`, `event_type`, `event_datetime`, `event_detail`, `event_outcome`, `event_outcome_detail`, `linking_agent_type`, `linking_agent_value` | The same; type, outcome and agent type as vocabulary rows matched to the Library of Congress preservation vocabulary | Same, from v0.0.114 |
 | `linking_object_type`, `linking_object_value` | The source file of a creation | Modelled |
@@ -868,7 +868,7 @@ Added on 4 November 2026 with 15a.
 | `target_type` s3, azure, gcs, sftp | Not yet: each needs its SDK; rsync over SSH covers a second server | Not carried |
 | `preservation_replication_log`: `target_id`, `operation`, `status`, `files_total`, `files_synced`, `files_failed`, `bytes_transferred`, `started_at`, `completed_at`, `duration_ms`, `error_message`, `details` | The same; operation sync or verify | Same |
 | `preservation_policy`, `preservation_workflow_schedule`, `preservation_workflow_run` | Fixity schedules (12a), the replication targets' and plans' own schedules, and identification and scanning as each file is kept | Modelled |
-| `ahg_premis_rights`: `rights_basis`, `rights_granted_act`, `rights_granted_restriction`, `applicable_dates_start`, `applicable_dates_end` | The Workspace's rights and grants (phase 2), exported as PREMIS rights statements | Same, from v0.0.116 |
+| `ahg_premis_rights`: `rights_basis`, `rights_granted_act`, `rights_granted_restriction`, `applicable_dates_start`, `applicable_dates_end` | RelaRiC's rights and grants (phase 2), exported as PREMIS rights statements | Same, from v0.0.116 |
 | `source_xml` | PREMIS rights XML is not imported | Not carried |
 | `preservation_object_format` | The file's format, the basis of the match and any warning | Same |
 | `preservation_checksum` (md5, sha1, sha256, sha512) | SHA-256 on the file, every digest an event | Modelled |
@@ -883,7 +883,7 @@ Added on 4 November 2026 with 15a.
 
 Added on 3 November 2026 with 12b.
 
-| AtoM or Heratio setting | Workspace | Status |
+| AtoM or Heratio setting | RelaRiC | Status |
 |---|---|---|
 | `arOidcPlugin` `providers`: `url`, `client_id`, `client_secret`, `scopes` | A sign-in provider per row, per institution: issuer, client ID, client secret encrypted, scopes | Same, from v0.0.111 |
 | `user_matching_source` (oidc-email, oidc-username) | By verified email, or by the provider's subject | Changed: an email matches only when the provider has verified it |
@@ -892,7 +892,7 @@ Added on 3 November 2026 with 12b.
 | `primary_provider_name`, `provider_query_param_name` | A button for each active provider | Modelled |
 | `send_oidc_logout`, `logout_redirect_url`, `enable_refresh_token_use` | none | Not carried in 12b |
 | `server_cert` | The host's certificate store | Modelled |
-| TotpService: secret, QR, confirm, verify with a window of one step, ten recovery codes | The same; RFC 6238 worked in the Workspace; a code never accepted twice; recovery codes as hashes | Same |
+| TotpService: secret, QR, confirm, verify with a window of one step, ten recovery codes | The same; RFC 6238 worked in RelaRiC; a code never accepted twice; recovery codes as hashes | Same |
 | MfaPolicyService: off, optional, required for administrators, required; grace days | The same, per institution, as vocabulary rows | Same |
 | WebAuthnService, OtpService (codes by email) | none | Not carried in 12b |
 
@@ -902,7 +902,7 @@ Added on 3 November 2026 with 12b.
 
 Added on 3 November 2026 with 12a.
 
-| Heratio field | Workspace | Status |
+| Heratio field | RelaRiC | Status |
 |---|---|---|
 | `integrity_schedule`: `name`, `scope_type`, `repository_id`, `information_object_id`, `frequency`, `batch_size`, `max_runtime_minutes`, `is_enabled`, `last_run_at`, `next_run_at` | The same; scope and frequency as vocabulary rows | Same, from v0.0.110 |
 | `notify_on_failure`, `notify_on_mismatch`, `notify_email` | An account to tell of files changed or missing | Modelled |
@@ -924,7 +924,7 @@ Added on 3 November 2026 with 12a.
 
 Added on 3 November 2026 with 22d.
 
-| Heratio field | Workspace | Status |
+| Heratio field | RelaRiC | Status |
 |---|---|---|
 | `ahg_vendors`: `name`, `slug`, `street_address`, `city`, `province`, `postal_code`, `country`, `phone`, `phone_alt`, `fax`, `email`, `website` | The authority record's names and contact points | Modelled |
 | `vendor_code`, `vendor_type`, `registration_number`, `vat_number`, `status`, `approved_by`, `approved_at`, `notes`, `is_preferred`, `is_bbbee_compliant` | The vendor profile; type and status as vocabulary rows | Same, from v0.0.109 |
@@ -950,7 +950,7 @@ Added on 3 November 2026 with 22d.
 
 Added on 3 November 2026 with 22c.
 
-| Heratio field | Workspace | Status |
+| Heratio field | RelaRiC | Status |
 |---|---|---|
 | `ahg_webhook`: `name`, `url`, `secret`, `events`, `entity_types`, `is_active`, `failure_count`, `last_triggered_at` | The same, per institution | Same, from v0.0.108 |
 | `user_id` | The account that made it; the institution owns it | Modelled |
@@ -966,7 +966,7 @@ Added on 3 November 2026 with 22c.
 
 Added on 3 November 2026 with 22b.
 
-| Heratio field | Workspace | Status |
+| Heratio field | RelaRiC | Status |
 |---|---|---|
 | `information_object_version`, `actor_version`: `version_number`, `snapshot`, `change_summary`, `changed_fields`, `created_by`, `created_at`, `is_restore`, `restored_from_version` | One table for both, the same fields | Same, from v0.0.107 |
 | Snapshot `base`, `i18n`, `access_points`, `events`, `relations`, `custom_fields` | Values, names, dates, identifiers, relations (access points among them), own fields, and where it sits | Same |
@@ -989,7 +989,7 @@ Added on 3 November 2026 with 22b.
 
 Added on 3 November 2026 with 22a.
 
-| PSIS or Heratio field | Workspace | Status |
+| PSIS or Heratio field | RelaRiC | Status |
 |---|---|---|
 | `ingest_session`: `title`, `standard`, `repository_id`, `parent_id`, `parent_placement` | The import: file name, format, repository, inside the record set, CSV hierarchy by legacyId and parentId | Same |
 | `entity_type` (description, accession), `sector` | The import's format (descriptions, authority records, repositories, EAC, RiC-O); archives only | Modelled |
@@ -1018,13 +1018,13 @@ Added on 3 November 2026 with 22a.
 
 Added on 3 November 2026 with 22a.
 
-| Heratio field | Workspace | Status |
+| Heratio field | RelaRiC | Status |
 |---|---|---|
 | `name`, `page_size`, `columns`, `rows`, `label_width_mm`, `label_height_mm`, `margin_mm`, `gutter_mm`, `font_size_pt` | The same | Same, from v0.0.106 |
 | `show_title`, `show_identifier`, `show_repository`, `show_barcode`, `show_qr`, `is_default` | The same | Same |
 | `barcode_source` (identifier, accession, call number, ISBN) | Identifier, reference code, container barcode, persistent IRI | Modelled: library numbers are not an archive's |
 | `qr_target` (url, identifier) | Its page (the IRI), its identifier | Same |
-| Barcodes from barcodeapi.org | Code 128 drawn by the Workspace | Changed |
+| Barcodes from barcodeapi.org | Code 128 drawn by RelaRiC | Changed |
 
 : Labels, field by field
 
@@ -1032,9 +1032,9 @@ Added on 3 November 2026 with 22a.
 
 Added with 19a.
 
-| Heratio field | Workspace | Status |
+| Heratio field | RelaRiC | Status |
 |---|---|---|
-| `archival_description_id`, `object_type` (record, actor, repository, accession, donor, rights holder, term, function, physical object, research objects) | Any entity of the Workspace | Changed: favourites are of catalogue entities; research is gathered in collections and projects |
+| `archival_description_id`, `object_type` (record, actor, repository, accession, donor, rights holder, term, function, physical object, research objects) | Any entity of RelaRiC | Changed: favourites are of catalogue entities; research is gathered in collections and projects |
 | `archival_description`, `slug`, `reference_code` | Read from the entity as its owner may read it | Modelled |
 | `url` (custom link) | Web address and title | Same |
 | `notes` | Notes | Same |
@@ -1055,7 +1055,7 @@ Added with 19a.
 
 Added with 19a.
 
-| Heratio field | Workspace | Status |
+| Heratio field | RelaRiC | Status |
 |---|---|---|
 | `cart.user_id`, `session_id`, `archival_description_id`, `product_type_id`, `quantity`, `notes` | The cart, an account's or a visitor's | Same |
 | `cart.unit_price`, `completed_at` | The price from the product type; a checked-out cart is emptied | Modelled |
@@ -1064,7 +1064,7 @@ Added with 19a.
 | `stripe_*` | none | Not carried: Heratio never charges with Stripe |
 | `admin_notification_email`, `confirmation_email_template` | none: orders are listed for who manages the shop, and the buyer's page shows the order | Modelled: never to an outside address |
 | `ahg_product_type` (`name`, `description`, `is_digital`, `requires_shipping`, `is_active`, `sort_order`) and its nine rows | Products, seeded with the nine | Same |
-| none | Delivers the file (master, reference or thumbnail) | Workspace only |
+| none | Delivers the file (master, reference or thumbnail) | RelaRiC only |
 | `ahg_product_pricing` (`repository_id`, `product_type_id`, `price`, `price_includes_vat`, `is_active`) | Price, the institution's or a repository's | Same |
 | `ahg_order` (`order_number`, `status`, `subtotal`, `vat_amount`, `total`, `currency`, customer, billing and shipping address, `notes`, `paid_at`, `completed_at`, `cancelled_at`) | Orders, ORD-YYYYMMDD-NNNN, statuses as vocabulary rows | Same |
 | `ahg_order_item` (record, product, `quantity`, `unit_price`, `line_total`) | Order lines | Same |
@@ -1079,7 +1079,7 @@ Added with 19a.
 
 Added with 19a.
 
-| Heratio field | Workspace | Status |
+| Heratio field | RelaRiC | Status |
 |---|---|---|
 | `feed_name`, `feed_surname`, `feed_phone`, `feed_email`, `feed_relationship` | Name, Surname, Telephone, Email, Relationship to the record | Same |
 | `feed_type_id` (general, bug report, feature request, content correction, compliment) | Type, vocabulary rows | Same |
@@ -1094,7 +1094,7 @@ Added with 19a.
 
 Added with 19a.
 
-| Heratio field | Workspace | Status |
+| Heratio field | RelaRiC | Status |
 |---|---|---|
 | `information_object_id`, `issued_by` | The record, Issued by | Same |
 | `token` | A link shown once, kept as a hash | Modelled |
@@ -1112,14 +1112,14 @@ Added with 19a.
 
 Added with 19b.
 
-| Heratio field | Workspace | Status |
+| Heratio field | RelaRiC | Status |
 |---|---|---|
 | `research_researcher` (`title`, `first_name`, `last_name`, `email`, `phone`, `affiliation_type`, `institution`, `department`, `position`, `student_id`, `research_interests`, `current_project`, `orcid_id`, `researcher_id_wos`, `scopus_id`, `isni`, `researcher_type_id`, `id_type`, `id_number`) | The same; the email is the account's; affiliation and identity document as vocabulary rows | Same |
 | `id_verified`, `id_verified_by`, `id_verified_at` | Identity verified, by whom, when | Same |
 | `status`, `rejection_reason`, `approved_by`, `approved_at`, `expires_at`, `renewal_reminder_sent` | Status (vocabulary rows), reason, approval, until, warned | Same |
 | `photo_path`, `card_number`, `card_barcode`, `card_issued_at` | Photograph, reader's card number | Same; the card number is its barcode |
 | `institution_id`, `timezone`, `preferred_language` | The account's institution and interface language | Modelled |
-| `api_key`, `api_key_expires_at` | The Workspace's API keys | Modelled |
+| `api_key`, `api_key_expires_at` | RelaRiC's API keys | Modelled |
 | `orcid_verified`, `orcid_access_token` and the other ORCID tokens | `researcher_orcid_links` (the iD proven by signing in at ORCID, tokens encrypted) | 19h, v0.0.99 |
 | `research_researcher_audit` | The audit log | Modelled |
 | `research_researcher_type` (all its fields) | Kinds of researcher | Same |
@@ -1136,7 +1136,7 @@ Added with 19b.
 | `research_retrieval_schedule` | Retrieval runs | Same |
 | `research_walk_in_visitor` (all its fields) | Walk-ins | Same |
 | `research_equipment`, `research_equipment_booking`, `research_equipment_maintenance` | Equipment, its bookings and maintenance | Same |
-| `research_custody_handoff` (all its fields but `spectrum_movement_id`) | Custody hand-overs | Same; Spectrum movements are not part of the Workspace |
+| `research_custody_handoff` (all its fields but `spectrum_movement_id`) | Custody hand-overs | Same; Spectrum movements are not part of RelaRiC |
 
 : Researchers and the reading room, field by field
 
@@ -1144,7 +1144,7 @@ Added with 19b.
 
 Added with 19c.
 
-| Heratio field | Workspace | Status |
+| Heratio field | RelaRiC | Status |
 |---|---|---|
 | `research_reproduction_request` (`reference_number`, `purpose`, `intended_use`, `publication_details`, `status`, `estimated_cost`, `final_cost`, `currency`, `payment_reference`, `payment_date`, `payment_method`, `invoice_number`, `invoice_date`, `delivery_method`, `delivery_address`, `delivery_email`, `completed_at`, `processed_by`, `notes`, `admin_notes`, `sla_due_date`, `assigned_to`, `closed_at`, `closed_by`, `closure_reason`) | The same; statuses and delivery as vocabulary rows | Same |
 | `triage_status`, `triage_by`, `triage_at`, `triage_notes` | none | Not carried: nothing in Heratio sets them |
@@ -1155,7 +1155,7 @@ Added with 19c.
 | `research_bibliography_entry` (all its fields) | Entries | Same |
 | `research_citation_log` (`object_id`, `citation_style`, `citation_text`) | The record and format cited | Modelled: the text is made again on demand |
 | `research_saved_search` (`name`, `description`, `search_query`, `search_filters`, `result_snapshot_json`, `last_result_count`, `total_results_at_save`, `alert_enabled`, `alert_frequency`, `last_alert_at`, `new_results_count`, `is_public`) | The same | Same |
-| `query_ast_json`, `search_type`, `facets`, `citation_id` | The words and filters of the Workspace's search | Modelled |
+| `query_ast_json`, `search_type`, `facets`, `citation_id` | The words and filters of RelaRiC's search | Modelled |
 | `research_search_alert_log` | The alert log | Same; Heratio never writes it |
 | `research_print_template` (call slips, paging slips, receipts, badges, labels) | Print templates; the call slip page uses the default | 19j, v0.0.99: text with placeholders, escaped, not HTML run as markup |
 
@@ -1165,10 +1165,10 @@ Added with 19c.
 
 Added with 19d.
 
-| Heratio field | Workspace | Status |
+| Heratio field | RelaRiC | Status |
 |---|---|---|
 | `research_collection` (`name`, `description`, `is_public`, `share_token`) | Collections; the link kept as a hash | Same |
-| `research_collection_item` (`object_id`, `object_type`, `external_uri`, `tags`, `reference_code`, `notes`, `sort_order`) | Items: any entity of the Workspace, or an outside address with its title | Same |
+| `research_collection_item` (`object_id`, `object_type`, `external_uri`, `tags`, `reference_code`, `notes`, `sort_order`) | Items: any entity of RelaRiC, or an outside address with its title | Same |
 | `research_collection_item.culture` | The interface language shows the entity's labels | Modelled |
 | Finding aid of a collection (`getCollectionFindingAidData`) | The finding aid page, to print | Same |
 | `research_annotation` (`object_id`, `entity_type`, `collection_id`, `digital_object_id`, `annotation_type`, `title`, `content`, `canvas_id`, `tags`, `visibility`) | Annotations of any entity; the copy of the record and its IIIF canvas | Same |
@@ -1179,7 +1179,7 @@ Added with 19d.
 | Evidence viewer (a record's notes and the tags of its annotations) | The annotation studio's list and tags | Same |
 | `research_notebook` (`title`, `summary`, `cover_object_id`, `sort_order`) | Notebooks; the cover a record | Same |
 | `research_notebook_item` (`item_type`, `title`, `body`, `source_object_id`, `saved_search_id`, `ai_output_payload`, `pinned`, `sort_order`) | Items: notes, records, saved searches | Same; AI output written in phase 17 |
-| `research_journal_entry` (`entry_date`, `title`, `content`, `entry_type`, `time_spent_minutes`, `tags`, `is_private`, `related_entity_type`, `related_entity_id`) | The research diary | Same; the Workspace writes the automatic kinds, which Heratio never writes |
+| `research_journal_entry` (`entry_date`, `title`, `content`, `entry_type`, `time_spent_minutes`, `tags`, `is_private`, `related_entity_type`, `related_entity_id`) | The research diary | Same; RelaRiC writes the automatic kinds, which Heratio never writes |
 | `research_journal_entry.content_format` (text, html) | Plain text | Changed: as annotations |
 | `research_workspace` (`owner_id`, `name`, `description`, `visibility`, `settings`) | Research workspaces | Same |
 | `research_workspace.share_token` | none | Changed: one joins by invitation |
@@ -1193,10 +1193,10 @@ Added with 19d.
 
 Added with 19e. Heratio's package is completed from PSIS's `ahgResearcherPlugin`.
 
-| Heratio field | Workspace | Status |
+| Heratio field | RelaRiC | Status |
 |---|---|---|
 | `researcher_submission` (`researcher_id`, `user_id`, `title`, `description`, `repository_id`, `parent_object_id`, `source_type`, `source_file`, `include_images`, `status`, `total_items`, `total_files`, `total_file_size`, `return_comment`, `reject_comment`, `published_at`, `submitted_at`) | Submissions; the record to go under by IRI; the exchange file kept as a research file | Same |
-| `researcher_submission.workflow_task_id` | The submission's own review steps and its reviewer | Modelled: the Workspace's workflows move catalogue entities |
+| `researcher_submission.workflow_task_id` | The submission's own review steps and its reviewer | Modelled: RelaRiC's workflows move catalogue entities |
 | `researcher_submission_item` (`parent_item_id`, `item_type`, `title`, `identifier`, `level_of_description`, `scope_and_content`, `extent_and_medium`, `date_display`, `date_start`, `date_end`, `creators`, `subjects`, `places`, `genres`, `access_conditions`, `reproduction_conditions`, `notes`, `repository_name`, `repository_address`, `repository_contact`, `sort_order`) | Items; the level a vocabulary row | Same |
 | `researcher_submission_item.reference_object_id`, `reference_slug` | The note's record | Same |
 | `researcher_submission_item.published_object_id` | What it became: a record, an authority record or a repository | Same |
@@ -1211,7 +1211,7 @@ Added with 19e. Heratio's package is completed from PSIS's `ahgResearcherPlugin`
 
 Added with 19f.
 
-| Heratio field | Workspace | Status |
+| Heratio field | RelaRiC | Status |
 |---|---|---|
 | `research_project` (`owner_id`, `title`, `description`, `project_type`, `institution`, `supervisor`, `funding_source`, `grant_number`, `ethics_approval`, `start_date`, `expected_end_date`, `actual_end_date`, `status`, `visibility`, `share_token`, `metadata`) | Projects; `institution` kept as the researcher's institution as written; the link kept as a hash | Same |
 | `research_project_collaborator` (`role`, `invited_by`, `invited_at`, `accepted_at`, `status`, `notes`) | Collaborators | Same |
@@ -1221,7 +1221,7 @@ Added with 19f.
 | `research_team_member` (`person_name`, `role`, `affiliation`, `email`, `orcid`, `is_lead`, `contribution_note`, `start_date`, `end_date`, `status`, `created_by`) | The team; the ORCID iD's check digit verified | Same |
 | `research_output` (`output_type`, `title`, `authors`, `venue`, `identifier_type`, `identifier`, `identifier_url`, `output_date`, `status`, `notes`, `created_by`) | Outputs | Same; a plan is tied to funding and ethics approvals instead (19h) |
 | `research_activity_log` (`activity_type`, `entity_type`, `entity_id`, `entity_title`, `details`) for a project | The project's activity log | Same |
-| `research_activity_log.session_id`, `ip_address`, `user_agent` | The Workspace's audit log | Modelled |
+| `research_activity_log.session_id`, `ip_address`, `user_agent` | RelaRiC's audit log | Modelled |
 | `research_discussion` (`workspace_id`, `project_id`, `parent_id`, `researcher_id`, `subject`, `content`, `is_pinned`, `is_resolved`, `resolved_by`, `resolved_at`) | Discussions | Same |
 | `research_evidence_comment` (`collection_id`, `item_id`, `project_id`, `author_id`, `parent_comment_id`, `body`, `status`, `resolved_by`, `resolved_at`) | Comments on the evidence | Same |
 | `research_collaboration_presence` (`project_id`, `researcher_id`, `cursor_target`, `user_color`, `last_seen_at`) | Who is looking | Same |
@@ -1239,7 +1239,7 @@ Added with 19f.
 
 Added with 19i.
 
-| Heratio field | Workspace | Status |
+| Heratio field | RelaRiC | Status |
 |---|---|---|
 | `research_assertion` (`researcher_id`, `project_id`, `subject_type`, `subject_id`, `subject_label`, `predicate`, `object_value`, `object_type`, `object_id`, `object_label`, `assertion_type`, `status`, `confidence`, `version`) | Claims | Same |
 | `research_claim_meta` (`evidence_type`, `confidence_level`, `provenance_kind`, `supporting_sources`, `opposing_sources`, `quotations`, `method_theory_link`, `researcher_notes`, `unresolved_weaknesses`, `ethical_concerns`) | The claim's own fields | Same: one table, not two |
@@ -1270,7 +1270,7 @@ Added with 19i.
 
 Added with 19g.
 
-| Heratio field | Workspace | Status |
+| Heratio field | RelaRiC | Status |
 |---|---|---|
 | `research_writing_doc` (`title`, `doc_type`, `status`, `created_by`), `research_writing_section` (`heading`, `body`, `sort_order`), `research_writing_version` (`version_no`, `snapshot`, `note`, `created_by`) | The writing studio | Same |
 | `research_review_comment` (`assertion_id`, `thread_id`, `author_id`, `body`, `resolved`) | The review studio | Same |
@@ -1293,7 +1293,7 @@ Added with 19g.
 
 Added with 19h.
 
-| Heratio field | Workspace | Status |
+| Heratio field | RelaRiC | Status |
 |---|---|---|
 | `research_funding` (`title`, `funder_name`, `funder_type`, `award_reference`, `amount`, `currency`, `status`, `start_date`, `end_date`, `notes`, `dmp_id`, `owner_id`, `created_by`) | Funding | Same; funder type, currency and status are vocabularies |
 | `research_grant_draft` (`funder_template`, `title`, `status`, `created_by`) and `research_grant_section` (`section_key`, `label`, `body`, `sort_order`) | Grant applications | Same; each section keeps its hint |
@@ -1313,7 +1313,7 @@ Added with 19h.
 
 Added with 19j.
 
-| Heratio field | Workspace | Status |
+| Heratio field | RelaRiC | Status |
 |---|---|---|
 | `research_lecture` (`researcher_id`, `type`, `title`, `subtitle`, `summary`, `speaker_name`, `speaker_affiliation`, `scheduled_at`, `location`, `duration_minutes`, `recording_url`, `slides_url`, `curriculum_ref`, `cover_object_id`, `status`, `sort_order`) | Lectures | Same; the cover is a record by its IRI |
 | `research_lecture_section` (`heading`, `body_markdown`, `media_url`, `media_type`, `sort_order`) and `research_lecture_resource` (`label`, `url`, `resource_type`, `sort_order`) | Sections and resources | Same; `body_html` made when shown |
@@ -1335,7 +1335,7 @@ Added with 19j.
 
 Added on 4 November 2026 with 20a.
 
-| Heratio field | Workspace | Status |
+| Heratio field | RelaRiC | Status |
 |---|---|---|
 | `static_page`: `id`, `source_culture` | `static_pages`: the same, per institution | Same, from v0.0.123 |
 | `slug` (AtoM's slug table) | `static_pages.slug`, unique within the institution | Same |
@@ -1346,12 +1346,12 @@ Added on 4 November 2026 with 20a.
 
 Added on 4 November 2026 with 20a.
 
-| Heratio field | Workspace | Status |
+| Heratio field | RelaRiC | Status |
 |---|---|---|
 | `blog_post`: `slug`, `title`, `excerpt`, `body`, `attachments_label`, `author`, `article_group`, `view_count`, `published_at`, `created_by` | `articles`: the same, per institution | Same, from v0.0.123 |
 | `status` (draft, published) | The article status vocabulary | Same |
 | `cover_image` | A site file kept in OCFL | Modelled |
-| `protect_from_reset` | Not carried: the Workspace has no nightly demonstration reset | Not carried |
+| `protect_from_reset` | Not carried: RelaRiC has no nightly demonstration reset | Not carried |
 | `blog_attachment`: `kind`, `group_label`, `title`, `description`, `file_name`, `mime`, `file_size`, `sort_order`, `created_by` | `article_attachments` with its site file; the kind a vocabulary row | Same |
 | `blog_attachment.file_path` (the public disk) | The site file's OCFL object, served only while the article is published | Modelled |
 | `blog_attachment_kind` dropdown (ten kinds) | The article attachment kind vocabulary | Same |
@@ -1364,7 +1364,7 @@ Added on 4 November 2026 with 20a.
 
 Added on 4 November 2026 with 20a.
 
-| Heratio field | Workspace | Status |
+| Heratio field | RelaRiC | Status |
 |---|---|---|
 | `atom_landing_page`: `name`, `slug`, `description`, `is_default`, `is_active`, `meta_title`, `meta_description`, `css_classes`, `custom_css`, `published_at`, `user_id` | `landing_pages`: the same, per institution, `created_by_id` for `user_id` | Same, from v0.0.123 |
 | `layout` 'dashboard' and the dashboard's owner | `owner_id` | Modelled |
@@ -1384,7 +1384,7 @@ Added on 4 November 2026 with 20a.
 
 Added on 4 November 2026 with 20b.
 
-| Heratio field | Workspace | Status |
+| Heratio field | RelaRiC | Status |
 |---|---|---|
 | `help_article`: `slug`, `title`, `category`, `subcategory`, `source_file`, `body_markdown`, `body_html`, `body_text`, `toc_json`, `word_count`, `sort_order`, `tags` | `help_articles`: the same | Same, from v0.0.124 |
 | `is_published` | A guide is published by its file being in `docs/help` | Modelled |
@@ -1398,13 +1398,13 @@ Added on 4 November 2026 with 20b.
 | System map (`system-map.php`, Cytoscape) | `resources/help/system-map.php`, as a nested list | Modelled |
 | System breakdown (`system-breakdown.php`, Cytoscape) | `resources/help/system-breakdown.php`, as a nested list | Modelled |
 | Manage links (`/help/article/{slug}/links`) | The same | Same |
-| Heratio's 494 articles | 73 adapted for the Workspace's areas; each later phase adds its own | Partial |
+| Heratio's 494 articles | 73 adapted for RelaRiC's areas; each later phase adds its own | Partial |
 
 ### DOIs (`ahg-doi`, `ahg-doi-manage`)
 
 Added on 4 November 2026 with 20c.
 
-| Heratio field | Workspace | Status |
+| Heratio field | RelaRiC | Status |
 |---|---|---|
 | `ahg_doi`: `information_object_id`, `doi`, `status`, `minted_at`, `minted_by`, `datacite_response`, `metadata_json`, `last_sync_at` | `record_dois`: the same, the state a vocabulary row, with whether it was the test service | Same, from v0.0.125 |
 | `doi_url` | `RecordDoi::url()` | Same |
@@ -1424,7 +1424,7 @@ Added on 4 November 2026 with 20c.
 
 Added on 4 November 2026 with 20d.
 
-| Heratio field | Workspace | Status |
+| Heratio field | RelaRiC | Status |
 |---|---|---|
 | `ahg_dropdown`: `taxonomy`, `taxonomy_label`, `code`, `label` | A bundled vocabulary (`vocabularies`, `concepts`, `concept_labels`), one Turtle file a list | Modelled |
 | `ahg_dropdown.label` and its translations, per culture | `vocabulary_overlays.labels`, the institution's wording by language | Same, for the institution alone |
@@ -1433,8 +1433,8 @@ Added on 4 November 2026 with 20d.
 | `ahg_dropdown.is_active` | `vocabulary_overlays.hidden`, in open lists only | Same |
 | A new term added | A concept of the institution's own (`concepts.institution_id`) under its base IRI, perhaps narrowing a bundled one | Modelled |
 | A term deleted | The institution's own term deprecated | Modelled |
-| `ahg_dropdown.color`, `icon` | Not carried: the Workspace's lists show no colours or icons | Not carried |
-| `taxonomy_section`, create, rename and delete a taxonomy | Not carried: lists come with the Workspace; an institution's own lists are local vocabularies | Not carried |
+| `ahg_dropdown.color`, `icon` | Not carried: RelaRiC's lists show no colours or icons | Not carried |
+| `taxonomy_section`, create, rename and delete a taxonomy | Not carried: lists come with RelaRiC; an institution's own lists are local vocabularies | Not carried |
 | `ahg_dropdown_column_map`, `strict` | The `concept_in_vocabulary` triggers on every column that takes a term | Modelled |
 | The `term` and `setting` sources | Not carried: there is no AtoM taxonomy table | Not carried |
 
@@ -1442,7 +1442,7 @@ Added on 4 November 2026 with 20d.
 
 Added on 4 November 2026 with 20d.
 
-| Heratio field | Workspace | Status |
+| Heratio field | RelaRiC | Status |
 |---|---|---|
 | `display_profile`: `code`, `domain`, `is_default`, `is_active`, `sort_order` | `display_profiles.name`, for one level of description or the institution's default | Modelled |
 | `display_profile`: `identity_fields`, `description_fields`, `context_fields`, `access_fields`, `technical_fields`, `hidden_fields` | `display_profiles.elements`: the ISAD(G) elements shown, in order, grouped by their area | Modelled |
@@ -1466,10 +1466,10 @@ Added on 4 November 2026 with 20d.
 
 Added on 4 November 2026 with 20d.
 
-| Heratio field | Workspace | Status |
+| Heratio field | RelaRiC | Status |
 |---|---|---|
 | The `php`, `blade` and `routes` catalogues | The same, read from the code by reflection | Same |
-| The `js` and `py` catalogues | Not carried: the Workspace has hardly any JavaScript and no Python | Not carried |
+| The `js` and `py` catalogues | Not carried: RelaRiC has hardly any JavaScript and no Python | Not carried |
 | | Console commands and bundled vocabularies | Added |
 | The catalogue files in `/opt/ai/km` and their modification times | Built from the code, cached until a source file changes | Modelled |
 
@@ -1477,7 +1477,7 @@ Added on 4 November 2026 with 20d.
 
 Added on 5 November 2026 with 17a.
 
-| Heratio field | Workspace | Status |
+| Heratio field | RelaRiC | Status |
 |---|---|---|
 | `ahg_ai_inference`: `uuid`, `service_name`, `model_name`, `model_version`, `endpoint` | `ai_inferences`: the same, the service a vocabulary row | Same, from v0.0.127 |
 | `input_hash`, `input_excerpt`, `output_hash`, `output_excerpt`, `confidence` | The same | Same |
@@ -1489,7 +1489,7 @@ Added on 5 November 2026 with 17a.
 | `signature`, `signer_key_id` (heratio#136) and the receipt chain (`seq`, `prev_hash`, `entry_hash`, `kid`, `alg`, JCS, Ed25519) | One row: `seq`, `prev_hash`, `entry_hash`, `signature`, `kid`, under the audit log's key | Same |
 | `ahg_ai_override`: `inference_id`, `reviewer_user_id`, `reason`, `original_value`, `override_value`, `status` | The proposal: `inference_id`, `reviewed_by_id`, `review_note`, `value`, `accepted_value`, `status_id` | Modelled |
 | The provenance trace endpoint | `/admin/ai/inferences/{inference}` | Modelled |
-| Chain verification | `workspace:ai:verify` and Check every receipt | Same |
+| Chain verification | `relaric:ai:verify` and Check every receipt | Same |
 | `ahg_ai_settings` for OCR: `ocr_vision_model`, `ocr_vision_fallback_model` | `ai_settings.ocr_model`, `ocr_fallback_model` | Same |
 | QuotaService | `ai_settings.monthly_limit`, beside the gateway's own quota | Modelled |
 | VisionOcrService, Tesseract cross-check | `App\Ai\Ocr\VisionReader`, `App\Ai\Ocr\Tesseract` | Same |
@@ -1504,13 +1504,13 @@ Added on 5 November 2026 with 17a.
 
 Added on 5 November 2026 with 17b2.
 
-| Heratio field | Workspace | Status |
+| Heratio field | RelaRiC | Status |
 |---|---|---|
 | `ahg_mention`: `ner_entity_id`, `object_id`, `entity_type`, `state`, `promoted_at` | `authority_mentions`: the proposal (its kind and agent type give the label), the unit, the state a vocabulary row | Modelled, from v0.0.129 |
 | `ahg_mention`: `assigned_to_user_id`, `assigned_by_user_id`, `assigned_at`, `workflow_task_id` | `assigned_to_id`, `assigned_by_id`, `assigned_at`, `assignment_note`, and a mail; no workflow task, which is Heratio's path without its workflow | Modelled |
 | `ahg_mention_context`: offsets, paragraph offsets, `surrounding_text_before`, `surrounding_text_after`, `ner_model_version`, `real_confidence`, `co_occurring_entities`, `nearby_dates`, `nearby_places`, `role_language_tokens` | The same columns on `authority_mentions`, offsets in characters, with the count of occurrences | Same |
 | `ahg_mention_candidate`: `rank_position`, `candidate_source`, `candidate_authority_id`, `candidate_display_name`, `name_similarity_score`, `evidence_signals`, `evidence_data`, `composite_score` | `authority_candidates`: the same, the candidate an agent or a place | Same |
-| `candidate_fuseki_uri` and the Fuseki adapters | Not carried: the Workspace's triplestore is fed from these records | Not carried |
+| `candidate_fuseki_uri` and the Fuseki adapters | Not carried: RelaRiC's triplestore is fed from these records | Not carried |
 | `ahg_mention_decision`: `decision_type`, `chosen_candidate_id`, `chosen_authority_id`, `original_system_top_score`, `archivist_user_id`, `decided_at`, `evidence_snapshot`, `candidates_visible_snapshot` | `authority_decisions`: the same, the decision a vocabulary row, append-only, with its reason | Same |
 | `fuseki_graph_uri` and DecisionProvenanceWriter | The decision row, and the relation's assertions in the RiC-O export (a model's assertion, reviewed) | Modelled |
 | `ahg_mention_park`: `parked_by_user_id`, `parked_at`, `reason`, `new_candidate_available`, `new_candidate_check_at` | `authority_parks`: the same, with the candidates' fingerprint | Same |
@@ -1527,7 +1527,7 @@ Added on 5 November 2026 with 17b2.
 
 Added on 5 November 2026 with 17c.
 
-| Heratio field | Workspace | Status |
+| Heratio field | RelaRiC | Status |
 |---|---|---|
 | `ahg_translation_draft`: `object_id`, `field_name`, `source_culture`, `target_culture`, `source_text`, `translated_text`, `status`, `created_by_user_id`, `applied_at` | A proposal of the review queue: the unit, the element, its language, the translation, its status, who proposed it and who reviewed it, and its receipt | Modelled, from v0.0.130 |
 | `uk_draft_dedupe` (`source_hash`) | The same translation already waiting is not proposed again; an element already in the target language is left | Modelled |
@@ -1548,7 +1548,7 @@ Added on 5 November 2026 with 17c.
 
 Added on 5 November 2026 with 17d1.
 
-| Heratio field | Workspace | Status |
+| Heratio field | RelaRiC | Status |
 |---|---|---|
 | The Qdrant collection of record vectors | `search_vectors`: one vector of 768 dimensions per search entry (public and staff), with its model and text hash, under an HNSW index | Modelled, from v0.0.131 |
 | VectorSearchService, `/api/search/semantic` | SearchService mode `meaning`, and `both` by reciprocal rank fusion | Modelled |
@@ -1564,13 +1564,13 @@ Added on 5 November 2026 with 17d1.
 | `ahg_semantic_search_log`, the search and sync logs | The search statistics (phase 6) and the log of inferences | Modelled |
 | The saved search templates | The saved searches of phase 19c | Modelled |
 | DiscoveriesController (scholarship discoveries) | Discoveries for staff, published research leads for the public, from v0.0.135 | Modelled |
-| KmExportGraphCommand, GraphKmBridgeService | Not carried: KM reads the Workspace through its public API and /ground | Not carried |
+| KmExportGraphCommand, GraphKmBridgeService | Not carried: KM reads RelaRiC through its public API and /ground | Not carried |
 
 ### Repatriation (`ahg-semantic-search`, part two)
 
 Added on 5 November 2026 with 17d2.
 
-| Heratio field | Workspace | Status |
+| Heratio field | RelaRiC | Status |
 |---|---|---|
 | `displaced_heritage_claim.item_ref` | `repatriation_claims.record_resource_id`, a foreign key in the institution | Modelled, from v0.0.132 |
 | `claimant_community` | Claimant community or nation, and its authority record (`claimant_agent_id`) | Same, and modelled |
@@ -1595,7 +1595,7 @@ Added on 5 November 2026 with 17d2.
 
 Added on 5 November 2026 with 17d3.
 
-| Heratio field | Workspace | Status |
+| Heratio field | RelaRiC | Status |
 |---|---|---|
 | DisplacedHeritageService (regionTokens, countryCodes, scan, regionFor) | `Heritage\Displaced`, the same tables and rule | Same, from v0.0.133 |
 | `museum_metadata` creation_place, discovery_place, cultural_group, cultural_context (origin) | The location of the earliest owner in the provenance chain; the museum fields come with phase 21 | Modelled |
@@ -1615,9 +1615,9 @@ Added on 5 November 2026 with 17d3.
 
 Added on 6 November 2026 with 17d4.
 
-| Heratio field | Workspace | Status |
+| Heratio field | RelaRiC | Status |
 |---|---|---|
-| LanguageCorpusService::languages, describedRecords, terms, transcriptions (AtoM i18n by culture) | `Language\Corpus`, the Workspace's language-tagged names, labels and page transcripts, published only | Modelled, from v0.0.135 |
+| LanguageCorpusService::languages, describedRecords, terms, transcriptions (AtoM i18n by culture) | `Language\Corpus`, RelaRiC's language-tagged names, labels and page transcripts, published only | Modelled, from v0.0.135 |
 | `language_revival_glossary` (culture, term, meaning, usage_example, source, contributor_name, moderation_status) | `language_glossary`, the community-contribution-status vocabulary | Same |
 | `language_transcription_contribution` (item, culture, type, body, source, contributor_name, credit_consent, moderation_status) | `language_contributions`, the language-contribution-type vocabulary | Same |
 | translateSnippet (LlmService) | `Corpus::translate`, the gateway's translate route, labelled | Same |
@@ -1634,7 +1634,7 @@ Added on 6 November 2026 with 17d4.
 
 Added on 7 November 2026 with 11c.
 
-| Heratio field | Workspace | Status |
+| Heratio field | RelaRiC | Status |
 |---|---|---|
 | `portable_export.title`, `user_id`, `created_at` | `offline_catalogues.title`, `user_id`, `created_at` | Same, from v0.0.139 |
 | `scope_type` (all, fonds, repository, custom), `scope_slug`, `scope_repository_id`, `scope_items` | Every description, one repository (`repository_id`), one unit and everything inside it (`record_resource_id`), the clipboard (`scope_items`) | Same; a unit by its id, not a slug |
@@ -1663,7 +1663,7 @@ Added on 7 November 2026 with 11c.
 
 Added on 8 November 2026 with phase 21, 3D only.
 
-| Heratio field | Workspace | Status |
+| Heratio field | RelaRiC | Status |
 |---|---|---|
 | `object_3d_model` (`object_id`, `filename`, `file_path`, `file_size`, `mime_type`, `format`) | A file of an instantiation (`digital_files`), its master kept as received | Modelled: a model is a rico:Instantiation's file, not a record of its own, from v0.0.141 |
 | `vertex_count`, `face_count`, `texture_count`, `animation_count`, `has_materials` (and ModelMetadataExtractor's `format_version`, `compression`, `bounding_box`, `pbr_maps`, `has_rig`) | `digital_files.model_properties`, PREMIS significant properties, openricx:technicalCharacteristics | Same, copied |
@@ -1695,13 +1695,13 @@ Added on 8 November 2026 with phase 21, 3D only.
 
 Added on 8 November 2026 with the R1 accessibility check, after the external production-readiness assessment of 7 November.
 
-| Heratio | Workspace | Status |
+| Heratio | RelaRiC | Status |
 |---|---|---|
 | `/accessibility-statement` (W3C model: commitment, conformance, what is accessible, known limitations, report a barrier, preparation) | `/accessibility-statement`, in the catalogue's footer | Same, from v0.0.142; the barrier is reported through the catalogue's feedback form, so it needs no settings of its own |
-| `accessibility_*` settings (institution, contact email and URL, conformance label, WCAG version, statement date, response days) | The institution's name and the Workspace version | Narrower: the statement describes the software as checked; an institution's own wording waits for a settings page |
+| `accessibility_*` settings (institution, contact email and URL, conformance label, WCAG version, statement date, response days) | The institution's name and RelaRiC version | Narrower: the statement describes the software as checked; an institution's own wording waits for a settings page |
 | tests/e2e/05-ui-components/accessibility.spec.ts and a11y-baseline.json (axe-core, WCAG 2.2 AA, critical and serious) | tests/browser/accessibility.spec.ts and a11y-baseline.json, run in CI on the demonstration dataset | Same; empty baseline |
 | none | tests/browser/keyboard.spec.ts: the demonstration scenario's main steps by keyboard alone, focus always shown | New |
-| none | `php artisan workspace:demo`: the V0.1 demonstration dataset | New |
+| none | `php artisan relaric:demo`: the V0.1 demonstration dataset | New |
 | `/admin/accessibility` (coverage report over the metadata), `/admin/alt-text` (alt-text worklist) | none yet | Later |
 
 : Accessibility, field by field
@@ -1710,10 +1710,10 @@ Added on 8 November 2026 with the R1 accessibility check, after the external pro
 
 Added on 8 November 2026 with phase 17f.
 
-| Heratio | Workspace | Status |
+| Heratio | RelaRiC | Status |
 |---|---|---|
 | `/chatbot` (session, message, reset) | `/ask` for staff, `/discover/ask` for the public catalogue; ask, start a new conversation | Same; the public one only where offered |
-| RAG over the catalogue through Qdrant | The Workspace search (words and meaning, pgvector) and the Graph-Grounding packs of what it finds; for staff, the help guides too | Same idea, on the Workspace's own search |
+| RAG over the catalogue through Qdrant | RelaRiC search (words and meaning, pgvector) and the Graph-Grounding packs of what it finds; for staff, the help guides too | Same idea, on RelaRiC's own search |
 | PII redaction before the model | Email addresses and runs of nine or more digits masked, the question kept masked | Same |
 | Grounding check of the answer | The share of an answer's significant words found in its sources, under 0.45 shown as "Check this answer" | Same |
 | Audit receipt in `ahg-ai-compliance` | A receipt in the log of inferences, the answer naming it | Same |
@@ -1730,9 +1730,9 @@ Added on 8 November 2026 with phase 17f.
 
 Added on 8 November 2026 with phase 17f.
 
-| Heratio | Workspace | Status |
+| Heratio | RelaRiC | Status |
 |---|---|---|
-| `/systems` (register: name, purpose, provider, role, risk class, lifecycle, deployment context, oversight, owner, review dates) | The AI register, a system for each AI service, filled in by the Workspace and changed on the system's page | Same; systems are the services, not created or deleted by hand |
+| `/systems` (register: name, purpose, provider, role, risk class, lifecycle, deployment context, oversight, owner, review dates) | The AI register, a system for each AI service, filled in by RelaRiC and changed on the system's page | Same; systems are the services, not created or deleted by hand |
 | `/oversight` (accept and reject rates, halt and resume a service, halt all) | Oversight over 30 days beside each system; Halt and Resume with a reason | Same; no halt-all, since AI is switched off as a whole in Admin > AI |
 | `/oversight/policy` (human review required, dual review) | A person reviews every output; two people review each output; the reminder shown to reviewers | Recorded; every output is already a proposal a person reviews |
 | `/oversight/attest`, countersign | Reviewing AI output, attested for a year | Same; no countersigning |
@@ -1742,6 +1742,6 @@ Added on 8 November 2026 with phase 17f.
 | `/models` (model, version, training data, limits, purpose, retired) | Models, taken from the log of inferences, with what is known of them | Same; added when a model first answers, not by hand |
 | `/documentation`, `ahg:ai-annex-iv` | Annex IV on the system's page and as Markdown | Same |
 | `ahg:ai-halt` | Halt on the system's page | Same, from the screen only |
-| Inference log, `/.well-known/ai-inference-pubkey`, install key, verify, prune | The chained, signed log of inferences, its public key and `workspace:ai:verify`, from v0.0.127 | Same (17a) |
+| Inference log, `/.well-known/ai-inference-pubkey`, install key, verify, prune | The chained, signed log of inferences, its public key and `relaric:ai:verify`, from v0.0.127 | Same (17a) |
 
 : AI compliance, field by field
