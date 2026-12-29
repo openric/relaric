@@ -18,15 +18,34 @@
     @if($canUpdate)<p><a href="{{ route('concepts.edit', $concept) }}" style="display: inline-block; padding: .5rem 1rem; background: var(--accent); color: var(--bg); text-decoration: none">{{ __('Edit') }}</a>
         @if($canDelete && ! $concept->deprecated_at) <a href="#delete" style="display: inline-block; padding: .5rem 1rem; border: 1px solid var(--error); color: var(--error); text-decoration: none">{{ __('Delete') }}</a>@endif</p>@endif
 
-    @foreach($concept->labels->sortBy('language') as $label)
+    {{-- A label, or alternative label, its community keeps to itself shows only to its members, custodian and archivists (#63). --}}
+    @php($decidesCommunity = \App\Vocabulary\CommunityVocabularies::decides($vocabulary, auth()->user()))
+    @php($conditionName = fn ($id) => $id ? ($conditions->firstWhere('id', $id)?->label(\App\Support\Vocab::languages()) ?? '') : null)
+    @foreach($concept->visibleLabels()->sortBy('language') as $label)
         <section lang="{{ $label->language }}">
-            <h2 style="font-size: 1.1rem">{{ $label->pref_label }} <small lang="en">({{ $label->language }})</small></h2>
-            @php($alts = $concept->altLabels->where('language', $label->language))
+            <h2 style="font-size: 1.1rem">{{ $label->pref_label }} <small lang="en">({{ $label->language }})</small>@if($label->access_condition_id) <small lang="en">- {{ __('kept to the community: :condition', ['condition' => $conditionName($label->access_condition_id)]) }}</small>@endif</h2>
+            @php($alts = $concept->visibleAltLabels()->where('language', $label->language))
             @if($alts->where('is_hidden', false)->isNotEmpty())<p><span lang="en">{{ __('Use for') }}:</span> {{ $alts->where('is_hidden', false)->pluck('label')->join('; ') }}</p>@endif
             @if($canUpdate && $alts->where('is_hidden', true)->isNotEmpty())<p><span lang="en">{{ __('Hidden labels') }}:</span> {{ $alts->where('is_hidden', true)->pluck('label')->join('; ') }}</p>@endif
             @foreach(['definition' => 'Definition', 'scope_note' => 'Scope note', 'history_note' => 'History note', 'source_note' => 'Source note', 'display_note' => 'Display note'] as $note => $noteLabel)
                 @if($label->{$note})<p><strong lang="en">{{ $noteLabel }}:</strong> {!! nl2br(e($label->{$note})) !!}</p>@endif
             @endforeach
+            @if($decidesCommunity && $vocabulary->community_id)
+                <details lang="en"><summary>{{ __('Who may see this label and its notes') }}</summary>
+                    <form method="post" action="{{ route('concepts.label-condition', $concept) }}">@csrf
+                        <input type="hidden" name="language" value="{{ $label->language }}">
+                        <label for="lc-{{ $label->language }}">{{ __('Label :label (:language), with its notes', ['label' => $label->pref_label, 'language' => $label->language]) }}</label>
+                        <select id="lc-{{ $label->language }}" name="condition">@foreach($conditions as $c)<option value="{{ $c->notation }}" @selected(($label->access_condition_id ?? $conditions->firstWhere('notation', 'open')?->id) === $c->id)>{{ $c->label(\App\Support\Vocab::languages()) }}@if($c->broader->notation === 'withheld') ({{ __('hidden') }})@endif</option>@endforeach</select>
+                        <button type="submit">{{ __('Save') }}</button></form>
+                    @foreach($alts as $alt)
+                        <form method="post" action="{{ route('concepts.label-condition', $concept) }}">@csrf
+                            <input type="hidden" name="alt" value="{{ $alt->id }}">
+                            <label for="lc-alt-{{ $alt->id }}">{{ __('Alternative label :label', ['label' => $alt->label]) }}</label>
+                            <select id="lc-alt-{{ $alt->id }}" name="condition">@foreach($conditions as $c)<option value="{{ $c->notation }}" @selected(($alt->access_condition_id ?? $conditions->firstWhere('notation', 'open')?->id) === $c->id)>{{ $c->label(\App\Support\Vocab::languages()) }}@if($c->broader->notation === 'withheld') ({{ __('hidden') }})@endif</option>@endforeach</select>
+                            <button type="submit">{{ __('Save') }}</button></form>
+                    @endforeach
+                </details>
+            @endif
         </section>
     @endforeach
 

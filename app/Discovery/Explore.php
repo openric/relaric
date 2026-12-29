@@ -15,6 +15,7 @@ namespace App\Discovery;
 
 use App\Models\Institution;
 use App\Support\Vocab;
+use App\Vocabulary\CommunityVocabularies;
 use Illuminate\Database\Query\Builder;
 use Illuminate\Pagination\LengthAwarePaginator;
 use Illuminate\Support\Collection;
@@ -41,7 +42,8 @@ class Explore
     /** The published units one way in leads to, most recently changed first. */
     public function units(string $facet, string $id, int $perPage = 30): LengthAwarePaginator
     {
-        $ids = $this->pairs($facet)->where('other_id', $id)->distinct()->pluck('unit_id');
+        // A theme also leads to the records of the concepts mapped to it by exactMatch or closeMatch, either way (#63).
+        $ids = $this->pairs($facet)->whereIn('other_id', self::FACETS[$facet]['table'] === 'concepts' ? CommunityVocabularies::equivalents($id) : [$id])->distinct()->pluck('unit_id');
 
         return DB::table('search_entries')->where(['institution_id' => $this->institution->id, 'public' => true, 'subject_table' => 'record_resources'])
             ->whereIn('subject_id', $ids)->orderBy('title')->paginate($perPage, ['subject_id', 'title', 'body'])->withQueryString();

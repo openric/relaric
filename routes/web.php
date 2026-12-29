@@ -29,6 +29,7 @@ use App\Http\Controllers\ChatController;
 use App\Http\Controllers\ClearanceController;
 use App\Http\Controllers\ClipboardController;
 use App\Http\Controllers\CommunityLabelController;
+use App\Http\Controllers\CommunityVocabularyController;
 use App\Http\Controllers\ConceptController;
 use App\Http\Controllers\ConditionController;
 use App\Http\Controllers\CspReportController;
@@ -878,6 +879,12 @@ Route::middleware(['auth', 'active'])->group(function () {
         Route::get('/{vocabulary}/export/{format}', [LocalVocabularyController::class, 'export'])->where('format', 'turtle|rdfxml|ntriples|jsonld')->name('export');
         Route::get('/{vocabulary}/import', [LocalVocabularyController::class, 'importForm'])->name('import-form');
         Route::post('/{vocabulary}/import', [LocalVocabularyController::class, 'import'])->name('import');
+        Route::get('/{vocabulary}/community', [CommunityVocabularyController::class, 'show'])->name('community');
+        Route::post('/{vocabulary}/community', [CommunityVocabularyController::class, 'save'])->name('community.save');
+        Route::post('/{vocabulary}/community/members', [CommunityVocabularyController::class, 'addMember'])->name('community.members.store');
+        Route::post('/{vocabulary}/community/members/{member}/remove', [CommunityVocabularyController::class, 'removeMember'])->whereUuid('member')->name('community.members.destroy');
+        Route::post('/{vocabulary}/proposals', [CommunityVocabularyController::class, 'propose'])->name('proposals.store');
+        Route::post('/{vocabulary}/proposals/{vocabularyProposal}', [CommunityVocabularyController::class, 'decide'])->whereUuid('vocabularyProposal')->name('proposals.decide');
         Route::get('/{vocabulary}/concepts/new', [LocalVocabularyController::class, 'createConcept'])->name('concepts.create');
         Route::post('/{vocabulary}/concepts', [LocalVocabularyController::class, 'storeConcept'])->name('concepts.store');
     });
@@ -889,6 +896,7 @@ Route::middleware(['auth', 'active'])->group(function () {
         Route::post('/{concept}/related/{other}/remove', [ConceptController::class, 'unrelate'])->name('related.destroy');
         Route::post('/{concept}/matches', [ConceptController::class, 'addMatch'])->name('matches.store');
         Route::post('/{concept}/protocol', [ConceptController::class, 'protocol'])->name('protocol');
+        Route::post('/{concept}/label-condition', [CommunityVocabularyController::class, 'labelCondition'])->name('label-condition');
         Route::post('/{concept}/relation-type', [ConceptController::class, 'relationType'])->name('relation-type');
         Route::post('/{concept}/matches/{match}/remove', [ConceptController::class, 'removeMatch'])->name('matches.destroy');
         Route::post('/{concept}/move', [ConceptController::class, 'move'])->name('move');

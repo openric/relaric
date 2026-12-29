@@ -87,7 +87,8 @@ class LocalSkos
             if ($concept->notation !== null) {
                 $node->addLiteral('skos:notation', $concept->notation);
             }
-            foreach ($concept->labels as $label) {
+            // What the community restricts is left out for whoever may not see it (openric/relaric#63).
+            foreach ($concept->visibleLabels() as $label) {
                 $node->addLiteral('skos:prefLabel', new Literal($label->pref_label, $label->language));
                 foreach (self::NOTE_PROPERTIES as $column => $property) {
                     if ($label->{$column} !== null) {
@@ -95,7 +96,7 @@ class LocalSkos
                     }
                 }
             }
-            foreach ($concept->altLabels as $alt) {
+            foreach ($concept->visibleAltLabels() as $alt) {
                 $node->addLiteral($alt->is_hidden ? 'skos:hiddenLabel' : 'skos:altLabel', new Literal($alt->label, $alt->language));
             }
             if ($concept->broader) {

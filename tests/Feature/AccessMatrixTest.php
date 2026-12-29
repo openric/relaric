@@ -157,6 +157,7 @@ use App\Transfers\TransferOffers;
 use App\Transfers\TransferSetup;
 use App\Translation\InterfaceStrings;
 use App\Vendors\Vendors;
+use App\Vocabulary\CommunityVocabularies;
 use App\Vocabulary\ConceptService;
 use App\Vocabulary\SkosImporter;
 use App\Webhooks\Webhooks;
@@ -199,7 +200,9 @@ class AccessMatrixTest extends TestCase
     private const ANY_ACCOUNT_READS = ['repositories.show', 'records.show', 'records.tree', 'records.tree-branch', 'records.inventory', 'records.finding-aid',
         'records.print', 'records.export', 'records.publish-readiness', 'records.provenance', 'records.provenance.csv', 'instantiations.show',
         'agents.show', 'agents.print', 'agents.eac', 'agents.eac.loss', 'activities.show', 'activities.eac', 'activities.eac.loss', 'places.show',
-        'vocabularies.show', 'vocabularies.export', 'concepts.show', 'records.export.loss', 'rules.show'];
+        'vocabularies.show', 'vocabularies.export', 'concepts.show', 'records.export.loss', 'rules.show',
+        // #63: community members need its community page with no other role, as they do the vocabulary's own.
+        'vocabularies.community'];
 
     private string $store;
 
@@ -588,6 +591,14 @@ class AccessMatrixTest extends TestCase
             app(DocumentTemplates::class)->saveDocument($admin, $template, ['values' => ['name' => 'Anna']]),
             app(DocumentTemplates::class)->savePrintTemplate($admin, ['name' => 'Slip', 'code' => 'slip', 'body' => '{record}', 'is_active' => 1]),
             app(Quotas::class)->save($admin, ['scope' => 'global', 'max_downloads' => 100, 'is_active' => 1]), app(RightsPolicies::class)->save($admin, $letter, ['policy_type' => 'prohibition', 'action' => 'distribute'])]);
+        // #63: a community vocabulary with a member and a proposal.
+        $make('community vocabulary', function () use ($institution, $admin) {
+            $scheme = app(ConceptService::class)->createScheme($institution, 'subject', 'Community names', 'zu', null, $admin);
+            $community = app(CommunityVocabularies::class);
+            $community->saveCommunity($scheme, ['community' => $this->objects['Agent']->id], $admin);
+
+            return [$community->setMember($scheme, $admin, 'custodian', $admin), $community->propose($scheme, ['kind' => 'term', 'label' => 'Umshado', 'language' => 'zu'], $admin)];
+        });
         // #64 and #76: a transfer offer with its body, destination, a line, a receipt issue, and a SharePoint connection.
         $make('transfer offer', function () use ($institution, $admin, $holder) {
             $body = app(TransferSetup::class)->saveBody($institution, ['code' => 'DEP', 'name' => 'Department of Works', 'is_active' => 1], $admin);

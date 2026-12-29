@@ -17,6 +17,7 @@ use App\Ai\Gateway;
 use App\Models\Institution;
 use App\Models\User;
 use App\Rights\CommunityProtocols;
+use App\Vocabulary\CommunityVocabularies;
 use Illuminate\Support\Facades\DB;
 
 class Expansion
@@ -52,8 +53,10 @@ class Expansion
             return [];
         }
         $lower = array_map('mb_strtolower', $words);
-        $labels = fn () => DB::table('concept_labels')->select('concept_id', DB::raw('pref_label AS label'))
-            ->unionAll(DB::table('concept_alt_labels')->where('is_hidden', false)->select('concept_id', 'label'));
+        // A label its community restricts is never offered: it would be shown as what was also searched for (#63).
+        $open = fn ($q) => $q->where(fn ($w) => $w->whereNull('access_condition_id')->orWhereNotIn('access_condition_id', array_keys(CommunityVocabularies::withholding())));
+        $labels = fn () => $open(DB::table('concept_labels'))->select('concept_id', DB::raw('pref_label AS label'))
+            ->unionAll($open(DB::table('concept_alt_labels')->where('is_hidden', false))->select('concept_id', 'label'));
         $concepts = DB::query()->fromSub($labels(), 'l')->join('concepts as c', 'c.id', '=', 'l.concept_id')
             // Only the vocabularies that describe (subjects, places, genres and the like: those with a kind), never the operational lists.
             ->join('vocabularies as v', 'v.id', '=', 'c.vocabulary_id')->whereNotNull('v.kind_id')->where(fn ($q) => $q->whereNull('v.institution_id')->orWhere('v.institution_id', $institutionId))
@@ -62,6 +65,9 @@ class Expansion
             ->whereNotExists(fn ($q) => $q->from('concept_protocols as p')->join('concepts as a', 'a.id', '=', 'p.access_condition_id')->join('concepts as g', 'g.id', '=', 'a.broader_id')
                 ->whereColumn('p.concept_id', 'c.id')->where('p.institution_id', $institutionId)->where('g.iri', CommunityProtocols::CONDITIONS.'withheld'))
             ->whereIn(DB::raw('lower(l.label)'), $lower)->distinct()->limit(20)->pluck('l.concept_id');
+
+        // A community term mapped to a standard heading brings the heading's labels, and the other way round (#63).
+        $concepts = $concepts->flatMap(fn ($id) => CommunityVocabularies::equivalents($id))->unique()->values();
 
         return $concepts->isEmpty() ? [] : DB::query()->fromSub($labels(), 'l')->whereIn('l.concept_id', $concepts)->whereNotIn(DB::raw('lower(l.label)'), $lower)
             ->distinct()->limit(20)->pluck('l.label')->all();

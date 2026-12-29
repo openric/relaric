@@ -14,6 +14,7 @@ namespace App\Models;
 
 use App\Audit\Audited;
 use App\Support\Vocab;
+use App\Vocabulary\CommunityVocabularies;
 use App\Vocabulary\Dropdowns;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Concerns\HasUuids;
@@ -155,7 +156,7 @@ class Concept extends Model
         if (($own = Dropdowns::label($this->id, $languages)) !== null) {
             return $own;
         }
-        $labels = $this->labels->keyBy('language');
+        $labels = $this->visibleLabels()->keyBy('language');
         foreach ($languages as $language) {
             if (isset($labels[$language])) {
                 return $labels[$language]->pref_label;
@@ -181,6 +182,18 @@ class Concept extends Model
     /** The label in the first of the given languages that has one, else any label, else the notation. */
     public function anyLabel(array $languages): string
     {
-        return $this->label($languages) ?? $this->labels->first()?->pref_label ?? (string) $this->notation;
+        return $this->label($languages) ?? $this->visibleLabels()->first()?->pref_label ?? (string) $this->notation;
+    }
+
+    /** Its labels, less those its community restricts from whoever is signed in (openric/relaric#63). */
+    public function visibleLabels(): Collection
+    {
+        return $this->labels->reject(fn ($l) => CommunityVocabularies::hidden($l, $this->vocabulary_id));
+    }
+
+    /** Its alternative labels, likewise. */
+    public function visibleAltLabels(): Collection
+    {
+        return $this->altLabels->reject(fn ($l) => CommunityVocabularies::hidden($l, $this->vocabulary_id));
     }
 }

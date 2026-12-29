@@ -23,6 +23,7 @@ use App\Models\ConceptProtocol;
 use App\Models\RecordResource;
 use App\Models\User;
 use App\Support\Vocab;
+use App\Vocabulary\CommunityVocabularies;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Support\Facades\DB;
 use InvalidArgumentException;
@@ -109,7 +110,9 @@ final class CommunityProtocols
     /** May the account, or the public with none, see the entity, as far as community protocols go? Who may change it always may. */
     public function allows(?User $user, Model $entity, string $permission): bool
     {
-        return ! $this->withholds($entity) || ($user !== null && $user->may('update', $permission, $entity));
+        return ! $this->withholds($entity) || ($user !== null && ($user->may('update', $permission, $entity)
+            // A withheld term is its community's: the members and custodian of its vocabulary see it (#63).
+            || ($entity instanceof Concept && CommunityVocabularies::sees($entity->vocabulary_id, $user))));
     }
 
     /** The withheld terms and records of an institution, worked out once a request. */

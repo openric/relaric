@@ -14,6 +14,7 @@
         @if(auth()->user()->may('delete', 'vocabulary') && $concepts->isEmpty() && $query === '' && ! $vocabulary->concepts()->exists())
             <form method="post" action="{{ route('vocabularies.destroy', $vocabulary) }}" style="display: inline">@csrf<button type="submit" style="margin-top: 0">{{ __('Delete this empty vocabulary') }}</button></form> ·
         @endif
+        <a href="{{ route('vocabularies.community', $vocabulary) }}">{{ $vocabulary->community_id ? __('Community, members and proposals') : __('Community') }}</a> ·
         {{ __('Export SKOS:') }} <a href="{{ route('vocabularies.export', [$vocabulary, 'turtle']) }}">{{ __('Turtle') }}</a>, <a href="{{ route('vocabularies.export', [$vocabulary, 'rdfxml']) }}">RDF/XML</a>, <a href="{{ route('vocabularies.export', [$vocabulary, 'ntriples']) }}">{{ __('N-Triples') }}</a>, <a href="{{ route('vocabularies.export', [$vocabulary, 'jsonld']) }}">JSON-LD</a>
     </p>
     <form method="get" action="{{ route('vocabularies.show', $vocabulary) }}" style="display: flex; gap: .75rem; flex-wrap: wrap; align-items: end">

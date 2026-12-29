@@ -23,7 +23,8 @@ class Vocabulary extends Model
     /** The URL path segment of a local vocabulary's persistent IRI: {base IRI}/vocabulary/{UUID}. */
     public const IRI_SEGMENT = 'vocabulary';
 
-    protected $fillable = ['iri', 'title', 'source_url', 'institution_may_extend', 'imported_at', 'institution_id', 'kind_id', 'description', 'language'];
+    protected $fillable = ['iri', 'title', 'source_url', 'institution_may_extend', 'imported_at', 'institution_id', 'kind_id', 'description', 'language',
+        'community_id', 'custodian_id', 'contact_name', 'contact_email', 'community_languages'];
 
     public function isAudited(): bool
     {
@@ -46,5 +47,21 @@ class Vocabulary extends Model
     public function concepts(): HasMany
     {
         return $this->hasMany(Concept::class);
+    }
+
+    /** The community the vocabulary belongs to (openric/relaric#63): an authority record. */
+    public function community(): BelongsTo
+    {
+        return $this->belongsTo(Agent::class, 'community_id');
+    }
+
+    public function custodian(): BelongsTo
+    {
+        return $this->belongsTo(User::class, 'custodian_id');
+    }
+
+    public function members(): HasMany
+    {
+        return $this->hasMany(VocabularyMember::class);
     }
 }

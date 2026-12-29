@@ -1,0 +1,30 @@
+# RelaRiC - Vocabulary Member Roles.
+# Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
+# SPDX-License-Identifier: AGPL-3.0-or-later
+#
+# What a person is in a community vocabulary.
+
+@prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix v:       <https://workspace.openric.org/vocab/vocabulary-member-role/> .
+
+v: a skos:ConceptScheme ;
+    dcterms:title "RelaRiC Vocabulary Member Roles"@en ;
+    dcterms:description "What a person is in a community vocabulary."@en ;
+    dcterms:issued "2026-12-29"^^xsd:date ;
+    skos:hasTopConcept v:member, v:custodian .
+
+v:member a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Community member"@en, "Gemeenskapslid"@af, "Miembro de la comunidad"@es, "Membre de la communauté"@fr, "Membro da comunidade"@pt, "Gemeinschaftsmitglied"@de, "Gemeenschapslid"@nl ;
+    skos:scopeNote "Not a RiC-O term: kept with a community vocabulary (openric/relaric#63, after Heratio's ahg-term-taxonomy community vocabularies, heratio#1854); the notation is the code RelaRiC keeps."@en ;
+    skos:definition "A person of the community: sees the terms, labels and notes the community restricts to itself, and proposes terms, labels, notes and mappings."@en .
+
+v:custodian a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Community custodian"@en, "Gemeenskapsbewaarder"@af, "Custodio de la comunidad"@es, "Gardien de la communauté"@fr, "Guardião da comunidade"@pt, "Hüter der Gemeinschaft"@de, "Hoeder van de gemeenschap"@nl ;
+    skos:scopeNote "Not a RiC-O term: kept with a community vocabulary (openric/relaric#63, after Heratio's ahg-term-taxonomy community vocabularies, heratio#1854); the notation is the code RelaRiC keeps."@en ;
+    skos:definition "A person who speaks for the community on its vocabulary: everything a member may do, and decides on proposals."@en .
