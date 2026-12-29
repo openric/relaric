@@ -65,6 +65,10 @@ Filled on 21 December 2026 with `bin/lang-machine-fill`, a model reached through
 
 Added on 27 December 2026 at Dr Johan Pieterse's request, beside the Portuguese of Portugal (`pt`). `bin/lang-pt-br` makes `pt-BR.json` from `pt.json`: it swaps the European words for the Brazilian ones (arquivo for ficheiro, gerenciar for gerir, registro for registo, usuário for utilizador, tela for ecrã, senha for palavra-passe, configurações for definições), keeps the gender right where the noun changes (à tela, o download), and turns "está a fazer" into "está fazendo". The archival terms follow the Brazilian editions of ISAD(G) and ISAAR(CPF) and the Dicionário Brasileiro de Terminologia Arquivística: registro de autoridade, entrada for accession, instrumento de pesquisa, and "coleção, série ou dossiê". Words with an archival meaning are swapped only where the English says what is meant: transferência stays a transfer of records, and becomes download only in a download string; eliminação stays disposal, and excluir is used only for delete. Run the script again after a change to `pt.json`; a correction made by hand in `pt-BR.json` goes into the script's list, or the next run undoes it. Not yet read by a Brazilian archivist.
 
+### Korean (ko)
+
+Added on 29 December 2026 at Dr Johan Pieterse's request, on relaric-2 for 2.0.0, for the Korean edition of the RIC-01 course. `bin/lang-refresh` builds it like the other languages: AtoM's Korean in PSIS first (translated by people; 217 of RelaRiC's strings), then Heratio's `ko.json` for what AtoM lacks (1,221 strings, most of them made by machine). That gives 1,438 of 8,045 strings; the rest shows in English. Not yet read by a Korean speaker.
+
 Not given a file yet: Kiswahili and Nepali, which have no translation of RelaRiC's English in PSIS or Heratio; Arabic, which waits for right-to-left layout; and Khoisan, a family of languages rather than one.
 
 ## What is checked
