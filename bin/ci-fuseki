@@ -19,8 +19,11 @@ dir=${RUNNER_TEMP:-/tmp}/fuseki-ci
 tar=apache-jena-fuseki-$version.tar.gz
 mkdir -p "$dir/base" && cd "$dir"
 
-# Apache's download network first, its archive if the version has left it.
+# Apache's download network first; once a newer release replaces the version there (6.4.0 did on 29 December 2026),
+# Maven Central, which keeps every release; Apache's archive last, as it often refuses CI runners. The SHA-512 below
+# checks whichever copy came.
 [ -f "$tar" ] || curl -fsSL --retry 3 -o "$tar" "https://dlcdn.apache.org/jena/binaries/$tar" \
+  || curl -fsSL --retry 3 -o "$tar" "https://repo1.maven.org/maven2/org/apache/jena/apache-jena-fuseki/$version/$tar" \
   || curl -fsSL --retry 3 -o "$tar" "https://archive.apache.org/dist/jena/binaries/$tar"
 echo "$sha512  $tar" | sha512sum -c -
 tar xzf "$tar" --strip-components=1 "apache-jena-fuseki-$version/fuseki-server.jar"
