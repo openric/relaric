@@ -37,6 +37,7 @@ This page lists each RelaRiC release since 1.5.0 with its kind and, for a featur
 | 1.10.19 | 29 Dec 2026 | defect | The catalogue in the Portuguese of Brazil showed the introduction, credits, footer text and the levels on its cards in English, as they were looked up by the exact language; they now fall back to Portugal's Portuguese; Perspectivas spelt the Brazilian way | Not needed |
 | 1.11.0 | 29 Dec 2026 | feature | The interface in Korean (ko), for the Korean edition of the RIC-01 course: AtoM's Korean first, then Heratio's, with archival terms corrected from the course glossary; 1,425 strings, the rest in English | Exception approved by Dr Pieterse, 29 December 2026 |
 | 1.11.1 | 29 Dec 2026 | defect | The Korean interface showed the levels of description in English, and the demonstration's introduction, credits, footer and pages had no Korean text | Not needed |
+| 1.11.2 | 29 Dec 2026 | defect | Seven Korean entity names were wrong in the interface, among them Instantiations as making immediate and Positions as location | Not needed |
 
 : RelaRiC releases from 1.5.0, their kind and approval
 
