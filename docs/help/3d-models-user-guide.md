@@ -59,6 +59,12 @@ How high it rises, how long one rise and fall takes, how fast it turns, the shad
 
 Where augmented reality is on and the model is published, a reader on a computer sees **View in your room**. It shows a QR code; scanned with a phone, it opens the model on the phone straight into augmented reality. A phone or tablet does not need the code: it shows its own **View in your room** button. The QR code can be turned off; it is never offered for a model that is not yet public, since the phone is not signed in.
 
+## View in headset
+
+In the browser of a WebXR headset, such as Meta Quest or Apple Vision Pro, a 3D model or a Gaussian splat shows **View in headset**. Other browsers never show the button. The headset page shows the object life-size in front of the visitor, who can walk around it. Holding the trigger (or pinching) grabs and turns it, both hands resize it, the grip button switches between life-size and enlarged, the thumbstick spins it, and A or X shows or hides the hotspots as labels.
+
+Its size comes from the measurements in the description: the instantiation's **Carrier extent** first, else the record's **Extent and medium**, written as, for example, `1 box, 32 x 20 x 11 cm` or `H 32 x W 20 x D 11 cm` (height, width, depth). A count of boxes or files is not taken as a size. With no size there, it is shown at the scale stored in the model file, and the page says so. **Offer View in headset** and how many times **Enlarge** makes it are in the Presentation settings. The public see only published models; staff see their own.
+
 ## Hotspots
 
 A hotspot is a labelled point on the model: an annotation, a fact, a link, damage, or a detail worth a close look. On the model's page, click **Click on the model to choose the point**, click the point, give the title and a description in a language, and **Place the hotspot**. Open a hotspot to write it in another language, change its kind, colour or link, or delete it.

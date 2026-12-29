@@ -8478,5 +8478,19 @@
     "Floating: darkness of the shadow (0 to 1)": "Swewend: donkerte van die skaduwee (0 tot 1)",
     "Scroll-in: size it starts at (0.2 to 1)": "Rol in: grootte waarmee dit begin (0.2 tot 1)",
     "Open in your room": "Maak oop in jou kamer",
-    "This phone or browser cannot open augmented reality for this model. You can still turn it with your finger.": "Hierdie foon of blaaier kan nie aangevulde realiteit vir hierdie model oopmaak nie. Jy kan dit steeds met jou vinger draai."
+    "This phone or browser cannot open augmented reality for this model. You can still turn it with your finger.": "Hierdie foon of blaaier kan nie aangevulde realiteit vir hierdie model oopmaak nie. Jy kan dit steeds met jou vinger draai.",
+    "View in headset": "Bekyk in kopstuk",
+    "Offer View in headset (in a WebXR headset browser only)": "Bied Bekyk in kopstuk aan (slegs in 'n WebXR-kopstukblaaier)",
+    "Headset: how many times life-size Enlarge makes it (1.5 to 20)": "Kopstuk: hoeveel keer lewensgrootte Vergroot dit maak (1.5 tot 20)",
+    "Shown life-size from its recorded extent: :w x :h x :d cm (width x height x depth).": "Lewensgroot gewys volgens sy aangetekende omvang: :w x :h x :d cm (breedte x hoogte x diepte).",
+    "from the carrier extent": "volgens die omvang van die draer",
+    "from the extent and medium of the record": "volgens die omvang en medium van die rekord",
+    "No size is recorded in its extent, so it is shown at the scale stored in the model file.": "Geen grootte is in sy omvang aangeteken nie, dus word dit gewys op die skaal wat in die modellêer gestoor is.",
+    "Enter headset view": "Gaan na kopstukaansig",
+    "Enter mixed reality": "Gaan na gemengde realiteit",
+    "Enlarge (:times times life-size)": "Vergroot (:times keer lewensgrootte)",
+    "Show annotations": "Wys aantekeninge",
+    "This browser cannot open a headset view. Open this page in the browser of a WebXR headset, such as Meta Quest or Apple Vision Pro.": "Hierdie blaaier kan nie 'n kopstukaansig oopmaak nie. Maak hierdie bladsy oop in die blaaier van 'n WebXR-kopstuk, soos Meta Quest of Apple Vision Pro.",
+    "In the headset: walk around the object. Hold the trigger (or pinch) to grab and turn it; grab with both hands to resize; press the grip button to switch between life-size and enlarged; push the thumbstick to spin it; press A or X to show or hide annotations.": "In die kopstuk: loop om die voorwerp. Hou die sneller in (of knyp) om dit te gryp en te draai; gryp met albei hande om die grootte te verander; druk die greepknoppie om tussen lewensgroot en vergroot te wissel; druk die duimstok om dit te laat draai; druk A of X om aantekeninge te wys of te versteek.",
+    "This object could not be loaded.": "Hierdie voorwerp kon nie gelaai word nie."
 }

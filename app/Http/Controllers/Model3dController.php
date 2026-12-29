@@ -15,6 +15,7 @@ use App\Description\InstantiationService;
 use App\Exchange\ExportView;
 use App\Files\FileStore;
 use App\Files\ModelViews;
+use App\Files\TrueScale;
 use App\Iiif\Model3dManifest;
 use App\Jobs\JobsService;
 use App\Jobs\MakeTurntable;
@@ -197,6 +198,35 @@ class Model3dController extends Controller
 
         return response()->json(app(Model3dManifest::class)->build($instantiation, $model), 200,
             ['Content-Type' => 'application/ld+json;profile="http://iiif.io/api/presentation/3/context.json"', 'Access-Control-Allow-Origin' => '*'], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE);
+    }
+
+    /**
+     * The headset page (openric/relaric#70, Heratio's /3d/xr/{do}): a 3D model or Gaussian splat in WebXR, life-size where
+     * its extent gives a size, with its hotspots as labels; for whoever may see the model on the record page. Its enter
+     * buttons appear only in a browser that reports WebXR; anywhere else it is an ordinary preview.
+     */
+    public function xr(Request $request, Instantiation $instantiation): View
+    {
+        $this->readable($request, $instantiation);
+        $reader = $request->user()?->institution_id === $instantiation->institution_id ? $request->user() : null;
+        $instantiation->load('files.use');
+        $master = $instantiation->file('master');
+        $splat = ($master?->model_properties['format'] ?? null) === 'splat';
+        $file = $splat ? ($this->instantiations->deliverable($reader, $master->setRelation('instantiation', $instantiation)) ? $master : null) : $this->model($instantiation, $reader);
+        $settings = $this->views->settings($instantiation);
+        abort_unless($file !== null && $settings['xr_enabled'], 404);
+        $staff = $reader !== null;
+        $languages = Vocab::languages();
+        $title = $instantiation->described('instantiation-title', $languages) ?? __('3D model');
+        $config = ['kind' => $splat ? 'splat' : 'mesh', 'ext' => strtolower(pathinfo((string) $file->original_name, PATHINFO_EXTENSION)) ?: 'glb',
+            'url' => route($staff ? 'files.show' : 'discover.file', $file), 'title' => $title, 'dimensions' => app(TrueScale::class)->metres($instantiation),
+            'enlarge' => (float) $settings['xr_enlarge_factor'], 'bounds' => null, 'draco' => asset('vendor/model-viewer/draco').'/', 'loadFailed' => __('This object could not be loaded.'),
+            'hotspots' => $this->views->hotspots($instantiation, $staff && $reader->may('update', 'description', $instantiation->record), $languages)
+                ->map(fn ($h) => ['position' => [(float) $h['hotspot']->position_x, (float) $h['hotspot']->position_y, (float) $h['hotspot']->position_z],
+                    'color' => $h['hotspot']->color, 'title' => $h['text']->title, 'description' => (string) $h['text']->description])->values()->all()];
+
+        return view('models.xr', ['instantiation' => $instantiation, 'config' => $config, 'title' => $title,
+            'back' => $staff ? route('records.show', $instantiation->record_resource_id) : route('discover.record', $instantiation->record_resource_id)]);
     }
 
     /** The GLB a reader may receive: the reference copy, else the master. */

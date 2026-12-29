@@ -2,7 +2,7 @@
  * RelaRiC - floating presentation, scroll-in, Pause motion and View in your room by QR code for a 3D model
  * (openric/relaric#66). A copy of Heratio's heratio-3d-presentation.js (heratio#1856); changed only where RelaRiC's
  * markup differs: data-stage is always the id of the element directly around the <model-viewer>, the panel is placed
- * by the page, and the headset button is left to #70.
+ * by the page.
  *
  * Enhances a <model-viewer> already on the page, without changing how it is built:
  *   - floating mode: transparent stage, slow bob, slow turn, a contact shadow that stays on the floor and softens as
@@ -11,7 +11,8 @@
  *     also works inside an iframe embed);
  *   - a Pause motion button (keyboard operable, aria-pressed);
  *   - View in your room on a computer: a QR code that opens the same model on a phone straight into AR, shown only
- *     where AR is on and the browser cannot do AR itself.
+ *     where AR is on and the browser cannot do AR itself;
+ *   - View in headset (#70): revealed only when the browser reports WebXR support.
  * prefers-reduced-motion: no bob, no turn, no scroll-in movement.
  * Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
  * SPDX-License-Identifier: AGPL-3.0-or-later
@@ -130,6 +131,15 @@
     }
   }
 
+  function wireXr(panel) {
+    var link = panel.querySelector('[data-ahg-3d-xr]');
+    if (!link || !navigator.xr || typeof navigator.xr.isSessionSupported !== 'function') { return; }
+    Promise.all([
+      navigator.xr.isSessionSupported('immersive-vr').catch(function () { return false; }),
+      navigator.xr.isSessionSupported('immersive-ar').catch(function () { return false; })
+    ]).then(function (r) { if (r[0] || r[1]) { link.hidden = false; } });
+  }
+
   function init(panel) {
     var cfg = {};
     try { cfg = JSON.parse(panel.getAttribute('data-config') || '{}'); } catch (e) { cfg = {}; }
@@ -143,6 +153,7 @@
       wirePause(panel, stage, mv, cfg);
     }
     wireQr(panel, mv);
+    wireXr(panel);
   }
 
   function boot() {

@@ -33,7 +33,8 @@
                 @foreach($choices as $c)<option value="{{ $c->notation }}" @selected($own && $own->{$field.'_id'} === $c->id)>{{ $c->label($lang) }}</option>@endforeach
             </select>
         @endforeach
-        @foreach([['float_shadow', __('Floating: a shadow on the floor')], ['ar_qr_enabled', __('On a computer, offer a QR code that opens augmented reality on a phone')]] as [$field, $label])
+        @foreach([['float_shadow', __('Floating: a shadow on the floor')], ['ar_qr_enabled', __('On a computer, offer a QR code that opens augmented reality on a phone')],
+            ['xr_enabled', __('Offer View in headset (in a WebXR headset browser only)')]] as [$field, $label])
             <label for="s-{{ $field }}">{{ $label }}</label>
             <select id="s-{{ $field }}" name="{{ $field }}">
                 <option value="" @selected($own?->$field === null)>{{ __('As the default (:value)', ['value' => $effective[$field] ? __('yes') : __('no')]) }}</option>
@@ -43,7 +44,7 @@
         @endforeach
         @foreach([['float_height_px', __('Floating: how high it rises, in pixels (0 to 120)')], ['float_period_s', __('Floating: seconds for one rise and fall (2 to 30)')],
             ['float_rotation_dps', __('Floating: turning speed, degrees a second (0 to 90)')], ['float_shadow_strength', __('Floating: darkness of the shadow (0 to 1)')],
-            ['scroll_start_scale', __('Scroll-in: size it starts at (0.2 to 1)')]] as [$field, $label])
+            ['scroll_start_scale', __('Scroll-in: size it starts at (0.2 to 1)')], ['xr_enlarge_factor', __('Headset: how many times life-size Enlarge makes it (1.5 to 20)')]] as [$field, $label])
             <label for="s-{{ $field }}">{{ $label }}</label>
             <input id="s-{{ $field }}" name="{{ $field }}" type="text" inputmode="decimal" value="{{ old($field, $own?->$field) }}" placeholder="{{ $effective[$field] }}" maxlength="10">
         @endforeach

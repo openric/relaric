@@ -20,6 +20,7 @@ use App\Description\RepositoryService;
 use App\Exchange\Premis;
 use App\Files\Models3d;
 use App\Files\ModelViews;
+use App\Files\TrueScale;
 use App\Jobs\MakeTurntable;
 use App\Models\Instantiation;
 use App\Models\Institution;
@@ -242,6 +243,56 @@ class Model3dTest extends TestCase
         $this->actingAs($this->editor)->post(route('models.settings', $model), ['ar_enabled' => '0'])->assertSessionHasNoErrors();
         auth()->logout();
         $this->get(route('discover.models.ar', $model))->assertNotFound();
+    }
+
+    public function test_a_model_opens_in_a_headset_at_the_size_its_extent_records_for_who_may_see_it(): void
+    {
+        $model = $this->model();
+        app(RecordService::class)->describe($this->item, ['extent' => '1 box, 32 x 20 x 11 cm'], 'en', $this->editor);
+        $this->actingAs($this->editor)->post(route('models.hotspots.store', $model), ['type' => 'damage', 'language' => 'en', 'title' => 'A crack', 'description' => 'Along the lid.',
+            'position_x' => 0.5, 'position_y' => 1, 'position_z' => 0.25])->assertSessionHasNoErrors();
+
+        // Staff see their own unpublished model in the headset, from the file address that checks them.
+        $page = $this->actingAs($this->editor)->get(route('discover.models.xr', $model))->assertOk()->assertSee(__('Enter headset view'))->assertSee('32 x 11 cm', false);
+        $config = json_decode(html_entity_decode($this->between($page->getContent(), 'data-config="', '"')), true);
+        $this->assertSame(['mesh', ['w' => 0.2, 'h' => 0.32, 'd' => 0.11, 'source' => 'record'], 3], [$config['kind'], $config['dimensions'], $config['enlarge']]);
+        $this->assertSame(route('files.show', $model->file('reference') ?? $model->file('master')), $config['url']);
+        $this->assertEquals(['A crack', [0.5, 1.0, 0.25]], [$config['hotspots'][0]['title'], $config['hotspots'][0]['position']]);
+        $this->get(route('records.show', $this->item))->assertOk()->assertSee('data-ahg-3d-xr', false)->assertSee(__('View in headset'));
+
+        // The public only once it is published, from the public file address, with published hotspots only.
+        auth()->logout();
+        $this->get(route('discover.models.xr', $model))->assertNotFound();
+        foreach ([$this->item, $model] as $entity) {
+            app(PublicationService::class)->apply($entity, 'publish', null, false, $this->editor);
+        }
+        app(SearchIndex::class)->flush();
+        $config = json_decode(html_entity_decode($this->between($this->get(route('discover.models.xr', $model))->assertOk()->getContent(), 'data-config="', '"')), true);
+        $this->assertSame(route('discover.file', $model->file('reference') ?? $model->file('master')), $config['url']);
+
+        // Turned off for the model: no page and no button.
+        $this->actingAs($this->editor)->post(route('models.settings', $model), ['xr_enabled' => '0', 'xr_enlarge_factor' => '99'])->assertSessionHasErrors('xr_enlarge_factor');
+        $this->actingAs($this->editor)->post(route('models.settings', $model), ['xr_enabled' => '0'])->assertSessionHasNoErrors();
+        $this->get(route('records.show', $this->item))->assertOk()->assertDontSee('data-ahg-3d-xr', false);
+        auth()->logout();
+        $this->get(route('discover.models.xr', $model))->assertNotFound();
+    }
+
+    public function test_an_extent_is_read_as_a_size_only_where_it_gives_one(): void
+    {
+        $scale = new TrueScale;
+        $this->assertSame(['w' => 0.2, 'h' => 0.32, 'd' => 0.11], $scale->parse('1 box, 32 x 20 x 11 cm'), 'the box count is not a height');
+        $this->assertSame(['w' => 0.2, 'h' => 0.32, 'd' => 0.11], $scale->parse('H 32 x W 20 x D 11 cm'));
+        $this->assertSame(['w' => null, 'h' => 1.2, 'd' => null], $scale->parse('height 1,2 m'));
+        $this->assertNull($scale->parse('3 boxes'));
+        $this->assertNull($scale->parse('32 x 20'), 'a size with no unit is not a size');
+    }
+
+    private function between(string $text, string $from, string $to): string
+    {
+        $start = strpos($text, $from) + strlen($from);
+
+        return substr($text, $start, strpos($text, $to, $start) - $start);
     }
 
     /** A GLB model, uploaded as it is (its viewing copy is the file itself, with or without Blender). */

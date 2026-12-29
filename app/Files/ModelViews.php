@@ -38,7 +38,9 @@ class ModelViews
         'ar_enabled' => false, 'ar_fixed_scale' => false, 'ar_placement' => 'floor',
         // Floating presentation, scroll-in and View in your room by QR code (openric/relaric#66), Heratio's seed values (heratio#1856).
         'presentation_mode' => 'standard', 'float_height_px' => 24, 'float_period_s' => 6.0, 'float_rotation_dps' => 12.0, 'float_shadow' => true,
-        'float_shadow_strength' => 0.45, 'scroll_behaviour' => 'scale_forward', 'scroll_start_scale' => 0.6, 'ar_qr_enabled' => true];
+        'float_shadow_strength' => 0.45, 'scroll_behaviour' => 'scale_forward', 'scroll_start_scale' => 0.6, 'ar_qr_enabled' => true,
+        // Immersive headset mode (openric/relaric#70), Heratio's seed values (heratio#1860).
+        'xr_enabled' => true, 'xr_enlarge_factor' => 3.0];
 
     /** The settings kept as a concept, by column, with the key and scheme they are given as. */
     public const CONCEPT_FIELDS = ['ar_placement_id' => ['ar_placement', self::AR_PLACEMENTS], 'presentation_mode_id' => ['presentation_mode', self::PRESENTATION_MODES],
@@ -107,7 +109,8 @@ class ModelViews
             'background_color' => ['nullable', 'regex:/^#[0-9a-fA-F]{6}$/'], 'ar_enabled' => ['nullable', 'boolean'], 'ar_fixed_scale' => ['nullable', 'boolean'],
             'float_height_px' => ['nullable', 'integer', 'between:0,120'], 'float_period_s' => ['nullable', 'numeric', 'between:2,30'],
             'float_rotation_dps' => ['nullable', 'numeric', 'between:0,90'], 'float_shadow' => ['nullable', 'boolean'], 'float_shadow_strength' => ['nullable', 'numeric', 'between:0,1'],
-            'scroll_start_scale' => ['nullable', 'numeric', 'between:0.2,1'], 'ar_qr_enabled' => ['nullable', 'boolean']]
+            'scroll_start_scale' => ['nullable', 'numeric', 'between:0.2,1'], 'ar_qr_enabled' => ['nullable', 'boolean'],
+            'xr_enabled' => ['nullable', 'boolean'], 'xr_enlarge_factor' => ['nullable', 'numeric', 'between:1.5,20']]
             + collect(self::CONCEPT_FIELDS)->mapWithKeys(fn ($c) => [$c[0] => ['nullable', 'string',
                 fn ($a, $v, $fail) => Concept::current()->where('iri', $c[1].$v)->exists() || $fail(__('Choose a kind from the list.'))]])->all();
     }

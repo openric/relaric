@@ -43,6 +43,13 @@
     @include('description._model', ['src' => $url($reference ?? $master), 'alt' => $alt, 'instantiation' => $instantiation, 'fileRoute' => $fileRoute, 'public' => $fileRoute === 'discover.file'])
 @elseif($kind === 'splat')
     @include('description._splat', ['src' => $url($master), 'alt' => $alt, 'extension' => $extension($master)])
+    @if(\App\Support\Modules::on('3d') && app(\App\Files\ModelViews::class)->settings($instantiation)['xr_enabled'])
+        {{-- View in headset (openric/relaric#70), shown only where the browser reports WebXR. --}}
+        <div class="ahg-3d-presentation-bar" data-ahg-3d-presentation data-stage="" data-config="{}" hidden role="group" aria-label="{{ __('3D presentation') }}">
+            <a href="{{ route('discover.models.xr', $instantiation) }}" data-ahg-3d-xr hidden>{{ __('View in headset') }}</a>
+        </div>
+        @once<script src="{{ asset('vendor/openric/model3d/presentation.js') }}" defer></script>@endonce
+    @endif
 @elseif($kind === 'thumbnail')
     <img src="{{ $url($thumbnail) }}" alt="{{ $alt }}" @if($thumbnail->width) width="{{ $thumbnail->width }}" height="{{ $thumbnail->height }}" @endif loading="lazy" class="viewer-thumbnail-only">
 @elseif($kind === 'image')

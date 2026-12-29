@@ -308,6 +308,8 @@ Route::middleware(ServeDiscovery::class)->prefix('discover')->name('discover.')-
     Route::get('/models/{instantiation}/embed', [Model3dController::class, 'embed'])->whereUuid('instantiation')->name('models.embed');
     // The page a "View in your room" QR code opens on a phone: the model straight into augmented reality (openric/relaric#66).
     Route::get('/models/{instantiation}/ar', [Model3dController::class, 'ar'])->whereUuid('instantiation')->name('models.ar');
+    // A 3D model or splat in a headset, life-size (openric/relaric#70): the public's published models, or staff's own.
+    Route::get('/models/{instantiation}/xr', [Model3dController::class, 'xr'])->whereUuid('instantiation')->name('models.xr');
     // The catalogue's assistant, where the institution offers it (roadmap phase 17f).
     Route::get('/ask', [ChatController::class, 'show'])->name('ask');
     Route::post('/ask', [ChatController::class, 'ask'])->middleware('throttle:10,1')->name('ask.store');

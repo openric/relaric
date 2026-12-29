@@ -14,6 +14,7 @@
     // Floating presentation, scroll-in and View in your room by QR code (openric/relaric#66); an embed may ask for a mode.
     $motion = \App\Files\ModelViews::motion($settings, $presentationMode ?? null);
     $arLink = $instantiation ? app(\App\Files\ModelViews::class)->arLink($instantiation, $settings) : null;
+    $xrLink = $instantiation && $settings['xr_enabled'] && \App\Support\Modules::on('3d') ? route('discover.models.xr', $instantiation) : null;
     $stageHeight = $embed ? '100vh' : 'min(60vh, 30rem)';
     $texts = ['Play' => __('Play'), 'Pause' => __('Pause'), 'for everyone' => __('for everyone'), 'Delete' => __('Delete'), 'No saved views yet' => __('No saved views yet'),
         'Delete this saved view?' => __('Delete this saved view?'), 'Name this view' => __('Name this view'), 'Link copied' => __('Link copied'),
@@ -40,7 +41,7 @@
         @if($settings['ar_enabled'])<button slot="ar-button" type="button" style="position: absolute; bottom: 1rem; left: 1rem">{{ __('View in your room') }}</button>@endif
     </model-viewer>
     </div>
-    @if($motion['mode'] !== 'standard' || $arLink)
+    @if($motion['mode'] !== 'standard' || $arLink || $xrLink)
         <div class="ahg-3d-presentation-bar" data-ahg-3d-presentation data-stage="{{ $viewerId }}-stage" data-config="{{ json_encode($motion) }}" hidden role="group" aria-label="{{ __('3D presentation') }}">
             @if($motion['mode'] === 'float')
                 <button type="button" data-ahg-3d-pause aria-pressed="false" hidden data-pause="{{ __('Pause motion') }}" data-play="{{ __('Play motion') }}"><span data-label>{{ __('Pause motion') }}</span></button>
@@ -55,6 +56,7 @@
                     <button type="button" data-close>{{ __('Close') }}</button>
                 </dialog>
             @endif
+            @if($xrLink)<a href="{{ $xrLink }}" data-ahg-3d-xr hidden>{{ __('View in headset') }}</a>@endif
         </div>
     @endif
     @unless($embed)
