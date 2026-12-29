@@ -13,9 +13,8 @@ use App\Audit\AuditLog;
 use App\Description\Bcp47;
 use App\Description\InstantiationService;
 use App\Exchange\ExportView;
-use App\Files\FileStore;
+use App\Files\ModelKiosks;
 use App\Files\ModelViews;
-use App\Files\TrueScale;
 use App\Iiif\Model3dManifest;
 use App\Jobs\JobsService;
 use App\Jobs\MakeTurntable;
@@ -36,7 +35,7 @@ use Illuminate\View\View;
 
 class Model3dController extends Controller
 {
-    public function __construct(private ModelViews $views, private InstantiationService $instantiations) {}
+    public function __construct(private ModelViews $views, private InstantiationService $instantiations, private ModelKiosks $kiosks) {}
 
     public function edit(Request $request, Instantiation $instantiation): View
     {
@@ -209,18 +208,13 @@ class Model3dController extends Controller
     {
         $this->readable($request, $instantiation);
         $reader = $request->user()?->institution_id === $instantiation->institution_id ? $request->user() : null;
-        $instantiation->load('files.use');
-        $master = $instantiation->file('master');
-        $splat = ($master?->model_properties['format'] ?? null) === 'splat';
-        $file = $splat ? ($this->instantiations->deliverable($reader, $master->setRelation('instantiation', $instantiation)) ? $master : null) : $this->model($instantiation, $reader);
+        $item = $this->kiosks->browserItem($instantiation, $reader);
         $settings = $this->views->settings($instantiation);
-        abort_unless($file !== null && $settings['xr_enabled'], 404);
+        abort_unless($item !== null && $settings['xr_enabled'], 404);
         $staff = $reader !== null;
         $languages = Vocab::languages();
-        $title = $instantiation->described('instantiation-title', $languages) ?? __('3D model');
-        $config = ['kind' => $splat ? 'splat' : 'mesh', 'ext' => strtolower(pathinfo((string) $file->original_name, PATHINFO_EXTENSION)) ?: 'glb',
-            'url' => route($staff ? 'files.show' : 'discover.file', $file), 'title' => $title, 'dimensions' => app(TrueScale::class)->metres($instantiation),
-            'enlarge' => (float) $settings['xr_enlarge_factor'], 'bounds' => null, 'draco' => asset('vendor/model-viewer/draco').'/', 'loadFailed' => __('This object could not be loaded.'),
+        $title = $item['title'];
+        $config = $item + ['enlarge' => (float) $settings['xr_enlarge_factor'], 'draco' => asset('vendor/model-viewer/draco').'/', 'loadFailed' => __('This object could not be loaded.'),
             'hotspots' => $this->views->hotspots($instantiation, $staff && $reader->may('update', 'description', $instantiation->record), $languages)
                 ->map(fn ($h) => ['position' => [(float) $h['hotspot']->position_x, (float) $h['hotspot']->position_y, (float) $h['hotspot']->position_z],
                     'color' => $h['hotspot']->color, 'title' => $h['text']->title, 'description' => (string) $h['text']->description])->values()->all()];
@@ -232,8 +226,9 @@ class Model3dController extends Controller
     /** The GLB a reader may receive: the reference copy, else the master. */
     private function model(Instantiation $instantiation, ?User $reader)
     {
-        return collect([$instantiation->file('reference'), $instantiation->file('master')])
-            ->first(fn ($f) => $f?->mime_type === FileStore::MODEL && $this->instantiations->deliverable($reader, $f->setRelation('instantiation', $instantiation)));
+        $target = $this->kiosks->target($instantiation, $reader);
+
+        return $target && $target['kind'] === 'mesh' ? $target['file'] : null;
     }
 
     /** The model's record is one its reader may read: the public's catalogue, or a signed-in reader's institution. */

@@ -49,5 +49,20 @@
             <input id="s-{{ $field }}" name="{{ $field }}" type="text" inputmode="decimal" value="{{ old($field, $own?->$field) }}" placeholder="{{ $effective[$field] }}" maxlength="10">
         @endforeach
     </fieldset>
+    <fieldset><legend>{{ __('Window mode') }}</legend>
+        <p class="meta">{{ __('Window mode shows the model full screen, and with the visitor\'s permission the camera follows their head so the object seems to stand in front of the screen. The camera picture stays in the browser: nothing is recorded, stored or sent. The screen sizes below are for the screen it is shown on.') }}</p>
+        <label for="s-kiosk_window_enabled">{{ __('Offer window mode') }}</label>
+        <select id="s-kiosk_window_enabled" name="kiosk_window_enabled">
+            <option value="" @selected($own?->kiosk_window_enabled === null)>{{ __('As the default (:value)', ['value' => $effective['kiosk_window_enabled'] ? __('yes') : __('no')]) }}</option>
+            <option value="1" @selected($own?->kiosk_window_enabled === true)>{{ __('Yes') }}</option>
+            <option value="0" @selected($own?->kiosk_window_enabled === false)>{{ __('No') }}</option>
+        </select>
+        @foreach([['kiosk_screen_width_cm', __('Screen width in cm (10 to 1000)')], ['kiosk_screen_height_cm', __('Screen height in cm (10 to 1000)')],
+            ['kiosk_distance_cm', __('Viewing distance in cm (20 to 500)')], ['kiosk_camera_fov_deg', __('Camera field of view in degrees (30 to 120)')],
+            ['kiosk_presence_timeout_s', __('Seconds with nobody in front before tracking stops (3 to 120)')]] as [$field, $label])
+            <label for="s-{{ $field }}">{{ $label }}</label>
+            <input id="s-{{ $field }}" name="{{ $field }}" type="text" inputmode="decimal" value="{{ old($field, $own?->$field) }}" placeholder="{{ $effective[$field] }}" maxlength="10">
+        @endforeach
+    </fieldset>
     <button type="submit">{{ __('Save') }}</button>
 </form>

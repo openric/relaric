@@ -80,6 +80,7 @@ use App\Http\Controllers\LabelController;
 use App\Http\Controllers\LensController;
 use App\Http\Controllers\LocalVocabularyController;
 use App\Http\Controllers\Model3dController;
+use App\Http\Controllers\ModelKioskController;
 use App\Http\Controllers\NameController;
 use App\Http\Controllers\OfflineCatalogueController;
 use App\Http\Controllers\OperationsController;
@@ -310,6 +311,9 @@ Route::middleware(ServeDiscovery::class)->prefix('discover')->name('discover.')-
     Route::get('/models/{instantiation}/ar', [Model3dController::class, 'ar'])->whereUuid('instantiation')->name('models.ar');
     // A 3D model or splat in a headset, life-size (openric/relaric#70): the public's published models, or staff's own.
     Route::get('/models/{instantiation}/xr', [Model3dController::class, 'xr'])->whereUuid('instantiation')->name('models.xr');
+    // A model in window mode, and a kiosk screen playing its published objects; the view follows the visitor's head (openric/relaric#68).
+    Route::get('/models/{instantiation}/window', [ModelKioskController::class, 'window'])->whereUuid('instantiation')->name('models.window');
+    Route::get('/kiosks/{kiosk}', [ModelKioskController::class, 'show'])->whereUuid('kiosk')->name('kiosks.show');
     // The catalogue's assistant, where the institution offers it (roadmap phase 17f).
     Route::get('/ask', [ChatController::class, 'show'])->name('ask');
     Route::post('/ask', [ChatController::class, 'ask'])->middleware('throttle:10,1')->name('ask.store');
@@ -635,6 +639,17 @@ Route::middleware(['auth', 'active'])->group(function () {
     });
     Route::get('/model-defaults', [Model3dController::class, 'defaults'])->name('models.defaults');
     Route::post('/model-defaults', [Model3dController::class, 'saveDefaults'])->name('models.defaults.save');
+    // 3D kiosks: a screen's calibration and playlist (openric/relaric#68).
+    Route::prefix('model-kiosks')->name('models.kiosks.')->whereUuid(['kiosk', 'item'])->group(function () {
+        Route::get('/', [ModelKioskController::class, 'index'])->name('index');
+        Route::post('/', [ModelKioskController::class, 'store'])->name('store');
+        Route::get('/{kiosk}', [ModelKioskController::class, 'edit'])->name('edit');
+        Route::post('/{kiosk}', [ModelKioskController::class, 'update'])->name('update');
+        Route::post('/{kiosk}/delete', [ModelKioskController::class, 'destroy'])->name('destroy');
+        Route::post('/{kiosk}/items', [ModelKioskController::class, 'addItem'])->name('items.store');
+        Route::post('/{kiosk}/items/{item}/delete', [ModelKioskController::class, 'removeItem'])->name('items.destroy');
+        Route::post('/{kiosk}/items/{item}/move', [ModelKioskController::class, 'moveItem'])->name('items.move');
+    });
     Route::get('/files/{file}', [InstantiationController::class, 'file'])->name('files.show');
     // WebVTT caption tracks of a sound or video instantiation (roadmap phase 22c).
     Route::post('/instantiations/{instantiation}/captions', [CaptionController::class, 'store'])->name('captions.store');

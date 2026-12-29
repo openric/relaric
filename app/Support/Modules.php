@@ -27,7 +27,7 @@ final class Modules
         'sword' => ['sword.*'],
         // The DataCite account is kept with the research services' settings, which DOIs need without the rest of research.
         'dois' => ['dois.*', 'research.services.*', 'records.doi', 'records.funding.*'],
-        '3d' => ['models.*', 'discover.models*', 'iiif.model3d'],
+        '3d' => ['models.*', 'discover.models*', 'discover.kiosks.*', 'iiif.model3d'],
         'webhooks' => ['webhooks.*'],
         'dashboards' => ['dashboards*'],
         'articles' => ['site.article*', 'site.comments*', 'site.attachments*', 'site.images*', 'site.links*'],

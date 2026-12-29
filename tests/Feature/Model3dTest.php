@@ -25,6 +25,8 @@ use App\Jobs\MakeTurntable;
 use App\Models\Instantiation;
 use App\Models\Institution;
 use App\Models\ModelHotspot;
+use App\Models\ModelKiosk;
+use App\Models\ModelKioskItem;
 use App\Models\RecordResource;
 use App\Models\User;
 use App\Search\SearchIndex;
@@ -276,6 +278,59 @@ class Model3dTest extends TestCase
         $this->get(route('records.show', $this->item))->assertOk()->assertDontSee('data-ahg-3d-xr', false);
         auth()->logout();
         $this->get(route('discover.models.xr', $model))->assertNotFound();
+    }
+
+    public function test_a_kiosk_plays_published_models_and_window_mode_lets_the_camera_follow_the_visitor_here_only(): void
+    {
+        $model = $this->model();
+        $admin = app(AccountService::class)->create($this->institution, 'Manager', 'manager@museum.example.org', 'correct horse battery staple');
+        app(AccountService::class)->grantTemplateRole($admin, 'administrator');
+        $this->actingAs($this->editor)->get(route('models.kiosks.index'))->assertForbidden();
+
+        // A kiosk starts from the institution's window-mode calibration.
+        $this->actingAs($admin)->post(route('models.defaults.save'), ['kiosk_screen_width_cm' => '120', 'kiosk_distance_cm' => '5'])->assertSessionHasErrors('kiosk_distance_cm');
+        $this->actingAs($admin)->post(route('models.defaults.save'), ['kiosk_screen_width_cm' => '120'])->assertSessionHasNoErrors();
+        $this->get(route('models.kiosks.index'))->assertOk()->assertSee('value="120"', false);
+        $fields = ['name' => 'Foyer screen', 'screen_width_cm' => '120', 'screen_height_cm' => '68', 'viewing_distance_cm' => '150', 'camera_fov_deg' => '60',
+            'attract_mode' => 'turntable', 'item_seconds' => '30', 'presence_timeout_s' => '10', 'is_active' => '1'];
+        $this->post(route('models.kiosks.store'), ['attract_mode' => 'spin'] + $fields)->assertSessionHasErrors('attract_mode');
+        $this->post(route('models.kiosks.store'), $fields)->assertSessionHasNoErrors();
+        $kiosk = ModelKiosk::sole();
+        $this->post(route('models.kiosks.store'), $fields)->assertSessionHasErrors('name');
+        $this->post(route('models.kiosks.items.store', $kiosk), ['instantiation' => $model->id])->assertSessionHasNoErrors();
+        $this->post(route('models.kiosks.items.store', $kiosk), ['instantiation' => $model->id])->assertSessionHasErrors('instantiation');
+        $this->get(route('models.kiosks.edit', $kiosk))->assertOk()->assertSee(route('discover.kiosks.show', $kiosk));
+
+        // The kiosk page plays only what is published, may use the camera, and may connect to no other site.
+        auth()->logout();
+        $page = $this->get(route('discover.kiosks.show', $kiosk))->assertOk()->assertSee(__('Turn on head tracking'));
+        $this->assertStringContainsString('camera=(self)', $page->headers->get('Permissions-Policy'));
+        $this->assertStringContainsString("connect-src 'self' blob: data:;", $page->headers->get('Content-Security-Policy'));
+        $config = json_decode(html_entity_decode($this->between($page->getContent(), 'data-config="', '"')), true);
+        $this->assertSame([], $config['items'], 'an unpublished model is not played');
+        $this->assertEquals(['screenW' => 1.2, 'screenH' => 0.68, 'distance' => 1.5, 'fov' => 60, 'attract' => 'turntable', 'itemSeconds' => 30, 'presenceTimeout' => 10], $config['calibration']);
+        $this->assertSame('camera=()', explode(', ', $this->get(route('discover.home'))->headers->get('Permissions-Policy'))[0], 'other pages keep the camera off');
+        foreach ([$this->item, $model] as $entity) {
+            app(PublicationService::class)->apply($entity, 'publish', null, false, $this->editor);
+        }
+        app(SearchIndex::class)->flush();
+        $config = json_decode(html_entity_decode($this->between($this->get(route('discover.kiosks.show', $kiosk))->getContent(), 'data-config="', '"')), true);
+        $this->assertSame([$model->id, 'mesh'], [$config['items'][0]['id'], $config['items'][0]['kind']]);
+        $this->assertSame(route('discover.file', $model->file('reference') ?? $model->file('master')), $config['items'][0]['url']);
+
+        // Window mode from the record, and off when the model turns it off.
+        $this->get(route('discover.record', $this->item))->assertOk()->assertSee(route('discover.models.window', $model), false);
+        $this->get(route('discover.models.window', $model))->assertOk()->assertSee(__('Back to the record'));
+        $this->actingAs($this->editor)->post(route('models.settings', $model), ['kiosk_window_enabled' => '0'])->assertSessionHasNoErrors();
+        auth()->logout();
+        $this->get(route('discover.models.window', $model))->assertNotFound();
+
+        // Turned off, the kiosk page is gone; deleted, so is its playlist.
+        $this->actingAs($admin)->post(route('models.kiosks.update', $kiosk), ['is_active' => '0'] + $fields)->assertSessionHasNoErrors();
+        auth()->logout();
+        $this->get(route('discover.kiosks.show', $kiosk))->assertNotFound();
+        $this->actingAs($admin)->post(route('models.kiosks.destroy', $kiosk))->assertRedirect(route('models.kiosks.index'));
+        $this->assertSame(0, ModelKioskItem::count());
     }
 
     public function test_an_extent_is_read_as_a_size_only_where_it_gives_one(): void

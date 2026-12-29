@@ -1,0 +1,32 @@
+# RelaRiC - Model Kiosk Attract Loops.
+# Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
+# SPDX-License-Identifier: AGPL-3.0-or-later
+#
+# What a 3D kiosk does while nobody is in front of it (openric/relaric#68). The notations are Heratio's dropdown codes (heratio#1858).
+
+@prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix v:       <https://workspace.openric.org/vocab/model-kiosk-attract/> .
+
+v: a skos:ConceptScheme ;
+    dcterms:title "RelaRiC Model Kiosk Attract Loops"@en ;
+    dcterms:description "What a 3D kiosk does while nobody is in front of it (openric/relaric#68, heratio#1858)."@en ;
+    dcterms:issued "2026-12-29"^^xsd:date ;
+    skos:hasTopConcept v:cycle, v:turntable .
+
+v:cycle a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:notation "cycle" ;
+    skos:prefLabel "Turn each object, then move to the next"@en, "Draai elke voorwerp en gaan dan na die volgende"@af, "Girar cada objeto y pasar al siguiente"@es, "Faire tourner chaque objet, puis passer au suivant"@fr, "Rodar cada objeto e passar ao seguinte"@pt, "Jedes Objekt drehen, dann zum nächsten"@de, "Elk object draaien en dan naar het volgende"@nl ;
+    skos:scopeNote "Not a RiC-O term: how a 3D kiosk behaves, as Heratio's ahg-3d-model does (heratio#1858)."@en ;
+    skos:definition "Each object on the playlist turns for its time, then the next is shown."@en .
+
+v:turntable a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:notation "turntable" ;
+    skos:prefLabel "Keep turning the current object"@en, "Hou aan om die huidige voorwerp te draai"@af, "Seguir girando el objeto actual"@es, "Continuer à faire tourner l'objet actuel"@fr, "Continuar a rodar o objeto atual"@pt, "Das aktuelle Objekt weiter drehen"@de, "Het huidige object blijven draaien"@nl ;
+    skos:scopeNote "Not a RiC-O term: how a 3D kiosk behaves, as Heratio's ahg-3d-model does (heratio#1858)."@en ;
+    skos:definition "The object shown keeps turning until a visitor moves to another."@en .

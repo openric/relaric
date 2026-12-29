@@ -15,6 +15,7 @@
     $motion = \App\Files\ModelViews::motion($settings, $presentationMode ?? null);
     $arLink = $instantiation ? app(\App\Files\ModelViews::class)->arLink($instantiation, $settings) : null;
     $xrLink = $instantiation && $settings['xr_enabled'] && \App\Support\Modules::on('3d') ? route('discover.models.xr', $instantiation) : null;
+    $windowLink = $instantiation && ! $embed && $settings['kiosk_window_enabled'] && \App\Support\Modules::on('3d') ? route('discover.models.window', $instantiation) : null;
     $stageHeight = $embed ? '100vh' : 'min(60vh, 30rem)';
     $texts = ['Play' => __('Play'), 'Pause' => __('Pause'), 'for everyone' => __('for everyone'), 'Delete' => __('Delete'), 'No saved views yet' => __('No saved views yet'),
         'Delete this saved view?' => __('Delete this saved view?'), 'Name this view' => __('Name this view'), 'Link copied' => __('Link copied'),
@@ -59,6 +60,8 @@
             @if($xrLink)<a href="{{ $xrLink }}" data-ahg-3d-xr hidden>{{ __('View in headset') }}</a>@endif
         </div>
     @endif
+    {{-- Window mode (openric/relaric#68): full screen, the view following the visitor's head with their permission. --}}
+    @if($windowLink)<p class="ahg-3d-window"><a href="{{ $windowLink }}">{{ __('Window mode') }}</a></p>@endif
     @unless($embed)
         <p class="meta" style="margin-top: .25rem">{{ __('Drag to turn the model, pinch or scroll to zoom. On a keyboard, select the model, then use the arrow keys.') }}</p>
     @endunless

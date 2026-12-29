@@ -43,7 +43,12 @@
     @include('description._model', ['src' => $url($reference ?? $master), 'alt' => $alt, 'instantiation' => $instantiation, 'fileRoute' => $fileRoute, 'public' => $fileRoute === 'discover.file'])
 @elseif($kind === 'splat')
     @include('description._splat', ['src' => $url($master), 'alt' => $alt, 'extension' => $extension($master)])
-    @if(\App\Support\Modules::on('3d') && app(\App\Files\ModelViews::class)->settings($instantiation)['xr_enabled'])
+    @php $splatSettings = \App\Support\Modules::on('3d') ? app(\App\Files\ModelViews::class)->settings($instantiation) : null; @endphp
+    @if($splatSettings && $splatSettings['kiosk_window_enabled'])
+        {{-- Window mode (openric/relaric#68): full screen, the view following the visitor's head with their permission. --}}
+        <p class="ahg-3d-window"><a href="{{ route('discover.models.window', $instantiation) }}">{{ __('Window mode') }}</a></p>
+    @endif
+    @if($splatSettings && $splatSettings['xr_enabled'])
         {{-- View in headset (openric/relaric#70), shown only where the browser reports WebXR. --}}
         <div class="ahg-3d-presentation-bar" data-ahg-3d-presentation data-stage="" data-config="{}" hidden role="group" aria-label="{{ __('3D presentation') }}">
             <a href="{{ route('discover.models.xr', $instantiation) }}" data-ahg-3d-xr hidden>{{ __('View in headset') }}</a>

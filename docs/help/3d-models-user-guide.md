@@ -65,6 +65,19 @@ In the browser of a WebXR headset, such as Meta Quest or Apple Vision Pro, a 3D 
 
 Its size comes from the measurements in the description: the instantiation's **Carrier extent** first, else the record's **Extent and medium**, written as, for example, `1 box, 32 x 20 x 11 cm` or `H 32 x W 20 x D 11 cm` (height, width, depth). A count of boxes or files is not taken as a size. With no size there, it is shown at the scale stored in the model file, and the page says so. **Offer View in headset** and how many times **Enlarge** makes it are in the Presentation settings. The public see only published models; staff see their own.
 
+## Window mode and 3D kiosks
+
+**Window mode** opens a model or splat full screen from its record. Visitors can turn on head tracking, and the browser's camera then follows their head: the view shifts as they move, as if the screen were a window and the object stood just in front of it. The camera picture is used only in the browser to find the visitor's eyes. Nothing is recorded, stored or sent, and the page is not allowed to connect to any site but RelaRiC's own. Tracking stops when nobody has been in front of the screen for the set number of seconds, and the next visitor is asked again. With no camera, or if the visitor says no, a mouse or a finger moves the view instead. **Offer window mode** and the screen calibration (screen width and height, viewing distance, camera field of view) are in a model's Window mode settings, or in the institution's defaults.
+
+A **3D kiosk** is a screen in a reading room or exhibition that plays a list of models and splats in turn. Staff who manage the institution set kiosks up under **3D kiosks**:
+
+1. Give the kiosk a name and measure its screen. The values start from the institution's window-mode defaults.
+2. Choose its idle attract loop (turn each object and move to the next, or keep turning the current one), the seconds for each object, and the seconds before tracking stops.
+3. Add 3D models and Gaussian splats to its playlist and put them in order.
+4. Open the kiosk address shown on its page, full screen, in the kiosk's browser.
+
+A kiosk plays only published objects. An object that is withdrawn or made private leaves the kiosk at once. A kiosk that is not active has no page.
+
 ## Hotspots
 
 A hotspot is a labelled point on the model: an annotation, a fact, a link, damage, or a detail worth a close look. On the model's page, click **Click on the model to choose the point**, click the point, give the title and a description in a language, and **Place the hotspot**. Open a hotspot to write it in another language, change its kind, colour or link, or delete it.

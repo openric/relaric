@@ -40,7 +40,10 @@ class ModelViews
         'presentation_mode' => 'standard', 'float_height_px' => 24, 'float_period_s' => 6.0, 'float_rotation_dps' => 12.0, 'float_shadow' => true,
         'float_shadow_strength' => 0.45, 'scroll_behaviour' => 'scale_forward', 'scroll_start_scale' => 0.6, 'ar_qr_enabled' => true,
         // Immersive headset mode (openric/relaric#70), Heratio's seed values (heratio#1860).
-        'xr_enabled' => true, 'xr_enlarge_factor' => 3.0];
+        'xr_enabled' => true, 'xr_enlarge_factor' => 3.0,
+        // Window mode for one object (openric/relaric#68), Heratio's seed values (heratio#1858).
+        'kiosk_window_enabled' => true, 'kiosk_screen_width_cm' => 60.0, 'kiosk_screen_height_cm' => 34.0, 'kiosk_distance_cm' => 70.0, 'kiosk_camera_fov_deg' => 60.0,
+        'kiosk_presence_timeout_s' => 10];
 
     /** The settings kept as a concept, by column, with the key and scheme they are given as. */
     public const CONCEPT_FIELDS = ['ar_placement_id' => ['ar_placement', self::AR_PLACEMENTS], 'presentation_mode_id' => ['presentation_mode', self::PRESENTATION_MODES],
@@ -57,8 +60,20 @@ class ModelViews
     /** The settings the viewer is given for this model. */
     public function settings(Instantiation $instantiation): array
     {
+        return $this->layered([ModelViewerDefault::find($instantiation->institution_id), ModelSetting::find($instantiation->id)]);
+    }
+
+    /** The settings an institution's defaults give, for what is not one model's own (a kiosk's starting calibration, openric/relaric#68). */
+    public function institutionSettings(string $institutionId): array
+    {
+        return $this->layered([ModelViewerDefault::find($institutionId)]);
+    }
+
+    /** Heratio's defaults overlaid by each row in turn. */
+    private function layered(array $rows): array
+    {
         $out = self::DEFAULTS;
-        foreach ([ModelViewerDefault::find($instantiation->institution_id), ModelSetting::find($instantiation->id)] as $row) {
+        foreach ($rows as $row) {
             foreach ($row ? ModelViewerDefault::FIELDS : [] as $field) {
                 if ($row->$field !== null) {
                     [$key] = self::CONCEPT_FIELDS[$field] ?? [$field];
@@ -110,7 +125,10 @@ class ModelViews
             'float_height_px' => ['nullable', 'integer', 'between:0,120'], 'float_period_s' => ['nullable', 'numeric', 'between:2,30'],
             'float_rotation_dps' => ['nullable', 'numeric', 'between:0,90'], 'float_shadow' => ['nullable', 'boolean'], 'float_shadow_strength' => ['nullable', 'numeric', 'between:0,1'],
             'scroll_start_scale' => ['nullable', 'numeric', 'between:0.2,1'], 'ar_qr_enabled' => ['nullable', 'boolean'],
-            'xr_enabled' => ['nullable', 'boolean'], 'xr_enlarge_factor' => ['nullable', 'numeric', 'between:1.5,20']]
+            'xr_enabled' => ['nullable', 'boolean'], 'xr_enlarge_factor' => ['nullable', 'numeric', 'between:1.5,20'],
+            'kiosk_window_enabled' => ['nullable', 'boolean'], 'kiosk_screen_width_cm' => ['nullable', 'numeric', 'between:10,1000'],
+            'kiosk_screen_height_cm' => ['nullable', 'numeric', 'between:10,1000'], 'kiosk_distance_cm' => ['nullable', 'numeric', 'between:20,500'],
+            'kiosk_camera_fov_deg' => ['nullable', 'numeric', 'between:30,120'], 'kiosk_presence_timeout_s' => ['nullable', 'integer', 'between:3,120']]
             + collect(self::CONCEPT_FIELDS)->mapWithKeys(fn ($c) => [$c[0] => ['nullable', 'string',
                 fn ($a, $v, $fail) => Concept::current()->where('iri', $c[1].$v)->exists() || $fail(__('Choose a kind from the list.'))]])->all();
     }

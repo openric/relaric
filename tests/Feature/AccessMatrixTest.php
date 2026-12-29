@@ -45,6 +45,7 @@ use App\Discovery\Lens\LensDefinition;
 use App\Discovery\Lens\Lenses;
 use App\Display\Displays;
 use App\Dois\RecordDois;
+use App\Files\ModelKiosks;
 use App\Fixity\Fixity;
 use App\Heritage\Endangered;
 use App\Iiif\CuratedCollections;
@@ -82,6 +83,8 @@ use App\Models\LanguageFinding;
 use App\Models\MigrationPathway;
 use App\Models\ModelBookmark;
 use App\Models\ModelHotspot;
+use App\Models\ModelKiosk;
+use App\Models\ModelKioskItem;
 use App\Models\NormalisationRule;
 use App\Models\OfflineCatalogue;
 use App\Models\OfflineCatalogueShare;
@@ -566,6 +569,14 @@ class AccessMatrixTest extends TestCase
             'type_id' => Concept::where('iri', Vocab::BASE.'hotspot-type/annotation')->value('id'), 'position_x' => 0, 'position_y' => 0, 'position_z' => 0]),
             ModelBookmark::create(['institution_id' => $institution->id, 'instantiation_id' => $this->objects['Instantiation']->id, 'user_id' => $admin->id,
                 'name' => 'Front', 'camera_orbit' => '0deg 75deg 105%'])]);
+        // #68: a 3D kiosk with the scan on its playlist.
+        $make('3d kiosk', function () use ($institution, $admin) {
+            $kiosk = ModelKiosk::create(['institution_id' => $institution->id, 'name' => 'Foyer', 'screen_width_cm' => 60, 'screen_height_cm' => 34, 'viewing_distance_cm' => 70,
+                'camera_fov_deg' => 60, 'attract_mode_id' => Concept::where('iri', ModelKiosks::ATTRACT_MODES.'cycle')->value('id'), 'item_seconds' => 20, 'presence_timeout_s' => 10,
+                'created_by_id' => $admin->id]);
+
+            return [$kiosk, ModelKioskItem::create(['kiosk_id' => $kiosk->id, 'instantiation_id' => $this->objects['Instantiation']->id, 'position' => 10])];
+        });
         // Phase 11c: an offline catalogue and a link to it.
         $make('offline catalogue', function () use ($institution, $admin) {
             $catalogue = OfflineCatalogue::create(['institution_id' => $institution->id, 'user_id' => $admin->id, 'title' => 'Everything',
