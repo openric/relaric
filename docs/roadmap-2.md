@@ -87,6 +87,7 @@ The rule "anything an installation already uses stays on" holds: no institution 
 What `relaric-2` builds is listed in section 2. Beyond it, and not in 2.0.0:
 
 - **GLAM and DAM, in releases after 2.0.0** (Dr Johan Pieterse, 23 December 2026). The gallery, library, museum and digital asset management parts are to be added in later releases, copied from Heratio as the archives functions were, each on RiC with its own module switch. This takes up the rest of phase 21 (parked on 9 November 2026). Each GLAM or DAM release gets its own plan and approval.
+  All four stay in RelaRiC, on these dates (Dr Johan Pieterse, 29 December 2026, [#79](https://github.com/openric/relaric/issues/79)); loans and the Spectrum procedures come with the museum, artwork requests and exhibitions with the gallery, BIBFRAME and FRBR with the library.
   One part per minor release, two months apart, starting with DAM (Dr Johan Pieterse, 24 December 2026). Each has a [milestone](https://github.com/openric/relaric/milestones) with its date:
 
   | Release | Part | Issue | Planned |
