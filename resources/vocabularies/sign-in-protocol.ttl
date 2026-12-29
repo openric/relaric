@@ -1,0 +1,30 @@
+# RelaRiC - Sign-in Protocols.
+# Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
+# SPDX-License-Identifier: AGPL-3.0-or-later
+#
+# How RelaRiC talks to an institution's identity provider: OpenID Connect (roadmap phase 12b) or SAML 2.0 (openric/relaric#75).
+
+@prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix v:       <https://workspace.openric.org/vocab/sign-in-protocol/> .
+
+v: a skos:ConceptScheme ;
+    dcterms:title "RelaRiC Sign-in Protocols"@en ;
+    dcterms:description "How RelaRiC talks to an institution's identity provider."@en ;
+    dcterms:issued "2026-12-29"^^xsd:date ;
+    skos:hasTopConcept v:oidc, v:saml .
+
+v:oidc a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "OpenID Connect"@en, "OpenID Connect"@af, "OpenID Connect"@es, "OpenID Connect"@fr, "OpenID Connect"@pt, "OpenID Connect"@de, "OpenID Connect"@nl ;
+    skos:scopeNote "Not a RiC-O term: kept with the institution's sign-in settings."@en ;
+    skos:definition "Microsoft Entra ID, Google Workspace, Keycloak and other OpenID Connect providers, by the authorisation code flow with PKCE."@en .
+
+v:saml a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "SAML 2.0"@en, "SAML 2.0"@af, "SAML 2.0"@es, "SAML 2.0"@fr, "SAML 2.0"@pt, "SAML 2.0"@de, "SAML 2.0"@nl ;
+    skos:scopeNote "Not a RiC-O term: kept with the institution's sign-in settings."@en ;
+    skos:definition "A SAML 2.0 identity provider, such as the SAFIRE federation hub or a Shibboleth identity provider, by the web browser single sign-on profile."@en .

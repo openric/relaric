@@ -18,10 +18,13 @@ use App\Support\HostInstitution;
 use App\Support\Vocab;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
+use Illuminate\Http\Response;
 use Illuminate\Support\Facades\Auth;
 use Illuminate\Validation\ValidationException;
 use Illuminate\View\View;
 use Jumbojett\OpenIDConnectClientException;
+use OneLogin\Saml2\Error;
+use OneLogin\Saml2\ValidationError;
 
 class SignOnController extends Controller
 {
@@ -34,6 +37,12 @@ class SignOnController extends Controller
     public function start(Request $request, SignInProvider $provider): RedirectResponse
     {
         abort_unless($provider->is_active && $provider->institution_id === HostInstitution::for($request)?->id, 404);
+        if ($provider->isSaml()) {
+            [$url, $id] = $this->sso->samlStart($provider);
+            $request->session()->put("saml_request.{$provider->id}", $id);
+
+            return redirect()->away($url);
+        }
         try {
             $this->sso->client($provider)->authenticate();
         } catch (Redirect $redirect) {
@@ -57,6 +66,12 @@ class SignOnController extends Controller
 
             return $this->failed($e->getMessage());
         }
+
+        return $this->signedIn($request, $provider, $user);
+    }
+
+    private function signedIn(Request $request, SignInProvider $provider, ?User $user): RedirectResponse
+    {
         if ($user === null) {
             return redirect()->route('sign-in')->with('status', __('Thank you. Nobody here has an account linked to that sign-in yet, so an administrator has been asked to make one; you can sign in when it is approved.'));
         }
@@ -66,6 +81,29 @@ class SignOnController extends Controller
         AuditLog::record(Vocab::action('sign-in'), $user, null, ['provider' => $provider->label]);
 
         return redirect()->intended(route('discover.home'));
+    }
+
+    /** The identity provider posts its SAML answer here (openric/relaric#75). */
+    public function samlAnswer(Request $request, SignInProvider $provider): RedirectResponse
+    {
+        abort_unless($provider->isSaml() && $provider->institution_id === HostInstitution::for($request)?->id, 404);
+        try {
+            $user = $this->sso->samlFinish($provider, $request->session()->pull("saml_request.{$provider->id}"), (string) $request->input('SAMLResponse'));
+        } catch (AccountException|Error|ValidationError $e) {
+            AuditLog::record(Vocab::action('sign-in-failed'), null, null, ['provider' => $provider->label, 'reason' => mb_substr($e->getMessage(), 0, 500)], null, $provider->institution_id);
+
+            return $this->failed($e->getMessage());
+        }
+
+        return $this->signedIn($request, $provider, $user);
+    }
+
+    /** This installation's SAML metadata, for the institution to register with its identity provider or federation. */
+    public function samlMetadata(Request $request, SignInProvider $provider): Response
+    {
+        abort_unless($provider->isSaml() && $provider->institution_id === HostInstitution::for($request)?->id, 404);
+
+        return response($this->sso->samlMetadata($provider), 200, ['Content-Type' => 'application/samlmetadata+xml']);
     }
 
     public function challenge(Request $request): View|RedirectResponse

@@ -20,6 +20,7 @@
         "laravel/tinker": "^3.0",
         "lbuchs/webauthn": "^2.2",
         "ml/json-ld": "^1.2",
+        "onelogin/php-saml": "^4.6",
         "opis/json-schema": "^2.4",
         "phpoffice/phpspreadsheet": "^5.10",
         "phpoffice/phpword": "^1.4",
@@ -92,6 +93,11 @@
         "allow-plugins": {
             "pestphp/pest-plugin": true,
             "php-http/discovery": true
+        },
+        "audit": {
+            "ignore": {
+                "GHSA-c6f7-963g-57x7": "xmlseclibs 4.0.2 under onelogin/php-saml 4.6 (openric/relaric#75): no fixed 4.x release on 29 December 2026. RelaRiC refuses any SAML answer carrying a KeyValue, or larger than 256 KB, before an XML library reads it (App\\Accounts\\SingleSignOn::samlGuard). Remove this line when php-saml allows xmlseclibs 5.0.3 or later."
+            }
         }
     },
     "minimum-stability": "stable",

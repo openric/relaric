@@ -51,3 +51,13 @@ An institution that has its own identity provider, such as Microsoft Entra ID, G
 Choose **how a sign-in finds its account**: by verified e-mail, which links an existing account the first time it signs in; or by the provider's subject, which links only accounts approved from a request. A sign-in that matches no account can become a request for one.
 
 Roles can follow the provider: name the claim that holds them, such as `roles`, and which role each value gives. Roles are added at each sign-in, never taken away.
+
+### SAML 2.0, for SAFIRE and Shibboleth
+
+From 2.0.0 an identity provider can also speak SAML 2.0, which is what SAFIRE, the South African identity federation, and other Shibboleth federations use. Choose **SAML 2.0** as the protocol and paste the identity provider's metadata (XML): for SAFIRE, the metadata of the SAFIRE hub; for a single Shibboleth identity provider, its own. RelaRiC reads the provider's entity ID, its single sign-on address and its signing certificate from it. If the metadata names more than one identity provider, give the entity ID to use.
+
+Once the provider is saved, its settings show this installation's own metadata address. Register that with the identity provider or the federation; it names the address the provider sends people back to.
+
+By default a SAML sign-in is known by its NameID, finds its e-mail in `mail` and its name in `displayName`. Federations usually send a NameID that changes at every sign-in, so set **Attribute naming the person** to `eduPersonPrincipalName` (or another stable attribute the provider releases). Roles can come from an attribute such as `eduPersonEntitlement` or `eduPersonAffiliation`, mapped as for OpenID Connect. Attributes can be named by their names or their `urn:oid:` forms.
+
+RelaRiC accepts only assertions signed with the certificate in the metadata, meant for this installation, answering the sign-in this browser started, and once. When the provider changes its certificate, paste its new metadata. RelaRiC does not sign its requests and does not take encrypted assertions; SAFIRE and Shibboleth accept that.

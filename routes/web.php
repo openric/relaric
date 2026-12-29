@@ -170,6 +170,8 @@ foreach (['place', 'vocabulary', 'concept', 'other', 'match', 'agent', 'apiKey',
     Route::pattern($parameter, '[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}');
 }
 
+// This installation's SAML metadata for one identity provider, public so that a federation can read it (openric/relaric#75).
+Route::get('/sign-in/provider/{provider}/saml/metadata', [SignOnController::class, 'samlMetadata'])->whereUuid('provider')->middleware('throttle:30,1')->name('sso.saml.metadata');
 Route::get('/vocab/{scheme}.ttl', [VocabularyController::class, 'turtleFile'])->where('scheme', '[a-z-]+')->name('vocab.turtle');
 Route::get('/vocab/{scheme}', [VocabularyController::class, 'scheme'])->where('scheme', '[a-z-]+')->name('vocab.scheme');
 Route::get('/vocab/{scheme}/{notation}', [VocabularyController::class, 'concept'])->where(['scheme' => '[a-z-]+', 'notation' => '[a-z0-9-]+'])->name('vocab.concept');
@@ -438,6 +440,9 @@ Route::middleware('guest')->group(function () {
     // Single sign-on through the institution's identity provider, and the second factor after a password (roadmap phase 12b).
     Route::get('/sign-in/provider/{provider}', [SignOnController::class, 'start'])->whereUuid('provider')->middleware('throttle:sign-in')->name('sso.start');
     Route::get('/sign-in/provider/{provider}/callback', [SignOnController::class, 'callback'])->whereUuid('provider')->middleware('throttle:sign-in')->name('sso.callback');
+    // SAML 2.0 (openric/relaric#75): the identity provider posts its answer here from its own site, so it carries no CSRF
+    // token; the answer is checked instead by its signature and by the request ID kept in this browser's session.
+    Route::post('/sign-in/provider/{provider}/saml', [SignOnController::class, 'samlAnswer'])->whereUuid('provider')->withoutMiddleware(PreventRequestForgery::class)->middleware('throttle:sign-in')->name('sso.saml.acs');
     Route::get('/sign-in/two-factor', [SignOnController::class, 'challenge'])->name('two-factor.challenge');
     Route::post('/sign-in/two-factor', [SignOnController::class, 'verify'])->middleware('throttle:sign-in')->name('two-factor.verify');
     // A passkey or security key as the second factor (openric/relaric#41).

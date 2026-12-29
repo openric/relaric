@@ -82,8 +82,8 @@ class TwoFactorController extends Controller
         $institution = $request->user()->institution;
 
         return view('sign-in-settings.index', ['institution' => $institution, 'policy' => $this->twoFactor->policy($institution),
-            'policies' => Concept::choices(Vocab::BASE.'two-factor-policy/')->get(), 'matches' => Concept::choices(Vocab::BASE.'sign-in-match/')->get(),
-            'providers' => SignInProvider::where('institution_id', $institution->id)->with('match')->orderBy('label')->get(),
+            'policies' => Concept::choices(Vocab::BASE.'two-factor-policy/')->get(), 'matches' => Concept::choices(Vocab::BASE.'sign-in-match/')->get(), 'protocols' => Concept::choices(Vocab::BASE.'sign-in-protocol/')->get(),
+            'providers' => SignInProvider::where('institution_id', $institution->id)->with('match', 'protocol')->orderBy('label')->get(),
             'roles' => Role::where('institution_id', $institution->id)->where('is_system', false)->get()]);
     }
 

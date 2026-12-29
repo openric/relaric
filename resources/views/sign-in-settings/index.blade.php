@@ -15,6 +15,7 @@
         <button type="submit">{{ __('Save') }}</button></form>
     <h2>{{ __('Identity providers') }}</h2>
     <p>{{ __('Signing in with the institution\'s own accounts, by OpenID Connect: Microsoft Entra ID, Google Workspace, Keycloak and others. Register RelaRiC with the provider, with this redirect address for each provider: :url', ['url' => url('/sign-in/provider/<id>/callback')]) }}</p>
+    <p>{{ __('Or by SAML 2.0, for SAFIRE and other Shibboleth federations: paste the identity provider\'s metadata, then register RelaRiC with the metadata address shown under the provider once it is saved.') }}</p>
     <p>{{ __('A sign-in that matches no account becomes a request for one, which an administrator approves under Users, Requests; its account then signs in with the provider.') }}</p>
     @foreach($providers as $p)
         <details><summary>{{ $p->label }} · <code>{{ $p->issuer_url }}</code>@unless($p->is_active) · <strong>{{ __('off') }}</strong>@endunless</summary>
