@@ -8,6 +8,7 @@
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
+use App\Vocabulary\SkosImporter;
 use Illuminate\Database\Migrations\Migration;
 use Illuminate\Database\Schema\Blueprint;
 use Illuminate\Support\Facades\Schema;
@@ -16,6 +17,7 @@ return new class extends Migration
 {
     public function up(): void
     {
+        app(SkosImporter::class)->import(file_get_contents(resource_path('vocabularies/sign-in-protocol.ttl')));
         Schema::table('sign_in_providers', function (Blueprint $table) {
             $table->foreignUuid('protocol_id')->nullable()->constrained('concepts')->restrictOnDelete();
             $table->text('issuer_url')->nullable()->change();
