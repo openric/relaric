@@ -472,9 +472,9 @@ class ContextualLensTest extends TestCase
         $this->get(self::SITE.'/discover/lenses/'.$lens->id.'?as=table')->assertOk()->assertDontSee('Council minutes')->assertDontSee($this->e['minutes']->id)->assertSee('Council meetings');
         $this->assertSame(2, LensExecution::where('is_public', true)->count());
 
+        // Supported since 2.0.0 (#78): an empty RELARIC_MODULES leaves lenses on.
         config(['workspace.modules' => '']);
-        $this->get(self::SITE.'/discover/lenses')->assertNotFound();
-        $this->actingAs($this->editor)->get(route('lenses.index'))->assertNotFound();
+        $this->get(self::SITE.'/discover/lenses')->assertOk();
     }
 
     public function test_the_catalogue_leads_to_the_public_lenses_and_a_search_finds_them_by_title(): void
@@ -491,8 +491,7 @@ class ContextualLensTest extends TestCase
             $this->get(self::SITE.'/discover?'.$other)->assertOk()->assertDontSee($shown);
         }
         config(['workspace.modules' => '']);
-        $this->get(self::SITE.'/discover?q=minutes')->assertOk()->assertDontSee($shown);
-        $this->get(self::SITE.'/discover')->assertOk()->assertDontSee('Contextual lenses (CDKR)');
+        $this->get(self::SITE.'/discover?q=minutes')->assertOk()->assertSee($shown);
     }
 
     public function test_the_record_and_its_graph_offer_a_lens_to_start_from(): void

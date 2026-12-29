@@ -26,3 +26,7 @@ An installation that never switched the shop on has no orders, and no file is wr
 **Reproductions are not affected.** Researchers still ask for copies, staff still price them, ask for payment, record it and deliver the copies, as described under [Reproductions](reproduction-requests). Their amounts are now always in the institution's currency (Settings), which is what they used before unless the shop had its own.
 
 **Remove `shop` from `RELARIC_MODULES`** in the environment file after the upgrade. A name RelaRiC does not know is ignored, so leaving it does no harm.
+
+## Lenses, intake and offline catalogues are always on
+
+These three were Preview modules until 2.0.0. They are now part of every installation, so **Manage, Lenses**, **Intake** and the offline catalogues appear in the menus even where `RELARIC_MODULES` did not name them. Nothing new happens by itself: no lens exists until someone makes one, no folder is watched until an administrator adds it, and no offline catalogue is built until someone asks for one. The names `lenses`, `intake` and `offline-catalogues` can stay in `RELARIC_MODULES` or be removed; they are ignored.

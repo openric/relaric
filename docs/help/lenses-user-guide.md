@@ -11,7 +11,7 @@ A search finds records by their words. A lens finds what is connected: start fro
 
 A lens changes nothing in the catalogue. It shows each reader only what they may read, whoever made it.
 
-Lenses are a Preview module, off unless the installation switches it on. Where the menu has no **Manage, Lenses**, the installation has not switched it on (`RELARIC_MODULES`, the name is `lenses`).
+Lenses are part of every installation since 2.0.0. Before 2.0.0 they were a Preview module, switched on with `lenses` in `RELARIC_MODULES`.
 
 ## Making one
 

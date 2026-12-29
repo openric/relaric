@@ -13,7 +13,10 @@ use Illuminate\Support\Str;
 
 final class Modules
 {
-    /** Each experimental module and the route names that belong to it. */
+    /**
+     * Each experimental module and the route names that belong to it. Lenses, intake and offline catalogues moved to
+     * the supported core in 2.0.0 (#78, approved by Dr Johan Pieterse on 29 December 2026).
+     */
     public const EXPERIMENTAL = [
         'research' => ['research.*', 'reading-room.*', 'registrations.*', 'register', 'register.*'],
         'repatriation' => ['repatriation.*', 'discover.repatriation*'],
@@ -25,12 +28,9 @@ final class Modules
         // The DataCite account is kept with the research services' settings, which DOIs need without the rest of research.
         'dois' => ['dois.*', 'research.services.*', 'records.doi', 'records.funding.*'],
         '3d' => ['models.*', 'discover.models*', 'iiif.model3d'],
-        'offline-catalogues' => ['offline-catalogues.*'],
         'webhooks' => ['webhooks.*'],
-        'intake' => ['intake.*', 'api.intake'],
         'dashboards' => ['dashboards*'],
         'articles' => ['site.article*', 'site.comments*', 'site.attachments*', 'site.images*', 'site.links*'],
-        'lenses' => ['lenses.*', 'discover.lenses*'],
         'iiif-extras' => ['iiif-collections.*', 'iiif-workspaces.*', 'iiif-validation.*'],
     ];
 

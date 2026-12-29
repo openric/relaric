@@ -64,8 +64,8 @@ class ModulesTest extends TestCase
 
     public function test_a_module_named_or_all_is_offered(): void
     {
-        config(['workspace.modules' => 'lenses, Webhooks']);
-        $this->assertSame(['webhooks', 'lenses'], Modules::enabled());
+        config(['workspace.modules' => 'dashboards, Webhooks']);
+        $this->assertSame(['webhooks', 'dashboards'], Modules::enabled());
         $this->actingAs($this->admin)->get(route('webhooks.index'))->assertOk();
         $this->actingAs($this->admin)->get(route('reading-room.desk'))->assertNotFound();
 

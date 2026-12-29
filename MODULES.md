@@ -20,6 +20,9 @@ Turning an experimental module off hides it; it never deletes what was made with
 | Public catalogue | Search, records, authority records, places, activities, ways in by theme, place, people, kind and time, the OAI-PMH and OpenRiC API, ResourceSync, sitemaps, static pages and landing pages, the accessibility statement |
 | Privacy and jurisdiction | Privacy, security clearance, and the jurisdiction packs an institution chooses in Settings |
 | Preservation | The object store (OCFL), fixity, PREMIS events, file formats, packages |
+| Contextual lenses | Chosen relations followed from a starting point, limited to a period or a place where asked, the result kept, shown as a graph, table, inventory, timeline or map, and frozen to be cited (phase 28; supported since 2.0.0, #78) |
+| Intake | Watched folders and FTP drops into accessions (phase 22a; supported since 2.0.0, #78). Each folder is set up by an administrator; nothing is watched until one is |
+| Offline catalogues | Offline catalogues for a unit and everything inside it (phase 11c; supported since 2.0.0, #78) |
 | Administration | Accounts, roles, sign-in settings and two-factor, email, the audit log, operations and monitoring (`/metrics`), display, the dropdown manager, own fields and form templates, label templates, settings |
 
 ## Preview, off unless named
@@ -37,12 +40,9 @@ An address of a module that is not offered answers 404, as if it did not exist. 
 | `sword` | SWORD deposit (phase 15d) | Used only with Archivematica |
 | `dois` | DOIs through DataCite, a record's DOI and funding panel, and the DataCite account in the research services' settings (phase 20c) | Needs a DataCite account; test service first |
 | `3d` | 3D model settings, hotspots, saved views and the IIIF 3D manifest (phase 21, v0.0.141); a model file still shows in the viewer without it | The rest of phase 21 is parked |
-| `offline-catalogues` | Offline catalogues for a unit and everything inside it (phase 11c) | Recent; needs testing on real devices |
 | `webhooks` | Outgoing webhooks (phase 22) | An integration point an institution sets up deliberately |
-| `intake` | Watched folders and FTP drops (phase 22a) | Writes to the server's file system from outside |
 | `dashboards` | Personal dashboards | Convenience, beyond V1.0 |
 | `articles` | Articles, their attachments and comments on the public site (phase 20) | Public comments need moderation |
-| `lenses` | Contextual lenses: chosen relations followed from a starting point, limited to a period or a place where asked, the result kept, shown as a graph, table, inventory, timeline or map, and frozen to be cited (phase 28) | Recent; for a pilot, not yet used by an institution |
 | `iiif-extras` | IIIF collections, saved viewer layouts and IIIF validation (phase 14) | Beyond the manifest and viewer, which are supported |
 
 ## Deprecated
