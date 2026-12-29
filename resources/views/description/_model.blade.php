@@ -1,5 +1,5 @@
-{{-- RelaRiC - a 3D model shown in the page with model-viewer, served by the Workspace (roadmap phase 21, after Heratio's ahg-3d-model _model3d-viewer): shown as its institution and the model set it, with its hotspots in the reader's language, a turntable video where one was made, and toolbars for animations, saved views, a link to the exact view, measuring and a cross-section. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
-{{-- Needs $src (the file's URL) and $alt (what the model shows); with $instantiation, its settings, hotspots and toolbars; $embed shows the model alone. --}}
+{{-- RelaRiC - a 3D model shown in the page with model-viewer, served by the Workspace (roadmap phase 21, after Heratio's ahg-3d-model _model3d-viewer): shown as its institution and the model set it, with its hotspots in the reader's language, a turntable video where one was made, and toolbars for animations, saved views, a link to the exact view, measuring and a cross-section; floating or scroll-in, with a QR code to view it in your room (openric/relaric#66). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+{{-- Needs $src (the file's URL) and $alt (what the model shows); with $instantiation, its settings, hotspots and toolbars; $embed shows the model alone; $presentationMode overrides how it is presented. --}}
 @php
     $instantiation = $instantiation ?? null;
     $embed = $embed ?? false;
@@ -11,11 +11,16 @@
     $hotspots = $hotspots ?? ($instantiation ? app(\App\Files\ModelViews::class)->hotspots($instantiation, $mayEdit, $languages) : collect());
     $viewerId = 'm3d-'.($instantiation?->id ?? substr(md5($src), 0, 12));
     $turntable = $instantiation?->files?->first(fn ($f) => $f->use?->notation === 'access' && $f->mime_type === 'video/mp4');
+    // Floating presentation, scroll-in and View in your room by QR code (openric/relaric#66); an embed may ask for a mode.
+    $motion = \App\Files\ModelViews::motion($settings, $presentationMode ?? null);
+    $arLink = $instantiation ? app(\App\Files\ModelViews::class)->arLink($instantiation, $settings) : null;
+    $stageHeight = $embed ? '100vh' : 'min(60vh, 30rem)';
     $texts = ['Play' => __('Play'), 'Pause' => __('Pause'), 'for everyone' => __('for everyone'), 'Delete' => __('Delete'), 'No saved views yet' => __('No saved views yet'),
         'Delete this saved view?' => __('Delete this saved view?'), 'Name this view' => __('Name this view'), 'Link copied' => __('Link copied'),
         'Link to this view' => __('Link to this view'), 'Copy this link' => __('Copy this link')];
 @endphp
 <div class="model3d" @if($instantiation && \App\Support\Modules::on('3d')) data-model="{{ $instantiation->id }}" data-bookmarks="{{ route('models.bookmarks', $instantiation) }}" @endif data-text="{{ json_encode($texts) }}">
+    <div id="{{ $viewerId }}-stage" class="model3d-stage" style="width: 100%; max-width: {{ $embed ? 'none' : '48rem' }}; height: {{ $stageHeight }}">
     <model-viewer id="{{ $viewerId }}" src="{{ $src }}" alt="{{ $alt }}" camera-controls touch-action="pan-y" loading="lazy"
         @if($settings['auto_rotate']) auto-rotate rotation-per-second="{{ (int) $settings['rotation_speed'] }}deg" @endif
         camera-orbit="{{ $settings['camera_orbit'] }}" @if($settings['min_camera_orbit']) min-camera-orbit="{{ $settings['min_camera_orbit'] }}" @endif
@@ -25,7 +30,7 @@
         @if($settings['ar_enabled']) ar ar-modes="webxr scene-viewer" ar-placement="{{ $settings['ar_placement'] }}" ar-scale="{{ $settings['ar_fixed_scale'] ? 'fixed' : 'auto' }}" @endif
         data-measure-prompt-first="{{ __('Click the first point on the model') }}" data-measure-prompt-second="{{ __('Click the second point') }}"
         data-measure-miss="{{ __('No surface of the model there; try again') }}" data-measure-result="{{ __('Distance:') }}"
-        style="display: block; width: 100%; max-width: {{ $embed ? 'none' : '48rem' }}; height: {{ $embed ? '100vh' : 'min(60vh, 30rem)' }}; background: {{ $settings['background_color'] }}; border: 1px solid var(--line, #ccc)">
+        style="display: block; width: 100%; height: 100%; background: {{ $settings['background_color'] }}; border: 1px solid var(--line, #ccc)">
         @foreach($hotspots as $i => ['hotspot' => $h, 'text' => $t])
             <button class="model3d-hotspot" slot="hotspot-{{ $i }}" data-position="{{ $h->dataPosition() }}" data-normal="{{ $h->dataNormal() }}"
                 style="border: 2px solid #fff; border-radius: 50%; width: 1.4rem; height: 1.4rem; background: {{ $h->color }}; color: #fff; font-size: .75rem; cursor: pointer"
@@ -34,6 +39,24 @@
         <p slot="poster" style="color: #262626; background: #fff; padding: 1rem; margin: 0">{{ __('Loading the 3D model...') }}</p>
         @if($settings['ar_enabled'])<button slot="ar-button" type="button" style="position: absolute; bottom: 1rem; left: 1rem">{{ __('View in your room') }}</button>@endif
     </model-viewer>
+    </div>
+    @if($motion['mode'] !== 'standard' || $arLink)
+        <div class="ahg-3d-presentation-bar" data-ahg-3d-presentation data-stage="{{ $viewerId }}-stage" data-config="{{ json_encode($motion) }}" hidden role="group" aria-label="{{ __('3D presentation') }}">
+            @if($motion['mode'] === 'float')
+                <button type="button" data-ahg-3d-pause aria-pressed="false" hidden data-pause="{{ __('Pause motion') }}" data-play="{{ __('Play motion') }}"><span data-label>{{ __('Pause motion') }}</span></button>
+            @endif
+            @if($arLink)
+                <button type="button" data-ahg-3d-qr hidden aria-haspopup="dialog">{{ __('View in your room') }}</button>
+                <dialog class="ahg-3d-qr-dialog" aria-labelledby="{{ $viewerId }}-qr-title">
+                    <h2 id="{{ $viewerId }}-qr-title" style="font-size: 1.1rem">{{ __('View in your room') }}</h2>
+                    <p>{{ __('Scan this code with your phone camera. The model opens on your phone, ready to place in your room with augmented reality.') }}</p>
+                    <img src="{{ \App\Files\ModelViews::qr($arLink) }}" alt="{{ __('QR code that opens this 3D model in augmented reality on a phone') }}" width="220" height="220">
+                    <p class="meta" style="overflow-wrap: anywhere">{{ $arLink }}</p>
+                    <button type="button" data-close>{{ __('Close') }}</button>
+                </dialog>
+            @endif
+        </div>
+    @endif
     @unless($embed)
         <p class="meta" style="margin-top: .25rem">{{ __('Drag to turn the model, pinch or scroll to zoom. On a keyboard, select the model, then use the arrow keys.') }}</p>
     @endunless
@@ -91,4 +114,6 @@
     <script src="{{ asset('vendor/openric/model3d/tools.js') }}" defer></script>
     <script src="{{ asset('vendor/openric/model3d/measure.js') }}" defer></script>
     <script src="{{ asset('vendor/openric/model3d/cross-section.js') }}" defer></script>
+    <link rel="stylesheet" href="{{ asset('vendor/openric/model3d/presentation.css') }}">
+    <script src="{{ asset('vendor/openric/model3d/presentation.js') }}" defer></script>
 @endonce

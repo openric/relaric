@@ -23,5 +23,30 @@
         <option value="">{{ __('As the default (:value)', ['value' => $placements->firstWhere('notation', $effective['ar_placement'])?->label($lang) ?? $effective['ar_placement']]) }}</option>
         @foreach($placements as $p)<option value="{{ $p->notation }}" @selected($own && $own->ar_placement_id === $p->id)>{{ $p->label($lang) }}</option>@endforeach
     </select>
+    <fieldset><legend>{{ __('Presentation') }}</legend>
+        <p class="meta">{{ __('Floating: no frame, the model rises and falls slowly and turns, with a shadow on the floor. Scroll-in: it comes forward as the reader scrolls to it. Readers who ask their device for less motion see it still, and floating models have a Pause motion button.') }}</p>
+        @foreach([['presentation_mode', __('How the model is presented'), \App\Files\ModelViews::PRESENTATION_MODES], ['scroll_behaviour', __('How it moves in scroll-in'), \App\Files\ModelViews::SCROLL_BEHAVIOURS]] as [$field, $label, $scheme])
+            @php($choices = \App\Models\Concept::choices($scheme)->get())
+            <label for="s-{{ $field }}">{{ $label }}</label>
+            <select id="s-{{ $field }}" name="{{ $field }}">
+                <option value="">{{ __('As the default (:value)', ['value' => $choices->firstWhere('notation', $effective[$field])?->label($lang) ?? $effective[$field]]) }}</option>
+                @foreach($choices as $c)<option value="{{ $c->notation }}" @selected($own && $own->{$field.'_id'} === $c->id)>{{ $c->label($lang) }}</option>@endforeach
+            </select>
+        @endforeach
+        @foreach([['float_shadow', __('Floating: a shadow on the floor')], ['ar_qr_enabled', __('On a computer, offer a QR code that opens augmented reality on a phone')]] as [$field, $label])
+            <label for="s-{{ $field }}">{{ $label }}</label>
+            <select id="s-{{ $field }}" name="{{ $field }}">
+                <option value="" @selected($own?->$field === null)>{{ __('As the default (:value)', ['value' => $effective[$field] ? __('yes') : __('no')]) }}</option>
+                <option value="1" @selected($own?->$field === true)>{{ __('Yes') }}</option>
+                <option value="0" @selected($own?->$field === false)>{{ __('No') }}</option>
+            </select>
+        @endforeach
+        @foreach([['float_height_px', __('Floating: how high it rises, in pixels (0 to 120)')], ['float_period_s', __('Floating: seconds for one rise and fall (2 to 30)')],
+            ['float_rotation_dps', __('Floating: turning speed, degrees a second (0 to 90)')], ['float_shadow_strength', __('Floating: darkness of the shadow (0 to 1)')],
+            ['scroll_start_scale', __('Scroll-in: size it starts at (0.2 to 1)')]] as [$field, $label])
+            <label for="s-{{ $field }}">{{ $label }}</label>
+            <input id="s-{{ $field }}" name="{{ $field }}" type="text" inputmode="decimal" value="{{ old($field, $own?->$field) }}" placeholder="{{ $effective[$field] }}" maxlength="10">
+        @endforeach
+    </fieldset>
     <button type="submit">{{ __('Save') }}</button>
 </form>

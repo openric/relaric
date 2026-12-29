@@ -10,7 +10,7 @@ use App\Audit\Audited;
 use Illuminate\Database\Eloquent\Attributes\Fillable;
 use Illuminate\Database\Eloquent\Model;
 
-#[Fillable(['instantiation_id', 'institution_id', 'auto_rotate', 'rotation_speed', 'camera_orbit', 'min_camera_orbit', 'max_camera_orbit', 'field_of_view', 'exposure', 'shadow_intensity', 'shadow_softness', 'neutral_lighting', 'background_color', 'ar_enabled', 'ar_fixed_scale', 'ar_placement_id'])]
+#[Fillable(['instantiation_id', 'institution_id', 'auto_rotate', 'rotation_speed', 'camera_orbit', 'min_camera_orbit', 'max_camera_orbit', 'field_of_view', 'exposure', 'shadow_intensity', 'shadow_softness', 'neutral_lighting', 'background_color', 'ar_enabled', 'ar_fixed_scale', 'ar_placement_id', 'presentation_mode_id', 'float_height_px', 'float_period_s', 'float_rotation_dps', 'float_shadow', 'float_shadow_strength', 'scroll_behaviour_id', 'scroll_start_scale', 'ar_qr_enabled'])]
 class ModelSetting extends Model
 {
     use Audited;
@@ -23,6 +23,6 @@ class ModelSetting extends Model
 
     protected function casts(): array
     {
-        return ['auto_rotate' => 'boolean', 'neutral_lighting' => 'boolean', 'ar_enabled' => 'boolean', 'ar_fixed_scale' => 'boolean', 'rotation_speed' => 'integer', 'exposure' => 'float', 'shadow_intensity' => 'float', 'shadow_softness' => 'float'];
+        return ['float_shadow' => 'boolean', 'ar_qr_enabled' => 'boolean', 'float_height_px' => 'integer', 'float_period_s' => 'float', 'float_rotation_dps' => 'float', 'float_shadow_strength' => 'float', 'scroll_start_scale' => 'float', 'auto_rotate' => 'boolean', 'neutral_lighting' => 'boolean', 'ar_enabled' => 'boolean', 'ar_fixed_scale' => 'boolean', 'rotation_speed' => 'integer', 'exposure' => 'float', 'shadow_intensity' => 'float', 'shadow_softness' => 'float'];
     }
 }

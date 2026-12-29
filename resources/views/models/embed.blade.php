@@ -8,7 +8,7 @@
 </head>
 <body>
     @include('description._model', ['src' => route('discover.file', $model), 'alt' => $instantiation->described('instantiation-title', \App\Support\Vocab::languages()) ?? __('3D model'),
-        'instantiation' => $instantiation, 'hotspots' => $hotspots, 'embed' => true, 'public' => true, 'fileRoute' => 'discover.file'])
+        'instantiation' => $instantiation, 'hotspots' => $hotspots, 'embed' => true, 'public' => true, 'fileRoute' => 'discover.file', 'presentationMode' => $presentationMode ?? null])
     <p style="position:absolute;top:.25rem;right:.5rem;margin:0;font-size:.8rem"><a href="{{ route('discover.record', $instantiation->record_resource_id) }}" target="_top">{{ $institution->name }}</a></p>
 </body>
 </html>

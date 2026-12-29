@@ -10,15 +10,22 @@
 namespace App\Files;
 
 use App\Audit\AuditLog;
+use App\Exchange\ExportView;
 use App\Models\Concept;
 use App\Models\Instantiation;
+use App\Models\Institution;
 use App\Models\ModelBookmark;
 use App\Models\ModelHotspot;
 use App\Models\ModelHotspotText;
 use App\Models\ModelSetting;
 use App\Models\ModelViewerDefault;
 use App\Models\User;
+use App\Support\Modules;
 use App\Support\Vocab;
+use BaconQrCode\Renderer\Image\SvgImageBackEnd;
+use BaconQrCode\Renderer\ImageRenderer;
+use BaconQrCode\Renderer\RendererStyle\RendererStyle;
+use BaconQrCode\Writer;
 use Illuminate\Support\Collection;
 use Illuminate\Support\Facades\DB;
 use InvalidArgumentException;
@@ -28,11 +35,22 @@ class ModelViews
     /** Heratio's defaults (object_3d_model and viewer_3d_settings), where neither the institution nor the model says; but its near-white background hid a pale model, and a slate shows pale and dark ones. */
     public const DEFAULTS = ['auto_rotate' => false, 'rotation_speed' => 30, 'camera_orbit' => '0deg 75deg 105%', 'min_camera_orbit' => null, 'max_camera_orbit' => null,
         'field_of_view' => '30deg', 'exposure' => 1.0, 'shadow_intensity' => 1.0, 'shadow_softness' => 1.0, 'neutral_lighting' => true, 'background_color' => '#5b6470',
-        'ar_enabled' => false, 'ar_fixed_scale' => false, 'ar_placement' => 'floor'];
+        'ar_enabled' => false, 'ar_fixed_scale' => false, 'ar_placement' => 'floor',
+        // Floating presentation, scroll-in and View in your room by QR code (openric/relaric#66), Heratio's seed values (heratio#1856).
+        'presentation_mode' => 'standard', 'float_height_px' => 24, 'float_period_s' => 6.0, 'float_rotation_dps' => 12.0, 'float_shadow' => true,
+        'float_shadow_strength' => 0.45, 'scroll_behaviour' => 'scale_forward', 'scroll_start_scale' => 0.6, 'ar_qr_enabled' => true];
+
+    /** The settings kept as a concept, by column, with the key and scheme they are given as. */
+    public const CONCEPT_FIELDS = ['ar_placement_id' => ['ar_placement', self::AR_PLACEMENTS], 'presentation_mode_id' => ['presentation_mode', self::PRESENTATION_MODES],
+        'scroll_behaviour_id' => ['scroll_behaviour', self::SCROLL_BEHAVIOURS]];
 
     public const HOTSPOT_TYPES = Vocab::BASE.'hotspot-type/';
 
     public const AR_PLACEMENTS = Vocab::BASE.'ar-placement/';
+
+    public const PRESENTATION_MODES = Vocab::BASE.'model-presentation-mode/';
+
+    public const SCROLL_BEHAVIOURS = Vocab::BASE.'model-scroll-behaviour/';
 
     /** The settings the viewer is given for this model. */
     public function settings(Instantiation $instantiation): array
@@ -41,12 +59,41 @@ class ModelViews
         foreach ([ModelViewerDefault::find($instantiation->institution_id), ModelSetting::find($instantiation->id)] as $row) {
             foreach ($row ? ModelViewerDefault::FIELDS : [] as $field) {
                 if ($row->$field !== null) {
-                    $out[$field === 'ar_placement_id' ? 'ar_placement' : $field] = $field === 'ar_placement_id' ? Concept::find($row->$field)?->notation ?? 'floor' : $row->$field;
+                    [$key] = self::CONCEPT_FIELDS[$field] ?? [$field];
+                    $out[$key] = isset(self::CONCEPT_FIELDS[$field]) ? Concept::find($row->$field)?->notation ?? self::DEFAULTS[$key] : $row->$field;
                 }
             }
         }
 
         return $out;
+    }
+
+    /** The motion settings the presentation script is given, in a mode (openric/relaric#66, Heratio's PresentationSettings::motion). */
+    public static function motion(array $settings, ?string $mode = null): array
+    {
+        return ['mode' => $mode ?? $settings['presentation_mode'], 'height' => (int) $settings['float_height_px'], 'period' => (float) $settings['float_period_s'],
+            'rotation' => (float) $settings['float_rotation_dps'], 'shadow' => (bool) $settings['float_shadow'], 'shadowStrength' => (float) $settings['float_shadow_strength'],
+            'scroll' => $settings['scroll_behaviour'], 'startScale' => (float) $settings['scroll_start_scale']];
+    }
+
+    /**
+     * Where a phone opens this model straight into augmented reality, for the QR code shown on a computer: only where AR
+     * and the QR code are on, and the model is one the public may see, since the phone is not signed in.
+     */
+    public function arLink(Instantiation $instantiation, array $settings): ?string
+    {
+        if (! $settings['ar_enabled'] || ! $settings['ar_qr_enabled'] || ! Modules::on('3d') || $instantiation->deleted_at !== null) {
+            return null;
+        }
+        $institution = Institution::find($instantiation->institution_id);
+
+        return $institution && (new ExportView(null, false, null, $institution))->readable($instantiation->record) ? route('discover.models.ar', $instantiation) : null;
+    }
+
+    /** A QR code for a link, as an SVG data URI (as two-factor sign-in draws its code). */
+    public static function qr(string $url): string
+    {
+        return 'data:image/svg+xml;base64,'.base64_encode((new Writer(new ImageRenderer(new RendererStyle(220, 1), new SvgImageBackEnd)))->writeString($url));
     }
 
     /** Validated settings to keep, for an institution's defaults or one model; an empty value is "as the level above says". */
@@ -58,14 +105,20 @@ class ModelViews
             'max_camera_orbit' => $orbit, 'field_of_view' => ['nullable', 'regex:/^\d{1,3}(\.\d+)?deg$/'], 'exposure' => ['nullable', 'numeric', 'between:0,5'],
             'shadow_intensity' => ['nullable', 'numeric', 'between:0,5'], 'shadow_softness' => ['nullable', 'numeric', 'between:0,1'], 'neutral_lighting' => ['nullable', 'boolean'],
             'background_color' => ['nullable', 'regex:/^#[0-9a-fA-F]{6}$/'], 'ar_enabled' => ['nullable', 'boolean'], 'ar_fixed_scale' => ['nullable', 'boolean'],
-            'ar_placement' => ['nullable', 'string', fn ($a, $v, $fail) => Concept::current()->where('iri', self::AR_PLACEMENTS.$v)->exists() || $fail(__('Choose a kind from the list.'))]];
+            'float_height_px' => ['nullable', 'integer', 'between:0,120'], 'float_period_s' => ['nullable', 'numeric', 'between:2,30'],
+            'float_rotation_dps' => ['nullable', 'numeric', 'between:0,90'], 'float_shadow' => ['nullable', 'boolean'], 'float_shadow_strength' => ['nullable', 'numeric', 'between:0,1'],
+            'scroll_start_scale' => ['nullable', 'numeric', 'between:0.2,1'], 'ar_qr_enabled' => ['nullable', 'boolean']]
+            + collect(self::CONCEPT_FIELDS)->mapWithKeys(fn ($c) => [$c[0] => ['nullable', 'string',
+                fn ($a, $v, $fail) => Concept::current()->where('iri', $c[1].$v)->exists() || $fail(__('Choose a kind from the list.'))]])->all();
     }
 
-    /** The row's values from validated input: the AR placement as its concept. */
+    /** The row's values from validated input: the AR placement, presentation mode and scroll movement as their concepts. */
     public static function fill(array $data): array
     {
-        $row = array_intersect_key($data, array_flip(array_diff(ModelViewerDefault::FIELDS, ['ar_placement_id'])));
-        $row['ar_placement_id'] = isset($data['ar_placement']) ? Concept::where('iri', self::AR_PLACEMENTS.$data['ar_placement'])->value('id') : null;
+        $row = array_intersect_key($data, array_flip(array_diff(ModelViewerDefault::FIELDS, array_keys(self::CONCEPT_FIELDS))));
+        foreach (self::CONCEPT_FIELDS as $column => [$key, $scheme]) {
+            $row[$column] = isset($data[$key]) ? Concept::where('iri', $scheme.$data[$key])->value('id') : null;
+        }
 
         return $row;
     }

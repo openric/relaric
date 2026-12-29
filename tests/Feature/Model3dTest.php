@@ -208,6 +208,42 @@ class Model3dTest extends TestCase
         $this->get(route('iiif.model3d', $model))->assertNotFound();
     }
 
+    public function test_a_model_floats_or_scrolls_in_as_set_and_offers_a_qr_code_to_view_it_in_your_room(): void
+    {
+        $model = $this->model();
+        $this->assertSame(['standard', 24, 'scale_forward', true], [($s = app(ModelViews::class)->settings($model))['presentation_mode'], $s['float_height_px'], $s['scroll_behaviour'], $s['ar_qr_enabled']]);
+        $this->actingAs($this->editor)->post(route('models.settings', $model), ['presentation_mode' => 'hovering', 'float_height_px' => 500])->assertSessionHasErrors(['presentation_mode', 'float_height_px']);
+        $this->actingAs($this->editor)->post(route('models.settings', $model), ['presentation_mode' => 'float', 'float_height_px' => '40', 'float_period_s' => '8',
+            'scroll_behaviour' => 'rise_forward', 'ar_enabled' => '1'])->assertSessionHasNoErrors();
+        $s = app(ModelViews::class)->settings($model->fresh());
+        $this->assertSame(['float', 40, 8.0, 'rise_forward'], [$s['presentation_mode'], $s['float_height_px'], $s['float_period_s'], $s['scroll_behaviour']]);
+        $this->actingAs($this->editor)->get(route('models.edit', $model))->assertOk()->assertSee(__('How the model is presented'));
+
+        // Not yet public: no QR code (the phone is not signed in) and no AR page.
+        $page = $this->get(route('records.show', $this->item))->assertOk();
+        $page->assertSee('data-ahg-3d-presentation', false)->assertSee('&quot;mode&quot;:&quot;float&quot;', false)->assertSee(__('Pause motion'))->assertDontSee('data-ahg-3d-qr', false);
+        auth()->logout();
+        $this->get(route('discover.models.ar', $model))->assertNotFound();
+
+        foreach ([$this->item, $model] as $entity) {
+            app(PublicationService::class)->apply($entity, 'publish', null, false, $this->editor);
+        }
+        app(SearchIndex::class)->flush();
+        $embed = $this->get(route('discover.models.embed', $model))->assertOk();
+        $embed->assertSee('data-ahg-3d-qr', false)->assertSee('data:image/svg+xml;base64,', false)->assertSee(route('discover.models.ar', $model));
+        $this->get(route('discover.models.embed', [$model, 'mode' => 'scroll_in']))->assertOk()->assertSee('&quot;mode&quot;:&quot;scroll_in&quot;', false)->assertDontSee(__('Pause motion'));
+        $this->get(route('discover.models.embed', [$model, 'mode' => 'nonsense']))->assertOk()->assertSee('&quot;mode&quot;:&quot;float&quot;', false);
+        $this->get(route('discover.models.ar', $model))->assertOk()->assertSee('ar-placement="floor"', false)->assertSee(__('Open in your room'))->assertSee(route('discover.file', $model->file('reference') ?? $model->file('master')));
+
+        // The QR code can be turned off; with AR off there is no AR page at all.
+        $this->actingAs($this->editor)->post(route('models.settings', $model), ['presentation_mode' => 'float', 'ar_enabled' => '1', 'ar_qr_enabled' => '0'])->assertSessionHasNoErrors();
+        auth()->logout();
+        $this->get(route('discover.models.embed', $model))->assertOk()->assertDontSee('data-ahg-3d-qr', false);
+        $this->actingAs($this->editor)->post(route('models.settings', $model), ['ar_enabled' => '0'])->assertSessionHasNoErrors();
+        auth()->logout();
+        $this->get(route('discover.models.ar', $model))->assertNotFound();
+    }
+
     /** A GLB model, uploaded as it is (its viewing copy is the file itself, with or without Blender). */
     private function model(): Instantiation
     {

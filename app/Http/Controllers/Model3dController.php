@@ -163,9 +163,28 @@ class Model3dController extends Controller
         $model = $this->model($instantiation, null) ?? abort(404);
         $language = $request->query('lang');
         $languages = array_values(array_filter([is_string($language) && Bcp47::valid($language) ? $language : null, ...Vocab::languages()]));
+        // A story or article may embed it floating or scrolling in (openric/relaric#66): ?mode=float|scroll_in|standard.
+        $mode = $request->query('mode');
+        $mode = is_string($mode) && Concept::current()->where('iri', ModelViews::PRESENTATION_MODES.$mode)->exists() ? $mode : null;
 
         return view('models.embed', ['instantiation' => $instantiation, 'model' => $model, 'settings' => $this->views->settings($instantiation),
-            'hotspots' => $this->views->hotspots($instantiation, false, $languages), 'institution' => $institution]);
+            'hotspots' => $this->views->hotspots($instantiation, false, $languages), 'institution' => $institution, 'presentationMode' => $mode]);
+    }
+
+    /**
+     * The page the "View in your room" QR code opens on a phone (openric/relaric#66, Heratio's /3d/ar/{do}): the published
+     * model, straight into augmented reality where the phone can; a model with AR off is not offered.
+     */
+    public function ar(Instantiation $instantiation): View
+    {
+        $institution = Institution::findOrFail($instantiation->institution_id);
+        abort_unless($instantiation->deleted_at === null && (new ExportView(null, false, null, $institution))->readable($instantiation->record), 404);
+        $instantiation->load('files.use');
+        $model = $this->model($instantiation, null) ?? abort(404);
+        $settings = $this->views->settings($instantiation);
+        abort_unless($settings['ar_enabled'], 404);
+
+        return view('models.ar', ['instantiation' => $instantiation, 'model' => $model, 'settings' => $settings, 'institution' => $institution]);
     }
 
     /** The model's IIIF manifest (Heratio's /iiif/3d/{id}/manifest.json), for a published model the public may receive. */

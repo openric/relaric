@@ -2,7 +2,7 @@
 title: 3D models
 category: Describing
 order: 60
-routes: models.*, instantiations.show
+routes: models.*, instantiations.show, discover.models.*
 adapted_from: 3d-model-viewer-user-guide.md
 ---
 
@@ -47,6 +47,18 @@ Who may change a description opens **How the model is shown, and its hotspots** 
 
 The institution's defaults are under **Admin**, **3D models**, for who may manage the institution. Left empty there, each keeps RelaRiC's own default. The background's own default is a slate grey, on which both pale and dark objects stand out.
 
+## Floating, scroll-in and View in your room
+
+Under **Presentation** in the same settings, a model can be shown three ways:
+
+- **Standard viewer**: in its frame, as before.
+- **Floating above the page**: no frame or background. The model rises and falls slowly and turns, and a shadow stays on the floor below it, growing fainter and softer as the model rises. A **Pause motion** button stops it.
+- **Scroll-in**: the model grows and comes forward as the reader scrolls to it, then settles. It can grow from smaller, or rise from below as well.
+
+How high it rises, how long one rise and fall takes, how fast it turns, the shadow and its darkness, and the size scroll-in starts at are all settings, for one model or as the institution's defaults. A reader whose device asks for less motion sees the model still, whichever mode is set.
+
+Where augmented reality is on and the model is published, a reader on a computer sees **View in your room**. It shows a QR code; scanned with a phone, it opens the model on the phone straight into augmented reality. A phone or tablet does not need the code: it shows its own **View in your room** button. The QR code can be turned off; it is never offered for a model that is not yet public, since the phone is not signed in.
+
 ## Hotspots
 
 A hotspot is a labelled point on the model: an annotation, a fact, a link, damage, or a detail worth a close look. On the model's page, click **Click on the model to choose the point**, click the point, give the title and a description in a language, and **Place the hotspot**. Open a hotspot to write it in another language, change its kind, colour or link, or delete it.
@@ -59,7 +71,7 @@ A hotspot's text is a draft until the record is published, and is withdrawn with
 
 ## Sharing and IIIF
 
-A published model can be embedded in another page from `/discover/models/{instantiation}/embed`, with its published hotspots. Its IIIF manifest is at `/iiif/3d/{instantiation}/manifest`, after the IIIF 3D group's release candidate of January 2026: the model, a camera and a light on a canvas with depth, and its hotspots as annotations at a point. That model is provisional until the IIIF 3D specification is final. Where the installation does not offer 3D models, the manifest's address is not found either.
+A published model can be embedded in another page from `/discover/models/{instantiation}/embed`, with its published hotspots. Add `?mode=float` or `?mode=scroll_in` to embed it floating or scrolling in, in a story or an article, whatever its own setting is. Its IIIF manifest is at `/iiif/3d/{instantiation}/manifest`, after the IIIF 3D group's release candidate of January 2026: the model, a camera and a light on a canvas with depth, and its hotspots as annotations at a point. That model is provisional until the IIIF 3D specification is final. Where the installation does not offer 3D models, the manifest's address is not found either.
 
 ## When something does not work
 
