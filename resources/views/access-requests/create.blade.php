@@ -5,7 +5,7 @@
     @php($lang = \App\Support\Vocab::languages())
     <h1>{{ __('Ask for access') }}</h1>
     <p>{{ __('The files of :file, of :record, are available on request. Say why you need them; someone who reviews access requests will approve your request for a time, or refuse it with a reason. You will have an email either way.', [
-        'file' => $instantiation->described('instantiation-title', [app()->getLocale(), 'en']), 'record' => $instantiation->record->described('title', [app()->getLocale(), 'en'])]) }}</p>
+        'file' => $instantiation->described('instantiation-title', \App\Support\Vocab::languages()), 'record' => $instantiation->record->described('title', \App\Support\Vocab::languages())]) }}</p>
     @if($errors->any())<div class="error" role="alert">@foreach($errors->all() as $e)<p>{{ $e }}</p>@endforeach</div>@endif
     <form method="post" action="{{ route('access-requests.store', $instantiation) }}">
         @csrf

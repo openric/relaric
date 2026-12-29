@@ -41,7 +41,14 @@ class Institution extends Model
     /** One of those texts in the interface's language where the institution wrote one, else as written. */
     public function text(string $field): ?string
     {
-        return $this->text_translations[$field][app()->getLocale()] ?? $this->{$field};
+        // The interface's language, then its base (pt-BR shows what was written in pt; found 29 December 2026).
+        foreach (Vocab::languages() as $language) {
+            if (isset($this->text_translations[$field][$language])) {
+                return $this->text_translations[$field][$language];
+            }
+        }
+
+        return $this->{$field};
     }
 
     public function headerTitle(): string

@@ -1,6 +1,6 @@
 {{-- RelaRiC - AgreementReminderMail body. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @php($agreement = $reminder->agreement)
-@php($lang = [app()->getLocale(), 'en'])
+@php($lang = \App\Support\Vocab::languages())
 <p>{{ __('Dear :name,', ['name' => $recipient->name]) }}</p>
 <p>{{ __('A reminder for the agreement :agreement is due on :date.', ['agreement' => $agreement->heading($lang), 'date' => $due]) }}</p>
 <p><strong>{{ $reminder->subject }}</strong><br>

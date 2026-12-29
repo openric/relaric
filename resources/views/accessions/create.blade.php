@@ -29,7 +29,7 @@
             <label for="repository">{{ __('Repository') }} (CAAIS 1.1)</label> @include('description._ric', ['term' => null])
             <select id="repository" name="repository" style="font: inherit; padding: .5rem">
                 <option value="">{{ __('Not set') }}</option>
-                @foreach($repositories as $r)<option value="{{ $r->id }}" @selected(old('repository') === $r->id)>{{ $r->described('authorised-name', [app()->getLocale(), 'en']) }}</option>@endforeach
+                @foreach($repositories as $r)<option value="{{ $r->id }}" @selected(old('repository') === $r->id)>{{ $r->described('authorised-name', \App\Support\Vocab::languages()) }}</option>@endforeach
             </select>
         </fieldset>
 

@@ -25,13 +25,13 @@
             @if($collections->isNotEmpty())
                 <select name="collection" aria-label="{{ __('Collection') }}">
                     <option value="">{{ __('Choose a collection') }}</option>
-                    @foreach($collections as $c)<option value="{{ $c->id }}" @selected($chosen === $c->id)>{{ $c->described('title', [app()->getLocale(), 'en']) }} ({{ $c->level->label($lang) }})</option>@endforeach
+                    @foreach($collections as $c)<option value="{{ $c->id }}" @selected($chosen === $c->id)>{{ $c->described('title', \App\Support\Vocab::languages()) }} ({{ $c->level->label($lang) }})</option>@endforeach
                 </select>
             @else
                 <small>{{ __('No collection-level records were found, so this option has nothing to offer. Request a single item or everything instead.') }}</small>
             @endif
             @if($item)
-                <label><input type="radio" name="scope" value="item" @checked($scope === 'item')> {{ __('A single item') }}: {{ $item->described('title', [app()->getLocale(), 'en']) }}</label> @include('description._ric', ['term' => null])
+                <label><input type="radio" name="scope" value="item" @checked($scope === 'item')> {{ __('A single item') }}: {{ $item->described('title', \App\Support\Vocab::languages()) }}</label> @include('description._ric', ['term' => null])
                 <input type="hidden" name="item" value="{{ $item->id }}">
                 <small>{{ __('One record only - its children are not included.') }}</small>
             @else

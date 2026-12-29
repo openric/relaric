@@ -14,6 +14,7 @@ use App\Models\Concept;
 use App\Models\Institution;
 use App\Models\Repository;
 use App\Models\User;
+use App\Support\Vocab;
 use Illuminate\Http\UploadedFile;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Storage;
@@ -106,12 +107,12 @@ class RepositoryService
         }
         $limit = (float) $repository->upload_limit_gb * 1_000_000_000;
         if ($limit == 0) {
-            throw new InvalidArgumentException(__('uploads to :repository are switched off', ['repository' => $repository->described('authorised-name', [app()->getLocale(), 'en'])]));
+            throw new InvalidArgumentException(__('uploads to :repository are switched off', ['repository' => $repository->described('authorised-name', Vocab::languages())]));
         }
         $used = $this->usedBytes($repository);
         if ($used + $bytes > $limit) {
             throw new InvalidArgumentException(__('the file would take :repository past its upload limit of :limit GB (:used GB used)', [
-                'repository' => $repository->described('authorised-name', [app()->getLocale(), 'en']), 'limit' => (float) $repository->upload_limit_gb,
+                'repository' => $repository->described('authorised-name', Vocab::languages()), 'limit' => (float) $repository->upload_limit_gb,
                 'used' => number_format($used / 1_000_000_000, 2, '.', '')]));
         }
     }

@@ -12,6 +12,7 @@ namespace App\Site;
 
 use App\Api\PublicCatalogue;
 use App\Models\RecordResource;
+use App\Support\Vocab;
 use Illuminate\Support\Facades\Cache;
 use Illuminate\Support\Str;
 use Throwable;
@@ -88,7 +89,7 @@ class BlockData
             ->when(! empty($config['repository_id']), fn ($q) => $q->where('e.repository_id', $config['repository_id'])));
         $units = ($config['sort'] ?? 'title') === 'title' ? $units : $units->sortByDesc('created_at');
 
-        return $units->take($limit)->values()->map(fn (RecordResource $u) => ['unit' => $u, 'title' => $catalogue->view->label($u), 'level' => $u->level?->label([app()->getLocale(), 'en']),
+        return $units->take($limit)->values()->map(fn (RecordResource $u) => ['unit' => $u, 'title' => $catalogue->view->label($u), 'level' => $u->level?->label(Vocab::languages()),
             'reference' => $u->referenceCode(), 'href' => route('discover.record', $u->id)])->all();
     }
 
@@ -131,7 +132,7 @@ class BlockData
     {
         $pictures = $catalogue->featured($units)->keyBy(fn ($f) => $f['unit']->id);
 
-        return $units->map(fn (RecordResource $u) => ['title' => $catalogue->view->label($u), 'href' => route('discover.record', $u->id), 'level' => $u->level?->label([app()->getLocale(), 'en']),
+        return $units->map(fn (RecordResource $u) => ['title' => $catalogue->view->label($u), 'href' => route('discover.record', $u->id), 'level' => $u->level?->label(Vocab::languages()),
             'date' => $u->created_at?->format('Y-m-d'), 'summary' => ($text = $catalogue->view->value($u, 'scope-and-content')) ? Str::limit(trim(preg_replace('/\s+/', ' ', $text)), 160) : null,
             'thumbnail' => isset($pictures[$u->id]) ? route('discover.file', $pictures[$u->id]['file']->id) : null])->values()->all();
     }

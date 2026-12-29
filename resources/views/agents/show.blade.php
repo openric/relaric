@@ -1,6 +1,6 @@
 {{-- RelaRiC - one authority record; with $print, the record alone, without its forms. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
-@php($name = $agent->described('agent-authorised-name', [app()->getLocale(), 'en']))
+@php($name = $agent->described('agent-authorised-name', \App\Support\Vocab::languages()))
 @section('title', $name)
 @section('content')
     @unless($print)<p><a href="{{ route('agents.index') }}">{{ __('Authority records') }}</a></p>@endunless

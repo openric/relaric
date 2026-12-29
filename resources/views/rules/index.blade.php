@@ -20,7 +20,7 @@
         <button type="submit" style="margin-top: 0">{{ __('Search') }}</button>
     </form>
     @forelse($rules as $rule)
-        <p><a href="{{ route('rules.show', $rule) }}">{{ $rule->described('rule-name', [app()->getLocale(), 'en']) }}</a>{{ collect([$rule->ruleType?->anyLabel(\App\Support\Vocab::languages()), $rule->dates->first()?->display(), $rule->identifier])->filter()->map(fn ($s) => ', '.$s)->join('') }}
+        <p><a href="{{ route('rules.show', $rule) }}">{{ $rule->described('rule-name', \App\Support\Vocab::languages()) }}</a>{{ collect([$rule->ruleType?->anyLabel(\App\Support\Vocab::languages()), $rule->dates->first()?->display(), $rule->identifier])->filter()->map(fn ($s) => ', '.$s)->join('') }}
             @include('description._row-actions', ['entity' => $rule])</p>
     @empty
         <p>{{ __($query !== '' || $type !== '' ? 'No rule matches.' : 'No rules yet.') }}</p>

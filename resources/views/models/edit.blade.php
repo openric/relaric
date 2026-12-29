@@ -3,7 +3,7 @@
 @section('title', __('3D model'))
 @section('content')
     @php($lang = \App\Support\Vocab::languages())
-    @php($title = $instantiation->described('instantiation-title', [app()->getLocale(), 'en']) ?? __('3D model'))
+    @php($title = $instantiation->described('instantiation-title', \App\Support\Vocab::languages()) ?? __('3D model'))
     <p><a href="{{ route('instantiations.show', $instantiation) }}">{{ __('Back to :name', ['name' => $title]) }}</a></p>
     <h1>{{ __('3D model: :name', ['name' => $title]) }} @include('description._ric', ['term' => 'rico:Instantiation'])</h1>
     @if(session('status'))<p role="status">{{ session('status') }}</p>@endif

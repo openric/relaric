@@ -1,10 +1,10 @@
 {{-- RelaRiC - one accession: basic info, its intake, texts, dates, donors, creators, storage and containers, the descriptions made from it, agreements, appraisal, valuation and rights, the CAAIS statements, deaccessions and its record's history (Heratio's accession show). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
-@section('title', $accession->heading([app()->getLocale(), 'en']))
+@section('title', $accession->heading(\App\Support\Vocab::languages()))
 @section('content')
     @php($lang = \App\Support\Vocab::languages())
     <p><a href="{{ route('accessions.index') }}">{{ __('Accessions') }}</a></p>
-    <h1>{{ $accession->heading([app()->getLocale(), 'en']) }}</h1>
+    <h1>{{ $accession->heading(\App\Support\Vocab::languages()) }}</h1>
     <p>{{ __('Accession') }} @include('description._ric', ['term' => 'rico:Activity'])</p>
     @if(session('status'))<p role="status">{{ session('status') }}</p>@endif
     @if($errors->any())<div class="error" role="alert">@foreach($errors->all() as $e)<p>{{ $e }}</p>@endforeach</div>@endif
@@ -23,7 +23,7 @@
 
     <h2>{{ __('Basic info') }}</h2>
     <p><strong>{{ __('Accession number') }}:</strong> {{ $accession->number() }}
-        <br><strong>{{ __('Repository') }}:</strong> @if($accession->repository)<a href="{{ route('repositories.show', $accession->repository) }}">{{ $accession->repository->described('authorised-name', [app()->getLocale(), 'en']) }}</a>@else{{ __('not set') }}@endif
+        <br><strong>{{ __('Repository') }}:</strong> @if($accession->repository)<a href="{{ route('repositories.show', $accession->repository) }}">{{ $accession->repository->described('authorised-name', \App\Support\Vocab::languages()) }}</a>@else{{ __('not set') }}@endif
         <br><strong>{{ __('Acquisition type') }}:</strong> {{ $accession->acquisitionType?->label($lang) ?? __('not set') }}
         <br><strong>{{ __('Resource type') }}:</strong> {{ $accession->resourceType?->label($lang) ?? __('not set') }}
         <br><strong>{{ __('Processing status') }}:</strong> {{ $accession->processingStatus?->label($lang) ?? __('not set') }}
@@ -36,7 +36,7 @@
             'heading' => 'Donor/Transferring body area', 'types' => ['participation'], 'section' => 'dn', 'add' => 'participation|source', 'addLabel' => 'Add a donor, in the donor role'])
         @foreach($donors as $donor)
             @php($confidential = $accession->sourceConfidentiality->firstWhere('agent_id', $donor->id))
-            <h3 style="margin-bottom: .2rem">{{ $donor->described('agent-authorised-name', [app()->getLocale(), 'en']) }}</h3>
+            <h3 style="margin-bottom: .2rem">{{ $donor->described('agent-authorised-name', \App\Support\Vocab::languages()) }}</h3>
             @php($contact = $donor->contactPoints()->orderByDesc('is_primary')->first())
             <p style="margin: .2rem 0">{{ __('Primary contact information') }}: @if($contact){{ collect([$contact->person(), $contact->street_address, $contact->city, $contact->region, $contact->postal_code, $contact->country_code, $contact->telephone, $contact->cellphone, $contact->email])->filter()->join(', ') }}@else{{ __('none') }}@endif
                 (<a href="{{ route('agents.show', $donor) }}">{{ __('Related donor record') }}</a>)</p>
@@ -77,7 +77,7 @@
                     <select id="d-level" name="level" style="font: inherit; padding: .5rem">@foreach($levels as $level)<option value="{{ $level->iri }}" @selected($level->notation === 'fonds')>{{ $level->label($lang) }}</option>@endforeach</select>
                     <label for="d-repository">{{ __('Repository') }}</label>
                     <select id="d-repository" name="repository" style="font: inherit; padding: .5rem">
-                        @foreach($repositories as $r)<option value="{{ $r->id }}" @selected($accession->repository_id === $r->id)>{{ $r->described('authorised-name', [app()->getLocale(), 'en']) }}</option>@endforeach
+                        @foreach($repositories as $r)<option value="{{ $r->id }}" @selected($accession->repository_id === $r->id)>{{ $r->described('authorised-name', \App\Support\Vocab::languages()) }}</option>@endforeach
                     </select>
                     <label for="d-language">{{ __('Language') }}</label>
                     @include('description._language-select', ['id' => 'd-language', 'name' => 'language', 'value' => app()->getLocale()])

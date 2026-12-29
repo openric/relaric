@@ -1,9 +1,9 @@
 {{-- RelaRiC - one activity, with who performed it, who took part, what it resulted in and what documents it. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @extends('layouts.app')
-@section('title', $activity->described('activity-name', [app()->getLocale(), 'en']))
+@section('title', $activity->described('activity-name', \App\Support\Vocab::languages()))
 @section('content')
     <p><a href="{{ route('activities.index') }}">{{ __('Activities') }}</a></p>
-    <h1>{{ $activity->described('activity-name', [app()->getLocale(), 'en']) }}</h1>
+    <h1>{{ $activity->described('activity-name', \App\Support\Vocab::languages()) }}</h1>
     <p>{{ __('Activity') }} @include('description._ric', ['term' => 'rico:Activity']) · <a href="{{ route('activities.eac', $activity) }}">{{ __('Export as EAC-F') }}</a></p>
     @include('exports._left-out', ['lost' => $leftOut, 'format' => 'EAC-F', 'json' => route('activities.eac.loss', $activity)])
     @if(session('status'))<p role="status">{{ session('status') }}</p>@endif

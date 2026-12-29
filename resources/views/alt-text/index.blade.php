@@ -36,8 +36,8 @@
                         <img src="{{ route('files.show', $thumbnail) }}" alt="" width="{{ $thumbnail->width }}" height="{{ $thumbnail->height }}" loading="lazy" style="max-width: 160px; height: auto; flex: none; align-self: flex-start; object-fit: contain; border: 1px solid var(--line)">
                     @endif
                     <div style="flex: 1 1 18rem; min-width: 0">
-                        <a href="{{ route('instantiations.show', $instantiation) }}"><strong>{{ $instantiation->described('instantiation-title', [app()->getLocale(), 'en']) }}</strong></a>
-                        <span class="meta">{{ __('of') }} <a href="{{ route('records.show', $unit) }}">{{ $unit->described('title', [app()->getLocale(), 'en']) }}</a>
+                        <a href="{{ route('instantiations.show', $instantiation) }}"><strong>{{ $instantiation->described('instantiation-title', \App\Support\Vocab::languages()) }}</strong></a>
+                        <span class="meta">{{ __('of') }} <a href="{{ route('records.show', $unit) }}">{{ $unit->described('title', \App\Support\Vocab::languages()) }}</a>
                             @if($current) · {{ $current->state->label(\App\Support\Vocab::languages()) }}@endif</span>
                         @if($caption)<span class="summary">{{ __('Its embedded caption: :caption', ['caption' => \Illuminate\Support\Str::limit($caption, 300)]) }}</span>@endif
                         @if($mayUpdate)

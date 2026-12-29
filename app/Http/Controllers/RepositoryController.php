@@ -39,7 +39,7 @@ class RepositoryController extends Controller
             ->with('descriptionValues.element', 'names.nameType', 'identifiers.identifierType', 'contactPoints', 'descriptionStatus.labels')
             ->withCount(['records' => fn ($q) => $q->whereNull('deleted_at')])->get()
             ->filter(fn (Repository $r) => $request->user()->may('read', 'repository', $r))
-            ->sortBy(fn (Repository $r) => mb_strtolower((string) $r->described('authorised-name', [app()->getLocale(), 'en'])));
+            ->sortBy(fn (Repository $r) => mb_strtolower((string) $r->described('authorised-name', Vocab::languages())));
 
         return view('repositories.index', ['repositories' => $repositories]);
     }

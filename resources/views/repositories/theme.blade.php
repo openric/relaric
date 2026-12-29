@@ -2,7 +2,7 @@
 @extends('layouts.app')
 @section('title', __('Theme'))
 @section('content')
-    @php($name = $repository->described('authorised-name', [app()->getLocale(), 'en']))
+    @php($name = $repository->described('authorised-name', \App\Support\Vocab::languages()))
     <p><a href="{{ route('repositories.show', $repository) }}">{{ __('Back to the repository') }}</a></p>
     <h1>{{ __('Theme of :name', ['name' => $name]) }}</h1>
     <p>{{ __('How the repository\'s page looks in the public catalogue.') }}</p>

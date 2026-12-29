@@ -23,7 +23,7 @@
             <tbody>
             @foreach($containers as $container)
                 @php($place = $storage->place($container))
-                <tr><td><a href="{{ route('containers.show', $container) }}">{{ $container->described('container-name', [app()->getLocale(), 'en']) }}</a>@if($container->identifier) ({{ $container->identifier }})@endif</td>
+                <tr><td><a href="{{ route('containers.show', $container) }}">{{ $container->described('container-name', \App\Support\Vocab::languages()) }}</a>@if($container->identifier) ({{ $container->identifier }})@endif</td>
                     <td>{{ $container->containerType?->anyLabel(\App\Support\Vocab::languages()) }}</td>
                     <td>{{ $place ? $storage->path($place) : 'nowhere yet' }}</td>
                     <td>{{ $container->status?->label(\App\Support\Vocab::languages()) }}</td></tr>

@@ -162,7 +162,7 @@ class Model3dController extends Controller
         $instantiation->load('files.use');
         $model = $this->model($instantiation, null) ?? abort(404);
         $language = $request->query('lang');
-        $languages = array_values(array_filter([is_string($language) && Bcp47::valid($language) ? $language : null, app()->getLocale(), 'en']));
+        $languages = array_values(array_filter([is_string($language) && Bcp47::valid($language) ? $language : null, ...Vocab::languages()]));
 
         return view('models.embed', ['instantiation' => $instantiation, 'model' => $model, 'settings' => $this->views->settings($instantiation),
             'hotspots' => $this->views->hotspots($instantiation, false, $languages), 'institution' => $institution]);

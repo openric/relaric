@@ -36,7 +36,7 @@
             <h2>{{ __('Recent changes') }}</h2>
             @forelse($recent as $record)
                 <div class="row-line">
-                    <div style="min-width: 0"><a href="{{ route('records.show', $record) }}" style="font-weight: 600">{{ $record->described('title', [app()->getLocale(), 'en']) ?: '[Untitled]' }}</a>
+                    <div style="min-width: 0"><a href="{{ route('records.show', $record) }}" style="font-weight: 600">{{ $record->described('title', \App\Support\Vocab::languages()) ?: '[Untitled]' }}</a>
                         <div class="meta">{{ $record->level?->label(\App\Support\Vocab::languages()) }}</div></div>
                     <span class="meta" style="white-space: nowrap">{{ $record->updated_at->timezone(config('workspace.timezone'))->format('Y-m-d H:i') }}</span>
                 </div>

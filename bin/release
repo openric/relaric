@@ -7,7 +7,8 @@
 #
 #   VERSION  the release, such as 0.0.166: the local main's HEAD must be the commit "vVERSION ..." whose VERSION file
 #            says the same.
-#   KIND     defect, security, hardening or conformance: required while the openric feature freeze holds.
+#   KIND     defect, security, hardening or conformance: required while the openric feature freeze holds; feature only
+#            with "freeze exception approved by Dr Johan Pieterse, <day> <month> <year>" in the release commit's subject.
 #   KM-NOTE  a Markdown note of the release for KM (optional); without it, the commit message is the note.
 #
 # Run from the development clone, by the owner of the live directory (deploy/README.md, Release and deploy). Every
@@ -38,11 +39,15 @@ subject=$(git log -1 --format=%s "$sha")
 G=/usr/share/nginx/workbench/bin/release-freeze-check
 if [ -x "$G" ]; then "$G" openric patch "$subject" || exit 1; fi
 if grep -qxF openric "${RELEASE_FREEZE_FILE:-/var/lib/workbench/release-freeze}" 2>/dev/null; then
+  # A feature only by an exception he agreed, named in the subject as the workbench check asks (added 29 December 2026
+  # for the Korean interface): "freeze exception approved by Dr Johan Pieterse, <day> <month> <year>".
+  exception=$(printf '%s' "$subject" | grep -qiE 'freeze exception approved by Dr Johan Pieterse,? [0-9]{1,2} [A-Za-z]+ [0-9]{4}' && echo yes || true)
   case "$kind" in
     defect|security|hardening|conformance) ;;
+    feature) [ "$exception" = yes ] || { echo "RELEASE REFUSED: a feature under the freeze needs \"freeze exception approved by Dr Johan Pieterse, <day> <month> <year>\" in its subject."; exit 1; } ;;
     *) echo "RELEASE REFUSED: openric is under the feature freeze; give the release's kind (defect, security, hardening or conformance), not '${kind:-none}'."; exit 1 ;;
   esac
-  if printf '%s' "$subject" | grep -qiE '(^|[^a-z])(phase [0-9]+|new)([^a-z]|$)'; then
+  if [ "$exception" != yes ] && printf '%s' "$subject" | grep -qiE '(^|[^a-z])(phase [0-9]+|new)([^a-z]|$)'; then
     echo "RELEASE REFUSED: openric is under the feature freeze, and the subject names a roadmap phase or something new."; exit 1
   fi
 fi

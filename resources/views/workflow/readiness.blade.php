@@ -3,7 +3,7 @@
 @section('title', __('Publish readiness'))
 @section('content')
     <p><a href="{{ route('records.show', $record) }}">{{ __('Back to the description') }}</a> · <a href="{{ route('publication.edit', ['records', $record->id]) }}">{{ __('Publication') }}</a></p>
-    <h1>{{ __('Publish readiness') }}: {{ $record->described('title', [app()->getLocale(), 'en']) }}</h1>
+    <h1>{{ __('Publish readiness') }}: {{ $record->described('title', \App\Support\Vocab::languages()) }}</h1>
     @php($failed = collect($results)->where('status', 'failed'))
     <p><strong>{{ $failed->isEmpty() ? __('Ready to publish.') : __('Not ready: :count blocker(s).', ['count' => $failed->count()]) }}</strong></p>
     @forelse($results as $r)

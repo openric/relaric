@@ -18,7 +18,7 @@
             <small id="repository-help">{{ __('The institution that accepts legal responsibility for the accessioned material (CAAIS 1.1).') }}</small>
             <select id="repository" name="repository" aria-describedby="repository-help" style="font: inherit; padding: .5rem">
                 <option value="">{{ __('Not set') }}</option>
-                @foreach($repositories as $r)<option value="{{ $r->id }}" @selected(old('repository', $accession->repository_id) === $r->id)>{{ $r->described('authorised-name', [app()->getLocale(), 'en']) }}</option>@endforeach
+                @foreach($repositories as $r)<option value="{{ $r->id }}" @selected(old('repository', $accession->repository_id) === $r->id)>{{ $r->described('authorised-name', \App\Support\Vocab::languages()) }}</option>@endforeach
             </select>
             @foreach(['acquisition_type' => ['Acquisition type', 'CAAIS 1.4'], 'resource_type' => ['Resource type', null], 'processing_status' => ['Processing status', 'CAAIS 1.6'], 'processing_priority' => ['Processing priority', null]] as $field => [$label, $number])
                 <label for="{{ $field }}">{{ __($label) }}@if($number) ({{ $number }})@endif</label> @include('description._ric', ['term' => null])
