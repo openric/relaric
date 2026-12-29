@@ -36,6 +36,7 @@ This page lists each RelaRiC release since 1.5.0 with its kind and, for a featur
 | 1.10.18 | 29 Dec 2026 | defect | 42 relation phrases (sender, addressee, author, component, draft, reply, jurisdiction and the other RiC-CM 1.0.1 types added in 1.7.0) were shown in English in de, es, fr, nl, pt and pt-BR, French and Spanish now with RiC-O 1.1's labels; the levels of description in Afrikaans; vocabulary labels in the Portuguese of Brazil fall back to Portugal's instead of English; the deploy prints each step's start time and the live check names its cause | Not needed |
 | 1.10.19 | 29 Dec 2026 | defect | The catalogue in the Portuguese of Brazil showed the introduction, credits, footer text and the levels on its cards in English, as they were looked up by the exact language; they now fall back to Portugal's Portuguese; Perspectivas spelt the Brazilian way | Not needed |
 | 1.11.0 | 29 Dec 2026 | feature | The interface in Korean (ko), for the Korean edition of the RIC-01 course: AtoM's Korean first, then Heratio's, with archival terms corrected from the course glossary; 1,425 strings, the rest in English | Exception approved by Dr Pieterse, 29 December 2026 |
+| 1.11.1 | 29 Dec 2026 | defect | The Korean interface showed the levels of description in English, and the demonstration's introduction, credits, footer and pages had no Korean text | Not needed |
 
 : RelaRiC releases from 1.5.0, their kind and approval
 
