@@ -1,12 +1,21 @@
 # RelaRiC: the 1.10 line and the road to 2.0.0
 
-**Status: approved by Dr Johan Pieterse on 23 December 2026, with `3d` kept as Preview.** The features listed under "In scope" may be built on `relaric-2` without a separate approval for each; anything not listed still needs his yes.
+**Status: approved by Dr Johan Pieterse on 23 December 2026, with `3d` kept as Preview; #54 to #64 added with his approval on 26 December 2026; #66 to #70 (3D presentation) added with his approval on 27 December 2026, #68 and #69 as stretch; #72 (reparative description review) added with his approval on 27 December 2026.** The features listed under "In scope" may be built on `relaric-2` without a separate approval for each; anything not listed still needs his yes.
 
 This follows his decision of 23 December 2026: stop at the current version, keep `main` as the stable line, and do all new work on a branch `relaric-2` (called `next` until 23 December 2026) that is released at the end of March 2027 as RelaRiC 2.0.0.
 
+## Order of work
+
+Set by Dr Johan Pieterse on 27 December 2026:
+
+1. #72 reparative description review, #64 transfer offer and selection, #63 community and Indigenous vocabularies, #59 AI history panel and evidence bundle.
+2. Then #60 decision records (once he decides where it ships), #66 3D presentation and #70 headset mode, #67 depth pop-out (needs the AI gateway).
+3. Stretch, moved past 2.0.0 if not done by 1 March 2027: #61, #62, #68, #69; #28 waits for a real Mimsy XG export.
+4. From 1 March 2027: #40, the proof for 2.0.0 and its release.
+
 ## Progress
 
-Each item links to its issue on GitHub, which holds its requirements; the badge shows whether the issue is open or closed now. Updated with each piece of work. **Done** items are built and tested on `relaric-2` and reach installations with 2.0.0, unless a release is named. Last updated 23 December 2026, evening.
+Each item links to its issue on GitHub, which holds its requirements; the badge shows whether the issue is open or closed now. Updated with each piece of work. **Done** items are built and tested on `relaric-2` and reach installations with 2.0.0, unless a release is named. Last updated 26 December 2026.
 
 | Item | Issue on GitHub (open or closed) | Status | Where |
 | --- | --- | --- | --- |
@@ -23,6 +32,24 @@ Each item links to its issue on GitHub, which holds its requirements; the badge 
 | A review path for the five languages translated by machine in 1.8.0 | [#37 ![issue 37: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/37)](https://github.com/openric/relaric/issues/37) | Done | `relaric-2` |
 | The assistant over large collections (after-the-freeze item 9) | [#38 ![issue 38: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/38)](https://github.com/openric/relaric/issues/38) | Done | `relaric-2` |
 | Removal of `shop` | [#39 ![issue 39: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/39)](https://github.com/openric/relaric/issues/39) | Done | `relaric-2` |
+| Functions as one entity: the file plan class, the ISDF function and the RiC activity type; a function's page lists its file plan places, records, retention and agents (Heratio parity, heratio#1845) | [#54 ![issue 54: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/54)](https://github.com/openric/relaric/issues/54) | Done | 26 December 2026 |
+| Accession provenance proposed into the description: ISAD(G) 3.2.3 and 3.2.4 from the accession, confirmed by the archivist (heratio#1846) | [#55 ![issue 55: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/55)](https://github.com/openric/relaric/issues/55) | Done | 26 December 2026 |
+| Places: name types of their own, a GeoNames or Wikidata match chosen by the archivist, the name in use at the time of a record (heratio#1847) | [#56 ![issue 56: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/56)](https://github.com/openric/relaric/issues/56) | Done | 26 December 2026 |
+| Mandates linked rather than written: an agent's mandate text made a link to a mandate, and starter lists of legislation in the jurisdiction packs (heratio#1848) | [#57 ![issue 57: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/57)](https://github.com/openric/relaric/issues/57) | Done | 26 December 2026 |
+| Declined offers and appraisal-out decisions kept as records, with outcome, reason and decision-maker, and a report of offers by outcome (heratio#1849) | [#58 ![issue 58: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/58)](https://github.com/openric/relaric/issues/58) | Done | 26 December 2026 |
+| Record AI history panel, a portable evidence bundle and a stand-alone verifier, built on the signed audit log; receipt and bundle formats kept identical with Heratio, so one verifier works for both (heratio#1850) | [#59 ![issue 59: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/59)](https://github.com/openric/relaric/issues/59) | Outstanding |  |
+| Decision records: capture, classify and keep automated decisions made by other systems, with a review bundle (heratio#1851) | [#60 ![issue 60: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/60)](https://github.com/openric/relaric/issues/60) | Waiting | Whether this ships as a Heratio module, a RelaRiC module or a stand-alone product is still Dr Pieterse's open decision; nothing is built until he decides. |
+| Cross-language search and reviewed translations (heratio#1852) | [#61 ![issue 61: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/61)](https://github.com/openric/relaric/issues/61) | Stretch | Needs the AI gateway (phase 17); later than 2.0.0 if it is not finished by 1 March. |
+| Listen to descriptions and transcriptions: text-to-speech (heratio#1853) | [#62 ![issue 62: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/62)](https://github.com/openric/relaric/issues/62) | Stretch | Needs a speech service behind the AI gateway; later than 2.0.0 if it is not finished by 1 March. |
+| Community and Indigenous vocabularies, ICIP-aware, building on community consent from 1.3.0 (heratio#1854) | [#63 ![issue 63: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/63)](https://github.com/openric/relaric/issues/63) | Outstanding |  |
+| Transfer offer and selection: a transferring body's manifest offered first, the archive selects item by item with reasons, only selected items are transferred, receipt checked against the selection; same offer and decision exchange format as Heratio (heratio#1855) | [#64 ![issue 64: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/64)](https://github.com/openric/relaric/issues/64) | Outstanding |  |
+| 3D presentation: a floating presentation mode, scroll-in, and View in your room (AR) on a desktop through a QR code; only what RelaRiC's 3D support (Preview) does not already do (heratio#1856) | [#66 ![issue 66: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/66)](https://github.com/openric/relaric/issues/66) | Outstanding |  |
+| Depth pop-out for photographs: depth maps made by AI through the gateway, and a 2.5D parallax view; it suits archival photographs (heratio#1857) | [#67 ![issue 67: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/67)](https://github.com/openric/relaric/issues/67) | Outstanding |  |
+| Kiosk window mode: a head-tracked view, worked out on the device only, so an object seems to come out of the screen (heratio#1858). Stretch: after the rest, as RelaRiC is archival only | [#68 ![issue 68: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/68)](https://github.com/openric/relaric/issues/68) | Stretch |  |
+| Hologram export: Pepper's ghost, pyramid and LED fan turntable videos, and export for light-field displays (heratio#1859). Stretch: after the rest, as RelaRiC is archival only | [#69 ![issue 69: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/69)](https://github.com/openric/relaric/issues/69) | Stretch |  |
+| Immersive headset mode (WebXR) for 3D models and Gaussian splats at true scale (heratio#1860) | [#70 ![issue 70: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/70)](https://github.com/openric/relaric/issues/70) | Outstanding |  |
+| Reparative description review: guideline packs (MicroPasts JSON/CSV, same format as Heratio's), a deterministic harmful-language scan into the review queue, original kept, decisions recorded with reviewer, reason and rule, a public content note, RiC-O and PROV-O export of each revision; AI suggestion through the gateway only, off by default (heratio#1862) | [#72 ![issue 72: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/72)](https://github.com/openric/relaric/issues/72) | Done | 27 December 2026 |
+| Interface in the Portuguese of Brazil (pt-BR), beside the Portuguese of Portugal; added at Dr Johan Pieterse's request; also released on main as 1.10.15 | [#73 ![issue 73: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/73)](https://github.com/openric/relaric/issues/73) | Done | 27 December 2026 |
 | Proof for 2.0.0 and its release | [#40 ![issue 40: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/40)](https://github.com/openric/relaric/issues/40) | Outstanding | |
 
 ## 1. The 1.10 line
@@ -93,6 +120,8 @@ The world plan's advice stands: a week of evidence is worth more than a week of 
 - The Deprecated notice for `shop`, and its removal in 2.0.0.
 - A review path for the five languages translated by machine in 1.8.0, so a native reader can correct them.
 - Passkeys and security keys (WebAuthn) as a second factor, beside authenticator-app codes (#41; added by Dr Pieterse on 23 December 2026).
+- 3D presentation, twins of Heratio 2.0.0's (added by Dr Pieterse on 27 December 2026): #66 presentation mode and View in your room, #67 depth pop-out for photographs (needs the AI gateway), #70 headset mode (WebXR); #68 kiosk window mode and #69 hologram export as stretch, built after the rest or moved past 2.0.0. Each builds only what the existing 3D support (Preview) lacks.
+- Reparative description review, twin of Heratio 2.0.0's (added by Dr Pieterse on 27 December 2026): #72. It builds on what RelaRiC already has (version history, the review queue, the privacy scanner, AI through the gateway) and adds only the gap.
 
 ### Mimsy XG: whom it serves
 
