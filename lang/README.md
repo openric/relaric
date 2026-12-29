@@ -69,6 +69,8 @@ Not given a file yet: Kiswahili and Nepali, which have no translation of RelaRiC
 
 ## What is checked
 
+`tests/Feature/InterfaceLanguageWordsTest.php` checks every bundled relation phrase, in both directions, and every level of description in each full language (af, de, es, fr, nl, pt, pt-BR); a word may match the English only when it is the same word in that language (its `SAME` list). The relation phrases are not in `__()` calls, so `bin/lang-refresh` keeps them only because they are in `af.json`: a new bundled relation type needs its phrases there, and in each language's `-ric-*.json` or `-machine.json`. A regional language falls back to its base for vocabulary labels (pt-BR to pt). From 29 December 2026.
+
 - Every string translated into any language has its Afrikaans (`tests/Feature/InterfaceLanguageTest.php`).
 - Twice a day, the Live Workspace check (`.github/workflows/live-check.yml`) reads the graph explorer's names on the demonstration and fails when Afrikaans, German, Spanish, French, Dutch, or either Portuguese names a kind or link in English. Added on 28 December 2026, after five releases in a row fixed such words.
 - The explorer is given the language tag in lower case (pt-br), as its library matches it (`tests/Feature/SparqlAndResourceSyncTest.php`).
