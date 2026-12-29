@@ -61,7 +61,7 @@ on_error() {
 
 # The variable stays WORKSPACE_DEPLOY_STAGE: stage 1 of an earlier release sets it for stage 2 of a later one, and back again.
 if [[ ${WORKSPACE_DEPLOY_STAGE:-} != 2 ]]; then
-  echo "== 1. Release $TAG"
+  echo "== 1. Release $TAG ($(date -u +%H:%M:%SZ))"
   owner git fetch --quiet --tags origin
   SHA=$(owner git rev-parse --verify --quiet "refs/tags/$TAG^{commit}") || fail "tag $TAG not found on origin"
   PREVIOUS=$(owner git describe --tags --exact-match HEAD 2>/dev/null || owner git rev-parse --short HEAD)
@@ -74,7 +74,7 @@ if [[ ${WORKSPACE_DEPLOY_STAGE:-} != 2 ]]; then
   owner rm -f "$EVIDENCE"
   evidence "# Release evidence: $TAG" "" "- Deployed to: $URL" "- Commit: $SHA" "- Previously live: $PREVIOUS" "- Started: $(date -u +%Y-%m-%dT%H:%M:%SZ)" ""
 
-  echo "== 2. Signature, identity and CI of that tag"
+  echo "== 2. Signature, identity and CI of that tag ($(date -u +%H:%M:%SZ))"
   # The public GitHub API, so no token is needed: gh keeps its token in the desktop
   # keyring, which a root session switching user cannot reach.
   api() { curl -fsS --max-time 30 "https://api.github.com/repos/$REPO/$1" || fail "could not read $1 from GitHub"; }
@@ -106,7 +106,7 @@ if [[ ${WORKSPACE_DEPLOY_STAGE:-} != 2 ]]; then
   done
   evidence ""
 
-  echo "== 3. Database backup"
+  echo "== 3. Database backup ($(date -u +%H:%M:%SZ))"
   BACKUPS="$LIVE/storage/app/backups"
   owner mkdir -p "$BACKUPS"
   DUMP="$BACKUPS/before-$TAG-$(date -u +%Y%m%dT%H%M%SZ).dump"
@@ -121,7 +121,7 @@ if [[ ${WORKSPACE_DEPLOY_STAGE:-} != 2 ]]; then
   evidence "## Deploy" "" "- Database backed up before migrating: $(basename "$DUMP")"
 
   trap on_error ERR
-  echo "== 4. Maintenance mode and code"
+  echo "== 4. Maintenance mode and code ($(date -u +%H:%M:%SZ))"
   # A fresh clone has no dependencies yet, so there is no application to take down.
   if [[ -d vendor ]]; then artisan down --retry=30; fi
   owner git -c advice.detachedHead=false checkout --quiet --detach "$TAG"
@@ -133,7 +133,7 @@ fi
 # Stage 2: from the release being deployed.
 evidence() { if [[ -n ${EVIDENCE:-} ]]; then printf '%s\n' "$@" | owner tee -a "$EVIDENCE" > /dev/null; fi; }
 trap on_error ERR
-echo "== 5. Dependencies, migrations, signing key, caches"
+echo "== 5. Dependencies, migrations, signing key, caches ($(date -u +%H:%M:%SZ))"
 owner composer install --no-dev --optimize-autoloader --no-interaction --no-progress --quiet
 artisan migrate --force
 # RelaRiC's own vocabularies may gain concepts in a release; importing is idempotent.
@@ -148,7 +148,7 @@ evidence "- Migrations, vocabularies, caches and the preflight check passed"
 artisan queue:restart
 trap - ERR
 
-echo "== 6. Checks, while the site is still in maintenance mode"
+echo "== 6. Checks, while the site is still in maintenance mode ($(date -u +%H:%M:%SZ))"
 # The checks reach the new release through Laravel's maintenance bypass: a secret made for this deploy, written into the
 # maintenance file, exchanged for a cookie. Readers still see the maintenance page until every check has passed.
 JAR=$(mktemp)
@@ -156,25 +156,27 @@ DOWN="$LIVE/storage/framework/down"
 if [[ -f $DOWN ]]; then
   BYPASS=$(openssl rand -hex 16)
   webphp -r '$f = $argv[1]; $d = json_decode(file_get_contents($f), true); $d["secret"] = $argv[2]; file_put_contents($f, json_encode($d, JSON_PRETTY_PRINT));' "$DOWN" "$BYPASS"
-  curl -s -o /dev/null -c "$JAR" "$URL/$BYPASS"
+  curl -s --max-time 60 -o /dev/null -c "$JAR" "$URL/$BYPASS"
 fi
 still_down() { rm -f "$JAR"; fail "$* The site is still in maintenance mode: roll back with deploy/deploy.sh $PREVIOUS, or bring it up as it is with: cd $LIVE && sudo -u www-data php artisan up"; }
 for path in /sign-in /vocab/permission/; do
-  code=$(curl -s -b "$JAR" -o /dev/null -w '%{http_code}' "$URL$path")
+  code=$(curl -s --max-time 60 -b "$JAR" -o /dev/null -w '%{http_code}' "$URL$path")
   [[ $code == 200 ]] || still_down "$path answered $code after deploying $TAG."
   echo "$path 200"
 done
 # Files that must never be served.
 for path in /.env /composer.json /composer.lock /storage/logs/laravel.log /vendor/autoload.php /artisan; do
-  code=$(curl -s -b "$JAR" -o /dev/null -w '%{http_code}' "$URL$path")
+  code=$(curl -s --max-time 60 -b "$JAR" -o /dev/null -w '%{http_code}' "$URL$path")
   [[ $code == 403 || $code == 404 ]] || still_down "$path answered $code after deploying $TAG; it must not be served."
 done
 echo "private files refused"
 evidence "- /sign-in and /vocab/permission/ answer 200; private files are refused"
+echo "audit chain check ($(date -u +%H:%M:%SZ))"
 AUDIT=$(artisan relaric:audit:verify) || still_down "the audit chain does not verify: $AUDIT"
 echo "$AUDIT"
 rm -f "$JAR"
 # Only a release that passed every check is opened to readers.
+echo "== 7. Open to readers ($(date -u +%H:%M:%SZ))"
 artisan up
 evidence "- $AUDIT" "- Opened to readers after the checks" "- Finished: $(date -u +%Y-%m-%dT%H:%M:%SZ)"
 echo "Deployed $TAG (was $PREVIOUS). Evidence: ${EVIDENCE:-none}"
