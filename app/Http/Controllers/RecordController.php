@@ -10,6 +10,8 @@
 namespace App\Http\Controllers;
 
 use App\Access\AccessControl;
+use App\Ai\Evidence\EvidenceBundle;
+use App\Ai\Evidence\RecordAiHistory;
 use App\Description\Bcp47;
 use App\Description\DateService;
 use App\Description\Elements;
@@ -36,6 +38,7 @@ use Illuminate\Database\QueryException;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
+use Illuminate\Http\Response;
 use Illuminate\Support\Collection;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Str;
@@ -298,7 +301,8 @@ class RecordController extends Controller
         return view('records.show', ['record' => $record, 'elements' => Elements::of($record->standard()), 'dateChoices' => app(DateService::class)->choices('record'), 'relations' => app(RelationService::class)->of($record),
             'drafts' => $user->may('view-draft', 'description', $record), 'canUpdate' => $user->may('update', 'description', $record),
             'canCreateInside' => $user->may('create', 'description', $record), 'childThumbnails' => $this->childThumbnails($record, $user),
-            'tree' => (new TreeService($user))->window($record), 'insidePage' => $insidePage, 'moreInside' => $moreInside]);
+            'tree' => (new TreeService($user))->window($record), 'insidePage' => $insidePage, 'moreInside' => $moreInside,
+            'aiHistory' => app(RecordAiHistory::class)->contributions($record)]);
     }
 
     /**
@@ -512,6 +516,14 @@ class RecordController extends Controller
     }
 
     /** Another institution's unit does not exist here (404); without the permission, 403 (ADR 0005). */
+    /** The evidence bundle of the description's AI history, for staff who may read it, reviewers named (openric/relaric#59). */
+    public function aiEvidence(Request $request, RecordResource $record): Response
+    {
+        $this->own($request, $record);
+
+        return EvidenceController::download(app(EvidenceBundle::class)->build($record, true), $record);
+    }
+
     private function own(Request $request, RecordResource $record, string $action = 'read'): void
     {
         abort_unless($record->institution_id === $request->user()->institution_id && $record->deleted_at === null, 404);

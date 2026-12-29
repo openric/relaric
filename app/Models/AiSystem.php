@@ -6,6 +6,7 @@
 
 namespace App\Models;
 
+use App\Ai\Evidence\PolicyVersions;
 use App\Audit\Audited;
 use Illuminate\Database\Eloquent\Attributes\Fillable;
 use Illuminate\Database\Eloquent\Concerns\HasUuids;
@@ -21,6 +22,12 @@ class AiSystem extends Model
     protected function casts(): array
     {
         return ['requires_human_review' => 'boolean', 'dual_review_required' => 'boolean', 'halted_at' => 'immutable_datetime', 'last_review_date' => 'immutable_date', 'next_review_date' => 'immutable_date'];
+    }
+
+    /** Each change of the system's review policy is kept as a version (openric/relaric#59). */
+    protected static function booted(): void
+    {
+        static::saved(fn (AiSystem $system) => PolicyVersions::record($system));
     }
 
     public function service(): BelongsTo

@@ -46,6 +46,7 @@ use App\Http\Controllers\EmailController;
 use App\Http\Controllers\EmbargoController;
 use App\Http\Controllers\ErrorLogController;
 use App\Http\Controllers\EuropeanaLoanController;
+use App\Http\Controllers\EvidenceController;
 use App\Http\Controllers\ExploreController;
 use App\Http\Controllers\ExplorerController;
 use App\Http\Controllers\ExportController;
@@ -224,6 +225,13 @@ Route::get('/metrics', [OperationsController::class, 'metrics'])->middleware('th
 // What the report-only Content-Security-Policy would have blocked, logged (audit of 4 December 2026).
 // Where to report a security problem (RFC 9116); answers on any host, with or without an institution.
 Route::get('/.well-known/security.txt', [PublishingController::class, 'securityTxt'])->middleware('throttle:120,1')->name('security-txt');
+// The keys that sign the log of AI inferences, the stand-alone verifier of evidence bundles, and what both are
+// (openric/relaric#59); on any host, with or without an institution, as Heratio publishes them.
+Route::middleware('throttle:120,1')->group(function () {
+    Route::get('/.well-known/ai-inference-pubkey', [EvidenceController::class, 'keys'])->name('evidence.keys');
+    Route::get('/evidence/verifier', [EvidenceController::class, 'verifier'])->name('evidence.verifier');
+    Route::get('/evidence/about', [EvidenceController::class, 'about'])->name('evidence.about');
+});
 Route::post('/csp-report', CspReportController::class)->withoutMiddleware(PreventRequestForgery::class)->middleware('throttle:30,1')->name('csp-report');
 
 Route::middleware([ServeDiscovery::class, 'throttle:120,1'])->group(function () {
@@ -304,6 +312,8 @@ Route::middleware(ServeDiscovery::class)->prefix('discover')->name('discover.')-
     Route::post('/ask/{message}/flag', [ChatController::class, 'flag'])->whereUuid('message')->middleware('throttle:10,1')->name('ask.flag');
     Route::get('/', [DiscoverController::class, 'home'])->name('home');
     Route::get('/records/{id}', [DiscoverController::class, 'record'])->name('record');
+    // A published description's evidence bundle of its AI history, where the institution offers it (openric/relaric#59).
+    Route::get('/records/{id}/ai-evidence', [EvidenceController::class, 'bundle'])->middleware('throttle:20,1')->name('record.ai-evidence');
     // Ways into the collection (roadmap phase 17d1).
     Route::get('/ways-in', [ExploreController::class, 'hub'])->name('ways-in');
     Route::get('/ways-in/timeline', [ExploreController::class, 'timeline'])->name('ways-in.timeline');
@@ -512,6 +522,7 @@ Route::middleware(['auth', 'active'])->group(function () {
         Route::post('/{record}/translate', [TranslationController::class, 'start'])->name('translate.start')->whereUuid('record');
         Route::post('/', [RecordController::class, 'store'])->name('store');
         Route::get('/{record}', [RecordController::class, 'show'])->name('show');
+        Route::get('/{record}/ai-evidence', [RecordController::class, 'aiEvidence'])->name('ai-evidence');
         Route::get('/{record}/edit', [RecordController::class, 'edit'])->name('edit');
         Route::post('/{record}', [RecordController::class, 'update'])->name('update');
         Route::get('/{record}/move', [RecordController::class, 'moveForm'])->name('move-form');

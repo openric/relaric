@@ -221,4 +221,5 @@
     @endif
     @if($withTree)</div></div>@endif
     @include('custom-fields._panel', ['entity' => $record, 'kind' => 'records'])
+    @include('ai._history', ['history' => $aiHistory ?? collect(), 'public' => false, 'names' => true, 'bundle' => route('records.ai-evidence', $record)])
 @endsection

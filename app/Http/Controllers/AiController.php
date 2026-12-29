@@ -91,6 +91,10 @@ class AiController extends Controller
         AuditLog::actingAs($request->user(), fn () => $settings->update(['chatbot_public' => $request->boolean('chatbot_public'),
             'chatbot_retention_days' => $chat['chatbot_retention_days'] ?? (int) config('workspace.ai.chat_retention_days'), 'chatbot_daily_cap' => $chat['chatbot_daily_cap'] ?? 200, 'chatbot_instructions' => trim((string) ($chat['chatbot_instructions'] ?? '')) ?: null]));
 
+        // What the public sees of a description's AI history (openric/relaric#59): each off until chosen.
+        AuditLog::actingAs($request->user(), fn () => $settings->update(['evidence_public' => $request->boolean('evidence_public'),
+            'evidence_public_bundle' => $request->boolean('evidence_public_bundle'), 'evidence_public_names' => $request->boolean('evidence_public_names')]));
+
         // Annif (phase 17e).
         $annif = $request->validate(['annif_project' => ['nullable', 'string', 'max:100', 'regex:/^[A-Za-z0-9._-]+$/'], 'annif_vocabulary_id' => ['nullable', 'uuid'],
             'annif_limit' => ['nullable', 'integer', 'between:1,20'], 'annif_threshold' => ['nullable', 'numeric', 'between:0,0.99']]);

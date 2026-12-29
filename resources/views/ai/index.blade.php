@@ -39,6 +39,14 @@
             <p><label for="ai-annif-limit">{{ __('At most so many subjects a record') }}</label> <input id="ai-annif-limit" name="annif_limit" type="number" min="1" max="20" value="{{ $settings->annif_limit ?? 5 }}" style="width: 5rem">
                 <label for="ai-annif-threshold">{{ __('How sure it must be (0 to 0.99)') }}</label> <input id="ai-annif-threshold" name="annif_threshold" type="number" step="0.01" min="0" max="0.99" value="{{ $settings->annif_threshold ?? 0.2 }}" style="width: 5rem"></p>
         </fieldset>
+        {{-- A description's AI history in the public catalogue (openric/relaric#59); staff always see it. --}}
+        <fieldset id="ai-evidence"><legend>{{ __('AI history and evidence') }}</legend>
+            <p class="meta">{{ __('Staff always see the AI history of a description and may download its evidence bundle. The bundle carries the signed receipts with the excerpts of what was sent to a model and what came back, which may include text not yet published.') }}
+                <a href="{{ route('evidence.about') }}">{{ __('What is recorded and how to check it') }}</a></p>
+            <p><label><input type="checkbox" name="evidence_public" value="1" @checked($settings->evidence_public)> {{ __('Show the AI history on published descriptions') }}</label></p>
+            <p><label><input type="checkbox" name="evidence_public_bundle" value="1" @checked($settings->evidence_public_bundle)> {{ __('Offer the evidence bundle of a published description to the public') }}</label></p>
+            <p><label><input type="checkbox" name="evidence_public_names" value="1" @checked($settings->evidence_public_names)> {{ __('Name the reviewers in public') }}</label></p>
+        </fieldset>
         {{-- The catalogue's assistant (phase 17f): staff may ask it while AI is on; the public only when chosen here. --}}
         <fieldset id="assistant"><legend>{{ __('The catalogue\'s assistant') }}</legend>
             <p class="meta">{{ __('Answers questions from the records the reader may read, citing them; its answers are marked as written by AI, and readers may flag one as wrong for review.') }}</p>

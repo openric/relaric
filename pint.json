@@ -6,6 +6,7 @@
         "app/Audit/Crypto/Signer.php",
         "tests/Unit/Crypto/JcsEncoderTest.php",
         "tests/Unit/Crypto/KeyPairTest.php",
-        "tests/Unit/Crypto/SignerTest.php"
+        "tests/Unit/Crypto/SignerTest.php",
+        "tools/evidence-verifier/verify.php"
     ]
 }

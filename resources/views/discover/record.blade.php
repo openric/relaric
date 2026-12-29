@@ -126,4 +126,8 @@
     @if($iiif)<p class="meta">{{ __('Its images as IIIF') }}: <a href="{{ route('discover.iiif', $unit->id) }}">{{ __('Open in Mirador') }}</a> · <a href="{{ route('iiif.manifest', $unit->id) }}">{{ __('IIIF manifest') }}</a></p>@endif
     @if($withTree)</div></div>@endif
     @include('custom-fields._panel', ['entity' => $unit, 'kind' => $kind ?? 'records', 'public' => true])
+    @if(($aiHistory ?? null) !== null && $aiHistory->isNotEmpty())
+        @include('ai._history', ['history' => $aiHistory, 'public' => true, 'names' => $aiEvidence->evidence_public_names,
+            'bundle' => $aiEvidence->evidence_public_bundle ? route('discover.record.ai-evidence', $unit->id) : null])
+    @endif
 @endsection

@@ -202,7 +202,9 @@ class AccessMatrixTest extends TestCase
         'agents.show', 'agents.print', 'agents.eac', 'agents.eac.loss', 'activities.show', 'activities.eac', 'activities.eac.loss', 'places.show',
         'vocabularies.show', 'vocabularies.export', 'concepts.show', 'records.export.loss', 'rules.show',
         // #63: community members need its community page with no other role, as they do the vocabulary's own.
-        'vocabularies.community'];
+        'vocabularies.community',
+        // #59: the evidence bundle of a description's AI history, read as the description is.
+        'records.ai-evidence'];
 
     private string $store;
 

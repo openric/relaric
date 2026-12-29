@@ -3,7 +3,7 @@ title: AI and the log of inferences
 category: AI assistance
 order: 10
 staff: true
-routes: ai.*, instantiations.read-text
+routes: ai.*, instantiations.read-text, records.ai-evidence
 adapted_from: ai-inference-provenance-user-guide.md
 ---
 
@@ -57,6 +57,23 @@ The strips of one page are separate receipts, linked to each other.
 ## Checking the chain
 
 Each receipt holds the hash of the one before it and is signed with the installation's Ed25519 key, the key that signs the audit log. **Check every receipt** on the AI page, or `php artisan relaric:ai:verify` on the server, walks the whole chain. It reports the first receipt that is missing, out of order, changed or wrongly signed. The table refuses changes and deletions, so a broken chain means someone went around RelaRiC.
+
+## A description's AI history and its evidence bundle
+
+From 2.0.0. At the foot of a description, **AI history** lists every inference a model answered about it or one of its instantiations: the date, the service, the model and its version, the field, what it proposed, what a person did with it, and the review policy in force that day. The status is always stated:
+
+- **Accepted by a person** or **Edited by a person**, with who and when, and the text as written where it differs;
+- **Rejected by a person**, with who and when;
+- **Awaiting review**, while the proposal is in the review queue;
+- **Not reviewed: nothing was proposed from it, so it changed nothing**, for an output no proposal came from, such as subject suggestions nobody took up or a failed call.
+
+No AI output reaches a description in RelaRiC except through a proposal a person accepts, so "accepted without review" does not occur here, though the verifier knows it from Heratio.
+
+**Download the evidence bundle** gives one JSON file: the signed receipts of the history, the chain links between the first and the last of them, each contribution and decision, every version of a review policy in force, the signing keys and a read-me, signed together by the installation's key. Anyone can check it with no network and no RelaRiC code: keep a copy of the keys at `/.well-known/ai-inference-pubkey`, then open the verifier at `/evidence/verifier`, which runs in the browser, or run `php verify.php bundle.json --keys published-keys.json` with the command-line verifier in `tools/evidence-verifier`. It is the same verifier as Heratio's, so it checks bundles from both. A changed byte in a receipt, a decision or a policy fails the check and names the item. `/evidence/about` explains all of this to the public.
+
+Every change of an AI system's review policy in **AI register and compliance** is kept as a new version, with its hash and the time it came into force.
+
+Under **AI history and evidence** on the AI page you choose what the public sees, each off until chosen: the history on published descriptions (without what was proposed), the bundle's download, and reviewers' names (otherwise "withheld"). The bundle carries the receipts with the excerpts of what was sent and what came back, which may include text not yet published: offer it to the public only if that is acceptable.
 
 ## What the public sees
 

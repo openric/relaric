@@ -12,6 +12,8 @@
 
 namespace App\Http\Controllers;
 
+use App\Ai\Evidence\RecordAiHistory;
+use App\Ai\Gateway;
 use App\Api\PublicCatalogue;
 use App\Description\DeprecationService;
 use App\Description\Elements;
@@ -127,7 +129,8 @@ class DiscoverController extends Controller
 
         return view('discover.record', ['unit' => $unit, 'view' => $view, 'ancestors' => $ancestors, 'children' => $children, 'instantiations' => $instantiations,
             'childTotal' => $childTotal, 'childPage' => $childPage, 'childPages' => (int) ceil($childTotal / self::INSIDE),
-            'relations' => $this->relations($unit, $catalogue), 'institution' => $catalogue->institution,
+            'relations' => $this->relations($unit, $catalogue), 'institution' => $catalogue->institution, 'aiEvidence' => $aiEvidence = app(Gateway::class)->settings($catalogue->institution->id),
+            'aiHistory' => $aiEvidence->evidence_public ? app(RecordAiHistory::class)->contributions($unit) : null,
             'childThumbnails' => $childThumbnails, 'childThumbnailTotal' => $childThumbnailTotal,
             'tree' => (new TreeService(null, $catalogue))->window($unit), 'iiif' => (new Presentation($catalogue))->hasManifest($unit),
             'embargo' => $request->user() && $request->user()->may('update', 'description', $unit) ? null : app(Embargoes::class)->inForce($unit)]);
