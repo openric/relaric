@@ -1,0 +1,37 @@
+# RelaRiC - Transfer Receipt Issues.
+# Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
+# SPDX-License-Identifier: AGPL-3.0-or-later
+#
+# A discrepancy found when a transfer is checked against the selection (heratio#1855).
+
+@prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix v:       <https://workspace.openric.org/vocab/transfer-receipt-issue/> .
+
+v: a skos:ConceptScheme ;
+    dcterms:title "RelaRiC Transfer Receipt Issues"@en ;
+    dcterms:description "A discrepancy found when a transfer is checked against the selection (heratio#1855)."@en ;
+    dcterms:issued "2026-12-29"^^xsd:date ;
+    skos:hasTopConcept v:missing, v:unexpected, v:checksum .
+
+v:missing a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Selected but not received"@en, "Gekies maar nie ontvang nie"@af, "Seleccionado pero no recibido"@es, "Sélectionné mais non reçu"@fr, "Selecionado mas não recebido"@pt, "Ausgewählt, aber nicht eingegangen"@de, "Geselecteerd maar niet ontvangen"@nl ;
+    skos:scopeNote "Not a RiC-O term: kept with the transfer offer and its selection, as Heratio's ahg-transfer keeps it; the notation is the code used in the manifest and decision exchange format."@en ;
+    skos:definition "A line taken on is not in the package."@en .
+
+v:unexpected a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Received but not selected"@en, "Ontvang maar nie gekies nie"@af, "Recibido pero no seleccionado"@es, "Reçu mais non sélectionné"@fr, "Recebido mas não selecionado"@pt, "Eingegangen, aber nicht ausgewählt"@de, "Ontvangen maar niet geselecteerd"@nl ;
+    skos:scopeNote "Not a RiC-O term: kept with the transfer offer and its selection, as Heratio's ahg-transfer keeps it; the notation is the code used in the manifest and decision exchange format."@en ;
+    skos:definition "The package holds an item no line taken on names."@en .
+
+v:checksum a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Checksum failed"@en, "Kontrolesom het misluk"@af, "Suma de comprobación fallida"@es, "Somme de contrôle en échec"@fr, "Soma de verificação falhou"@pt, "Prüfsumme fehlgeschlagen"@de, "Controlegetal mislukt"@nl ;
+    skos:scopeNote "Not a RiC-O term: kept with the transfer offer and its selection, as Heratio's ahg-transfer keeps it; the notation is the code used in the manifest and decision exchange format."@en ;
+    skos:definition "The item arrived but its SHA-256 is not the one packaged."@en .

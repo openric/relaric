@@ -1,0 +1,72 @@
+# RelaRiC - Transfer Offer Statuses.
+# Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
+# SPDX-License-Identifier: AGPL-3.0-or-later
+#
+# Where an offer of records from a transferring body stands, from submission to ingest (heratio#1855; the codes are the exchange format's).
+
+@prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix v:       <https://workspace.openric.org/vocab/transfer-offer-status/> .
+
+v: a skos:ConceptScheme ;
+    dcterms:title "RelaRiC Transfer Offer Statuses"@en ;
+    dcterms:description "Where an offer of records from a transferring body stands, from submission to ingest (heratio#1855; the codes are the exchange format's)."@en ;
+    dcterms:issued "2026-12-29"^^xsd:date ;
+    skos:hasTopConcept v:submitted, v:decided, v:packaged, v:transmitted, v:received, v:receipt_closed, v:ingested, v:withdrawn .
+
+v:submitted a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Submitted - awaiting selection"@en, "Ingedien - wag op keuse"@af, "Presentada - pendiente de selección"@es, "Soumise - en attente de sélection"@fr, "Submetida - aguarda seleção"@pt, "Eingereicht - wartet auf Auswahl"@de, "Ingediend - wacht op selectie"@nl ;
+    skos:scopeNote "Not a RiC-O term: kept with the transfer offer and its selection, as Heratio's ahg-transfer keeps it; the notation is the code used in the manifest and decision exchange format."@en ;
+    skos:definition "The manifest is in; the archive has not sent its selection."@en .
+
+v:decided a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Selection sent to the department"@en, "Keuse aan die departement gestuur"@af, "Selección enviada al organismo"@es, "Sélection envoyée au service"@fr, "Seleção enviada ao organismo"@pt, "Auswahl an die Behörde gesandt"@de, "Selectie naar de overheidsdienst gestuurd"@nl ;
+    skos:scopeNote "Not a RiC-O term: kept with the transfer offer and its selection, as Heratio's ahg-transfer keeps it; the notation is the code used in the manifest and decision exchange format."@en ;
+    skos:definition "Every line has a decision and the department has it."@en .
+
+v:packaged a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Selected items packaged"@en, "Gekose items verpak"@af, "Elementos seleccionados empaquetados"@es, "Éléments sélectionnés conditionnés"@fr, "Itens selecionados empacotados"@pt, "Ausgewählte Einheiten verpackt"@de, "Geselecteerde stukken verpakt"@nl ;
+    skos:scopeNote "Not a RiC-O term: kept with the transfer offer and its selection, as Heratio's ahg-transfer keeps it; the notation is the code used in the manifest and decision exchange format."@en ;
+    skos:definition "The lines taken on are packaged, each with its SHA-256."@en .
+
+v:transmitted a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Transferred - awaiting receipt"@en, "Oorgedra - wag op ontvangs"@af, "Transferida - pendiente de recepción"@es, "Transférée - en attente de réception"@fr, "Transferida - aguarda receção"@pt, "Übergeben - wartet auf Eingang"@de, "Overgedragen - wacht op ontvangst"@nl ;
+    skos:scopeNote "Not a RiC-O term: kept with the transfer offer and its selection, as Heratio's ahg-transfer keeps it; the notation is the code used in the manifest and decision exchange format."@en ;
+    skos:definition "The package has been sent to the archive."@en .
+
+v:received a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Received - checking against the selection"@en, "Ontvang - word teen die keuse nagegaan"@af, "Recibida - cotejando con la selección"@es, "Reçue - vérification par rapport à la sélection"@fr, "Recebida - a verificar face à seleção"@pt, "Eingegangen - Abgleich mit der Auswahl"@de, "Ontvangen - controle tegen de selectie"@nl ;
+    skos:scopeNote "Not a RiC-O term: kept with the transfer offer and its selection, as Heratio's ahg-transfer keeps it; the notation is the code used in the manifest and decision exchange format."@en ;
+    skos:definition "What came is being compared with what was selected."@en .
+
+v:receipt_closed a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Receipt closed"@en, "Ontvangs afgesluit"@af, "Recepción cerrada"@es, "Réception clôturée"@fr, "Receção encerrada"@pt, "Eingang abgeschlossen"@de, "Ontvangst afgesloten"@nl ;
+    skos:scopeNote "Not a RiC-O term: kept with the transfer offer and its selection, as Heratio's ahg-transfer keeps it; the notation is the code used in the manifest and decision exchange format."@en ;
+    skos:definition "Every discrepancy is resolved or there were none."@en .
+
+v:ingested a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Ingested"@en, "Opgeneem"@af, "Ingresada"@es, "Intégrée"@fr, "Incorporada"@pt, "Übernommen"@de, "Opgenomen"@nl ;
+    skos:scopeNote "Not a RiC-O term: kept with the transfer offer and its selection, as Heratio's ahg-transfer keeps it; the notation is the code used in the manifest and decision exchange format."@en ;
+    skos:definition "The received items are an accession with their descriptions."@en .
+
+v:withdrawn a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Withdrawn by the department"@en, "Deur die departement teruggetrek"@af, "Retirada por el organismo"@es, "Retirée par le service"@fr, "Retirada pelo organismo"@pt, "Von der Behörde zurückgezogen"@de, "Door de overheidsdienst ingetrokken"@nl ;
+    skos:scopeNote "Not a RiC-O term: kept with the transfer offer and its selection, as Heratio's ahg-transfer keeps it; the notation is the code used in the manifest and decision exchange format."@en ;
+    skos:definition "The department withdrew the offer before the selection was sent."@en .

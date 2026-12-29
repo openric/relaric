@@ -21,6 +21,7 @@
             ],
             'Manage' => [
                 'accessions.index' => [__('Accessions'), $user->mayAnywhere('read', 'accession'), 'accessions.*'],
+                'transfers.index' => [__('Transfer offers'), \App\Transfers\TransferOffers::isStaff($user) || \App\Transfers\TransferOffers::bodyIds($user) !== [], 'transfers.*'],
                 'agreements.index' => [__('Donor agreements'), $user->mayAnywhere('read', 'agreement'), 'agreements.*'],
                 'vendors.index' => [__('Vendors'), $user->mayAnywhere('read', 'vendor'), 'vendors.*'],
                 'vocabularies.index' => [__('Taxonomies'), true, 'vocabularies.*'],

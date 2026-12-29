@@ -152,6 +152,9 @@ use App\Site\Articles;
 use App\Site\LandingPages;
 use App\Site\StaticPages;
 use App\Support\Vocab;
+use App\Transfers\SharePoint;
+use App\Transfers\TransferOffers;
+use App\Transfers\TransferSetup;
 use App\Translation\InterfaceStrings;
 use App\Vendors\Vendors;
 use App\Vocabulary\ConceptService;
@@ -585,6 +588,16 @@ class AccessMatrixTest extends TestCase
             app(DocumentTemplates::class)->saveDocument($admin, $template, ['values' => ['name' => 'Anna']]),
             app(DocumentTemplates::class)->savePrintTemplate($admin, ['name' => 'Slip', 'code' => 'slip', 'body' => '{record}', 'is_active' => 1]),
             app(Quotas::class)->save($admin, ['scope' => 'global', 'max_downloads' => 100, 'is_active' => 1]), app(RightsPolicies::class)->save($admin, $letter, ['policy_type' => 'prohibition', 'action' => 'distribute'])]);
+        // #64 and #76: a transfer offer with its body, destination, a line, a receipt issue, and a SharePoint connection.
+        $make('transfer offer', function () use ($institution, $admin, $holder) {
+            $body = app(TransferSetup::class)->saveBody($institution, ['code' => 'DEP', 'name' => 'Department of Works', 'is_active' => 1], $admin);
+            $destination = app(TransferSetup::class)->saveDestination($institution, ['code' => 'RA', 'name' => 'Riverside Archives', 'level' => 'other', 'repository' => $holder->id, 'is_active' => 1], $admin);
+            $offer = app(TransferOffers::class)->submit($institution, ['body' => $body, 'title' => 'Works files', 'lines' => [['reference' => 'W/1', 'title' => 'Bridge plans']]], $admin);
+            $issue = $offer->issues()->create(['line_id' => $offer->lines[0]->id, 'reference' => 'W/1', 'kind_id' => TransferOffers::concept('transfer-receipt-issue', 'missing')->id, 'created_at' => now()]);
+
+            return [$body, $destination, $offer, $offer->lines[0], $issue, app(SharePoint::class)->saveConnection($institution, ['label' => 'Tenant', 'tenant_id' => 'example.onmicrosoft.com',
+                'client_id' => '11111111-2222-3333-4444-555555555555', 'client_secret' => 'not-a-secret'], $admin)];
+        });
     }
 
     public function test_another_institutions_administrator_is_refused_every_object_by_its_address(): void

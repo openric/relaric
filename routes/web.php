@@ -133,6 +133,7 @@ use App\Http\Controllers\StudioController;
 use App\Http\Controllers\SubmissionController;
 use App\Http\Controllers\SwordController;
 use App\Http\Controllers\TeachingController;
+use App\Http\Controllers\TransferController;
 use App\Http\Controllers\TranslationController;
 use App\Http\Controllers\TwoFactorController;
 use App\Http\Controllers\VendorController;
@@ -671,6 +672,28 @@ Route::middleware(['auth', 'active'])->group(function () {
         Route::post('/{vendor}/delete', [VendorController::class, 'destroy'])->whereUuid('vendor')->name('destroy');
         Route::get('/{vendor}/request', [VendorController::class, 'requestWork'])->whereUuid('vendor')->name('request');
         Route::post('/{vendor}/request', [VendorController::class, 'storeTransaction'])->whereUuid('vendor')->name('transactions.store');
+    });
+
+    // Transfer offers and selection (openric/relaric#64, heratio#1855): records officers for their bodies, archive staff for all; each action checks who may.
+    Route::prefix('transfers')->name('transfers.')->whereUuid(['offer', 'line', 'issue', 'body', 'destination', 'connection'])->group(function () {
+        Route::get('/', [TransferController::class, 'index'])->name('index');
+        Route::get('/new', [TransferController::class, 'create'])->name('create');
+        Route::post('/', [TransferController::class, 'store'])->name('store');
+        Route::get('/report', [TransferController::class, 'report'])->name('report');
+        Route::get('/setup', [TransferController::class, 'setup'])->name('setup');
+        Route::post('/setup/bodies/{body?}', [TransferController::class, 'saveBody'])->name('setup.body');
+        Route::post('/setup/destinations/{destination?}', [TransferController::class, 'saveDestination'])->name('setup.destination');
+        Route::post('/setup/sharepoint/{connection?}', [TransferController::class, 'saveSharePoint'])->name('setup.sharepoint');
+        Route::get('/sharepoint', [TransferController::class, 'sharePointCreate'])->name('sharepoint');
+        Route::post('/sharepoint', [TransferController::class, 'sharePointStore'])->name('sharepoint.store');
+        Route::get('/{offer}', [TransferController::class, 'show'])->name('show');
+        Route::get('/{offer}/decision.json', [TransferController::class, 'decision'])->name('decision');
+        Route::get('/{offer}/package', [TransferController::class, 'package'])->name('package');
+        Route::post('/{offer}/lines/{line}', [TransferController::class, 'decide'])->name('decide');
+        Route::post('/{offer}/lines/{line}/answer', [TransferController::class, 'answer'])->name('answer');
+        Route::post('/{offer}/receive', [TransferController::class, 'receive'])->name('receive');
+        Route::post('/{offer}/issues/{issue}', [TransferController::class, 'resolve'])->name('resolve');
+        Route::post('/{offer}/{step}', [TransferController::class, 'step'])->whereIn('step', ['decision', 'withdraw', 'package', 'transmitted', 'close', 'ingest'])->name('step');
     });
 
     // Accessions (Heratio's ahg-accession-manage, roadmap phase 9a): staff only, under the accession permissions.

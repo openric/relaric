@@ -10,6 +10,7 @@ use App\Http\Controllers\Api\DiscoveryController;
 use App\Http\Controllers\Api\GraphController;
 use App\Http\Controllers\Api\OaiController;
 use App\Http\Controllers\Api\ProposalController;
+use App\Http\Controllers\Api\TransferApiController;
 use App\Http\Controllers\IntakeController;
 use App\Http\Middleware\AuthenticateApiKey;
 use App\Http\Middleware\ServeRicApi;
@@ -63,4 +64,11 @@ Route::middleware([ServeRicApi::class, 'throttle:600,1'])->group(function () {
     Route::get('/proposals', [ProposalController::class, 'index'])->middleware(AuthenticateApiKey::class.':read')->name('api.proposals');
     // A scanner's or capture station's files made a record (roadmap phase 22a, Heratio's scan API).
     Route::post('/intake', [IntakeController::class, 'api'])->middleware(AuthenticateApiKey::class.':write')->name('api.intake');
+    // Transfer offers from a department's own system (openric/relaric#64, Heratio's /api/v2/transfer, heratio#1855).
+    Route::prefix('transfer/offers')->name('api.transfer.')->where(['reference' => '[A-Za-z0-9_-]+', 'lineNo' => '[0-9]+'])->group(function () {
+        Route::post('/', [TransferApiController::class, 'submit'])->middleware(AuthenticateApiKey::class.':write')->name('submit');
+        Route::get('/', [TransferApiController::class, 'index'])->middleware(AuthenticateApiKey::class.':read')->name('index');
+        Route::get('/{reference}', [TransferApiController::class, 'decision'])->middleware(AuthenticateApiKey::class.':read')->name('decision');
+        Route::post('/{reference}/lines/{lineNo}/answer', [TransferApiController::class, 'answer'])->middleware(AuthenticateApiKey::class.':write')->name('answer');
+    });
 });

@@ -1,0 +1,72 @@
+# RelaRiC - Reasons for Not Taking On.
+# Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
+# SPDX-License-Identifier: AGPL-3.0-or-later
+#
+# Why the archive declines a line of a transfer manifest; the codes are Heratio's offer reasons (heratio#1849, heratio#1855).
+
+@prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix v:       <https://workspace.openric.org/vocab/transfer-decline-reason/> .
+
+v: a skos:ConceptScheme ;
+    dcterms:title "RelaRiC Reasons for Not Taking On"@en ;
+    dcterms:description "Why the archive declines a line of a transfer manifest; the codes are Heratio's offer reasons (heratio#1849, heratio#1855)."@en ;
+    dcterms:issued "2026-12-29"^^xsd:date ;
+    skos:hasTopConcept v:out_of_scope, v:duplicate, v:low_value, v:condition, v:rights, v:resources, v:better_home, v:other .
+
+v:out_of_scope a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Outside the collecting policy"@en, "Buite die versamelbeleid"@af, "Fuera de la política de adquisiciones"@es, "Hors de la politique d'acquisition"@fr, "Fora da política de aquisição"@pt, "Außerhalb der Sammlungsrichtlinie"@de, "Buiten het verwervingsbeleid"@nl ;
+    skos:scopeNote "Not a RiC-O term: kept with the transfer offer and its selection, as Heratio's ahg-transfer keeps it; the notation is the code used in the manifest and decision exchange format."@en ;
+    skos:definition "The records fall outside what the archive collects."@en .
+
+v:duplicate a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Already held or duplicated"@en, "Reeds gehou of gedupliseer"@af, "Ya conservado o duplicado"@es, "Déjà conservé ou en double"@fr, "Já detido ou duplicado"@pt, "Bereits vorhanden oder doppelt"@de, "Al aanwezig of dubbel"@nl ;
+    skos:scopeNote "Not a RiC-O term: kept with the transfer offer and its selection, as Heratio's ahg-transfer keeps it; the notation is the code used in the manifest and decision exchange format."@en ;
+    skos:definition "The archive already holds the records or a copy of them."@en .
+
+v:low_value a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Low evidential or research value"@en, "Lae bewys- of navorsingswaarde"@af, "Bajo valor probatorio o de investigación"@es, "Faible valeur probante ou de recherche"@fr, "Baixo valor probatório ou de investigação"@pt, "Geringer Beweis- oder Forschungswert"@de, "Geringe bewijs- of onderzoekswaarde"@nl ;
+    skos:scopeNote "Not a RiC-O term: kept with the transfer offer and its selection, as Heratio's ahg-transfer keeps it; the notation is the code used in the manifest and decision exchange format."@en ;
+    skos:definition "Appraisal found too little value to keep."@en .
+
+v:condition a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Condition or preservation risk"@en, "Toestand of bewaringsrisiko"@af, "Estado o riesgo de conservación"@es, "État ou risque de conservation"@fr, "Estado ou risco de preservação"@pt, "Zustand oder Erhaltungsrisiko"@de, "Toestand of conserveringsrisico"@nl ;
+    skos:scopeNote "Not a RiC-O term: kept with the transfer offer and its selection, as Heratio's ahg-transfer keeps it; the notation is the code used in the manifest and decision exchange format."@en ;
+    skos:definition "The condition of the records puts their care at risk."@en .
+
+v:rights a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Rights or access restrictions cannot be met"@en, "Regte of toegangsbeperkings kan nie nagekom word nie"@af, "No se pueden cumplir los derechos o restricciones de acceso"@es, "Les droits ou restrictions d'accès ne peuvent être respectés"@fr, "Os direitos ou restrições de acesso não podem ser cumpridos"@pt, "Rechte oder Zugangsbeschränkungen nicht einhaltbar"@de, "Rechten of toegangsbeperkingen niet na te leven"@nl ;
+    skos:scopeNote "Not a RiC-O term: kept with the transfer offer and its selection, as Heratio's ahg-transfer keeps it; the notation is the code used in the manifest and decision exchange format."@en ;
+    skos:definition "The archive cannot honour the rights or restrictions that come with them."@en .
+
+v:resources a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "No space or resources to care for it"@en, "Geen ruimte of middele om dit te versorg nie"@af, "Sin espacio ni recursos para su cuidado"@es, "Pas d'espace ni de ressources pour en prendre soin"@fr, "Sem espaço nem recursos para o cuidar"@pt, "Kein Platz oder keine Mittel für die Pflege"@de, "Geen ruimte of middelen voor de zorg"@nl ;
+    skos:scopeNote "Not a RiC-O term: kept with the transfer offer and its selection, as Heratio's ahg-transfer keeps it; the notation is the code used in the manifest and decision exchange format."@en ;
+    skos:definition "The archive has no room or means to care for them."@en .
+
+v:better_home a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Better held elsewhere"@en, "Beter elders gehou"@af, "Mejor conservado en otro lugar"@es, "Mieux conservé ailleurs"@fr, "Melhor detido noutro local"@pt, "Anderswo besser aufgehoben"@de, "Elders beter bewaard"@nl ;
+    skos:scopeNote "Not a RiC-O term: kept with the transfer offer and its selection, as Heratio's ahg-transfer keeps it; the notation is the code used in the manifest and decision exchange format."@en ;
+    skos:definition "Another archive is the better place for them."@en .
+
+v:other a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Other (see note)"@en, "Ander (sien nota)"@af, "Otro (véase la nota)"@es, "Autre (voir la note)"@fr, "Outro (ver nota)"@pt, "Sonstiges (siehe Anmerkung)"@de, "Anders (zie notitie)"@nl ;
+    skos:scopeNote "Not a RiC-O term: kept with the transfer offer and its selection, as Heratio's ahg-transfer keeps it; the notation is the code used in the manifest and decision exchange format."@en ;
+    skos:definition "Another reason, given in the note."@en .
