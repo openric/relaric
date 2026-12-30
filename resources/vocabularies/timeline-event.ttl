@@ -39,7 +39,7 @@ v:assigned a skos:Concept ;
 v:reviewed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Reviewed"@en, "Hersien"@af, "Revisado"@es, "Examiné"@fr, "Revisto"@pt, "Geprüft"@de, "Beoordeeld"@nl ;
+    skos:prefLabel "Reviewed"@en, "Nagegaan"@af, "Revisado"@es, "Examiné"@fr, "Revisto"@pt, "Geprüft"@de, "Beoordeeld"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession's intake, as PSIS and Heratio keep it."@en ;
     skos:definition "Its review began."@en .
 

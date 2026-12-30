@@ -32,7 +32,7 @@ v:packaged a skos:Concept ;
 v:transmitted a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Transmitted"@en, "Gestuur"@af, "Transmitido"@es, "Transmis"@fr, "Transmitido"@pt, "Übertragen"@de, "Verzonden"@nl ;
+    skos:prefLabel "Transmitted"@en, "Versend"@af, "Transmitido"@es, "Transmis"@fr, "Transmitido"@pt, "Übertragen"@de, "Verzonden"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the transfer to the National Archives and Records Service of South Africa, as Heratio's ahg-narssa keeps it."@en ;
     skos:definition "Sent to the National Archives."@en .
 

@@ -102,7 +102,7 @@ v:completed a skos:Concept ;
 v:comment a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Comment"@en, "Kommentaar"@af, "Comentario"@es, "Commentaire"@fr, "Comentário"@pt, "Kommentar"@de, "Opmerking"@nl ;
+    skos:prefLabel "Comment"@en, "Opmerking"@af, "Comentario"@es, "Commentaire"@fr, "Comentário"@pt, "Kommentar"@de, "Opmerking"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the workflow, as Heratio's ahg-workflow keeps it."@en ;
     skos:definition "A comment."@en .
 

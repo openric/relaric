@@ -53,7 +53,7 @@ v:weak a skos:Concept ;
 v:duplicate a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Duplicate"@en, "Duplikaat"@af, "Duplicar"@es, "Dupliquer"@fr, "Duplicado"@pt, "Duplizieren"@de, "Dupliceer"@nl ;
+    skos:prefLabel "Duplicate"@en, "Dupliseer"@af, "Duplicar"@es, "Dupliquer"@fr, "Duplicado"@pt, "Duplizieren"@de, "Dupliceer"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "The same as another."@en .
 

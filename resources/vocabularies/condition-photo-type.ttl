@@ -25,7 +25,7 @@ v:general a skos:Concept ;
 v:detail a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Detail"@en, "Detail"@af, "Detalle"@es, "Détail"@fr, "Pormenor"@pt, "Detail"@de, "Detail"@nl ;
+    skos:prefLabel "Detail"@en, "Besonderhede"@af, "Detalle"@es, "Détail"@fr, "Pormenor"@pt, "Detail"@de, "Detail"@nl ;
     skos:scopeNote "Not a RiC-O term: a kind of condition photograph, after Heratio's condition_image types (ADR 0030)."@en ;
     skos:definition "A part of it."@en .
 

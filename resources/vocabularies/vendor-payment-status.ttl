@@ -53,7 +53,7 @@ v:completed a skos:Concept ;
 v:failed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Failed"@en, "Misluk"@af, "Fallido"@es, "Échoué"@fr, "Falhado"@pt, "Fehlgeschlagen"@de, "Mislukt"@nl ;
+    skos:prefLabel "Failed"@en, "Gedruip"@af, "Fallido"@es, "Échoué"@fr, "Falhado"@pt, "Fehlgeschlagen"@de, "Mislukt"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's vendors and the work they do on its records, as Heratio's ahg-vendor keeps it."@en ;
     skos:definition "Payment failed."@en .
 

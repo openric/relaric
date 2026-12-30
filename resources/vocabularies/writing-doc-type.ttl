@@ -32,7 +32,7 @@ v:article a skos:Concept ;
 v:review a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Review"@en, "Resensie"@af, "Reseña"@es, "Compte rendu"@fr, "Resenha"@pt, "Besprechung"@de, "Recensie"@nl ;
+    skos:prefLabel "Review"@en, "Hersien"@af, "Reseña"@es, "Compte rendu"@fr, "Resenha"@pt, "Besprechung"@de, "Recensie"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A review."@en .
 

@@ -46,7 +46,7 @@ v:work a skos:Concept ;
 v:home a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Home"@en, "Huis"@af, "Domicilio"@es, "Domicile"@fr, "Residência"@pt, "Wohnsitz"@de, "home"@nl ;
+    skos:prefLabel "Home"@en, "Tuisblad"@af, "Domicilio"@es, "Domicile"@fr, "Residência"@pt, "Wohnsitz"@de, "home"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the contact point, for the staff who use it."@en ;
     skos:definition "Where a person can be reached at home."@en .
 

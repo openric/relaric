@@ -32,7 +32,7 @@ v:approved a skos:Concept ;
 v:declined a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Declined"@en, "Afgekeur"@af, "Rechazado"@es, "Refusé"@fr, "Recusado"@pt, "Abgelehnt"@de, "Geweigerd"@nl ;
+    skos:prefLabel "Declined"@en, "Geweier"@af, "Rechazado"@es, "Refusé"@fr, "Recusado"@pt, "Abgelehnt"@de, "Geweigerd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's loans between union members, as Heratio's ahg-federation keeps them."@en ;
     skos:definition "The holder will not lend it."@en .
 
@@ -46,7 +46,7 @@ v:in-transit a skos:Concept ;
 v:returned a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Returned"@en, "Terugbesorg"@af, "Devuelto"@es, "Retourné"@fr, "Devolvido"@pt, "Zurückgegeben"@de, "Teruggestuurd"@nl ;
+    skos:prefLabel "Returned"@en, "Teruggestuur"@af, "Devuelto"@es, "Retourné"@fr, "Devolvido"@pt, "Zurückgegeben"@de, "Teruggestuurd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's loans between union members, as Heratio's ahg-federation keeps them."@en ;
     skos:definition "Back with the holder."@en .
 

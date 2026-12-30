@@ -39,6 +39,6 @@ v:completed a skos:Concept ;
 v:failed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Failed"@en, "Misluk"@af, "Fallido"@es, "Échec"@fr, "Falhou"@pt, "Fehlgeschlagen"@de, "Mislukt"@nl ;
+    skos:prefLabel "Failed"@en, "Gedruip"@af, "Fallido"@es, "Échec"@fr, "Falhou"@pt, "Fehlgeschlagen"@de, "Mislukt"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the DOIs the institution registers at DataCite for its units of description, as Heratio's ahg-doi-manage keeps them."@en ;
     skos:definition "Not done after every attempt."@en .

@@ -39,6 +39,6 @@ v:suspended a skos:Concept ;
 v:retired a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Retired"@en, "Afgetree"@af, "Retirado"@es, "Retiré"@fr, "Retirado"@pt, "Außer Gebrauch"@de, "Buiten gebruik"@nl ;
+    skos:prefLabel "Retired"@en, "Onttrek"@af, "Retirado"@es, "Retiré"@fr, "Retirado"@pt, "Außer Gebrauch"@de, "Buiten gebruik"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's register of its AI systems, as Heratio's ahg-ai-compliance keeps it (EU AI Act; POPIA's accountability principle in South Africa)."@en ;
     skos:definition "No longer used."@en .

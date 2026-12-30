@@ -19,7 +19,7 @@ v: a skos:ConceptScheme ;
 v:fonds a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Fonds"@en, "Fondo"@es, "Fonds"@fr, "Fundo"@pt, "Bestand"@de, "Archief"@nl, "Fonds"@af, "기록물군"@ko ;
+    skos:prefLabel "Fonds"@en, "Fondo"@es, "Fonds"@fr, "Fundo"@pt, "Bestand"@de, "Archief"@nl, "Fondse"@af, "기록물군"@ko ;
     skos:scopeNote "ISAD(G) 3.1.4; exported as rico:RecordSet."@en ;
     skos:definition "The whole of the records created or accumulated by one creator."@en .
 

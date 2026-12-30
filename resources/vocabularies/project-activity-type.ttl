@@ -116,7 +116,7 @@ v:dmp a skos:Concept ;
 v:ethics a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Ethics approval"@en, "Etiekgoedkeuring"@af, "Aprobación ética"@es, "Approbation éthique"@fr, "Aprovação ética"@pt, "Ethikgenehmigung"@de, "Ethische goedkeuring"@nl ;
+    skos:prefLabel "Ethics approval"@en, "Etiese goedkeuring"@af, "Aprobación ética"@es, "Approbation éthique"@fr, "Aprovação ética"@pt, "Ethikgenehmigung"@de, "Ethische goedkeuring"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "An ethics approval recorded or changed."@en .
 

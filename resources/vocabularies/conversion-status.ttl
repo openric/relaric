@@ -39,7 +39,7 @@ v:completed a skos:Concept ;
 v:failed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Failed"@en, "Misluk"@af, "Fallido"@es, "Échec"@fr, "Falhado"@pt, "Fehlgeschlagen"@de, "Mislukt"@nl ;
+    skos:prefLabel "Failed"@en, "Gedruip"@af, "Fallido"@es, "Échec"@fr, "Falhado"@pt, "Fehlgeschlagen"@de, "Mislukt"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's preservation planning, as Heratio's ahg-preservation keeps it."@en ;
     skos:definition "The tool did not make it; the reason is kept."@en .
 

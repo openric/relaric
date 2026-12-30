@@ -49,6 +49,25 @@ jobs:
             --data-urlencode 'query=ASK { ?s ?p ?o }' https://workspace.openric.org/sparql)"
           echo "$answer"
           echo "$answer" | grep -q '"boolean" *: *true'
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          sparse-checkout: |
+            bin/english-on-screens
+            lang
+      - name: No English on the catalogue screens of a full interface language
+        # Ten releases in four days (1.10.12 to 1.11.2) fixed words shown in English on non-English screens. The same
+        # checker as tests/Feature/EnglishOnScreensTest.php, on the demonstration's home, a search, a record, the agent
+        # it names first and the explorer's way in, each with ?lang= for every full language. Korean is partial.
+        run: |
+          D=https://demo.relaric.com/discover
+          record=$(curl --silent --fail --max-time 60 "$D" | grep -o "$D/records/[0-9a-f-]*" | head -1)
+          agent=$(curl --silent --fail --max-time 60 "$record" | grep -o "$D/agents/[0-9a-f-]*" | head -1)
+          test -n "$record" || { echo "No record linked from the catalogue home"; exit 1; }
+          bad=0
+          for lang in af de es fr nl pt pt-BR; do
+            python3 bin/english-on-screens "$lang" "$D" "$D?q=letter" "$record" ${agent:+"$agent"} "$D/explore" || bad=1
+          done
+          exit $bad
       - name: The graph explorer names every kind and link in each full interface language
         # Five releases in a row (1.10.12 to 1.10.16) fixed words shown in English, or class names, on non-English
         # screens of the explorer. Its names come from one file, so a name left in English is caught here.

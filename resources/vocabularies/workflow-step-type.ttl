@@ -32,7 +32,7 @@ v:review a skos:Concept ;
 v:approve a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Approve"@en, "Goedkeur"@af, "Aprobar"@es, "Approuver"@fr, "Aprovar"@pt, "Genehmigen"@de, "Goedkeuren"@nl ;
+    skos:prefLabel "Approve"@en, "Keur goed"@af, "Aprobar"@es, "Approuver"@fr, "Aprovar"@pt, "Genehmigen"@de, "Goedkeuren"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the workflow, as Heratio's ahg-workflow keeps it."@en ;
     skos:definition "Approving it."@en .
 

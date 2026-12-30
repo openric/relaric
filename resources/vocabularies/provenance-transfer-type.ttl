@@ -102,7 +102,7 @@ v:loan-return a skos:Concept ;
 v:deposit a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Deposit"@en, "Bewaring"@af, "Depósito"@es, "Dépôt"@fr, "Depósito"@pt, "Depot"@de, "Depot"@nl ;
+    skos:prefLabel "Deposit"@en, "Deposito"@af, "Depósito"@es, "Dépôt"@fr, "Depósito"@pt, "Depot"@de, "Depot"@nl ;
     skos:scopeNote "Exported as the rico:ActivityType of the provenance step, a rico:Activity that affects the record (rico:affectsOrAffected). Heratio's group: Loans and deposits."@en ;
     skos:definition "Loans and deposits: deposit."@en .
 

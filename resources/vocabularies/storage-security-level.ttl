@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:open a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Open store"@en, "Almacenamiento abierto"@es, "Ouvert"@fr, "Aberto"@pt, "Offene Lagerung"@de, "Open toegankelijk"@nl ;
+    skos:prefLabel "Open store"@en, "Almacenamiento abierto"@es, "Ouvert"@fr, "Aberto"@pt, "Offene Lagerung"@de, "Open toegankelijk"@nl, "Oop stoor"@af ;
     skos:scopeNote "Not in RiC-O; collection management."@en ;
     skos:definition "Kept where staff work freely."@en .
 
 v:restricted a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Restricted"@en, "Restringido"@es, "Restreint"@fr, "Restrito"@pt, "Eingeschränkt"@de, "Beperkt"@nl ;
+    skos:prefLabel "Restricted"@en, "Restringido"@es, "Restreint"@fr, "Restrito"@pt, "Eingeschränkt"@de, "Beperkt"@nl, "Beperk"@af ;
     skos:scopeNote "Not in RiC-O; collection management."@en ;
     skos:definition "Kept where only named staff go."@en .
 
 v:confidential a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Confidential"@en, "Confidencial"@es, "Confidentiel"@fr, "Confidencial"@pt, "Vertraulich"@de, "Vertrouwelijk"@nl ;
+    skos:prefLabel "Confidential"@en, "Confidencial"@es, "Confidentiel"@fr, "Confidencial"@pt, "Vertraulich"@de, "Vertrouwelijk"@nl, "Vertroulik"@af ;
     skos:scopeNote "Not in RiC-O; collection management."@en ;
     skos:definition "Kept locked, opened by named staff only."@en .
 
 v:secure a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Secure"@en, "Seguro"@es, "Sécurisé"@fr, "Seguro"@pt, "Sicher"@de, "Geheim"@nl ;
+    skos:prefLabel "Secure"@en, "Seguro"@es, "Sécurisé"@fr, "Seguro"@pt, "Sicher"@de, "Geheim"@nl, "Sekere"@af ;
     skos:scopeNote "Not in RiC-O; collection management."@en ;
     skos:definition "Kept locked under a register of who opens it."@en .
 
 v:vault a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Vault"@en, "Bóveda"@es, "Coffre-fort"@fr, "Cofre"@pt, "Tresor"@de, "Zeer geheim"@nl ;
+    skos:prefLabel "Vault"@en, "Bóveda"@es, "Coffre-fort"@fr, "Cofre"@pt, "Tresor"@de, "Zeer geheim"@nl, "Kluis"@af ;
     skos:scopeNote "Not in RiC-O; collection management."@en ;
     skos:definition "Kept in a vault under dual control."@en .

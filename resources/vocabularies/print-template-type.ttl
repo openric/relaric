@@ -32,7 +32,7 @@ v:paging-slip a skos:Concept ;
 v:receipt a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Receipt"@en, "Kwitansie"@af, "Recibo"@es, "Reçu"@fr, "Recibo"@pt, "Empfangsbestätigung"@de, "Ontvangstbewijs"@nl ;
+    skos:prefLabel "Receipt"@en, "Ontvangsbewys"@af, "Recibo"@es, "Reçu"@fr, "Recibo"@pt, "Empfangsbestätigung"@de, "Ontvangstbewijs"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A receipt."@en .
 

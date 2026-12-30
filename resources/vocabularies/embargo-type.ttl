@@ -32,7 +32,7 @@ v:metadata-only a skos:Concept ;
 v:digital-only a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Files withheld"@en, "Lêers weerhou"@af, "Archivos restringidos"@es, "Pièces non communicables"@fr, "Processos retidos"@pt, "Dateien zurückgestellt"@de, "Stukken achtergehouden"@nl ;
+    skos:prefLabel "Files withheld"@en, "Lêers teruggehou"@af, "Archivos restringidos"@es, "Pièces non communicables"@fr, "Processos retidos"@pt, "Dateien zurückgestellt"@de, "Stukken achtergehouden"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the embargo, as Heratio's ahg-extended-rights keeps it (embargo.embargo_type)."@en ;
     skos:definition "The description and the thumbnail are shown; the reference copy and the master are withheld."@en .
 

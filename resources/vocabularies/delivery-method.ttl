@@ -32,7 +32,7 @@ v:email a skos:Concept ;
 v:post a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Post"@en, "Pos"@af, "Correo postal"@es, "Poste"@fr, "Postal normal"@pt, "Post"@de, "Post"@nl ;
+    skos:prefLabel "Post"@en, "Plaas"@af, "Correo postal"@es, "Poste"@fr, "Postal normal"@pt, "Post"@de, "Post"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "By post."@en .
 

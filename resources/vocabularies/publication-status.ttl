@@ -32,7 +32,7 @@ v:submitted a skos:Concept ;
 v:reviewed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Reviewed"@en, "Beoordeel"@af, "Revisado"@es, "Évalué"@fr, "Revisto"@pt, "Geprüft"@de, "Beoordeeld"@nl ;
+    skos:prefLabel "Reviewed"@en, "Nagegaan"@af, "Revisado"@es, "Évalué"@fr, "Revisto"@pt, "Geprüft"@de, "Beoordeeld"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Reviewed by the venue."@en .
 

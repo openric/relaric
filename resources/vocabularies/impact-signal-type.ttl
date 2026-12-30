@@ -18,7 +18,7 @@ v: a skos:ConceptScheme ;
 v:citation a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Citation"@en, "Sitering"@af, "Cita"@es, "Citation"@fr, "Citação"@pt, "Zitat"@de, "Verwijzing"@nl ;
+    skos:prefLabel "Citation"@en, "Aanhaling"@af, "Cita"@es, "Citation"@fr, "Citação"@pt, "Zitat"@de, "Verwijzing"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A work cites it."@en .
 

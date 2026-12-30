@@ -25,7 +25,7 @@ v:passed a skos:Concept ;
 v:failed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Failed"@en, "Misluk"@af, "Fallido"@es, "Échoué"@fr, "Falhado"@pt, "Fehlgeschlagen"@de, "Mislukt"@nl ;
+    skos:prefLabel "Failed"@en, "Gedruip"@af, "Fallido"@es, "Échoué"@fr, "Falhado"@pt, "Fehlgeschlagen"@de, "Mislukt"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the checks a unit must pass before it is published, as Heratio's ahg-workflow keeps them."@en ;
     skos:definition "The unit does not meet the rule, and may not be published until it does."@en .
 

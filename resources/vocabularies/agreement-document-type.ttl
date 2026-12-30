@@ -46,7 +46,7 @@ v:addendum a skos:Concept ;
 v:schedule a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Schedule"@en, "Bylae"@af, "Calendario"@es, "Barème"@fr, "Anexo"@pt, "Verzeichnis"@de, "Schema"@nl ;
+    skos:prefLabel "Schedule"@en, "Skeduleer"@af, "Calendario"@es, "Barème"@fr, "Anexo"@pt, "Verzeichnis"@de, "Schema"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the document of the donor agreement, as Heratio keeps it."@en ;
     skos:definition "A schedule to the agreement, such as a list of items."@en .
 

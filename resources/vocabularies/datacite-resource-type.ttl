@@ -25,7 +25,7 @@ v:Audiovisual a skos:Concept ;
 v:Book a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Book"@en, "Boek"@af, "Libro"@es, "Livre"@fr, "Livro"@pt, "Buch"@de, "Boek"@nl ;
+    skos:prefLabel "Book"@en, "Bespreek"@af, "Libro"@es, "Livre"@fr, "Livro"@pt, "Buch"@de, "Boek"@nl ;
     skos:scopeNote "Not a RiC-O term: DataCite Metadata Schema 4.5 resourceTypeGeneral, given to DataCite with a unit's DOI (roadmap phase 20c)."@en ;
     skos:definition "A book."@en .
 
