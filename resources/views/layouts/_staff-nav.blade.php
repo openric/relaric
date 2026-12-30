@@ -39,6 +39,7 @@
                 'reparative.index' => [__('Wording to review'), $user->mayAnywhere('review-proposals', 'description'), 'reparative.*'],
                 'agents.duplicates' => [__('Duplicate authority records'), $user->may('update', 'authority'), 'agents.duplicates'],
                 'alt-text.index' => [__('Alternative text'), $user->mayAnywhere('update', 'description'), 'alt-text.*'],
+                'depth.index' => [__('Depth pop-out'), $user->mayAnywhere('update', 'description') && \App\Support\Modules::on('depth'), 'depth.*'],
             ],
             'Workflow' => [
                 'workflow.dashboard' => [__('Dashboard'), true, 'workflow.dashboard'],
@@ -128,7 +129,6 @@
                 'formats.index' => [__('File formats'), $may('manage-institution'), 'formats.*'],
                 'models.defaults' => [__('3D models'), $may('manage-institution'), 'models.defaults*'],
                 'models.kiosks.index' => [__('3D kiosks'), $may('manage-institution') && \App\Support\Modules::on('3d'), 'models.kiosks*'],
-                'depth.index' => [__('Depth pop-out'), $user->mayAnywhere('update', 'description') && \App\Support\Modules::on('depth'), 'depth.*'],
                 'preservation.index' => [__('Preservation'), $may('manage-institution'), 'preservation.*'],
                 'archivematica.index' => [__('Archivematica'), $may('manage-institution'), 'archivematica.*'],
                 'federation.admin' => [__('Federation'), $may('manage-institution'), 'federation.*'],

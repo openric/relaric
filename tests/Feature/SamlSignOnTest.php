@@ -103,8 +103,9 @@ class SamlSignOnTest extends TestCase
     {
         $oids = ['eduPersonPrincipalName' => 'urn:oid:1.3.6.1.4.1.5923.1.1.1.6', 'mail' => 'urn:oid:0.9.2342.19200300.100.1.3',
             'displayName' => 'urn:oid:2.16.840.1.113730.3.1.241', 'eduPersonEntitlement' => 'urn:oid:1.3.6.1.4.1.5923.1.1.1.7'];
-        $now = gmdate('Y-m-d\TH:i:s\Z');
-        $later = gmdate('Y-m-d\TH:i:s\Z', time() + 300);
+        $shift = isset($as['expired']) ? -7200 : 0;
+        $now = gmdate('Y-m-d\TH:i:s\Z', time() + $shift);
+        $later = gmdate('Y-m-d\TH:i:s\Z', time() + 300 + $shift);
         $acs = route('sso.saml.acs', $this->provider);
         $audience = $as['audience'] ?? route('sso.saml.metadata', $this->provider);
         $reply = $inResponseTo === null ? '' : ' InResponseTo="'.$inResponseTo.'"';
@@ -117,7 +118,7 @@ class SamlSignOnTest extends TestCase
             .'<saml:Issuer>'.self::IDP.'</saml:Issuer>'
             .'<saml:Subject><saml:NameID Format="urn:oasis:names:tc:SAML:2.0:nameid-format:transient">_t'.bin2hex(random_bytes(6)).'</saml:NameID>'
             .'<saml:SubjectConfirmation Method="urn:oasis:names:tc:SAML:2.0:cm:bearer"><saml:SubjectConfirmationData NotOnOrAfter="'.$later.'" Recipient="'.$acs.'"'.$reply.'/></saml:SubjectConfirmation></saml:Subject>'
-            .'<saml:Conditions NotBefore="'.gmdate('Y-m-d\TH:i:s\Z', time() - 60).'" NotOnOrAfter="'.$later.'"><saml:AudienceRestriction><saml:Audience>'.$audience.'</saml:Audience></saml:AudienceRestriction></saml:Conditions>'
+            .'<saml:Conditions NotBefore="'.gmdate('Y-m-d\TH:i:s\Z', time() - 60 + $shift).'" NotOnOrAfter="'.$later.'"><saml:AudienceRestriction><saml:Audience>'.$audience.'</saml:Audience></saml:AudienceRestriction></saml:Conditions>'
             .'<saml:AuthnStatement AuthnInstant="'.$now.'" SessionIndex="_s1"><saml:AuthnContext><saml:AuthnContextClassRef>urn:oasis:names:tc:SAML:2.0:ac:classes:PasswordProtectedTransport</saml:AuthnContextClassRef></saml:AuthnContext></saml:AuthnStatement>'
             .'<saml:AttributeStatement>'.$statements.'</saml:AttributeStatement></saml:Assertion>';
         $signer = $as['signer'] ?? $this->idp;
@@ -125,6 +126,13 @@ class SamlSignOnTest extends TestCase
         // php-saml puts the signature first in an assertion; the schema wants it after the Issuer. Moving an enveloped
         // signature does not change what it signs.
         $signed = preg_replace('#(<ds:Signature\b.*?</ds:Signature>)(<saml:Issuer>.*?</saml:Issuer>)#s', '$2$1', $signed, 1);
+        if (isset($as['unsigned'])) {
+            $signed = $assertion;
+        }
+        if (isset($as['wrap'])) {
+            // Signature wrapping: an unsigned assertion naming someone else, beside the signed one.
+            $signed = str_replace($as['wrap'][0], $as['wrap'][1], $assertion).$signed;
+        }
         if (isset($as['tamper'])) {
             $signed = str_replace($as['tamper'][0], $as['tamper'][1], $signed);
         }
@@ -168,6 +176,12 @@ class SamlSignOnTest extends TestCase
         // Changed after signing: someone else's name put in.
         $this->postAnswer($this->answer($this->start(), self::THANDI, ['tamper' => ['thandi@riverside.ac.za', 'admin@riverside.ac.za']]))->assertSessionHasErrors('email');
         $this->assertGuest();
+        // Not signed at all; signed but expired; or a signed assertion wrapped beside an unsigned one naming someone else.
+        $this->postAnswer($this->answer($this->start(), self::THANDI, ['unsigned' => true]))->assertSessionHasErrors('email');
+        $this->postAnswer($this->answer($this->start(), self::THANDI, ['expired' => true]))->assertSessionHasErrors('email');
+        $this->postAnswer($this->answer($this->start(), self::THANDI, ['wrap' => ['thandi@riverside.ac.za', 'admin@riverside.ac.za']]))->assertSessionHasErrors('email');
+        $this->assertGuest();
+
         // For another service provider.
         $this->postAnswer($this->answer($this->start(), self::THANDI, ['audience' => 'https://elsewhere.example.org/sp']))->assertSessionHasErrors('email');
         $this->assertGuest();

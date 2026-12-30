@@ -14,12 +14,14 @@ use App\Accounts\AccountService;
 use App\Description\InstantiationService;
 use App\Description\RecordService;
 use App\Description\RepositoryService;
+use App\Exchange\Import\DublinCoreReader;
 use App\Exchange\Import\EacCpfReader;
 use App\Exchange\Import\EacFReader;
 use App\Exchange\Import\EadReader;
 use App\Exchange\Import\FileCheck;
 use App\Exchange\Import\Report;
 use App\Files\FileStore;
+use App\Ingest\Intake;
 use App\Models\Concept;
 use App\Models\Institution;
 use App\Models\NormalisationRule;
@@ -401,5 +403,45 @@ class AdversarialFilesTest extends TestCase
             }
         }
         $this->assertSame('', $this->hits(), 'an address was fetched through a document type');
+    }
+
+    public function test_the_other_xml_readers_read_no_file_and_fetch_no_address_through_an_entity_or_a_document_type(): void
+    {
+        // The two tests above reach EAD, METS and the file plan through entities, and EAD, EAC-CPF and EAC-F through a
+        // document type. This one gives both to the readers they left out: Dublin Core (#29) and its file check, the
+        // scan sidecar, EAC-CPF and EAC-F (30 December 2026, plan objective 3).
+        $address = $this->listen();
+        $doctypes = [
+            'entities' => fn ($root) => '<!DOCTYPE '.$root.' [<!ENTITY secret SYSTEM "file:///etc/passwd"><!ENTITY remote SYSTEM "'.$address.'/entity">'
+                .'<!ENTITY % param SYSTEM "'.$address.'/parameter"> %param;]>',
+            'external file' => fn ($root) => '<!DOCTYPE '.$root.' SYSTEM "file:///etc/passwd">',
+            'external address' => fn ($root) => '<!DOCTYPE '.$root.' SYSTEM "'.$address.'/dtd">',
+            'a second declaration' => fn ($root) => '<!DOCTYPE '.$root.'><!DOCTYPE '.$root.' SYSTEM "'.$address.'/second-dtd">',
+        ];
+        $title = 'Bridge &secret; &remote;';
+        $dc = fn ($d, $t) => '<?xml version="1.0"?>'.$d.'<oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/">'
+            ."<dc:title>$t</dc:title><dc:identifier>DC1</dc:identifier></oai_dc:dc>";
+        $readers = [
+            'dublin core' => ['oai_dc:dc', $dc, fn ($c) => (new DublinCoreReader)->read($c, 'en', new Report)],
+            'dublin core file check' => ['oai_dc:dc', $dc, fn ($c) => app(FileCheck::class)->check('dublin-core', $c)],
+            'scan sidecar' => ['heratioScan', fn ($d, $t) => '<?xml version="1.0"?>'.$d."<heratioScan><title>$t</title><identifier>S1</identifier></heratioScan>",
+                fn ($c) => Intake::sidecar($c)],
+            'eac-cpf' => ['eac-cpf', fn ($d, $t) => '<?xml version="1.0"?>'.$d.'<eac-cpf xmlns="urn:isbn:1-931666-33-4"><control><recordId>X1</recordId></control><cpfDescription>'
+                ."<identity><entityType>person</entityType><nameEntry><part>$t</part></nameEntry></identity></cpfDescription></eac-cpf>", fn ($c) => (new EacCpfReader)->read($c, 'en', new Report)],
+            'eac-f' => ['eaf', fn ($d, $t) => '<?xml version="1.0"?>'.$d."<eaf><control><recordId>F1</recordId></control><functionDescription><identity><nameEntry><part>$t</part></nameEntry></identity>"
+                .'</functionDescription></eaf>', fn ($c) => (new EacFReader)->read($c, 'en', new Report)],
+        ];
+        foreach ($readers as $kind => [$root, $make, $read]) {
+            foreach ($doctypes as $variant => $doctype) {
+                try {
+                    $result = (string) json_encode($read($make($doctype($root), $variant === 'entities' ? $title : 'Bridge')));
+                } catch (Throwable $e) {
+                    $result = $e->getMessage();
+                }
+                $this->assertStringNotContainsString('root:', $result, "$kind, $variant: a file was read");
+                $this->assertStringNotContainsString('/bin/', $result, "$kind, $variant: a file was read");
+            }
+        }
+        $this->assertSame('', $this->hits(), 'an address was fetched through an entity or a document type');
     }
 }

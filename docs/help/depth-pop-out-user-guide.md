@@ -11,7 +11,7 @@ Most of an archive's photographs are flat: prints, negatives, glass plates, post
 
 The effect needs the photograph and a depth map: a greyscale picture of the same scene where light means near and dark means far. A depth map is made by a depth model through the institution's AI gateway, or uploaded by staff who made one elsewhere.
 
-It is a Preview module, `depth`, off until an administrator turns it on (see Modules). Staff who may edit descriptions find **Depth pop-out** in the staff menu.
+It is a Preview module, `depth`, off until an administrator turns it on (see Modules). Staff who may edit descriptions find **Depth pop-out** under **Manage** in the staff menu.
 
 ## Switching it on
 
