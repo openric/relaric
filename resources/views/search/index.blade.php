@@ -4,13 +4,14 @@
 @section('content')
     @php($lang = \App\Support\Vocab::languages())
     @php($kinds = ['records' => 'Archival descriptions', 'agents' => 'Authority records', 'activities' => 'Activities', 'places' => 'Places', 'repositories' => 'Repositories'])
-    @php($link = fn (array $change) => route('search', array_filter([...['q' => $query, 'kind' => $kind, 'match' => request()->query('match') === 'pattern' ? 'pattern' : null] + $filters, ...$change], fn ($v) => $v !== null && $v !== '')))
+    @php($link = fn (array $change) => route('search', array_filter([...['q' => $query, 'kind' => $kind, 'match' => request()->query('match') === 'pattern' ? 'pattern' : null, 'other_languages' => request()->boolean('other_languages') ? 1 : null] + $filters, ...$change], fn ($v) => $v !== null && $v !== '')))
     <h1>{{ __('Search') }}</h1>
     <form method="get" action="{{ route('search') }}" role="search" style="display: flex; gap: .5rem; flex-wrap: wrap; max-width: 40rem">
         <label for="search-q" style="position: absolute; left: -999px">{{ __('Search') }}</label>
         <input id="search-q" name="q" value="{{ $query }}" style="flex: 1 1 16rem" autofocus>
         @include('search._mode', ['institutionId' => auth()->user()->institution_id])
         @include('search._pattern')
+        @include('search._languages', ['institutionId' => auth()->user()->institution_id])
         <button type="submit" style="margin: 0">{{ __('Search') }}</button>
     </form>
     <p class="meta">{{ $drafts ? __('Drafts are included.') : __('Published values only.') }} {{ __('Use quotes for a phrase, such as "town council"; a minus sign leaves a word out, such as council -minutes; OR finds either word.') }} {{ __('As a regular expression, ^Minutes of finds entries whose title begins so, and 19[0-4][0-9] any year from 1900 to 1949.') }}</p>
@@ -40,7 +41,7 @@
                 @endif
                 <h2>{{ __('Dates') }}</h2>
                 <form method="get" action="{{ route('search') }}" class="facet-years">
-                    @foreach(array_filter(['q' => $query, 'kind' => $kind, 'match' => request()->query('match') === 'pattern' ? 'pattern' : null, 'level' => $filters['level'], 'repository' => $filters['repository']]) as $name => $value)<input type="hidden" name="{{ $name }}" value="{{ $value }}">@endforeach
+                    @foreach(array_filter(['q' => $query, 'kind' => $kind, 'match' => request()->query('match') === 'pattern' ? 'pattern' : null, 'other_languages' => request()->boolean('other_languages') ? 1 : null, 'level' => $filters['level'], 'repository' => $filters['repository']]) as $name => $value)<input type="hidden" name="{{ $name }}" value="{{ $value }}">@endforeach
                     <label for="from">{{ __('From year') }}</label><input id="from" name="from" inputmode="numeric" size="5" value="{{ $filters['from'] }}">
                     <label for="to">{{ __('To year') }}</label><input id="to" name="to" inputmode="numeric" size="5" value="{{ $filters['to'] }}">
                     <button type="submit">{{ __('Apply') }}</button>
@@ -51,6 +52,7 @@
                     @foreach($search['results'] as $row)
                         <li><a href="{{ \App\Relations\EntityKinds::route($row['entity']) }}">{{ $row['title'] ?: \App\Relations\EntityKinds::label($row['entity']) }}</a>
                             <span class="meta">{{ $row['entity'] instanceof \App\Models\RecordResource ? collect([$row['entity']->level?->label($lang), $row['entity']->referenceCode()])->filter()->join(', ') : __(\App\Relations\EntityKinds::noun($row['entity'])) }}</span>
+                            @if(! empty($row['translated']))<span class="meta">{{ __('Found through a machine translation of the search') }}</span>@endif
                             <span class="snippet">{{ $row['snippet'] }}</span></li>
                     @endforeach
                 </ul>

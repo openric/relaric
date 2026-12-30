@@ -12,6 +12,7 @@
 
 namespace App\Http\Controllers;
 
+use App\Ai\CrossLanguage;
 use App\Ai\Evidence\RecordAiHistory;
 use App\Ai\Gateway;
 use App\Api\PublicCatalogue;
@@ -77,7 +78,11 @@ class DiscoverController extends Controller
         if ($query !== '') {
             $filters = ['kind' => $kind, 'level' => $this->uuidOrNull($request->query('level')), 'repository' => $this->uuidOrNull($request->query('repository')),
                 'from' => $this->yearOrNull($request->query('from')), 'to' => $this->yearOrNull($request->query('to'))];
-            $search = app(SearchService::class)->search($catalogue->institution, $query, true, $filters, max(1, (int) $request->query('page', 1)), 20, ['mode' => (string) $request->query('mode', 'words'), 'match' => (string) $request->query('match', 'words')]);
+            // In other languages too (openric/relaric#61): the query's translations are searched as further terms.
+            $cross = app(CrossLanguage::class)->forSearch($request, $catalogue->institution, null, $query);
+            $search = app(SearchService::class)->search($catalogue->institution, $query, true, $filters, max(1, (int) $request->query('page', 1)), 20, ['mode' => (string) $request->query('mode', 'words'),
+                'match' => (string) $request->query('match', 'words'), 'translations' => $cross['translations'] ?? []]);
+            $search['cross'] = $cross;
             $search['filters'] = $filters;
             $search['page'] = max(1, (int) $request->query('page', 1));
             $byTable = collect($search['results'])->groupBy('table');

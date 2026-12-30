@@ -6,6 +6,7 @@
 
 namespace App\Http\Controllers;
 
+use App\Ai\CrossLanguage;
 use App\Models\Concept;
 use App\Models\Repository;
 use App\Models\User;
@@ -36,7 +37,11 @@ class SearchController extends Controller
         $public = ! $user->mayAnywhere('view-draft', 'description');
         $options = ['mode' => (string) $request->query('mode', 'words'), 'user' => $user, 'match' => (string) $request->query('match', 'words')];
         // What the account may not read is left out by the search itself (ReadScope), so pages are full and the counts are its own.
+        // In other languages too (openric/relaric#61): the query's translations are searched as further terms.
+        $cross = app(CrossLanguage::class)->forSearch($request, $user->institution, $user, $query);
+        $options['translations'] = $cross['translations'] ?? [];
         $found = $search->search($user->institution, $query, $public, $filters, $page, self::PER_PAGE, $options);
+        $found['cross'] = $cross;
         $found['results'] = $this->readable($found['results'], $user);
 
         return view('search.index', ['query' => $query, 'kind' => $kind, 'filters' => $filters, 'page' => $page, 'search' => $found, 'perPage' => self::PER_PAGE,

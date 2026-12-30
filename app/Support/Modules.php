@@ -34,6 +34,8 @@ final class Modules
         'iiif-extras' => ['iiif-collections.*', 'iiif-workspaces.*', 'iiif-validation.*'],
         // Decision records of other systems (openric/relaric#60): Preview in 2.0.0, off until named.
         'decisions' => ['decisions.*', 'api.decisions.*'],
+        // Search across languages and Read in your language (openric/relaric#61): Preview in 2.0.0, and needs the AI gateway.
+        'cross-language' => ['records.read-in', 'discover.records.read-in', 'translations.coverage'],
     ];
 
     /**

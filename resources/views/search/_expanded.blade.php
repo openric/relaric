@@ -4,3 +4,9 @@
 @if(! empty($search['error']))<p class="meta" role="alert">{{ $search['error'] }}</p>@endif
 @if(! empty($search['close']))<p class="meta">{{ __('Nothing matched every word, so these are the closest matches by title. Check the spelling, or search for fewer words.') }}</p>@endif
 @if(($search['match'] ?? 'words') === 'pattern' && empty($search['error']))<p class="meta">{{ __('Searched with a regular expression, without regard to case.') }}</p>@endif
+@if(! empty($search['cross']))
+    {{-- Searched in other languages too (openric/relaric#61): each translation is named, and a language that could not be done is said plainly. --}}
+    @foreach($search['cross']['translations'] as $code => $text)<p class="meta">{{ __('Also searched in :language, by machine translation: :text', ['language' => \App\Description\IsoCodes::name('language', $code), 'text' => $text]) }}</p>@endforeach
+    @foreach($search['cross']['problems'] as $code => $reason)<p class="meta" role="status">{{ $reason }}</p>@endforeach
+    @if(! empty($search['cross']['names']))<p class="meta">{{ __('Kept as written: :names.', ['names' => implode(', ', $search['cross']['names'])]) }}</p>@endif
+@endif

@@ -32,6 +32,7 @@ use App\Http\Controllers\CommunityLabelController;
 use App\Http\Controllers\CommunityVocabularyController;
 use App\Http\Controllers\ConceptController;
 use App\Http\Controllers\ConditionController;
+use App\Http\Controllers\CrossLanguageController;
 use App\Http\Controllers\CspReportController;
 use App\Http\Controllers\CustomFieldController;
 use App\Http\Controllers\DateController;
@@ -322,6 +323,8 @@ Route::middleware(ServeDiscovery::class)->prefix('discover')->name('discover.')-
     Route::post('/ask/{message}/flag', [ChatController::class, 'flag'])->whereUuid('message')->middleware('throttle:10,1')->name('ask.flag');
     Route::get('/', [DiscoverController::class, 'home'])->name('home');
     Route::get('/records/{id}', [DiscoverController::class, 'record'])->name('record');
+    // Read in your language (openric/relaric#61): a machine translation on request, so the gateway is spared a crawler.
+    Route::get('/records/{id}/read-in', [CrossLanguageController::class, 'publicReadIn'])->middleware('throttle:10,1')->name('records.read-in');
     // A published description's evidence bundle of its AI history, where the institution offers it (openric/relaric#59).
     Route::get('/records/{id}/ai-evidence', [EvidenceController::class, 'bundle'])->middleware('throttle:20,1')->name('record.ai-evidence');
     // Ways into the collection (roadmap phase 17d1).
@@ -528,6 +531,8 @@ Route::middleware(['auth', 'active'])->group(function () {
         Route::post('/grid/bulk', [GridController::class, 'bulk'])->name('grid.bulk');
         Route::post('/grid/bulk/{bulk}/undo', [GridController::class, 'undo'])->whereUuid('bulk')->name('grid.undo');
         Route::post('/browse-settings', [RecordController::class, 'browseSettings'])->name('browse-settings');
+        // Read in your language, machine-translated on request and not stored (openric/relaric#61).
+        Route::get('/{record}/read-in', [CrossLanguageController::class, 'readIn'])->middleware('throttle:20,1')->name('read-in')->whereUuid('record');
         Route::get('/{record}/translate', [TranslationController::class, 'form'])->name('translate')->whereUuid('record');
         Route::post('/{record}/translate', [TranslationController::class, 'start'])->name('translate.start')->whereUuid('record');
         Route::post('/', [RecordController::class, 'store'])->name('store');
@@ -835,6 +840,8 @@ Route::middleware(['auth', 'active'])->group(function () {
 
     // Imports of archival description: a dry run, its report, then the import (WS-015).
     // The review queue of proposals sent through the API (ADR 0007); each proposal is checked against its record.
+    // Which languages the descriptions are in, and the machine translations waiting for review (openric/relaric#61).
+    Route::get('/translation-coverage', [CrossLanguageController::class, 'coverage'])->name('translations.coverage');
     // The institution's own wording of the interface (roadmap phase 17c).
     Route::middleware('access:translate,description')->prefix('interface-strings')->name('translation.')->group(function () {
         Route::get('/', [TranslationController::class, 'strings'])->name('strings');

@@ -18,6 +18,7 @@
     @if($display->allows($profile, 'clipboard'))@include('clipboard._button', ['type' => 'records', 'id' => $unit->id])@endif
     @if($display->allows($profile, 'favourites'))@include('favourites._button', ['entity' => $unit])@endif
     @if($display->allows($profile, 'cite'))<a href="{{ route('cite', $unit->id) }}" class="button-tertiary">{{ __('Cite') }}</a>@endif
+    @if(\App\Support\Modules::on('cross-language') && app(\App\Ai\Gateway::class)->available($unit->institution_id))<a href="{{ route('discover.records.read-in', $unit->id) }}" class="button-tertiary">{{ __('Read in your language') }}</a>@endif
     {{-- Learners missed the RiC-O line at the foot of the page (17 Dec 2026); it stays there too, with JSON-LD and RDF/XML. --}}
     <a href="{{ route('api.export', [$unit->id, 'format' => 'ttl']) }}" class="button-tertiary" download>{{ __('Download as RiC-O (Turtle)') }}</a>
     {{-- Its DOI, once findable (phase 20c). --}}

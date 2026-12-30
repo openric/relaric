@@ -34,6 +34,7 @@
                 'ai.answers' => [__('Flagged answers'), $user->mayAnywhere('review-proposals', 'description') && app(\App\Ai\Gateway::class)->available($user->institution_id), 'ai.answers*'],
                 'ai.attestation' => [__('Reviewing AI output'), $user->mayAnywhere('review-proposals', 'description') && app(\App\Ai\Gateway::class)->available($user->institution_id), 'ai.attest*'],
                 'translation.strings' => [__('Interface wording'), $user->mayAnywhere('translate', 'description'), 'translation.*'],
+                'translations.coverage' => [__('Translation coverage'), ($user->mayAnywhere('translate', 'description') || $user->mayAnywhere('update', 'description')) && \App\Support\Modules::on('cross-language'), 'translations.coverage'],
                 'authority.queue' => [__('Names to resolve'), $user->mayAnywhere('review-proposals', 'description'), 'authority.queue|authority.review|authority.parked|authority.create-form'],
                 'reparative.index' => [__('Wording to review'), $user->mayAnywhere('review-proposals', 'description'), 'reparative.*'],
                 'agents.duplicates' => [__('Duplicate authority records'), $user->may('update', 'authority'), 'agents.duplicates'],

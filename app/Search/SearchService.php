@@ -72,6 +72,10 @@ final class SearchService
         $scope = new ReadScope($institution->id, $reader);
         $settings = $meaning->settings($institution->id);
         $expanded = $mode === 'meaning' || $match === 'pattern' ? [] : app(Expansion::class)->terms($institution, $query, $settings, $user);
+        // The query in other languages (openric/relaric#61): searched as further terms; what only they find is marked.
+        $synonyms = $expanded;
+        $translations = $mode === 'meaning' || $match === 'pattern' ? [] : array_values(array_diff(array_unique(array_values($options['translations'] ?? [])), [$query], $expanded));
+        $expanded = [...$expanded, ...$translations];
         $config = $this->index->config(app()->getLocale());
         // The query and its widening terms, each its own tsquery, joined by OR.
         $plain = "(websearch_to_tsquery('simple', unaccent(?))".str_repeat(" || plainto_tsquery('simple', unaccent(?))", count($expanded)).')';
@@ -203,6 +207,18 @@ final class SearchService
                 'snippet' => new HtmlString(e(Str::limit(trim((string) preg_replace('/\s+/u', ' ', $row->body)), 240)))])->all();
             $matched = fn (array $except) => $apply(DB::table('search_entries as e')->whereIn('e.id', $ids ?: ['00000000-0000-0000-0000-000000000000']), $except);
         }
+        if ($translations !== [] && ! $close && $rows !== []) {
+            // Found by the query or its synonyms; the rest of the page came only through a translation.
+            $own = "(websearch_to_tsquery('simple', unaccent(?))".str_repeat(" || plainto_tsquery('simple', unaccent(?))", count($synonyms)).')';
+            $ownStemmed = '(websearch_to_tsquery(?::regconfig, unaccent(?))'.str_repeat(' || plainto_tsquery(?::regconfig, unaccent(?))', count($synonyms)).')';
+            $ownStemmedBindings = [$config, $query];
+            foreach ($synonyms as $term) {
+                array_push($ownStemmedBindings, $config, $term);
+            }
+            $direct = DB::table('search_entries as e')->where('e.institution_id', $institution->id)->where('e.public', $public)->whereIn('e.subject_id', array_column($rows, 'id'))
+                ->whereRaw("(e.plain @@ $own OR e.stemmed @@ $ownStemmed)", [$query, ...$synonyms, ...$ownStemmedBindings])->pluck('e.subject_id')->flip();
+            $rows = array_map(fn ($row) => $row + ['translated' => ! isset($direct[$row['id']])], $rows);
+        }
         if ($user !== null && $settings->rerank_history) {
             $rows = app(HistoryRerank::class)->rerank($rows, $user->id);
         }
@@ -221,7 +237,8 @@ final class SearchService
             'results' => array_values($rows),
             'facets' => $closeFacets ?? $facets($matched),
             'mode' => $mode,
-            'expanded' => $close ? [] : $expanded,
+            'expanded' => $close ? [] : $synonyms,
+            'translations' => $close ? [] : $translations,
             'match' => $match,
             'close' => $close,
             'error' => null,
