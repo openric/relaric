@@ -35,9 +35,11 @@ final class Modules
         // Decision records of other systems (openric/relaric#60): Preview in 2.0.0, off until named.
         'decisions' => ['decisions.*', 'api.decisions.*'],
         // Search across languages and Read in your language (openric/relaric#61): Preview in 2.0.0, and needs the AI gateway.
+        'cross-language' => ['records.read-in', 'discover.records.read-in', 'translations.coverage'],
         // Depth pop-out for photographs (openric/relaric#67): Preview in 2.0.0, and needs the AI gateway's depth route.
         'depth' => ['depth.*', 'discover.depth-map'],
-        'cross-language' => ['records.read-in', 'discover.records.read-in', 'translations.coverage'],
+        // Listen to descriptions and transcriptions (openric/relaric#62): Preview in 2.0.0, and needs the AI gateway's voices.
+        'listen' => ['records.listen.*', 'discover.records.listen.*', 'ai.voices', 'ai.voices.save'],
     ];
 
     /**

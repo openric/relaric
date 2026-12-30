@@ -59,7 +59,7 @@ class Gateway
      * Ask the gateway, and record the call. $path is under the gateway's /ai/v1 (such as "ollama/api/chat"); $body is
      * JSON, or form fields when $file (a path) is given; $trace: subject (a model), field, user, input (what is hashed
      * as the input), input_excerpt, model (asked for). $read turns the answer into what is recorded: output (text),
-     * confidence, model, model_version, details.
+     * confidence, model, model_version, details. With $trace['binary'] the answer is audio: $read gets ['bytes', 'content_type'].
      *
      * @param  callable(array): array{output: string, confidence?: ?float, model?: string, model_version?: string, details?: array}  $read
      * @return array{answer: array, read: array, inference: AiInference}
@@ -85,15 +85,17 @@ class Gateway
             $record(['succeeded' => false, 'error' => $e->getMessage()]);
             throw new AiUnavailable(__('The AI gateway did not answer.'));
         }
-        if (! $response->successful() || ! is_array($response->json())) {
-            $record(['succeeded' => false, 'error' => 'HTTP '.$response->status().': '.mb_substr($response->body(), 0, 500)]);
+        // Speech (#62) comes back as audio, not JSON: $trace['binary'] asks for the bytes, which are never logged.
+        $binary = (bool) ($trace['binary'] ?? false);
+        if (! $response->successful() || ($binary ? ! str_starts_with((string) $response->header('Content-Type'), 'audio/') : ! is_array($response->json()))) {
+            $record(['succeeded' => false, 'error' => 'HTTP '.$response->status().': '.($binary ? (string) $response->header('Content-Type') : mb_substr($response->body(), 0, 500))]);
             throw new AiUnavailable(__('The AI gateway refused the request (:status).', ['status' => $response->status()]));
         }
-        $answer = $response->json();
+        $answer = $binary ? ['bytes' => $response->body(), 'content_type' => (string) $response->header('Content-Type')] : $response->json();
         try {
             $result = $read($answer);
         } catch (Throwable $e) {
-            $record(['succeeded' => false, 'error' => 'unreadable answer: '.$e->getMessage(), 'output' => $response->body()]);
+            $record(['succeeded' => false, 'error' => 'unreadable answer: '.$e->getMessage()] + ($binary ? [] : ['output' => $response->body()]));
             throw new AiUnavailable(__('The AI gateway gave an answer RelaRiC could not read.'));
         }
 

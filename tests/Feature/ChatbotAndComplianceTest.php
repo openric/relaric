@@ -35,12 +35,14 @@ use App\Models\AiSetting;
 use App\Models\AiSystem;
 use App\Models\ChatConversation;
 use App\Models\ChatMessage;
+use App\Models\Concept;
 use App\Models\Institution;
 use App\Models\RecordResource;
 use App\Models\User;
 use App\Relations\RelationService;
 use App\Rights\Embargoes;
 use App\Search\SearchIndex;
+use App\Support\Vocab;
 use App\Vocabulary\SkosImporter;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Http\Client\Request as ClientRequest;
@@ -247,7 +249,8 @@ class ChatbotAndComplianceTest extends TestCase
         $this->offer();
         $compliance = app(Compliance::class);
         $systems = $compliance->systems($this->institution);
-        $this->assertCount(11, $systems, 'one for each AI service');
+        $this->assertCount(Concept::choices(Vocab::BASE.'ai-service/')->count(), $systems, 'one for each AI service');
+        $this->assertGreaterThanOrEqual(13, $systems->count(), 'with depth (#67) and reading aloud (#62)');
         $this->assertSame('limited', $systems->firstWhere('service.notation', 'chatbot')->riskClass->notation);
 
         $this->actingAs($this->admin)->post(route('ai.systems.halt', $systems->firstWhere('service.notation', 'summarize')), ['reason' => 'Summaries invent dates.'])->assertRedirect();

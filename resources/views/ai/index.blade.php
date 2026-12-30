@@ -60,6 +60,7 @@
             <label for="ai-depth-strength">{{ __('Strength of the effect (5 to 100)') }}</label><input id="ai-depth-strength" name="depth_strength" type="number" min="5" max="100" value="{{ $settings->depth_strength ?? 40 }}">
         </fieldset>
         @endif
+        @if(\App\Support\Modules::on('listen'))<p id="listen">{{ __('Listen: descriptions and transcriptions read aloud in a machine voice, one voice for each language.') }} <a href="{{ route('ai.voices') }}">{{ __('Listen voices') }}</a></p>@endif
         {{-- The catalogue's assistant (phase 17f): staff may ask it while AI is on; the public only when chosen here. --}}
         <fieldset id="assistant"><legend>{{ __('The catalogue\'s assistant') }}</legend>
             <p class="meta">{{ __('Answers questions from the records the reader may read, citing them; its answers are marked as written by AI, and readers may flag one as wrong for review.') }}</p>

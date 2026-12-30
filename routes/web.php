@@ -81,6 +81,7 @@ use App\Http\Controllers\JournalController;
 use App\Http\Controllers\JurisdictionController;
 use App\Http\Controllers\LabelController;
 use App\Http\Controllers\LensController;
+use App\Http\Controllers\ListenController;
 use App\Http\Controllers\LocalVocabularyController;
 use App\Http\Controllers\Model3dController;
 use App\Http\Controllers\ModelKioskController;
@@ -326,6 +327,8 @@ Route::middleware(ServeDiscovery::class)->prefix('discover')->name('discover.')-
     Route::get('/records/{id}', [DiscoverController::class, 'record'])->name('record');
     // Read in your language (openric/relaric#61): a machine translation on request, so the gateway is spared a crawler.
     Route::get('/records/{id}/read-in', [CrossLanguageController::class, 'publicReadIn'])->middleware('throttle:10,1')->name('records.read-in');
+    Route::get('/records/{id}/listen/script', [ListenController::class, 'publicScript'])->middleware('throttle:60,1')->name('records.listen.script');
+    Route::get('/records/{id}/listen/audio', [ListenController::class, 'publicAudio'])->middleware('throttle:120,1')->name('records.listen.audio');
     // A published description's evidence bundle of its AI history, where the institution offers it (openric/relaric#59).
     Route::get('/records/{id}/ai-evidence', [EvidenceController::class, 'bundle'])->middleware('throttle:20,1')->name('record.ai-evidence');
     // Ways into the collection (roadmap phase 17d1).
@@ -536,6 +539,9 @@ Route::middleware(['auth', 'active'])->group(function () {
         Route::post('/browse-settings', [RecordController::class, 'browseSettings'])->name('browse-settings');
         // Read in your language, machine-translated on request and not stored (openric/relaric#61).
         Route::get('/{record}/read-in', [CrossLanguageController::class, 'readIn'])->middleware('throttle:20,1')->name('read-in')->whereUuid('record');
+        // #62: listen to the description or a transcription; the audio calls the AI gateway, so it is throttled.
+        Route::get('/{record}/listen/script', [ListenController::class, 'script'])->name('listen.script')->whereUuid('record');
+        Route::get('/{record}/listen/audio', [ListenController::class, 'audio'])->middleware('throttle:120,1')->name('listen.audio')->whereUuid('record');
         Route::get('/{record}/translate', [TranslationController::class, 'form'])->name('translate')->whereUuid('record');
         Route::post('/{record}/translate', [TranslationController::class, 'start'])->name('translate.start')->whereUuid('record');
         Route::post('/', [RecordController::class, 'store'])->name('store');
@@ -1021,6 +1027,8 @@ Route::middleware(['auth', 'active'])->group(function () {
         // AI: the gateway, the institution's settings and the log of inferences (roadmap phase 17a).
         Route::prefix('admin/ai')->name('ai.')->whereUuid('inference')->group(function () {
             Route::get('/', [AiController::class, 'index'])->name('index');
+            Route::get('/voices', [ListenController::class, 'voices'])->name('voices');
+            Route::post('/voices', [ListenController::class, 'saveVoices'])->name('voices.save');
             Route::post('/', [AiController::class, 'save'])->name('save');
             Route::post('/annif-trial', [AiController::class, 'annifTrial'])->name('annif-trial');
             Route::post('/verify', [AiController::class, 'verify'])->name('verify');

@@ -34,6 +34,8 @@
     @if($publishedLead && \App\Support\Modules::on('scholarship'))<a href="{{ route('discover.research-leads.show', $publishedLead->id) }}" class="no-print" style="font-size: .85rem">{{ __('Research lead') }}</a>@endif
     @if($repatriation->public_lodging && \App\Support\Modules::on('repatriation'))<a href="{{ route('discover.repatriation.lodge', $unit->id) }}" class="no-print" style="font-size: .85rem">{{ __('Lodge a repatriation claim') }}</a>@endif
     </div>
+    {{-- #62: listen to the description, or a transcription, in a machine voice. --}}
+    @if(app(\App\Ai\Listen::class)->refusal($unit->institution_id) === null)@include('listen._player', ['scriptUrl' => route('discover.records.listen.script', $unit->id), 'audioUrl' => route('discover.records.listen.audio', $unit->id)])@endif
     {{-- The images under the title and above the description, as AtoM shows the digital object. --}}
     {{-- Heratio's imageflow: the pictures of the units inside, each opening its unit. --}}
     @if($childThumbnails->isNotEmpty() && $thumb !== 0)

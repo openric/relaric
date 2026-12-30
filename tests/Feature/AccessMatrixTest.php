@@ -216,7 +216,9 @@ class AccessMatrixTest extends TestCase
         'records.ai-evidence',
         // #69: the hologram export page of a model whose record the account reads; making an export still needs the model
         // file and the record's rights to allow copies (Heratio's mayExport for a signed-in user).
-        'models.holograms', 'records.read-in'];
+        'models.holograms', 'records.read-in',
+        // #62: listen to what the account may read; the text is built under the same rules as the page.
+        'records.listen.script', 'records.listen.audio'];
 
     private string $store;
 
