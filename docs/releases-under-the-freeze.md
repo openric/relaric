@@ -1,6 +1,6 @@
 # Releases under the feature freeze, from 1.5.0
 
-This page lists each RelaRiC release since 1.5.0 with its kind and, for a feature, the approval it was released under. Under the feature freeze, defect, security, hardening and conformance releases go out on the usual checks. A feature release needs Dr Johan Pieterse's own yes for that release. The kind is the one `bin/release` recorded (in the release's KM note and on its GitHub release).
+This page lists each RelaRiC release since 1.5.0 with its kind and, for a feature, the approval it was released under. Under the feature freeze, defect, security, hardening and conformance releases go out on the usual checks. A feature release needs Dr Johan Pieterse's own yes for that release. The kind is the one `bin/release` recorded (in the release's KM note and on its GitHub release). In the Approval column, "Not needed" means the release is a defect, security, hardening or conformance release, which needs no exception under the freeze; it says nothing about deployment.
 
 | Release | Date | Kind | What | Approval |
 |---|---|---|---|---|
@@ -41,4 +41,6 @@ This page lists each RelaRiC release since 1.5.0 with its kind and, for a featur
 
 : RelaRiC releases from 1.5.0, their kind and approval
 
-The demonstration runs 1.10.17. This was read on 29 December 2026 from the live installation's `VERSION` file, after the release deployed. Each release writes its own evidence of what was deployed to its GitHub release.
+The demonstration runs 1.11.2. This was read on 30 December 2026 from the live installation's `VERSION` file and from the read API's own version, and the conformance probe was run against it ([report](conformance/2026-12-30-v1.11.2.md)). From 1.10.18 to 1.11.2 every release was deployed; the scheduled Live check compares the running version with the latest release each time it runs.
+
+From 30 December 2026 `bin/release` refuses a release while the release now running has no conformance report in `docs/conformance/` (until then it only warned, and 1.10.18 to 1.11.2 went out ahead of their report). Run the specification's probe against the demonstration and add the report first; where a release cannot wait (a security fix, the demonstration down), `RELARIC_NO_REPORT='<the reason>'` lets it through and the reason is printed with the release. Each release writes its own evidence of what was deployed to its GitHub release.
