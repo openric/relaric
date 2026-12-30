@@ -47,6 +47,19 @@
             <p><label><input type="checkbox" name="evidence_public_bundle" value="1" @checked($settings->evidence_public_bundle)> {{ __('Offer the evidence bundle of a published description to the public') }}</label></p>
             <p><label><input type="checkbox" name="evidence_public_names" value="1" @checked($settings->evidence_public_names)> {{ __('Name the reviewers in public') }}</label></p>
         </fieldset>
+        {{-- The depth pop-out (openric/relaric#67): the Depth view on pages, and depth maps made through the gateway; each off until chosen. --}}
+        @if(\App\Support\Modules::on('depth'))
+        <fieldset id="depth"><legend>{{ __('Depth pop-out') }}</legend>
+            <p class="meta">{{ __('Photographs shown with a sense of depth, from a depth map made by a depth model through the AI gateway in GPU hours. Documents, maps and drawings, and images with more transcript than the limit, are left out unless an archivist includes them.') }} <a href="{{ route('depth.index') }}">{{ __('Depth maps') }}</a></p>
+            <p><label><input type="checkbox" name="depth_enabled" value="1" @checked($settings->depth_enabled)> {{ __('Offer the Depth view on record pages') }}</label></p>
+            <p><label><input type="checkbox" name="depth_ai_enabled" value="1" @checked($settings->depth_ai_enabled)> {{ __('Make depth maps through the AI gateway') }}</label></p>
+            <p><label><input type="hidden" name="depth_require_review" value="0"><input type="checkbox" name="depth_require_review" value="1" @checked($settings->depth_require_review ?? true)> {{ __('Show a depth map made by AI only once an archivist has accepted it') }}</label></p>
+            <label for="ai-depth-model">{{ __('Depth model (empty: :model)', ['model' => config('workspace.depth.model')]) }}</label><input id="ai-depth-model" name="depth_model" value="{{ $settings->depth_model }}" maxlength="200">
+            <label for="ai-depth-licences">{{ __('Licences a depth model may have, as SPDX ids (empty: :licences)', ['licences' => config('workspace.depth.licences')]) }}</label><input id="ai-depth-licences" name="depth_allowed_licences" value="{{ $settings->depth_allowed_licences }}" maxlength="500">
+            <label for="ai-depth-text">{{ __('Leave out images with more transcript than this many characters (0: never)') }}</label><input id="ai-depth-text" name="depth_text_threshold" type="number" min="0" max="100000" value="{{ $settings->depth_text_threshold ?? 200 }}">
+            <label for="ai-depth-strength">{{ __('Strength of the effect (5 to 100)') }}</label><input id="ai-depth-strength" name="depth_strength" type="number" min="5" max="100" value="{{ $settings->depth_strength ?? 40 }}">
+        </fieldset>
+        @endif
         {{-- The catalogue's assistant (phase 17f): staff may ask it while AI is on; the public only when chosen here. --}}
         <fieldset id="assistant"><legend>{{ __('The catalogue\'s assistant') }}</legend>
             <p class="meta">{{ __('Answers questions from the records the reader may read, citing them; its answers are marked as written by AI, and readers may flag one as wrong for review.') }}</p>

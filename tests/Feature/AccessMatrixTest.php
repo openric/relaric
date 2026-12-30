@@ -64,6 +64,7 @@ use App\Models\ChatConversation;
 use App\Models\Concept;
 use App\Models\Container;
 use App\Models\DecisionSystem;
+use App\Models\DepthMap;
 use App\Models\DuplicateDetection;
 use App\Models\EndangeredInboundFlag;
 use App\Models\EuropeanaExport;
@@ -585,6 +586,9 @@ class AccessMatrixTest extends TestCase
         // #69: a hologram export of the scan, made by the administrator.
         $make('hologram export', fn () => ModelHologramExport::create(['institution_id' => $institution->id, 'instantiation_id' => $this->objects['Instantiation']->id,
             'user_id' => $admin->id, 'export_type_id' => Concept::where('iri', Holograms::TYPES.'led_fan')->value('id'), 'options' => ['lighting' => 'studio']]));
+        // #67: a depth map of the image, ready and waiting for review.
+        $make('depth map', fn () => DepthMap::create(['institution_id' => $institution->id, 'instantiation_id' => $this->objects['Instantiation']->id,
+            'status_id' => Concept::where('iri', Vocab::BASE.'depth-map-status/ready')->value('id'), 'review_id' => Concept::where('iri', Vocab::BASE.'depth-review/pending')->value('id')]));
         // Phase 11c: an offline catalogue and a link to it.
         $make('offline catalogue', function () use ($institution, $admin) {
             $catalogue = OfflineCatalogue::create(['institution_id' => $institution->id, 'user_id' => $admin->id, 'title' => 'Everything',

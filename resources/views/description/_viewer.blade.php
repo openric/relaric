@@ -77,6 +77,7 @@
             <img src="{{ $url($image) }}" alt="{{ $alt }}" width="{{ $image->width }}" height="{{ $image->height }}">
         </div>
     </div>
+    @include('description._depth', ['imageUrl' => $url($image), 'public' => $fileRoute === 'discover.file', 'title' => $alt])
     @once
         <script src="{{ asset('vendor/openseadragon/6.0.2/openseadragon.min.js') }}"></script>
         <script src="{{ asset('vendor/openseadragon/6.0.2/openseadragon-filtering.js') }}"></script>

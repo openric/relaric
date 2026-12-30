@@ -40,6 +40,7 @@ An address of a module that is not offered answers 404, as if it did not exist. 
 | `sword` | SWORD deposit (phase 15d) | Used only with Archivematica |
 | `decisions` | Decision records of other systems: capture API, review bundles, legal holds, disposal and handover (relaric-2, #60) | New in 2.0.0, Preview; an institution turns it on when a decision system is ready to post to it |
 | `cross-language` | Search in other languages too, Read in your language, and the translation coverage page, through the AI gateway, with names kept as written (relaric-2, #61) | New in 2.0.0, Preview; needs AI on and a gateway key |
+| `depth` | Depth pop-out for photographs: depth maps made through the AI gateway in GPU hours or uploaded, reviewed by staff, and a Depth view beside the image (relaric-2, #67) | New in 2.0.0, Preview; AI maps need AI on, a gateway key and the gateway's depth route |
 | `dois` | DOIs through DataCite, a record's DOI and funding panel, and the DataCite account in the research services' settings (phase 20c) | Needs a DataCite account; test service first |
 | `3d` | 3D model settings, hotspots, saved views, the IIIF 3D manifest (phase 21, v0.0.141), presentation, headset and window mode, 3D kiosks and hologram exports (#66, #70, #68, #69); a model file still shows in the viewer without it | The rest of phase 21 is parked |
 | `webhooks` | Outgoing webhooks (phase 22) | An integration point an institution sets up deliberately |

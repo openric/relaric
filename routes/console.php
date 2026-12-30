@@ -5,6 +5,7 @@ use App\Ai\AiUnavailable;
 use App\Ai\Annif;
 use App\Ai\Chatbot;
 use App\Ai\Compliance;
+use App\Ai\DepthMaps;
 use App\Authority\Candidates;
 use App\Authority\Mentions;
 use App\Authority\NerFeedback;
@@ -31,6 +32,7 @@ use App\Heritage\Displaced;
 use App\Ingest\WatchFolders;
 use App\Jurisdiction\ExportPermits;
 use App\Jurisdiction\Naz;
+use App\Models\AiSetting;
 use App\Models\AuthorityMention;
 use App\Models\DigitalFile;
 use App\Models\Institution;
@@ -492,3 +494,18 @@ Artisan::command('relaric:chat:prune', function () {
     $this->info(app(Chatbot::class)->prune().' conversations deleted.');
 })->purpose('Delete conversations with the catalogue\'s assistant past the institution\'s retention');
 Schedule::command('relaric:chat:prune')->dailyAt('03:30')->withoutOverlapping(60);
+
+// The depth pop-out (openric/relaric#67, Heratio's depth:generate, heratio#1857): each hour in GPU hours, the queued depth
+// maps of every institution that makes them through AI, until the batch limit or until the gateway does not answer.
+Artisan::command('relaric:depth:make {--limit= : at most this many maps for each institution}', function (DepthMaps $depth) {
+    if (! DepthMaps::gpuHours()) {
+        $this->line('Outside GPU hours (06:00 to 18:00); nothing sent.');
+
+        return;
+    }
+    foreach (AiSetting::where('depth_enabled', true)->where('depth_ai_enabled', true)->pluck('institution_id') as $id) {
+        $result = $depth->process(Institution::findOrFail($id), (int) ($this->option('limit') ?: config('workspace.depth.batch_limit')));
+        $this->line("$id: {$result['ready']} made, {$result['failed']} failed, {$result['skipped']} skipped".($result['unavailable'] ? '; the gateway did not answer: '.$result['unavailable'] : '').'.');
+    }
+})->purpose('Make the queued depth maps through the AI gateway, in GPU hours');
+Schedule::command('relaric:depth:make')->hourlyAt(20)->between('6:00', '17:59')->timezone('Africa/Johannesburg')->withoutOverlapping();

@@ -1,0 +1,48 @@
+# RelaRiC - Depth Map Statuses.
+# Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
+# SPDX-License-Identifier: AGPL-3.0-or-later
+#
+# Where a depth map of an image stands (openric/relaric#67). The notations are Heratio's status codes (heratio#1857).
+
+@prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix v:       <https://workspace.openric.org/vocab/depth-map-status/> .
+
+v: a skos:ConceptScheme ;
+    dcterms:title "RelaRiC Depth Map Statuses"@en ;
+    dcterms:description "Where a depth map of an image stands (openric/relaric#67, heratio#1857)."@en ;
+    dcterms:issued "2026-12-30"^^xsd:date ;
+    skos:hasTopConcept v:queued, v:ready, v:failed, v:skipped .
+
+v:queued a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:notation "queued" ;
+    skos:prefLabel "Queued"@en, "In die ry"@af, "En cola"@es, "En file d'attente"@fr, "Em fila"@pt, "In der Warteschlange"@de, "In de wachtrij"@nl ;
+    skos:scopeNote "Not a RiC-O term: the state of a computed depth map of an image, as Heratio's ahg-depth has it (heratio#1857)."@en ;
+    skos:definition "Waiting to be made through the AI gateway, in GPU hours."@en .
+
+v:ready a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:notation "ready" ;
+    skos:prefLabel "Ready"@en, "Gereed"@af, "Lista"@es, "Prête"@fr, "Pronta"@pt, "Fertig"@de, "Klaar"@nl ;
+    skos:scopeNote "Not a RiC-O term: the state of a computed depth map of an image, as Heratio's ahg-depth has it (heratio#1857)."@en ;
+    skos:definition "Made and stored next to the image."@en .
+
+v:failed a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:notation "failed" ;
+    skos:prefLabel "Failed"@en, "Misluk"@af, "Fallida"@es, "Échouée"@fr, "Falhou"@pt, "Fehlgeschlagen"@de, "Mislukt"@nl ;
+    skos:scopeNote "Not a RiC-O term: the state of a computed depth map of an image, as Heratio's ahg-depth has it (heratio#1857)."@en ;
+    skos:definition "The gateway refused this image or returned no usable map; the reason is kept."@en .
+
+v:skipped a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:notation "skipped" ;
+    skos:prefLabel "Skipped"@en, "Oorgeslaan"@af, "Omitida"@es, "Ignorée"@fr, "Ignorada"@pt, "Übersprungen"@de, "Overgeslagen"@nl ;
+    skos:scopeNote "Not a RiC-O term: the state of a computed depth map of an image, as Heratio's ahg-depth has it (heratio#1857)."@en ;
+    skos:definition "Not sent: a document, a restricted record, or AI switched off; the reason is kept."@en .

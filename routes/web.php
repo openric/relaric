@@ -38,6 +38,7 @@ use App\Http\Controllers\CustomFieldController;
 use App\Http\Controllers\DateController;
 use App\Http\Controllers\DecisionController;
 use App\Http\Controllers\DeletionController;
+use App\Http\Controllers\DepthController;
 use App\Http\Controllers\DiscoverController;
 use App\Http\Controllers\DisplayController;
 use App\Http\Controllers\DoiController;
@@ -380,6 +381,8 @@ Route::middleware(ServeDiscovery::class)->prefix('discover')->name('discover.')-
     Route::get('/graph', [DiscoverController::class, 'canvas'])->name('graph.canvas');
     Route::get('/graph/{kind}/{id}', [DiscoverController::class, 'graph'])->where('kind', 'records|agents|repositories|places|activities|rules')->name('graph');
     Route::get('/files/{file}', [DiscoverController::class, 'file'])->name('file');
+    // A depth map, to whoever may have the image's reference copy (openric/relaric#67).
+    Route::get('/depth-maps/{instantiation}', [DepthController::class, 'publicMap'])->whereUuid('instantiation')->name('depth-map');
     Route::get('/captions/{track}', [DiscoverController::class, 'caption'])->whereUuid('track')->name('caption');
     Route::get('/records/{id}/iiif', [IiifController::class, 'viewer'])->name('iiif');
 });
@@ -648,6 +651,18 @@ Route::middleware(['auth', 'active'])->group(function () {
     });
     Route::get('/hologram-exports/{export}', [HologramController::class, 'download'])->whereUuid('export')->name('models.holograms.download');
     Route::post('/hologram-exports/{export}/delete', [HologramController::class, 'destroy'])->whereUuid('export')->name('models.holograms.destroy');
+    // The depth pop-out (openric/relaric#67, Heratio's ahg-depth, heratio#1857): depth maps of images, made through the AI gateway.
+    Route::prefix('depth')->name('depth.')->group(function () {
+        Route::get('/', [DepthController::class, 'index'])->name('index');
+        Route::post('/make', [DepthController::class, 'process'])->name('process');
+        Route::get('/instantiations/{instantiation}', [DepthController::class, 'show'])->whereUuid('instantiation')->name('show');
+        Route::get('/instantiations/{instantiation}/map', [DepthController::class, 'map'])->whereUuid('instantiation')->name('map');
+        Route::post('/instantiations/{instantiation}/queue', [DepthController::class, 'queue'])->whereUuid('instantiation')->name('queue');
+        Route::post('/instantiations/{instantiation}/upload', [DepthController::class, 'upload'])->whereUuid('instantiation')->name('upload');
+        Route::post('/records/{record}/queue', [DepthController::class, 'queueUnit'])->whereUuid('record')->name('queue-unit');
+        Route::post('/maps/{map}/review', [DepthController::class, 'review'])->whereUuid('map')->name('review');
+        Route::post('/maps/{map}/delete', [DepthController::class, 'destroy'])->whereUuid('map')->name('destroy');
+    });
     Route::get('/model-defaults', [Model3dController::class, 'defaults'])->name('models.defaults');
     Route::post('/model-defaults', [Model3dController::class, 'saveDefaults'])->name('models.defaults.save');
     // 3D kiosks: a screen's calibration and playlist (openric/relaric#68).

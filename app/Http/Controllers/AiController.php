@@ -25,6 +25,7 @@ use App\Models\Instantiation;
 use App\Models\RecordResource;
 use App\Models\Vocabulary;
 use App\Search\Meaning;
+use App\Support\Modules;
 use App\Support\Vocab;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
@@ -94,6 +95,15 @@ class AiController extends Controller
         // What the public sees of a description's AI history (openric/relaric#59): each off until chosen.
         AuditLog::actingAs($request->user(), fn () => $settings->update(['evidence_public' => $request->boolean('evidence_public'),
             'evidence_public_bundle' => $request->boolean('evidence_public_bundle'), 'evidence_public_names' => $request->boolean('evidence_public_names')]));
+
+        // The depth pop-out (openric/relaric#67), where its module is on.
+        if (Modules::on('depth')) {
+            $depth = $request->validate(['depth_model' => ['nullable', 'string', 'max:200', 'regex:/^[A-Za-z0-9._:\/-]+$/'], 'depth_allowed_licences' => ['nullable', 'string', 'max:500', 'regex:/^[A-Za-z0-9.,\s-]+$/'],
+                'depth_text_threshold' => ['nullable', 'integer', 'between:0,100000'], 'depth_strength' => ['nullable', 'integer', 'between:5,100']]);
+            AuditLog::actingAs($request->user(), fn () => $settings->update(['depth_enabled' => $request->boolean('depth_enabled'), 'depth_ai_enabled' => $request->boolean('depth_ai_enabled'),
+                'depth_require_review' => $request->boolean('depth_require_review', true), 'depth_model' => $depth['depth_model'] ?? null,
+                'depth_allowed_licences' => trim((string) ($depth['depth_allowed_licences'] ?? '')) ?: null, 'depth_text_threshold' => $depth['depth_text_threshold'] ?? 200, 'depth_strength' => $depth['depth_strength'] ?? 40]));
+        }
 
         // Annif (phase 17e).
         $annif = $request->validate(['annif_project' => ['nullable', 'string', 'max:100', 'regex:/^[A-Za-z0-9._-]+$/'], 'annif_vocabulary_id' => ['nullable', 'uuid'],
