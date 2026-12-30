@@ -12,14 +12,14 @@ use Illuminate\Database\Eloquent\Concerns\HasUuids;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 
-#[Fillable(['institution_id', 'record_resource_id', 'transfer_uuid', 'sip_uuid', 'aip_uuid', 'dip_uuid', 'pipeline_uuid', 'status_id', 'files_taken', 'note'])]
+#[Fillable(['institution_id', 'record_resource_id', 'transfer_uuid', 'sip_uuid', 'aip_uuid', 'dip_uuid', 'pipeline_uuid', 'status_id', 'files_taken', 'note', 'isad_report'])]
 class ArchivematicaLink extends Model
 {
     use HasUuids;
 
     protected function casts(): array
     {
-        return ['files_taken' => 'integer'];
+        return ['files_taken' => 'integer', 'isad_report' => 'array'];
     }
 
     public function record(): BelongsTo

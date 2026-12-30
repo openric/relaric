@@ -1165,6 +1165,7 @@ Route::middleware(['auth', 'active'])->group(function () {
         Route::get('/archivematica', [PackageController::class, 'archivematica'])->name('archivematica.index');
         Route::post('/archivematica', [PackageController::class, 'saveArchivematica'])->name('archivematica.save');
         Route::post('/archivematica/ping', [PackageController::class, 'ping'])->name('archivematica.ping');
+        Route::post('/archivematica/pending/{term}', [PackageController::class, 'resolvePending'])->whereUuid('term')->name('archivematica.pending.resolve');
         // Preservation planning: normalisation, migration and replication (roadmap phase 15c).
         Route::prefix('preservation')->name('preservation.')->whereUuid(['rule', 'pathway', 'plan', 'target', 'instantiation'])->group(function () {
             Route::get('/', [PreservationController::class, 'index'])->name('index');

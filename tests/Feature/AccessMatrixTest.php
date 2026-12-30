@@ -58,6 +58,8 @@ use App\Language\Corpus;
 use App\Models\AiIncident;
 use App\Models\AiModel;
 use App\Models\AiRisk;
+use App\Models\ArchivematicaLink;
+use App\Models\ArchivematicaPendingTerm;
 use App\Models\BulkEdit;
 use App\Models\CaptionTrack;
 use App\Models\ChatConversation;
@@ -591,6 +593,12 @@ class AccessMatrixTest extends TestCase
         // #67: a depth map of the image, ready and waiting for review.
         $make('depth map', fn () => DepthMap::create(['institution_id' => $institution->id, 'instantiation_id' => $this->objects['Instantiation']->id,
             'status_id' => Concept::where('iri', Vocab::BASE.'depth-map-status/ready')->value('id'), 'review_id' => Concept::where('iri', Vocab::BASE.'depth-review/pending')->value('id')]));
+        // #81: a term from an Archivematica METS waiting for review.
+        $make('pending term', function () use ($institution) {
+            $link = ArchivematicaLink::create(['institution_id' => $institution->id, 'dip_uuid' => 'matrix-dip', 'status_id' => Concept::where('iri', Vocab::BASE.'archivematica-link-status/linked')->value('id')]);
+
+            return [$link, ArchivematicaPendingTerm::create(['institution_id' => $institution->id, 'archivematica_link_id' => $link->id, 'field' => 'subjectAccessPoints', 'value' => 'Choirs'])];
+        });
         // Phase 11c: an offline catalogue and a link to it.
         $make('offline catalogue', function () use ($institution, $admin) {
             $catalogue = OfflineCatalogue::create(['institution_id' => $institution->id, 'user_id' => $admin->id, 'title' => 'Everything',

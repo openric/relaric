@@ -18,6 +18,7 @@ namespace App\Preservation\Archivematica;
 use App\Description\InstantiationService;
 use App\Models\ArchivematicaJob;
 use App\Models\ArchivematicaLink;
+use App\Models\ArchivematicaSettings;
 use App\Models\Concept;
 use App\Models\RecordResource;
 use App\Models\User;
@@ -91,6 +92,15 @@ class DipIngest
         }
         $link->update(['status_id' => $this->status($taken > 0 ? 'linked' : 'failed'), 'files_taken' => $taken,
             'note' => $missing === [] ? null : mb_substr(__('Not taken in: :files', ['files' => implode('; ', $missing)]), 0, 4000)]);
+        // The ISAD(G) fields of the metadata.csv the AIP carried (openric/relaric#81); a failure leaves the files kept.
+        if (ArchivematicaSettings::current()->isad_sync) {
+            try {
+                app(IsadSync::class)->apply($unit, $parsed['isad'] ?? [], $link, $actor);
+            } catch (Throwable $e) {
+                Log::warning('the ISAD(G) fields of a DIP were not synced', ['dip' => $uuid, 'error' => $e->getMessage()]);
+                $link->update(['isad_report' => ['error' => mb_substr($e->getMessage(), 0, 1000), 'at' => now()->toIso8601String()]]);
+            }
+        }
 
         return $link->fresh();
     }

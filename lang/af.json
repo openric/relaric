@@ -8711,5 +8711,21 @@
     "Another language": "Nog 'n taal",
     "Language code": "Taalkode",
     "Save voices": "Stoor stemme",
-    "Listen: descriptions and transcriptions read aloud in a machine voice, one voice for each language.": "Luister: beskrywings en transkripsies hardop voorgelees in 'n masjienstem, een stem vir elke taal."
+    "Listen: descriptions and transcriptions read aloud in a machine voice, one voice for each language.": "Luister: beskrywings en transkripsies hardop voorgelees in 'n masjienstem, een stem vir elke taal.",
+    "Fill in the ISAD(G) fields when a DIP is taken in": "Vul die ISAD(G)-velde in wanneer 'n DIP ingeneem word",
+    "ISAD(G) fields: :filled filled, :updated updated, :cleared cleared, :kept kept, :linked linked, :pending for review": "ISAD(G)-velde: :filled ingevul, :updated bygewerk, :cleared skoongemaak, :kept behou, :linked gekoppel, :pending vir hersiening",
+    "ISAD(G) fields from the AIP": "ISAD(G)-velde uit die AIP",
+    "ISAD(G) fields not synced: :error": "ISAD(G)-velde nie gesinchroniseer nie: :error",
+    "--mets reads one package: name one.": "--mets lees een pakket: noem een.",
+    "Named in a METS, but RelaRiC has none of that name, or more than one. Add the term, place or authority record and run the sync again, or set it aside.": "In 'n METS genoem, maar RelaRiC het niks met daardie naam nie, of meer as een. Voeg die term, plek of gesagsrekord by en sinchroniseer weer, of sit dit opsy.",
+    "No package linked to a unit of description matches.": "Geen pakket wat aan 'n beskrywingseenheid gekoppel is, pas nie.",
+    "not synced": "nie gesinchroniseer nie",
+    "Set aside": "Sit opsy",
+    "Set aside.": "Opsy gesit.",
+    "Terms from Archivematica to review": "Terme uit Archivematica om te hersien",
+    "The isad. columns of Archivematica's metadata.csv, kept in the AIP's METS, fill in the unit a DIP is kept with. Subjects, places, genres, names and levels are never made: one RelaRiC does not have waits for review below.": "Die isad.-kolomme van Archivematica se metadata.csv, wat in die AIP se METS gehou word, vul die eenheid in waarby 'n DIP gehou word. Onderwerpe, plekke, genres, name en vlakke word nooit geskep nie: een wat RelaRiC nie het nie, wag hieronder vir hersiening.",
+    "The Storage Service gave no name for AIP :uuid.": "Die Storage Service het geen naam vir AIP :uuid gegee nie.",
+    "When a field is empty in RelaRiC": "Wanneer 'n veld in RelaRiC leeg is",
+    "When a value differs": "Wanneer 'n waarde verskil",
+    "When a value was emptied in Archivematica": "Wanneer 'n waarde in Archivematica leeggemaak is"
 }

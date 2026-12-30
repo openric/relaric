@@ -14,20 +14,20 @@ use Illuminate\Database\Eloquent\Concerns\HasUuids;
 use Illuminate\Database\Eloquent\Model;
 
 #[Hidden(['dashboard_api_key', 'storage_api_key'])]
-#[Fillable(['dashboard_url', 'dashboard_username', 'dashboard_api_key', 'storage_url', 'storage_username', 'storage_api_key', 'pipeline_uuid', 'transfer_source_location_uuid', 'transfer_source_path', 'staging_path', 'transfer_type', 'dip_match_strategy', 'deposit_path', 'fetch_dips', 'timeout_seconds'])]
+#[Fillable(['dashboard_url', 'dashboard_username', 'dashboard_api_key', 'storage_url', 'storage_username', 'storage_api_key', 'pipeline_uuid', 'transfer_source_location_uuid', 'transfer_source_path', 'staging_path', 'transfer_type', 'dip_match_strategy', 'deposit_path', 'fetch_dips', 'timeout_seconds', 'isad_sync', 'isad_on_different_id', 'isad_on_empty_id', 'isad_on_emptied_id'])]
 class ArchivematicaSettings extends Model
 {
     use Audited, HasUuids;
 
     protected function casts(): array
     {
-        return ['dashboard_api_key' => 'encrypted', 'storage_api_key' => 'encrypted', 'fetch_dips' => 'boolean', 'timeout_seconds' => 'integer'];
+        return ['dashboard_api_key' => 'encrypted', 'storage_api_key' => 'encrypted', 'fetch_dips' => 'boolean', 'timeout_seconds' => 'integer', 'isad_sync' => 'boolean'];
     }
 
-    /** The one row, made empty when there is none yet. */
+    /** The one row, made empty when there is none yet; read back, so the table's defaults are on it (isad_sync on). */
     public static function current(): self
     {
-        return self::first() ?? self::create([]);
+        return self::first() ?? self::create([])->refresh();
     }
 
     public function dashboardConfigured(): bool

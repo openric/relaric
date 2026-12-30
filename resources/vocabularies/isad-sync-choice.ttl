@@ -1,0 +1,52 @@
+# RelaRiC - OpenRiC Workspace ISAD Sync Choices.
+# Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
+# SPDX-License-Identifier: AGPL-3.0-or-later
+#
+# What the sync of ISAD(G) fields from an Archivematica AIP METS does when a value differs, is empty in RelaRiC, or was
+# emptied in Archivematica (openric/relaric#81, after the conflict rules of the community metaIsadSyncPlugin for AtoM).
+
+@prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix v:       <https://workspace.openric.org/vocab/isad-sync-choice/> .
+
+v: a skos:ConceptScheme ;
+    dcterms:title "RelaRiC ISAD Sync Choices"@en ;
+    dcterms:description "What the sync of ISAD(G) fields from an Archivematica AIP METS does in each case of conflict."@en ;
+    dcterms:issued "2026-12-30"^^xsd:date ;
+    skos:hasTopConcept v:update, v:keep, v:fill, v:skip, v:clear .
+
+v:update a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Update from Archivematica"@en, "Werk by uit Archivematica"@af, "Actualizar desde Archivematica"@es, "Mettre à jour depuis Archivematica"@fr, "Atualizar a partir do Archivematica"@pt, "Aus Archivematica aktualisieren"@de, "Bijwerken vanuit Archivematica"@nl, "Perbarui dari Archivematica"@id ;
+    skos:scopeNote "Not a RiC-O term: a setting of the sync from Archivematica."@en ;
+    skos:definition "A value that differs is replaced by the one in the METS."@en .
+
+v:keep a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Keep RelaRiC's value"@en, "Hou RelaRiC se waarde"@af, "Conservar el valor de RelaRiC"@es, "Conserver la valeur de RelaRiC"@fr, "Manter o valor do RelaRiC"@pt, "Wert in RelaRiC behalten"@de, "Waarde in RelaRiC behouden"@nl, "Pertahankan nilai RelaRiC"@id ;
+    skos:scopeNote "Not a RiC-O term: a setting of the sync from Archivematica."@en ;
+    skos:definition "What RelaRiC holds stays as it is."@en .
+
+v:fill a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Fill"@en, "Vul in"@af, "Rellenar"@es, "Remplir"@fr, "Preencher"@pt, "Ausfüllen"@de, "Invullen"@nl, "Isi"@id ;
+    skos:scopeNote "Not a RiC-O term: a setting of the sync from Archivematica."@en ;
+    skos:definition "A field empty in RelaRiC takes the value in the METS."@en .
+
+v:skip a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Do not fill"@en, "Moenie invul nie"@af, "No rellenar"@es, "Ne pas remplir"@fr, "Não preencher"@pt, "Nicht ausfüllen"@de, "Niet invullen"@nl, "Jangan isi"@id ;
+    skos:scopeNote "Not a RiC-O term: a setting of the sync from Archivematica."@en ;
+    skos:definition "A field empty in RelaRiC stays empty."@en .
+
+v:clear a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Clear in RelaRiC"@en, "Maak skoon in RelaRiC"@af, "Vaciar en RelaRiC"@es, "Vider dans RelaRiC"@fr, "Limpar no RelaRiC"@pt, "In RelaRiC leeren"@de, "In RelaRiC leegmaken"@nl, "Kosongkan di RelaRiC"@id ;
+    skos:scopeNote "Not a RiC-O term: a setting of the sync from Archivematica."@en ;
+    skos:definition "A value emptied in Archivematica is removed in RelaRiC too."@en .

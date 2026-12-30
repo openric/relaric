@@ -23,7 +23,8 @@
  * along with Heratio. If not, see <https://www.gnu.org/licenses/>.
  *
  * RelaRiC - copied from Heratio, packages/ahg-archivematica/src/Services/Mets/MetsParser.php at commit
- * 9e3100a6a (governance/CODE_PROVENANCE.md, roadmap phase 15d, ADR 0022). Changed: its namespace, and the Workspace's code style (Pint).
+ * 9e3100a6a (governance/CODE_PROVENANCE.md, roadmap phase 15d, ADR 0022). Changed: its namespace, and the Workspace's code style (Pint);
+ * RelaRiC's own addition: the isad.* columns of the CUSTOM dmdSec (openric/relaric#81).
  */
 
 namespace App\Preservation\Archivematica;
@@ -127,7 +128,53 @@ class MetsParser
             'dublin_core' => $this->extractDublinCore($xp),
             'access_files' => $this->extractAccessFiles($xp),
             'premis' => $this->extractPremisObjects($xp),
+            'isad' => $this->extractIsad($xp),
         ];
+    }
+
+    /**
+     * RelaRiC (openric/relaric#81): the isad.* columns of Archivematica's metadata.csv, which it writes to a dmdSec with
+     * MDTYPE="OTHER" OTHERMDTYPE="CUSTOM" as elements named isad_<column in lower case>. Read for the package as a whole:
+     * the objects folder's dmdSecs, or, where only one file has any, that file's. After a metadata reingest the newest
+     * STATUS="update" dmdSec is current and the one it replaced is kept as previous, so a column it no longer has counts
+     * as emptied in Archivematica. Each dmdSec is found by its ID once, never by a search per file.
+     *
+     * @return array{current: array<string, list<string>>, previous: ?array<string, list<string>>}
+     */
+    private function extractIsad(DOMXPath $xp): array
+    {
+        $custom = [];
+        foreach ($xp->query('//mets:dmdSec[mets:mdWrap[@MDTYPE="OTHER" and @OTHERMDTYPE="CUSTOM"]]') ?: [] as $dmd) {
+            $custom[$dmd->getAttribute('ID')] = $dmd;
+        }
+        $ids = [];
+        foreach ($xp->query('//mets:structMap//mets:div[@LABEL="objects"][@DMDID]') ?: [] as $div) {
+            $ids = array_merge($ids, array_values(array_intersect(preg_split('/\s+/', trim($div->getAttribute('DMDID'))), array_keys($custom))));
+        }
+        if ($ids === []) {
+            $owners = [];
+            foreach ($xp->query('//mets:structMap//mets:div[@TYPE="Item"][@DMDID]') ?: [] as $div) {
+                $own = array_values(array_intersect(preg_split('/\s+/', trim($div->getAttribute('DMDID'))), array_keys($custom)));
+                $own === [] || $owners[] = $own;
+            }
+            $ids = count($owners) === 1 ? $owners[0] : [];
+        }
+        $rank = fn (DOMElement $d) => ['update' => 0, '' => 1, 'original' => 1, 'superseded' => 2][strtolower($d->getAttribute('STATUS'))] ?? 1;
+        $sections = array_map(fn ($id) => $custom[$id], array_unique($ids));
+        usort($sections, fn ($a, $b) => [$rank($a), $b->getAttribute('CREATED')] <=> [$rank($b), $a->getAttribute('CREATED')]);
+        $values = function (DOMElement $dmd): array {
+            $out = [];
+            // A metadata reingest nests mets:xmlData in mets:xmlData: every isad_ element under the wrap is read.
+            foreach ($dmd->getElementsByTagName('*') as $el) {
+                if (str_starts_with($el->localName, 'isad_') && ($value = trim($el->textContent)) !== '') {
+                    $out[substr($el->localName, 5)][] = $value;
+                }
+            }
+
+            return $out;
+        };
+
+        return ['current' => isset($sections[0]) ? $values($sections[0]) : [], 'previous' => isset($sections[1]) ? $values($sections[1]) : null];
     }
 
     /**

@@ -9,15 +9,19 @@
 
 namespace App\Http\Controllers;
 
+use App\Audit\AuditLog;
 use App\Models\ArchivematicaJob;
 use App\Models\ArchivematicaLink;
+use App\Models\ArchivematicaPendingTerm;
 use App\Models\ArchivematicaSettings;
+use App\Models\Concept;
 use App\Models\Package;
 use App\Models\RecordResource;
 use App\Operations\Health;
 use App\Preservation\Archivematica\Transfers;
 use App\Preservation\Packages;
 use App\Relations\EntityKinds;
+use App\Support\Vocab;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
 use Illuminate\View\View;
@@ -112,7 +116,17 @@ class PackageController extends Controller
             // A package that found no unit belongs to no institution: only the installation's operators see it.
             'links' => ArchivematicaLink::where(fn ($q) => $q->where('institution_id', $institution)->when(Health::operator($request->user()), fn ($q) => $q->orWhereNull('institution_id')))
                 ->with('record', 'status.labels')->orderByDesc('created_at')->limit(50)->get(),
-            'ping' => session('ping')]);
+            'ping' => session('ping'), 'isadChoices' => Concept::choices(Vocab::BASE.'isad-sync-choice/')->with('labels')->get(),
+            'pending' => ArchivematicaPendingTerm::where('institution_id', $institution)->whereNull('resolved_at')->with('record')->orderBy('field')->orderBy('value')->limit(500)->get()]);
+    }
+
+    /** A term from a METS set aside: not to be added (openric/relaric#81). */
+    public function resolvePending(Request $request, ArchivematicaPendingTerm $term): RedirectResponse
+    {
+        abort_unless($term->institution_id === $request->user()->institution_id, 404);
+        AuditLog::actingAs($request->user(), fn () => $term->update(['resolved_at' => now(), 'resolved_by_id' => $request->user()->id]));
+
+        return back()->with('status', __('Set aside.'));
     }
 
     public function saveArchivematica(Request $request): RedirectResponse
@@ -131,7 +145,9 @@ class PackageController extends Controller
                 unset($data[$key]);
             }
         }
-        $settings->update([...$data, 'fetch_dips' => $request->boolean('fetch_dips')]);
+        $choice = fn (string $field) => Concept::choices(Vocab::BASE.'isad-sync-choice/')->whereKey($request->input($field))->value('id');
+        $settings->update([...$data, 'fetch_dips' => $request->boolean('fetch_dips'), 'isad_sync' => $request->boolean('isad_sync'),
+            'isad_on_different_id' => $choice('isad_on_different_id'), 'isad_on_empty_id' => $choice('isad_on_empty_id'), 'isad_on_emptied_id' => $choice('isad_on_emptied_id')]);
 
         return back()->with('status', __('Saved.'));
     }

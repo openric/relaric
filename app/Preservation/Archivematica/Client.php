@@ -123,6 +123,26 @@ class Client
         return $destination;
     }
 
+    /**
+     * The current METS of an AIP, fetched alone from the Storage Service (extract_file), so a large AIP is never
+     * downloaded whole (openric/relaric#81). The AIP's folder is its stored name without its archive extension.
+     */
+    public function aipMets(string $aipUuid): string
+    {
+        $package = $this->package($aipUuid);
+        $name = preg_replace('/\.(7z|tar\.gz|tgz|tar|zip|tar\.bz2)$/i', '', basename((string) ($package['current_path'] ?? '')));
+        $name !== '' || throw new RuntimeException(__('The Storage Service gave no name for AIP :uuid.', ['uuid' => $aipUuid]));
+        [$http, $base] = $this->http('storage');
+        try {
+            $response = $http->get($base.'/api/v2/file/'.rawurlencode($aipUuid).'/extract_file/', ['relative_path_to_file' => $name.'/data/METS.'.$aipUuid.'.xml']);
+        } catch (\Throwable $e) {
+            throw new RuntimeException(__('Archivematica could not be reached: :error', ['error' => $e->getMessage()]), 0, $e);
+        }
+        $response->successful() || throw new RuntimeException(__('Archivematica answered HTTP :status: :body', ['status' => $response->status(), 'body' => mb_substr($response->body(), 0, 500)]));
+
+        return $response->body();
+    }
+
     /** @param  'dashboard'|'storage'  $service */
     private function send(string $service, callable $call): array
     {
