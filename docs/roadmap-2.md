@@ -193,3 +193,14 @@ Anyone can ask for something RelaRiC does not do yet with the **Wish** form on G
 ## 7. What approval covers
 
 Approving this plan approves: creating `relaric-2`; building the items under "In scope" on it; the tooling changes in section 4; the Preview wording; and marking `shop` Deprecated. It does not approve releasing 2.0.0 (that is approved when it is ready), any item not listed, or any change to shared workbench tooling. `3d` is kept.
+
+## 8. After 2.0.0
+
+Added by Dr Johan Pieterse on 30 December 2026 for minor releases after 2.0.0 (2.1 onwards), each switched off as Preview until ready. They are not part of 2.0.0 and are not covered by the approval in section 7; each needs its own yes before it is built. The four ideas come from FieldArchive, a RiC-O data-entry tool announced on the Records in Contexts users list on 20 December 2026. It has no licence, so only the ideas are taken, never its code.
+
+| Item | Issue | Note |
+| --- | --- | --- |
+| Switch between a described relation and its direct property | [#82 ![issue 82: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/82)](https://github.com/openric/relaric/issues/82) | In the editor; warns before dropping values a direct property cannot keep. |
+| Source badges: each import kept apart and re-syncable | [#83 ![issue 83: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/83)](https://github.com/openric/relaric/issues/83) | Read-only imported sources, re-imported whole; a badge names each statement's source. |
+| Duplicate matching: preview new settings against past decisions | [#84 ![issue 84: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/84)](https://github.com/openric/relaric/issues/84) | Shows how proposals change and how many earlier decisions the settings reproduce. |
+| AI questions to SPARQL that learn from corrected queries | [#85 ![issue 85: open or closed](https://img.shields.io/github/issues/detail/state/openric/relaric/85)](https://github.com/openric/relaric/issues/85) | With phase 17; through the AHG AI gateway only. |
