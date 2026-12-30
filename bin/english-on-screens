@@ -14,7 +14,7 @@ import html.parser, json, pathlib, re, sys, urllib.parse, urllib.request
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 LANG = ROOT / 'lang'
 # Strings that are the same word in the language, or a name, and so not a leak (language:string).
-SAME = {'af:Fonds', 'af:Subfonds', 'af:Item', 'fr:Fonds', 'fr:Collection', 'pt:Item', 'pt-BR:Item', 'fr:Description', 'fr:Documents',
+SAME = {'af:Fonds', 'af:Subfonds', 'af:Item', 'id:Fonds', 'id:Subfonds', 'id:Item', 'fr:Fonds', 'fr:Collection', 'pt:Item', 'pt-BR:Item', 'fr:Description', 'fr:Documents',
         'fr:Organisation', 'fr:Transcription', 'fr:Instantiations', 'de:Name', 'de:Text', 'nl:Item', 'nl:Records', 'es:Video', 'de:Video', 'nl:Video',
         'fr:Version', 'de:Version', 'nl:Versie', 'af:Video', 'pt:Video', 'pt-BR:Video', 'fr:Images', 'fr:Notes', 'fr:Dates', 'nl:Notities'}
 ATTRS = ('aria-label', 'placeholder', 'title', 'alt')
