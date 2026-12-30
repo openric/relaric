@@ -17,6 +17,7 @@ use App\Description\PlaceService;
 use App\Description\PublicationService;
 use App\Description\RecordService;
 use App\Description\RepositoryService;
+use App\Discovery\Shapes;
 use App\Models\Activity;
 use App\Models\Agent;
 use App\Models\Concept;
@@ -352,6 +353,13 @@ class DiscoverTest extends TestCase
         // Its colours are the moving graph's, by RiC-O class (the graph drawing convention): the date green, and the key says so.
         $this->assertGreaterThan(0, $xpath->query('//svg[@role="group"]//polygon[@fill="#74b816"]')->length);
         $this->assertStringContainsString('(rico:DateRange)', $xpath->query('//div[@id="graph-picture"]')->item(0)->textContent);
+        // Each node carries its class's icon, as in the moving graph (#49): the letter's file-text, in ink that stands out on its fill.
+        $icons = $xpath->query('//svg[@role="group"]//svg[@viewbox="0 0 256 256"]');
+        $this->assertGreaterThan(0, $icons->length, 'icons in the picture without JavaScript');
+        $this->assertSame('#ffffff', Shapes::ink('#6f42c1'));
+        $this->assertSame('#0f2328', Shapes::ink('#ffc107'));
+        $this->assertSame('file-text', Shapes::iconName(['kind' => 'record', 'class' => 'rico:Record']));
+        $this->assertSame('bank', Shapes::iconName(['kind' => 'repository', 'class' => 'rico:CorporateBody']));
         // Two steps out, and the API, keep the plain graph.
         $this->get(route('discover.graph', ['records', $this->item->id, 'depth' => 2]))->assertOk()->assertDontSee('Records that share its context');
     }

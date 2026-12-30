@@ -63,6 +63,7 @@
                 <g>
                     <title>{{ $d['label'] }} ({{ $d['class'] }})</title>
                     {!! \App\Discovery\Shapes::svg(\App\Discovery\Shapes::KINDS[\App\Discovery\Shapes::kind($d)], $p['x'], $p['y'], $r, 'fill="'.e(\App\Discovery\Shapes::colour($d)).'"'.(isset($graph->context[$iri]) ? ' fill-opacity=".25" stroke="currentColor" stroke-dasharray="3 2"' : ' stroke="currentColor" stroke-width=".5"')) !!}
+                    @unless(isset($graph->context[$iri])){!! \App\Discovery\Shapes::icon($d, $p['x'], $p['y'], $r) !!}@endunless
                     <text x="{{ round($p['x'], 1) }}" y="{{ round($p['y'] + $r + 15, 1) }}" text-anchor="middle" font-size="{{ $node['depth'] === 0 ? 15 : 12 }}" fill="currentColor">{{ \Illuminate\Support\Str::limit($d['label'], 30) }}</text>
                 </g>
             @if($d['url'])</a>@endif
