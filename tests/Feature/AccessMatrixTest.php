@@ -45,6 +45,7 @@ use App\Discovery\Lens\LensDefinition;
 use App\Discovery\Lens\Lenses;
 use App\Display\Displays;
 use App\Dois\RecordDois;
+use App\Files\Holograms;
 use App\Files\ModelKiosks;
 use App\Fixity\Fixity;
 use App\Heritage\Endangered;
@@ -82,6 +83,7 @@ use App\Models\InventoryReading;
 use App\Models\LanguageFinding;
 use App\Models\MigrationPathway;
 use App\Models\ModelBookmark;
+use App\Models\ModelHologramExport;
 use App\Models\ModelHotspot;
 use App\Models\ModelKiosk;
 use App\Models\ModelKioskItem;
@@ -210,7 +212,10 @@ class AccessMatrixTest extends TestCase
         // #63: community members need its community page with no other role, as they do the vocabulary's own.
         'vocabularies.community',
         // #59: the evidence bundle of a description's AI history, read as the description is.
-        'records.ai-evidence'];
+        'records.ai-evidence',
+        // #69: the hologram export page of a model whose record the account reads; making an export still needs the model
+        // file and the record's rights to allow copies (Heratio's mayExport for a signed-in user).
+        'models.holograms'];
 
     private string $store;
 
@@ -577,6 +582,9 @@ class AccessMatrixTest extends TestCase
 
             return [$kiosk, ModelKioskItem::create(['kiosk_id' => $kiosk->id, 'instantiation_id' => $this->objects['Instantiation']->id, 'position' => 10])];
         });
+        // #69: a hologram export of the scan, made by the administrator.
+        $make('hologram export', fn () => ModelHologramExport::create(['institution_id' => $institution->id, 'instantiation_id' => $this->objects['Instantiation']->id,
+            'user_id' => $admin->id, 'export_type_id' => Concept::where('iri', Holograms::TYPES.'led_fan')->value('id'), 'options' => ['lighting' => 'studio']]));
         // Phase 11c: an offline catalogue and a link to it.
         $make('offline catalogue', function () use ($institution, $admin) {
             $catalogue = OfflineCatalogue::create(['institution_id' => $institution->id, 'user_id' => $admin->id, 'title' => 'Everything',

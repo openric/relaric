@@ -1,0 +1,48 @@
+# RelaRiC - Hologram Video Resolutions.
+# Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
+# SPDX-License-Identifier: AGPL-3.0-or-later
+#
+# The sizes a hologram video is made at; the notation is its height in pixels (openric/relaric#69). The notations are Heratio's dropdown codes (heratio#1859).
+
+@prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix v:       <https://workspace.openric.org/vocab/hologram-resolution/> .
+
+v: a skos:ConceptScheme ;
+    dcterms:title "RelaRiC Hologram Video Resolutions"@en ;
+    dcterms:description "The sizes a hologram video is made at; the notation is its height in pixels (openric/relaric#69, heratio#1859)."@en ;
+    dcterms:issued "2026-12-29"^^xsd:date ;
+    skos:hasTopConcept v:512, v:720, v:1024, v:1080 .
+
+v:512 a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:notation "512" ;
+    skos:prefLabel "512 x 512 (fan) or 910 x 512"@en, "512 x 512 (waaier) of 910 x 512"@af, "512 x 512 (ventilador) o 910 x 512"@es, "512 x 512 (ventilateur) ou 910 x 512"@fr, "512 x 512 (ventoinha) ou 910 x 512"@pt, "512 x 512 (Ventilator) oder 910 x 512"@de, "512 x 512 (ventilator) of 910 x 512"@nl ;
+    skos:scopeNote "Not a RiC-O term: a setting of a 3D model's hologram export, as Heratio's ahg-3d-model has it (heratio#1859)."@en ;
+    skos:definition "Height 512 pixels."@en .
+
+v:720 a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:notation "720" ;
+    skos:prefLabel "720 x 720 (fan) or 1280 x 720"@en, "720 x 720 (waaier) of 1280 x 720"@af, "720 x 720 (ventilador) o 1280 x 720"@es, "720 x 720 (ventilateur) ou 1280 x 720"@fr, "720 x 720 (ventoinha) ou 1280 x 720"@pt, "720 x 720 (Ventilator) oder 1280 x 720"@de, "720 x 720 (ventilator) of 1280 x 720"@nl ;
+    skos:scopeNote "Not a RiC-O term: a setting of a 3D model's hologram export, as Heratio's ahg-3d-model has it (heratio#1859)."@en ;
+    skos:definition "Height 720 pixels."@en .
+
+v:1024 a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:notation "1024" ;
+    skos:prefLabel "1024 x 1024 (fan) or 1820 x 1024"@en, "1024 x 1024 (waaier) of 1820 x 1024"@af, "1024 x 1024 (ventilador) o 1820 x 1024"@es, "1024 x 1024 (ventilateur) ou 1820 x 1024"@fr, "1024 x 1024 (ventoinha) ou 1820 x 1024"@pt, "1024 x 1024 (Ventilator) oder 1820 x 1024"@de, "1024 x 1024 (ventilator) of 1820 x 1024"@nl ;
+    skos:scopeNote "Not a RiC-O term: a setting of a 3D model's hologram export, as Heratio's ahg-3d-model has it (heratio#1859)."@en ;
+    skos:definition "Height 1024 pixels."@en .
+
+v:1080 a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:notation "1080" ;
+    skos:prefLabel "1080 x 1080 (fan) or 1920 x 1080"@en, "1080 x 1080 (waaier) of 1920 x 1080"@af, "1080 x 1080 (ventilador) o 1920 x 1080"@es, "1080 x 1080 (ventilateur) ou 1920 x 1080"@fr, "1080 x 1080 (ventoinha) ou 1920 x 1080"@pt, "1080 x 1080 (Ventilator) oder 1920 x 1080"@de, "1080 x 1080 (ventilator) of 1920 x 1080"@nl ;
+    skos:scopeNote "Not a RiC-O term: a setting of a 3D model's hologram export, as Heratio's ahg-3d-model has it (heratio#1859)."@en ;
+    skos:definition "Height 1080 pixels."@en .

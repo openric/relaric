@@ -1,0 +1,40 @@
+# RelaRiC - Light-field Quilt Presets.
+# Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
+# SPDX-License-Identifier: AGPL-3.0-or-later
+#
+# Quilt layouts for light-field displays (openric/relaric#69). The notations are Heratio's dropdown codes (heratio#1859).
+
+@prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix v:       <https://workspace.openric.org/vocab/hologram-quilt-preset/> .
+
+v: a skos:ConceptScheme ;
+    dcterms:title "RelaRiC Light-field Quilt Presets"@en ;
+    dcterms:description "Quilt layouts for light-field displays (openric/relaric#69, heratio#1859)."@en ;
+    dcterms:issued "2026-12-29"^^xsd:date ;
+    skos:hasTopConcept v:portrait, v:portrait_preview, v:landscape_16 .
+
+v:portrait a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:notation "portrait" ;
+    skos:prefLabel "Portrait display, 8 x 6 views, 3360 x 3360"@en, "Portretskerm, 8 x 6 aansigte, 3360 x 3360"@af, "Pantalla vertical, 8 x 6 vistas, 3360 x 3360"@es, "Écran portrait, 8 x 6 vues, 3360 x 3360"@fr, "Ecrã vertical, 8 x 6 vistas, 3360 x 3360"@pt, "Hochformat-Display, 8 x 6 Ansichten, 3360 x 3360"@de, "Staand scherm, 8 x 6 aanzichten, 3360 x 3360"@nl ;
+    skos:scopeNote "Not a RiC-O term: a setting of a 3D model's hologram export, as Heratio's ahg-3d-model has it (heratio#1859)."@en ;
+    skos:definition "8 columns, 6 rows, 3360 x 3360 pixels, aspect 0.75, view cone 40 degrees."@en .
+
+v:portrait_preview a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:notation "portrait_preview" ;
+    skos:prefLabel "Portrait display, 8 x 6 views, 1680 x 1680 (quick preview)"@en, "Portretskerm, 8 x 6 aansigte, 1680 x 1680 (vinnige voorskou)"@af, "Pantalla vertical, 8 x 6 vistas, 1680 x 1680 (vista previa rápida)"@es, "Écran portrait, 8 x 6 vues, 1680 x 1680 (aperçu rapide)"@fr, "Ecrã vertical, 8 x 6 vistas, 1680 x 1680 (pré-visualização rápida)"@pt, "Hochformat-Display, 8 x 6 Ansichten, 1680 x 1680 (schnelle Vorschau)"@de, "Staand scherm, 8 x 6 aanzichten, 1680 x 1680 (snelle voorvertoning)"@nl ;
+    skos:scopeNote "Not a RiC-O term: a setting of a 3D model's hologram export, as Heratio's ahg-3d-model has it (heratio#1859)."@en ;
+    skos:definition "8 columns, 6 rows, 1680 x 1680 pixels, aspect 0.75, view cone 40 degrees."@en .
+
+v:landscape_16 a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:notation "landscape_16" ;
+    skos:prefLabel "16-inch landscape display, 7 x 7 views, 4096 x 4096"@en, "16-duim landskapskerm, 7 x 7 aansigte, 4096 x 4096"@af, "Pantalla horizontal de 16 pulgadas, 7 x 7 vistas, 4096 x 4096"@es, "Écran paysage 16 pouces, 7 x 7 vues, 4096 x 4096"@fr, "Ecrã horizontal de 16 polegadas, 7 x 7 vistas, 4096 x 4096"@pt, "16-Zoll-Querformat-Display, 7 x 7 Ansichten, 4096 x 4096"@de, "Liggend scherm van 16 inch, 7 x 7 aanzichten, 4096 x 4096"@nl ;
+    skos:scopeNote "Not a RiC-O term: a setting of a 3D model's hologram export, as Heratio's ahg-3d-model has it (heratio#1859)."@en ;
+    skos:definition "7 columns, 7 rows, 4096 x 4096 pixels, aspect 1.7778, view cone 40 degrees."@en .

@@ -1,0 +1,48 @@
+# RelaRiC - Hologram Export Types.
+# Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
+# SPDX-License-Identifier: AGPL-3.0-or-later
+#
+# The kinds of hologram export made from a 3D model (openric/relaric#69). The notations are Heratio's dropdown codes (heratio#1859).
+
+@prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix v:       <https://workspace.openric.org/vocab/hologram-export-type/> .
+
+v: a skos:ConceptScheme ;
+    dcterms:title "RelaRiC Hologram Export Types"@en ;
+    dcterms:description "The kinds of hologram export made from a 3D model (openric/relaric#69, heratio#1859)."@en ;
+    dcterms:issued "2026-12-29"^^xsd:date ;
+    skos:hasTopConcept v:peppers_ghost, v:pyramid, v:led_fan, v:quilt_image .
+
+v:peppers_ghost a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:notation "peppers_ghost" ;
+    skos:prefLabel "Pepper's ghost video (single view, 16:9)"@en, "Pepper se spook-video (een aansig, 16:9)"@af, "Vídeo de fantasma de Pepper (una vista, 16:9)"@es, "Vidéo fantôme de Pepper (une vue, 16:9)"@fr, "Vídeo de fantasma de Pepper (uma vista, 16:9)"@pt, "Pepper's-Ghost-Video (eine Ansicht, 16:9)"@de, "Pepper's ghost-video (één aanzicht, 16:9)"@nl ;
+    skos:scopeNote "Not a RiC-O term: a setting of a 3D model's hologram export, as Heratio's ahg-3d-model has it (heratio#1859)."@en ;
+    skos:definition "A turntable on black, centred on a 16:9 screen, for a single sheet of glass."@en .
+
+v:pyramid a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:notation "pyramid" ;
+    skos:prefLabel "Four-sided pyramid video (four views)"@en, "Vierkantige piramide-video (vier aansigte)"@af, "Vídeo para pirámide de cuatro caras (cuatro vistas)"@es, "Vidéo pour pyramide à quatre faces (quatre vues)"@fr, "Vídeo para pirâmide de quatro faces (quatro vistas)"@pt, "Video für eine vierseitige Pyramide (vier Ansichten)"@de, "Video voor een vierzijdige piramide (vier aanzichten)"@nl ;
+    skos:scopeNote "Not a RiC-O term: a setting of a 3D model's hologram export, as Heratio's ahg-3d-model has it (heratio#1859)."@en ;
+    skos:definition "Four views a quarter turn apart, laid out for a pyramid that stands on a flat screen."@en .
+
+v:led_fan a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:notation "led_fan" ;
+    skos:prefLabel "LED fan video (square)"@en, "LED-waaier-video (vierkant)"@af, "Vídeo para ventilador LED (cuadrado)"@es, "Vidéo pour ventilateur LED (carrée)"@fr, "Vídeo para ventoinha LED (quadrado)"@pt, "LED-Ventilator-Video (quadratisch)"@de, "Video voor ledventilator (vierkant)"@nl ;
+    skos:scopeNote "Not a RiC-O term: a setting of a 3D model's hologram export, as Heratio's ahg-3d-model has it (heratio#1859)."@en ;
+    skos:definition "A square turntable on black, centred, for a holographic LED fan."@en .
+
+v:quilt_image a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:notation "quilt_image" ;
+    skos:prefLabel "Light-field quilt image"@en, "Ligveld-kwiltbeeld"@af, "Imagen de mosaico de campo de luz"@es, "Image en mosaïque de champ lumineux"@fr, "Imagem em mosaico de campo de luz"@pt, "Lichtfeld-Quilt-Bild"@de, "Lichtveld-quiltafbeelding"@nl ;
+    skos:scopeNote "Not a RiC-O term: a setting of a 3D model's hologram export, as Heratio's ahg-3d-model has it (heratio#1859)."@en ;
+    skos:definition "Many views side by side in one image, for a light-field display that reads quilts."@en .

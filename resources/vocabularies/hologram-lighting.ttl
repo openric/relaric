@@ -1,0 +1,40 @@
+# RelaRiC - Hologram Lighting Presets.
+# Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
+# SPDX-License-Identifier: AGPL-3.0-or-later
+#
+# How a 3D model is lit for a hologram export (openric/relaric#69). The notations are Heratio's dropdown codes (heratio#1859).
+
+@prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix v:       <https://workspace.openric.org/vocab/hologram-lighting/> .
+
+v: a skos:ConceptScheme ;
+    dcterms:title "RelaRiC Hologram Lighting Presets"@en ;
+    dcterms:description "How a 3D model is lit for a hologram export (openric/relaric#69, heratio#1859)."@en ;
+    dcterms:issued "2026-12-29"^^xsd:date ;
+    skos:hasTopConcept v:studio, v:soft, v:dramatic .
+
+v:studio a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:notation "studio" ;
+    skos:prefLabel "Studio (key, fill and rim light)"@en, "Ateljee (hoof-, vul- en randlig)"@af, "Estudio (luz principal, de relleno y de contorno)"@es, "Studio (lumière principale, de remplissage et de contour)"@fr, "Estúdio (luz principal, de enchimento e de contorno)"@pt, "Studio (Haupt-, Füll- und Kantenlicht)"@de, "Studio (hoofd-, vul- en randlicht)"@nl ;
+    skos:scopeNote "Not a RiC-O term: a setting of a 3D model's hologram export, as Heratio's ahg-3d-model has it (heratio#1859)."@en ;
+    skos:definition "A key light, a fill light and a rim light."@en .
+
+v:soft a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:notation "soft" ;
+    skos:prefLabel "Soft (even, low contrast)"@en, "Sag (egalig, lae kontras)"@af, "Suave (uniforme, poco contraste)"@es, "Douce (uniforme, faible contraste)"@fr, "Suave (uniforme, pouco contraste)"@pt, "Weich (gleichmäßig, wenig Kontrast)"@de, "Zacht (gelijkmatig, weinig contrast)"@nl ;
+    skos:scopeNote "Not a RiC-O term: a setting of a 3D model's hologram export, as Heratio's ahg-3d-model has it (heratio#1859)."@en ;
+    skos:definition "Large, even lights with little contrast."@en .
+
+v:dramatic a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:notation "dramatic" ;
+    skos:prefLabel "Dramatic (strong rim light)"@en, "Dramaties (sterk randlig)"@af, "Dramática (luz de contorno intensa)"@es, "Dramatique (forte lumière de contour)"@fr, "Dramática (luz de contorno forte)"@pt, "Dramatisch (starkes Kantenlicht)"@de, "Dramatisch (sterk randlicht)"@nl ;
+    skos:scopeNote "Not a RiC-O term: a setting of a 3D model's hologram export, as Heratio's ahg-3d-model has it (heratio#1859)."@en ;
+    skos:definition "A spot light and a strong rim light, little fill."@en .

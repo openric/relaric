@@ -18,17 +18,23 @@ use App\Description\PublicationService;
 use App\Description\RecordService;
 use App\Description\RepositoryService;
 use App\Exchange\Premis;
+use App\Files\HologramLayout;
+use App\Files\Holograms;
 use App\Files\Models3d;
 use App\Files\ModelViews;
 use App\Files\TrueScale;
+use App\Jobs\MakeHologram;
 use App\Jobs\MakeTurntable;
 use App\Models\Instantiation;
 use App\Models\Institution;
+use App\Models\ModelHologramExport;
 use App\Models\ModelHotspot;
 use App\Models\ModelKiosk;
 use App\Models\ModelKioskItem;
 use App\Models\RecordResource;
 use App\Models\User;
+use App\Research\RightsPolicies;
+use App\Rights\RightsService;
 use App\Search\SearchIndex;
 use App\Vocabulary\SkosImporter;
 use Illuminate\Foundation\Testing\RefreshDatabase;
@@ -331,6 +337,79 @@ class Model3dTest extends TestCase
         $this->get(route('discover.kiosks.show', $kiosk))->assertNotFound();
         $this->actingAs($admin)->post(route('models.kiosks.destroy', $kiosk))->assertRedirect(route('models.kiosks.index'));
         $this->assertSame(0, ModelKioskItem::count());
+    }
+
+    public function test_hologram_exports_are_queued_for_who_may_copy_the_model_and_refused_where_its_rights_forbid_copies(): void
+    {
+        $model = $this->model();
+        foreach ([$this->item, $model] as $entity) {
+            app(PublicationService::class)->apply($entity, 'publish', null, false, $this->editor);
+        }
+        app(SearchIndex::class)->flush();
+        $holograms = app(Holograms::class);
+        $this->assertSame([true, ''], $holograms->mayExport($model, $this->reader));
+        $this->assertFalse($holograms->mayExport($model, null)[0]);
+
+        // An ODRL prohibition of reproduce on the record refuses readers, not staff; so does a grant that does not allow replicate.
+        $policy = app(RightsPolicies::class)->save($this->editor, $this->item, ['policy_type' => 'prohibition', 'action' => 'reproduce']);
+        $this->assertFalse($holograms->mayExport($model, $this->reader)[0]);
+        $this->assertTrue($holograms->mayExport($model, $this->editor)[0]);
+        $this->actingAs($this->reader)->get(route('models.holograms', $model))->assertOk()->assertSee(__('The rights on this record do not allow copies, so it cannot be exported. Ask the institution for permission.'));
+        $this->post(route('models.holograms.store', $model), ['export_type' => 'pyramid', 'resolution' => '720', 'duration' => '20', 'seconds_per_turn' => '10', 'lighting' => 'studio'])->assertForbidden();
+        app(RightsPolicies::class)->delete($this->editor, $policy);
+        $this->assertTrue($holograms->mayExport($model->fresh(), $this->reader)[0]);
+        app(RightsService::class)->add($model, ['basis' => 'copyright', 'holder' => null, 'grants' => [['act' => 'replicate', 'restriction' => 'disallow']]], $this->editor);
+        $this->assertFalse($holograms->mayExport($model, $this->reader)[0]);
+
+        // Staff ask for a pyramid: it goes to the files queue with the credit line, and only they and staff see it.
+        Queue::fake();
+        $this->actingAs($this->editor)->post(route('models.holograms.store', $model), ['export_type' => 'pyramid', 'resolution' => '4000', 'duration' => '20', 'seconds_per_turn' => '10', 'lighting' => 'studio'])
+            ->assertSessionHasErrors('resolution');
+        $this->post(route('models.holograms.store', $model), ['export_type' => 'pyramid', 'resolution' => '720', 'duration' => '20', 'seconds_per_turn' => '10', 'lighting' => 'studio',
+            'caption' => 'The carved box', 'add_credit' => '1', 'reflect' => '1'])->assertSessionHasNoErrors();
+        Queue::assertPushedOn('files', MakeHologram::class);
+        $export = ModelHologramExport::sole();
+        $this->assertSame(['pyramid', 720, 20, 10, true], [$export->exportType->notation, $export->options['resolution'], $export->options['duration'], $export->options['seconds_per_turn'], $export->options['reflect']]);
+        $this->assertSame('The carved box - '.$holograms->creditLine($model), $export->options['caption']);
+        $this->get(route('records.show', $this->item))->assertSee(route('models.holograms', $model), false);
+        $this->actingAs($this->reader)->get(route('models.holograms.download', $export))->assertNotFound();
+        $this->actingAs($this->editor)->get(route('models.holograms.download', $export))->assertNotFound(); // not made yet
+    }
+
+    public function test_a_hologram_export_renders_a_looping_black_turntable_and_a_four_view_pyramid(): void
+    {
+        $this->blender();
+        config(['workspace.hologram.path' => $this->work.'/holograms', 'workspace.hologram.samples' => 1, 'workspace.hologram.threads' => 2]);
+        $model = $this->model();
+        Queue::fake();
+        foreach (['led_fan', 'pyramid'] as $type) {
+            $this->actingAs($this->editor)->post(route('models.holograms.store', $model), ['export_type' => $type, 'resolution' => '512', 'duration' => '4', 'seconds_per_turn' => '4',
+                'lighting' => 'soft'])->assertSessionHasNoErrors();
+        }
+        foreach (ModelHologramExport::with('exportType', 'user')->get() as $export) {
+            app(Holograms::class)->render($export);
+            $export->refresh();
+            $this->assertNull($export->error);
+            $this->assertSame(['video/mp4', 'h264', 512, 512, '96'], [$export->mime_type, $export->properties['stream']['codec_name'], $export->properties['stream']['width'],
+                $export->properties['stream']['height'], $export->properties['stream']['nb_frames']], $export->exportType->notation.': one whole turn of 96 frames, square');
+            $download = $this->get(route('models.holograms.download', $export))->assertOk();
+            $this->assertStringContainsString('-hologram-'.$export->exportType->notation.'.mp4', (string) $download->headers->get('Content-Disposition'));
+        }
+        $this->post(route('models.holograms.destroy', $export))->assertRedirect(route('models.holograms', $model));
+        $this->assertFileDoesNotExist($export->storage_path);
+    }
+
+    public function test_the_hologram_layout_loops_whole_turns_and_lays_out_the_pyramid_and_the_quilt(): void
+    {
+        $this->assertSame(96, HologramLayout::framesPerTurn(4, 24));
+        $this->assertSame(0, HologramLayout::framesPerTurn(7.3, 24) % 4, 'the four pyramid views fall on rendered frames');
+        $this->assertSame(3, HologramLayout::loopCount(30, 10));
+        $tiles = HologramLayout::pyramidTiles(720, 96);
+        $this->assertSame([240, 480, 240, 0], [$tiles['south']['x'], $tiles['south']['y'], $tiles['north']['x'], $tiles['north']['y']]);
+        $this->assertSame([0, 72, 48, 24], [$tiles['south']['frame_offset'], $tiles['east']['frame_offset'], $tiles['north']['frame_offset'], $tiles['west']['frame_offset']]);
+        $quilt = app(Holograms::class)->quilt('portrait');
+        $this->assertSame([48, 420, 560, '_qs8x6a0.75'], [$quilt['views'], $quilt['tile_w'], $quilt['tile_h'], $quilt['suffix']]);
+        $this->assertSame([4, 5, 2, 3, 0, 1], HologramLayout::quiltFeedOrder(2, 3), 'the top row is fed first; view 0 is bottom left');
     }
 
     public function test_an_extent_is_read_as_a_size_only_where_it_gives_one(): void

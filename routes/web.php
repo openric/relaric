@@ -60,6 +60,7 @@ use App\Http\Controllers\GridController;
 use App\Http\Controllers\HelpController;
 use App\Http\Controllers\HeritageController;
 use App\Http\Controllers\HistoryController;
+use App\Http\Controllers\HologramController;
 use App\Http\Controllers\HomeController;
 use App\Http\Controllers\IcipConsentController;
 use App\Http\Controllers\IdentifierController;
@@ -636,7 +637,12 @@ Route::middleware(['auth', 'active'])->group(function () {
         Route::post('/hotspots/{hotspot}', [Model3dController::class, 'updateHotspot'])->name('hotspots.update');
         Route::post('/hotspots/{hotspot}/delete', [Model3dController::class, 'deleteHotspot'])->name('hotspots.destroy');
         Route::post('/turntable', [Model3dController::class, 'turntable'])->name('turntable');
+        // Hologram exports: Pepper's ghost, pyramid, LED fan, light-field quilt (openric/relaric#69).
+        Route::get('/holograms', [HologramController::class, 'index'])->name('holograms');
+        Route::post('/holograms', [HologramController::class, 'store'])->name('holograms.store');
     });
+    Route::get('/hologram-exports/{export}', [HologramController::class, 'download'])->whereUuid('export')->name('models.holograms.download');
+    Route::post('/hologram-exports/{export}/delete', [HologramController::class, 'destroy'])->whereUuid('export')->name('models.holograms.destroy');
     Route::get('/model-defaults', [Model3dController::class, 'defaults'])->name('models.defaults');
     Route::post('/model-defaults', [Model3dController::class, 'saveDefaults'])->name('models.defaults.save');
     // 3D kiosks: a screen's calibration and playlist (openric/relaric#68).
