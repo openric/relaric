@@ -69,6 +69,10 @@ Added on 27 December 2026 at Dr Johan Pieterse's request, beside the Portuguese 
 
 Added on 29 December 2026 at Dr Johan Pieterse's request, on relaric-2 for 2.0.0, for the Korean edition of the RIC-01 course. `bin/lang-refresh` builds it like the other languages: AtoM's Korean in PSIS first (translated by people; 217 of RelaRiC's strings), then Heratio's `ko.json` for what AtoM lacks (1,221 strings, most of them made by machine). That gives 1,425 of the strings (1,439 on relaric-2); the rest shows in English. Heratio's machine Korean had archival words wrong (Record as 녹음, an audio recording; Agent as 대리인, a deputy; Turtle as 거북이, the animal; and others): `governance/translations/ko-ric-terms.json` stands before both sources with the terms of the RIC-01-KO course glossary, from the National Archives of Korea's usage. Not yet read by a Korean speaker.
 
+### Indonesian (id)
+
+Added on 30 December 2026 at Dr Johan Pieterse's request, for the Indonesian edition of the RIC-01 course (Indonesian learners had been registering on Learn). `bin/lang-refresh` builds it like Korean: AtoM's Indonesian in PSIS first (translated by people; 238 of RelaRiC's strings), then Heratio's `id.json` for what AtoM lacks (1,103 strings, most by machine), 1,389 strings in all; the rest shows in English. Heratio's machine Indonesian had archival words wrong (Record as Rekam, the verb; Turtle as Kura-kura, the animal; Authority record as Rekam jejak otoritas): `governance/translations/id-ric-terms.json` stands before both with the 64 terms of the RIC-01-ID course glossary, taken from Indonesian archival law (UU 43/2009, PP 28/2012) and ANRI's usage where they exist (arsip, himpunan arsip, berkas, seri, pencipta, sarana bantu penemuan kembali arsip, lembaga penyimpan arsip). The levels of description have Indonesian labels; other vocabulary labels show in English. Not yet read by an Indonesian archivist.
+
 Not given a file yet: Kiswahili and Nepali, which have no translation of RelaRiC's English in PSIS or Heratio; Arabic, which waits for right-to-left layout; and Khoisan, a family of languages rather than one.
 
 ## What is checked
