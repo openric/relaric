@@ -46,10 +46,10 @@ class InterfaceLanguageWordsTest extends TestCase
     }
 
     /** The interface languages translated in full (lang/README.md); the others fall back to English by design. */
-    private const FULL = ['af', 'de', 'es', 'fr', 'nl', 'pt', 'pt-BR'];
+    private const FULL = ['af', 'de', 'es', 'fr', 'id', 'nl', 'pt', 'pt-BR'];
 
     /** Words that are the same in English and the language, so the same wording is right (checked 29 December 2026). */
-    private const SAME = ['af:Fonds', 'af:Subfonds', 'af:Item', 'fr:Fonds', 'fr:Collection', 'pt:Item', 'pt-BR:Item'];
+    private const SAME = ['af:Fonds', 'af:Subfonds', 'af:Item', 'id:Fonds', 'id:Subfonds', 'id:Item', 'fr:Fonds', 'fr:Collection', 'pt:Item', 'pt-BR:Item'];
 
     // Every bundled relation phrase, in both directions, and every level of description, in every full language: the
     // one Spanish case above did not catch the words 1.10.12 to 1.10.16 fixed one language at a time (29 December 2026).
