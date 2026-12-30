@@ -53,7 +53,7 @@ v:durations a skos:Concept ;
 v:thumbnail-present a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Thumbnail"@en, "Duimnael"@af, "Miniatura"@es, "Vignette"@fr, "Ícone"@pt, "Miniaturbild"@de, "Thumbnail"@nl ;
+    skos:prefLabel "Thumbnail"@en, "Kleinkiekie"@af, "Miniatura"@es, "Vignette"@fr, "Ícone"@pt, "Miniaturbild"@de, "Thumbnail"@nl ;
     skos:scopeNote "Not a RiC-O term: a check of a record's IIIF manifest, as PSIS's ahgIiifPlugin IiifValidationService makes it."@en ;
     skos:definition "A thumbnail of the first canvas exists."@en .
 

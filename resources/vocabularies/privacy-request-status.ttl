@@ -67,7 +67,7 @@ v:refused a skos:Concept ;
 v:transferred a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Transferred"@en, "Oorgeplaas"@af, "Transferido"@es, "Transféré"@fr, "Transferido"@pt, "Übertragen"@de, "Overgedragen"@nl ;
+    skos:prefLabel "Transferred"@en, "Oorgedra"@af, "Transferido"@es, "Transféré"@fr, "Transferido"@pt, "Übertragen"@de, "Overgedragen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "Transferred to the body that holds the record (PAIA s.20)."@en .
 
@@ -81,6 +81,6 @@ v:completed a skos:Concept ;
 v:withdrawn a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Withdrawn"@en, "Teruggetrek"@af, "Retirado"@es, "Retiré"@fr, "Retirado"@pt, "Zurückgezogen"@de, "Ingetrokken"@nl ;
+    skos:prefLabel "Withdrawn"@en, "Onttrek"@af, "Retirado"@es, "Retiré"@fr, "Retirado"@pt, "Zurückgezogen"@de, "Ingetrokken"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "Withdrawn by the requester."@en .

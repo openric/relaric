@@ -25,7 +25,7 @@ v:research-report a skos:Concept ;
 v:finding-aid a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Finding aid"@en, "Vindhulp"@af, "Instrumento de descripción"@es, "Instrument de recherche"@fr, "Instrumento de descrição documental"@pt, "Findmittel"@de, "Toegang"@nl ;
+    skos:prefLabel "Finding aid"@en, "Soekhulpmiddel"@af, "Instrumento de descripción"@es, "Instrument de recherche"@fr, "Instrumento de descrição documental"@pt, "Findmittel"@de, "Toegang"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A finding aid."@en .
 
@@ -39,7 +39,7 @@ v:accession-form a skos:Concept ;
 v:condition-report a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Condition report"@en, "Toestandsverslag"@af, "Informe de estado de conservación"@es, "Rapport d'état de conservation"@fr, "Relatório de estado"@pt, "Zustandsbericht"@de, "Conditierapport"@nl ;
+    skos:prefLabel "Condition report"@en, "Toestandverslag"@af, "Informe de estado de conservación"@es, "Rapport d'état de conservation"@fr, "Relatório de estado"@pt, "Zustandsbericht"@de, "Conditierapport"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A report on the condition of material."@en .
 

@@ -46,7 +46,7 @@ v:method a skos:Concept ;
 v:evidence a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Evidence"@en, "Bewyse"@af, "Evidencia"@es, "Preuve"@fr, "Evidência"@pt, "Beleg"@de, "Bewijs"@nl ;
+    skos:prefLabel "Evidence"@en, "Bewys"@af, "Evidencia"@es, "Preuve"@fr, "Evidência"@pt, "Beleg"@de, "Bewijs"@nl ;
     skos:scopeNote "Not a RiC-O term: a step of an argument, as Heratio's argument builder names it."@en ;
     skos:definition "The core supported finding the case rests on."@en .
 

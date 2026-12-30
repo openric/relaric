@@ -32,7 +32,7 @@ v:accept a skos:Concept ;
 v:reject a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Reject"@en, "Afkeur"@af, "Rechazar"@es, "Rejeter"@fr, "Rejeitar"@pt, "Ablehnen"@de, "Weiger"@nl ;
+    skos:prefLabel "Reject"@en, "Verwerp"@af, "Rechazar"@es, "Rejeter"@fr, "Rejeitar"@pt, "Ablehnen"@de, "Weiger"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the accession's appraisal and valuation, as PSIS and Heratio keep it."@en ;
     skos:definition "Do not accept it."@en .
 

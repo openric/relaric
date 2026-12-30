@@ -25,7 +25,7 @@ v:created a skos:Concept ;
 v:updated a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Updated"@en, "Bygewerk"@af, "Actualizado"@es, "Mis à jour"@fr, "Atualizado"@pt, "Aktualisiert"@de, "Bijgewerkt"@nl ;
+    skos:prefLabel "Updated"@en, "Opgedateer"@af, "Actualizado"@es, "Mis à jour"@fr, "Atualizado"@pt, "Aktualisiert"@de, "Bijgewerkt"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's federation with its peers, as Heratio's ahg-federation keeps it."@en ;
     skos:definition "Its notation or standing changed."@en .
 

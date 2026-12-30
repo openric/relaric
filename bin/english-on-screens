@@ -1,0 +1,106 @@
+#!/usr/bin/env python3
+# RelaRiC - English left on the screens of an interface language. Ten releases in four days (1.10.12 to 1.11.2) fixed
+# words shown in English on non-English screens, most found only when someone recorded a course video. This reads pages
+# rendered in one language and names every piece of visible text (a text node, or an aria-label, placeholder, title or
+# alt) that is an interface string in English which that language translates differently or not at all.
+# Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later
+#
+# Usage: bin/english-on-screens LANG PAGE... (a PAGE is a file, or an http(s) address fetched with ?lang=LANG).
+# Exit 1 with the strings found, 0 when none. Text inside an element whose lang attribute is another language (a
+# record's title as written, for one) is described data, not interface, and is left out; so are script and style.
+# Used by tests/Feature/EnglishOnScreensTest.php on seeded pages, and by the Live check on the demonstration.
+import html.parser, json, pathlib, re, sys, urllib.parse, urllib.request
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+LANG = ROOT / 'lang'
+# Strings that are the same word in the language, or a name, and so not a leak (language:string).
+SAME = {'af:Fonds', 'af:Subfonds', 'af:Item', 'fr:Fonds', 'fr:Collection', 'pt:Item', 'pt-BR:Item', 'fr:Description', 'fr:Documents',
+        'fr:Organisation', 'fr:Transcription', 'fr:Instantiations', 'de:Name', 'de:Text', 'nl:Item', 'nl:Records', 'es:Video', 'de:Video', 'nl:Video',
+        'fr:Version', 'de:Version', 'nl:Versie', 'af:Video', 'pt:Video', 'pt-BR:Video', 'fr:Images', 'fr:Notes', 'fr:Dates', 'nl:Notities'}
+ATTRS = ('aria-label', 'placeholder', 'title', 'alt')
+
+
+def interface_strings():
+    keys = set()
+    for path in LANG.glob('*.json'):
+        if path.name != 'languages.json':
+            keys.update(json.loads(path.read_text()))
+    return keys
+
+
+class Reader(html.parser.HTMLParser):
+    VOID = {'area', 'base', 'br', 'col', 'embed', 'hr', 'img', 'input', 'link', 'meta', 'source', 'track', 'wbr'}
+
+    def __init__(self, language):
+        super().__init__(convert_charrefs=True)
+        self.language, self.stack, self.found = language, [], []
+
+    def other(self):
+        return any(skip for _, skip in self.stack)
+
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        lang = (a.get('lang') or '').strip()
+        skip = tag in ('script', 'style', 'code', 'pre', 'template') or (lang != '' and lang.split('-')[0] != self.language.split('-')[0])
+        if not (skip or self.other()):
+            self.found += [v.strip() for k, v in attrs if k in ATTRS and v]
+        if tag not in self.VOID:
+            self.stack.append((tag, skip))
+
+    def handle_startendtag(self, tag, attrs):
+        a = dict(attrs)
+        if not self.other() and not ((a.get('lang') or '').split('-')[0] not in ('', self.language.split('-')[0])):
+            self.found += [v.strip() for k, v in attrs if k in ATTRS and v]
+
+    def handle_endtag(self, tag):
+        for i in range(len(self.stack) - 1, -1, -1):
+            if self.stack[i][0] == tag:
+                del self.stack[i:]
+                break
+
+    def handle_data(self, data):
+        if not self.other() and data.strip():
+            self.found.append(re.sub(r'\s+', ' ', data).strip())
+
+
+def read(page, language):
+    if re.match(r'https?://', page):
+        parts = urllib.parse.urlsplit(page)
+        query = urllib.parse.urlencode(urllib.parse.parse_qsl(parts.query) + [('lang', language)])
+        request = urllib.request.Request(urllib.parse.urlunsplit(parts._replace(query=query)), headers={'User-Agent': 'relaric-english-on-screens'})
+        with urllib.request.urlopen(request, timeout=60) as response:
+            return response.read().decode('utf-8', 'replace')
+    return pathlib.Path(page).read_text()
+
+
+def leaks(text, language, keys, translated):
+    reader = Reader(language)
+    reader.feed(text)
+    # A word that is the language's own translation of some string is not English left over (German "Archive" for Repositories).
+    own = set(translated.values())
+    out = []
+    for s in reader.found:
+        # A leak: an English interface string the language translates differently, or not at all.
+        if s in keys and len(s) >= 4 and re.search(r'[A-Za-z]{3}', s) and translated.get(s) != s and s not in own and f'{language}:{s}' not in SAME:
+            out.append(s)
+    return sorted(set(out))
+
+
+def main(argv):
+    if len(argv) < 3:
+        sys.exit('Usage: bin/english-on-screens LANG PAGE...')
+    language, pages = argv[1], argv[2:]
+    path = LANG / f'{language}.json'
+    if not path.is_file():
+        sys.exit(f'No interface language {language} (lang/{language}.json)')
+    keys, translated, bad = interface_strings(), json.loads(path.read_text()), 0
+    for page in pages:
+        found = leaks(read(page, language), language, keys, translated)
+        for s in found:
+            print(f'{language} {page}: still in English: {s}')
+        bad += len(found)
+    return 1 if bad else 0
+
+
+if __name__ == '__main__':
+    sys.exit(main(sys.argv))

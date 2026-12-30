@@ -39,6 +39,6 @@ v:loan a skos:Concept ;
 v:deposit a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Deposit"@en, "Bewaring"@af, "Depósito"@es, "Dépôt"@fr, "Depósito"@pt, "Depot"@de, "Depot"@nl ;
+    skos:prefLabel "Deposit"@en, "Deposito"@af, "Depósito"@es, "Dépôt"@fr, "Depósito"@pt, "Depot"@de, "Depot"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the record's provenance overview, as Heratio keeps it."@en ;
     skos:definition "Custody on deposit."@en .

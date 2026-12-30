@@ -28,7 +28,7 @@
     .collection-card-position { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
     @media (prefers-reduced-motion: reduce) { .collections-track { scroll-behavior: auto; } .collection-card { transition: none; } }
 </style>
-<section class="collections-carousel" aria-roledescription="carousel" aria-label="Collections" data-autorotate="5000">
+<section class="collections-carousel" aria-roledescription="carousel" aria-label="{{ __('Collections') }}" data-autorotate="5000">
     <button type="button" class="carousel-arrow left" aria-label="Previous collections" data-scroll="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
     <div class="collections-track" id="collections-track" tabindex="-1">
         @foreach($featured as $i => ['unit' => $unit, 'file' => $file, 'count' => $count, 'summary' => $summary])

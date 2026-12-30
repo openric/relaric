@@ -74,7 +74,7 @@ v:personal a skos:Concept ;
 v:public a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Public"@en, "Openbaar"@af, "Público"@es, "Public"@fr, "Público"@pt, "Öffentlich"@de, "Openbaar"@nl ;
+    skos:prefLabel "Public"@en, "Publiek"@af, "Público"@es, "Public"@fr, "Público"@pt, "Öffentlich"@de, "Openbaar"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Work open to the public, as a notebook promoted to a project is."@en .
 

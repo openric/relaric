@@ -60,7 +60,7 @@ v:issued a skos:Concept ;
 v:declined a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Declined"@en, "Afgewys"@af, "Denegado"@es, "Refusé"@fr, "Recusado"@pt, "Abgelehnt"@de, "Geweigerd"@nl ;
+    skos:prefLabel "Declined"@en, "Geweier"@af, "Denegado"@es, "Refusé"@fr, "Recusado"@pt, "Abgelehnt"@de, "Geweigerd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the export permit under the National Heritage Resources Act, 1999, as PSIS's ahgSAHRAPlugin keeps it."@en ;
     skos:definition "The authority declined it."@en .
 

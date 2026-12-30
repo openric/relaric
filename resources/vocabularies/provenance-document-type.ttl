@@ -39,7 +39,7 @@ v:invoice a skos:Concept ;
 v:receipt a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Receipt"@en, "Kwitansie"@af, "Recibo"@es, "Reçu"@fr, "Recibo"@pt, "Quittung"@de, "Ontvangstbewijs"@nl ;
+    skos:prefLabel "Receipt"@en, "Ontvangsbewys"@af, "Recibo"@es, "Reçu"@fr, "Recibo"@pt, "Quittung"@de, "Ontvangstbewijs"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the record's provenance overview, as Heratio keeps it."@en ;
     skos:definition "A receipt."@en .
 

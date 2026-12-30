@@ -95,7 +95,7 @@ v:review-required a skos:Concept ;
 v:security-clearance a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Security clearance"@en, "Sekuriteitsklaring"@af, "Autorización de seguridad"@es, "Habilitation de sécurité"@fr, "Credenciação de segurança"@pt, "Sicherheitsfreigabe"@de, "Veiligheidsmachtiging"@nl ;
+    skos:prefLabel "Security clearance"@en, "Sekuriteitsuitklaring"@af, "Autorización de seguridad"@es, "Habilitation de sécurité"@fr, "Credenciação de segurança"@pt, "Sicherheitsfreigabe"@de, "Veiligheidsmachtiging"@nl ;
     skos:scopeNote "Not a RiC-O term: a restriction of the donor agreement, as Heratio keeps it."@en ;
     skos:definition "Access only with a security clearance."@en .
 

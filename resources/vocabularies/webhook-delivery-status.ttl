@@ -39,6 +39,6 @@ v:retrying a skos:Concept ;
 v:failed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Failed"@en, "Misluk"@af, "Fallido"@es, "Échec"@fr, "Falhado"@pt, "Fehlgeschlagen"@de, "Mislukt"@nl ;
+    skos:prefLabel "Failed"@en, "Gedruip"@af, "Fallido"@es, "Échec"@fr, "Falhado"@pt, "Fehlgeschlagen"@de, "Mislukt"@nl ;
     skos:scopeNote "Not a RiC-O term: what RelaRiC tells another system when it happens, as Heratio's ahg-api webhooks keep it."@en ;
     skos:definition "It failed five times; no more attempts."@en .

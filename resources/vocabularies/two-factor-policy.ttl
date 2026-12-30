@@ -39,6 +39,6 @@ v:required-for-administrators a skos:Concept ;
 v:required a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Required"@en, "Verpligtend"@af, "Obligatorio"@es, "Obligatoire"@fr, "Obrigatório"@pt, "Erforderlich"@de, "Verplicht"@nl ;
+    skos:prefLabel "Required"@en, "Vereis"@af, "Obligatorio"@es, "Obligatoire"@fr, "Obrigatório"@pt, "Erforderlich"@de, "Verplicht"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's sign-in settings, as Heratio's ahg-user-manage and ahg-security-clearance keep them."@en ;
     skos:definition "Every account must set one up."@en .

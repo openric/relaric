@@ -67,7 +67,7 @@ v:ready-for-collection a skos:Concept ;
 v:returned a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Returned"@en, "Terugbesorg"@af, "Devuelto"@es, "Retourné"@fr, "Devolvido"@pt, "Zurückgesendet"@de, "Teruggestuurd"@nl ;
+    skos:prefLabel "Returned"@en, "Teruggestuur"@af, "Devuelto"@es, "Retourné"@fr, "Devolvido"@pt, "Zurückgesendet"@de, "Teruggestuurd"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's vendors and the work they do on its records, as Heratio's ahg-vendor keeps it."@en ;
     skos:definition "Back with the institution."@en .
 

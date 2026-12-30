@@ -25,7 +25,7 @@ v:inspection a skos:Concept ;
 v:copy a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Copy"@en, "Afskrif"@af, "Copia"@es, "Copie"@fr, "Cópia"@pt, "Kopie"@de, "Kopie"@nl ;
+    skos:prefLabel "Copy"@en, "Kopieer"@af, "Copia"@es, "Copie"@fr, "Cópia"@pt, "Kopie"@de, "Kopie"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "A printed or digital copy."@en .
 

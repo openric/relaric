@@ -48,7 +48,7 @@ v:multiple-media a skos:Concept ;
 v:object a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Object"@en, "Voorwerp"@af, "Objeto"@es, "Objet"@fr, "Objeto"@pt, "Objekt"@de, "Object"@nl ;
+    skos:prefLabel "Object"@en, "Objek"@af, "Objeto"@es, "Objet"@fr, "Objeto"@pt, "Objekt"@de, "Object"@nl ;
     skos:scopeNote "RAD 1.1C general material designation; not a RiC-O term, not exported in RiC."@en .
 
 v:philatelic-record a skos:Concept ;

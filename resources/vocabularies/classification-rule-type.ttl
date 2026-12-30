@@ -53,6 +53,6 @@ v:metadata a skos:Concept ;
 v:department a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Department"@en, "Departement"@af, "Dependencia"@es, "Service"@fr, "Departamento"@pt, "Abteilung"@de, "Afdeling"@nl ;
+    skos:prefLabel "Department"@en, "Afdeling"@af, "Dependencia"@es, "Service"@fr, "Departamento"@pt, "Abteilung"@de, "Afdeling"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the records management of the institution, as Heratio's ahg-records-manage keeps it."@en ;
     skos:definition "The department named on a captured e-mail or import."@en .

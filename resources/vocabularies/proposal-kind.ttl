@@ -20,35 +20,35 @@ v: a skos:ConceptScheme ;
 v:agent a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Person or organisation"@en, "Persona u organización"@es, "Personne ou collectivité"@fr, "Pessoa ou organização"@pt, "Person oder Körperschaft"@de, "Persoon of organisatie"@nl ;
+    skos:prefLabel "Person or organisation"@en, "Persona u organización"@es, "Personne ou collectivité"@fr, "Pessoa ou organização"@pt, "Person oder Körperschaft"@de, "Persoon of organisatie"@nl, "Persoon of organisasie"@af ;
     skos:scopeNote "Heratio and PSIS proposal entity types PERSON and ORG."@en ;
     skos:definition "A person or organisation named in the record, perhaps with an existing authority record proposed for it."@en .
 
 v:place a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Place"@en, "Lugar"@es, "Lieu"@fr, "Local"@pt, "Ort"@de, "Plaats"@nl ;
+    skos:prefLabel "Place"@en, "Lugar"@es, "Lieu"@fr, "Local"@pt, "Ort"@de, "Plaats"@nl, "Plek"@af ;
     skos:scopeNote "Heratio and PSIS proposal entity type GPE."@en ;
     skos:definition "A place named in the record, perhaps with an existing place proposed for it."@en .
 
 v:date a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Date"@en, "Fecha"@es, "Date"@fr, "Datas do recurso relacionado"@pt, "Datum"@de, "Datum"@nl ;
+    skos:prefLabel "Date"@en, "Fecha"@es, "Date"@fr, "Datas do recurso relacionado"@pt, "Datum"@de, "Datum"@nl, "Datum"@af ;
     skos:scopeNote "Heratio and PSIS proposal entity type DATE."@en ;
     skos:definition "A date named in the record."@en .
 
 v:value a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Value of an element"@en, "Valor de un elemento"@es, "Valeur d'un élément"@fr, "Valor de um elemento"@pt, "Wert eines Elements"@de, "Waarde van een element"@nl ;
+    skos:prefLabel "Value of an element"@en, "Valor de un elemento"@es, "Valeur d'un élément"@fr, "Valor de um elemento"@pt, "Wert eines Elements"@de, "Waarde van een element"@nl, "Waarde van 'n element"@af ;
     skos:scopeNote "Heratio and PSIS field proposals."@en ;
     skos:definition "Text for an element of the record's description, in its original language or as a translation into another."@en .
 
 v:transcript a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Transcript"@en, "Transcripción"@es, "Reproduction"@fr, "Transcrição"@pt, "Transkription"@de, "Transcriptie"@nl ;
+    skos:prefLabel "Transcript"@en, "Transcripción"@es, "Reproduction"@fr, "Transcrição"@pt, "Transkription"@de, "Transcriptie"@nl, "Transkripsie"@af ;
     skos:scopeNote "Heratio and PSIS transcript proposals."@en ;
     skos:definition "The text of a file of the record, read from it."@en .
 

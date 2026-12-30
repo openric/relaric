@@ -53,14 +53,14 @@ v:disseminate a skos:Concept ;
 v:delete a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Delete"@en, "Skrap"@af, "Borrar"@es, "Supprimer"@fr, "Apagar"@pt, "Löschen"@de, "Verwijderen"@nl ;
+    skos:prefLabel "Delete"@en, "Vee uit"@af, "Borrar"@es, "Supprimer"@fr, "Apagar"@pt, "Löschen"@de, "Verwijderen"@nl ;
     skos:scopeNote "Not a RiC-O term: a right of the donor agreement, as Heratio keeps it; the PREMIS act delete."@en ;
     skos:definition "Remove the material."@en .
 
 v:display a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Display"@en, "Vertoon"@af, "Mostrar"@es, "Afficher"@fr, "Exibir"@pt, "Anzeigen"@de, "Geef weer"@nl ;
+    skos:prefLabel "Display"@en, "Vertoning"@af, "Mostrar"@es, "Afficher"@fr, "Exibir"@pt, "Anzeigen"@de, "Geef weer"@nl ;
     skos:scopeNote "Not a RiC-O term: a right of the donor agreement, as Heratio keeps it; the PREMIS act render."@en ;
     skos:definition "Show or play the material."@en .
 

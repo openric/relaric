@@ -25,7 +25,7 @@ v:email a skos:Concept ;
 v:post a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Post"@en, "Pos"@af, "Publicación"@es, "Poste"@fr, "Correio"@pt, "Post"@de, "Post"@nl ;
+    skos:prefLabel "Post"@en, "Plaas"@af, "Publicación"@es, "Poste"@fr, "Correio"@pt, "Post"@de, "Post"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "By post to the last known address."@en .
 

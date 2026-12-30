@@ -46,7 +46,7 @@ v:source-analysis a skos:Concept ;
 v:finding-aid a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Finding aid"@en, "Vindhulp"@af, "Instrumento de descripción"@es, "Instrument de recherche"@fr, "Instrumento de descrição documental"@pt, "Findbuch"@de, "Toegang"@nl ;
+    skos:prefLabel "Finding aid"@en, "Soekhulpmiddel"@af, "Instrumento de descripción"@es, "Instrument de recherche"@fr, "Instrumento de descrição documental"@pt, "Findbuch"@de, "Toegang"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A finding aid."@en .
 

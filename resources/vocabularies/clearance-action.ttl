@@ -18,7 +18,7 @@ v: a skos:ConceptScheme ;
 v:granted a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Granted"@en, "Toegeken"@af, "Concedido"@es, "Accordé"@fr, "Concedido"@pt, "Gewährt"@de, "Verleend"@nl ;
+    skos:prefLabel "Granted"@en, "Toegestaan"@af, "Concedido"@es, "Accordé"@fr, "Concedido"@pt, "Gewährt"@de, "Verleend"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's security clearance, as Heratio's ahg-security-clearance keeps it."@en ;
     skos:definition "A clearance was given."@en .
 

@@ -32,7 +32,7 @@ v:textarea a skos:Concept ;
 v:number a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Number"@en, "Getal"@af, "Número"@es, "Nombre"@fr, "Número"@pt, "Nummer"@de, "Getal"@nl ;
+    skos:prefLabel "Number"@en, "Nommer"@af, "Número"@es, "Nombre"@fr, "Número"@pt, "Nummer"@de, "Getal"@nl ;
     skos:scopeNote "Not a RiC-O term: the kind of value a field an institution adds holds, as Heratio's ahg-custom-fields keeps it."@en ;
     skos:definition "A number."@en .
 

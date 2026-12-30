@@ -46,13 +46,13 @@ v:modify a skos:Concept ;
 v:archive a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Archive"@en, "Argiveer"@af, "Archivar"@es, "Archivage"@fr, "Arquivar"@pt, "Archivieren"@de, "Archief"@nl ;
+    skos:prefLabel "Archive"@en, "Argief"@af, "Archivar"@es, "Archivage"@fr, "Arquivar"@pt, "Archivieren"@de, "Archief"@nl ;
     skos:scopeNote "Not a RiC-O term: an ODRL 2.2 term (https://www.w3.org/TR/odrl-model/), as Heratio's ahg-research uses it for research rights policies."@en ;
     skos:definition "Keep a copy."@en .
 
 v:display a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Display"@en, "Vertoon"@af, "Mostrar"@es, "Affichage"@fr, "Exibir"@pt, "Anzeigen"@de, "Geef weer"@nl ;
+    skos:prefLabel "Display"@en, "Vertoning"@af, "Mostrar"@es, "Affichage"@fr, "Exibir"@pt, "Anzeigen"@de, "Geef weer"@nl ;
     skos:scopeNote "Not a RiC-O term: an ODRL 2.2 term (https://www.w3.org/TR/odrl-model/), as Heratio's ahg-research uses it for research rights policies."@en ;
     skos:definition "Show to others."@en .

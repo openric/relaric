@@ -25,7 +25,7 @@ v:archival a skos:Concept ;
 v:book a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Book"@en, "Boek"@af, "Libro"@es, "Livre"@fr, "Livro"@pt, "Buch"@de, "Boek"@nl ;
+    skos:prefLabel "Book"@en, "Bespreek"@af, "Libro"@es, "Livre"@fr, "Livro"@pt, "Buch"@de, "Boek"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A book."@en .
 

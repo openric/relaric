@@ -18,7 +18,7 @@ v: a skos:ConceptScheme ;
 v:success a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Answered"@en, "Geantwoord"@af, "Respondido"@es, "Répondu"@fr, "Respondido"@pt, "Beantwortet"@de, "Beantwoord"@nl ;
+    skos:prefLabel "Answered"@en, "Beantwoord"@af, "Respondido"@es, "Répondu"@fr, "Respondido"@pt, "Beantwortet"@de, "Beantwoord"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's federation with its peers, as Heratio's ahg-federation keeps it."@en ;
     skos:definition "The peer answered with its results."@en .
 

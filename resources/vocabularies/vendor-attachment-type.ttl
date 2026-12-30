@@ -32,7 +32,7 @@ v:invoice a skos:Concept ;
 v:condition-report a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Condition report"@en, "Toestandsverslag"@af, "Informe de estado"@es, "Rapport d'état de conservation"@fr, "Relatório de estado"@pt, "Zustandsbericht"@de, "Conditierapport"@nl ;
+    skos:prefLabel "Condition report"@en, "Toestandverslag"@af, "Informe de estado"@es, "Rapport d'état de conservation"@fr, "Relatório de estado"@pt, "Zustandsbericht"@de, "Conditierapport"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's vendors and the work they do on its records, as Heratio's ahg-vendor keeps it."@en ;
     skos:definition "A report on the condition of the records."@en .
 

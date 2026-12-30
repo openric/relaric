@@ -18,42 +18,42 @@ v: a skos:ConceptScheme ;
 v:local a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Local identifier"@en, "Identificador local"@es, "Identifiant local"@fr, "Identificador local"@pt, "Lokaler Identifikator"@de, "Lokale identificatie"@nl ;
+    skos:prefLabel "Local identifier"@en, "Identificador local"@es, "Identifiant local"@fr, "Identificador local"@pt, "Lokaler Identifikator"@de, "Lokale identificatie"@nl, "Plaaslike identifikator"@af ;
     skos:scopeNote "ISDIAH 5.1.1, ISAD(G) 3.1.1, ISAAR(CPF) 5.1.6. Exported as a rico:Identifier with rico:hasIdentifierType."@en ;
     skos:definition "The identifier the institution gives the entity: a repository code, the reference code of a unit of description at its level, or an authority record identifier. One per entity."@en .
 
 v:isil a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "ISIL"@en, "ISIL"@es, "ISIL"@fr, "ISIL"@pt, "ISIL"@de, "ISIL"@nl ;
+    skos:prefLabel "ISIL"@en, "ISIL"@es, "ISIL"@fr, "ISIL"@pt, "ISIL"@de, "ISIL"@nl, "ISIL"@af ;
     skos:scopeNote "ISDIAH 5.1.1. Exported as a rico:Identifier with rico:hasIdentifierType."@en ;
     skos:definition "An International Standard Identifier for Libraries and Related Organisations (ISO 15511)."@en .
 
 v:previous a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Previous identifier"@en, "Identificador anterior"@es, "Identifiant précédent"@fr, "Identificador anterior"@pt, "Bisheriger Identifikator"@de, "Vorige identificatie"@nl ;
+    skos:prefLabel "Previous identifier"@en, "Identificador anterior"@es, "Identifiant précédent"@fr, "Identificador anterior"@pt, "Bisheriger Identifikator"@de, "Vorige identificatie"@nl, "Vorige identifikator"@af ;
     skos:scopeNote "Exported as a rico:Identifier with rico:hasIdentifierType."@en ;
     skos:definition "An identifier the entity had before, such as a former reference code."@en .
 
 v:barcode a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Barcode"@en, "Código de barras"@es, "Code-barres"@fr, "Código de barras"@pt, "Barcode"@de, "Barcode"@nl ;
+    skos:prefLabel "Barcode"@en, "Código de barras"@es, "Code-barres"@fr, "Código de barras"@pt, "Barcode"@de, "Barcode"@nl, "Strepieskode"@af ;
     skos:scopeNote "The code on a label scanned to find a container. Exported as a rico:Identifier with rico:hasIdentifierType."@en ;
     skos:definition "The code a barcode label on a container carries."@en .
 
 v:other a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Other identifier"@en, "Otro identificador"@es, "Autre identifiant"@fr, "Outro identificador"@pt, "Anderer Identifikator"@de, "Overige identificatie"@nl ;
+    skos:prefLabel "Other identifier"@en, "Otro identificador"@es, "Autre identifiant"@fr, "Outro identificador"@pt, "Anderer Identifikator"@de, "Overige identificatie"@nl, "Ander identifikator"@af ;
     skos:scopeNote "Exported as a rico:Identifier with rico:hasIdentifierType."@en ;
     skos:definition "Any other identifier, such as one given by another system."@en .
 
 v:gazetteer a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Gazetteer identifier"@en, "Identificador de gazfetér"@es, "Identifiant de gazéer"@fr, "Identificador de gazetteer"@pt, "Gazetteer-Identifikator"@de, "Identificatie in plaatsnamenregister"@nl ;
+    skos:prefLabel "Gazetteer identifier"@en, "Identificador de gazfetér"@es, "Identifiant de gazéer"@fr, "Identificador de gazetteer"@pt, "Gazetteer-Identifikator"@de, "Identificatie in plaatsnamenregister"@nl, "Gazetteer-identifikator"@af ;
     skos:scopeNote "Exported as a rico:Identifier with rico:hasIdentifierType."@en ;
     skos:definition "The identifier of a place in a gazetteer, such as GeoNames, the Getty Thesaurus of Geographic Names or Wikidata."@en .
 
