@@ -123,7 +123,10 @@ if [[ ${WORKSPACE_DEPLOY_STAGE:-} != 2 ]]; then
   trap on_error ERR
   echo "== 4. Maintenance mode and code ($(date -u +%H:%M:%SZ))"
   # A fresh clone has no dependencies yet, so there is no application to take down.
-  if [[ -d vendor ]]; then artisan down --retry=30; fi
+  # Pre-rendered, so a reader's request is answered with the maintenance page before Laravel starts: without --render every
+  # request booted the framework, and one that came while artisan optimize rebuilt the route cache failed on the missing
+  # bootstrap/cache/routes-v7.php (26 and 31 December 2026, a student's graph request among them).
+  if [[ -d vendor ]]; then artisan down --retry=30 --render=errors::503; fi
   owner git -c advice.detachedHead=false checkout --quiet --detach "$TAG"
   trap - ERR
   export WORKSPACE_DEPLOY_STAGE=2 PREVIOUS DUMP EVIDENCE

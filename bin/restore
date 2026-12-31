@@ -85,7 +85,7 @@ ok "$DB, $HELD records"
 
 # =============================================================================
 say "3/6 The database"
-artisan down --retry=60 >/dev/null 2>&1 || true
+artisan down --retry=60 --render=errors::503 >/dev/null 2>&1 || true
 # Down stops the scheduler starting anything new, but a scheduled command already running would meet a half-made
 # database (the demonstration reset met the hourly jobs every night at 00:00 UTC, and logged their failures). Wait up
 # to five minutes for this installation's running schedule:run and relaric: commands; schedule:work (Docker) never ends.

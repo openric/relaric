@@ -16,6 +16,8 @@ By hand, the steps are:
 
 `deploy.sh` refuses a tag that is not annotated, is not the same tag object on GitHub, is not signed by a key in `deploy/allowed_signers` (the copy in the release already live, so a new release cannot vouch for itself) and verified by GitHub, or whose commit lacks a passing run of any of the four CI jobs, or has a later failure. It writes what it checked, with a link to each job's run, the backup, the preflight and the audit chain's verification, to `storage/app/releases/vX.Y.Z.md`, the release's evidence. It backs up the database with `pg_dump` to `storage/app/backups/` (the last ten are kept), puts the site in maintenance mode, checks out the tag, installs dependencies without development packages, runs the migrations, caches configuration, routes and views, and brings the site back. It then checks that `/sign-in` and `/vocab/permission/` answer 200.
 
+During a deploy readers get a pre-rendered maintenance page (`artisan down --render=errors::503`), answered before Laravel starts, so no request boots the application while its caches are rebuilt. Before 31 December 2026 the page was not pre-rendered: each request still started Laravel, and one that came while `artisan optimize` rebuilt the route cache failed with a missing `bootstrap/cache/routes-v7.php` (seen on 26 and 31 December, in the error log under Operations). The change in `deploy.sh` takes effect from the deploy after the release that carries it, since a deploy is begun by the live release's own script.
+
 ## Releasing without a password prompt
 
 The deploying user may run the live instance's artisan as `www-data` without a password with this one sudoers rule, in `/etc/sudoers.d/relaric-deploy` (edit with `visudo -f`):

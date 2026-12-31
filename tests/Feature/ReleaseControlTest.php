@@ -32,4 +32,16 @@ class ReleaseControlTest extends TestCase
         $this->assertStringContainsString('storage/app/releases', $deploy);
         $this->assertMatchesRegularExpression('/^\S+@\S+ namespaces="git" ssh-ed25519 \S+$/m', file_get_contents(base_path('deploy/allowed_signers')));
     }
+
+    public function test_the_deploy_answers_readers_with_a_prerendered_maintenance_page_before_the_caches_are_rebuilt(): void
+    {
+        // Without --render every request booted Laravel during the deploy, and one that came while artisan optimize
+        // rebuilt the route cache failed on the missing bootstrap/cache/routes-v7.php (26 and 31 December 2026).
+        $deploy = file_get_contents(base_path('deploy/deploy.sh'));
+        $this->assertStringContainsString('artisan down --retry=30 --render=errors::503', $deploy);
+        $this->assertLessThan(strpos($deploy, "\nartisan optimize\n"), strpos($deploy, '--render=errors::503'));
+        $this->assertStringContainsString('--render=errors::503', file_get_contents(base_path('bin/restore')));
+        // artisan down registers the framework's error views itself before it renders (DownCommand::prerenderView).
+        $this->assertFileExists(base_path('vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/views/503.blade.php'));
+    }
 }
