@@ -2,7 +2,7 @@
 @extends('layouts.app')
 @section('title', __('Interface languages'))
 @section('content')
-    @php($machine = collect($offered)->mapWithKeys(fn ($tag) => [$tag => count(app(\App\Translation\InterfaceStrings::class)->unreviewed($institution->id, $tag))]))
+    @php($machine = collect([...$offered, ...$addable])->mapWithKeys(fn ($tag) => [$tag => count(app(\App\Translation\InterfaceStrings::class)->unreviewed($institution->id, $tag))]))
     <p><a href="{{ route('settings.edit') }}">{{ __('Settings') }}</a></p>
     <h1>{{ __('Interface languages') }}</h1>
     @if(session('status'))<p role="status">{{ session('status') }}</p>@endif
@@ -43,7 +43,7 @@
             <label for="language">{{ __('Language') }}</label>
             <select id="language" name="language" required>
                 @foreach($addable as $tag)
-                    <option value="{{ $tag }}" lang="{{ $tag }}">{{ \App\Support\InterfaceLanguages::name($tag) }} ({{ $complete[$tag] ?? 0 }}%)</option>
+                    <option value="{{ $tag }}" lang="{{ $tag }}">{{ \App\Support\InterfaceLanguages::name($tag) }} ({{ $complete[$tag] ?? 0 }}%@if($machine[$tag] ?? 0), {{ __('partly by machine, not reviewed') }}@endif)</option>
                 @endforeach
             </select>
             <button type="submit">{{ __('Add') }}</button>

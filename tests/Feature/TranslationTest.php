@@ -130,7 +130,7 @@ class TranslationTest extends TestCase
 
         $export = $this->actingAs($this->admin)->get(route('translation.review-export', ['locale' => 'fr']))->assertOk()->json();
         $this->assertSame(['language' => 'fr', 'machine' => $total, 'unreviewed' => $total - 2, 'corrected' => [$second => 'Une meilleure formulation'], 'confirmed' => [$first]], $export);
-        $this->actingAs($this->admin)->get(route('settings.edit'))->assertOk()->assertSee('partly by machine, not reviewed');
+        $this->actingAs($this->admin)->get(route('settings.languages'))->assertOk()->assertSee('partly by machine, not reviewed');
 
         // Only the machine's strings are confirmed; Afrikaans was written by hand.
         $this->actingAs($this->translator)->post(route('translation.confirm'), ['locale' => 'af', 'key' => 'Archival descriptions'])->assertSessionHasErrors('value');
