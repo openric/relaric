@@ -13,7 +13,7 @@ v: a skos:ConceptScheme ;
     dcterms:title "RelaRiC AI Services"@en ;
     dcterms:description "What a model was asked to do, through the AI gateway (Heratio's ahg_ai_inference.service_name)."@en ;
     dcterms:issued "2026-11-04"^^xsd:date ;
-    skos:hasTopConcept v:ocr, v:htr, v:ner, v:summarize, v:translate, v:embed, v:chat, v:annif, v:condition, v:chatbot, v:reparative, v:depth, v:tts .
+    skos:hasTopConcept v:ocr, v:htr, v:ner, v:summarize, v:translate, v:embed, v:chat, v:annif, v:condition, v:chatbot, v:reparative, v:depth, v:tts, v:sparql .
 
 v:ocr a skos:Concept ;
     skos:inScheme v: ;
@@ -105,3 +105,10 @@ v:tts a skos:Concept ;
     skos:prefLabel "Reading aloud"@en, "Voorlees"@af, "Lectura en voz alta"@es, "Lecture à voix haute"@fr, "Leitura em voz alta"@pt, "Vorlesen"@de, "Voorlezen"@nl ;
     skos:scopeNote "Not a RiC-O term: kept with each call a model answered, in RelaRiC's chained and signed log of inferences, as Heratio's ahg-provenance-ai keeps them."@en ;
     skos:definition "Speech synthesised by a neural voice from text the reader may see, for the Listen player; a machine voice, never a recording of a person (openric/relaric#62, heratio#1853)."@en .
+
+v:sparql a skos:Concept ;
+    skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Writing SPARQL queries"@en, "Skryf van SPARQL-navrae"@af, "Redacción de consultas SPARQL"@es, "Rédaction de requêtes SPARQL"@fr, "Escrita de consultas SPARQL"@pt, "Schreiben von SPARQL-Abfragen"@de, "Schrijven van SPARQL-query's"@nl ;
+    skos:scopeNote "Not a RiC-O term: kept with each call a model answered, in RelaRiC's chained and signed log of inferences, as Heratio's ahg-provenance-ai keeps them."@en ;
+    skos:definition "A question in words written as a SPARQL query over the published RiC-O, which the person reads, may correct, and runs only if they choose; queries they corrected are kept for the institution as examples (openric/relaric#85)."@en .

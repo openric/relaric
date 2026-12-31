@@ -55,6 +55,7 @@ class Compliance
         'annif' => ['Suggesting subjects', 'Proposes subjects from a vocabulary for a record, with Annif.', 'minimal'],
         'condition' => ['Assessing condition', 'Proposes a condition grade for an object from its picture, with the damage it sees as evidence.', 'minimal'],
         'reparative' => ['Suggesting revised wording', 'Suggests a revision of wording a reparative description scan found, only when a reviewer asks; never applied without the reviewer.', 'minimal'],
+        'sparql' => ['Writing SPARQL queries', 'Writes a SPARQL query from a question in words, which the person reads, may correct, and runs only if they choose; corrected queries are kept as the institution\'s examples.', 'minimal'],
         'chatbot' => ['The catalogue\'s assistant', 'Answers a reader\'s questions about the collection from the records they may read, citing them.', 'limited'],
     ];
 

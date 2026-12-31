@@ -136,6 +136,7 @@ use App\Http\Controllers\SignOnController;
 use App\Http\Controllers\SiteAdminController;
 use App\Http\Controllers\SiteController;
 use App\Http\Controllers\SparqlController;
+use App\Http\Controllers\SparqlQuestionController;
 use App\Http\Controllers\StorageController;
 use App\Http\Controllers\StudioController;
 use App\Http\Controllers\SubmissionController;
@@ -642,6 +643,13 @@ Route::middleware(['auth', 'active'])->group(function () {
     Route::post('/admin/ai/answers/{message}', [ChatController::class, 'review'])->whereUuid('message')->name('ai.answers.review');
     Route::get('/admin/ai/attestation', [AiComplianceController::class, 'attestation'])->name('ai.attestation');
     Route::post('/admin/ai/attestation', [AiComplianceController::class, 'attest'])->name('ai.attest');
+    // Questions in words written as SPARQL through the AI gateway, run only when chosen; corrected queries kept as examples (#85, Preview module sparql-questions).
+    Route::middleware('access:create,description')->prefix('sparql-questions')->name('sparql-questions.')->group(function () {
+        Route::get('/', [SparqlQuestionController::class, 'index'])->name('index');
+        Route::post('/ask', [SparqlQuestionController::class, 'ask'])->middleware('throttle:20,1')->name('ask');
+        Route::post('/run', [SparqlQuestionController::class, 'run'])->middleware('throttle:30,1')->name('run');
+        Route::post('/examples/{example}/forget', [SparqlQuestionController::class, 'forget'])->whereUuid('example')->name('forget');
+    });
     Route::post('/instantiations/{instantiation}/own-copy', [InstantiationController::class, 'replaceCopy'])->name('instantiations.replace-copy');
     // A 3D model's page (roadmap phase 21): how it is shown, its hotspots, its turntable; and the institution's defaults.
     Route::prefix('instantiations/{instantiation}/model')->name('models.')->whereUuid(['instantiation', 'hotspot'])->group(function () {

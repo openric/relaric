@@ -69,6 +69,12 @@ class SparqlController extends Controller
             'Access-Control-Allow-Origin' => '*', 'Cache-Control' => 'public, max-age=60']);
     }
 
+    /** Whether the endpoint would run it: a query form, never an update, and not one that asks another endpoint. */
+    public static function runnable(string $query): bool
+    {
+        return $query !== '' && preg_match(self::QUERY, $query) && ! preg_match(self::UPDATE, $query) && ! self::callsOut($query);
+    }
+
     /** Whether the query names its graphs itself (FROM or GRAPH as keywords), not counting IRIs, strings and comments. */
     public static function namesGraphs(string $query): bool
     {

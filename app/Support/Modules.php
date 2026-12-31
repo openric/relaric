@@ -40,6 +40,8 @@ final class Modules
         'depth' => ['depth.*', 'discover.depth-map'],
         // Listen to descriptions and transcriptions (openric/relaric#62): Preview in 2.0.0, and needs the AI gateway's voices.
         'listen' => ['records.listen.*', 'discover.records.listen.*', 'ai.voices', 'ai.voices.save'],
+        // Questions in words written as SPARQL that learn from corrected queries (openric/relaric#85): Preview in 2.0.0, and needs the AI gateway.
+        'sparql-questions' => ['sparql-questions.*'],
     ];
 
     /**
