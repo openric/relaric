@@ -18,20 +18,20 @@ v: a skos:ConceptScheme ;
 v:spreadsheet a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Spreadsheet"@en, "Sigblad"@af, "Hoja de cálculo"@es, "Tableur"@fr, "Tabela de cálculo"@pt, "Tabelle"@de, "Spreadsheet"@nl, "Spreadsheet"@id ;
+    skos:prefLabel "Spreadsheet"@en, "Sigblad"@af, "Hoja de cálculo"@es, "Tableur"@fr, "Tabela de cálculo"@pt, "Tabelle"@de, "Spreadsheet"@nl, "Spreadsheet"@id, "Λογιστικό φύλλο"@el, "스프레드시트"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the file plan, as Heratio's ahg-records-manage keeps it."@en ;
     skos:definition "A CSV or Excel sheet, one node a row."@en .
 
 v:directory a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Directory listing"@en, "Gidslys"@af, "Listado de directorio"@es, "Liste de répertoire"@fr, "Listagem de diretório"@pt, "Verzeichnisliste"@de, "Mapweergave"@nl, "Daftar direktori"@id ;
+    skos:prefLabel "Directory listing"@en, "Gidslys"@af, "Listado de directorio"@es, "Liste de répertoire"@fr, "Listagem de diretório"@pt, "Verzeichnisliste"@de, "Mapweergave"@nl, "Daftar direktori"@id, "Κατάλογος καταλόγων"@el, "디렉터리 목록"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the file plan, as Heratio's ahg-records-manage keeps it."@en ;
     skos:definition "A listing of folders, one path a line."@en .
 
 v:xml a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "XML"@en, "XML"@af, "XML"@es, "XML"@fr, "XML"@pt, "XML"@de, "XML"@nl, "XML"@id ;
+    skos:prefLabel "XML"@en, "XML"@af, "XML"@es, "XML"@fr, "XML"@pt, "XML"@de, "XML"@nl, "XML"@id, "XML"@el, "XML"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the file plan, as Heratio's ahg-records-manage keeps it."@en ;
     skos:definition "An XML file plan."@en .

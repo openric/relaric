@@ -7836,5 +7836,13 @@
     "Speed": "Kecepatan",
     "Language code": "Kode bahasa",
     "Dismissed": "Dibatalkan",
-    "Imported": "Dihimpun"
+    "Imported": "Dihimpun",
+    ":template application for :project": "aplikasi :template untuk :project",
+    ":count proposal waiting|:count proposals waiting": ":count usulan menunggu|:count usulan menunggu",
+    ":records units and :names names, places and events.": ":records satuan dan :names nama, tempat dan peristiwa.",
+    "The languages people may choose for the screens of RelaRiC and the public catalogue, in the order of the language menu. English is always offered and comes first; a string with no translation in a language is shown in English.": "Bahasa yang dapat dipilih orang untuk layar RelaRiC dan katalog publik, sesuai urutan menu bahasa. Bahasa Inggris selalu tersedia dan berada di urutan pertama; string tanpa terjemahan dalam suatu bahasa ditampilkan dalam bahasa Inggris.",
+    "Choose the interface languages": "Pilih bahasa antarmuka",
+    "Translated": "Diterjemahkan",
+    "The languages are saved.": "Bahasa telah disimpan.",
+    "Always offered": "Selalu tersedia"
 }

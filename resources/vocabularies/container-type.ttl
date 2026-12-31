@@ -18,41 +18,41 @@ v: a skos:ConceptScheme ;
 v:box a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Box"@en, "Caja"@es, "Boîte"@fr, "Caixa"@pt, "Kiste"@de, "Doos"@nl, "Boks"@af, "Kotak"@id ;
+    skos:prefLabel "Box"@en, "Caja"@es, "Boîte"@fr, "Caixa"@pt, "Kiste"@de, "Doos"@nl, "Boks"@af, "Kotak"@id, "Κουτί"@el, "상자"@ko ;
     skos:scopeNote "Exported as an openricx:ContainerType (openricx:hasContainerType). AtoM physical object type Box."@en ;
     skos:definition "A box, such as an archival box, holding files or items."@en .
 
 v:folder a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Folder"@en, "Carpeta"@es, "Dossier"@fr, "Capa"@pt, "Mappe"@de, "Map"@nl, "Gids"@af, "Map"@id ;
+    skos:prefLabel "Folder"@en, "Carpeta"@es, "Dossier"@fr, "Capa"@pt, "Mappe"@de, "Map"@nl, "Gids"@af, "Map"@id, "Φάκελος"@el, "폴더"@ko ;
     skos:scopeNote "Exported as an openricx:ContainerType. AtoM physical object type Folder."@en ;
     skos:definition "A folder or pocket holding loose papers, usually kept in a box."@en .
 
 v:binder a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Binder"@en, "Carpetón"@es, "Chemise"@fr, "Pasta de arquivamento"@pt, "Ordner"@de, "Register"@nl, "Bundel"@af, "Binder"@id ;
+    skos:prefLabel "Binder"@en, "Carpetón"@es, "Chemise"@fr, "Pasta de arquivamento"@pt, "Ordner"@de, "Register"@nl, "Bundel"@af, "Binder"@id, "Δεσμευτήρας"@el, "바인더"@ko ;
     skos:scopeNote "Exported as an openricx:ContainerType."@en ;
     skos:definition "A binder or guard book in which papers are held."@en .
 
 v:map-drawer a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Map drawer"@en, "Cajón de planos"@es, "Tiroir à plans"@fr, "Gaveta de mapas"@pt, "Plankarton"@de, "Ladekast"@nl, "Kaslaaier"@af, "Laci Peta"@id ;
+    skos:prefLabel "Map drawer"@en, "Cajón de planos"@es, "Tiroir à plans"@fr, "Gaveta de mapas"@pt, "Plankarton"@de, "Ladekast"@nl, "Kaslaaier"@af, "Laci Peta"@id, "Συρταριέρα χαρτών"@el, "지도 서랍"@ko ;
     skos:scopeNote "Exported as an openricx:ContainerType."@en ;
     skos:definition "A drawer of a plan chest, holding maps, plans or drawings flat."@en .
 
 v:crate a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Crate"@en, "Caixa"@es, "Caisse"@fr, "Caixote"@pt, "Kiste"@de, "Kist"@nl, "Kis"@af, "Peti"@id ;
+    skos:prefLabel "Crate"@en, "Caixa"@es, "Caisse"@fr, "Caixote"@pt, "Kiste"@de, "Kist"@nl, "Kis"@af, "Peti"@id, "Ξύλινος κάδος"@el, "나무 상자"@ko ;
     skos:scopeNote "Exported as an openricx:ContainerType."@en ;
     skos:definition "A crate or carton for bulk or unprocessed records."@en .
 
 v:canister a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Canister"@en, "Tubo"@es, "Boîte cylindrique"@fr, "Tubo"@pt, "Röhre"@de, "Bus"@nl, "Blik"@af, "Kaleng"@id ;
+    skos:prefLabel "Canister"@en, "Tubo"@es, "Boîte cylindrique"@fr, "Tubo"@pt, "Röhre"@de, "Bus"@nl, "Blik"@af, "Kaleng"@id, "Κυλινδρικό δοχείο"@el, "실린더 용기"@ko ;
     skos:scopeNote "Exported as an openricx:ContainerType."@en ;
     skos:definition "A can or canister for film or tape."@en .

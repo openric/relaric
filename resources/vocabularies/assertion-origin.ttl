@@ -18,20 +18,20 @@ v: a skos:ConceptScheme ;
 v:account a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Account"@en, "Cuenta"@es, "Compte"@fr, "Conta"@pt, "Konto"@de, "Account"@nl, "Rekening"@af, "Akun"@id ;
+    skos:prefLabel "Account"@en, "Cuenta"@es, "Compte"@fr, "Conta"@pt, "Konto"@de, "Account"@nl, "Rekening"@af, "Akun"@id, "Λογαριασμός"@el, "계정"@ko ;
     skos:scopeNote "Asserted fact."@en ;
     skos:definition "A person, signed in with an account."@en .
 
 v:import a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Import"@en, "Importar"@es, "Importer"@fr, "Importar"@pt, "Importieren"@de, "import"@nl, "Invoer"@af, "Impor"@id ;
+    skos:prefLabel "Import"@en, "Importar"@es, "Importer"@fr, "Importar"@pt, "Importieren"@de, "import"@nl, "Invoer"@af, "Impor"@id, "Εισαγωγή"@el, "가져오기"@ko ;
     skos:scopeNote "Exported with openricx: assertion provenance markers."@en ;
     skos:definition "An import from another system."@en .
 
 v:model a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Model"@en, "Modelo"@es, "Modèle"@fr, "Modelo"@pt, "Modell"@de, "Model"@nl, "Model"@af, "Model"@id ;
+    skos:prefLabel "Model"@en, "Modelo"@es, "Modèle"@fr, "Modelo"@pt, "Modell"@de, "Model"@nl, "Model"@af, "Model"@id, "Μοντέλο"@el, "모델"@ko ;
     skos:scopeNote "Exported as inferred (Inferred-Provenance profile)."@en ;
     skos:definition "A machine model, such as a suggestion service."@en .

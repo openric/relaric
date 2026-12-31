@@ -1220,6 +1220,8 @@ Route::middleware(['auth', 'active'])->group(function () {
         Route::post('/intake/{folder}/run', [IntakeController::class, 'run'])->whereUuid('folder')->name('intake.run');
         Route::get('/settings', [SettingsController::class, 'edit'])->name('settings.edit');
         Route::post('/settings', [SettingsController::class, 'update'])->name('settings.update');
+        Route::get('/settings/languages', [SettingsController::class, 'languages'])->name('settings.languages');
+        Route::post('/settings/languages', [SettingsController::class, 'updateLanguages'])->name('settings.languages.update');
         // The watermark on images' reference copies, and making the copies again (roadmap phase 5).
         // The accession settings, checklist templates and numbering (roadmap phase 9c; Heratio's intake configuration and numbering).
         Route::get('/settings/accessions', [AccessionIntakeController::class, 'settings'])->name('accessions.settings');

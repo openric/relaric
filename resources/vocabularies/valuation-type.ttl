@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:initial a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Initial"@en, "Aanvanklik"@af, "Inicial"@es, "Initial"@fr, "Inicial"@pt, "Ursprünglich"@de, "Initieel"@nl, "Awal"@id ;
+    skos:prefLabel "Initial"@en, "Aanvanklik"@af, "Inicial"@es, "Initial"@fr, "Inicial"@pt, "Ursprünglich"@de, "Initieel"@nl, "Awal"@id, "Αρχικό"@el, "최초"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the accession's appraisal and valuation, as PSIS and Heratio keep it."@en ;
     skos:definition "Its first valuation, when it was acquired."@en .
 
 v:revaluation a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Revaluation"@en, "Herwaardasie"@af, "Revaloración"@es, "Réévaluation"@fr, "Reavaliação"@pt, "Neubewertung"@de, "Herwaardering"@nl, "Penilaian Kembali"@id ;
+    skos:prefLabel "Revaluation"@en, "Herwaardasie"@af, "Revaloración"@es, "Réévaluation"@fr, "Reavaliação"@pt, "Neubewertung"@de, "Herwaardering"@nl, "Penilaian Kembali"@id, "Επανααξιοποίηση"@el, "재평가"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the accession's appraisal and valuation, as PSIS and Heratio keep it."@en ;
     skos:definition "A later valuation."@en .
 
 v:impairment a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Impairment"@en, "Waardedaling"@af, "Deterioro"@es, "Dépréciation"@fr, "Deterioração"@pt, "Wertminderung"@de, "Waardedaling"@nl, "Penurunan Nilai"@id ;
+    skos:prefLabel "Impairment"@en, "Waardedaling"@af, "Deterioro"@es, "Dépréciation"@fr, "Deterioração"@pt, "Wertminderung"@de, "Waardedaling"@nl, "Penurunan Nilai"@id, "Εξασθένηση"@el, "손상"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the accession's appraisal and valuation, as PSIS and Heratio keep it."@en ;
     skos:definition "A loss of value, such as from damage."@en .
 
 v:disposal a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Disposal"@en, "Vervreemding"@af, "Disposición final"@es, "Sort final"@fr, "Destino final"@pt, "Aussonderung"@de, "Verwijdering"@nl, "Penjualan"@id ;
+    skos:prefLabel "Disposal"@en, "Vervreemding"@af, "Disposición final"@es, "Sort final"@fr, "Destino final"@pt, "Aussonderung"@de, "Verwijdering"@nl, "Penjualan"@id, "Διάθεση"@el, "처분"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the accession's appraisal and valuation, as PSIS and Heratio keep it."@en ;
     skos:definition "Its value when it was disposed of."@en .

@@ -34,6 +34,38 @@ class SettingsController extends Controller
         return view('settings.edit', ['institution' => $request->user()->institution]);
     }
 
+    /** The languages the institution offers, in the order of the language menu, and those it could add. */
+    public function languages(Request $request): View
+    {
+        $institution = $request->user()->institution;
+        $offered = InterfaceLanguages::offered($institution);
+
+        return view('settings.languages', ['institution' => $institution, 'offered' => $offered,
+            'addable' => array_values(array_diff(InterfaceLanguages::available(), $offered)), 'complete' => InterfaceLanguages::complete()]);
+    }
+
+    /** Add, remove or move one language; English is always offered and always first. */
+    public function updateLanguages(Request $request): RedirectResponse
+    {
+        $institution = $request->user()->institution;
+        $data = $request->validate([
+            'action' => ['required', Rule::in(['add', 'remove', 'up', 'down'])],
+            'language' => ['required', 'string', Rule::in(array_diff(InterfaceLanguages::available(), ['en']))],
+        ]);
+        $list = array_values(array_diff(InterfaceLanguages::offered($institution), ['en']));
+        $at = array_search($data['language'], $list, true);
+        if ($data['action'] === 'add' && $at === false) {
+            $list[] = $data['language'];
+        } elseif ($data['action'] === 'remove' && $at !== false) {
+            array_splice($list, $at, 1);
+        } elseif ($at !== false && ($swap = $data['action'] === 'up' ? $at - 1 : $at + 1) >= 0 && $swap < count($list)) {
+            [$list[$at], $list[$swap]] = [$list[$swap], $list[$at]];
+        }
+        DB::transaction(fn () => AuditLog::actingAs($request->user(), fn () => $institution->update(['interface_languages' => ['en', ...$list]])));
+
+        return redirect()->route('settings.languages')->with('status', __('The languages are saved.'));
+    }
+
     public function update(Request $request): RedirectResponse
     {
         $data = $request->validate([
@@ -73,8 +105,11 @@ class SettingsController extends Controller
             'brand_colour' => $blank('brand_colour') ? strtolower($blank('brand_colour')) : null, 'footer_text' => $blank('footer_text'),
             'catalogue_show_counts' => $request->has('catalogue_show_counts') ? $request->boolean('catalogue_show_counts') : $institution->catalogue_show_counts,
             'registration_open' => $request->boolean('registration_open'),
-            'currency' => $request->has('currency') ? $blank('currency') : $institution->currency,
-            'interface_languages' => array_values(array_unique(['en', ...($data['interface_languages'] ?? [])]))];
+            'currency' => $request->has('currency') ? $blank('currency') : $institution->currency];
+        // The languages have their own screen (settings.languages); the main form sends them no longer, so saving it keeps them.
+        if ($request->has('interface_languages')) {
+            $changes['interface_languages'] = array_values(array_unique(['en', ...($data['interface_languages'] ?? [])]));
+        }
         // Field => language => text, for the offered languages only and without the empty ones; only where the form asked.
         if (array_key_exists('text_translations', $data)) {
             $translations = [];

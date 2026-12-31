@@ -18,62 +18,62 @@ v: a skos:ConceptScheme ;
 v:digital-file a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Digital file"@en, "Archivo digital"@es, "Fichier numérique"@fr, "Ficheiro digital"@pt, "Digitale Datei"@de, "Digitaal bestand"@nl, "Digitale lêer"@af, "Berkas digital"@id ;
+    skos:prefLabel "Digital file"@en, "Archivo digital"@es, "Fichier numérique"@fr, "Ficheiro digital"@pt, "Digitale Datei"@de, "Digitaal bestand"@nl, "Digitale lêer"@af, "Berkas digital"@id, "Ψηφιακό αρχείο"@el, "디지털 파일"@ko ;
     skos:scopeNote "Exported as a rico:CarrierType, linked by rico:hasCarrierType."@en ;
     skos:definition "A file held in digital storage."@en .
 
 v:paper a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Paper"@en, "Papel"@es, "Papier"@fr, "Papel"@pt, "Papier"@de, "Papier"@nl, "Papiér"@af, "Kertas"@id ;
+    skos:prefLabel "Paper"@en, "Papel"@es, "Papier"@fr, "Papel"@pt, "Papier"@de, "Papier"@nl, "Papiér"@af, "Kertas"@id, "Χαρτί"@el, "종이"@ko ;
     skos:scopeNote "Exported as a rico:CarrierType, linked by rico:hasCarrierType."@en ;
     skos:definition "Sheets or volumes of paper."@en .
 
 v:parchment a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Parchment"@en, "Pergamino"@es, "Parchemin"@fr, "Pergaminho"@pt, "Pergament"@de, "Parchment"@nl, "Pergament"@af, "Perkamen"@id ;
+    skos:prefLabel "Parchment"@en, "Pergamino"@es, "Parchemin"@fr, "Pergaminho"@pt, "Pergament"@de, "Parchment"@nl, "Pergament"@af, "Perkamen"@id, "Παρχμέντο"@el, "양피지"@ko ;
     skos:scopeNote "Exported as a rico:CarrierType, linked by rico:hasCarrierType."@en ;
     skos:definition "Prepared animal skin."@en .
 
 v:photographic-print a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Photographic print"@en, "Copia fotográfica"@es, "Tirage photographique"@fr, "Cópia fotográfica"@pt, "Fotografischer Abzug"@de, "Foto afdruk"@nl, "Fotografiese afdruk"@af, "Cetak fotografis"@id ;
+    skos:prefLabel "Photographic print"@en, "Copia fotográfica"@es, "Tirage photographique"@fr, "Cópia fotográfica"@pt, "Fotografischer Abzug"@de, "Foto afdruk"@nl, "Fotografiese afdruk"@af, "Cetak fotografis"@id, "Φωτογραφική εκτύπωση"@el, "사진 인화"@ko ;
     skos:scopeNote "Exported as a rico:CarrierType, linked by rico:hasCarrierType."@en ;
     skos:definition "A photograph printed on paper or card."@en .
 
 v:photographic-negative a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Photographic negative"@en, "Negativo fotográfico"@es, "Négatif photographique"@fr, "Negativo fotográfico"@pt, "Fotografisches Negativ"@de, "Negatief"@nl, "Fotografiese negatief"@af, "Negatif fotografis"@id ;
+    skos:prefLabel "Photographic negative"@en, "Negativo fotográfico"@es, "Négatif photographique"@fr, "Negativo fotográfico"@pt, "Fotografisches Negativ"@de, "Negatief"@nl, "Fotografiese negatief"@af, "Negatif fotografis"@id, "Φωτογραφικό αρνητικό"@el, "사진 네거티브"@ko ;
     skos:scopeNote "Exported as a rico:CarrierType, linked by rico:hasCarrierType."@en ;
     skos:definition "A negative on film or glass."@en .
 
 v:microform a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Microform"@en, "Microforma"@es, "Microforme"@fr, "Microforma"@pt, "Mikroform"@de, "Microform"@nl, "Mikroform"@af, "Mikroform"@id ;
+    skos:prefLabel "Microform"@en, "Microforma"@es, "Microforme"@fr, "Microforma"@pt, "Mikroform"@de, "Microform"@nl, "Mikroform"@af, "Mikroform"@id, "Μικρομορφή"@el, "마이크로폼"@ko ;
     skos:scopeNote "Exported as a rico:CarrierType, linked by rico:hasCarrierType."@en ;
     skos:definition "Microfilm or microfiche."@en .
 
 v:magnetic-tape a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Magnetic tape"@en, "Cinta magnética"@es, "Bande magnétique"@fr, "Fita magnética"@pt, "Magnetband"@de, "Magnetische band"@nl, "Magnetiese band"@af, "Pita magnetik"@id ;
+    skos:prefLabel "Magnetic tape"@en, "Cinta magnética"@es, "Bande magnétique"@fr, "Fita magnética"@pt, "Magnetband"@de, "Magnetische band"@nl, "Magnetiese band"@af, "Pita magnetik"@id, "Μαγνητική ταινία"@el, "자기 테이프"@ko ;
     skos:scopeNote "Exported as a rico:CarrierType, linked by rico:hasCarrierType."@en ;
     skos:definition "Audio, video or data tape."@en .
 
 v:optical-disc a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Optical disc"@en, "Disco óptico"@es, "Disque optique"@fr, "Disco ótico"@pt, "Optische Platte"@de, "Optische schijf"@nl, "Optiese skyf"@af, "Cakram optik"@id ;
+    skos:prefLabel "Optical disc"@en, "Disco óptico"@es, "Disque optique"@fr, "Disco ótico"@pt, "Optische Platte"@de, "Optische schijf"@nl, "Optiese skyf"@af, "Cakram optik"@id, "Οπτικός δίσκος"@el, "광디스크"@ko ;
     skos:scopeNote "Exported as a rico:CarrierType, linked by rico:hasCarrierType."@en ;
     skos:definition "A CD, DVD or similar disc."@en .
 
 v:motion-picture-film a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Motion picture film"@en, "Película cinematográfica"@es, "Film cinématographique"@fr, "Filme cinematográfico"@pt, "Film"@de, "Beeld en geluid"@nl, "Kinofilm"@af, "Film gambar bergerak"@id ;
+    skos:prefLabel "Motion picture film"@en, "Película cinematográfica"@es, "Film cinématographique"@fr, "Filme cinematográfico"@pt, "Film"@de, "Beeld en geluid"@nl, "Kinofilm"@af, "Film gambar bergerak"@id, "Κινηματογραφική ταινία"@el, "영화 필름"@ko ;
     skos:scopeNote "Exported as a rico:CarrierType, linked by rico:hasCarrierType."@en ;
     skos:definition "Film for moving images."@en .

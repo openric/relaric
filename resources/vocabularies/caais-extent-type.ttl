@@ -18,17 +18,17 @@ v: a skos:ConceptScheme ;
 v:extent-received a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Extent received"@en, "Omvang ontvang"@af, "Extensión recibida"@es, "Étendue reçue"@fr, "Dimensão recebida"@pt, "Umfang zugegangen"@de, "Ontvangen omvang"@nl, "Jumlah yang diterima"@id ;
+    skos:prefLabel "Extent received"@en, "Omvang ontvang"@af, "Extensión recibida"@es, "Étendue reçue"@fr, "Dimensão recebida"@pt, "Umfang zugegangen"@de, "Ontvangen omvang"@nl, "Jumlah yang diterima"@id, "Έκταση που παραλήφθηκε"@el, "수집된 분량"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the accession, as AtoM and Heratio keep it; given in the CAAIS export."@en .
 
 v:extent-retained a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Extent retained"@en, "Omvang behou"@af, "Extensión conservada"@es, "Étendue conservée"@fr, "Dimensão retida"@pt, "Umfang verblieben"@de, "Aanhouden omvang"@nl, "Jumlah yang dipertahankan"@id ;
+    skos:prefLabel "Extent retained"@en, "Omvang behou"@af, "Extensión conservada"@es, "Étendue conservée"@fr, "Dimensão retida"@pt, "Umfang verblieben"@de, "Aanhouden omvang"@nl, "Jumlah yang dipertahankan"@id, "Έκταση που διατηρήθηκε"@el, "보관된 분량"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the accession, as AtoM and Heratio keep it; given in the CAAIS export."@en .
 
 v:extent-removed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Extent removed"@en, "Omvang verwyder"@af, "Extensión eliminada"@es, "Étendue retirée"@fr, "Dimensão removida"@pt, "Umfang entfernt"@de, "Verwijderde omvang"@nl, "Jumlah yang dihapus"@id ;
+    skos:prefLabel "Extent removed"@en, "Omvang verwyder"@af, "Extensión eliminada"@es, "Étendue retirée"@fr, "Dimensão removida"@pt, "Umfang entfernt"@de, "Verwijderde omvang"@nl, "Jumlah yang dihapus"@id, "Έκταση που αφαιρέθηκε"@el, "제거된 분량"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the accession, as AtoM and Heratio keep it; given in the CAAIS export."@en .

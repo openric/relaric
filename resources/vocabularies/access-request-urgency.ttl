@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:low a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Low"@en, "Bajo"@es, "Faible"@fr, "Baixo"@pt, "Niedrig"@de, "Laag"@nl, "Laag"@af, "Rendah"@id ;
+    skos:prefLabel "Low"@en, "Bajo"@es, "Faible"@fr, "Baixo"@pt, "Niedrig"@de, "Laag"@nl, "Laag"@af, "Rendah"@id, "Χαμηλό"@el, "낮음"@ko ;
     skos:scopeNote "Operational: the handling of a request for access, not part of any RiC description."@en ;
     skos:definition "Whenever it suits."@en .
 
 v:normal a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Normal"@en, "Normal"@es, "Normal"@fr, "Normal"@pt, "Normal"@de, "Normaal"@nl, "Normaal"@af, "Normal"@id ;
+    skos:prefLabel "Normal"@en, "Normal"@es, "Normal"@fr, "Normal"@pt, "Normal"@de, "Normaal"@nl, "Normaal"@af, "Normal"@id, "Κανονικό"@el, "보통"@ko ;
     skos:scopeNote "Operational: the handling of a request for access, not part of any RiC description."@en ;
     skos:definition "In the usual time."@en .
 
 v:high a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "High"@en, "Alto"@es, "Élevé"@fr, "Alto"@pt, "Hoch"@de, "Hoog"@nl, "Hoog"@af, "Tinggi"@id ;
+    skos:prefLabel "High"@en, "Alto"@es, "Élevé"@fr, "Alto"@pt, "Hoch"@de, "Hoog"@nl, "Hoog"@af, "Tinggi"@id, "Υψηλό"@el, "높음"@ko ;
     skos:scopeNote "Operational: the handling of a request for access, not part of any RiC description."@en ;
     skos:definition "Soon, such as for a deadline."@en .
 
 v:critical a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Critical"@en, "Crítico"@es, "Critique"@fr, "Crítico"@pt, "Kritisch"@de, "Kritiek"@nl, "Kritiek"@af, "Kritis"@id ;
+    skos:prefLabel "Critical"@en, "Crítico"@es, "Critique"@fr, "Crítico"@pt, "Kritisch"@de, "Kritiek"@nl, "Kritiek"@af, "Kritis"@id, "Κρίσιμο"@el, "매우 높음"@ko ;
     skos:scopeNote "Operational: the handling of a request for access, not part of any RiC description."@en ;
     skos:definition "At once, such as for a legal matter."@en .

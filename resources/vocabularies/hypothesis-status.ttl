@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:proposed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Proposed"@en, "Voorgestel"@af, "Propuesto"@es, "Proposé"@fr, "Proposto"@pt, "Vorgeschlagen"@de, "Vorgesteld"@nl, "Diusulkan"@id ;
+    skos:prefLabel "Proposed"@en, "Voorgestel"@af, "Propuesto"@es, "Proposé"@fr, "Proposto"@pt, "Vorgeschlagen"@de, "Vorgesteld"@nl, "Diusulkan"@id, "Προτεινόμενο"@el, "제안됨"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Put forward."@en .
 
 v:testing a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Testing"@en, "Word getoets"@af, "En prueba"@es, "En test"@fr, "Em testes"@pt, "In Prüfung"@de, "Test"@nl, "Pengujian"@id ;
+    skos:prefLabel "Testing"@en, "Word getoets"@af, "En prueba"@es, "En test"@fr, "Em testes"@pt, "In Prüfung"@de, "Test"@nl, "Pengujian"@id, "Δοκιμή"@el, "테스트 중"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Being tested."@en .
 
 v:supported a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Supported"@en, "Gestaaf"@af, "Confirmado"@es, "Confirmé"@fr, "Apoiado"@pt, "Unterstützt"@de, "Ondersteund"@nl, "Didukung"@id ;
+    skos:prefLabel "Supported"@en, "Gestaaf"@af, "Confirmado"@es, "Confirmé"@fr, "Apoiado"@pt, "Unterstützt"@de, "Ondersteund"@nl, "Didukung"@id, "Υποστηριζόμενο"@el, "지원됨"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Borne out."@en .
 
 v:refuted a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Refuted"@en, "Weerlê"@af, "Refutado"@es, "Réfuté"@fr, "Refutado"@pt, "Widerlegt"@de, "Weersproken"@nl, "Ditolak"@id ;
+    skos:prefLabel "Refuted"@en, "Weerlê"@af, "Refutado"@es, "Réfuté"@fr, "Refutado"@pt, "Widerlegt"@de, "Weersproken"@nl, "Ditolak"@id, "Ανατρεπόμενο"@el, "반박됨"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Shown not to hold."@en .

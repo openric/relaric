@@ -55,7 +55,7 @@ final class InterfaceLanguages
     }
 
     /**
-     * The languages the institution offers, in the order of available(); English always.
+     * The languages the institution offers, in its own order; English always, and first.
      *
      * @return list<string>
      */
@@ -63,7 +63,8 @@ final class InterfaceLanguages
     {
         $chosen = $institution?->interface_languages ?? ['en'];
 
-        return array_values(array_filter(self::available(), fn ($tag) => $tag === 'en' || in_array($tag, $chosen, true)));
+        // In the order the institution set under Settings, Languages (its language menu's order); English first.
+        return array_values(array_unique(['en', ...array_filter($chosen, fn ($tag) => in_array($tag, self::available(), true))]));
     }
 
     /** The institution whose languages a request is answered in: the host's, else the signed-in account's. */

@@ -18,20 +18,20 @@ v: a skos:ConceptScheme ;
 v:normal a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Normal"@en, "Normaal"@af, "Normal"@es, "Normal"@fr, "Normal"@pt, "Normal"@de, "Normaal"@nl, "Normal"@id ;
+    skos:prefLabel "Normal"@en, "Normaal"@af, "Normal"@es, "Normal"@fr, "Normal"@pt, "Normal"@de, "Normaal"@nl, "Normal"@id, "Κανονικό"@el, "보통"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's security clearance, as Heratio's ahg-security-clearance keeps it."@en ;
     skos:definition "In the usual course."@en .
 
 v:urgent a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Urgent"@en, "Dringend"@af, "Urgente"@es, "Urgent"@fr, "Urgente"@pt, "Dringend"@de, "Urgent"@nl, "Mendesak"@id ;
+    skos:prefLabel "Urgent"@en, "Dringend"@af, "Urgente"@es, "Urgent"@fr, "Urgente"@pt, "Dringend"@de, "Urgent"@nl, "Mendesak"@id, "Επείγον"@el, "긴급"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's security clearance, as Heratio's ahg-security-clearance keeps it."@en ;
     skos:definition "Needed soon."@en .
 
 v:immediate a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Immediate"@en, "Onmiddellik"@af, "Inmediato"@es, "Immédiat"@fr, "Imediato"@pt, "Sofort"@de, "Meteen"@nl, "Segera"@id ;
+    skos:prefLabel "Immediate"@en, "Onmiddellik"@af, "Inmediato"@es, "Immédiat"@fr, "Imediato"@pt, "Sofort"@de, "Meteen"@nl, "Segera"@id, "Άμεσο"@el, "즉시"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's security clearance, as Heratio's ahg-security-clearance keeps it."@en ;
     skos:definition "Needed now."@en .

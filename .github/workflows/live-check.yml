@@ -64,7 +64,7 @@ jobs:
           agent=$(curl --silent --fail --max-time 60 "$record" | grep -o "$D/agents/[0-9a-f-]*" | head -1)
           test -n "$record" || { echo "No record linked from the catalogue home"; exit 1; }
           bad=0
-          for lang in af de es fr id nl pt pt-BR; do
+          for lang in af de el es fr id ko nl pt pt-BR; do
             python3 bin/english-on-screens "$lang" "$D" "$D?q=letter" "$record" ${agent:+"$agent"} "$D/explore" || bad=1
           done
           exit $bad
@@ -75,7 +75,7 @@ jobs:
           curl --silent --show-error --fail --max-time 60 -o config.ttl https://demo.relaric.com/sparnatural/config.ttl
           python3 - <<'PY'
           import re, sys, collections
-          FULL = ['af', 'de', 'es', 'fr', 'id', 'nl', 'pt', 'pt-BR']
+          FULL = ['af', 'de', 'es', 'el', 'fr', 'id', 'ko', 'nl', 'pt', 'pt-BR']
           SAME = {('fr', 'organisation'), ('fr', 'documents'), ('fr', 'collection'), ('de', 'Name'), ('nl', 'documenten')}
           text = open('config.ttl').read()
           left = collections.defaultdict(set)

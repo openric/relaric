@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:scheduled a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Scheduled"@en, "Geskeduleer"@af, "Programado"@es, "Planifié"@fr, "Agendado"@pt, "Geplant"@de, "Gepland"@nl, "Terjadwal"@id ;
+    skos:prefLabel "Scheduled"@en, "Geskeduleer"@af, "Programado"@es, "Planifié"@fr, "Agendado"@pt, "Geplant"@de, "Gepland"@nl, "Terjadwal"@id, "Προγραμματισμένη"@el, "정기 수집"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the records of the National Archives of Zimbabwe Act [Chapter 25:06], as Heratio's ahg-naz keeps it."@en ;
     skos:definition "As a records schedule provides."@en .
 
 v:voluntary a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Voluntary"@en, "Vrywillig"@af, "Voluntario"@es, "Volontaire"@fr, "Voluntário"@pt, "Freiwillig"@de, "Vrijwillig"@nl, "Sukarela"@id ;
+    skos:prefLabel "Voluntary"@en, "Vrywillig"@af, "Voluntario"@es, "Volontaire"@fr, "Voluntário"@pt, "Freiwillig"@de, "Vrijwillig"@nl, "Sukarela"@id, "Εθελοντική"@el, "자발적 수집"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the records of the National Archives of Zimbabwe Act [Chapter 25:06], as Heratio's ahg-naz keeps it."@en ;
     skos:definition "Offered by the agency."@en .
 
 v:rescue a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Rescue"@en, "Redding"@af, "Rescate"@es, "Sauvegarde"@fr, "Resgate"@pt, "Rettung"@de, "Redding"@nl, "Penyelamatan"@id ;
+    skos:prefLabel "Rescue"@en, "Redding"@af, "Rescate"@es, "Sauvegarde"@fr, "Resgate"@pt, "Rettung"@de, "Redding"@nl, "Penyelamatan"@id, "Διάσωση"@el, "구출 수집"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the records of the National Archives of Zimbabwe Act [Chapter 25:06], as Heratio's ahg-naz keeps it."@en ;
     skos:definition "Saved from loss."@en .
 
 v:donation a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Donation"@en, "Skenking"@af, "Donación"@es, "Don"@fr, "Doação"@pt, "Schenkung"@de, "Schenking"@nl, "Donasi"@id ;
+    skos:prefLabel "Donation"@en, "Skenking"@af, "Donación"@es, "Don"@fr, "Doação"@pt, "Schenkung"@de, "Schenking"@nl, "Donasi"@id, "Δωρεά"@el, "기증"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the records of the National Archives of Zimbabwe Act [Chapter 25:06], as Heratio's ahg-naz keeps it."@en ;
     skos:definition "Given."@en .

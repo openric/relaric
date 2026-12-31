@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:excellent a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Excellent"@en, "Uitstekend"@af, "Excelente"@es, "Excellent"@fr, "Excelente"@pt, "Ausgezeichnet"@de, "Uitstekend"@nl, "Sangat baik"@id ;
+    skos:prefLabel "Excellent"@en, "Uitstekend"@af, "Excelente"@es, "Excellent"@fr, "Excelente"@pt, "Ausgezeichnet"@de, "Uitstekend"@nl, "Sangat baik"@id, "Εξαιρετική"@el, "우수함"@ko ;
     skos:scopeNote "Not a RiC-O term: a condition grade, as Heratio's condition_grade dropdown keeps it."@en ;
     skos:definition "No damage."@en .
 
 v:good a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Good"@en, "Goed"@af, "Bueno"@es, "Bon"@fr, "Bom"@pt, "Gut"@de, "Goed"@nl, "Baik"@id ;
+    skos:prefLabel "Good"@en, "Goed"@af, "Bueno"@es, "Bon"@fr, "Bom"@pt, "Gut"@de, "Goed"@nl, "Baik"@id, "Καλή"@el, "양호함"@ko ;
     skos:scopeNote "Not a RiC-O term: a condition grade, as Heratio's condition_grade dropdown keeps it."@en ;
     skos:definition "Minor wear only."@en .
 
 v:fair a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Fair"@en, "Redelik"@af, "Aceptable"@es, "Passable"@fr, "Razoável"@pt, "Mäßig"@de, "Redelijk"@nl, "Cukup"@id ;
+    skos:prefLabel "Fair"@en, "Redelik"@af, "Aceptable"@es, "Passable"@fr, "Razoável"@pt, "Mäßig"@de, "Redelijk"@nl, "Cukup"@id, "Μέτρια"@el, "보통"@ko ;
     skos:scopeNote "Not a RiC-O term: a condition grade, as Heratio's condition_grade dropdown keeps it."@en ;
     skos:definition "Damage that does not yet threaten it."@en .
 
 v:poor a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Poor"@en, "Swak"@af, "Deficiente"@es, "Médiocre"@fr, "Fraco"@pt, "Schlecht"@de, "Slecht"@nl, "Buruk"@id ;
+    skos:prefLabel "Poor"@en, "Swak"@af, "Deficiente"@es, "Médiocre"@fr, "Fraco"@pt, "Schlecht"@de, "Slecht"@nl, "Buruk"@id, "Κακή"@el, "불량"@ko ;
     skos:scopeNote "Not a RiC-O term: a condition grade, as Heratio's condition_grade dropdown keeps it."@en ;
     skos:definition "Damage that threatens it."@en .
 
 v:unacceptable a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Unacceptable"@en, "Onaanvaarbaar"@af, "Inaceptable"@es, "Inacceptable"@fr, "Inaceitável"@pt, "Nicht annehmbar"@de, "Onaanvaardbaar"@nl, "Tidak dapat diterima"@id ;
+    skos:prefLabel "Unacceptable"@en, "Onaanvaarbaar"@af, "Inaceptable"@es, "Inacceptable"@fr, "Inaceitável"@pt, "Nicht annehmbar"@de, "Onaanvaardbaar"@nl, "Tidak dapat diterima"@id, "Αποδεκτή"@el, "수용 불가"@ko ;
     skos:scopeNote "Not a RiC-O term: a condition grade, as Heratio's condition_grade dropdown keeps it."@en ;
     skos:definition "Not fit to handle or use."@en .

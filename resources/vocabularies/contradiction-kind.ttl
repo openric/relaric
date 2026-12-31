@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:opposing-status a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Opposing status"@en, "Teenoorgestelde status"@af, "Estado opuesto"@es, "Statut opposé"@fr, "Estatuto oposto"@pt, "Gegenläufiger Status"@de, "Tegenstrijdige status"@nl, "Status berlawanan"@id ;
+    skos:prefLabel "Opposing status"@en, "Teenoorgestelde status"@af, "Estado opuesto"@es, "Statut opposé"@fr, "Estatuto oposto"@pt, "Gegenläufiger Status"@de, "Tegenstrijdige status"@nl, "Status berlawanan"@id, "Αντιτιθέμενη κατάσταση"@el, "대립 상태"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Two claims on one topic hold opposite positions."@en .
 
 v:shared-source-conflict a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Shared source conflict"@en, "Botsing oor gedeelde bron"@af, "Conflicto de origen compartido"@es, "Conflit de source partagée"@fr, "Conflito de fonte partilhada"@pt, "Konflikt bei gemeinsamer Quelle"@de, "Gedeelde bronconflict"@nl, "Konflik sumber bersama"@id ;
+    skos:prefLabel "Shared source conflict"@en, "Botsing oor gedeelde bron"@af, "Conflicto de origen compartido"@es, "Conflit de source partagée"@fr, "Conflito de fonte partilhada"@pt, "Konflikt bei gemeinsamer Quelle"@de, "Gedeelde bronconflict"@nl, "Konflik sumber bersama"@id, "Σύγκρουση κοινόχρηστης πηγής"@el, "공유 출처 충돌"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "One source supports one claim and refutes another."@en .
 
 v:confidence-drop a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Confidence drop"@en, "Daling in sekerheid"@af, "Descenso de confianza"@es, "Baisse de confiance"@fr, "Queda de confiança"@pt, "Vertrauensverlust"@de, "Betrouwbaarheidsdaling"@nl, "Penurunan keyakinan"@id ;
+    skos:prefLabel "Confidence drop"@en, "Daling in sekerheid"@af, "Descenso de confianza"@es, "Baisse de confiance"@fr, "Queda de confiança"@pt, "Vertrauensverlust"@de, "Betrouwbaarheidsdaling"@nl, "Penurunan keyakinan"@id, "Μείωση εμπιστοσύνης"@el, "신뢰도 하락"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A claim's confidence does not match its status or level."@en .
 
 v:definition-drift a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Definition drift"@en, "Definisieverskuiwing"@af, "Deriva de definición"@es, "Dérive de définition"@fr, "Deriva de definição"@pt, "Begriffsverschiebung"@de, "Definitieverschuiving"@nl, "Pergeseran definisi"@id ;
+    skos:prefLabel "Definition drift"@en, "Definisieverskuiwing"@af, "Deriva de definición"@es, "Dérive de définition"@fr, "Deriva de definição"@pt, "Begriffsverschiebung"@de, "Definitieverschuiving"@nl, "Pergeseran definisi"@id, "Απόκλιση ορισμού"@el, "정의 편차"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A term carries two meanings."@en .
 
 v:ai-flagged a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "AI flagged"@en, "KI-gemerk"@af, "Marcado por IA"@es, "Signalé par l'IA"@fr, "Sinalizado por IA"@pt, "Von KI markiert"@de, "Door AI gemarkeerd"@nl, "Ditandai AI"@id ;
+    skos:prefLabel "AI flagged"@en, "KI-gemerk"@af, "Marcado por IA"@es, "Signalé par l'IA"@fr, "Sinalizado por IA"@pt, "Von KI markiert"@de, "Door AI gemarkeerd"@nl, "Ditandai AI"@id, "Σημειωμένο από AI"@el, "AI 플래그됨"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Flagged by the AI services of phase 17."@en .

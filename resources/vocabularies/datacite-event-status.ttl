@@ -18,20 +18,20 @@ v: a skos:ConceptScheme ;
 v:pending a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Pending"@en, "Hangende"@af, "Pendiente"@es, "En attente"@fr, "Pendente"@pt, "Ausstehend"@de, "In afwachting"@nl, "Tertunda"@id ;
+    skos:prefLabel "Pending"@en, "Hangende"@af, "Pendiente"@es, "En attente"@fr, "Pendente"@pt, "Ausstehend"@de, "In afwachting"@nl, "Tertunda"@id, "Σε εκκρεμότητα"@el, "보류됨"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the DOIs the institution registers at DataCite for its units of description, as Heratio's ahg-doi-manage keeps them."@en ;
     skos:definition "Waiting to be sent."@en .
 
 v:sent a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Sent"@en, "Gestuur"@af, "Enviado"@es, "Envoyé"@fr, "Enviado"@pt, "Gesendet"@de, "Verzonden"@nl, "Dikirim"@id ;
+    skos:prefLabel "Sent"@en, "Gestuur"@af, "Enviado"@es, "Envoyé"@fr, "Enviado"@pt, "Gesendet"@de, "Verzonden"@nl, "Dikirim"@id, "Αποστολή"@el, "보내짐"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the DOIs the institution registers at DataCite for its units of description, as Heratio's ahg-doi-manage keeps them."@en ;
     skos:definition "Taken by DataCite."@en .
 
 v:failed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Failed"@en, "Gedruip"@af, "Fallido"@es, "Échec"@fr, "Falhou"@pt, "Fehlgeschlagen"@de, "Mislukt"@nl, "Gagal"@id ;
+    skos:prefLabel "Failed"@en, "Gedruip"@af, "Fallido"@es, "Échec"@fr, "Falhou"@pt, "Fehlgeschlagen"@de, "Mislukt"@nl, "Gagal"@id, "Αποτυχία"@el, "실패"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the DOIs the institution registers at DataCite for its units of description, as Heratio's ahg-doi-manage keeps them."@en ;
     skos:definition "Not taken after every attempt."@en .

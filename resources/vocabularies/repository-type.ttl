@@ -18,77 +18,77 @@ v: a skos:ConceptScheme ;
 v:international a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "International"@en, "Internacional"@es, "International"@fr, "Internacional"@pt, "International"@de, "Internationaal"@nl, "Internasionaal"@af, "Internasional"@id ;
+    skos:prefLabel "International"@en, "Internacional"@es, "International"@fr, "Internacional"@pt, "International"@de, "Internationaal"@nl, "Internasionaal"@af, "Internasional"@id, "Διεθνής"@el, "국제"@ko ;
     skos:scopeNote "ISDIAH 5.1.5; exported as rico:hasOrHadCorporateBodyType."@en .
 
 v:national a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "National"@en, "Nacional"@es, "National"@fr, "Nacional"@pt, "National"@de, "Nationaal"@nl, "Nasionaal"@af, "Nasional"@id ;
+    skos:prefLabel "National"@en, "Nacional"@es, "National"@fr, "Nacional"@pt, "National"@de, "Nationaal"@nl, "Nasionaal"@af, "Nasional"@id, "Εθνική"@el, "국내"@ko ;
     skos:scopeNote "ISDIAH 5.1.5; exported as rico:hasOrHadCorporateBodyType."@en .
 
 v:regional a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Regional"@en, "Regional"@es, "Régional"@fr, "Regional"@pt, "Regional"@de, "Regionaal"@nl, "Streek"@af, "Regional"@id ;
+    skos:prefLabel "Regional"@en, "Regional"@es, "Régional"@fr, "Regional"@pt, "Regional"@de, "Regionaal"@nl, "Streek"@af, "Regional"@id, "Περιφερειακή"@el, "지역"@ko ;
     skos:scopeNote "ISDIAH 5.1.5; exported as rico:hasOrHadCorporateBodyType."@en .
 
 v:provincial-state a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Provincial/state"@en, "Provincial/estatal"@es, "Provincial/étatique"@fr, "Provincial/estadual"@pt, "Provinziell/staatlich"@de, "Provinciaal/statelijk"@nl, "Provinsiale/state"@af, "Provinsi/negara bagian"@id ;
+    skos:prefLabel "Provincial/state"@en, "Provincial/estatal"@es, "Provincial/étatique"@fr, "Provincial/estadual"@pt, "Provinziell/staatlich"@de, "Provinciaal/statelijk"@nl, "Provinsiale/state"@af, "Provinsi/negara bagian"@id, "Επαρχιακή/Politεία"@el, "주/도"@ko ;
     skos:scopeNote "ISDIAH 5.1.5; exported as rico:hasOrHadCorporateBodyType."@en .
 
 v:community a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Community"@en, "Comunitario"@es, "Communautaire"@fr, "Comunitário"@pt, "Gemeinschaftlich"@de, "Community"@nl, "Gemeenskap"@af, "Komunitas"@id ;
+    skos:prefLabel "Community"@en, "Comunitario"@es, "Communautaire"@fr, "Comunitário"@pt, "Gemeinschaftlich"@de, "Community"@nl, "Gemeenskap"@af, "Komunitas"@id, "Κοινότητα"@el, "지역사회"@ko ;
     skos:scopeNote "ISDIAH 5.1.5; exported as rico:hasOrHadCorporateBodyType."@en .
 
 v:religious a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Religious"@en, "Religioso"@es, "Religieux"@fr, "Religioso"@pt, "Religiös"@de, "Religieus"@nl, "Religieus"@af, "Keagamaan"@id ;
+    skos:prefLabel "Religious"@en, "Religioso"@es, "Religieux"@fr, "Religioso"@pt, "Religiös"@de, "Religieus"@nl, "Religieus"@af, "Keagamaan"@id, "Θρησκευτική"@el, "종교"@ko ;
     skos:scopeNote "ISDIAH 5.1.5; exported as rico:hasOrHadCorporateBodyType."@en .
 
 v:university a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "University"@en, "Universitario"@es, "Universitaire"@fr, "Universitário"@pt, "Hochschul"@de, "Universitair"@nl, "Universiteit"@af, "Universitas"@id ;
+    skos:prefLabel "University"@en, "Universitario"@es, "Universitaire"@fr, "Universitário"@pt, "Hochschul"@de, "Universitair"@nl, "Universiteit"@af, "Universitas"@id, "Πανεπιστήμιο"@el, "대학교"@ko ;
     skos:scopeNote "ISDIAH 5.1.5; exported as rico:hasOrHadCorporateBodyType."@en .
 
 v:municipal a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Municipal"@en, "Municipal"@es, "Municipal"@fr, "Municipal"@pt, "Kommunal"@de, "Gemeentelijk"@nl, "Munisipale"@af, "Munisipal"@id ;
+    skos:prefLabel "Municipal"@en, "Municipal"@es, "Municipal"@fr, "Municipal"@pt, "Kommunal"@de, "Gemeentelijk"@nl, "Munisipale"@af, "Munisipal"@id, "Δημοτική"@el, "시/군"@ko ;
     skos:scopeNote "ISDIAH 5.1.5; exported as rico:hasOrHadCorporateBodyType."@en .
 
 v:aboriginal a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Aboriginal"@en, "Aborigen"@es, "Autochtone"@fr, "Aborígena"@pt, "Ureinwohner"@de, "Inheems"@nl, "Oorspronklike"@af, "Aborigin"@id ;
+    skos:prefLabel "Aboriginal"@en, "Aborigen"@es, "Autochtone"@fr, "Aborígena"@pt, "Ureinwohner"@de, "Inheems"@nl, "Oorspronklike"@af, "Aborigin"@id, "Αυτόχθονας"@el, "원주민"@ko ;
     skos:scopeNote "ISDIAH 5.1.5; exported as rico:hasOrHadCorporateBodyType."@en .
 
 v:educational a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Educational"@en, "Educativo"@es, "Éducatif"@fr, "Educativo"@pt, "Bildung"@de, "Onderwijs"@nl, "Onderwys"@af, "Pendidikan"@id ;
+    skos:prefLabel "Educational"@en, "Educativo"@es, "Éducatif"@fr, "Educativo"@pt, "Bildung"@de, "Onderwijs"@nl, "Onderwys"@af, "Pendidikan"@id, "Εκπαιδευτική"@el, "교육"@ko ;
     skos:scopeNote "ISDIAH 5.1.5; exported as rico:hasOrHadCorporateBodyType."@en .
 
 v:medical a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Medical"@en, "Médico"@es, "Médical"@fr, "Médico"@pt, "Medizinisch"@de, "Medisch"@nl, "Medies"@af, "Kedokteran"@id ;
+    skos:prefLabel "Medical"@en, "Médico"@es, "Médical"@fr, "Médico"@pt, "Medizinisch"@de, "Medisch"@nl, "Medies"@af, "Kedokteran"@id, "Ιατρική"@el, "의료"@ko ;
     skos:scopeNote "ISDIAH 5.1.5; exported as rico:hasOrHadCorporateBodyType."@en .
 
 v:military a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Military"@en, "Militar"@es, "Militaire"@fr, "Militar"@pt, "Militärisch"@de, "Militair"@nl, "Military"@af, "Militer"@id ;
+    skos:prefLabel "Military"@en, "Militar"@es, "Militaire"@fr, "Militar"@pt, "Militärisch"@de, "Militair"@nl, "Military"@af, "Militer"@id, "Στρατιωτική"@el, "군사"@ko ;
     skos:scopeNote "ISDIAH 5.1.5; exported as rico:hasOrHadCorporateBodyType."@en .
 
 v:private a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Private"@en, "Privado"@es, "Privé"@fr, "Privado"@pt, "Privat"@de, "Privaat"@nl, "Privaat"@af, "Swasta"@id ;
+    skos:prefLabel "Private"@en, "Privado"@es, "Privé"@fr, "Privado"@pt, "Privat"@de, "Privaat"@nl, "Privaat"@af, "Swasta"@id, "Ιδιωτική"@el, "사적"@ko ;
     skos:scopeNote "ISDIAH 5.1.5; exported as rico:hasOrHadCorporateBodyType."@en .

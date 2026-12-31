@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:annotation a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Annotation"@en, "Annotasie"@af, "Anotación"@es, "Annotation"@fr, "Anotação"@pt, "Anmerkung"@de, "Annotatie"@nl, "Anotasi"@id ;
+    skos:prefLabel "Annotation"@en, "Annotasie"@af, "Anotación"@es, "Annotation"@fr, "Anotação"@pt, "Anmerkung"@de, "Annotatie"@nl, "Anotasi"@id, "Σχόλιο"@el, "주석"@ko ;
     skos:scopeNote "Not a RiC-O term: a hotspot is written as a Web Annotation in the IIIF manifest, as Heratio's ahg-3d-model shows it; RiC-O 1.1 has no annotation of a part of an instantiation."@en ;
     skos:definition "A note about this part of the object."@en .
 
 v:info a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Information"@en, "Inligting"@af, "Información"@es, "Information"@fr, "Informação"@pt, "Information"@de, "Informatie"@nl, "Informasi"@id ;
+    skos:prefLabel "Information"@en, "Inligting"@af, "Información"@es, "Information"@fr, "Informação"@pt, "Information"@de, "Informatie"@nl, "Informasi"@id, "Πληροφορία"@el, "정보"@ko ;
     skos:scopeNote "Not a RiC-O term: a hotspot is written as a Web Annotation in the IIIF manifest, as Heratio's ahg-3d-model shows it; RiC-O 1.1 has no annotation of a part of an instantiation."@en ;
     skos:definition "A fact about this part of the object."@en .
 
 v:link a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Link"@en, "Skakel"@af, "Enlace"@es, "Lien"@fr, "Link"@pt, "Link"@de, "Koppeling"@nl, "Tautan"@id ;
+    skos:prefLabel "Link"@en, "Skakel"@af, "Enlace"@es, "Lien"@fr, "Link"@pt, "Link"@de, "Koppeling"@nl, "Tautan"@id, "Σύνδεσμος"@el, "링크"@ko ;
     skos:scopeNote "Not a RiC-O term: a hotspot is written as a Web Annotation in the IIIF manifest, as Heratio's ahg-3d-model shows it; RiC-O 1.1 has no annotation of a part of an instantiation."@en ;
     skos:definition "A link to more about this part of the object."@en .
 
 v:damage a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Damage"@en, "Skade"@af, "Daño"@es, "Détérioration"@fr, "Dano"@pt, "Schaden"@de, "Schade"@nl, "Kerusakan"@id ;
+    skos:prefLabel "Damage"@en, "Skade"@af, "Daño"@es, "Détérioration"@fr, "Dano"@pt, "Schaden"@de, "Schade"@nl, "Kerusakan"@id, "Βλάβη"@el, "손상"@ko ;
     skos:scopeNote "Not a RiC-O term: a hotspot is written as a Web Annotation in the IIIF manifest, as Heratio's ahg-3d-model shows it; RiC-O 1.1 has no annotation of a part of an instantiation."@en ;
     skos:definition "Damage seen on this part of the object."@en .
 
 v:detail a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Detail"@en, "Besonderhede"@af, "Detalle"@es, "Détail"@fr, "Detalhe"@pt, "Detail"@de, "Detail"@nl, "Rincian"@id ;
+    skos:prefLabel "Detail"@en, "Besonderhede"@af, "Detalle"@es, "Détail"@fr, "Detalhe"@pt, "Detail"@de, "Detail"@nl, "Rincian"@id, "Λεπτομέρεια"@el, "상세"@ko ;
     skos:scopeNote "Not a RiC-O term: a hotspot is written as a Web Annotation in the IIIF manifest, as Heratio's ahg-3d-model shows it; RiC-O 1.1 has no annotation of a part of an instantiation."@en ;
     skos:definition "A detail worth looking at closely."@en .

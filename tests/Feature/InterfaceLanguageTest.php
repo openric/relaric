@@ -94,10 +94,28 @@ class InterfaceLanguageTest extends TestCase
         // An administrator offers more, under Settings; English stays whatever is sent.
         $admin = app(AccountService::class)->create($institution, 'Admin', 'admin@example.org', 'correct horse battery staple');
         app(AccountService::class)->grantTemplateRole($admin, 'administrator');
-        $this->actingAs($admin)->get(self::SITE.'/settings')->assertOk()->assertSee('isiZulu')->assertSee('Sesotho');
+        // The main Settings page names the offered languages only; they are chosen on a screen of their own (31 December 2026).
+        $this->actingAs($admin)->get(self::SITE.'/settings')->assertOk()->assertSee(route('settings.languages'))->assertDontSee('isiZulu');
+        $this->actingAs($admin)->get(self::SITE.'/settings/languages')->assertOk()->assertSee('isiZulu')->assertSee('Sesotho');
         $this->actingAs($admin)->post(self::SITE.'/settings', ['name' => 'Riverside Archives', 'interface_languages' => ['af', 'zu']])->assertRedirect();
         $this->assertSame(['en', 'af', 'zu'], $institution->fresh()->interface_languages);
         $this->actingAs($admin)->post(self::SITE.'/settings', ['name' => 'Riverside Archives', 'interface_languages' => ['xx']])->assertSessionHasErrors('interface_languages.0');
+        // Saving the main form, which no longer sends the languages, keeps them.
+        $this->actingAs($admin)->post(self::SITE.'/settings', ['name' => 'Riverside Archives'])->assertRedirect();
+        $this->assertSame(['en', 'af', 'zu'], $institution->fresh()->interface_languages);
+        // Added, moved and removed one at a time; the language menu follows that order, English always first and kept.
+        $languages = fn (string $action, string $language) => $this->actingAs($admin)->post(self::SITE.'/settings/languages', ['action' => $action, 'language' => $language])->assertRedirect(route('settings.languages'));
+        $languages('add', 'st');
+        $languages('up', 'st');
+        $this->assertSame(['en', 'af', 'st', 'zu'], $institution->fresh()->interface_languages);
+        $this->assertSame(['en', 'af', 'st', 'zu'], InterfaceLanguages::offered($institution->fresh()));
+        $languages('remove', 'af');
+        $languages('up', 'st');
+        $this->assertSame(['en', 'st', 'zu'], $institution->fresh()->interface_languages);
+        $this->actingAs($admin)->post(self::SITE.'/settings/languages', ['action' => 'remove', 'language' => 'en'])->assertSessionHasErrors('language');
+        $languages('remove', 'st');
+        $languages('add', 'af');
+        $this->assertSame(['en', 'zu', 'af'], $institution->fresh()->interface_languages);
 
         // The switch names each language in itself; a string isiZulu does not have yet is shown in English.
         auth()->logout();

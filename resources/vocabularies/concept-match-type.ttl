@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:exact a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Exact match"@en, "Coincidencia exacta"@es, "Correspondance exacte"@fr, "Correspondência exata"@pt, "Exakte Übereinstimmung"@de, "Exacte match"@nl, "Presiese passing"@af, "Pencocokan persis"@id ;
+    skos:prefLabel "Exact match"@en, "Coincidencia exacta"@es, "Correspondance exacte"@fr, "Correspondência exata"@pt, "Exakte Übereinstimmung"@de, "Exacte match"@nl, "Presiese passing"@af, "Pencocokan persis"@id, "Ακριβής αντιστοίχιση"@el, "정확히 일치"@ko ;
     skos:scopeNote "Exported as skos:exactMatch."@en ;
     skos:definition "The two concepts can be used interchangeably."@en .
 
 v:close a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Close match"@en, "Coincidencia aproximada"@es, "Correspondance proche"@fr, "Correspondência aproximada"@pt, "Nahe Übereinstimmung"@de, "Nauwe match"@nl, "Naby-passing"@af, "Pencocokan dekat"@id ;
+    skos:prefLabel "Close match"@en, "Coincidencia aproximada"@es, "Correspondance proche"@fr, "Correspondência aproximada"@pt, "Nahe Übereinstimmung"@de, "Nauwe match"@nl, "Naby-passing"@af, "Pencocokan dekat"@id, "Κοντινή αντιστοίχιση"@el, "유사히 일치"@ko ;
     skos:scopeNote "Exported as skos:closeMatch."@en ;
     skos:definition "The two concepts are similar enough to be used interchangeably in some applications."@en .
 
 v:broad a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Broader match"@en, "Coincidencia más amplia"@es, "Correspondance plus large"@fr, "Correspondência mais ampla"@pt, "Oberbegriffliche Übereinstimmung"@de, "Broidere match"@nl, "Breër passing"@af, "Pencocokan lebih luas"@id ;
+    skos:prefLabel "Broader match"@en, "Coincidencia más amplia"@es, "Correspondance plus large"@fr, "Correspondência mais ampla"@pt, "Oberbegriffliche Übereinstimmung"@de, "Broidere match"@nl, "Breër passing"@af, "Pencocokan lebih luas"@id, "Ευρύτερη αντιστοίχιση"@el, "광의 일치"@ko ;
     skos:scopeNote "Exported as skos:broadMatch."@en ;
     skos:definition "The other concept is broader than this one."@en .
 
 v:narrow a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Narrower match"@en, "Coincidencia más específica"@es, "Correspondance plus étroite"@fr, "Correspondência mais específica"@pt, "Unterbegriffliche Übereinstimmung"@de, "smallere match"@nl, "Newer passing"@af, "Pencocokan lebih sempit"@id ;
+    skos:prefLabel "Narrower match"@en, "Coincidencia más específica"@es, "Correspondance plus étroite"@fr, "Correspondência mais específica"@pt, "Unterbegriffliche Übereinstimmung"@de, "smallere match"@nl, "Newer passing"@af, "Pencocokan lebih sempit"@id, "Στενότερη αντιστοίχιση"@el, "협의 일치"@ko ;
     skos:scopeNote "Exported as skos:narrowMatch."@en ;
     skos:definition "The other concept is narrower than this one."@en .
 
 v:related a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Related match"@en, "Coincidencia relacionada"@es, "Correspondance associée"@fr, "Correspondência relacionada"@pt, "Verwandte Übereinstimmung"@de, "Gerelateerde match"@nl, "Verwante passing"@af, "Pencocokan terkait"@id ;
+    skos:prefLabel "Related match"@en, "Coincidencia relacionada"@es, "Correspondance associée"@fr, "Correspondência relacionada"@pt, "Verwandte Übereinstimmung"@de, "Gerelateerde match"@nl, "Verwante passing"@af, "Pencocokan terkait"@id, "Σχετική αντιστοίχιση"@el, "관련 일치"@ko ;
     skos:scopeNote "Exported as skos:relatedMatch."@en ;
     skos:definition "The two concepts are associated."@en .

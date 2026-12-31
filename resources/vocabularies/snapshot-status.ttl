@@ -18,20 +18,20 @@ v: a skos:ConceptScheme ;
 v:active a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Active"@en, "Aktief"@af, "Activo"@es, "Actif"@fr, "Ativo"@pt, "Aktiv"@de, "Dynamisch"@nl, "Aktif"@id ;
+    skos:prefLabel "Active"@en, "Aktief"@af, "Activo"@es, "Actif"@fr, "Ativo"@pt, "Aktiv"@de, "Dynamisch"@nl, "Aktif"@id, "Ενεργό"@el, "활성"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Taken, may be taken again."@en .
 
 v:frozen a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Frozen"@en, "Gevries"@af, "Congelado"@es, "Gelé"@fr, "Congelado"@pt, "Eingefroren"@de, "Bevroren"@nl, "Dibekukan"@id ;
+    skos:prefLabel "Frozen"@en, "Gevries"@af, "Congelado"@es, "Gelé"@fr, "Congelado"@pt, "Eingefroren"@de, "Bevroren"@nl, "Dibekukan"@id, "Παγωμένο"@el, "동결"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Fixed, to cite; not taken again."@en .
 
 v:archived a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Archived"@en, "Geargiveer"@af, "Archivado"@es, "Archivé"@fr, "Arquivado"@pt, "Archiviert"@de, "Gearchiveerd"@nl, "Diarsipkan"@id ;
+    skos:prefLabel "Archived"@en, "Geargiveer"@af, "Archivado"@es, "Archivé"@fr, "Arquivado"@pt, "Archiviert"@de, "Gearchiveerd"@nl, "Diarsipkan"@id, "Αρχειοθετημένο"@el, "보관됨"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Kept, no longer in use."@en .

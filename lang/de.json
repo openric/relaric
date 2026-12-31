@@ -7974,5 +7974,10 @@
     "Speed": "Geschwindigkeit",
     "Language code": "Sprachcode",
     "Dismissed": "Abgelehnt",
-    "Imported": "Importiert"
+    "Imported": "Importiert",
+    "The languages people may choose for the screens of RelaRiC and the public catalogue, in the order of the language menu. English is always offered and comes first; a string with no translation in a language is shown in English.": "Die Sprachen, die Benutzer für die Oberflächen von RelaRiC und den öffentlichen Katalog auswählen können, in der Reihenfolge des Sprachmenüs. Englisch wird immer angeboten und steht an erster Stelle; ein Text, der in einer Sprache keine Übersetzung hat, wird auf Englisch angezeigt.",
+    "Choose the interface languages": "Wähle die Oberflächen-Sprachen",
+    "Translated": "Übersetzt",
+    "The languages are saved.": "Die Sprachen wurden gespeichert.",
+    "Always offered": "Immer verfügbar"
 }

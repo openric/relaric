@@ -18,76 +18,76 @@ v: a skos:ConceptScheme ;
 v:purchase a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Purchase"@en, "Aankoop"@af, "Compra"@es, "Achat"@fr, "Aquisição"@pt, "Erwerb"@de, "Aankoop"@nl, "Pembelian"@id ;
+    skos:prefLabel "Purchase"@en, "Aankoop"@af, "Compra"@es, "Achat"@fr, "Aquisição"@pt, "Erwerb"@de, "Aankoop"@nl, "Pembelian"@id, "Αγορά"@el, "구매"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the record's provenance overview, as Heratio keeps it."@en ;
     skos:definition "Bought."@en .
 
 v:gift a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Gift / Donation"@en, "Geskenk / Skenking"@af, "Regalo / Donación"@es, "Cession / Don"@fr, "Oferta / Doação"@pt, "Schenkung"@de, "Schenking/Donatie"@nl, "Hadiah / Donasi"@id ;
+    skos:prefLabel "Gift / Donation"@en, "Geskenk / Skenking"@af, "Regalo / Donación"@es, "Cession / Don"@fr, "Oferta / Doação"@pt, "Schenkung"@de, "Schenking/Donatie"@nl, "Hadiah / Donasi"@id, "Δώρο / Δωρεά"@el, "기증 / 기부"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the record's provenance overview, as Heratio keeps it."@en ;
     skos:definition "Given."@en .
 
 v:bequest a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Bequest"@en, "Bemaking"@af, "Legado"@es, "Legs"@fr, "Legado"@pt, "Vermächtnis"@de, "Legaat"@nl, "Wasiat"@id ;
+    skos:prefLabel "Bequest"@en, "Bemaking"@af, "Legado"@es, "Legs"@fr, "Legado"@pt, "Vermächtnis"@de, "Legaat"@nl, "Wasiat"@id, "Διαθήκη"@el, "유언 기증"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the record's provenance overview, as Heratio keeps it."@en ;
     skos:definition "Left by will."@en .
 
 v:exchange a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Exchange"@en, "Ruil"@af, "Intercambio"@es, "Échange"@fr, "Troca"@pt, "Tausch"@de, "Ruiling"@nl, "Penukaran"@id ;
+    skos:prefLabel "Exchange"@en, "Ruil"@af, "Intercambio"@es, "Échange"@fr, "Troca"@pt, "Tausch"@de, "Ruiling"@nl, "Penukaran"@id, "Εναλλαγή"@el, "교환"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the record's provenance overview, as Heratio keeps it."@en ;
     skos:definition "Exchanged."@en .
 
 v:transfer a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Transfer"@en, "Oordrag"@af, "Traspaso"@es, "Transfert"@fr, "Transferência"@pt, "Übertragung"@de, "Overdracht"@nl, "Pengalihan"@id ;
+    skos:prefLabel "Transfer"@en, "Oordrag"@af, "Traspaso"@es, "Transfert"@fr, "Transferência"@pt, "Übertragung"@de, "Overdracht"@nl, "Pengalihan"@id, "Μεταβίβαση"@el, "이관"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the record's provenance overview, as Heratio keeps it."@en ;
     skos:definition "Transferred."@en .
 
 v:field-collection a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Field collection"@en, "Veldversameling"@af, "Recolección de campo"@es, "Collectage"@fr, "Recolha de campo"@pt, "Felddokumentation"@de, "Veldcollectie"@nl, "Koleksi lapangan"@id ;
+    skos:prefLabel "Field collection"@en, "Veldversameling"@af, "Recolección de campo"@es, "Collectage"@fr, "Recolha de campo"@pt, "Felddokumentation"@de, "Veldcollectie"@nl, "Koleksi lapangan"@id, "Πεδιακή συλλογή"@el, "현장 수집"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the record's provenance overview, as Heratio keeps it."@en ;
     skos:definition "Collected in the field."@en .
 
 v:excavation a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Excavation"@en, "Opgrawing"@af, "Excavación"@es, "Fouilles archéologiques"@fr, "Escavação"@pt, "Ausgrabung"@de, "Opgraving"@nl, "Penggalian"@id ;
+    skos:prefLabel "Excavation"@en, "Opgrawing"@af, "Excavación"@es, "Fouilles archéologiques"@fr, "Escavação"@pt, "Ausgrabung"@de, "Opgraving"@nl, "Penggalian"@id, "Ανασκαφή"@el, "발굴"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the record's provenance overview, as Heratio keeps it."@en ;
     skos:definition "Excavated."@en .
 
 v:commission a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Commission"@en, "Opdrag"@af, "Encargo"@es, "Commande"@fr, "Encomenda"@pt, "Auftrag"@de, "In opdracht"@nl, "Penugasan"@id ;
+    skos:prefLabel "Commission"@en, "Opdrag"@af, "Encargo"@es, "Commande"@fr, "Encomenda"@pt, "Auftrag"@de, "In opdracht"@nl, "Penugasan"@id, "Εντολή"@el, "위촉"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the record's provenance overview, as Heratio keeps it."@en ;
     skos:definition "Commissioned."@en .
 
 v:loan a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Loan"@en, "Lening"@af, "Préstamo"@es, "Prêt"@fr, "Empréstimo"@pt, "Leihgabe"@de, "Lening"@nl, "Peminjaman"@id ;
+    skos:prefLabel "Loan"@en, "Lening"@af, "Préstamo"@es, "Prêt"@fr, "Empréstimo"@pt, "Leihgabe"@de, "Lening"@nl, "Peminjaman"@id, "Δανεισμός"@el, "차입"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the record's provenance overview, as Heratio keeps it."@en ;
     skos:definition "Lent."@en .
 
 v:found a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Found in collection"@en, "In versameling gevind"@af, "Encontrado en la colección"@es, "Trouvé dans une collection"@fr, "Encontrado na coleção"@pt, "In Sammlung gefunden"@de, "Aangetroffen in collectie"@nl, "Ditemukan dalam koleksi"@id ;
+    skos:prefLabel "Found in collection"@en, "In versameling gevind"@af, "Encontrado en la colección"@es, "Trouvé dans une collection"@fr, "Encontrado na coleção"@pt, "In Sammlung gefunden"@de, "Aangetroffen in collectie"@nl, "Ditemukan dalam koleksi"@id, "Βρέθηκε στη συλλογή"@el, "수집 내 발견"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the record's provenance overview, as Heratio keeps it."@en ;
     skos:definition "Found in the collection."@en .
 
 v:unknown a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Unknown"@en, "Onbekend"@af, "Desconocido"@es, "Inconnu"@fr, "Desconhecido"@pt, "Unbekannt"@de, "Onbekend"@nl, "Tidak diketahui"@id ;
+    skos:prefLabel "Unknown"@en, "Onbekend"@af, "Desconocido"@es, "Inconnu"@fr, "Desconhecido"@pt, "Unbekannt"@de, "Onbekend"@nl, "Tidak diketahui"@id, "Άγνωστο"@el, "미상"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the record's provenance overview, as Heratio keeps it."@en ;
     skos:definition "Not known."@en .

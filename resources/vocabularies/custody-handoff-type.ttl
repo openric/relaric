@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:checkout a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Checked out"@en, "Uitgeteken"@af, "Prestado"@es, "Prêté"@fr, "Retirado"@pt, "Ausgeliehen"@de, "Uit het depot"@nl, "Dipinjamkan"@id ;
+    skos:prefLabel "Checked out"@en, "Uitgeteken"@af, "Prestado"@es, "Prêté"@fr, "Retirado"@pt, "Ausgeliehen"@de, "Uit het depot"@nl, "Dipinjamkan"@id, "Εξεδόθη"@el, "반출됨"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Given to the researcher."@en .
 
 v:checkin a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Checked in"@en, "Ingeteken"@af, "Devuelto"@es, "Reçu"@fr, "Reintegrado"@pt, "Eingebucht"@de, "In het depot"@nl, "Dikembalikan"@id ;
+    skos:prefLabel "Checked in"@en, "Ingeteken"@af, "Devuelto"@es, "Reçu"@fr, "Reintegrado"@pt, "Eingebucht"@de, "In het depot"@nl, "Dikembalikan"@id, "Επεστράφη"@el, "반입됨"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Received back from the researcher."@en .
 
 v:transfer a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Transferred"@en, "Oorgedra"@af, "Transferido"@es, "Transféré"@fr, "Transferido"@pt, "Übertragen"@de, "Overgedragen"@nl, "Dipindahkan"@id ;
+    skos:prefLabel "Transferred"@en, "Oorgedra"@af, "Transferido"@es, "Transféré"@fr, "Transferido"@pt, "Übertragen"@de, "Overgedragen"@nl, "Dipindahkan"@id, "Μεταφέρθηκε"@el, "이관됨"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Passed between staff or places."@en .
 
 v:return-to-storage a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Returned to storage"@en, "Na bewaring terugbesorg"@af, "Devuelto al depósito"@es, "Retourné en réserve"@fr, "Devolvido ao depósito"@pt, "Zurück in Lagerung"@de, "Terug in het depot"@nl, "Dikembalikan ke penyimpanan"@id ;
+    skos:prefLabel "Returned to storage"@en, "Na bewaring terugbesorg"@af, "Devuelto al depósito"@es, "Retourné en réserve"@fr, "Devolvido ao depósito"@pt, "Zurück in Lagerung"@de, "Terug in het depot"@nl, "Dikembalikan ke penyimpanan"@id, "Επεστράφη στην αποθήκευση"@el, "보관실로 반환됨"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Put back in storage."@en .
 
 v:condition-check a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Condition checked"@en, "Toestand nagegaan"@af, "Estado verificado"@es, "État vérifié"@fr, "Estado verificado"@pt, "Zustand geprüft"@de, "Conditie gecontroleerd"@nl, "Kondisi diperiksa"@id ;
+    skos:prefLabel "Condition checked"@en, "Toestand nagegaan"@af, "Estado verificado"@es, "État vérifié"@fr, "Estado verificado"@pt, "Zustand geprüft"@de, "Conditie gecontroleerd"@nl, "Kondisi diperiksa"@id, "Ελέγχθηκε η κατάσταση"@el, "상태 확인됨"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Its condition was checked."@en .

@@ -8806,5 +8806,10 @@
     "Imported": "Ingevoer",
     "Entries an earlier import of this source made or updated that its latest import did not have: taken out in the other system, or refused by that import. Nothing is deleted for you; decide on each.": "Inskrywings wat 'n vroeëre invoer van hierdie bron gemaak of bygewerk het en wat sy jongste invoer nie gehad het nie: in die ander stelsel uitgehaal, of deur daardie invoer geweier. Niks word namens u geskrap nie; besluit oor elkeen.",
     "Imported from :source on :date": "Op :date uit :source ingevoer",
-    "changed here": "hier verander"
+    "changed here": "hier verander",
+    "The languages people may choose for the screens of RelaRiC and the public catalogue, in the order of the language menu. English is always offered and comes first; a string with no translation in a language is shown in English.": "Die tale wat mense vir die skerms van RelaRiC en die openbare katalogus mag kies, in die volgorde van die taalkieslys. Engels word altyd aangebied en kom eerste; teks sonder vertaling in 'n taal word in Engels gewys.",
+    "Choose the interface languages": "Kies die koppelvlaktale",
+    "Translated": "Vertaal",
+    "The languages are saved.": "Die tale is gestoor.",
+    "Always offered": "Altyd aangebied"
 }
