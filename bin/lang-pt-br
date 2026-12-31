@@ -55,4 +55,14 @@ d = json.load(open(src))
 out = {k: FIX.get(k) or (conv(v, k) if isinstance(v, str) else v) for k, v in d.items()}
 json.dump(out, open(dst, 'w'), ensure_ascii=False, indent=4)
 open(dst, 'a').write('\n')
+# A string converted from a machine string of pt.json is a machine string too: tracked, so a person's translation, from
+# AtoM's pt_BR or Heratio's pt_BR.json, replaces it when bin/lang-refresh runs next (added 31 December 2026).
+import os
+root = os.path.dirname(os.path.dirname(os.path.abspath(dst)))
+track = os.path.join(root, 'governance', 'translations', 'pt-machine.json')
+if os.path.exists(track):
+    machine = json.load(open(track))
+    br = {k: out[k] for k in sorted(machine) if k in out and machine[k] == d.get(k)}
+    open(os.path.join(root, 'governance', 'translations', 'pt-BR-machine.json'), 'w').write(json.dumps(br, ensure_ascii=False, indent=1) + '\n')
+    print(len(br), 'tracked as machine strings')
 print(sum(1 for k in d if d[k] != out[k]), 'of', len(d), 'changed')
