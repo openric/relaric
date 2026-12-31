@@ -463,6 +463,7 @@ RiC-R026,relation,has provenance,rico:hasOrganicProvenance,yes,relation-type,pro
 RiC-R026,relation,has provenance,rico:isOrganicProvenanceOf,yes,relation-type,provenance,Provenance
 RiC-R027,relation,has creator,rico:CreationRelation,yes,relation-type,creation,Creation
 RiC-R027,relation,has creator,rico:hasCreator,yes,description-element,creator-history,Administrative or biographical history
+RiC-R027,relation,has creator,rico:hasCreator,yes,relation-form,direct,Direct property
 RiC-R027,relation,has creator,rico:hasCreator,yes,relation-type,creation,Creation
 RiC-R027,relation,has creator,rico:isCreatorOf,yes,relation-type,creation,Creation
 RiC-R028,relation,has accumulator,rico:AccumulationRelation,yes,relation-type,accumulation,Accumulation
@@ -700,6 +701,8 @@ RiC-R086,relation,intersects,rico:intersects,,,,
 ,,,rico:Concept,yes,concept-scheme-kind,subject,Subjects
 ,,,rico:Proxy,yes,export,app/Api/JsonLd.php,written by the RiC-O export
 ,,,rico:Relation,yes,concept-scheme-kind,relation-type,Relation types
+,,,rico:Relation,yes,relation-form,described,Described relation
+,,,rico:Relation,yes,relation-form,direct,Direct property
 ,,,rico:Relation,yes,relation-type,covers,Coverage by an agreement
 ,,,rico:Relation,yes,relation-type,description,Description
 ,,,rico:Relation,yes,relation-type,legal-status,Legal status
@@ -872,8 +875,8 @@ RiC-R086,relation,intersects,rico:intersects,,,,
 ,,,rico:relationCertainty,yes,relation-certainty,possible,Possible
 ,,,rico:relationCertainty,yes,relation-certainty,probable,Probable
 ,,,rico:relationHasDate,yes,date-property,relation,Date of a relation
-,,,rico:relationHasSource,yes,export,app/Api/JsonLd.php,written by the RiC-O export
-,,,rico:relationHasTarget,yes,export,app/Api/JsonLd.php,written by the RiC-O export
+,,,rico:relationHasSource,yes,relation-form,described,Described relation
+,,,rico:relationHasTarget,yes,relation-form,described,Described relation
 ,,,rico:relationSource,yes,publish-gate-rule-type,relations-sourced,Every relation has a source
 ,,,rico:relationState,yes,relation-state,ongoing,Ongoing
 ,,,rico:relationState,yes,relation-state,past,Past
