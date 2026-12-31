@@ -1470,5 +1470,7 @@
  "Listen": "수신",
  "Transcription": "전사",
  "Speed": "속도",
- "Language code": "언어 코드"
+ "Language code": "언어 코드",
+ "Dismissed": "해제됨",
+ "Imported": "수입됨"
 }

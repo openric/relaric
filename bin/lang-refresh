@@ -32,6 +32,7 @@ def keeps_placeholders(src, tgt):
 
 def psis(lang):
     """Every translated XLIFF unit of PSIS for the language, the core's before the plugins'."""
+    lang = lang.replace('-', '_')  # AtoM names a regional language pt_BR, not pt-BR (read under the wrong name until 31 December 2026)
     found = {}
     files = sorted(glob.glob(f'{PSIS}/apps/qubit/i18n/{lang}/*.xml')) + sorted(glob.glob(f'{PSIS}/plugins/*/i18n/{lang}/*.xml')) \
         + sorted(glob.glob(f'{PSIS}/atom-ahg-plugins/*/i18n/{lang}/*.xml'))
@@ -55,7 +56,7 @@ def psis(lang):
 
 def heratio(lang):
     try:
-        return json.load(open(f'{HERATIO}/lang/{lang}.json', encoding='utf-8'))
+        return json.load(open(f"{HERATIO}/lang/{lang.replace('-', '_')}.json", encoding='utf-8'))
     except (FileNotFoundError, json.JSONDecodeError):
         return {}
 
