@@ -41,6 +41,17 @@ A model's assertion also keeps the confidence the model gave it and, when RelaRi
 
 A relation can carry a certainty: certain, probable or possible. In the RiC-O export a relation that is accepted and certain, or has no certainty given, is written as a plain property, such as `rico:hasCreator`, and on its own relation node. A relation that is disputed, probable or possible is written on its relation node only, with its certainty, so a query or reasoner that reads only plain properties does not take it as a fact. An import of RiC-O reads a relation from its node too, so it keeps its certainty when it moves.
 
+## Described relation or direct property
+
+RiC-O can say a relation two ways. A **direct property** is a plain link, such as `rico:hasCreator` from a series to the person who created it. A **described relation** is an entity of its own, an instance of a `rico:Relation` subclass such as `rico:CreationRelation`, which can carry the relation's dates, certainty, source, description, evidence and the agent's role.
+
+RelaRiC keeps every relation as an entity, and by default writes it both ways when it says more than the link, and as the direct property only when it does not. Open a relation and look for **Written in RiC-O as** to see which, with the class and property its type uses. You can choose the form yourself:
+
+- **Write it as its direct property** turns the relation into a plain link. If it holds anything the property cannot keep (dates, a certainty, a state, the agent's role, a source, a description, evidence, or the entity it took place in), a warning page names each one first, and nothing changes until you choose **Remove them and write it as its direct property**. Who asserted the relation is kept, and the audit log keeps every value removed. Only an accepted relation can be turned into a property: a disputed one, or one waiting for review, stays a described relation so that it is not read as fact.
+- **Write it as a described relation** makes it its own node in the export again, even before anything more is said about it, so you can add dates, evidence or a source.
+
+A relation written as its direct property that is later given a date, a certainty or evidence becomes a described relation again by itself, so nothing you add is left out of the export. A relation in RelaRiC always joins one entity to one other; where another system joins several agents in one relation, each pair is a relation of its own here. The idea comes from FieldArchive, a RiC-O data-entry tool; none of its code is used.
+
 ## Publishing
 
 A relation has its own state, like every value. It reaches the public catalogue and the exports only once it is published, and only if both entities it joins are published too.

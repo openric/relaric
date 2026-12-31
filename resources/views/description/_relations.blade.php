@@ -84,6 +84,14 @@
                     <button type="submit">{{ __('Save relation') }}</button>
                 </form>
             </details>
+            @php($ricType = \App\Relations\RelationTypes::of($relation))
+            @if(($ricType['ric_property'] ?? null) !== null)
+                <div>{{ __('Written in RiC-O as') }}: <strong>{{ $relation->form?->label(\App\Support\Vocab::languages()) ?? __('its direct property, and a described relation when it says more') }}</strong>
+                    (<code>{{ $ricType['ric_class'] ?? 'rico:Relation' }}</code>, <code>{{ $ricType['ric_property'] }}</code>)
+                    @foreach(['described' => __('Write it as a described relation'), 'direct' => __('Write it as its direct property')] as $form => $label)
+                        @if($relation->form?->notation !== $form)<form method="post" action="{{ route('relations.form', [$kind, $subject->getKey(), $relation]) }}" style="display: inline">@csrf<input type="hidden" name="form" value="{{ $form }}"><button type="submit">{{ $label }}</button></form>@endif
+                    @endforeach</div>
+            @endif
             <form method="post" action="{{ route('relations.destroy', [$kind, $subject->getKey(), $relation]) }}">
                 @csrf
                 <button type="submit">{{ __('Remove relation (made in error)') }}</button>

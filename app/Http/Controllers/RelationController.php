@@ -96,6 +96,24 @@ class RelationController extends Controller
         return redirect()->route($route, $subject)->with('status', __('Relation saved.'));
     }
 
+    /** Write the relation as a described relation or as its direct property (#82); turning it into the property warns first of what it drops. */
+    public function form(Request $request, string $kind, string $id, Relation $relation): View|RedirectResponse
+    {
+        [$subject, $route] = $this->subjectOf($request, $kind, $id, $relation);
+        $data = $request->validate(['form' => ['required', Rule::in(Vocab::notations('relation-form'))], 'confirmed' => ['nullable', 'boolean']]);
+        try {
+            $lost = $this->relations->changeForm($relation, $data['form'], $request->user(), (bool) ($data['confirmed'] ?? false));
+        } catch (InvalidArgumentException $e) {
+            return redirect()->route($route, $subject)->withErrors(['relations' => $e->getMessage()]);
+        }
+        if ($lost !== null) {
+            return view('relations.form', ['subject' => $subject, 'kind' => $kind, 'lost' => $lost,
+                'relation' => $this->relations->of($subject)->firstWhere('id', $relation->id)]);
+        }
+
+        return redirect()->route($route, $subject)->with('status', $data['form'] === 'direct' ? __('It is written as its direct property now.') : __('It is written as a described relation now.'));
+    }
+
     public function destroy(Request $request, string $kind, string $id, Relation $relation): RedirectResponse
     {
         [$subject, $route] = $this->subjectOf($request, $kind, $id, $relation);

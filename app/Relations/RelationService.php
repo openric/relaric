@@ -9,6 +9,14 @@
 // authoritative only when a person accepts it. Later assertions corroborate
 // or dispute a relation, or supersede an earlier one; none is ever changed,
 // so the history of who said what stays whole.
+//
+// A relation is always kept as an entity, and written in RiC-O as its direct property, with its own rico:Relation node
+// as well when it carries what the property cannot say. An editor may choose either form for it (#82, an idea from
+// FieldArchive, which has no licence, so no code of it is used): turned into its direct property, it gives up its
+// dates, certainty, state, role, source, description, evidence and context, after a warning that names each; turned
+// back into a described relation, it is written as its own node again and can be given them anew. A relation here
+// joins one entity to one other, so a relation that joins several agents, as FieldArchive's may, does not arise: each
+// pair is already a relation of its own.
 
 namespace App\Relations;
 
@@ -98,7 +106,17 @@ class RelationService
         DB::transaction(fn () => AuditLog::actingAs($actor, function () use ($relation, $values, $fields) {
             $relation->update($values);
             $this->setDates($relation, $fields);
+            $this->describedOnceSaid($relation);
         }));
+    }
+
+    /** A relation written as its direct property that is now given what the property cannot say becomes a described relation again (#82). */
+    private function describedOnceSaid(Relation $relation): void
+    {
+        if ($relation->form?->notation === 'direct' && $this->lostAsProperty($relation->fresh()) !== []) {
+            $relation->update(['form_id' => $this->concept(Vocab::BASE.'relation-form/described')->id]);
+            $relation->unsetRelation('form');
+        }
     }
 
     /** End the relation on a day (EDTF), keeping everything else said about it, as a move ends where a container was kept. */
@@ -117,6 +135,63 @@ class RelationService
             $relation->assertions()->get()->sortByDesc(fn (RelationAssertion $a) => [$a->asserted_at, $a->id])->each->delete();
             $relation->delete();
         }));
+    }
+
+    /**
+     * What the relation holds that its direct property cannot keep (#82), each named for the warning before it is
+     * turned into the property.
+     *
+     * @return list<string>
+     */
+    public function lostAsProperty(Relation $relation): array
+    {
+        $languages = Vocab::languages();
+        $relation->loadMissing('dates.property', 'certainty.labels', 'state.labels', 'role.labels', 'evidence');
+
+        return array_values(array_filter([
+            $relation->dates->isNotEmpty() ? __('its dates (:dates)', ['dates' => $relation->dates->map(fn ($d) => $d->normalized_value ?? $d->expressed)->filter()->join(', ')]) : null,
+            $relation->certainty ? __('its certainty (:value)', ['value' => mb_strtolower((string) $relation->certainty->label($languages))]) : null,
+            $relation->state ? __('its state (:value)', ['value' => mb_strtolower((string) $relation->state->label($languages))]) : null,
+            $relation->role ? __('the agent\'s role (:value)', ['value' => $relation->role->label($languages)]) : null,
+            $relation->source_of_information !== null ? __('its source of information') : null,
+            $relation->description !== null ? __('its description') : null,
+            $relation->evidence->isNotEmpty() ? trans_choice(':count unit of description given as its evidence|:count units of description given as its evidence', $relation->evidence->count(), ['count' => $relation->evidence->count()]) : null,
+            $relation->context_id !== null ? __('the entity it took place in') : null,
+        ]));
+    }
+
+    /**
+     * Write the relation as a described relation or as its direct property from now on (#82). Turning it into its
+     * property drops what lostAsProperty() names, so unless $confirmed that list comes back and nothing changes; null
+     * when it was done. Only an accepted relation becomes a property: a disputed one, or one waiting for review, would
+     * then read as fact. The assertions stay, so who said it is never lost.
+     *
+     * @return ?list<string>
+     */
+    public function changeForm(Relation $relation, string $form, User $actor, bool $confirmed = false): ?array
+    {
+        $concept = $this->concept(Vocab::BASE.'relation-form/'.$form);
+        if ($form === 'direct') {
+            if ($relation->standing() !== 'accepted') {
+                throw new InvalidArgumentException(__('Only an accepted relation is written as its direct property: one disputed or waiting for review stays a described relation, so that it is not read as fact.'));
+            }
+            if (($lost = $this->lostAsProperty($relation)) !== [] && ! $confirmed) {
+                return $lost;
+            }
+        }
+        DB::transaction(fn () => AuditLog::actingAs($actor, function () use ($relation, $form, $concept) {
+            if ($form === 'direct') {
+                $relation->evidence()->get()->each->delete();
+                $relation->dates()->get()->each->delete();
+                $relation->update(['role_id' => null, 'state_id' => null, 'certainty_id' => null, 'source_of_information' => null, 'description' => null, 'language' => null,
+                    'context_table' => null, 'context_id' => null]);
+            }
+            $relation->update(['form_id' => $concept->id]);
+        }));
+        $relation->unsetRelation('dates');
+        $relation->unsetRelation('evidence');
+
+        return null;
     }
 
     /**
@@ -146,9 +221,12 @@ class RelationService
 
     public function addEvidence(Relation $relation, RecordResource $record, ?User $actor = null): RelationEvidence
     {
-        return $this->guarded(fn () => AuditLog::actingAs($actor, fn () => RelationEvidence::create([
-            'institution_id' => $relation->institution_id, 'relation_id' => $relation->id, 'record_resource_id' => $record->id,
-        ])), 'that unit of description is already evidence of this relation');
+        return $this->guarded(fn () => AuditLog::actingAs($actor, function () use ($relation, $record) {
+            $evidence = RelationEvidence::create(['institution_id' => $relation->institution_id, 'relation_id' => $relation->id, 'record_resource_id' => $record->id]);
+            $this->describedOnceSaid($relation);
+
+            return $evidence;
+        }), 'that unit of description is already evidence of this relation');
     }
 
     public function removeEvidence(RelationEvidence $evidence, ?User $actor = null): void
@@ -166,7 +244,7 @@ class RelationService
     {
         $relations = Relation::where(fn ($q) => $q->where(['source_table' => $entity->getTable(), 'source_id' => $entity->getKey()])
             ->orWhere(fn ($q) => $q->where(['target_table' => $entity->getTable(), 'target_id' => $entity->getKey()])))
-            ->with('relationType.labels', 'role.labels', 'state.labels', 'certainty.labels', 'dates.property', 'evidence.record.names.nameType',
+            ->with('relationType.labels', 'form.labels', 'role.labels', 'state.labels', 'certainty.labels', 'dates.property', 'evidence.record.names.nameType',
                 'assertions.origin.labels', 'assertions.status', 'assertions.user', 'assertions.reviewer')
             ->orderBy('created_at')->get();
         $ends = [];

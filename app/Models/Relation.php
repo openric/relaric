@@ -18,7 +18,7 @@ use Illuminate\Database\Eloquent\Relations\BelongsTo;
 use Illuminate\Database\Eloquent\Relations\HasMany;
 
 #[Fillable(['institution_id', 'iri', 'relation_type_id', 'source_table', 'source_id', 'target_table', 'target_id', 'role_id',
-    'context_table', 'context_id', 'state_id', 'certainty_id', 'source_of_information', 'description', 'language'])]
+    'context_table', 'context_id', 'state_id', 'certainty_id', 'source_of_information', 'description', 'language', 'form_id'])]
 class Relation extends Model
 {
     use Audited, HasDates, HasUuids;
@@ -50,6 +50,12 @@ class Relation extends Model
     public function certainty(): BelongsTo
     {
         return $this->belongsTo(Concept::class, 'certainty_id');
+    }
+
+    /** How it is written in RiC-O, when someone chose (#82): a described relation or its direct property; null keeps the rule. */
+    public function form(): BelongsTo
+    {
+        return $this->belongsTo(Concept::class, 'form_id');
     }
 
     public function assertions(): HasMany

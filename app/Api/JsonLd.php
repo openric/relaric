@@ -626,7 +626,8 @@ class JsonLd
     /**
      * The relation as its own node (mapping section 8: "when date-scoping, certainty, or provenance are required"),
      * written from its source only: its class, both ends, its dates, certainty, the published units that are its
-     * evidence and the agent's role. Null when it carries none of these, as the property alone then says it all.
+     * evidence and the agent's role. Null when it carries none of these, as the property alone then says it all, unless
+     * an editor chose to describe it (#82); null always when an editor chose its direct property.
      */
     private function qualified(Model $source, Relation $relation, array $type): ?array
     {
@@ -648,7 +649,9 @@ class JsonLd
             'rico:isEvidencedBy' => $evidence ?: null,
             'openricx:relationHasAgentRole' => $relation->role ? ['@id' => $relation->role->iri] : null,
         ]) + $this->inferred($relation);
-        if ($qualifiers === []) {
+        // An editor may have chosen the form (#82): a direct property is never a node; a described relation always is.
+        $form = $relation->form?->notation;
+        if ($form === 'direct' || ($qualifiers === [] && $form !== 'described')) {
             return null;
         }
 

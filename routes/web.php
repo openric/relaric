@@ -1907,6 +1907,8 @@ Route::middleware(['auth', 'active'])->group(function () {
             Route::post('/', [RelationController::class, 'store'])->name('store');
             Route::post('/{relation}', [RelationController::class, 'update'])->name('update');
             Route::post('/{relation}/remove', [RelationController::class, 'destroy'])->name('destroy');
+            // #82: written as a described relation or as its direct property.
+            Route::post('/{relation}/form', [RelationController::class, 'form'])->name('form');
             Route::post('/{relation}/assertions', [RelationController::class, 'assert'])->name('assert');
             Route::post('/{relation}/assertions/{assertion}/review', [RelationController::class, 'review'])->name('review');
             Route::get('/{relation}/evidence', [RelationController::class, 'evidenceForm'])->name('evidence');
