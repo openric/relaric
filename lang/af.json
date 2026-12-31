@@ -7797,5 +7797,10 @@
     "belongs or belonged to the demographic group": "behoort of het behoort aan die demografiese groep",
     "is a family of the type": "is 'n familie van die tipe",
     "represents its content as": "stel sy inhoud voor as",
-    "is or was a mandate of the type": "is of was 'n mandaat van die tipe"
+    "is or was a mandate of the type": "is of was 'n mandaat van die tipe",
+    "The languages people may choose for the screens of RelaRiC and the public catalogue, in the order of the language menu. English is always offered and comes first; a string with no translation in a language is shown in English.": "Die tale wat mense vir die skerms van RelaRiC en die openbare katalogus mag kies, in die volgorde van die taalkieslys. Engels word altyd aangebied en kom eerste; teks sonder vertaling in 'n taal word in Engels gewys.",
+    "Choose the interface languages": "Kies die koppelvlaktale",
+    "Translated": "Vertaal",
+    "The languages are saved.": "Die tale is gestoor.",
+    "Always offered": "Altyd aangebied"
 }

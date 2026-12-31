@@ -4306,6 +4306,7 @@
     "DataCite did not take it: :error": "DataCite tidak menerimanya: :error",
     "Give the funding a title.": "Beri judul pada pendanaan.",
     "Name the funder.": "Sebutkan nama pemberi dana.",
+    ":template application for :project": "aplikasi :template untuk :project",
     "Give the application a title.": "Beri judul pada aplikasi.",
     "Give the call a title.": "Beri judul pada panggilan.",
     "Give the amount as a number, such as 250000.00.": "Isi jumlah sebagai angka, misalnya 250000.00.",
@@ -7182,6 +7183,7 @@
     "The demonstration account cannot be changed: it is the same for every visitor, and the demonstration is reset each night.": "Akun demonstrasi tidak dapat diubah: sama untuk setiap pengunjung, dan demonstrasi diatur ulang setiap malam.",
     "Demonstration": "Demo",
     "An administrator of the demonstration, whose changes are undone every second Sunday.": "Seorang administrator demonstrasi, yang perubahannya dibatalkan setiap Minggu kedua setiap bulan.",
+    ":count proposal waiting|:count proposals waiting": ":count usulan menunggu|:count usulan menunggu",
     "A number puts a link to this page in the footer of every page, the lowest first; leave it empty to keep the page out of the footer.": "Sebuah nomor menempatkan tautan ke halaman ini di footer setiap halaman, yang terkecil lebih dahulu; biarkan kosong untuk tidak menampilkan halaman di footer.",
     "About these records": "Tentang arsip ini",
     "Ask the institution that holds them how to consult them.": "Tanyakan kepada lembaga penyimpan arsip yang menyimpannya cara untuk mengonsultasikannya.",
@@ -7201,6 +7203,7 @@
     "The band at the top of the public catalogue's pages, behind white text, so choose a dark colour. Empty: the OpenRiC navy.": "Pita di bagian atas halaman katalog publik, di belakang teks putih, jadi pilih warna gelap. Kosong: warna biru tua OpenRiC.",
     "The catalogue": "Katalog",
     "Explore: :title": "Jelajahi: :title",
+    ":records units and :names names, places and events.": ":records satuan dan :names nama, tempat dan peristiwa.",
     "The description": "Deskripsi",
     "The RiC graph": "Graf RiC",
     "Search a person, place, event or title": "Cari orang, tempat, peristiwa, atau judul",
@@ -7789,5 +7792,10 @@
     "belongs or belonged to the demographic group": "termasuk atau pernah termasuk dalam kelompok demografis",
     "is a family of the type": "adalah keluarga dari tipe",
     "represents its content as": "merepresentasikan isinya sebagai",
-    "is or was a mandate of the type": "adalah atau pernah menjadi mandat dari tipe"
+    "is or was a mandate of the type": "adalah atau pernah menjadi mandat dari tipe",
+    "The languages people may choose for the screens of RelaRiC and the public catalogue, in the order of the language menu. English is always offered and comes first; a string with no translation in a language is shown in English.": "Bahasa yang dapat dipilih orang untuk layar RelaRiC dan katalog publik, sesuai urutan menu bahasa. Bahasa Inggris selalu tersedia dan berada di urutan pertama; string tanpa terjemahan dalam suatu bahasa ditampilkan dalam bahasa Inggris.",
+    "Choose the interface languages": "Pilih bahasa antarmuka",
+    "Translated": "Diterjemahkan",
+    "The languages are saved.": "Bahasa telah disimpan.",
+    "Always offered": "Selalu tersedia"
 }

@@ -617,6 +617,7 @@
     "No authority record matches.": "Δεν βρέθηκε καθιερωμένη εγγραφή.",
     "No authority records yet.": "Δεν υπάρχουν καθιερωμένες εγγραφές ακόμα.",
     "No changes recorded.": "Δεν καταγράφηκαν αλλαγές.",
+    "No concept matches.": "Δεν ταιριάζει κάποια ένοια.",
     "No concepts yet.": "Δεν υπάρχουν έννοιες ακόμα.",
     "No container has been kept here.": "Δεν έχει τηρηθεί κανένα δοχείο εδώ.",
     "No container matches.": "Δεν βρέθηκε δοχείο.",
@@ -2173,6 +2174,7 @@
     "City": "Πόλη",
     "Contact type": "Τύπος επαφής",
     "An accession is accepted only once an appraisal has been completed": "Μια Πρόσκτηση γίνεται δεκτή μόνο αφού ολοκληρωθεί μια Αξιολόγηση",
+    "Give the containers of accessions barcodes": "Δώστε βαρκώδεις στις συσκευασίες των προσκτήσεων",
     "Pass an accession's rights to the descriptions made from it": "Μεταβιβάστε τα δικαιώματα μιας πρόσκτησης στις περιγραφές που δημιουργήθηκαν από αυτήν",
     ":count criterion|:count criteria": ":count κριτήριο|:count κριτήρια",
     "It inherited :count right from the accession.|It inherited :count rights from the accession.": "Κληρονόμησε :count δικαίωμα από την πρόσκτηση.|Κληρονόμησε :count δικαιώματα από την πρόσκτηση.",
@@ -4306,6 +4308,7 @@
     "DataCite did not take it: :error": "Το DataCite δεν το δέχτηκε: :error",
     "Give the funding a title.": "Δώστε έναν τίτλο στη χρηματοδότηση.",
     "Name the funder.": "Ονομάστε τον χρηματοδότη.",
+    ":template application for :project": "Εφαρμογή :template για :project",
     "Give the application a title.": "Δώστε έναν τίτλο στην αίτηση.",
     "Give the call a title.": "Δώστε έναν τίτλο στη πρόσκληση.",
     "Give the amount as a number, such as 250000.00.": "Δώστε το ποσό ως αριθμό, όπως 250000.00.",
@@ -7088,6 +7091,7 @@
     "Reviewing AI output": "Έλεγχος εξόδων AI",
     "What a model proposes is a suggestion, never a fact. Before you accept it:": "Αυτό που προτείνει ένα μοντέλο είναι υπόθεση, ποτέ πραγματικό. Πριν το αποδεχτείτε:",
     "Check it against the record itself: the page, the photograph, the description.": "Ελέγξτε το με το ίδιο το τεκμήριο: τη σελίδα, τη φωτογραφία, την περιγραφή.",
+    "Do not accept a proposal because it looks right or because most are right: models are often confidently wrong, and the more you accept the less you look (automation bias).": "Μην αποδέχεστε μια πρόταση επειδή φαίνεται σωστή ή επειδή οι περισσότερες είναι σωστές: τα μοντέλα είναι συχνά με πεποίθηση λανθασμένα, και όσο περισσότερο αποδέχεστε τόσο λιγότερο ελέγχετε (μεροληψία αυτοματισμού).",
     "Reject what you cannot check. A rejected proposal costs nothing; a wrong value in a published record misleads every reader.": "Απορρίψτε ό,τι δεν μπορείτε να ελέγξετε. Μια απορριφθείσα πρόταση δεν κοστίζει τίποτα· μια λανθασμένη τιμή σε δημοσιευμένο τεκμήριο παραπλανά κάθε αναγνώστη.",
     "Personal information a model finds in a record is still personal information: the record's access and privacy rules apply to it.": "Προσωπικά στοιχεία που εντοπίζει ένα μοντέλο σε ένα τεκμήριο παραμένουν προσωπικά στοιχεία: οι κανόνες πρόσβασης και απορρήτου του τεκμηρίου ισχύουν γι' αυτά.",
     "If a model keeps getting something wrong, tell whoever manages the institution: they may record it as an incident or halt the system.": "Αν ένα μοντέλο συνεχίζει να κάνει λάθη, ειδοποιήστε όποιον διαχειρίζεται τον φορέα: μπορεί να το καταγράψει ως περιστατικό ή να παύσει το σύστημα.",
@@ -7788,5 +7792,10 @@
     "belongs or belonged to the demographic group": "ανήκει ή ανήκε στον δημογραφικό όμιλο",
     "is a family of the type": "είναι οικογένεια του τύπου",
     "represents its content as": "παρουσιάζει το περιεχόμενό του ως",
-    "is or was a mandate of the type": "είναι ή ήταν εντολή του τύπου"
+    "is or was a mandate of the type": "είναι ή ήταν εντολή του τύπου",
+    "The languages people may choose for the screens of RelaRiC and the public catalogue, in the order of the language menu. English is always offered and comes first; a string with no translation in a language is shown in English.": "Οι γλώσσες που οι χρήστες μπορούν να επιλέξουν για τις οθόνες του RelaRiC και του δημόσιου καταλόγου, με τη σειρά του μενού γλωσσών. Τα Αγγλικά προσφέρονται πάντα και έρχονται πρώτα; μια συμβολοσειρά χωρίς μετάφραση σε μια γλώσσα εμφανίζεται στα Αγγλικά.",
+    "Choose the interface languages": "Επιλέξτε τις γλώσσες της διεπαφής",
+    "Translated": "Μεταφρασμένο",
+    "The languages are saved.": "Οι γλώσσες αποθηκεύτηκαν.",
+    "Always offered": "Πάντα προσφέρεται"
 }

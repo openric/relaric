@@ -7750,6 +7750,7 @@
     "Add a representation type, such as text or sound": "Adicionar um tipo de representação, como texto ou som",
     "Creation and accumulation": "Produção e acumulação",
     "The demonstration does not connect to :host: on the demonstration, settings that reach other servers are kept but not used.": "A demonstração não se liga a :host: na demonstração, as configurações que chegam a outros servidores são guardadas mas não usadas.",
+    "The :module module will be removed in RelaRiC :release. It works until then; plan to take its work elsewhere before you upgrade. MODULES.md gives the reason.": "O módulo :module será removido no RelaRiC :release. Ele funciona até lá; planeie transferir o seu trabalho para outro local antes de atualizar. O MODULES.md explica o motivo.",
     "These texts in other languages": "Estes textos em outras línguas",
     "A visitor who chooses one of the interface languages below sees the heading, introduction, credits and footer text written for it; where one is empty, the text above is shown.": "Um visitante que escolha uma das línguas da interface abaixo vê o título, a introdução, os créditos e o texto do rodapé escritos para essa língua; quando um estiver vazio, é mostrado o texto acima.",
     "has or had holder": "tem ou tinha como detentor",
@@ -7796,5 +7797,10 @@
     "belongs or belonged to the demographic group": "pertence ou pertenceu ao grupo demográfico",
     "is a family of the type": "é uma família do tipo",
     "represents its content as": "representa o seu conteúdo como",
-    "is or was a mandate of the type": "é ou foi um mandato do tipo"
+    "is or was a mandate of the type": "é ou foi um mandato do tipo",
+    "The languages people may choose for the screens of RelaRiC and the public catalogue, in the order of the language menu. English is always offered and comes first; a string with no translation in a language is shown in English.": "Os idiomas que as pessoas podem escolher para as telas do RelaRiC e do catálogo público, por ordem do menu de idiomas. O inglês é sempre oferecido e vem primeiro; uma cadeia sem tradução num idioma é apresentada em inglês.",
+    "Choose the interface languages": "Escolher os idiomas da interface",
+    "Translated": "Traduzido",
+    "The languages are saved.": "Os idiomas foram salvos.",
+    "Always offered": "Sempre oferecido"
 }

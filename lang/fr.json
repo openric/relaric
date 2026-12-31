@@ -7750,6 +7750,7 @@
     "Add a representation type, such as text or sound": "Ajouter un type de représentation, tel que texte ou son",
     "Creation and accumulation": "Production et accumulation",
     "The demonstration does not connect to :host: on the demonstration, settings that reach other servers are kept but not used.": "La démonstration ne se connecte pas à :host : sur la démonstration, les réglages qui atteignent d’autres serveurs sont conservés mais pas utilisés.",
+    "The :module module will be removed in RelaRiC :release. It works until then; plan to take its work elsewhere before you upgrade. MODULES.md gives the reason.": "Le module :module sera retiré de RelaRiC :release. Il fonctionne encore jusqu'à cette version ; prévoyez de déplacer son travail ailleurs avant de mettre à niveau. MODULES.md en donne la raison.",
     "These texts in other languages": "Ces textes dans d'autres langues",
     "A visitor who chooses one of the interface languages below sees the heading, introduction, credits and footer text written for it; where one is empty, the text above is shown.": "Un visiteur qui choisit l'une des langues de l'interface ci-dessous voit le titre, l'introduction, les crédits et le texte du pied de page rédigés pour cette langue ; lorsqu'un champ est vide, le texte ci-dessus s'affiche.",
     "has or had holder": "est ou a été détenu par",
@@ -7796,5 +7797,10 @@
     "belongs or belonged to the demographic group": "appartient ou a appartenu au groupe démographique",
     "is a family of the type": "a pour type de famille",
     "represents its content as": "a pour type de représentation",
-    "is or was a mandate of the type": "a ou a eu pour type de mandat"
+    "is or was a mandate of the type": "a ou a eu pour type de mandat",
+    "The languages people may choose for the screens of RelaRiC and the public catalogue, in the order of the language menu. English is always offered and comes first; a string with no translation in a language is shown in English.": "Les langues que les utilisateurs peuvent choisir pour les interfaces de RelaRiC et du catalogue public, dans l'ordre du menu des langues. L'anglais est toujours proposé et apparaît en premier ; une chaîne sans traduction dans une langue est affichée en anglais.",
+    "Choose the interface languages": "Choisir les langues de l'interface",
+    "Translated": "Traduit",
+    "The languages are saved.": "Les langues sont sauvegardées.",
+    "Always offered": "Toujours proposée"
 }
