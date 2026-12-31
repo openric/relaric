@@ -7,6 +7,7 @@
 namespace App\Providers;
 
 use App\Access\AccessControl;
+use App\Exchange\Sources\Sources;
 use App\Federation\VocabularySync;
 use App\Jobs\IdentifyFormat;
 use App\Jobs\NormaliseFile;
@@ -82,6 +83,8 @@ class AppServiceProvider extends ServiceProvider
             $part::saved(fn ($model) => SearchIndex::mark((string) $model->subject_table, (string) $model->subject_id));
             $part::deleted(fn ($model) => SearchIndex::mark((string) $model->subject_table, (string) $model->subject_id));
         }
+        // The source of each statement an import writes, and a read-only source's guard (#83).
+        Sources::register();
         foreach (SearchIndex::KINDS as $kind) {
             $kind::saved(fn ($model) => SearchIndex::mark($model->getTable(), (string) $model->getKey()));
         }

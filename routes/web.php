@@ -72,6 +72,7 @@ use App\Http\Controllers\IiifController;
 use App\Http\Controllers\IiifValidationController;
 use App\Http\Controllers\IiifWorkspaceController;
 use App\Http\Controllers\ImportController;
+use App\Http\Controllers\ImportSourceController;
 use App\Http\Controllers\IngestController;
 use App\Http\Controllers\InstantiationController;
 use App\Http\Controllers\IntakeController;
@@ -922,6 +923,14 @@ Route::middleware(['auth', 'active'])->group(function () {
         Route::post('/{import}/mapping', [IngestController::class, 'saveMapping'])->name('mapping.save');
         Route::post('/{import}/undo', [IngestController::class, 'undo'])->name('undo');
         Route::get('/{import}/bag', [IngestController::class, 'bag'])->name('bag');
+    });
+
+    // Each source an institution imports from, kept apart, read-only here or not, and imported again whole (#83, Preview module sources).
+    Route::prefix('import-sources')->name('sources.')->group(function () {
+        Route::get('/', [ImportSourceController::class, 'index'])->name('index');
+        Route::get('/{source}', [ImportSourceController::class, 'show'])->whereUuid('source')->name('show');
+        Route::post('/{source}', [ImportSourceController::class, 'update'])->whereUuid('source')->name('update');
+        Route::post('/{source}/import', [ImportSourceController::class, 'reimport'])->whereUuid('source')->name('reimport');
     });
 
     // Authority records (ISAAR(CPF)); the controller checks the authority permissions and embargoes.

@@ -10,11 +10,11 @@
     @php($to = $name->usedDate('used-to')?->normalized_value)
     @php($summary = $name->nameType->label(\App\Support\Vocab::languages()).': '.$name->value.' ('.$name->language.', '.$name->state->label(\App\Support\Vocab::languages()).(($from || $to) ? ', used '.($from ?? '?').' to '.($to ?? '?') : '').')')
     @unless($canUpdate)
-        <p lang="{{ $name->language }}">{{ $summary }}</p>
+        <p lang="{{ $name->language }}">{{ $summary }} @include('sources._badge', ['statement' => $name, 'entity' => $subject])</p>
         @continue
     @endunless
     <details>
-        <summary><span lang="{{ $name->language }}">{{ $summary }}</span> <small lang="en">{{ __('- edit or remove') }}</small></summary>
+        <summary><span lang="{{ $name->language }}">{{ $summary }}</span> @include('sources._badge', ['statement' => $name, 'entity' => $subject]) <small lang="en">{{ __('- edit or remove') }}</small></summary>
         <form method="post" action="{{ route('names.update', [$kind, $subject->getKey(), $name]) }}">
             @csrf
             @include('description._name-fields', ['name' => $name, 'prefix' => 'n'.$loop->index, 'from' => $from, 'to' => $to])

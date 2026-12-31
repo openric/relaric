@@ -9,6 +9,7 @@
 namespace App\Http\Controllers;
 
 use App\Exchange\Import\ImportService;
+use App\Exchange\Sources\Sources;
 use App\Ingest\ColumnMapping;
 use App\Ingest\ImportBag;
 use App\Ingest\ImportUndo;
@@ -72,7 +73,8 @@ class IngestController extends Controller
     {
         $this->own($request, $import);
         try {
-            $done = app(ImportUndo::class)->run($import, $request->user());
+            // Undone as the import's own work, so a source kept read-only (#83) does not refuse it.
+            $done = Sources::during($import, fn () => app(ImportUndo::class)->run($import, $request->user()));
         } catch (InvalidArgumentException $e) {
             return back()->withErrors(['import' => $e->getMessage()]);
         }

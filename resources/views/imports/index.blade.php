@@ -4,7 +4,7 @@
 @section('content')
     <p><a href="{{ route('records.index') }}">{{ __('Archival descriptions') }}</a></p>
     <h1>{{ __('Import') }}</h1>
-    <p><a href="{{ route('imports.create') }}">{{ __('Import a file') }}</a></p>
+    <p><a href="{{ route('imports.create') }}">{{ __('Import a file') }}</a>@module('sources') · <a href="{{ route('sources.index') }}">{{ __('Sources') }}</a>@endmodule</p>
     @if($imports->isEmpty())
         <p>{{ __('No imports yet.') }}</p>
     @else

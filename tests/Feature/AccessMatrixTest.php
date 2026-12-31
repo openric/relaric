@@ -79,6 +79,7 @@ use App\Models\Feedback;
 use App\Models\FileFormat;
 use App\Models\FixityFailure;
 use App\Models\Import;
+use App\Models\ImportSource;
 use App\Models\Institution;
 use App\Models\InterfaceStringChange;
 use App\Models\InventoryEdition;
@@ -658,6 +659,8 @@ class AccessMatrixTest extends TestCase
 
             return [$system, $record->request, $record, app(DecisionRetention::class)->hold($admin, ['scope' => 'request', 'request' => $record->request_id, 'reason' => 'Inquiry'])];
         });
+        // #83: a source the institution imports from.
+        $make('import source', fn () => ImportSource::create(['institution_id' => $institution->id, 'name' => 'matrix']));
         // #85: a corrected SPARQL query kept for the institution, which only its own may forget.
         $make('sparql example', fn () => SparqlExample::create(['institution_id' => $institution->id, 'question' => 'Which record sets are there?',
             'query' => 'SELECT ?s WHERE { ?s a <https://www.ica.org/standards/RiC/ontology#RecordSet> }', 'created_by_id' => $admin->id]));

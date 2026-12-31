@@ -55,6 +55,7 @@
             ],
             'Import and export' => [
                 'imports.index' => [__('Import'), $mayImport, 'imports.*'],
+                'sources.index' => [__('Sources'), $mayImport && \App\Support\Modules::on('sources'), 'sources.*'],
                 'records.export-all' => [__('Export descriptions'), $user->mayAnywhere('read', 'description'), 'records.export-all'],
                 'offline-catalogues.index' => [__('Offline catalogues'), $user->hasPermission(\App\Support\Vocab::permission('make-offline-catalogues')), 'offline-catalogues.*'],
             ],

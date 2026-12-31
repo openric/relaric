@@ -2,6 +2,7 @@
 
 use App\Accounts\AccountException;
 use App\Api\Problem;
+use App\Exchange\Sources\SourceReadOnly;
 use App\Http\Middleware\ContentSecurityPolicy;
 use App\Http\Middleware\EnsureAccountActive;
 use App\Http\Middleware\NoStoreWhenSignedIn;
@@ -51,6 +52,9 @@ return Application::configure(basePath: dirname(__DIR__))
         // A refusal of the account rules (the demonstration account among them) goes back to the form with its reason.
         $exceptions->render(fn (AccountException $e, Request $request) => $request->is('api/*') || $request->expectsJson()
             ? null : back()->withInput($request->except('password', 'password_confirmation', 'current_password'))->withErrors(['account' => $e->getMessage()]));
+        // A statement of a source kept read-only here (#83) goes back to the form with the reason; through the API, 409.
+        $exceptions->render(fn (SourceReadOnly $e, Request $request) => $request->is('api/*') || $request->expectsJson()
+            ? response()->json(['message' => $e->getMessage()], 409) : back()->withInput()->withErrors(['source' => $e->getMessage()]));
         // The OpenRiC API answers every error as RFC 7807 problem details (Core Discovery 0.6.0, section 4).
         $exceptions->render(function (Throwable $e, Request $request) {
             if (! $request->is('api/ric/*') && ! $request->is('api/ric')) {

@@ -42,6 +42,8 @@ final class Modules
         'listen' => ['records.listen.*', 'discover.records.listen.*', 'ai.voices', 'ai.voices.save'],
         // Questions in words written as SPARQL that learn from corrected queries (openric/relaric#85): Preview in 2.0.0, and needs the AI gateway.
         'sparql-questions' => ['sparql-questions.*'],
+        // Each import kept apart as a source, with the source of each statement and a read-only choice (openric/relaric#83): Preview in 2.0.0.
+        'sources' => ['sources.*'],
     ];
 
     /**

@@ -4,11 +4,11 @@
 @forelse($subject->dates as $date)
     @php($summary = $date->property->label(\App\Support\Vocab::languages()).': '.$date->display().($date->expressed && $date->normalized_value ? ' ('.$date->normalized_value.')' : '').($date->dateType ? ', '.$date->dateType->label(\App\Support\Vocab::languages()) : ''))
     @unless($canUpdate)
-        <p>{{ $summary }} @include('description._ric', ['term' => $date->property])</p>
+        <p>{{ $summary }} @include('description._ric', ['term' => $date->property]) @include('sources._badge', ['statement' => $date, 'entity' => $subject])</p>
         @continue
     @endunless
     <details>
-        <summary>{{ $summary }} @include('description._ric', ['term' => $date->property, 'plain' => true]) <small lang="en">{{ __('- edit or remove') }}</small></summary>
+        <summary>{{ $summary }} @include('description._ric', ['term' => $date->property, 'plain' => true]) @include('sources._badge', ['statement' => $date, 'entity' => $subject]) <small lang="en">{{ __('- edit or remove') }}</small></summary>
         <form method="post" action="{{ route('dates.update', [$kind, $subject->getKey(), $date]) }}">
             @csrf
             @include('description._date-fields', ['date' => $date, 'prefix' => 'd'.$loop->index])

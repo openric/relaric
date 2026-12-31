@@ -1,0 +1,4 @@
+{{-- RelaRiC - the source of a statement an import wrote (openric/relaric#83). Needs $statement and $entity. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
+@if(\App\Support\Modules::on('sources') && auth()->check() && ! request()->routeIs('discover.*') && ($sourceBadge = \App\Exchange\Sources\Sources::badge($statement, $entity)))
+<small class="source-badge" title="{{ __('Imported from :source on :date', ['source' => $sourceBadge->source, 'date' => $sourceBadge->committed_at ? \Illuminate\Support\Carbon::parse($sourceBadge->committed_at)->timezone(config('workspace.timezone'))->format('Y-m-d') : '?']) }}" style="border: 1px solid currentColor; border-radius: .3rem; padding: 0 .3rem">{{ __('Source: :source', ['source' => $sourceBadge->source]) }}@if($sourceBadge->changed_here_at), {{ __('changed here') }}@endif</small>
+@endif

@@ -5,11 +5,11 @@
 @forelse($subject->identifiers as $identifier)
     @php($summary = $identifier->identifierType->label(\App\Support\Vocab::languages()).': '.$identifier->value)
     @unless($canUpdate)
-        <p>{{ $summary }}</p>
+        <p>{{ $summary }} @include('sources._badge', ['statement' => $identifier, 'entity' => $subject])</p>
         @continue
     @endunless
     <details>
-        <summary>{{ $summary }} <small lang="en">{{ __('- edit or remove') }}</small></summary>
+        <summary>{{ $summary }} @include('sources._badge', ['statement' => $identifier, 'entity' => $subject]) <small lang="en">{{ __('- edit or remove') }}</small></summary>
         <form method="post" action="{{ route('identifiers.update', [$kind, $subject->getKey(), $identifier]) }}">
             @csrf
             @include('description._identifier-fields', ['identifier' => $identifier, 'prefix' => 'i'.$loop->index])

@@ -19,10 +19,10 @@
             @foreach($values as $value)
                 @if($codeKind = \App\Description\Elements::codeKind($element->notation))
                     <p style="margin: .2rem 0">{{ \App\Description\IsoCodes::names($codeKind, $value->value) }}</p>
-                    <p style="margin: 0 0 .6rem"><small>{{ $value->value }}, {{ $value->state->label(\App\Support\Vocab::languages()) }}</small></p>
+                    <p style="margin: 0 0 .6rem"><small>{{ $value->value }}, {{ $value->state->label(\App\Support\Vocab::languages()) }}</small> @include('sources._badge', ['statement' => $value, 'entity' => $subject])</p>
                 @else
                 @include('description._long', ['value' => $value, 'style' => 'margin: .2rem 0'])
-                <p style="margin: 0 0 .6rem"><small>{{ $value->language }}, {{ __($value->is_original ? 'original' : 'translation') }}, {{ $value->state->label(\App\Support\Vocab::languages()) }}</small></p>
+                <p style="margin: 0 0 .6rem"><small>{{ $value->language }}, {{ __($value->is_original ? 'original' : 'translation') }}, {{ $value->state->label(\App\Support\Vocab::languages()) }}</small> @include('sources._badge', ['statement' => $value, 'entity' => $subject])</p>
                 @endif
             @endforeach
         @endforeach

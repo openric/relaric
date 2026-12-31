@@ -41,6 +41,7 @@ use App\Description\RepositoryService;
 use App\Description\RuleService;
 use App\Description\StorageService;
 use App\Exchange\Ead;
+use App\Exchange\Sources\Sources;
 use App\Ingest\IngestFile;
 use App\Models\Activity;
 use App\Models\Agent;
@@ -170,6 +171,12 @@ class ImportService
 
     /** Read the file and import it; a dry run rolls everything back. The report is stored on the import. */
     public function run(Import $import, bool $commit): Report
+    {
+        // Every name, value, date, identifier and relation written is recorded as from the import's source (#83).
+        return Sources::during($import, fn () => $this->read($import, $commit));
+    }
+
+    private function read(Import $import, bool $commit): Report
     {
         $this->import = $import;
         $this->user = $import->user;
