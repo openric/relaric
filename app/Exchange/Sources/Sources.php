@@ -147,7 +147,9 @@ class Sources
     /** The source's committed imports, the latest first. */
     public function imports(ImportSource $source)
     {
-        return Import::where(['institution_id' => $source->institution_id, 'source' => $source->name])->whereNotNull('committed_at')->latest('committed_at');
+        return Import::where(['institution_id' => $source->institution_id, 'source' => $source->name])->whereNotNull('committed_at')
+            // Two imports committed in the same second (as in a fast test) are told apart by their time-ordered ids.
+            ->latest('committed_at')->latest('id');
     }
 
     /**
