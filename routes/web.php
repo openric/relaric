@@ -1788,6 +1788,9 @@ Route::middleware(['auth', 'active'])->group(function () {
             Route::post('/scan', [DuplicateController::class, 'scan'])->name('scan');
             Route::post('/rules', [DuplicateController::class, 'saveRule'])->name('rules.store');
             Route::post('/rules/{rule}', [DuplicateController::class, 'saveRule'])->name('rules.update');
+            // #84: what a changed or new rule would propose, and how many earlier decisions it reproduces, before it is saved.
+            Route::post('/rules/preview', [DuplicateController::class, 'previewRule'])->name('rules.preview-new');
+            Route::post('/rules/{rule}/preview', [DuplicateController::class, 'previewRule'])->name('rules.preview');
             Route::get('/{pair}', [DuplicateController::class, 'show'])->name('show');
             Route::post('/{pair}/{step}', [DuplicateController::class, 'step'])->whereIn('step', ['dismiss', 'confirm', 'merge'])->name('step');
         });

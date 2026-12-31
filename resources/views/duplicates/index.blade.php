@@ -18,7 +18,8 @@
     <h2>{{ __('Rules') }}</h2>
     @foreach($rules as $r)
         <details><summary>{{ $r->name }} · {{ $r->ruleType->label($lang) }} · {{ number_format($r->threshold * 100) }}%@if($r->repository) · {{ \App\Relations\EntityKinds::label($r->repository) }}@endif @unless($r->is_enabled) · <strong>{{ __('off') }}</strong>@endunless</summary>
-            <form method="post" action="{{ route('duplicates.rules.update', $r) }}">@csrf @include('duplicates._rule-fields', ['r' => $r, 'x' => 'r'.$loop->index])<button type="submit">{{ __('Save') }}</button></form></details>
+            <form method="post" action="{{ route('duplicates.rules.update', $r) }}">@csrf @include('duplicates._rule-fields', ['r' => $r, 'x' => 'r'.$loop->index])<button type="submit">{{ __('Save') }}</button> <button type="submit" formaction="{{ route('duplicates.rules.preview', $r) }}">{{ __('Preview the change') }}</button></form></details>
     @endforeach
-    <details><summary>{{ __('Add a rule') }}</summary><form method="post" action="{{ route('duplicates.rules.store') }}">@csrf @include('duplicates._rule-fields', ['r' => null, 'x' => 'rn'])<button type="submit">{{ __('Add') }}</button></form></details>
+    <details><summary>{{ __('Add a rule') }}</summary><form method="post" action="{{ route('duplicates.rules.store') }}">@csrf @include('duplicates._rule-fields', ['r' => null, 'x' => 'rn'])<button type="submit">{{ __('Add') }}</button> <button type="submit" formaction="{{ route('duplicates.rules.preview-new') }}">{{ __('Preview the change') }}</button></form></details>
+    <p class="meta">{{ __('Preview the change shows, before anything is saved, which pairs the rules would propose then that they do not now, and the other way round, and how many of the earlier decisions to confirm, merge or dismiss a pair the rules reproduce now and would reproduce then.') }}</p>
 @endsection

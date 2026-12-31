@@ -15,6 +15,8 @@
 // The other unit is then deleted as a merge: its IRI answers that it was merged into the unit kept (ADR 0013), as a
 // merged agent's does. A declared record is not merged away. Changed: Heratio compared titles across the catalogue;
 // here within each repository, where a duplicate is made.
+// A change to a rule, or a new one, can be previewed before it is saved (#84, an idea from FieldArchive, which has no
+// licence, so no code of it is used): the pairs proposed now and then, and how many earlier decisions each reproduces.
 
 namespace App\Dedupe;
 
@@ -71,17 +73,40 @@ class Duplicates
 
     public function saveRule(string $institutionId, array $data, ?DuplicateRule $rule = null): DuplicateRule
     {
-        $threshold = (float) ($data['threshold'] ?? 0.8);
-        ($threshold > 0 && $threshold <= 1) || throw new InvalidArgumentException(__('A threshold is more than 0 and at most 1.'));
-        $fields = ['name' => trim((string) ($data['name'] ?? '')) ?: throw new InvalidArgumentException(__('Name the rule.')),
-            'rule_type_id' => $this->concept('duplicate-rule-type', (string) ($data['rule_type'] ?? '')), 'threshold' => $threshold,
-            'repository_id' => ($data['repository_id'] ?? '') ?: null, 'is_enabled' => ! empty($data['is_enabled']), 'priority' => (int) ($data['priority'] ?? 100)];
+        $fields = $this->fields($data);
 
         return $rule ? tap($rule)->update($fields) : DuplicateRule::create($fields + ['institution_id' => $institutionId]);
     }
 
+    /** A rule's fields from the form, checked. */
+    private function fields(array $data): array
+    {
+        $threshold = (float) ($data['threshold'] ?? 0.8);
+        ($threshold > 0 && $threshold <= 1) || throw new InvalidArgumentException(__('A threshold is more than 0 and at most 1.'));
+
+        return ['name' => trim((string) ($data['name'] ?? '')) ?: throw new InvalidArgumentException(__('Name the rule.')),
+            'rule_type_id' => $this->concept('duplicate-rule-type', (string) ($data['rule_type'] ?? '')), 'threshold' => $threshold,
+            'repository_id' => ($data['repository_id'] ?? '') ?: null, 'is_enabled' => ! empty($data['is_enabled']), 'priority' => (int) ($data['priority'] ?? 100)];
+    }
+
     /** Run every enabled rule; the pairs found that were not found before. */
     public function scan(string $institutionId): int
+    {
+        $found = 0;
+        foreach ($this->find($institutionId, $this->rules($institutionId)) as [$a, $b, $score, $type, $details]) {
+            $found += $this->record($institutionId, $a, $b, $score, $type, $details) ? 1 : 0;
+        }
+
+        return $found;
+    }
+
+    /**
+     * Every pair the enabled rules among $rules find now, keeping nothing: the scan, and the preview of changed rules
+     * (#84). A pair found by more than one rule is given by the first, in the order of the rules.
+     *
+     * @return array<string, array{0: string, 1: string, 2: float, 3: Concept, 4: array}> keyed "a|b", a before b
+     */
+    public function find(string $institutionId, Collection $rules): array
     {
         $records = RecordResource::where('institution_id', $institutionId)->whereNull('deleted_at')->with('names.nameType', 'identifiers.identifierType', 'dates.property')->get();
         // A unit's repository is its own, or its nearest ancestor's.
@@ -95,15 +120,59 @@ class Duplicates
 
             return $repositoryOf[$r->id];
         };
-        $found = 0;
-        foreach ($this->rules($institutionId)->where('is_enabled', true) as $rule) {
+        $found = [];
+        foreach ($rules->where('is_enabled', true) as $rule) {
             $scope = $records->filter(fn ($r) => $rule->repository_id === null || $top($r) === $rule->repository_id);
             foreach ($this->pairs($rule, $scope, $top) as [$a, $b, $score, $details]) {
-                $found += $this->record($institutionId, $a, $b, $score, $rule->ruleType, $details) ? 1 : 0;
+                [$a, $b] = strcmp($a, $b) < 0 ? [$a, $b] : [$b, $a];
+                $found[$a.'|'.$b] ??= [$a, $b, $score, $rule->ruleType, $details];
             }
         }
 
         return $found;
+    }
+
+    /**
+     * What changing one rule, or adding one, would do, before it is saved (#84, an idea from FieldArchive): the pairs the
+     * rules find now and would find then, and how many of the archivists' earlier decisions each reproduces. A pair
+     * confirmed or merged is reproduced when it is still found; a pair dismissed, when it is no longer found. A pair one
+     * of whose units has since been merged away or deleted cannot be found by any rule, so it is counted apart.
+     *
+     * @return array{now: int, then: int, added: list<array{0: string, 1: string, 2: float, 3: Concept}>, dropped: list<array{0: string, 1: string, 2: float, 3: Concept}>,
+     *     accepted: array{total: int, now: int, then: int}, rejected: array{total: int, now: int, then: int}, unverifiable: int, changed: list<array{pair: DuplicateDetection, now: bool, then: bool}>}
+     */
+    public function preview(string $institutionId, array $data, ?DuplicateRule $rule = null): array
+    {
+        $current = $this->rules($institutionId);
+        $proposed = $rule ? $rule->replicate() : new DuplicateRule(['institution_id' => $institutionId]);
+        $proposed->forceFill($this->fields($data));
+        $proposed->setRelation('ruleType', Concept::find($proposed->rule_type_id));
+        $then = $current->reject(fn ($r) => $rule && $r->id === $rule->id)->push($proposed)->sortByDesc('priority')->values();
+        [$foundNow, $foundThen] = [$this->find($institutionId, $current), $this->find($institutionId, $then)];
+        $out = ['now' => count($foundNow), 'then' => count($foundThen), 'added' => array_values(array_diff_key($foundThen, $foundNow)),
+            'dropped' => array_values(array_diff_key($foundNow, $foundThen)), 'accepted' => ['total' => 0, 'now' => 0, 'then' => 0],
+            'rejected' => ['total' => 0, 'now' => 0, 'then' => 0], 'unverifiable' => 0, 'changed' => []];
+        $decided = DuplicateDetection::where('institution_id', $institutionId)->whereNotNull('reviewed_at')
+            ->whereHas('status', fn ($q) => $q->whereIn('notation', ['confirmed', 'merged', 'dismissed']))->with('status', 'recordA', 'recordB')->get();
+        foreach ($decided as $pair) {
+            if (! $pair->recordA || ! $pair->recordB || $pair->recordA->deleted_at || $pair->recordB->deleted_at) {
+                $out['unverifiable']++;
+
+                continue;
+            }
+            $key = $pair->record_a_id.'|'.$pair->record_b_id;
+            $side = $pair->status->notation === 'dismissed' ? 'rejected' : 'accepted';
+            // A decision is reproduced by settings that would propose the pair again when it was accepted, and not when it was rejected.
+            [$now, $thenToo] = [isset($foundNow[$key]) === ($side === 'accepted'), isset($foundThen[$key]) === ($side === 'accepted')];
+            $out[$side]['total']++;
+            $out[$side]['now'] += $now ? 1 : 0;
+            $out[$side]['then'] += $thenToo ? 1 : 0;
+            if ($now !== $thenToo) {
+                $out['changed'][] = ['pair' => $pair, 'now' => $now, 'then' => $thenToo];
+            }
+        }
+
+        return $out;
     }
 
     /** @return iterable<array{0: string, 1: string, 2: float, 3: array}> */

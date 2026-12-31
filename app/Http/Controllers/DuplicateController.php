@@ -1,7 +1,8 @@
 <?php
 
 // RelaRiC - duplicate archival descriptions: the queue, two compared side by side, dismissing, confirming
-// and merging, the rules and a scan (roadmap phase 22b), after Heratio's ahg-dedupe DedupeController.
+// and merging, the rules and a scan (roadmap phase 22b), after Heratio's ahg-dedupe DedupeController; and the preview of a
+// changed rule against the pairs found and the decisions made (#84).
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
@@ -11,6 +12,7 @@ use App\Dedupe\Duplicates;
 use App\Models\Concept;
 use App\Models\DuplicateDetection;
 use App\Models\DuplicateRule;
+use App\Models\RecordResource;
 use App\Models\Repository;
 use App\Relations\EntityKinds;
 use App\Support\Vocab;
@@ -80,6 +82,25 @@ class DuplicateController extends Controller
         }
 
         return back()->with('status', __('Saved.'));
+    }
+
+    /** What the changed or new rule would propose, and how many earlier decisions it reproduces, before it is saved (#84). */
+    public function previewRule(Request $request, ?DuplicateRule $rule = null): View|RedirectResponse
+    {
+        $institutionId = $request->user()->institution_id;
+        abort_if($rule && $rule->institution_id !== $institutionId, 404);
+        try {
+            $preview = $this->duplicates->preview($institutionId, $request->all(), $rule);
+        } catch (InvalidArgumentException $e) {
+            return back()->withInput()->withErrors(['duplicates' => $e->getMessage()]);
+        }
+        $ids = collect([...$preview['added'], ...$preview['dropped']])->flatMap(fn ($p) => [$p[0], $p[1]])->unique();
+        $units = RecordResource::whereIn('id', $ids)->with('names.nameType')->get()->keyBy('id');
+        $readable = fn (array $p) => isset($units[$p[0]], $units[$p[1]]) && EntityKinds::readable($request->user(), $units[$p[0]]) && EntityKinds::readable($request->user(), $units[$p[1]]);
+
+        return view('duplicates.preview', ['preview' => $preview, 'rule' => $rule, 'data' => $request->only(['name', 'rule_type', 'threshold', 'repository_id', 'is_enabled', 'priority']),
+            'units' => $units, 'added' => collect($preview['added'])->filter($readable)->take(50), 'dropped' => collect($preview['dropped'])->filter($readable)->take(50),
+            'ruleType' => Concept::where('iri', Vocab::BASE.'duplicate-rule-type/'.$request->input('rule_type'))->first()]);
     }
 
     private function own(Request $request, DuplicateDetection $pair): void

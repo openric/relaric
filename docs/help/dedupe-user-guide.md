@@ -27,6 +27,21 @@ A rule says how to look for duplicates. Each has a kind:
 
 Give each rule a threshold between 0 and 1 where it uses one, switch it on or off, and limit it to one repository if you like.
 
+## Previewing a change to the rules
+
+A small change to a threshold can bring in hundreds of new pairs, or quietly stop finding the duplicates the team has been merging. So before saving a changed rule, or a new one, choose **Preview the change** instead of **Save** or **Add**. Nothing is saved. The preview runs the rules twice over the catalogue as it is now, once as they are and once with your change, and shows:
+
+| Part | What it tells you |
+|---|---|
+| Pairs proposed | How many pairs the rules find now and would find with the change, how many would be found only with the change, and how many would no longer be found |
+| Earlier decisions reproduced | Of the pairs someone confirmed or merged, how many the rules still find; of the pairs someone dismissed, how many the rules no longer find. Each is given for the rules now and with the change, so you can see whether the change agrees better or worse with what archivists decided |
+| Decisions the change would no longer reproduce, or would now reproduce | Each such pair, linked, so you can look at it again |
+| Found only with the change, No longer found with the change | Up to 50 of each, with their score and the rule that found them |
+
+A decision whose pair can no longer be found by any rule, because one of its two units was merged away or deleted since, cannot be checked; the preview says how many there are and leaves them out of the counts.
+
+If you like what you see, **Save the change** saves the rule exactly as previewed. **Leave it as it is** goes back without saving. The idea comes from FieldArchive, a RiC-O data-entry tool; none of its code is used.
+
 ## Looking for duplicates
 
 **Look for duplicates now** runs every rule that is on across the catalogue and says how many pairs it found that were not found before. Each pair is listed with its score, the rule that found it, and why.
