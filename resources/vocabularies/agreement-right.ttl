@@ -18,104 +18,104 @@ v: a skos:ConceptScheme ;
 v:replicate a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Replicate"@en, "Repliseer"@af, "Replicar"@es, "Dupliquer"@fr, "Replicar"@pt, "Vervielfältigen"@de, "Repliceer"@nl ;
+    skos:prefLabel "Replicate"@en, "Repliseer"@af, "Replicar"@es, "Dupliquer"@fr, "Replicar"@pt, "Vervielfältigen"@de, "Repliceer"@nl, "Replikasi"@id ;
     skos:scopeNote "Not a RiC-O term: a right of the donor agreement, as Heratio keeps it; the PREMIS act replicate."@en ;
     skos:definition "Make exact copies, such as for preservation."@en .
 
 v:migrate a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Migrate"@en, "Migreer"@af, "Migrar"@es, "Migrer"@fr, "Migrar"@pt, "Migrieren"@de, "Migreer"@nl ;
+    skos:prefLabel "Migrate"@en, "Migreer"@af, "Migrar"@es, "Migrer"@fr, "Migrar"@pt, "Migrieren"@de, "Migreer"@nl, "Migrasi"@id ;
     skos:scopeNote "Not a RiC-O term: a right of the donor agreement, as Heratio keeps it; the PREMIS act migrate."@en ;
     skos:definition "Change the material to another format."@en .
 
 v:modify a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Modify"@en, "Wysig"@af, "Modificar"@es, "Modifier"@fr, "Modificar"@pt, "Verändern"@de, "Wijzig"@nl ;
+    skos:prefLabel "Modify"@en, "Wysig"@af, "Modificar"@es, "Modifier"@fr, "Modificar"@pt, "Verändern"@de, "Wijzig"@nl, "Modifikasi"@id ;
     skos:scopeNote "Not a RiC-O term: a right of the donor agreement, as Heratio keeps it; the PREMIS act modify."@en ;
     skos:definition "Change the content of the material."@en .
 
 v:use a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Use"@en, "Gebruik"@af, "Usar"@es, "Utiliser"@fr, "Utilizar"@pt, "Nutzen"@de, "Gebruik"@nl ;
+    skos:prefLabel "Use"@en, "Gebruik"@af, "Usar"@es, "Utiliser"@fr, "Utilizar"@pt, "Nutzen"@de, "Gebruik"@nl, "Penggunaan"@id ;
     skos:scopeNote "Not a RiC-O term: a right of the donor agreement, as Heratio keeps it; the PREMIS act use."@en ;
     skos:definition "Use the material."@en .
 
 v:disseminate a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Disseminate"@en, "Versprei"@af, "Difundir"@es, "Diffuser"@fr, "Divulgar"@pt, "Verbreiten"@de, "Verspreid"@nl ;
+    skos:prefLabel "Disseminate"@en, "Versprei"@af, "Difundir"@es, "Diffuser"@fr, "Divulgar"@pt, "Verbreiten"@de, "Verspreid"@nl, "Diseminasi"@id ;
     skos:scopeNote "Not a RiC-O term: a right of the donor agreement, as Heratio keeps it; the PREMIS act disseminate."@en ;
     skos:definition "Give copies to others."@en .
 
 v:delete a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Delete"@en, "Vee uit"@af, "Borrar"@es, "Supprimer"@fr, "Apagar"@pt, "Löschen"@de, "Verwijderen"@nl ;
+    skos:prefLabel "Delete"@en, "Vee uit"@af, "Borrar"@es, "Supprimer"@fr, "Apagar"@pt, "Löschen"@de, "Verwijderen"@nl, "Penghapusan"@id ;
     skos:scopeNote "Not a RiC-O term: a right of the donor agreement, as Heratio keeps it; the PREMIS act delete."@en ;
     skos:definition "Remove the material."@en .
 
 v:display a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Display"@en, "Vertoning"@af, "Mostrar"@es, "Afficher"@fr, "Exibir"@pt, "Anzeigen"@de, "Geef weer"@nl ;
+    skos:prefLabel "Display"@en, "Vertoning"@af, "Mostrar"@es, "Afficher"@fr, "Exibir"@pt, "Anzeigen"@de, "Geef weer"@nl, "Penampilan"@id ;
     skos:scopeNote "Not a RiC-O term: a right of the donor agreement, as Heratio keeps it; the PREMIS act render."@en ;
     skos:definition "Show or play the material."@en .
 
 v:publish a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Publish"@en, "Publiseer"@af, "Publicar"@es, "Publier"@fr, "Publicar"@pt, "Veröffentlichen"@de, "Publiceer"@nl ;
+    skos:prefLabel "Publish"@en, "Publiseer"@af, "Publicar"@es, "Publier"@fr, "Publicar"@pt, "Veröffentlichen"@de, "Publiceer"@nl, "Publikasi"@id ;
     skos:scopeNote "Not a RiC-O term: a right of the donor agreement, as Heratio keeps it; no PREMIS act."@en ;
     skos:definition "Publish the material."@en .
 
 v:digitise a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Digitise"@en, "Digitaliseer"@af, "Digitalizar"@es, "Numériser"@fr, "Digitalizar"@pt, "Digitalisieren"@de, "Digitaliseer"@nl ;
+    skos:prefLabel "Digitise"@en, "Digitaliseer"@af, "Digitalizar"@es, "Numériser"@fr, "Digitalizar"@pt, "Digitalisieren"@de, "Digitaliseer"@nl, "Digitalisasi"@id ;
     skos:scopeNote "Not a RiC-O term: a right of the donor agreement, as Heratio keeps it; no PREMIS act."@en ;
     skos:definition "Make digital copies of physical material."@en .
 
 v:reproduce a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Reproduce"@en, "Reproduseer"@af, "Reproducir"@es, "Reproduire"@fr, "Reproduzir"@pt, "Reproduzieren"@de, "Reproduceer"@nl ;
+    skos:prefLabel "Reproduce"@en, "Reproduseer"@af, "Reproducir"@es, "Reproduire"@fr, "Reproduzir"@pt, "Reproduzieren"@de, "Reproduceer"@nl, "Reproduksi"@id ;
     skos:scopeNote "Not a RiC-O term: a right of the donor agreement, as Heratio keeps it; no PREMIS act."@en ;
     skos:definition "Make copies for others, such as for researchers."@en .
 
 v:loan a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Loan"@en, "Leen uit"@af, "Préstamo"@es, "Prêter"@fr, "Emprestar"@pt, "Ausleihen"@de, "Uitleen"@nl ;
+    skos:prefLabel "Loan"@en, "Leen uit"@af, "Préstamo"@es, "Prêter"@fr, "Emprestar"@pt, "Ausleihen"@de, "Uitleen"@nl, "Peminjaman"@id ;
     skos:scopeNote "Not a RiC-O term: a right of the donor agreement, as Heratio keeps it; no PREMIS act."@en ;
     skos:definition "Lend the material to another institution."@en .
 
 v:exhibit a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Exhibit"@en, "Stal uit"@af, "Exponer"@es, "Exposer"@fr, "Expor"@pt, "Ausstellen"@de, "Tentoonstel"@nl ;
+    skos:prefLabel "Exhibit"@en, "Stal uit"@af, "Exponer"@es, "Exposer"@fr, "Expor"@pt, "Ausstellen"@de, "Tentoonstel"@nl, "Pameran"@id ;
     skos:scopeNote "Not a RiC-O term: a right of the donor agreement, as Heratio keeps it; no PREMIS act."@en ;
     skos:definition "Show the material in an exhibition."@en .
 
 v:broadcast a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Broadcast"@en, "Saai uit"@af, "Difundir por radiodifusión"@es, "Diffuser"@fr, "Transmitir"@pt, "Übertragen"@de, "Uitzend"@nl ;
+    skos:prefLabel "Broadcast"@en, "Saai uit"@af, "Difundir por radiodifusión"@es, "Diffuser"@fr, "Transmitir"@pt, "Übertragen"@de, "Uitzend"@nl, "Penyiaran"@id ;
     skos:scopeNote "Not a RiC-O term: a right of the donor agreement, as Heratio keeps it; no PREMIS act."@en ;
     skos:definition "Broadcast the material."@en .
 
 v:commercial-use a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Commercial use"@en, "Kommersiële gebruik"@af, "Uso comercial"@es, "Usage commercial"@fr, "Uso comercial"@pt, "Kommerzielle Nutzung"@de, "Commercieel gebruik"@nl ;
+    skos:prefLabel "Commercial use"@en, "Kommersiële gebruik"@af, "Uso comercial"@es, "Usage commercial"@fr, "Uso comercial"@pt, "Kommerzielle Nutzung"@de, "Commercieel gebruik"@nl, "Penggunaan komersial"@id ;
     skos:scopeNote "Not a RiC-O term: a right of the donor agreement, as Heratio keeps it; no PREMIS act."@en ;
     skos:definition "Use the material for gain."@en .
 
 v:derivative-works a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Derivative works"@en, "Afgeleide werke"@af, "Obras derivadas"@es, "Œuvres dérivées"@fr, "Obras derivadas"@pt, "Bearbeitungen"@de, "Bewerkingen"@nl ;
+    skos:prefLabel "Derivative works"@en, "Afgeleide werke"@af, "Obras derivadas"@es, "Œuvres dérivées"@fr, "Obras derivadas"@pt, "Bearbeitungen"@de, "Bewerkingen"@nl, "Karya turunan"@id ;
     skos:scopeNote "Not a RiC-O term: a right of the donor agreement, as Heratio keeps it; no PREMIS act."@en ;
     skos:definition "Make new works from the material."@en .

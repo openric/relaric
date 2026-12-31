@@ -18,69 +18,69 @@ v: a skos:ConceptScheme ;
 v:thesis a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Thesis"@en, "Tesis"@af, "Tesis"@es, "Thèse"@fr, "Tese"@pt, "Abhandlung"@de, "Proefschrift"@nl ;
+    skos:prefLabel "Thesis"@en, "Tesis"@af, "Tesis"@es, "Thèse"@fr, "Tese"@pt, "Abhandlung"@de, "Proefschrift"@nl, "Tesis"@id ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A thesis."@en .
 
 v:dissertation a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Dissertation"@en, "Verhandeling"@af, "Disertación"@es, "Dissertation"@fr, "Dissertação"@pt, "Dissertation"@de, "Verhandeling"@nl ;
+    skos:prefLabel "Dissertation"@en, "Verhandeling"@af, "Disertación"@es, "Dissertation"@fr, "Dissertação"@pt, "Dissertation"@de, "Verhandeling"@nl, "Disertasi"@id ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A dissertation."@en .
 
 v:publication a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Publication"@en, "Publikasie"@af, "Publicación"@es, "Publication"@fr, "Publicação"@pt, "Publikation"@de, "Publicatie"@nl ;
+    skos:prefLabel "Publication"@en, "Publikasie"@af, "Publicación"@es, "Publication"@fr, "Publicação"@pt, "Publikation"@de, "Publicatie"@nl, "Publikasi"@id ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A book or article to be published."@en .
 
 v:exhibition a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Exhibition"@en, "Uitstalling"@af, "Exposición"@es, "Exposition"@fr, "Exposição"@pt, "Ausstellung"@de, "Tentoonstelling"@nl ;
+    skos:prefLabel "Exhibition"@en, "Uitstalling"@af, "Exposición"@es, "Exposition"@fr, "Exposição"@pt, "Ausstellung"@de, "Tentoonstelling"@nl, "Pameran"@id ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "An exhibition."@en .
 
 v:documentary a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Documentary"@en, "Dokumentêr"@af, "Documental"@es, "Documentaire"@fr, "Documentário"@pt, "Dokumentarisch"@de, "Documentaire"@nl ;
+    skos:prefLabel "Documentary"@en, "Dokumentêr"@af, "Documental"@es, "Documentaire"@fr, "Documentário"@pt, "Dokumentarisch"@de, "Documentaire"@nl, "Dokumenter"@id ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A documentary film or programme."@en .
 
 v:genealogy a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Genealogy"@en, "Genealogie"@af, "Genealógico"@es, "Généalogique"@fr, "Genealogia"@pt, "Genealogisch"@de, "Genealogie"@nl ;
+    skos:prefLabel "Genealogy"@en, "Genealogie"@af, "Genealógico"@es, "Généalogique"@fr, "Genealogia"@pt, "Genealogisch"@de, "Genealogie"@nl, "Genealogi"@id ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Family history."@en .
 
 v:institutional a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Institutional"@en, "Institusioneel"@af, "Institucional"@es, "Institutionnel"@fr, "Institucional"@pt, "Institutionell"@de, "Institutioneel"@nl ;
+    skos:prefLabel "Institutional"@en, "Institusioneel"@af, "Institucional"@es, "Institutionnel"@fr, "Institucional"@pt, "Institutionell"@de, "Institutioneel"@nl, "Kelembagaan"@id ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Work of the institution."@en .
 
 v:personal a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Personal"@en, "Persoonlik"@af, "Personal"@es, "Personnel"@fr, "Pessoal"@pt, "Privat"@de, "Persoonlijk"@nl ;
+    skos:prefLabel "Personal"@en, "Persoonlik"@af, "Personal"@es, "Personnel"@fr, "Pessoal"@pt, "Privat"@de, "Persoonlijk"@nl, "Pribadi"@id ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A researcher's own work."@en .
 
 v:public a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Public"@en, "Publiek"@af, "Público"@es, "Public"@fr, "Público"@pt, "Öffentlich"@de, "Openbaar"@nl ;
+    skos:prefLabel "Public"@en, "Publiek"@af, "Público"@es, "Public"@fr, "Público"@pt, "Öffentlich"@de, "Openbaar"@nl, "Publik"@id ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Work open to the public, as a notebook promoted to a project is."@en .
 
 v:other a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Other"@en, "Ander"@af, "Otro"@es, "Autre"@fr, "Outro"@pt, "Andere"@de, "Overig"@nl ;
+    skos:prefLabel "Other"@en, "Ander"@af, "Otro"@es, "Autre"@fr, "Outro"@pt, "Andere"@de, "Overig"@nl, "Lainnya"@id ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Something else."@en .
