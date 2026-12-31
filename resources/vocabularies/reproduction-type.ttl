@@ -18,41 +18,41 @@ v: a skos:ConceptScheme ;
 v:photocopy a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Photocopy"@en, "Fotostaat"@af, "Fotocopia"@es, "Photocopie"@fr, "Fotocópia"@pt, "Fotokopie"@de, "Fotokopie"@nl, "Fotokopi"@id ;
+    skos:prefLabel "Photocopy"@en, "Fotostaat"@af, "Fotocopia"@es, "Photocopie"@fr, "Fotocópia"@pt, "Fotokopie"@de, "Fotokopie"@nl, "Fotokopi"@id, "Φωτοαντίγραφο"@el ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A paper copy, priced by the page."@en .
 
 v:scan a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Scan"@en, "Skandering"@af, "Escaneo"@es, "Numérisation"@fr, "Digitalização"@pt, "Scan"@de, "Scan"@nl, "Pindai"@id ;
+    skos:prefLabel "Scan"@en, "Skandering"@af, "Escaneo"@es, "Numérisation"@fr, "Digitalização"@pt, "Scan"@de, "Scan"@nl, "Pindai"@id, "Σάρωση"@el ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A scanned image, priced by the page."@en .
 
 v:photograph a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Photograph"@en, "Foto"@af, "Fotografía"@es, "Photographie"@fr, "Fotografia"@pt, "Fotografie"@de, "Foto"@nl, "Foto"@id ;
+    skos:prefLabel "Photograph"@en, "Foto"@af, "Fotografía"@es, "Photographie"@fr, "Fotografia"@pt, "Fotografie"@de, "Foto"@nl, "Foto"@id, "Φωτογραφία"@el ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A photograph, priced by the image."@en .
 
 v:digital-copy a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Digital copy"@en, "Digitale afskrif"@af, "Copia digital"@es, "Copie numérique"@fr, "Cópia digital"@pt, "Digitale Kopie"@de, "Digitale kopie"@nl, "Salinan digital"@id ;
+    skos:prefLabel "Digital copy"@en, "Digitale afskrif"@af, "Copia digital"@es, "Copie numérique"@fr, "Cópia digital"@pt, "Digitale Kopie"@de, "Digitale kopie"@nl, "Salinan digital"@id, "Ψηφιακό αντίγραφο"@el ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A copy of a digital file, priced by the file."@en .
 
 v:transcription a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Transcription"@en, "Transkripsie"@af, "Transcripción"@es, "Transcription"@fr, "Transcrição"@pt, "Transkription"@de, "Transcriptie"@nl, "Transkripsi"@id ;
+    skos:prefLabel "Transcription"@en, "Transkripsie"@af, "Transcripción"@es, "Transcription"@fr, "Transcrição"@pt, "Transkription"@de, "Transcriptie"@nl, "Transkripsi"@id, "Απογραφή"@el ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A typed transcription, priced by the page."@en .
 
 v:certification a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Certification"@en, "Sertifisering"@af, "Certificación"@es, "Certification"@fr, "Certidão"@pt, "Beglaubigung"@de, "Certificering"@nl, "Sertifikasi"@id ;
+    skos:prefLabel "Certification"@en, "Sertifisering"@af, "Certificación"@es, "Certification"@fr, "Certidão"@pt, "Beglaubigung"@de, "Certificering"@nl, "Sertifikasi"@id, "Πιστοποίηση"@el ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A certified copy, priced by the document."@en .

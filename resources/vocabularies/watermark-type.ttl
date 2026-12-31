@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:copyright a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Copyright"@en, "Derechos de autor"@es, "Droits d'auteur"@fr, "Direitos de autor"@pt, "Urheberrecht"@de, "Copyright"@nl, "Kopiereg"@af, "Hak cipta"@id ;
+    skos:prefLabel "Copyright"@en, "Derechos de autor"@es, "Droits d'auteur"@fr, "Direitos de autor"@pt, "Urheberrecht"@de, "Copyright"@nl, "Kopiereg"@af, "Hak cipta"@id, "Πνευματικά δικαιώματα"@el ;
     skos:scopeNote "Operational: how a viewing copy is marked, not part of any RiC description."@en ;
     skos:definition "The copyright sign and the name of the institution, written across the image."@en .
 
 v:confidential a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Confidential"@en, "Confidencial"@es, "Confidentiel"@fr, "Confidencial"@pt, "Vertraulich"@de, "Vertrouwelijk"@nl, "Vertroulik"@af, "Rahasia"@id ;
+    skos:prefLabel "Confidential"@en, "Confidencial"@es, "Confidentiel"@fr, "Confidencial"@pt, "Vertraulich"@de, "Vertrouwelijk"@nl, "Vertroulik"@af, "Rahasia"@id, "Εμπιστευτικό"@el ;
     skos:scopeNote "Operational: how a viewing copy is marked, not part of any RiC description."@en ;
     skos:definition "The word Confidential, written across the image."@en .
 
 v:draft a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Draft"@en, "Borrador"@es, "Ébauche"@fr, "Preliminar"@pt, "Entwurf"@de, "Concept"@nl, "Konsep"@af, "Draf"@id ;
+    skos:prefLabel "Draft"@en, "Borrador"@es, "Ébauche"@fr, "Preliminar"@pt, "Entwurf"@de, "Concept"@nl, "Konsep"@af, "Draf"@id, "Πρόχειρο"@el ;
     skos:scopeNote "Operational: how a viewing copy is marked, not part of any RiC description."@en ;
     skos:definition "The word Draft, written across the image."@en .
 
 v:custom a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Custom image"@en, "Imagen personalizada"@es, "Image personnalisée"@fr, "Imagem personalizada"@pt, "Benutzerdefiniertes Bild"@de, "Aangepaste afbeelding"@nl, "Pasgemaakte beeld"@af, "Gambar khusus"@id ;
+    skos:prefLabel "Custom image"@en, "Imagen personalizada"@es, "Image personnalisée"@fr, "Imagem personalizada"@pt, "Benutzerdefiniertes Bild"@de, "Aangepaste afbeelding"@nl, "Pasgemaakte beeld"@af, "Gambar khusus"@id, "Προσαρμοσμένη εικόνα"@el ;
     skos:scopeNote "Operational: how a viewing copy is marked, not part of any RiC description."@en ;
     skos:definition "An image the institution uploads, such as its logo."@en .

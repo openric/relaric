@@ -18,20 +18,20 @@ v: a skos:ConceptScheme ;
 v:notify-lead a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Notify Team Lead"@en, "Stel spanleier in kennis"@af, "Notificar al líder del equipo"@es, "Notifier le responsable d'équipe"@fr, "Notificar o responsável da equipa"@pt, "Teamleitung benachrichtigen"@de, "Informeer teamleider"@nl, "Beri tahu Ketua Tim"@id ;
+    skos:prefLabel "Notify Team Lead"@en, "Stel spanleier in kennis"@af, "Notificar al líder del equipo"@es, "Notifier le responsable d'équipe"@fr, "Notificar o responsável da equipa"@pt, "Teamleitung benachrichtigen"@de, "Informeer teamleider"@nl, "Beri tahu Ketua Tim"@id, "Ειδοποίηση Υπεύθυνου Ομάδας"@el ;
     skos:scopeNote "Not a RiC-O term: kept with the workflow, as Heratio's ahg-workflow keeps it."@en ;
     skos:definition "Notify the escalation account, or whoever submitted the task."@en .
 
 v:notify-admin a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Notify Administrator"@en, "Stel administrateur in kennis"@af, "Notificar al administrador"@es, "Notifier l'administrateur"@fr, "Notificar o administrador"@pt, "Administrator benachrichtigen"@de, "Informeer beheerder"@nl, "Beri tahu Administrator"@id ;
+    skos:prefLabel "Notify Administrator"@en, "Stel administrateur in kennis"@af, "Notificar al administrador"@es, "Notifier l'administrateur"@fr, "Notificar o administrador"@pt, "Administrator benachrichtigen"@de, "Informeer beheerder"@nl, "Beri tahu Administrator"@id, "Ειδοποίηση Διαχειριστή"@el ;
     skos:scopeNote "Not a RiC-O term: kept with the workflow, as Heratio's ahg-workflow keeps it."@en ;
     skos:definition "Notify those who manage workflows."@en .
 
 v:auto-reassign a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Auto-Reassign"@en, "Hertoewys outomaties"@af, "Reasignación automática"@es, "Réassignation automatique"@fr, "Reatribuição automática"@pt, "Automatische Neuzuweisung"@de, "Automatisch opnieuw toewijzen"@nl, "Penugasan ulang otomatis"@id ;
+    skos:prefLabel "Auto-Reassign"@en, "Hertoewys outomaties"@af, "Reasignación automática"@es, "Réassignation automatique"@fr, "Reatribuição automática"@pt, "Automatische Neuzuweisung"@de, "Automatisch opnieuw toewijzen"@nl, "Penugasan ulang otomatis"@id, "Αυτόματη Επανακατανομή"@el ;
     skos:scopeNote "Not a RiC-O term: kept with the workflow, as Heratio's ahg-workflow keeps it."@en ;
     skos:definition "Give the task to the escalation account."@en .

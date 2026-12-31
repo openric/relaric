@@ -18,83 +18,83 @@ v: a skos:ConceptScheme ;
 v:unknown a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Unknown"@en, "Onbekend"@af, "Desconocido"@es, "Inconnu"@fr, "Desconhecido"@pt, "Unbekannt"@de, "Onbekend"@nl, "Tidak diketahui"@id ;
+    skos:prefLabel "Unknown"@en, "Onbekend"@af, "Desconocido"@es, "Inconnu"@fr, "Desconhecido"@pt, "Unbekannt"@de, "Onbekend"@nl, "Tidak diketahui"@id, "Άγνωστο"@el ;
     skos:scopeNote "Not a RiC-O term: kept with the provenance step, as Heratio keeps it."@en ;
     skos:definition "Not known."@en .
 
 v:person a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Person"@en, "Persoon"@af, "Persona"@es, "Personne"@fr, "Pessoa"@pt, "Person"@de, "Persoon"@nl, "Orang"@id ;
+    skos:prefLabel "Person"@en, "Persoon"@af, "Persona"@es, "Personne"@fr, "Pessoa"@pt, "Person"@de, "Persoon"@nl, "Orang"@id, "Άτομο"@el ;
     skos:scopeNote "Not a RiC-O term: kept with the provenance step, as Heratio keeps it."@en ;
     skos:definition "A person."@en .
 
 v:family a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Family"@en, "Familie"@af, "Familia"@es, "Famille"@fr, "Família"@pt, "Familie"@de, "Familie"@nl, "Keluarga"@id ;
+    skos:prefLabel "Family"@en, "Familie"@af, "Familia"@es, "Famille"@fr, "Família"@pt, "Familie"@de, "Familie"@nl, "Keluarga"@id, "Οικογένεια"@el ;
     skos:scopeNote "Not a RiC-O term: kept with the provenance step, as Heratio keeps it."@en ;
     skos:definition "A family."@en .
 
 v:organization a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Organisation"@en, "Organisasie"@af, "Organización"@es, "Organisation"@fr, "Organização"@pt, "Organisation"@de, "Organisatie"@nl, "Organisasi"@id ;
+    skos:prefLabel "Organisation"@en, "Organisasie"@af, "Organización"@es, "Organisation"@fr, "Organização"@pt, "Organisation"@de, "Organisatie"@nl, "Organisasi"@id, "Οργάνωση"@el ;
     skos:scopeNote "Not a RiC-O term: kept with the provenance step, as Heratio keeps it."@en ;
     skos:definition "An organisation."@en .
 
 v:institution a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Institution"@en, "Instelling"@af, "Institución"@es, "Institution"@fr, "Instituição"@pt, "Institution"@de, "Instelling"@nl, "Institusi"@id ;
+    skos:prefLabel "Institution"@en, "Instelling"@af, "Institución"@es, "Institution"@fr, "Instituição"@pt, "Institution"@de, "Instelling"@nl, "Institusi"@id, "Ίδρυμα"@el ;
     skos:scopeNote "Not a RiC-O term: kept with the provenance step, as Heratio keeps it."@en ;
     skos:definition "An institution."@en .
 
 v:dealer a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Dealer"@en, "Handelaar"@af, "Intermediario"@es, "Négociant"@fr, "Comerciante"@pt, "Händler"@de, "Handelaar"@nl, "Pedagang"@id ;
+    skos:prefLabel "Dealer"@en, "Handelaar"@af, "Intermediario"@es, "Négociant"@fr, "Comerciante"@pt, "Händler"@de, "Handelaar"@nl, "Pedagang"@id, "Έμπορος"@el ;
     skos:scopeNote "Not a RiC-O term: kept with the provenance step, as Heratio keeps it."@en ;
     skos:definition "A dealer."@en .
 
 v:auction-house a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Auction house"@en, "Veilinghuis"@af, "Casa de subastas"@es, "Hôtel des ventes"@fr, "Casa de leilões"@pt, "Auktionshaus"@de, "Veilinghuis"@nl, "Lelang"@id ;
+    skos:prefLabel "Auction house"@en, "Veilinghuis"@af, "Casa de subastas"@es, "Hôtel des ventes"@fr, "Casa de leilões"@pt, "Auktionshaus"@de, "Veilinghuis"@nl, "Lelang"@id, "Οίκος δημοπρασιών"@el ;
     skos:scopeNote "Not a RiC-O term: kept with the provenance step, as Heratio keeps it."@en ;
     skos:definition "An auction house."@en .
 
 v:museum a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Museum"@en, "Museum"@af, "Museo"@es, "Musée"@fr, "Museu"@pt, "Museum"@de, "Museum"@nl, "Museum"@id ;
+    skos:prefLabel "Museum"@en, "Museum"@af, "Museo"@es, "Musée"@fr, "Museu"@pt, "Museum"@de, "Museum"@nl, "Museum"@id, "Μουσείο"@el ;
     skos:scopeNote "Not a RiC-O term: kept with the provenance step, as Heratio keeps it."@en ;
     skos:definition "A museum."@en .
 
 v:corporate a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Corporate"@en, "Korporatief"@af, "Organismo corporativo"@es, "Collectivité"@fr, "Empresa"@pt, "Körperschaft"@de, "Commerciële onderneming"@nl, "Perusahaan"@id ;
+    skos:prefLabel "Corporate"@en, "Korporatief"@af, "Organismo corporativo"@es, "Collectivité"@fr, "Empresa"@pt, "Körperschaft"@de, "Commerciële onderneming"@nl, "Perusahaan"@id, "Επιχείρηση"@el ;
     skos:scopeNote "Not a RiC-O term: kept with the provenance step, as Heratio keeps it."@en ;
     skos:definition "A company."@en .
 
 v:government a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Government"@en, "Regering"@af, "Gobierno"@es, "Gouvernement"@fr, "Governo"@pt, "Regierung"@de, "Overheid"@nl, "Pemerintah"@id ;
+    skos:prefLabel "Government"@en, "Regering"@af, "Gobierno"@es, "Gouvernement"@fr, "Governo"@pt, "Regierung"@de, "Overheid"@nl, "Pemerintah"@id, "Κυβέρνηση"@el ;
     skos:scopeNote "Not a RiC-O term: kept with the provenance step, as Heratio keeps it."@en ;
     skos:definition "A government body."@en .
 
 v:religious a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Religious"@en, "Godsdienstig"@af, "Religioso"@es, "Religieuse"@fr, "Religioso"@pt, "Religiös"@de, "Religieus"@nl, "Keagamaan"@id ;
+    skos:prefLabel "Religious"@en, "Godsdienstig"@af, "Religioso"@es, "Religieuse"@fr, "Religioso"@pt, "Religiös"@de, "Religieus"@nl, "Keagamaan"@id, "Θρησκευτικός"@el ;
     skos:scopeNote "Not a RiC-O term: kept with the provenance step, as Heratio keeps it."@en ;
     skos:definition "A religious body."@en .
 
 v:artist a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Artist"@en, "Kunstenaar"@af, "Artista"@es, "Artiste"@fr, "Artista"@pt, "Künstler"@de, "Kunstenaar"@nl, "Seniman"@id ;
+    skos:prefLabel "Artist"@en, "Kunstenaar"@af, "Artista"@es, "Artiste"@fr, "Artista"@pt, "Künstler"@de, "Kunstenaar"@nl, "Seniman"@id, "Καλλιτέχνης"@el ;
     skos:scopeNote "Not a RiC-O term: kept with the provenance step, as Heratio keeps it."@en ;
     skos:definition "The artist."@en .

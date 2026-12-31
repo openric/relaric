@@ -18,69 +18,69 @@ v: a skos:ConceptScheme ;
 v:donor-restriction a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Donor restriction"@en, "Skenkerbeperking"@af, "Restricción del donante"@es, "Restriction du donateur"@fr, "Restrição do doador"@pt, "Beschränkung durch den Geber"@de, "Schenkersvoorbehoud"@nl, "Pembatasan penyerah arsip"@id ;
+    skos:prefLabel "Donor restriction"@en, "Skenkerbeperking"@af, "Restricción del donante"@es, "Restriction du donateur"@fr, "Restrição do doador"@pt, "Beschränkung durch den Geber"@de, "Schenkersvoorbehoud"@nl, "Pembatasan penyerah arsip"@id, "Περιορισμός δωρητή"@el ;
     skos:scopeNote "Not a RiC-O term: kept with the embargo, as Heratio's ahg-extended-rights maps it (mapReasonToEnum)."@en ;
     skos:definition "The donor or depositor asked for it, in the agreement or since."@en .
 
 v:copyright a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Copyright"@en, "Kopiereg"@af, "Derechos de autor"@es, "Droit d'auteur"@fr, "Direitos de autor"@pt, "Urheberrecht"@de, "Auteursrecht"@nl, "Hak cipta"@id ;
+    skos:prefLabel "Copyright"@en, "Kopiereg"@af, "Derechos de autor"@es, "Droit d'auteur"@fr, "Direitos de autor"@pt, "Urheberrecht"@de, "Auteursrecht"@nl, "Hak cipta"@id, "Πνευματικά δικαιώματα"@el ;
     skos:scopeNote "Not a RiC-O term: kept with the embargo, as Heratio's ahg-extended-rights maps it (mapReasonToEnum)."@en ;
     skos:definition "Copyright or another intellectual property right does not yet allow it."@en .
 
 v:privacy a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Privacy"@en, "Privaatheid"@af, "Privacidad"@es, "Vie privée"@fr, "Privacidade"@pt, "Datenschutz"@de, "Privacy"@nl, "Privasi"@id ;
+    skos:prefLabel "Privacy"@en, "Privaatheid"@af, "Privacidad"@es, "Vie privée"@fr, "Privacidade"@pt, "Datenschutz"@de, "Privacy"@nl, "Privasi"@id, "Προστασία απορρήτου"@el ;
     skos:scopeNote "Not a RiC-O term: kept with the embargo, as Heratio's ahg-extended-rights maps it (mapReasonToEnum)."@en ;
     skos:definition "It holds personal information about living people (POPIA)."@en .
 
 v:legal a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Legal"@en, "Regsrede"@af, "Legal"@es, "Juridique"@fr, "Legal"@pt, "Rechtlich"@de, "Juridisch"@nl, "Hukum"@id ;
+    skos:prefLabel "Legal"@en, "Regsrede"@af, "Legal"@es, "Juridique"@fr, "Legal"@pt, "Rechtlich"@de, "Juridisch"@nl, "Hukum"@id, "Νομικό"@el ;
     skos:scopeNote "Not a RiC-O term: kept with the embargo, as Heratio's ahg-extended-rights maps it (mapReasonToEnum)."@en ;
     skos:definition "A law, a court order or legal advice withholds it."@en .
 
 v:commercial a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Commercial"@en, "Kommersieel"@af, "Comercial"@es, "Commercial"@fr, "Comercial"@pt, "Kommerziell"@de, "Commercieel"@nl, "Komersial"@id ;
+    skos:prefLabel "Commercial"@en, "Kommersieel"@af, "Comercial"@es, "Commercial"@fr, "Comercial"@pt, "Kommerziell"@de, "Commercieel"@nl, "Komersial"@id, "Εμπορικό"@el ;
     skos:scopeNote "Not a RiC-O term: kept with the embargo, as Heratio's ahg-extended-rights maps it (mapReasonToEnum)."@en ;
     skos:definition "It holds commercially sensitive information."@en .
 
 v:research a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Research"@en, "Navorsing"@af, "Investigación"@es, "Recherche"@fr, "Investigação"@pt, "Forschung"@de, "Onderzoek"@nl, "Riset"@id ;
+    skos:prefLabel "Research"@en, "Navorsing"@af, "Investigación"@es, "Recherche"@fr, "Investigação"@pt, "Forschung"@de, "Onderzoek"@nl, "Riset"@id, "Έρευνα"@el ;
     skos:scopeNote "Not a RiC-O term: kept with the embargo, as Heratio's ahg-extended-rights maps it (mapReasonToEnum)."@en ;
     skos:definition "It is reserved for research not yet published."@en .
 
 v:cultural a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Cultural"@en, "Kultureel"@af, "Cultural"@es, "Culturel"@fr, "Cultural"@pt, "Kulturell"@de, "Cultureel"@nl, "Kebudayaan"@id ;
+    skos:prefLabel "Cultural"@en, "Kultureel"@af, "Cultural"@es, "Culturel"@fr, "Cultural"@pt, "Kulturell"@de, "Cultureel"@nl, "Kebudayaan"@id, "Πολιτιστικό"@el ;
     skos:scopeNote "Not a RiC-O term: kept with the embargo, as Heratio's ahg-extended-rights maps it (mapReasonToEnum)."@en ;
     skos:definition "A community protocol or cultural sensitivity withholds it."@en .
 
 v:security a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Security"@en, "Sekuriteit"@af, "Seguridad"@es, "Sécurité"@fr, "Segurança"@pt, "Sicherheit"@de, "Beveiliging"@nl, "Keamanan"@id ;
+    skos:prefLabel "Security"@en, "Sekuriteit"@af, "Seguridad"@es, "Sécurité"@fr, "Segurança"@pt, "Sicherheit"@de, "Beveiliging"@nl, "Keamanan"@id, "Ασφάλεια"@el ;
     skos:scopeNote "Not a RiC-O term: kept with the embargo, as Heratio's ahg-extended-rights maps it (mapReasonToEnum)."@en ;
     skos:definition "It holds information whose release would harm security."@en .
 
 v:other a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Other"@en, "Ander"@af, "Otro"@es, "Autre"@fr, "Outro"@pt, "Andere"@de, "Overig"@nl, "Lainnya"@id ;
+    skos:prefLabel "Other"@en, "Ander"@af, "Otro"@es, "Autre"@fr, "Outro"@pt, "Andere"@de, "Overig"@nl, "Lainnya"@id, "Άλλο"@el ;
     skos:scopeNote "Not a RiC-O term: kept with the embargo, as Heratio's ahg-extended-rights maps it (mapReasonToEnum)."@en ;
     skos:definition "Another reason, given in the note."@en .
 
 v:community-consent a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Community consent ended"@en, "Gemeenskapstoestemming beëindig"@af, "Consentimiento comunitario finalizado"@es, "Consentement de la communauté expiré"@fr, "Consentimento da comunidade terminado"@pt, "Zustimmung der Gemeinschaft beendet"@de, "Instemming van de gemeenschap beëindigd"@nl, "Persetujuan komunitas berakhir"@id ;
+    skos:prefLabel "Community consent ended"@en, "Gemeenskapstoestemming beëindig"@af, "Consentimiento comunitario finalizado"@es, "Consentement de la communauté expiré"@fr, "Consentimento da comunidade terminado"@pt, "Zustimmung der Gemeinschaft beendet"@de, "Instemming van de gemeenschap beëindigd"@nl, "Persetujuan komunitas berakhir"@id, "Έληξε η συγκατάθεση της κοινότητας"@el ;
     skos:scopeNote "Not a RiC-O term: kept with the embargo RelaRiC puts on a record when a community's consent to it ends or is withdrawn, as Heratio's ahg:icip-check-expiry restricts it (openric/workspace#19)."@en ;
     skos:definition "The consent of the community it concerns has ended, been withdrawn or been refused; the record is withheld until the consent is renewed."@en .

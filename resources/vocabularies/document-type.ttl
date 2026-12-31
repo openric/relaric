@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:research-report a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Research report"@en, "Navorsingsverslag"@af, "Informe de investigación"@es, "Rapport de recherche"@fr, "Relatório de investigação"@pt, "Recherchebericht"@de, "Onderzoeksrapport"@nl, "Laporan riset"@id ;
+    skos:prefLabel "Research report"@en, "Navorsingsverslag"@af, "Informe de investigación"@es, "Rapport de recherche"@fr, "Relatório de investigação"@pt, "Recherchebericht"@de, "Onderzoeksrapport"@nl, "Laporan riset"@id, "Έκθεση έρευνας"@el ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A report of research."@en .
 
 v:finding-aid a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Finding aid"@en, "Soekhulpmiddel"@af, "Instrumento de descripción"@es, "Instrument de recherche"@fr, "Instrumento de descrição documental"@pt, "Findmittel"@de, "Toegang"@nl, "Alat bantu penemuan"@id ;
+    skos:prefLabel "Finding aid"@en, "Soekhulpmiddel"@af, "Instrumento de descripción"@es, "Instrument de recherche"@fr, "Instrumento de descrição documental"@pt, "Findmittel"@de, "Toegang"@nl, "Alat bantu penemuan"@id, "Εργαλείο έρευνας"@el ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A finding aid."@en .
 
 v:accession-form a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Accession form"@en, "Aanwinsvorm"@af, "Formulario de ingreso"@es, "Formulaire d'acquisition"@fr, "Formulário de incorporação"@pt, "Zugangsformular"@de, "Aanwinstformulier"@nl, "Formulir akuisisi"@id ;
+    skos:prefLabel "Accession form"@en, "Aanwinsvorm"@af, "Formulario de ingreso"@es, "Formulaire d'acquisition"@fr, "Formulário de incorporação"@pt, "Zugangsformular"@de, "Aanwinstformulier"@nl, "Formulir akuisisi"@id, "Έντυπο πρόσκτησης"@el ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A form for an accession."@en .
 
 v:condition-report a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Condition report"@en, "Toestandverslag"@af, "Informe de estado de conservación"@es, "Rapport d'état de conservation"@fr, "Relatório de estado"@pt, "Zustandsbericht"@de, "Conditierapport"@nl, "Laporan kondisi"@id ;
+    skos:prefLabel "Condition report"@en, "Toestandverslag"@af, "Informe de estado de conservación"@es, "Rapport d'état de conservation"@fr, "Relatório de estado"@pt, "Zustandsbericht"@de, "Conditierapport"@nl, "Laporan kondisi"@id, "Έκθεση κατάστασης"@el ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A report on the condition of material."@en .
 
 v:other a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Other"@en, "Ander"@af, "Otro"@es, "Autre"@fr, "Outro"@pt, "Andere"@de, "Overige"@nl, "Lainnya"@id ;
+    skos:prefLabel "Other"@en, "Ander"@af, "Otro"@es, "Autre"@fr, "Outro"@pt, "Andere"@de, "Overige"@nl, "Lainnya"@id, "Άλλο"@el ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Something else."@en .

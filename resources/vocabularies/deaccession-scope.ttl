@@ -18,11 +18,11 @@ v: a skos:ConceptScheme ;
 v:whole a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Whole"@en, "Geheel"@af, "Todo"@es, "Totalité"@fr, "Totalidade"@pt, "Ganz"@de, "Helemaal"@nl, "Keseluruhan"@id ;
+    skos:prefLabel "Whole"@en, "Geheel"@af, "Todo"@es, "Totalité"@fr, "Totalidade"@pt, "Ganz"@de, "Helemaal"@nl, "Keseluruhan"@id, "Σύνολο"@el ;
     skos:scopeNote "Not a RiC-O term: kept with the accession, as AtoM and Heratio keep it; given in the CAAIS export."@en .
 
 v:part a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Part"@en, "Deel"@af, "Parte"@es, "Partie"@fr, "Parte"@pt, "Teil"@de, "Gedeeltelijk"@nl, "Bagian"@id ;
+    skos:prefLabel "Part"@en, "Deel"@af, "Parte"@es, "Partie"@fr, "Parte"@pt, "Teil"@de, "Gedeeltelijk"@nl, "Bagian"@id, "Μέρος"@el ;
     skos:scopeNote "Not a RiC-O term: kept with the accession, as AtoM and Heratio keep it; given in the CAAIS export."@en .

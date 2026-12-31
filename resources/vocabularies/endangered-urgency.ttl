@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:critical a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Critical"@en, "Kritiek"@af, "Crítico"@es, "Critique"@fr, "Crítico"@pt, "Kritisch"@de, "Kritiek"@nl, "Kritis"@id ;
+    skos:prefLabel "Critical"@en, "Kritiek"@af, "Crítico"@es, "Critique"@fr, "Crítico"@pt, "Kritisch"@de, "Kritiek"@nl, "Kritis"@id, "Κρίσιμο"@el ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's register of heritage at risk, as Heratio's ahg-semantic-search keeps it. A flag is a prioritisation aid, not a prediction of loss."@en ;
     skos:definition "Capture now: loss could come at any time."@en .
 
 v:high a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "High"@en, "Hoog"@af, "Alto"@es, "Élevé"@fr, "Alto"@pt, "Hoch"@de, "Hoog"@nl, "Tinggi"@id ;
+    skos:prefLabel "High"@en, "Hoog"@af, "Alto"@es, "Élevé"@fr, "Alto"@pt, "Hoch"@de, "Hoog"@nl, "Tinggi"@id, "Υψηλό"@el ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's register of heritage at risk, as Heratio's ahg-semantic-search keeps it. A flag is a prioritisation aid, not a prediction of loss."@en ;
     skos:definition "Capture soon."@en .
 
 v:medium a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Medium"@en, "Medium"@af, "Medio"@es, "Moyen"@fr, "Médio"@pt, "Mittel"@de, "Gemiddeld"@nl, "Sedang"@id ;
+    skos:prefLabel "Medium"@en, "Medium"@af, "Medio"@es, "Moyen"@fr, "Médio"@pt, "Mittel"@de, "Gemiddeld"@nl, "Sedang"@id, "Μέτριο"@el ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's register of heritage at risk, as Heratio's ahg-semantic-search keeps it. A flag is a prioritisation aid, not a prediction of loss."@en ;
     skos:definition "Capture in the normal course of work."@en .
 
 v:low a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Low"@en, "Laag"@af, "Bajo"@es, "Faible"@fr, "Baixo"@pt, "Niedrig"@de, "Laag"@nl, "Rendah"@id ;
+    skos:prefLabel "Low"@en, "Laag"@af, "Bajo"@es, "Faible"@fr, "Baixo"@pt, "Niedrig"@de, "Laag"@nl, "Rendah"@id, "Χαμηλό"@el ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's register of heritage at risk, as Heratio's ahg-semantic-search keeps it. A flag is a prioritisation aid, not a prediction of loss."@en ;
     skos:definition "Capture when there is time."@en .

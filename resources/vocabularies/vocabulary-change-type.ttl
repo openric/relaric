@@ -18,20 +18,20 @@ v: a skos:ConceptScheme ;
 v:created a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Created"@en, "Geskep"@af, "Creado"@es, "Ajouté"@fr, "Produzido"@pt, "Erstellt"@de, "Aangemaakt"@nl, "Dibuat"@id ;
+    skos:prefLabel "Created"@en, "Geskep"@af, "Creado"@es, "Ajouté"@fr, "Produzido"@pt, "Erstellt"@de, "Aangemaakt"@nl, "Dibuat"@id, "Δημιουργήθηκε"@el ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's federation with its peers, as Heratio's ahg-federation keeps it."@en ;
     skos:definition "A new concept."@en .
 
 v:updated a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Updated"@en, "Opgedateer"@af, "Actualizado"@es, "Mis à jour"@fr, "Atualizado"@pt, "Aktualisiert"@de, "Bijgewerkt"@nl, "Diperbarui"@id ;
+    skos:prefLabel "Updated"@en, "Opgedateer"@af, "Actualizado"@es, "Mis à jour"@fr, "Atualizado"@pt, "Aktualisiert"@de, "Bijgewerkt"@nl, "Diperbarui"@id, "Ενημερώθηκε"@el ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's federation with its peers, as Heratio's ahg-federation keeps it."@en ;
     skos:definition "Its notation or standing changed."@en .
 
 v:deprecated a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Deprecated"@en, "Verouderd"@af, "Obsoleto"@es, "Obsolète"@fr, "Obsoleto"@pt, "Veraltet"@de, "Afgekeurd"@nl, "Ditarik"@id ;
+    skos:prefLabel "Deprecated"@en, "Verouderd"@af, "Obsoleto"@es, "Obsolète"@fr, "Obsoleto"@pt, "Veraltet"@de, "Afgekeurd"@nl, "Ditarik"@id, "Αποσυμβεβασμένο"@el ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's federation with its peers, as Heratio's ahg-federation keeps it."@en ;
     skos:definition "No longer to be used."@en .

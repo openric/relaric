@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:thesis-chapter a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Thesis chapter"@en, "Tesishoofstuk"@af, "Capítulo de tesis"@es, "Chapitre de thèse"@fr, "Capítulo de tese"@pt, "Kapitel einer Dissertation"@de, "Dissertatiehoofdstuk"@nl, "Bab tesis"@id ;
+    skos:prefLabel "Thesis chapter"@en, "Tesishoofstuk"@af, "Capítulo de tesis"@es, "Chapitre de thèse"@fr, "Capítulo de tese"@pt, "Kapitel einer Dissertation"@de, "Dissertatiehoofdstuk"@nl, "Bab tesis"@id, "Κεφάλαιο διατριβής"@el ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A chapter of a thesis."@en .
 
 v:article a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Article"@en, "Artikel"@af, "Artículo"@es, "Article"@fr, "Artigo"@pt, "Aufsatz"@de, "Artikel"@nl, "Artikel"@id ;
+    skos:prefLabel "Article"@en, "Artikel"@af, "Artículo"@es, "Article"@fr, "Artigo"@pt, "Aufsatz"@de, "Artikel"@nl, "Artikel"@id, "Άρθρο"@el ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "An article."@en .
 
 v:review a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Review"@en, "Hersien"@af, "Reseña"@es, "Compte rendu"@fr, "Resenha"@pt, "Besprechung"@de, "Recensie"@nl, "Tinjauan"@id ;
+    skos:prefLabel "Review"@en, "Hersien"@af, "Reseña"@es, "Compte rendu"@fr, "Resenha"@pt, "Besprechung"@de, "Recensie"@nl, "Tinjauan"@id, "Ανασκόπηση"@el ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A review."@en .
 
 v:section a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Section"@en, "Afdeling"@af, "Sección"@es, "Section"@fr, "Secção"@pt, "Abschnitt"@de, "Paragraaf"@nl, "Bagian"@id ;
+    skos:prefLabel "Section"@en, "Afdeling"@af, "Sección"@es, "Section"@fr, "Secção"@pt, "Abschnitt"@de, "Paragraaf"@nl, "Bagian"@id, "Ενότητα"@el ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A section."@en .
 
 v:other a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Other"@en, "Ander"@af, "Otro"@es, "Autre"@fr, "Outro"@pt, "Andere"@de, "Overige"@nl, "Lainnya"@id ;
+    skos:prefLabel "Other"@en, "Ander"@af, "Otro"@es, "Autre"@fr, "Outro"@pt, "Andere"@de, "Overige"@nl, "Lainnya"@id, "Άλλο"@el ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Something else."@en .

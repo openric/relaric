@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:identifier a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Identifier"@en, "Identifiseerder"@af, "Identificador"@es, "Identifiant"@fr, "Identificador"@pt, "Identifikator"@de, "Bestandsidentificatie"@nl, "Pengenal"@id ;
+    skos:prefLabel "Identifier"@en, "Identifiseerder"@af, "Identificador"@es, "Identifiant"@fr, "Identificador"@pt, "Identifikator"@de, "Bestandsidentificatie"@nl, "Pengenal"@id, "Αναγνωριστικό"@el ;
     skos:scopeNote "Not a RiC-O term: how RelaRiC prints labels, as Heratio's ahg-label keeps it."@en ;
     skos:definition "The identifier of the record or container."@en .
 
 v:reference-code a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Reference code"@en, "Verwysingskode"@af, "Código de referencia"@es, "Code de référence"@fr, "Código de referência"@pt, "Signatur"@de, "Referentiecode"@nl, "Kode referensi"@id ;
+    skos:prefLabel "Reference code"@en, "Verwysingskode"@af, "Código de referencia"@es, "Code de référence"@fr, "Código de referência"@pt, "Signatur"@de, "Referentiecode"@nl, "Kode referensi"@id, "Κωδικός παραπομπής"@el ;
     skos:scopeNote "Not a RiC-O term: how RelaRiC prints labels, as Heratio's ahg-label keeps it."@en ;
     skos:definition "The full reference code of the record."@en .
 
 v:barcode a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Barcode"@en, "Strepieskode"@af, "Código de barras"@es, "Code-barres"@fr, "Código de barras"@pt, "Barcode"@de, "Barcode"@nl, "Kode batang"@id ;
+    skos:prefLabel "Barcode"@en, "Strepieskode"@af, "Código de barras"@es, "Code-barres"@fr, "Código de barras"@pt, "Barcode"@de, "Barcode"@nl, "Kode batang"@id, "Γράμμηος κώδικας"@el ;
     skos:scopeNote "Not a RiC-O term: how RelaRiC prints labels, as Heratio's ahg-label keeps it."@en ;
     skos:definition "The barcode recorded for the container."@en .
 
 v:iri a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Persistent IRI"@en, "Permanente IRI"@af, "IRI persistente"@es, "IRI pérenne"@fr, "IRI persistente"@pt, "Persistente IRI"@de, "Persistente IRI"@nl, "IRI persisten"@id ;
+    skos:prefLabel "Persistent IRI"@en, "Permanente IRI"@af, "IRI persistente"@es, "IRI pérenne"@fr, "IRI persistente"@pt, "Persistente IRI"@de, "Persistente IRI"@nl, "IRI persisten"@id, "Μόνιμο IRI"@el ;
     skos:scopeNote "Not a RiC-O term: how RelaRiC prints labels, as Heratio's ahg-label keeps it."@en ;
     skos:definition "The persistent IRI of the record or container."@en .

@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:pending a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Pending"@en, "Hangende"@af, "Pendiente"@es, "En attente"@fr, "Pendente"@pt, "Ausstehend"@de, "In afwachting"@nl, "Tertunda"@id ;
+    skos:prefLabel "Pending"@en, "Hangende"@af, "Pendiente"@es, "En attente"@fr, "Pendente"@pt, "Ausstehend"@de, "In afwachting"@nl, "Tertunda"@id, "Σε εκκρεμότητα"@el ;
     skos:scopeNote "Not a RiC-O term: kept with the accession's appraisal and valuation, as PSIS and Heratio keep it."@en ;
     skos:definition "Not yet decided."@en .
 
 v:accept a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Accept"@en, "Aanvaar"@af, "Aceptar"@es, "Accepter"@fr, "Aceitar"@pt, "Annehmen"@de, "Accepteer"@nl, "Terima"@id ;
+    skos:prefLabel "Accept"@en, "Aanvaar"@af, "Aceptar"@es, "Accepter"@fr, "Aceitar"@pt, "Annehmen"@de, "Accepteer"@nl, "Terima"@id, "Αποδοχή"@el ;
     skos:scopeNote "Not a RiC-O term: kept with the accession's appraisal and valuation, as PSIS and Heratio keep it."@en ;
     skos:definition "Accept it into the holdings."@en .
 
 v:reject a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Reject"@en, "Verwerp"@af, "Rechazar"@es, "Rejeter"@fr, "Rejeitar"@pt, "Ablehnen"@de, "Weiger"@nl, "Tolak"@id ;
+    skos:prefLabel "Reject"@en, "Verwerp"@af, "Rechazar"@es, "Rejeter"@fr, "Rejeitar"@pt, "Ablehnen"@de, "Weiger"@nl, "Tolak"@id, "Απόρριψη"@el ;
     skos:scopeNote "Not a RiC-O term: kept with the accession's appraisal and valuation, as PSIS and Heratio keep it."@en ;
     skos:definition "Do not accept it."@en .
 
 v:partial a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Partial"@en, "Gedeeltelik"@af, "Parcial"@es, "Partiel"@fr, "Parcial"@pt, "Teilweise"@de, "Gedeeltelijk"@nl, "Sebagian"@id ;
+    skos:prefLabel "Partial"@en, "Gedeeltelik"@af, "Parcial"@es, "Partiel"@fr, "Parcial"@pt, "Teilweise"@de, "Gedeeltelijk"@nl, "Sebagian"@id, "Μερικό"@el ;
     skos:scopeNote "Not a RiC-O term: kept with the accession's appraisal and valuation, as PSIS and Heratio keep it."@en ;
     skos:definition "Accept part of it."@en .
 
 v:defer a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Defer"@en, "Uitstel"@af, "Diferir"@es, "Différer"@fr, "Adiar"@pt, "Zurückstellen"@de, "Uitstellen"@nl, "Tunda"@id ;
+    skos:prefLabel "Defer"@en, "Uitstel"@af, "Diferir"@es, "Différer"@fr, "Adiar"@pt, "Zurückstellen"@de, "Uitstellen"@nl, "Tunda"@id, "Αναβολή"@el ;
     skos:scopeNote "Not a RiC-O term: kept with the accession's appraisal and valuation, as PSIS and Heratio keep it."@en ;
     skos:definition "Decide later."@en .

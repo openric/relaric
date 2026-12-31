@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:granted a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Granted"@en, "Toegestaan"@af, "Concedido"@es, "Accordé"@fr, "Concedido"@pt, "Gewährt"@de, "Verleend"@nl, "Dijinkan"@id ;
+    skos:prefLabel "Granted"@en, "Toegestaan"@af, "Concedido"@es, "Accordé"@fr, "Concedido"@pt, "Gewährt"@de, "Verleend"@nl, "Dijinkan"@id, "Παραχωρημένο"@el ;
     skos:scopeNote "Not a RiC-O term: kept with the donor agreement, as Heratio keeps it."@en ;
     skos:definition "The institution may do it."@en .
 
 v:restricted a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Restricted"@en, "Beperk"@af, "Restringido"@es, "Restreint"@fr, "Restrito"@pt, "Eingeschränkt"@de, "Beperkt"@nl, "Dibatasi"@id ;
+    skos:prefLabel "Restricted"@en, "Beperk"@af, "Restringido"@es, "Restreint"@fr, "Restrito"@pt, "Eingeschränkt"@de, "Beperkt"@nl, "Dibatasi"@id, "Περιορισμένο"@el ;
     skos:scopeNote "Not a RiC-O term: kept with the donor agreement, as Heratio keeps it."@en ;
     skos:definition "The institution may do it within limits."@en .
 
 v:prohibited a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Prohibited"@en, "Verbode"@af, "Prohibido"@es, "Interdit"@fr, "Proibido"@pt, "Verboten"@de, "Verboden"@nl, "Dilarang"@id ;
+    skos:prefLabel "Prohibited"@en, "Verbode"@af, "Prohibido"@es, "Interdit"@fr, "Proibido"@pt, "Verboten"@de, "Verboden"@nl, "Dilarang"@id, "Απαγορευμένο"@el ;
     skos:scopeNote "Not a RiC-O term: kept with the donor agreement, as Heratio keeps it."@en ;
     skos:definition "The institution may not do it."@en .
 
 v:conditional a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Conditional"@en, "Voorwaardelik"@af, "Condicional"@es, "Conditionnel"@fr, "Condicional"@pt, "Bedingt"@de, "Voorwaardelijk"@nl, "Bersyarat"@id ;
+    skos:prefLabel "Conditional"@en, "Voorwaardelik"@af, "Condicional"@es, "Conditionnel"@fr, "Condicional"@pt, "Bedingt"@de, "Voorwaardelijk"@nl, "Bersyarat"@id, "Υπό προϋποθέσεις"@el ;
     skos:scopeNote "Not a RiC-O term: kept with the donor agreement, as Heratio keeps it."@en ;
     skos:definition "The institution may do it on conditions."@en .

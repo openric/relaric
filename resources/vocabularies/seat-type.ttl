@@ -18,48 +18,48 @@ v: a skos:ConceptScheme ;
 v:standard a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Standard"@en, "Standaard"@af, "Estándar"@es, "Standard"@fr, "Padrão"@pt, "Standard"@de, "Standaard"@nl, "Standar"@id ;
+    skos:prefLabel "Standard"@en, "Standaard"@af, "Estándar"@es, "Standard"@fr, "Padrão"@pt, "Standard"@de, "Standaard"@nl, "Standar"@id, "Πρότυπο"@el ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "An ordinary seat at a table."@en .
 
 v:accessible a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Accessible"@en, "Toeganklik"@af, "Accesible"@es, "Accessible"@fr, "Acessível"@pt, "Zugänglich"@de, "Toegankelijk"@nl, "Dapat diakses"@id ;
+    skos:prefLabel "Accessible"@en, "Toeganklik"@af, "Accesible"@es, "Accessible"@fr, "Acessível"@pt, "Zugänglich"@de, "Toegankelijk"@nl, "Dapat diakses"@id, "Προσβάσιμο"@el ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "For a reader using a wheelchair or other aid."@en .
 
 v:computer a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Computer"@en, "Rekenaar"@af, "Ordenador"@es, "Ordinateur"@fr, "Computador"@pt, "Computer"@de, "Computer"@nl, "Komputer"@id ;
+    skos:prefLabel "Computer"@en, "Rekenaar"@af, "Ordenador"@es, "Ordinateur"@fr, "Computador"@pt, "Computer"@de, "Computer"@nl, "Komputer"@id, "Υπολογιστής"@el ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "With a computer."@en .
 
 v:microfilm a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Microfilm"@en, "Mikrofilm"@af, "Microforma"@es, "Microfilm"@fr, "Microfilme"@pt, "Mikrofilm"@de, "Microfilm"@nl, "Mikrofilm"@id ;
+    skos:prefLabel "Microfilm"@en, "Mikrofilm"@af, "Microforma"@es, "Microfilm"@fr, "Microfilme"@pt, "Mikrofilm"@de, "Microfilm"@nl, "Mikrofilm"@id, "Μικροφίλμ"@el ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "At a microfilm or microfiche reader."@en .
 
 v:oversize a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Oversize"@en, "Oorgrootte"@af, "Gran formato"@es, "Grand format"@fr, "Formato grande"@pt, "Überformat"@de, "Oversize"@nl, "Ukuran besar"@id ;
+    skos:prefLabel "Oversize"@en, "Oorgrootte"@af, "Gran formato"@es, "Grand format"@fr, "Formato grande"@pt, "Überformat"@de, "Oversize"@nl, "Ukuran besar"@id, "Υπερμεγέθες"@el ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "At a table for large items such as maps."@en .
 
 v:quiet a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Quiet"@en, "Stil"@af, "Sala de consulta"@es, "Salle de consultation"@fr, "Silêncio"@pt, "Ruhebereich"@de, "Stil"@nl, "Tenang"@id ;
+    skos:prefLabel "Quiet"@en, "Stil"@af, "Sala de consulta"@es, "Salle de consultation"@fr, "Silêncio"@pt, "Ruhebereich"@de, "Stil"@nl, "Tenang"@id, "Αθόρυβο"@el ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "In a quiet zone."@en .
 
 v:group a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Group"@en, "Groep"@af, "Grupo"@es, "Groupe"@fr, "Grupo"@pt, "Gruppe"@de, "Groep"@nl, "Kelompok"@id ;
+    skos:prefLabel "Group"@en, "Groep"@af, "Grupo"@es, "Groupe"@fr, "Grupo"@pt, "Gruppe"@de, "Groep"@nl, "Kelompok"@id, "Ομάδα"@el ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "At a table for a group."@en .
