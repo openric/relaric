@@ -11,7 +11,7 @@ adapted_from: dedupe-user-guide.md
 
 Catalogues gather duplicates: the same item described in two accessions, a fonds imported twice during a migration, two units given the same reference code by mistake. The duplicates screen finds likely pairs and lets a person decide. Nothing is ever changed or merged without someone choosing it.
 
-The screen is under **Describe**, **Duplicate descriptions** (`/duplicates`).
+The screen is in the staff menu under **Reports**, **Duplicate descriptions** (`/duplicates`).
 
 ## Rules
 

@@ -12,7 +12,7 @@ SPARQL is the query language of the graph RelaRiC publishes in RiC-O. It is powe
 
 It is a Preview module, `sparql-questions`, off until an administrator turns it on (see Modules). It also needs AI switched on for the institution in AI settings, with a gateway key; and to run a query, the installation's SPARQL endpoint (`RELARIC_SPARQL_URL`). Every call to the model goes through the AHG AI gateway and is kept in the chained, signed log of inferences as **Writing SPARQL queries**, which also appears in the institution's AI register. It needs the right to create descriptions.
 
-The page is under **Describe**, **Ask the graph** (`/sparql-questions`).
+The page is in the staff menu under **Manage**, **Ask the graph** (`/sparql-questions`).
 
 ## Asking
 
