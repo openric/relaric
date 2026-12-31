@@ -29,7 +29,7 @@ class EnglishOnScreensTest extends TestCase
     use RefreshDatabase;
 
     /** The interface languages translated in full (lang/README.md). */
-    private const FULL = ['af', 'de', 'es', 'el', 'fr', 'id', 'nl', 'pt', 'pt-BR'];
+    private const FULL = ['af', 'de', 'es', 'el', 'fr', 'id', 'ko', 'nl', 'pt', 'pt-BR'];
 
     private const LEVEL = 'https://workspace.openric.org/vocab/level-of-description/';
 

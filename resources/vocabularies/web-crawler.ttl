@@ -22,35 +22,35 @@ v: a skos:ConceptScheme ;
 v:search-engine a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Search engine"@en, "Motor de búsqueda"@es, "Moteur de recherche"@fr, "Mecanismo de pesquisa"@pt, "Suchmaschine"@de, "Zoekmachine"@nl, "Soekenjin"@af, "Mesin pencari"@id, "Μηχανή αναζήτησης"@el ;
+    skos:prefLabel "Search engine"@en, "Motor de búsqueda"@es, "Moteur de recherche"@fr, "Mecanismo de pesquisa"@pt, "Suchmaschine"@de, "Zoekmachine"@nl, "Soekenjin"@af, "Mesin pencari"@id, "Μηχανή αναζήτησης"@el, "검색 엔진"@ko ;
     skos:scopeNote "Operational: how usage statistics tell programs from people, not part of any RiC description."@en ;
     skos:definition "A search engine indexing the catalogue."@en .
 
 v:social a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Social media"@en, "Red social"@es, "Réseaux sociaux"@fr, "Rede social"@pt, "Soziale Medien"@de, "Sociale media"@nl, "Sosiale media"@af, "Media sosial"@id, "Κοινωνικά δίκτυα"@el ;
+    skos:prefLabel "Social media"@en, "Red social"@es, "Réseaux sociaux"@fr, "Rede social"@pt, "Soziale Medien"@de, "Sociale media"@nl, "Sosiale media"@af, "Media sosial"@id, "Κοινωνικά δίκτυα"@el, "소셜 미디어"@ko ;
     skos:scopeNote "Operational: how usage statistics tell programs from people, not part of any RiC description."@en ;
     skos:definition "A social media service showing a preview of a shared link."@en .
 
 v:monitoring a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Monitoring"@en, "Monitorización"@es, "Supervision"@fr, "Monitorização"@pt, "Überwachung"@de, "Monitoring"@nl, "Monitering"@af, "Pemantauan"@id, "Παρακολούθηση"@el ;
+    skos:prefLabel "Monitoring"@en, "Monitorización"@es, "Supervision"@fr, "Monitorização"@pt, "Überwachung"@de, "Monitoring"@nl, "Monitering"@af, "Pemantauan"@id, "Παρακολούθηση"@el, "모니터링"@ko ;
     skos:scopeNote "Operational: how usage statistics tell programs from people, not part of any RiC description."@en ;
     skos:definition "A service checking that the site is up."@en .
 
 v:crawler a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Crawler"@en, "Rastreador"@es, "Robot d'indexation"@fr, "Rastreador"@pt, "Crawler"@de, "Crawler"@nl, "Kruiper"@af, "Perayap"@id, "Crawler"@el ;
+    skos:prefLabel "Crawler"@en, "Rastreador"@es, "Robot d'indexation"@fr, "Rastreador"@pt, "Crawler"@de, "Crawler"@nl, "Kruiper"@af, "Perayap"@id, "Crawler"@el, "크롤러"@ko ;
     skos:scopeNote "Operational: how usage statistics tell programs from people, not part of any RiC description."@en ;
     skos:definition "Another program that reads pages automatically, such as an SEO or AI crawler, an archive or a script."@en .
 
 v:googlebot a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:search-engine ;
-    skos:prefLabel "Googlebot"@en, "Googlebot"@es, "Googlebot"@fr, "Googlebot"@pt, "Googlebot"@de, "Googlebot"@nl, "Googlebot"@af, "Googlebot"@id, "Googlebot"@el ;
+    skos:prefLabel "Googlebot"@en, "Googlebot"@es, "Googlebot"@fr, "Googlebot"@pt, "Googlebot"@de, "Googlebot"@nl, "Googlebot"@af, "Googlebot"@id, "Googlebot"@el, "Googlebot"@ko ;
     skos:scopeNote "Operational: how usage statistics tell programs from people, not part of any RiC description."@en ;
     skos:hiddenLabel "Googlebot" ;
     skos:hiddenLabel "Google-Site-Verification" .
@@ -58,7 +58,7 @@ v:googlebot a skos:Concept ;
 v:bingbot a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:search-engine ;
-    skos:prefLabel "Bingbot"@en, "Bingbot"@es, "Bingbot"@fr, "Bingbot"@pt, "Bingbot"@de, "Bingbot"@nl, "Bingbot"@af, "Bingbot"@id, "Bingbot"@el ;
+    skos:prefLabel "Bingbot"@en, "Bingbot"@es, "Bingbot"@fr, "Bingbot"@pt, "Bingbot"@de, "Bingbot"@nl, "Bingbot"@af, "Bingbot"@id, "Bingbot"@el, "Bingbot"@ko ;
     skos:scopeNote "Operational: how usage statistics tell programs from people, not part of any RiC description."@en ;
     skos:hiddenLabel "bingbot" ;
     skos:hiddenLabel "msnbot" .
@@ -66,28 +66,28 @@ v:bingbot a skos:Concept ;
 v:yahoo-slurp a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:search-engine ;
-    skos:prefLabel "Yahoo Slurp"@en, "Yahoo Slurp"@es, "Yahoo Slurp"@fr, "Yahoo Slurp"@pt, "Yahoo Slurp"@de, "Yahoo Slurp"@nl, "Yahoo Slurp"@af, "Yahoo Slurp"@id, "Yahoo Slurp"@el ;
+    skos:prefLabel "Yahoo Slurp"@en, "Yahoo Slurp"@es, "Yahoo Slurp"@fr, "Yahoo Slurp"@pt, "Yahoo Slurp"@de, "Yahoo Slurp"@nl, "Yahoo Slurp"@af, "Yahoo Slurp"@id, "Yahoo Slurp"@el, "Yahoo Slurp"@ko ;
     skos:scopeNote "Operational: how usage statistics tell programs from people, not part of any RiC description."@en ;
     skos:hiddenLabel "Slurp" .
 
 v:duckduckbot a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:search-engine ;
-    skos:prefLabel "DuckDuckBot"@en, "DuckDuckBot"@es, "DuckDuckBot"@fr, "DuckDuckBot"@pt, "DuckDuckBot"@de, "DuckDuckBot"@nl, "DuckDuckBot"@af, "DuckDuckBot"@id, "DuckDuckBot"@el ;
+    skos:prefLabel "DuckDuckBot"@en, "DuckDuckBot"@es, "DuckDuckBot"@fr, "DuckDuckBot"@pt, "DuckDuckBot"@de, "DuckDuckBot"@nl, "DuckDuckBot"@af, "DuckDuckBot"@id, "DuckDuckBot"@el, "DuckDuckBot"@ko ;
     skos:scopeNote "Operational: how usage statistics tell programs from people, not part of any RiC description."@en ;
     skos:hiddenLabel "DuckDuckBot" .
 
 v:baiduspider a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:search-engine ;
-    skos:prefLabel "Baiduspider"@en, "Baiduspider"@es, "Baiduspider"@fr, "Baiduspider"@pt, "Baiduspider"@de, "Baiduspider"@nl, "Baiduspider"@af, "Baiduspider"@id, "Baiduspider"@el ;
+    skos:prefLabel "Baiduspider"@en, "Baiduspider"@es, "Baiduspider"@fr, "Baiduspider"@pt, "Baiduspider"@de, "Baiduspider"@nl, "Baiduspider"@af, "Baiduspider"@id, "Baiduspider"@el, "Baiduspider"@ko ;
     skos:scopeNote "Operational: how usage statistics tell programs from people, not part of any RiC description."@en ;
     skos:hiddenLabel "Baiduspider" .
 
 v:yandex a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:search-engine ;
-    skos:prefLabel "Yandex"@en, "Yandex"@es, "Yandex"@fr, "Yandex"@pt, "Yandex"@de, "Yandex"@nl, "Yandex"@af, "Yandex"@id, "Yandex"@el ;
+    skos:prefLabel "Yandex"@en, "Yandex"@es, "Yandex"@fr, "Yandex"@pt, "Yandex"@de, "Yandex"@nl, "Yandex"@af, "Yandex"@id, "Yandex"@el, "Yandex"@ko ;
     skos:scopeNote "Operational: how usage statistics tell programs from people, not part of any RiC description."@en ;
     skos:hiddenLabel "YandexBot" ;
     skos:hiddenLabel "YandexImages" .
@@ -95,14 +95,14 @@ v:yandex a skos:Concept ;
 v:applebot a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:search-engine ;
-    skos:prefLabel "Applebot"@en, "Applebot"@es, "Applebot"@fr, "Applebot"@pt, "Applebot"@de, "Applebot"@nl, "Applebot"@af, "Applebot"@id, "Applebot"@el ;
+    skos:prefLabel "Applebot"@en, "Applebot"@es, "Applebot"@fr, "Applebot"@pt, "Applebot"@de, "Applebot"@nl, "Applebot"@af, "Applebot"@id, "Applebot"@el, "Applebot"@ko ;
     skos:scopeNote "Operational: how usage statistics tell programs from people, not part of any RiC description."@en ;
     skos:hiddenLabel "Applebot" .
 
 v:facebook a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:social ;
-    skos:prefLabel "Facebook"@en, "Facebook"@es, "Facebook"@fr, "Facebook"@pt, "Facebook"@de, "Facebook"@nl, "Facebook"@af, "Facebook"@id, "Facebook"@el ;
+    skos:prefLabel "Facebook"@en, "Facebook"@es, "Facebook"@fr, "Facebook"@pt, "Facebook"@de, "Facebook"@nl, "Facebook"@af, "Facebook"@id, "Facebook"@el, "Facebook"@ko ;
     skos:scopeNote "Operational: how usage statistics tell programs from people, not part of any RiC description."@en ;
     skos:hiddenLabel "facebookexternalhit" ;
     skos:hiddenLabel "Facebot" .
@@ -110,105 +110,105 @@ v:facebook a skos:Concept ;
 v:twitter a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:social ;
-    skos:prefLabel "Twitter"@en, "Twitter"@es, "Twitter"@fr, "Twitter"@pt, "Twitter"@de, "Twitter"@nl, "Twitter"@af, "Twitter"@id, "Twitter"@el ;
+    skos:prefLabel "Twitter"@en, "Twitter"@es, "Twitter"@fr, "Twitter"@pt, "Twitter"@de, "Twitter"@nl, "Twitter"@af, "Twitter"@id, "Twitter"@el, "Twitter"@ko ;
     skos:scopeNote "Operational: how usage statistics tell programs from people, not part of any RiC description."@en ;
     skos:hiddenLabel "Twitterbot" .
 
 v:linkedin a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:social ;
-    skos:prefLabel "LinkedIn"@en, "LinkedIn"@es, "LinkedIn"@fr, "LinkedIn"@pt, "LinkedIn"@de, "LinkedIn"@nl, "LinkedIn"@af, "LinkedIn"@id, "LinkedIn"@el ;
+    skos:prefLabel "LinkedIn"@en, "LinkedIn"@es, "LinkedIn"@fr, "LinkedIn"@pt, "LinkedIn"@de, "LinkedIn"@nl, "LinkedIn"@af, "LinkedIn"@id, "LinkedIn"@el, "LinkedIn"@ko ;
     skos:scopeNote "Operational: how usage statistics tell programs from people, not part of any RiC description."@en ;
     skos:hiddenLabel "LinkedInBot" .
 
 v:pinterest a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:social ;
-    skos:prefLabel "Pinterest"@en, "Pinterest"@es, "Pinterest"@fr, "Pinterest"@pt, "Pinterest"@de, "Pinterest"@nl, "Pinterest"@af, "Pinterest"@id, "Pinterest"@el ;
+    skos:prefLabel "Pinterest"@en, "Pinterest"@es, "Pinterest"@fr, "Pinterest"@pt, "Pinterest"@de, "Pinterest"@nl, "Pinterest"@af, "Pinterest"@id, "Pinterest"@el, "Pinterest"@ko ;
     skos:scopeNote "Operational: how usage statistics tell programs from people, not part of any RiC description."@en ;
     skos:hiddenLabel "Pinterest" .
 
 v:slack a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:social ;
-    skos:prefLabel "Slack"@en, "Slack"@es, "Slack"@fr, "Slack"@pt, "Slack"@de, "Slack"@nl, "Slack"@af, "Slack"@id, "Slack"@el ;
+    skos:prefLabel "Slack"@en, "Slack"@es, "Slack"@fr, "Slack"@pt, "Slack"@de, "Slack"@nl, "Slack"@af, "Slack"@id, "Slack"@el, "Slack"@ko ;
     skos:scopeNote "Operational: how usage statistics tell programs from people, not part of any RiC description."@en ;
     skos:hiddenLabel "Slackbot" .
 
 v:whatsapp a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:social ;
-    skos:prefLabel "WhatsApp"@en, "WhatsApp"@es, "WhatsApp"@fr, "WhatsApp"@pt, "WhatsApp"@de, "WhatsApp"@nl, "WhatsApp"@af, "WhatsApp"@id, "WhatsApp"@el ;
+    skos:prefLabel "WhatsApp"@en, "WhatsApp"@es, "WhatsApp"@fr, "WhatsApp"@pt, "WhatsApp"@de, "WhatsApp"@nl, "WhatsApp"@af, "WhatsApp"@id, "WhatsApp"@el, "WhatsApp"@ko ;
     skos:scopeNote "Operational: how usage statistics tell programs from people, not part of any RiC description."@en ;
     skos:hiddenLabel "WhatsApp" .
 
 v:telegram a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:social ;
-    skos:prefLabel "Telegram"@en, "Telegram"@es, "Telegram"@fr, "Telegram"@pt, "Telegram"@de, "Telegram"@nl, "Telegram"@af, "Telegram"@id, "Telegram"@el ;
+    skos:prefLabel "Telegram"@en, "Telegram"@es, "Telegram"@fr, "Telegram"@pt, "Telegram"@de, "Telegram"@nl, "Telegram"@af, "Telegram"@id, "Telegram"@el, "Telegram"@ko ;
     skos:scopeNote "Operational: how usage statistics tell programs from people, not part of any RiC description."@en ;
     skos:hiddenLabel "TelegramBot" .
 
 v:uptime-robot a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:monitoring ;
-    skos:prefLabel "Uptime Robot"@en, "Uptime Robot"@es, "Uptime Robot"@fr, "Uptime Robot"@pt, "Uptime Robot"@de, "Uptime Robot"@nl, "Uptime Robot"@af, "Uptime Robot"@id, "Uptime Robot"@el ;
+    skos:prefLabel "Uptime Robot"@en, "Uptime Robot"@es, "Uptime Robot"@fr, "Uptime Robot"@pt, "Uptime Robot"@de, "Uptime Robot"@nl, "Uptime Robot"@af, "Uptime Robot"@id, "Uptime Robot"@el, "Uptime Robot"@ko ;
     skos:scopeNote "Operational: how usage statistics tell programs from people, not part of any RiC description."@en ;
     skos:hiddenLabel "UptimeRobot" .
 
 v:pingdom a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:monitoring ;
-    skos:prefLabel "Pingdom"@en, "Pingdom"@es, "Pingdom"@fr, "Pingdom"@pt, "Pingdom"@de, "Pingdom"@nl, "Pingdom"@af, "Pingdom"@id, "Pingdom"@el ;
+    skos:prefLabel "Pingdom"@en, "Pingdom"@es, "Pingdom"@fr, "Pingdom"@pt, "Pingdom"@de, "Pingdom"@nl, "Pingdom"@af, "Pingdom"@id, "Pingdom"@el, "Pingdom"@ko ;
     skos:scopeNote "Operational: how usage statistics tell programs from people, not part of any RiC description."@en ;
     skos:hiddenLabel "Pingdom" .
 
 v:statuscake a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:monitoring ;
-    skos:prefLabel "StatusCake"@en, "StatusCake"@es, "StatusCake"@fr, "StatusCake"@pt, "StatusCake"@de, "StatusCake"@nl, "StatusCake"@af, "StatusCake"@id, "StatusCake"@el ;
+    skos:prefLabel "StatusCake"@en, "StatusCake"@es, "StatusCake"@fr, "StatusCake"@pt, "StatusCake"@de, "StatusCake"@nl, "StatusCake"@af, "StatusCake"@id, "StatusCake"@el, "StatusCake"@ko ;
     skos:scopeNote "Operational: how usage statistics tell programs from people, not part of any RiC description."@en ;
     skos:hiddenLabel "StatusCake" .
 
 v:new-relic a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:monitoring ;
-    skos:prefLabel "New Relic"@en, "New Relic"@es, "New Relic"@fr, "New Relic"@pt, "New Relic"@de, "New Relic"@nl, "New Relic"@af, "New Relic"@id, "New Relic"@el ;
+    skos:prefLabel "New Relic"@en, "New Relic"@es, "New Relic"@fr, "New Relic"@pt, "New Relic"@de, "New Relic"@nl, "New Relic"@af, "New Relic"@id, "New Relic"@el, "New Relic"@ko ;
     skos:scopeNote "Operational: how usage statistics tell programs from people, not part of any RiC description."@en ;
     skos:hiddenLabel "NewRelicPinger" .
 
 v:ahrefs a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:crawler ;
-    skos:prefLabel "Ahrefs"@en, "Ahrefs"@es, "Ahrefs"@fr, "Ahrefs"@pt, "Ahrefs"@de, "Ahrefs"@nl, "Ahrefs"@af, "Ahrefs"@id, "Ahrefs"@el ;
+    skos:prefLabel "Ahrefs"@en, "Ahrefs"@es, "Ahrefs"@fr, "Ahrefs"@pt, "Ahrefs"@de, "Ahrefs"@nl, "Ahrefs"@af, "Ahrefs"@id, "Ahrefs"@el, "Ahrefs"@ko ;
     skos:scopeNote "Operational: how usage statistics tell programs from people, not part of any RiC description."@en ;
     skos:hiddenLabel "AhrefsBot" .
 
 v:semrush a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:crawler ;
-    skos:prefLabel "SEMrush"@en, "SEMrush"@es, "SEMrush"@fr, "SEMrush"@pt, "SEMrush"@de, "SEMrush"@nl, "SEMrush"@af, "SEMrush"@id, "SEMrush"@el ;
+    skos:prefLabel "SEMrush"@en, "SEMrush"@es, "SEMrush"@fr, "SEMrush"@pt, "SEMrush"@de, "SEMrush"@nl, "SEMrush"@af, "SEMrush"@id, "SEMrush"@el, "SEMrush"@ko ;
     skos:scopeNote "Operational: how usage statistics tell programs from people, not part of any RiC description."@en ;
     skos:hiddenLabel "SemrushBot" .
 
 v:majestic a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:crawler ;
-    skos:prefLabel "Majestic"@en, "Majestic"@es, "Majestic"@fr, "Majestic"@pt, "Majestic"@de, "Majestic"@nl, "Majestic"@af, "Majestic"@id, "Majestic"@el ;
+    skos:prefLabel "Majestic"@en, "Majestic"@es, "Majestic"@fr, "Majestic"@pt, "Majestic"@de, "Majestic"@nl, "Majestic"@af, "Majestic"@id, "Majestic"@el, "Majestic"@ko ;
     skos:scopeNote "Operational: how usage statistics tell programs from people, not part of any RiC description."@en ;
     skos:hiddenLabel "MJ12bot" .
 
 v:screaming-frog a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:crawler ;
-    skos:prefLabel "Screaming Frog"@en, "Screaming Frog"@es, "Screaming Frog"@fr, "Screaming Frog"@pt, "Screaming Frog"@de, "Screaming Frog"@nl, "Screaming Frog"@af, "Screaming Frog"@id, "Screaming Frog"@el ;
+    skos:prefLabel "Screaming Frog"@en, "Screaming Frog"@es, "Screaming Frog"@fr, "Screaming Frog"@pt, "Screaming Frog"@de, "Screaming Frog"@nl, "Screaming Frog"@af, "Screaming Frog"@id, "Screaming Frog"@el, "Screaming Frog"@ko ;
     skos:scopeNote "Operational: how usage statistics tell programs from people, not part of any RiC description."@en ;
     skos:hiddenLabel "Screaming Frog" .
 
 v:archive-org a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:crawler ;
-    skos:prefLabel "Archive.org"@en, "Archive.org"@es, "Archive.org"@fr, "Archive.org"@pt, "Archive.org"@de, "Archive.org"@nl, "Archive.org"@af, "Archive.org"@id, "Archive.org"@el ;
+    skos:prefLabel "Archive.org"@en, "Archive.org"@es, "Archive.org"@fr, "Archive.org"@pt, "Archive.org"@de, "Archive.org"@nl, "Archive.org"@af, "Archive.org"@id, "Archive.org"@el, "Archive.org"@ko ;
     skos:scopeNote "Operational: how usage statistics tell programs from people, not part of any RiC description."@en ;
     skos:hiddenLabel "archive.org_bot" ;
     skos:hiddenLabel "ia_archiver" .
@@ -216,14 +216,14 @@ v:archive-org a skos:Concept ;
 v:common-crawl a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:crawler ;
-    skos:prefLabel "Common Crawl"@en, "Common Crawl"@es, "Common Crawl"@fr, "Common Crawl"@pt, "Common Crawl"@de, "Common Crawl"@nl, "Common Crawl"@af, "Common Crawl"@id, "Common Crawl"@el ;
+    skos:prefLabel "Common Crawl"@en, "Common Crawl"@es, "Common Crawl"@fr, "Common Crawl"@pt, "Common Crawl"@de, "Common Crawl"@nl, "Common Crawl"@af, "Common Crawl"@id, "Common Crawl"@el, "Common Crawl"@ko ;
     skos:scopeNote "Operational: how usage statistics tell programs from people, not part of any RiC description."@en ;
     skos:hiddenLabel "CCBot" .
 
 v:gptbot a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:crawler ;
-    skos:prefLabel "GPTBot"@en, "GPTBot"@es, "GPTBot"@fr, "GPTBot"@pt, "GPTBot"@de, "GPTBot"@nl, "GPTBot"@af, "GPTBot"@id, "GPTBot"@el ;
+    skos:prefLabel "GPTBot"@en, "GPTBot"@es, "GPTBot"@fr, "GPTBot"@pt, "GPTBot"@de, "GPTBot"@nl, "GPTBot"@af, "GPTBot"@id, "GPTBot"@el, "GPTBot"@ko ;
     skos:scopeNote "Operational: how usage statistics tell programs from people, not part of any RiC description."@en ;
     skos:hiddenLabel "GPTBot" ;
     skos:hiddenLabel "ChatGPT-User" .
@@ -231,7 +231,7 @@ v:gptbot a skos:Concept ;
 v:claudebot a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:crawler ;
-    skos:prefLabel "ClaudeBot"@en, "ClaudeBot"@es, "ClaudeBot"@fr, "ClaudeBot"@pt, "ClaudeBot"@de, "ClaudeBot"@nl, "ClaudeBot"@af, "ClaudeBot"@id, "ClaudeBot"@el ;
+    skos:prefLabel "ClaudeBot"@en, "ClaudeBot"@es, "ClaudeBot"@fr, "ClaudeBot"@pt, "ClaudeBot"@de, "ClaudeBot"@nl, "ClaudeBot"@af, "ClaudeBot"@id, "ClaudeBot"@el, "ClaudeBot"@ko ;
     skos:scopeNote "Operational: how usage statistics tell programs from people, not part of any RiC description."@en ;
     skos:hiddenLabel "ClaudeBot" ;
     skos:hiddenLabel "Claude-Web" .
@@ -239,69 +239,69 @@ v:claudebot a skos:Concept ;
 v:perplexitybot a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:crawler ;
-    skos:prefLabel "PerplexityBot"@en, "PerplexityBot"@es, "PerplexityBot"@fr, "PerplexityBot"@pt, "PerplexityBot"@de, "PerplexityBot"@nl, "PerplexityBot"@af, "PerplexityBot"@id, "PerplexityBot"@el ;
+    skos:prefLabel "PerplexityBot"@en, "PerplexityBot"@es, "PerplexityBot"@fr, "PerplexityBot"@pt, "PerplexityBot"@de, "PerplexityBot"@nl, "PerplexityBot"@af, "PerplexityBot"@id, "PerplexityBot"@el, "PerplexityBot"@ko ;
     skos:scopeNote "Operational: how usage statistics tell programs from people, not part of any RiC description."@en ;
     skos:hiddenLabel "PerplexityBot" .
 
 v:bytespider a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:crawler ;
-    skos:prefLabel "Bytespider"@en, "Bytespider"@es, "Bytespider"@fr, "Bytespider"@pt, "Bytespider"@de, "Bytespider"@nl, "Bytespider"@af, "Bytespider"@id, "Bytespider"@el ;
+    skos:prefLabel "Bytespider"@en, "Bytespider"@es, "Bytespider"@fr, "Bytespider"@pt, "Bytespider"@de, "Bytespider"@nl, "Bytespider"@af, "Bytespider"@id, "Bytespider"@el, "Bytespider"@ko ;
     skos:scopeNote "Operational: how usage statistics tell programs from people, not part of any RiC description."@en ;
     skos:hiddenLabel "Bytespider" .
 
 v:amazonbot a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:crawler ;
-    skos:prefLabel "Amazonbot"@en, "Amazonbot"@es, "Amazonbot"@fr, "Amazonbot"@pt, "Amazonbot"@de, "Amazonbot"@nl, "Amazonbot"@af, "Amazonbot"@id, "Amazonbot"@el ;
+    skos:prefLabel "Amazonbot"@en, "Amazonbot"@es, "Amazonbot"@fr, "Amazonbot"@pt, "Amazonbot"@de, "Amazonbot"@nl, "Amazonbot"@af, "Amazonbot"@id, "Amazonbot"@el, "Amazonbot"@ko ;
     skos:scopeNote "Operational: how usage statistics tell programs from people, not part of any RiC description."@en ;
     skos:hiddenLabel "Amazonbot" .
 
 v:python-requests a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:crawler ;
-    skos:prefLabel "Python Requests"@en, "Python Requests"@es, "Python Requests"@fr, "Python Requests"@pt, "Python Requests"@de, "Python Requests"@nl, "Python Requests"@af, "Python Requests"@id, "Python Requests"@el ;
+    skos:prefLabel "Python Requests"@en, "Python Requests"@es, "Python Requests"@fr, "Python Requests"@pt, "Python Requests"@de, "Python Requests"@nl, "Python Requests"@af, "Python Requests"@id, "Python Requests"@el, "Python Requests"@ko ;
     skos:scopeNote "Operational: how usage statistics tell programs from people, not part of any RiC description."@en ;
     skos:hiddenLabel "python-requests" .
 
 v:curl a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:crawler ;
-    skos:prefLabel "curl"@en, "curl"@es, "curl"@fr, "curl"@pt, "curl"@de, "curl"@nl, "curl"@af, "curl"@id, "curl"@el ;
+    skos:prefLabel "curl"@en, "curl"@es, "curl"@fr, "curl"@pt, "curl"@de, "curl"@nl, "curl"@af, "curl"@id, "curl"@el, "curl"@ko ;
     skos:scopeNote "Operational: how usage statistics tell programs from people, not part of any RiC description."@en ;
     skos:hiddenLabel "curl/" .
 
 v:wget a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:crawler ;
-    skos:prefLabel "Wget"@en, "Wget"@es, "Wget"@fr, "Wget"@pt, "Wget"@de, "Wget"@nl, "Wget"@af, "Wget"@id, "Wget"@el ;
+    skos:prefLabel "Wget"@en, "Wget"@es, "Wget"@fr, "Wget"@pt, "Wget"@de, "Wget"@nl, "Wget"@af, "Wget"@id, "Wget"@el, "Wget"@ko ;
     skos:scopeNote "Operational: how usage statistics tell programs from people, not part of any RiC description."@en ;
     skos:hiddenLabel "Wget/" .
 
 v:java a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:crawler ;
-    skos:prefLabel "Java"@en, "Java"@es, "Java"@fr, "Java"@pt, "Java"@de, "Java"@nl, "Java"@af, "Java"@id, "Java"@el ;
+    skos:prefLabel "Java"@en, "Java"@es, "Java"@fr, "Java"@pt, "Java"@de, "Java"@nl, "Java"@af, "Java"@id, "Java"@el, "Java"@ko ;
     skos:scopeNote "Operational: how usage statistics tell programs from people, not part of any RiC description."@en ;
     skos:hiddenLabel "Java/" .
 
 v:go-http a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:crawler ;
-    skos:prefLabel "Go http"@en, "Go http"@es, "Go http"@fr, "Go http"@pt, "Go http"@de, "Go http"@nl, "Go http"@af, "Go http"@id, "Go http"@el ;
+    skos:prefLabel "Go http"@en, "Go http"@es, "Go http"@fr, "Go http"@pt, "Go http"@de, "Go http"@nl, "Go http"@af, "Go http"@id, "Go http"@el, "Go http"@ko ;
     skos:scopeNote "Operational: how usage statistics tell programs from people, not part of any RiC description."@en ;
     skos:hiddenLabel "Go-http-client" .
 
 v:scrapy a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:crawler ;
-    skos:prefLabel "Scrapy"@en, "Scrapy"@es, "Scrapy"@fr, "Scrapy"@pt, "Scrapy"@de, "Scrapy"@nl, "Scrapy"@af, "Scrapy"@id, "Scrapy"@el ;
+    skos:prefLabel "Scrapy"@en, "Scrapy"@es, "Scrapy"@fr, "Scrapy"@pt, "Scrapy"@de, "Scrapy"@nl, "Scrapy"@af, "Scrapy"@id, "Scrapy"@el, "Scrapy"@ko ;
     skos:scopeNote "Operational: how usage statistics tell programs from people, not part of any RiC description."@en ;
     skos:hiddenLabel "Scrapy" .
 
 v:headlesschrome a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:crawler ;
-    skos:prefLabel "HeadlessChrome"@en, "HeadlessChrome"@es, "HeadlessChrome"@fr, "HeadlessChrome"@pt, "HeadlessChrome"@de, "HeadlessChrome"@nl, "HeadlessChrome"@af, "HeadlessChrome"@id, "HeadlessChrome"@el ;
+    skos:prefLabel "HeadlessChrome"@en, "HeadlessChrome"@es, "HeadlessChrome"@fr, "HeadlessChrome"@pt, "HeadlessChrome"@de, "HeadlessChrome"@nl, "HeadlessChrome"@af, "HeadlessChrome"@id, "HeadlessChrome"@el, "HeadlessChrome"@ko ;
     skos:scopeNote "Operational: how usage statistics tell programs from people, not part of any RiC description."@en ;
     skos:hiddenLabel "HeadlessChrome" .

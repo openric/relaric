@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:present a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Present"@en, "Presente"@es, "Présent"@fr, "Presente"@pt, "Gegenwart"@de, "Heden"@nl, "Huidig"@af, "Hadir"@id, "Παρόν"@el ;
+    skos:prefLabel "Present"@en, "Presente"@es, "Présent"@fr, "Presente"@pt, "Gegenwart"@de, "Heden"@nl, "Huidig"@af, "Hadir"@id, "Παρόν"@el, "현재"@ko ;
     skos:scopeNote "Exported as rico:relationState."@en ;
     skos:definition "The relation holds now."@en .
 
 v:past a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Past"@en, "Pasado"@es, "Passé"@fr, "Passado"@pt, "Vergangenheit"@de, "Verleden"@nl, "Verlede"@af, "Lampau"@id, "Παρελθόν"@el ;
+    skos:prefLabel "Past"@en, "Pasado"@es, "Passé"@fr, "Passado"@pt, "Vergangenheit"@de, "Verleden"@nl, "Verlede"@af, "Lampau"@id, "Παρελθόν"@el, "과거"@ko ;
     skos:scopeNote "Exported as rico:relationState."@en ;
     skos:definition "The relation held before and no longer does."@en .
 
 v:ongoing a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Ongoing"@en, "En curso"@es, "En cours"@fr, "Em curso"@pt, "Laufend"@de, "Lopend"@nl, "Lopend"@af, "Berlangsung"@id, "Σε εξέλιξη"@el ;
+    skos:prefLabel "Ongoing"@en, "En curso"@es, "En cours"@fr, "Em curso"@pt, "Laufend"@de, "Lopend"@nl, "Lopend"@af, "Berlangsung"@id, "Σε εξέλιξη"@el, "진행 중"@ko ;
     skos:scopeNote "Exported as rico:relationState."@en ;
     skos:definition "The relation began and continues."@en .
 
 v:unknown a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Unknown"@en, "Desconocido"@es, "Inconnu"@fr, "Desconhecido"@pt, "Unbekannt"@de, "Onbekend"@nl, "Onbekend"@af, "Tidak diketahui"@id, "Άγνωστο"@el ;
+    skos:prefLabel "Unknown"@en, "Desconocido"@es, "Inconnu"@fr, "Desconhecido"@pt, "Unbekannt"@de, "Onbekend"@nl, "Onbekend"@af, "Tidak diketahui"@id, "Άγνωστο"@el, "미상"@ko ;
     skos:scopeNote "Exported as rico:relationState."@en ;
     skos:definition "Whether the relation holds now is not known."@en .

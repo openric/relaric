@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:hard a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Hard bounce"@en, "Rebote duro"@es, "Rejet définitif"@fr, "Rejeção permanente"@pt, "Hard Bounce"@de, "Hard bounce"@nl, "Hard stuiter"@af, "Bounce keras"@id, "Σκληρή απόρριψη"@el ;
+    skos:prefLabel "Hard bounce"@en, "Rebote duro"@es, "Rejet définitif"@fr, "Rejeção permanente"@pt, "Hard Bounce"@de, "Hard bounce"@nl, "Hard stuiter"@af, "Bounce keras"@id, "Σκληρή απόρριψη"@el, "경성 바운스"@ko ;
     skos:scopeNote "Operational: email delivery, not part of any RiC description."@en ;
     skos:definition "The address does not exist or will never accept mail: it is not written to again."@en .
 
 v:soft a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Soft bounce"@en, "Rebote suave"@es, "Rejet temporaire"@fr, "Rejeção temporária"@pt, "Soft Bounce"@de, "Soft bounce"@nl, "Sagte stuiter"@af, "Bounce lunak"@id, "Απαλή απόρριψη"@el ;
+    skos:prefLabel "Soft bounce"@en, "Rebote suave"@es, "Rejet temporaire"@fr, "Rejeção temporária"@pt, "Soft Bounce"@de, "Soft bounce"@nl, "Sagte stuiter"@af, "Bounce lunak"@id, "Απαλή απόρριψη"@el, "연성 바운스"@ko ;
     skos:scopeNote "Operational: email delivery, not part of any RiC description."@en ;
     skos:definition "The message could not be delivered for now, such as a full mailbox; five in 30 days count as a hard bounce."@en .
 
 v:complaint a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Complaint"@en, "Reclamación"@es, "Réclamation"@fr, "Reclamação"@pt, "Beschwerde"@de, "Klacht"@nl, "Klagte"@af, "Keluhan"@id, "Παράπονο"@el ;
+    skos:prefLabel "Complaint"@en, "Reclamación"@es, "Réclamation"@fr, "Reclamação"@pt, "Beschwerde"@de, "Klacht"@nl, "Klagte"@af, "Keluhan"@id, "Παράπονο"@el, "불만"@ko ;
     skos:scopeNote "Operational: email delivery, not part of any RiC description."@en ;
     skos:definition "The recipient marked the message as spam: the address is not written to again for 12 months."@en .
 
 v:unknown a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Unknown"@en, "Desconocido"@es, "Inconnu"@fr, "Desconhecido"@pt, "Unbekannt"@de, "Onbekend"@nl, "Onbekend"@af, "Tidak diketahui"@id, "Άγνωστο"@el ;
+    skos:prefLabel "Unknown"@en, "Desconocido"@es, "Inconnu"@fr, "Desconhecido"@pt, "Unbekannt"@de, "Onbekend"@nl, "Onbekend"@af, "Tidak diketahui"@id, "Άγνωστο"@el, "알 수 없음"@ko ;
     skos:scopeNote "Operational: email delivery, not part of any RiC description."@en ;
     skos:definition "A report the provider gave no kind for."@en .

@@ -18,76 +18,76 @@ v: a skos:ConceptScheme ;
 v:essential a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Essential"@en, "Noodsaaklik"@af, "Esencial"@es, "Essentiel"@fr, "Essencial"@pt, "Wesentlich"@de, "Essentieel"@nl, "Esensial"@id, "Απαραίτητο"@el ;
+    skos:prefLabel "Essential"@en, "Noodsaaklik"@af, "Esencial"@es, "Essentiel"@fr, "Essencial"@pt, "Wesentlich"@de, "Essentieel"@nl, "Esensial"@id, "Απαραίτητο"@el, "필수"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Cannot do without it."@en .
 
 v:useful a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Useful"@en, "Nuttig"@af, "Útil"@es, "Utile"@fr, "Útil"@pt, "Nützlich"@de, "Nuttig"@nl, "Berguna"@id, "Χρήσιμο"@el ;
+    skos:prefLabel "Useful"@en, "Nuttig"@af, "Útil"@es, "Utile"@fr, "Útil"@pt, "Nützlich"@de, "Nuttig"@nl, "Berguna"@id, "Χρήσιμο"@el, "유용함"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Worth using."@en .
 
 v:background a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Background"@en, "Agtergrond"@af, "Contexto"@es, "Contexte"@fr, "Contextual"@pt, "Hintergrund"@de, "Achtergrond"@nl, "Latar belakang"@id, "Παρασκήνιο"@el ;
+    skos:prefLabel "Background"@en, "Agtergrond"@af, "Contexto"@es, "Contexte"@fr, "Contextual"@pt, "Hintergrund"@de, "Achtergrond"@nl, "Latar belakang"@id, "Παρασκήνιο"@el, "배경"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "For background."@en .
 
 v:contested a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Contested"@en, "Betwis"@af, "Discutido"@es, "Contesté"@fr, "Contestado"@pt, "Umstritten"@de, "Betwist"@nl, "Diperdebatkan"@id, "Αμφισβητούμενο"@el ;
+    skos:prefLabel "Contested"@en, "Betwis"@af, "Discutido"@es, "Contesté"@fr, "Contestado"@pt, "Umstritten"@de, "Betwist"@nl, "Diperdebatkan"@id, "Αμφισβητούμενο"@el, "논쟁적"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Its standing is disputed."@en .
 
 v:weak a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Weak"@en, "Swak"@af, "Débil"@es, "Faible"@fr, "Fraco"@pt, "Schwach"@de, "Zwak"@nl, "Lemah"@id, "Αδύναμο"@el ;
+    skos:prefLabel "Weak"@en, "Swak"@af, "Débil"@es, "Faible"@fr, "Fraco"@pt, "Schwach"@de, "Zwak"@nl, "Lemah"@id, "Αδύναμο"@el, "취약"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Of little weight."@en .
 
 v:duplicate a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Duplicate"@en, "Dupliseer"@af, "Duplicar"@es, "Dupliquer"@fr, "Duplicado"@pt, "Duplizieren"@de, "Dupliceer"@nl, "Duplikat"@id, "Διπλότυπο"@el ;
+    skos:prefLabel "Duplicate"@en, "Dupliseer"@af, "Duplicar"@es, "Dupliquer"@fr, "Duplicado"@pt, "Duplizieren"@de, "Dupliceer"@nl, "Duplikat"@id, "Διπλότυπο"@el, "중복"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "The same as another."@en .
 
 v:excluded a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Excluded"@en, "Uitgesluit"@af, "Excluido"@es, "Exclu"@fr, "Excluído"@pt, "Ausgeschlossen"@de, "Uitgesloten"@nl, "Dikecualikan"@id, "Αποκλεισμένο"@el ;
+    skos:prefLabel "Excluded"@en, "Uitgesluit"@af, "Excluido"@es, "Exclu"@fr, "Excluído"@pt, "Ausgeschlossen"@de, "Uitgesloten"@nl, "Dikecualikan"@id, "Αποκλεισμένο"@el, "제외됨"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Left out."@en .
 
 v:read-later a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Read later"@en, "Lees later"@af, "Leer más tarde"@es, "À lire plus tard"@fr, "Ler mais tarde"@pt, "Später lesen"@de, "Later lezen"@nl, "Baca nanti"@id, "Για ανάγνωση αργότερα"@el ;
+    skos:prefLabel "Read later"@en, "Lees later"@af, "Leer más tarde"@es, "À lire plus tard"@fr, "Ler mais tarde"@pt, "Später lesen"@de, "Later lezen"@nl, "Baca nanti"@id, "Για ανάγνωση αργότερα"@el, "나중에 읽기"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "To read later."@en .
 
 v:method-source a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Method source"@en, "Metodebron"@af, "Fuente metodológica"@es, "Source méthodologique"@fr, "Fonte metodológica"@pt, "Methodenquelle"@de, "Methodologische bron"@nl, "Sumber metode"@id, "Πηγή μεθόδου"@el ;
+    skos:prefLabel "Method source"@en, "Metodebron"@af, "Fuente metodológica"@es, "Source méthodologique"@fr, "Fonte metodológica"@pt, "Methodenquelle"@de, "Methodologische bron"@nl, "Sumber metode"@id, "Πηγή μεθόδου"@el, "방법론 출처"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A source of method."@en .
 
 v:theory-source a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Theory source"@en, "Teoriebron"@af, "Fuente teórica"@es, "Source théorique"@fr, "Fonte teórica"@pt, "Theoriequelle"@de, "Theoretische bron"@nl, "Sumber teori"@id, "Πηγή θεωρίας"@el ;
+    skos:prefLabel "Theory source"@en, "Teoriebron"@af, "Fuente teórica"@es, "Source théorique"@fr, "Fonte teórica"@pt, "Theoriequelle"@de, "Theoretische bron"@nl, "Sumber teori"@id, "Πηγή θεωρίας"@el, "이론 출처"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A source of theory."@en .
 
 v:evidence-source a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Evidence source"@en, "Bewysbron"@af, "Fuente de evidencia"@es, "Source probante"@fr, "Fonte de evidência"@pt, "Evidenzquelle"@de, "Bewijsbron"@nl, "Sumber bukti"@id, "Πηγή τεκμηρίωσης"@el ;
+    skos:prefLabel "Evidence source"@en, "Bewysbron"@af, "Fuente de evidencia"@es, "Source probante"@fr, "Fonte de evidência"@pt, "Evidenzquelle"@de, "Bewijsbron"@nl, "Sumber bukti"@id, "Πηγή τεκμηρίωσης"@el, "근거 출처"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A source of evidence."@en .

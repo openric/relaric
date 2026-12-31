@@ -18,13 +18,13 @@ v: a skos:ConceptScheme ;
 v:manifest a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Manifest"@en, "Manifes"@af, "Manifiesto"@es, "Manifestation"@fr, "Manifesto"@pt, "Manifest"@de, "Manifest"@nl, "Manifest"@id, "Δήλωση"@el ;
+    skos:prefLabel "Manifest"@en, "Manifes"@af, "Manifiesto"@es, "Manifestation"@fr, "Manifesto"@pt, "Manifest"@de, "Manifest"@nl, "Manifest"@id, "Δήλωση"@el, "매니페스트"@ko ;
     skos:scopeNote "Not a RiC-O term: a IIIF Presentation 3 resource type."@en ;
     skos:definition "A IIIF manifest: one described object and its views."@en .
 
 v:collection a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Collection"@en, "Versameling"@af, "Colección"@es, "Collection"@fr, "Coleção"@pt, "Sammlung"@de, "Collectie"@nl, "Koleksi"@id, "Συλλογή"@el ;
+    skos:prefLabel "Collection"@en, "Versameling"@af, "Colección"@es, "Collection"@fr, "Coleção"@pt, "Sammlung"@de, "Collectie"@nl, "Koleksi"@id, "Συλλογή"@el, "수집품"@ko ;
     skos:scopeNote "Not a RiC-O term: a IIIF Presentation 3 resource type."@en ;
     skos:definition "A IIIF collection: a list of manifests and collections."@en .

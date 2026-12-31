@@ -18,69 +18,69 @@ v: a skos:ConceptScheme ;
 v:draft a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Draft"@en, "Konsep"@af, "Borrador"@es, "Ébauche"@fr, "Preliminar"@pt, "Entwurf"@de, "Concept"@nl, "Draf"@id, "Πρόχειρο"@el ;
+    skos:prefLabel "Draft"@en, "Konsep"@af, "Borrador"@es, "Ébauche"@fr, "Preliminar"@pt, "Entwurf"@de, "Concept"@nl, "Draf"@id, "Πρόχειρο"@el, "초안"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the export permit under the National Heritage Resources Act, 1999, as PSIS's ahgSAHRAPlugin keeps it."@en ;
     skos:definition "Being written."@en .
 
 v:pending-approval a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Awaiting approval"@en, "Wag op goedkeuring"@af, "Pendiente de aprobación"@es, "En attente d'approbation"@fr, "Aguardando aprovação"@pt, "Warten auf Genehmigung"@de, "Wacht op goedkeuring"@nl, "Menunggu persetujuan"@id, "Σε αναμονή έγκρισης"@el ;
+    skos:prefLabel "Awaiting approval"@en, "Wag op goedkeuring"@af, "Pendiente de aprobación"@es, "En attente d'approbation"@fr, "Aguardando aprovação"@pt, "Warten auf Genehmigung"@de, "Wacht op goedkeuring"@nl, "Menunggu persetujuan"@id, "Σε αναμονή έγκρισης"@el, "승인 대기 중"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the export permit under the National Heritage Resources Act, 1999, as PSIS's ahgSAHRAPlugin keeps it."@en ;
     skos:definition "With the institution, before it goes to the heritage authority."@en .
 
 v:approved a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Approved by the institution"@en, "Deur die instelling goedgekeur"@af, "Aprobado por la institución"@es, "Approuvé par l'institution"@fr, "Aprovado pela entidade detentora"@pt, "Von der Einrichtung genehmigt"@de, "Goedgekeurd door de instelling"@nl, "Disetujui oleh lembaga"@id, "Εγκρίθηκε από τον ίδρυμα"@el ;
+    skos:prefLabel "Approved by the institution"@en, "Deur die instelling goedgekeur"@af, "Aprobado por la institución"@es, "Approuvé par l'institution"@fr, "Aprovado pela entidade detentora"@pt, "Von der Einrichtung genehmigt"@de, "Goedgekeurd door de instelling"@nl, "Disetujui oleh lembaga"@id, "Εγκρίθηκε από τον ίδρυμα"@el, "기관 승인됨"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the export permit under the National Heritage Resources Act, 1999, as PSIS's ahgSAHRAPlugin keeps it."@en ;
     skos:definition "Ready to submit."@en .
 
 v:returned a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Returned by the institution"@en, "Deur die instelling teruggestuur"@af, "Devuelto por la institución"@es, "Retourné par l'institution"@fr, "Devolvido pela entidade detentora"@pt, "Von der Einrichtung zurückgegeben"@de, "Teruggestuurd door de instelling"@nl, "Dikembalikan oleh lembaga"@id, "Επεστράφη από τον ίδρυμα"@el ;
+    skos:prefLabel "Returned by the institution"@en, "Deur die instelling teruggestuur"@af, "Devuelto por la institución"@es, "Retourné par l'institution"@fr, "Devolvido pela entidade detentora"@pt, "Von der Einrichtung zurückgegeben"@de, "Teruggestuurd door de instelling"@nl, "Dikembalikan oleh lembaga"@id, "Επεστράφη από τον ίδρυμα"@el, "기관에서 반송됨"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the export permit under the National Heritage Resources Act, 1999, as PSIS's ahgSAHRAPlugin keeps it."@en ;
     skos:definition "Sent back to the applicant."@en .
 
 v:submitted a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Submitted"@en, "Ingedien"@af, "Enviado"@es, "Soumis"@fr, "Submetido"@pt, "Eingereicht"@de, "Ingediend"@nl, "Diajukan"@id, "Υποβλήθηκε"@el ;
+    skos:prefLabel "Submitted"@en, "Ingedien"@af, "Enviado"@es, "Soumis"@fr, "Submetido"@pt, "Eingereicht"@de, "Ingediend"@nl, "Diajukan"@id, "Υποβλήθηκε"@el, "제출됨"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the export permit under the National Heritage Resources Act, 1999, as PSIS's ahgSAHRAPlugin keeps it."@en ;
     skos:definition "With the heritage authority."@en .
 
 v:issued a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Permit issued"@en, "Permit uitgereik"@af, "Autorización emitida"@es, "Permis délivré"@fr, "Autorização emitida"@pt, "Genehmigung erteilt"@de, "Machtiging afgegeven"@nl, "Izin diterbitkan"@id, "Άδεια εκδόθηκε"@el ;
+    skos:prefLabel "Permit issued"@en, "Permit uitgereik"@af, "Autorización emitida"@es, "Permis délivré"@fr, "Autorização emitida"@pt, "Genehmigung erteilt"@de, "Machtiging afgegeven"@nl, "Izin diterbitkan"@id, "Άδεια εκδόθηκε"@el, "허가증 발급됨"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the export permit under the National Heritage Resources Act, 1999, as PSIS's ahgSAHRAPlugin keeps it."@en ;
     skos:definition "The authority issued the permit."@en .
 
 v:declined a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Declined"@en, "Geweier"@af, "Denegado"@es, "Refusé"@fr, "Recusado"@pt, "Abgelehnt"@de, "Geweigerd"@nl, "Ditolak"@id, "Απορρίφθηκε"@el ;
+    skos:prefLabel "Declined"@en, "Geweier"@af, "Denegado"@es, "Refusé"@fr, "Recusado"@pt, "Abgelehnt"@de, "Geweigerd"@nl, "Ditolak"@id, "Απορρίφθηκε"@el, "거부됨"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the export permit under the National Heritage Resources Act, 1999, as PSIS's ahgSAHRAPlugin keeps it."@en ;
     skos:definition "The authority declined it."@en .
 
 v:expired a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Expired"@en, "Verval"@af, "Expirado"@es, "Expiré"@fr, "Expirado"@pt, "Abgelaufen"@de, "Verlopen"@nl, "Kedaluwarsa"@id, "Έληξε"@el ;
+    skos:prefLabel "Expired"@en, "Verval"@af, "Expirado"@es, "Expiré"@fr, "Expirado"@pt, "Abgelaufen"@de, "Verlopen"@nl, "Kedaluwarsa"@id, "Έληξε"@el, "만료됨"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the export permit under the National Heritage Resources Act, 1999, as PSIS's ahgSAHRAPlugin keeps it."@en ;
     skos:definition "Its period has ended."@en .
 
 v:revoked a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Revoked"@en, "Herroep"@af, "Revocado"@es, "Révoqué"@fr, "Revogado"@pt, "Widerrufen"@de, "Ingetrokken"@nl, "Dicabut"@id, "Ανακλήθηκε"@el ;
+    skos:prefLabel "Revoked"@en, "Herroep"@af, "Revocado"@es, "Révoqué"@fr, "Revogado"@pt, "Widerrufen"@de, "Ingetrokken"@nl, "Dicabut"@id, "Ανακλήθηκε"@el, "취소됨"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the export permit under the National Heritage Resources Act, 1999, as PSIS's ahgSAHRAPlugin keeps it."@en ;
     skos:definition "The authority withdrew it."@en .
 
 v:closed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Closed"@en, "Gesluit"@af, "Cerrado"@es, "Fermé"@fr, "Fechado"@pt, "Geschlossen"@de, "Gesloten"@nl, "Ditutup"@id, "Κλειστό"@el ;
+    skos:prefLabel "Closed"@en, "Gesluit"@af, "Cerrado"@es, "Fermé"@fr, "Fechado"@pt, "Geschlossen"@de, "Gesloten"@nl, "Ditutup"@id, "Κλειστό"@el, "닫힘"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the export permit under the National Heritage Resources Act, 1999, as PSIS's ahgSAHRAPlugin keeps it."@en ;
     skos:definition "The objects have come back, or the permit was not used."@en .

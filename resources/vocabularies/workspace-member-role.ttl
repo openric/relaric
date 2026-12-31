@@ -18,41 +18,41 @@ v: a skos:ConceptScheme ;
 v:owner a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Owner"@en, "Eienaar"@af, "Propietario"@es, "Propriétaire"@fr, "Proprietário"@pt, "Eigentümer"@de, "Eigenaar"@nl, "Pemilik"@id, "Ο ιδιοκτήτης"@el ;
+    skos:prefLabel "Owner"@en, "Eienaar"@af, "Propietario"@es, "Propriétaire"@fr, "Proprietário"@pt, "Eigentümer"@de, "Eigenaar"@nl, "Pemilik"@id, "Ο ιδιοκτήτης"@el, "소유자"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Made it; may do everything, and give it away."@en .
 
 v:admin a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Administrator"@en, "Administrateur"@af, "Administrador"@es, "Administrateur"@fr, "Administrador"@pt, "Administrator"@de, "Beheerder"@nl, "Administrator"@id, "Διαχειριστής"@el ;
+    skos:prefLabel "Administrator"@en, "Administrateur"@af, "Administrador"@es, "Administrateur"@fr, "Administrador"@pt, "Administrator"@de, "Beheerder"@nl, "Administrator"@id, "Διαχειριστής"@el, "관리자"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "May invite and remove members and change it."@en .
 
 v:editor a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Editor"@en, "Redakteur"@af, "Editor"@es, "Rédacteur"@fr, "Editor"@pt, "Bearbeiter"@de, "Redacteur"@nl, "Penyunting"@id, "Επεξεργαστής"@el ;
+    skos:prefLabel "Editor"@en, "Redakteur"@af, "Editor"@es, "Rédacteur"@fr, "Editor"@pt, "Bearbeiter"@de, "Redacteur"@nl, "Penyunting"@id, "Επεξεργαστής"@el, "편집자"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "May add and remove resources and files."@en .
 
 v:contributor a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Contributor"@en, "Bydraer"@af, "Colaborador"@es, "Contributeur"@fr, "Contribuinte"@pt, "Mitwirkender"@de, "Bijdrager"@nl, "Kontributor"@id, "Συνεισφέρων"@el ;
+    skos:prefLabel "Contributor"@en, "Bydraer"@af, "Colaborador"@es, "Contributeur"@fr, "Contribuinte"@pt, "Mitwirkender"@de, "Bijdrager"@nl, "Kontributor"@id, "Συνεισφέρων"@el, "기여자"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "May add resources and files."@en .
 
 v:member a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Member"@en, "Lid"@af, "Miembro"@es, "Membre"@fr, "Membro"@pt, "Mitglied"@de, "Lid"@nl, "Anggota"@id, "Μέλος"@el ;
+    skos:prefLabel "Member"@en, "Lid"@af, "Miembro"@es, "Membre"@fr, "Membro"@pt, "Mitglied"@de, "Lid"@nl, "Anggota"@id, "Μέλος"@el, "멤버"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "May read it."@en .
 
 v:viewer a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Viewer"@en, "Kyker"@af, "Lector"@es, "Lecteur"@fr, "Observador"@pt, "Betrachter"@de, "Bekijker"@nl, "Penampil"@id, "Θεατής"@el ;
+    skos:prefLabel "Viewer"@en, "Kyker"@af, "Lector"@es, "Lecteur"@fr, "Observador"@pt, "Betrachter"@de, "Bekijker"@nl, "Penampil"@id, "Θεατής"@el, "뷰어"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "May read it."@en .

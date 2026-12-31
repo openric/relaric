@@ -18,20 +18,20 @@ v: a skos:ConceptScheme ;
 v:minimal a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Minimal"@en, "Mínimo"@es, "Minimal"@fr, "Mínimo"@pt, "Minimal"@de, "Minimaal"@nl, "Minimaal"@af, "Minimal"@id, "Ελάχιστο"@el ;
+    skos:prefLabel "Minimal"@en, "Mínimo"@es, "Minimal"@fr, "Mínimo"@pt, "Minimal"@de, "Minimaal"@nl, "Minimaal"@af, "Minimal"@id, "Ελάχιστο"@el, "최소"@ko ;
     skos:scopeNote "ISDIAH 5.6.5."@en ;
     skos:definition "Only the mandatory elements are described."@en .
 
 v:partial a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Partial"@en, "Parcial"@es, "Partiel"@fr, "Parcial"@pt, "Teilweise"@de, "Gedeeltelijk"@nl, "Parsiële"@af, "Parsial"@id, "Μερικό"@el ;
+    skos:prefLabel "Partial"@en, "Parcial"@es, "Partiel"@fr, "Parcial"@pt, "Teilweise"@de, "Gedeeltelijk"@nl, "Parsiële"@af, "Parsial"@id, "Μερικό"@el, "부분"@ko ;
     skos:scopeNote "ISDIAH 5.6.5."@en ;
     skos:definition "Some optional elements are described as well."@en .
 
 v:full a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Full"@en, "Completo"@es, "Complet"@fr, "Completo"@pt, "Vollständig"@de, "Volledig"@nl, "Volledige"@af, "Penuh"@id, "Πλήρες"@el ;
+    skos:prefLabel "Full"@en, "Completo"@es, "Complet"@fr, "Completo"@pt, "Vollständig"@de, "Volledig"@nl, "Volledige"@af, "Penuh"@id, "Πλήρες"@el, "전체"@ko ;
     skos:scopeNote "ISDIAH 5.6.5."@en ;
     skos:definition "All relevant elements are described."@en .

@@ -18,41 +18,41 @@ v: a skos:ConceptScheme ;
 v:verified a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Verified"@en, "Geverifieer"@af, "Verificado"@es, "Vérifié"@fr, "Verificado"@pt, "Verifiziert"@de, "Geverifieerd"@nl, "Terverifikasi"@id, "Επαληθεύτηκε"@el ;
+    skos:prefLabel "Verified"@en, "Geverifieer"@af, "Verificado"@es, "Vérifié"@fr, "Verificado"@pt, "Verifiziert"@de, "Geverifieerd"@nl, "Terverifikasi"@id, "Επαληθεύτηκε"@el, "확인됨"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's federation with its peers, as Heratio's ahg-federation keeps it."@en ;
     skos:definition "Signed with Ed25519 by the key pinned for the peer."@en .
 
 v:pinned a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Verified, key pinned"@en, "Geverifieer, sleutel vasgepen"@af, "Verificado, clave fijada"@es, "Vérifié, clé épinglée"@fr, "Verificado, chave fixada"@pt, "Verifiziert, Schlüssel angepinnt"@de, "Geverifieerd, sleutel vastgemaakt"@nl, "Terverifikasi, kunci disematkan"@id, "Επαληθεύτηκε, κλειδί καρφιτσωμένο"@el ;
+    skos:prefLabel "Verified, key pinned"@en, "Geverifieer, sleutel vasgepen"@af, "Verificado, clave fijada"@es, "Vérifié, clé épinglée"@fr, "Verificado, chave fixada"@pt, "Verifiziert, Schlüssel angepinnt"@de, "Geverifieerd, sleutel vastgemaakt"@nl, "Terverifikasi, kunci disematkan"@id, "Επαληθεύτηκε, κλειδί καρφιτσωμένο"@el, "확인됨, 키 고정됨"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's federation with its peers, as Heratio's ahg-federation keeps it."@en ;
     skos:definition "Signed, and the peer's key pinned now, on first use."@en .
 
 v:unsigned a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Unsigned"@en, "Ongeteken"@af, "Sin firmar"@es, "Non signé"@fr, "Não assinado"@pt, "Unsigniert"@de, "Ondertekend"@nl, "Tidak ditandatangani"@id, "Αυτόγραφο"@el ;
+    skos:prefLabel "Unsigned"@en, "Ongeteken"@af, "Sin firmar"@es, "Non signé"@fr, "Não assinado"@pt, "Unsigniert"@de, "Ondertekend"@nl, "Tidak ditandatangani"@id, "Αυτόγραφο"@el, "서명되지 않음"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's federation with its peers, as Heratio's ahg-federation keeps it."@en ;
     skos:definition "The answer carried no signature."@en .
 
 v:mismatch a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Key changed"@en, "Sleutel verander"@af, "Clave modificada"@es, "Clé modifiée"@fr, "Chave alterada"@pt, "Schlüssel geändert"@de, "Sleutel gewijzigd"@nl, "Kunci berubah"@id, "Το κλειδί άλλαξε"@el ;
+    skos:prefLabel "Key changed"@en, "Sleutel verander"@af, "Clave modificada"@es, "Clé modifiée"@fr, "Chave alterada"@pt, "Schlüssel geändert"@de, "Sleutel gewijzigd"@nl, "Kunci berubah"@id, "Το κλειδί άλλαξε"@el, "키 변경됨"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's federation with its peers, as Heratio's ahg-federation keeps it."@en ;
     skos:definition "Signed by a key other than the one pinned: not trusted until an operator clears the pin."@en .
 
 v:invalid a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Signature wrong"@en, "Handtekening verkeerd"@af, "Firma incorrecta"@es, "Signature incorrecte"@fr, "Assinatura incorreta"@pt, "Signatur falsch"@de, "Handtekening onjuist"@nl, "Tanda tangan salah"@id, "Η υπογραφή είναι λανθασμένη"@el ;
+    skos:prefLabel "Signature wrong"@en, "Handtekening verkeerd"@af, "Firma incorrecta"@es, "Signature incorrecte"@fr, "Assinatura incorreta"@pt, "Signatur falsch"@de, "Handtekening onjuist"@nl, "Tanda tangan salah"@id, "Η υπογραφή είναι λανθασμένη"@el, "서명 오류"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's federation with its peers, as Heratio's ahg-federation keeps it."@en ;
     skos:definition "The signature does not match the answer."@en .
 
 v:local a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "On this server"@en, "Op hierdie bediener"@af, "En este servidor"@es, "Sur ce serveur"@fr, "Neste servidor"@pt, "Auf diesem Server"@de, "Op deze server"@nl, "Di server ini"@id, "Σε αυτόν τον διακομιστή"@el ;
+    skos:prefLabel "On this server"@en, "Op hierdie bediener"@af, "En este servidor"@es, "Sur ce serveur"@fr, "Neste servidor"@pt, "Auf diesem Server"@de, "Op deze server"@nl, "Di server ini"@id, "Σε αυτόν τον διακομιστή"@el, "이 서버에서"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's federation with its peers, as Heratio's ahg-federation keeps it."@en ;
     skos:definition "An institution on this installation, read here: nothing to verify."@en .

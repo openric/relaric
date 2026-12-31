@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:quote a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Quote"@en, "Kwotasie"@af, "Presupuesto"@es, "Citation"@fr, "Citação"@pt, "Angebot"@de, "Offerte"@nl, "Kutipan"@id, "Προσφορά"@el ;
+    skos:prefLabel "Quote"@en, "Kwotasie"@af, "Presupuesto"@es, "Citation"@fr, "Citação"@pt, "Angebot"@de, "Offerte"@nl, "Kutipan"@id, "Προσφορά"@el, "견적서"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's vendors and the work they do on its records, as Heratio's ahg-vendor keeps it."@en ;
     skos:definition "The vendor's quote."@en .
 
 v:invoice a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Invoice"@en, "Faktuur"@af, "Factura"@es, "Facture"@fr, "Fatura"@pt, "Rechnung"@de, "Factuur"@nl, "Faktur"@id, "Τιμολόγιο"@el ;
+    skos:prefLabel "Invoice"@en, "Faktuur"@af, "Factura"@es, "Facture"@fr, "Fatura"@pt, "Rechnung"@de, "Factuur"@nl, "Faktur"@id, "Τιμολόγιο"@el, "청구서"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's vendors and the work they do on its records, as Heratio's ahg-vendor keeps it."@en ;
     skos:definition "The vendor's invoice."@en .
 
 v:condition-report a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Condition report"@en, "Toestandverslag"@af, "Informe de estado"@es, "Rapport d'état de conservation"@fr, "Relatório de estado"@pt, "Zustandsbericht"@de, "Conditierapport"@nl, "Laporan kondisi"@id, "Έκθεση κατάστασης"@el ;
+    skos:prefLabel "Condition report"@en, "Toestandverslag"@af, "Informe de estado"@es, "Rapport d'état de conservation"@fr, "Relatório de estado"@pt, "Zustandsbericht"@de, "Conditierapport"@nl, "Laporan kondisi"@id, "Έκθεση κατάστασης"@el, "상태 보고서"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's vendors and the work they do on its records, as Heratio's ahg-vendor keeps it."@en ;
     skos:definition "A report on the condition of the records."@en .
 
 v:photograph a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Photograph"@en, "Foto"@af, "Fotografía"@es, "Photographie"@fr, "Fotografia"@pt, "Fotografie"@de, "Foto"@nl, "Foto"@id, "Φωτογραφία"@el ;
+    skos:prefLabel "Photograph"@en, "Foto"@af, "Fotografía"@es, "Photographie"@fr, "Fotografia"@pt, "Fotografie"@de, "Foto"@nl, "Foto"@id, "Φωτογραφία"@el, "사진"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's vendors and the work they do on its records, as Heratio's ahg-vendor keeps it."@en ;
     skos:definition "A photograph of the records."@en .
 
 v:other a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Other"@en, "Ander"@af, "Otro"@es, "Autre"@fr, "Outro"@pt, "Andere"@de, "Overige"@nl, "Lainnya"@id, "Άλλο"@el ;
+    skos:prefLabel "Other"@en, "Ander"@af, "Otro"@es, "Autre"@fr, "Outro"@pt, "Andere"@de, "Overige"@nl, "Lainnya"@id, "Άλλο"@el, "기타"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's vendors and the work they do on its records, as Heratio's ahg-vendor keeps it."@en ;
     skos:definition "Another document."@en .

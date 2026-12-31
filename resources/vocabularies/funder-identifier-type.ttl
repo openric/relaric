@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:ror a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "ROR"@en, "ROR"@af, "ROR"@es, "ROR"@fr, "ROR"@pt, "ROR"@de, "ROR"@nl, "ROR"@id, "ROR"@el ;
+    skos:prefLabel "ROR"@en, "ROR"@af, "ROR"@es, "ROR"@fr, "ROR"@pt, "ROR"@de, "ROR"@nl, "ROR"@id, "ROR"@el, "ROR"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the DOIs the institution registers at DataCite for its units of description, as Heratio's ahg-doi-manage keeps them."@en ;
     skos:definition "A Research Organization Registry identifier."@en .
 
 v:crossref-funder-id a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Crossref Funder ID"@en, "Crossref-befondser-ID"@af, "ID de financiador de Crossref"@es, "Identifiant Crossref Financeur"@fr, "ID de financiador Crossref"@pt, "ID Pemberi Dana Crossref"@id, "Αναγνωριστικό Χρηματοδότη Crossref"@el ;
+    skos:prefLabel "Crossref Funder ID"@en, "Crossref-befondser-ID"@af, "ID de financiador de Crossref"@es, "Identifiant Crossref Financeur"@fr, "ID de financiador Crossref"@pt, "ID Pemberi Dana Crossref"@id, "Αναγνωριστικό Χρηματοδότη Crossref"@el, "Crossref 지원자 ID"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the DOIs the institution registers at DataCite for its units of description, as Heratio's ahg-doi-manage keeps them."@en ;
     skos:definition "An identifier from the Crossref Funder Registry."@en .
 
 v:isni a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "ISNI"@en, "ISNI"@af, "ISNI"@es, "ISNI"@fr, "ISNI"@pt, "ISNI"@de, "ISNI"@nl, "ISNI"@id, "ISNI"@el ;
+    skos:prefLabel "ISNI"@en, "ISNI"@af, "ISNI"@es, "ISNI"@fr, "ISNI"@pt, "ISNI"@de, "ISNI"@nl, "ISNI"@id, "ISNI"@el, "ISNI"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the DOIs the institution registers at DataCite for its units of description, as Heratio's ahg-doi-manage keeps them."@en ;
     skos:definition "An International Standard Name Identifier."@en .
 
 v:grid a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "GRID"@en, "GRID"@af, "GRID"@es, "GRID"@fr, "GRID"@pt, "GRID"@de, "GRID"@nl, "GRID"@id, "GRID"@el ;
+    skos:prefLabel "GRID"@en, "GRID"@af, "GRID"@es, "GRID"@fr, "GRID"@pt, "GRID"@de, "GRID"@nl, "GRID"@id, "GRID"@el, "GRID"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the DOIs the institution registers at DataCite for its units of description, as Heratio's ahg-doi-manage keeps them."@en ;
     skos:definition "A Global Research Identifier Database identifier."@en .
 
 v:other a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Other"@en, "Ander"@af, "Otro"@es, "Autre"@fr, "Outro"@pt, "Andere"@de, "Overige"@nl, "Lainnya"@id, "Άλλο"@el ;
+    skos:prefLabel "Other"@en, "Ander"@af, "Otro"@es, "Autre"@fr, "Outro"@pt, "Andere"@de, "Overige"@nl, "Lainnya"@id, "Άλλο"@el, "기타"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the DOIs the institution registers at DataCite for its units of description, as Heratio's ahg-doi-manage keeps them."@en ;
     skos:definition "Another scheme."@en .

@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:permanent a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Permanent"@en, "Permanent"@af, "Permanente"@es, "Permanent"@fr, "Permanente"@pt, "Dauerhaft"@de, "Permanent"@nl, "Permanen"@id, "Μόνιμο"@el ;
+    skos:prefLabel "Permanent"@en, "Permanent"@af, "Permanente"@es, "Permanent"@fr, "Permanente"@pt, "Dauerhaft"@de, "Permanent"@nl, "Permanen"@id, "Μόνιμο"@el, "영구"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the record's provenance overview, as Heratio keeps it."@en ;
     skos:definition "Permanent custody."@en .
 
 v:temporary a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Temporary"@en, "Tydelik"@af, "Temporal"@es, "Temporaire"@fr, "Provisório"@pt, "Temporär"@de, "Tijdelijk"@nl, "Temporer"@id, "Προσωρινό"@el ;
+    skos:prefLabel "Temporary"@en, "Tydelik"@af, "Temporal"@es, "Temporaire"@fr, "Provisório"@pt, "Temporär"@de, "Tijdelijk"@nl, "Temporer"@id, "Προσωρινό"@el, "임시"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the record's provenance overview, as Heratio keeps it."@en ;
     skos:definition "Temporary custody."@en .
 
 v:loan a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Loan"@en, "Lening"@af, "Préstamo"@es, "Prêt"@fr, "Comodato"@pt, "Leihgabe"@de, "Lening"@nl, "Peminjaman"@id, "Δανεισμός"@el ;
+    skos:prefLabel "Loan"@en, "Lening"@af, "Préstamo"@es, "Prêt"@fr, "Comodato"@pt, "Leihgabe"@de, "Lening"@nl, "Peminjaman"@id, "Δανεισμός"@el, "차용"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the record's provenance overview, as Heratio keeps it."@en ;
     skos:definition "Custody on loan."@en .
 
 v:deposit a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Deposit"@en, "Deposito"@af, "Depósito"@es, "Dépôt"@fr, "Depósito"@pt, "Depot"@de, "Depot"@nl, "Deposit"@id, "Κατάθεση"@el ;
+    skos:prefLabel "Deposit"@en, "Deposito"@af, "Depósito"@es, "Dépôt"@fr, "Depósito"@pt, "Depot"@de, "Depot"@nl, "Deposit"@id, "Κατάθεση"@el, "기탁"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the record's provenance overview, as Heratio keeps it."@en ;
     skos:definition "Custody on deposit."@en .

@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:summary a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Summary"@en, "Resumen"@es, "Résumé"@fr, "Resumo"@pt, "Zusammenfassung"@de, "Samenvatting"@nl, "Opsomming"@af, "Ringkasan"@id, "Περίληψη"@el ;
+    skos:prefLabel "Summary"@en, "Resumen"@es, "Résumé"@fr, "Resumo"@pt, "Zusammenfassung"@de, "Samenvatting"@nl, "Opsomming"@af, "Ringkasan"@id, "Περίληψη"@el, "요약"@ko ;
     skos:scopeNote "Operational: the report builder, not part of any RiC description."@en ;
     skos:definition "How many entities the report covers, and how many of them are published."@en .
 
 v:table a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Table"@en, "Tabla"@es, "Tableau"@fr, "Tabela"@pt, "Tabelle"@de, "Tabel"@nl, "Tabel"@af, "Tabel"@id, "Πίνακας"@el ;
+    skos:prefLabel "Table"@en, "Tabla"@es, "Tableau"@fr, "Tabela"@pt, "Tabelle"@de, "Tabel"@nl, "Tabel"@af, "Tabel"@id, "Πίνακας"@el, "표"@ko ;
     skos:scopeNote "Operational: the report builder, not part of any RiC description."@en ;
     skos:definition "The entities, one to a row, with the columns chosen."@en .
 
 v:counts a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Counts"@en, "Recuentos"@es, "Comptes"@fr, "Contagens"@pt, "Anzahlen"@de, "Aantallen"@nl, "Tel"@af, "Jumlah"@id, "Μετρήσεις"@el ;
+    skos:prefLabel "Counts"@en, "Recuentos"@es, "Comptes"@fr, "Contagens"@pt, "Anzahlen"@de, "Aantallen"@nl, "Tel"@af, "Jumlah"@id, "Μετρήσεις"@el, "카운트"@ko ;
     skos:scopeNote "Operational: the report builder, not part of any RiC description."@en ;
     skos:definition "How many entities there are of each level, repository, type, publication or year."@en .
 
 v:text a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Text"@en, "Texto"@es, "Texte"@fr, "Texto"@pt, "Text"@de, "Tekst"@nl, "Teks"@af, "Teks"@id, "Κείμενο"@el ;
+    skos:prefLabel "Text"@en, "Texto"@es, "Texte"@fr, "Texto"@pt, "Text"@de, "Tekst"@nl, "Teks"@af, "Teks"@id, "Κείμενο"@el, "텍스트"@ko ;
     skos:scopeNote "Operational: the report builder, not part of any RiC description."@en ;
     skos:definition "A heading and paragraphs written for the report."@en .

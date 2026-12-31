@@ -18,20 +18,20 @@ v: a skos:ConceptScheme ;
 v:certain a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Certain"@en, "Cierto"@es, "Certain"@fr, "Certo"@pt, "Sicher"@de, "Zeker"@nl, "Sekere"@af, "Tentu"@id, "Σίγουρο"@el ;
+    skos:prefLabel "Certain"@en, "Cierto"@es, "Certain"@fr, "Certo"@pt, "Sicher"@de, "Zeker"@nl, "Sekere"@af, "Tentu"@id, "Σίγουρο"@el, "확실"@ko ;
     skos:scopeNote "Exported as rico:relationCertainty."@en ;
     skos:definition "The relation is established."@en .
 
 v:probable a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Probable"@en, "Probable"@es, "Probable"@fr, "Provável"@pt, "Wahrscheinlich"@de, "Waarschijnlijk"@nl, "Waarskynlike"@af, "Mungkin"@id, "Πιθανό"@el ;
+    skos:prefLabel "Probable"@en, "Probable"@es, "Probable"@fr, "Provável"@pt, "Wahrscheinlich"@de, "Waarschijnlijk"@nl, "Waarskynlike"@af, "Mungkin"@id, "Πιθανό"@el, "가능성 높음"@ko ;
     skos:scopeNote "Exported as rico:relationCertainty."@en ;
     skos:definition "The relation is likely but not established."@en .
 
 v:possible a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Possible"@en, "Posible"@es, "Possible"@fr, "Possível"@pt, "Möglich"@de, "Mogelijk"@nl, "Moontlike"@af, "Possibilitas"@id, "Πιθανό"@el ;
+    skos:prefLabel "Possible"@en, "Posible"@es, "Possible"@fr, "Possível"@pt, "Möglich"@de, "Mogelijk"@nl, "Moontlike"@af, "Possibilitas"@id, "Πιθανό"@el, "가능성 있음"@ko ;
     skos:scopeNote "Exported as rico:relationCertainty."@en ;
     skos:definition "The relation may hold; the evidence is weak."@en .

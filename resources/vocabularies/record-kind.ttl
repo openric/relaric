@@ -20,54 +20,54 @@ v: a skos:ConceptScheme ;
 v:institution a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Institution"@en, "Institución"@es, "Institution"@fr, "Instituição"@pt, "Institution"@de, "Instelling"@nl, "Instelling"@af, "Lembaga"@id, "Ίδρυμα"@el ;
+    skos:prefLabel "Institution"@en, "Institución"@es, "Institution"@fr, "Instituição"@pt, "Institution"@de, "Instelling"@nl, "Instelling"@af, "Lembaga"@id, "Ίδρυμα"@el, "기관"@ko ;
     skos:definition "The institution itself: its settings, accounts, roles and audit log."@en .
 
 v:repository a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Repository"@en, "Institución archivística"@es, "Dépôt"@fr, "Entidade detentora"@pt, "Archiv"@de, "Archiefbewaarplaats"@nl, "Bewaarplek"@af, "Tempat penyimpanan"@id, "Αρχειακός φορέας"@el ;
+    skos:prefLabel "Repository"@en, "Institución archivística"@es, "Dépôt"@fr, "Entidade detentora"@pt, "Archiv"@de, "Archiefbewaarplaats"@nl, "Bewaarplek"@af, "Tempat penyimpanan"@id, "Αρχειακός φορέας"@el, "기록관"@ko ;
     skos:definition "Repositories (ISDIAH)."@en .
 
 v:description a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Archival description"@en, "Descripción de archivo"@es, "Description archivistique"@fr, "Descrição de arquivo"@pt, "Archivalische Beschreibung"@de, "Archivistische beschrijving"@nl, "Argivale beskrywing"@af, "Deskripsi arsip"@id, "Αρχειακή περιγραφή"@el ;
+    skos:prefLabel "Archival description"@en, "Descripción de archivo"@es, "Description archivistique"@fr, "Descrição de arquivo"@pt, "Archivalische Beschreibung"@de, "Archivistische beschrijving"@nl, "Argivale beskrywing"@af, "Deskripsi arsip"@id, "Αρχειακή περιγραφή"@el, "기록 기술"@ko ;
     skos:definition "Record sets, records and record parts (ISAD(G))."@en .
 
 v:vocabulary a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Vocabularies and places"@en, "Vocabularios y lugares"@es, "Vocabulaires et lieux"@fr, "Vocabulários e locais"@pt, "Vokabulare und Orte"@de, "Thesauri en plaatsen"@nl, "Vokabularise en plekke"@af, "Kosakata dan tempat"@id, "Λεξιλόγια και τόποι"@el ;
+    skos:prefLabel "Vocabularies and places"@en, "Vocabularios y lugares"@es, "Vocabulaires et lieux"@fr, "Vocabulários e locais"@pt, "Vokabulare und Orte"@de, "Thesauri en plaatsen"@nl, "Vokabularise en plekke"@af, "Kosakata dan tempat"@id, "Λεξιλόγια και τόποι"@el, "어휘 및 장소"@ko ;
     skos:definition "The institution's own vocabularies (subjects, occupation types, place types, documentary form types) and its places, as Heratio governs terms and places with one set of permissions."@en .
 
 
 v:authority a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Authority records"@en, "Registros de autoridad"@es, "Notices d'autorité"@fr, "Registos de autoridade"@pt, "Normdatensätze"@de, "Geautoriseerde beschrijvingen"@nl, "Gesagsrekords"@af, "Rekaman otoritas"@id, "Καθιερωμένες εγγραφές"@el ;
+    skos:prefLabel "Authority records"@en, "Registros de autoridad"@es, "Notices d'autorité"@fr, "Registos de autoridade"@pt, "Normdatensätze"@de, "Geautoriseerde beschrijvingen"@nl, "Gesagsrekords"@af, "Rekaman otoritas"@id, "Καθιερωμένες εγγραφές"@el, "전거레코드"@ko ;
     skos:definition "Persons, families, corporate bodies, positions and mechanisms (ISAAR(CPF))."@en .
 
 v:storage a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Physical storage"@en, "Almacenamiento físico"@es, "Stockage physique"@fr, "Depósito físico"@pt, "Physische Lagerung"@de, "Fysieke opslag"@nl, "Fisiese berging"@af, "Penyimpanan fisik"@id, "Φυσική αποθήκευση"@el ;
+    skos:prefLabel "Physical storage"@en, "Almacenamiento físico"@es, "Stockage physique"@fr, "Depósito físico"@pt, "Physische Lagerung"@de, "Fysieke opslag"@nl, "Fisiese berging"@af, "Penyimpanan fisik"@id, "Φυσική αποθήκευση"@el, "물리적 보관"@ko ;
     skos:definition "Containers, what they hold and where they are kept, and their movements. Storage places are places, under vocabularies and places."@en .
 
 v:accession a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Accessions"@en, "Ingresos"@es, "Versements"@fr, "Incorporações"@pt, "Zugänge"@de, "Aanwinsten"@nl, "Aanwinste"@af, "Aksesi"@id, "Προσκτήσεις"@el ;
+    skos:prefLabel "Accessions"@en, "Ingresos"@es, "Versements"@fr, "Incorporações"@pt, "Zugänge"@de, "Aanwinsten"@nl, "Aanwinste"@af, "Aksesi"@id, "Προσκτήσεις"@el, "수집"@ko ;
     skos:definition "Accession records: what the institution received, from whom and when, and what was deaccessioned. Staff only; never public."@en .
 
 v:agreement a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Donor agreements"@en, "Convenios con donantes"@es, "Ententes avec les donors"@fr, "Acordos de doação"@pt, "Vereinbarungen mit Gebern"@de, "Schenkingsovereenkomsten"@nl, "Skenkingsooreenkomste"@af, "Perjanjian penyerah arsip"@id, "Συμφωνίες δωρητών"@el ;
+    skos:prefLabel "Donor agreements"@en, "Convenios con donantes"@es, "Ententes avec les donors"@fr, "Acordos de doação"@pt, "Vereinbarungen mit Gebern"@de, "Schenkingsovereenkomsten"@nl, "Skenkingsooreenkomste"@af, "Perjanjian penyerah arsip"@id, "Συμφωνίες δωρητών"@el, "기증자 계약"@ko ;
     skos:definition "Donor agreements: deeds of gift, deposit and loan with their rights, restrictions, reminders and documents. Staff only; never public."@en .
 
 v:vendor a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Vendors"@en, "Proveedores"@es, "Fournisseurs"@fr, "Fornecedores"@pt, "Lieferanten"@de, "Leveranciers"@nl, "Verskaffers"@af, "Pemasok"@id, "Προμηθευτές"@el ;
+    skos:prefLabel "Vendors"@en, "Proveedores"@es, "Fournisseurs"@fr, "Fornecedores"@pt, "Lieferanten"@de, "Leveranciers"@nl, "Verskaffers"@af, "Pemasok"@id, "Προμηθευτές"@el, "공급업체"@ko ;
     skos:definition "Vendors and the work sent to them: conservation, digitisation, binding and other services, with the records sent, their condition and the documents filed. Staff only; never public."@en .

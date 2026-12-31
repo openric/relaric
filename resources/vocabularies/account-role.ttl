@@ -20,52 +20,52 @@ v: a skos:ConceptScheme ;
 v:administrator a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Administrator"@en, "Administrador"@es, "Administrateur"@fr, "Administrador"@pt, "Administrator"@de, "Beheerder"@nl, "Administrateur"@af, "Administrator"@id, "Διαχειριστής"@el ;
+    skos:prefLabel "Administrator"@en, "Administrador"@es, "Administrateur"@fr, "Administrador"@pt, "Administrator"@de, "Beheerder"@nl, "Administrateur"@af, "Administrator"@id, "Διαχειριστής"@el, "관리자"@ko ;
     skos:definition "Manages the institution and its accounts, and reads the audit log."@en .
 
 v:archivist a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Archivist"@en, "Archivero"@es, "Archiviste"@fr, "Arquivista"@pt, "Archivar"@de, "Archivaris"@nl, "Argivaris"@af, "Arsiparis"@id, "Αρχειολόγος"@el ;
+    skos:prefLabel "Archivist"@en, "Archivero"@es, "Archiviste"@fr, "Arquivista"@pt, "Archivar"@de, "Archivaris"@nl, "Argivaris"@af, "Arsiparis"@id, "Αρχειολόγος"@el, "기록물 관리자"@ko ;
     skos:definition "Describes and arranges holdings and records their context."@en .
 
 v:reviewer a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Reviewer"@en, "Revisor"@es, "Réviseur"@fr, "Revisor"@pt, "Prüfer"@de, "Beoordelaar"@nl, "Hersiener"@af, "Peninjau"@id, "Αξιολογητής"@el ;
+    skos:prefLabel "Reviewer"@en, "Revisor"@es, "Réviseur"@fr, "Revisor"@pt, "Prüfer"@de, "Beoordelaar"@nl, "Hersiener"@af, "Peninjau"@id, "Αξιολογητής"@el, "검토자"@ko ;
     skos:definition "Reviews described material and publishes what may be published."@en .
 
 v:public a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Public"@en, "Público"@es, "Public"@fr, "Público"@pt, "Öffentlich"@de, "Openbaar"@nl, "Publiek"@af, "Publik"@id, "Δημόσιο"@el ;
+    skos:prefLabel "Public"@en, "Público"@es, "Public"@fr, "Público"@pt, "Öffentlich"@de, "Openbaar"@nl, "Publiek"@af, "Publik"@id, "Δημόσιο"@el, "공개"@ko ;
     skos:scopeNote "Heratio and AtoM anonymous group; system role."@en ;
     skos:definition "Everyone, signed in or not. Its permissions say what the public may see."@en .
 
 v:signed-in a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Signed in"@en, "Sesión iniciada"@es, "Connecté"@fr, "Sessão iniciada"@pt, "Angemeldet"@de, "Aangemeld"@nl, "Aangemeld"@af, "Masuk"@id, "Συνδεδεμένος"@el ;
+    skos:prefLabel "Signed in"@en, "Sesión iniciada"@es, "Connecté"@fr, "Sessão iniciada"@pt, "Angemeldet"@de, "Aangemeld"@nl, "Aangemeld"@af, "Masuk"@id, "Συνδεδεμένος"@el, "로그인됨"@ko ;
     skos:scopeNote "Heratio and AtoM authenticated group; system role."@en ;
     skos:definition "Every signed-in account, whatever its other roles. Inherits from Public."@en .
 
 v:editor a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Editor"@en, "Editor"@es, "Rédacteur"@fr, "Editor"@pt, "Bearbeiter"@de, "Redacteur"@nl, "Redakteur"@af, "Penyunting"@id, "Επεξεργαστής"@el ;
+    skos:prefLabel "Editor"@en, "Editor"@es, "Rédacteur"@fr, "Editor"@pt, "Bearbeiter"@de, "Redacteur"@nl, "Redakteur"@af, "Penyunting"@id, "Επεξεργαστής"@el, "편집자"@ko ;
     skos:scopeNote "Heratio and AtoM editor group."@en ;
     skos:definition "Creates, changes, publishes and removes descriptions."@en .
 
 v:contributor a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Contributor"@en, "Colaborador"@es, "Contributeur"@fr, "Contribuinte"@pt, "Mitwirkender"@de, "Bijdrager"@nl, "Bydraer"@af, "Kontributor"@id, "Συνεισφέρων"@el ;
+    skos:prefLabel "Contributor"@en, "Colaborador"@es, "Contributeur"@fr, "Contribuinte"@pt, "Mitwirkender"@de, "Bijdrager"@nl, "Bydraer"@af, "Kontributor"@id, "Συνεισφέρων"@el, "기여자"@ko ;
     skos:scopeNote "Heratio and AtoM contributor group."@en ;
     skos:definition "Creates descriptions and changes them; does not publish."@en .
 
 v:translator a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Translator"@en, "Traductor"@es, "Traducteur"@fr, "Tradutor"@pt, "Übersetzer"@de, "Vertaler"@nl, "Vertaler"@af, "Penerjemah"@id, "Μεταφραστής"@el ;
+    skos:prefLabel "Translator"@en, "Traductor"@es, "Traducteur"@fr, "Tradutor"@pt, "Übersetzer"@de, "Vertaler"@nl, "Vertaler"@af, "Penerjemah"@id, "Μεταφραστής"@el, "번역자"@ko ;
     skos:scopeNote "Heratio and AtoM translator group."@en ;
     skos:definition "Translates descriptions into the languages the role allows."@en .

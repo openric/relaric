@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:low a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Low"@en, "Laag"@af, "Bajo"@es, "Faible"@fr, "Baixo"@pt, "Niedrig"@de, "Laag"@nl, "Rendah"@id, "Χαμηλό"@el ;
+    skos:prefLabel "Low"@en, "Laag"@af, "Bajo"@es, "Faible"@fr, "Baixo"@pt, "Niedrig"@de, "Laag"@nl, "Rendah"@id, "Χαμηλό"@el, "낮음"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's register of its AI systems, as Heratio's ahg-ai-compliance keeps it (EU AI Act; POPIA's accountability principle in South Africa)."@en ;
     skos:definition "Unlikely, or of little harm."@en .
 
 v:medium a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Medium"@en, "Middelmatig"@af, "Medio"@es, "Moyen"@fr, "Médio"@pt, "Mittel"@de, "Gemiddeld"@nl, "Sedang"@id, "Μέτριο"@el ;
+    skos:prefLabel "Medium"@en, "Middelmatig"@af, "Medio"@es, "Moyen"@fr, "Médio"@pt, "Mittel"@de, "Gemiddeld"@nl, "Sedang"@id, "Μέτριο"@el, "중간"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's register of its AI systems, as Heratio's ahg-ai-compliance keeps it (EU AI Act; POPIA's accountability principle in South Africa)."@en ;
     skos:definition "Possible, or of some harm."@en .
 
 v:high a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "High"@en, "Hoog"@af, "Alto"@es, "Élevé"@fr, "Alto"@pt, "Hoch"@de, "Hoog"@nl, "Tinggi"@id, "Υψηλό"@el ;
+    skos:prefLabel "High"@en, "Hoog"@af, "Alto"@es, "Élevé"@fr, "Alto"@pt, "Hoch"@de, "Hoog"@nl, "Tinggi"@id, "Υψηλό"@el, "높음"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's register of its AI systems, as Heratio's ahg-ai-compliance keeps it (EU AI Act; POPIA's accountability principle in South Africa)."@en ;
     skos:definition "Likely, or of serious harm."@en .
 
 v:critical a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Critical"@en, "Kritiek"@af, "Crítico"@es, "Critique"@fr, "Crítico"@pt, "Kritisch"@de, "Kritiek"@nl, "Kritis"@id, "Κρίσιμο"@el ;
+    skos:prefLabel "Critical"@en, "Kritiek"@af, "Crítico"@es, "Critique"@fr, "Crítico"@pt, "Kritisch"@de, "Kritiek"@nl, "Kritis"@id, "Κρίσιμο"@el, "긴급"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's register of its AI systems, as Heratio's ahg-ai-compliance keeps it (EU AI Act; POPIA's accountability principle in South Africa)."@en ;
     skos:definition "Almost certain, or of grave harm."@en .

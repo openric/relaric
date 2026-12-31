@@ -72,5 +72,6 @@
   "record": "τεκμήριο",
   "repository": "αρχειακός φορέας",
   "rule": "κανόνας",
-  "title": "τίτλος"
+  "title": "τίτλος",
+  ":from to :to": ":from έως :to"
 }

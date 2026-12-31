@@ -18,41 +18,41 @@ v: a skos:ConceptScheme ;
 v:email a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Email"@en, "E-pos"@af, "Correo electrónico"@es, "Courriel"@fr, "Email"@pt, "E-Mail"@de, "E-mail"@nl, "Email"@id, "Email"@el ;
+    skos:prefLabel "Email"@en, "E-pos"@af, "Correo electrónico"@es, "Courriel"@fr, "Email"@pt, "E-Mail"@de, "E-mail"@nl, "Email"@id, "Email"@el, "E메일"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "By email."@en .
 
 v:post a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Post"@en, "Plaas"@af, "Publicación"@es, "Poste"@fr, "Correio"@pt, "Post"@de, "Post"@nl, "Posting"@id, "Ταχυδρομική διεύθυνση"@el ;
+    skos:prefLabel "Post"@en, "Plaas"@af, "Publicación"@es, "Poste"@fr, "Correio"@pt, "Post"@de, "Post"@nl, "Posting"@id, "Ταχυδρομική διεύθυνση"@el, "포스트"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "By post to the last known address."@en .
 
 v:website a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Website"@en, "Webwerf"@af, "Sitio web"@es, "Site web"@fr, "Sítio Web"@pt, "Website"@de, "Website"@nl, "Situs web"@id, "Ιστοσελίδα"@el ;
+    skos:prefLabel "Website"@en, "Webwerf"@af, "Sitio web"@es, "Site web"@fr, "Sítio Web"@pt, "Website"@de, "Website"@nl, "Situs web"@id, "Ιστοσελίδα"@el, "웹사이트"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "On the institution's website."@en .
 
 v:media a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "News media"@en, "Nuusmedia"@af, "Medios de comunicación"@es, "Média d'information"@fr, "Meios de comunicação social"@pt, "Nachrichtenmedien"@de, "Nieuwsmedia"@nl, "Media berita"@id, "Μέσα μαζικής ενημέρωσης"@el ;
+    skos:prefLabel "News media"@en, "Nuusmedia"@af, "Medios de comunicación"@es, "Média d'information"@fr, "Meios de comunicação social"@pt, "Nachrichtenmedien"@de, "Nieuwsmedia"@nl, "Media berita"@id, "Μέσα μαζικής ενημέρωσης"@el, "뉴스 매체"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "In the news media."@en .
 
 v:portal a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Regulator's portal"@en, "Reguleerder se portaal"@af, "Portal del regulador"@es, "Portail du régulateur"@fr, "Portal do regulador"@pt, "Portal der Aufsichtsbehörde"@de, "Portaal van toezichthouder"@nl, "Portal regulator"@id, "Πύλη ρυθμιστικής αρχής"@el ;
+    skos:prefLabel "Regulator's portal"@en, "Reguleerder se portaal"@af, "Portal del regulador"@es, "Portail du régulateur"@fr, "Portal do regulador"@pt, "Portal der Aufsichtsbehörde"@de, "Portaal van toezichthouder"@nl, "Portal regulator"@id, "Πύλη ρυθμιστικής αρχής"@el, "규제 기관 포털"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "On the regulator's online portal."@en .
 
 v:other a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Other"@en, "Ander"@af, "Otro"@es, "Autre"@fr, "Outro"@pt, "Andere"@de, "Overige"@nl, "Lainnya"@id, "Άλλο"@el ;
+    skos:prefLabel "Other"@en, "Ander"@af, "Otro"@es, "Autre"@fr, "Outro"@pt, "Andere"@de, "Overige"@nl, "Lainnya"@id, "Άλλο"@el, "기타"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "Another way."@en .

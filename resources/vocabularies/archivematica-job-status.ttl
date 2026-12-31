@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:pending a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Pending"@en, "Hangende"@af, "Pendiente"@es, "En attente"@fr, "Pendente"@pt, "Ausstehend"@de, "In afwachting"@nl, "Tertunda"@id, "Σε εκκρεμότητα"@el ;
+    skos:prefLabel "Pending"@en, "Hangende"@af, "Pendiente"@es, "En attente"@fr, "Pendente"@pt, "Ausstehend"@de, "In afwachting"@nl, "Tertunda"@id, "Σε εκκρεμότητα"@el, "대기 중"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's link to Archivematica, as Heratio's ahg-archivematica keeps it."@en ;
     skos:definition "Waiting to be sent or fetched."@en .
 
 v:processing a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Processing"@en, "Word verwerk"@af, "En proceso"@es, "En cours de traitement"@fr, "Em processamento"@pt, "In Bearbeitung"@de, "Bezig"@nl, "Sedang diproses"@id, "Επεξεργασία"@el ;
+    skos:prefLabel "Processing"@en, "Word verwerk"@af, "En proceso"@es, "En cours de traitement"@fr, "Em processamento"@pt, "In Bearbeitung"@de, "Bezig"@nl, "Sedang diproses"@id, "Επεξεργασία"@el, "처리 중"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's link to Archivematica, as Heratio's ahg-archivematica keeps it."@en ;
     skos:definition "Archivematica is working on it."@en .
 
 v:complete a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Complete"@en, "Voltooi"@af, "Completo"@es, "Complet"@fr, "Completo"@pt, "Vollständig"@de, "Voltooid"@nl, "Selesai"@id, "Ολοκληρώθηκε"@el ;
+    skos:prefLabel "Complete"@en, "Voltooi"@af, "Completo"@es, "Complet"@fr, "Completo"@pt, "Vollständig"@de, "Voltooid"@nl, "Selesai"@id, "Ολοκληρώθηκε"@el, "완료"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's link to Archivematica, as Heratio's ahg-archivematica keeps it."@en ;
     skos:definition "Archivematica stored it."@en .
 
 v:failed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Failed"@en, "Gedruip"@af, "Fallido"@es, "Échec"@fr, "Falhado"@pt, "Fehlgeschlagen"@de, "Mislukt"@nl, "Gagal"@id, "Αποτυχία"@el ;
+    skos:prefLabel "Failed"@en, "Gedruip"@af, "Fallido"@es, "Échec"@fr, "Falhado"@pt, "Fehlgeschlagen"@de, "Mislukt"@nl, "Gagal"@id, "Αποτυχία"@el, "실패"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's link to Archivematica, as Heratio's ahg-archivematica keeps it."@en ;
     skos:definition "It failed; the reason is kept."@en .

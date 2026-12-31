@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:archives a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Archives"@en, "Argiewe"@af, "Archivos"@es, "Archives"@fr, "Arquivos"@pt, "Archivgut"@de, "Archieven"@nl, "Arsip"@id, "Αρχεία"@el ;
+    skos:prefLabel "Archives"@en, "Argiewe"@af, "Archivos"@es, "Archives"@fr, "Arquivos"@pt, "Archivgut"@de, "Archieven"@nl, "Arsip"@id, "Αρχεία"@el, "기록물"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reports, as Heratio's ahg-reports keeps it."@en ;
     skos:definition "Reports on archival descriptions, accessions and the like."@en .
 
 v:collections a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Collections"@en, "Versamelings"@af, "Colecciones"@es, "Collections"@fr, "Coleções"@pt, "Sammlungen"@de, "Collecties"@nl, "Koleksi"@id, "Συλλογές"@el ;
+    skos:prefLabel "Collections"@en, "Versamelings"@af, "Colecciones"@es, "Collections"@fr, "Coleções"@pt, "Sammlungen"@de, "Collecties"@nl, "Koleksi"@id, "Συλλογές"@el, "수집품"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reports, as Heratio's ahg-reports keeps it."@en ;
     skos:definition "Reports on collections and their objects."@en .
 
 v:heritage a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Heritage"@en, "Erfenis"@af, "Patrimonio"@es, "Patrimoine"@fr, "Património"@pt, "Kulturerbe"@de, "Erfgoed"@nl, "Warisan"@id, "Κληρονομιά"@el ;
+    skos:prefLabel "Heritage"@en, "Erfenis"@af, "Patrimonio"@es, "Patrimoine"@fr, "Património"@pt, "Kulturerbe"@de, "Erfgoed"@nl, "Warisan"@id, "Κληρονομιά"@el, "유산"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reports, as Heratio's ahg-reports keeps it."@en ;
     skos:definition "Reports on heritage assets."@en .
 
 v:compliance a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Compliance"@en, "Nakoming"@af, "Cumplimiento"@es, "Conformité"@fr, "Conformidade"@pt, "Compliance"@de, "Naleving"@nl, "Kepatuhan"@id, "Συμμόρφωση"@el ;
+    skos:prefLabel "Compliance"@en, "Nakoming"@af, "Cumplimiento"@es, "Conformité"@fr, "Conformidade"@pt, "Compliance"@de, "Naleving"@nl, "Kepatuhan"@id, "Συμμόρφωση"@el, "규정 준수"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reports, as Heratio's ahg-reports keeps it."@en ;
     skos:definition "Reports that show compliance with law, policy or standards."@en .
 
 v:general a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "General"@en, "Algemeen"@af, "General"@es, "Général"@fr, "Geral"@pt, "Allgemein"@de, "Algemeen"@nl, "Umum"@id, "Γενικά"@el ;
+    skos:prefLabel "General"@en, "Algemeen"@af, "General"@es, "Général"@fr, "Geral"@pt, "Allgemein"@de, "Algemeen"@nl, "Umum"@id, "Γενικά"@el, "일반"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reports, as Heratio's ahg-reports keeps it."@en ;
     skos:definition "Any other report."@en .

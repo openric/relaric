@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:description a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Description"@en, "Beskrywing"@af, "Descripción"@es, "Description"@fr, "Descrição"@pt, "Beschreibung"@de, "Beschrijving"@nl, "Deskripsi"@id, "Περιγραφή"@el ;
+    skos:prefLabel "Description"@en, "Beskrywing"@af, "Descripción"@es, "Description"@fr, "Descrição"@pt, "Beschreibung"@de, "Beschrijving"@nl, "Deskripsi"@id, "Περιγραφή"@el, "기술"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-researcher-manage keeps it."@en ;
     skos:definition "A new description of records, made when the submission is published."@en .
 
 v:note a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Note"@en, "Nota"@af, "Notas"@es, "Note"@fr, "Nota"@pt, "Anmerkung"@de, "Aantekening"@nl, "Catatan"@id, "Σημείωση"@el ;
+    skos:prefLabel "Note"@en, "Nota"@af, "Notas"@es, "Note"@fr, "Nota"@pt, "Anmerkung"@de, "Aantekening"@nl, "Catatan"@id, "Σημείωση"@el, "주기(노트)"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-researcher-manage keeps it."@en ;
     skos:definition "A note on a record already in the catalogue."@en .
 
 v:repository a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Repository"@en, "Bewaarplek"@af, "Institución archivística"@es, "Dépôt"@fr, "Entidade detentora"@pt, "Archiv"@de, "Archiefinstelling"@nl, "Tempat penyimpanan"@id, "Αρχειακός φορέας"@el ;
+    skos:prefLabel "Repository"@en, "Bewaarplek"@af, "Institución archivística"@es, "Dépôt"@fr, "Entidade detentora"@pt, "Archiv"@de, "Archiefinstelling"@nl, "Tempat penyimpanan"@id, "Αρχειακός φορέας"@el, "기록관"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-researcher-manage keeps it."@en ;
     skos:definition "A new repository."@en .
 
 v:creator a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Creator"@en, "Skepper"@af, "Creador"@es, "Producteur"@fr, "Produtor"@pt, "Urheber/Bestandsbildner"@de, "Archiefvormer"@nl, "Pencipta"@id, "Παραγωγός"@el ;
+    skos:prefLabel "Creator"@en, "Skepper"@af, "Creador"@es, "Producteur"@fr, "Produtor"@pt, "Urheber/Bestandsbildner"@de, "Archiefvormer"@nl, "Pencipta"@id, "Παραγωγός"@el, "생산자"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-researcher-manage keeps it."@en ;
     skos:definition "A new authority record of a creator."@en .

@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:company a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Company"@en, "Maatskappy"@af, "Empresa"@es, "Société"@fr, "Empresa"@pt, "Firma"@de, "Bedrijf"@nl, "Perusahaan"@id, "Εταιρεία"@el ;
+    skos:prefLabel "Company"@en, "Maatskappy"@af, "Empresa"@es, "Société"@fr, "Empresa"@pt, "Firma"@de, "Bedrijf"@nl, "Perusahaan"@id, "Εταιρεία"@el, "회사"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's vendors and the work they do on its records, as Heratio's ahg-vendor keeps it."@en ;
     skos:definition "A business."@en .
 
 v:individual a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Individual"@en, "Individu"@af, "Particular"@es, "Personne physique"@fr, "Indivíduo"@pt, "Einzelperson"@de, "Persoon"@nl, "Individu"@id, "Άτομο"@el ;
+    skos:prefLabel "Individual"@en, "Individu"@af, "Particular"@es, "Personne physique"@fr, "Indivíduo"@pt, "Einzelperson"@de, "Persoon"@nl, "Individu"@id, "Άτομο"@el, "개인"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's vendors and the work they do on its records, as Heratio's ahg-vendor keeps it."@en ;
     skos:definition "A person working on their own account."@en .
 
 v:institution a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Institution"@en, "Instelling"@af, "Institución"@es, "Institution"@fr, "Instituição"@pt, "Institution"@de, "Instelling"@nl, "Lembaga"@id, "Ίδρυμα"@el ;
+    skos:prefLabel "Institution"@en, "Instelling"@af, "Institución"@es, "Institution"@fr, "Instituição"@pt, "Institution"@de, "Instelling"@nl, "Lembaga"@id, "Ίδρυμα"@el, "기관"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's vendors and the work they do on its records, as Heratio's ahg-vendor keeps it."@en ;
     skos:definition "Another archive, library, museum or university."@en .
 
 v:government a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Government"@en, "Regering"@af, "Gobierno"@es, "Administration"@fr, "Governo"@pt, "Regierung"@de, "Overheid"@nl, "Pemerintah"@id, "Κυβέρνηση"@el ;
+    skos:prefLabel "Government"@en, "Regering"@af, "Gobierno"@es, "Administration"@fr, "Governo"@pt, "Regierung"@de, "Overheid"@nl, "Pemerintah"@id, "Κυβέρνηση"@el, "정부"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's vendors and the work they do on its records, as Heratio's ahg-vendor keeps it."@en ;
     skos:definition "A government department or agency."@en .

@@ -18,97 +18,97 @@ v: a skos:ConceptScheme ;
 v:deed-of-gift a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Deed of Gift"@en, "Skenkingsakte"@af, "Escritura de cesión"@es, "Acte de don"@fr, "Escritura de doação"@pt, "Schenkungsvertrag"@de, "Scheningsakte"@nl, "Akta Hibah"@id, "Έγγραφο δωρεάς"@el ;
+    skos:prefLabel "Deed of Gift"@en, "Skenkingsakte"@af, "Escritura de cesión"@es, "Acte de don"@fr, "Escritura de doação"@pt, "Schenkungsvertrag"@de, "Scheningsakte"@nl, "Akta Hibah"@id, "Έγγραφο δωρεάς"@el, "기증 증서"@ko ;
     skos:scopeNote "Exported as a rico:DocumentaryFormType of the agreement (rico:hasDocumentaryFormType); Heratio numbers it DOG."@en ;
     skos:definition "Unconditional transfer of ownership."@en .
 
 v:deed-of-donation a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Deed of Donation"@en, "Donasieakte"@af, "Escritura de donación"@es, "Acte de donation"@fr, "Escritura de doação"@pt, "Schenkungsvertrag"@de, "Bruikleenakte"@nl, "Akta Donasi"@id, "Έγγραφο παραχώρησης"@el ;
+    skos:prefLabel "Deed of Donation"@en, "Donasieakte"@af, "Escritura de donación"@es, "Acte de donation"@fr, "Escritura de doação"@pt, "Schenkungsvertrag"@de, "Bruikleenakte"@nl, "Akta Donasi"@id, "Έγγραφο παραχώρησης"@el, "기부 증서"@ko ;
     skos:scopeNote "Exported as a rico:DocumentaryFormType of the agreement (rico:hasDocumentaryFormType); Heratio numbers it DON."@en ;
     skos:definition "Formal donation under South African law."@en .
 
 v:deed-of-deposit a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Deed of Deposit"@en, "Bewaargewingsakte"@af, "Escritura de depósito"@es, "Acte de dépôt"@fr, "Escritura de depósito"@pt, "Verwahrungsvertrag"@de, "Depotakte"@nl, "Akta Penitipan"@id, "Έγγραφο κατάθεσης"@el ;
+    skos:prefLabel "Deed of Deposit"@en, "Bewaargewingsakte"@af, "Escritura de depósito"@es, "Acte de dépôt"@fr, "Escritura de depósito"@pt, "Verwahrungsvertrag"@de, "Depotakte"@nl, "Akta Penitipan"@id, "Έγγραφο κατάθεσης"@el, "기탁 증서"@ko ;
     skos:scopeNote "Exported as a rico:DocumentaryFormType of the agreement (rico:hasDocumentaryFormType); Heratio numbers it DOD."@en ;
     skos:definition "Materials deposited; ownership retained."@en .
 
 v:loan-agreement a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Loan Agreement"@en, "Leenooreenkoms"@af, "Acuerdo de préstamo"@es, "Contrat de prêt"@fr, "Acordo de empréstimo"@pt, "Leihvertrag"@de, "Uitleenovereenkomst"@nl, "Perjanjian Peminjaman"@id, "Συμφωνία δανεισμού"@el ;
+    skos:prefLabel "Loan Agreement"@en, "Leenooreenkoms"@af, "Acuerdo de préstamo"@es, "Contrat de prêt"@fr, "Acordo de empréstimo"@pt, "Leihvertrag"@de, "Uitleenovereenkomst"@nl, "Perjanjian Peminjaman"@id, "Συμφωνία δανεισμού"@el, "차용 계약서"@ko ;
     skos:scopeNote "Exported as a rico:DocumentaryFormType of the agreement (rico:hasDocumentaryFormType); Heratio numbers it LOA."@en ;
     skos:definition "Temporary loan for exhibition or research."@en .
 
 v:purchase-agreement a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Purchase Agreement"@en, "Koopooreenkoms"@af, "Acuerdo de compra"@es, "Contrat d'achat"@fr, "Acordo de compra"@pt, "Kaufvertrag"@de, "Koopovereenkomst"@nl, "Perjanjian Pembelian"@id, "Συμφωνία αγοράς"@el ;
+    skos:prefLabel "Purchase Agreement"@en, "Koopooreenkoms"@af, "Acuerdo de compra"@es, "Contrat d'achat"@fr, "Acordo de compra"@pt, "Kaufvertrag"@de, "Koopovereenkomst"@nl, "Perjanjian Pembelian"@id, "Συμφωνία αγοράς"@el, "구매 계약서"@ko ;
     skos:scopeNote "Exported as a rico:DocumentaryFormType of the agreement (rico:hasDocumentaryFormType); Heratio numbers it PUR."@en ;
     skos:definition "Acquisition through purchase."@en .
 
 v:bequest a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Bequest"@en, "Bemaking"@af, "Legado"@es, "Legs"@fr, "Legado"@pt, "Vermächtnis"@de, "Legaat"@nl, "Wasiat"@id, "Διαθήκη"@el ;
+    skos:prefLabel "Bequest"@en, "Bemaking"@af, "Legado"@es, "Legs"@fr, "Legado"@pt, "Vermächtnis"@de, "Legaat"@nl, "Wasiat"@id, "Διαθήκη"@el, "유언 기증"@ko ;
     skos:scopeNote "Exported as a rico:DocumentaryFormType of the agreement (rico:hasDocumentaryFormType); Heratio numbers it BEQ."@en ;
     skos:definition "Transfer through a will or testament."@en .
 
 v:transfer-agreement a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Transfer Agreement"@en, "Oordragooreenkoms"@af, "Acuerdo de transferencia"@es, "Contrat de transfert"@fr, "Acordo de transferência"@pt, "Übertragungsvertrag"@de, "Overdrachtsovereenkomst"@nl, "Perjanjian Pengalihan"@id, "Συμφωνία μεταβίβασης"@el ;
+    skos:prefLabel "Transfer Agreement"@en, "Oordragooreenkoms"@af, "Acuerdo de transferencia"@es, "Contrat de transfert"@fr, "Acordo de transferência"@pt, "Übertragungsvertrag"@de, "Overdrachtsovereenkomst"@nl, "Perjanjian Pengalihan"@id, "Συμφωνία μεταβίβασης"@el, "양도 계약서"@ko ;
     skos:scopeNote "Exported as a rico:DocumentaryFormType of the agreement (rico:hasDocumentaryFormType); Heratio numbers it TRA."@en ;
     skos:definition "Inter-institutional transfer."@en .
 
 v:custody-agreement a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Custody Agreement"@en, "Bewaringsooreenkoms"@af, "Acuerdo de custodia"@es, "Contrat de dépôt"@fr, "Acordo de custódia"@pt, "Verwahrungsvertrag"@de, "Bewaringsovereenkomst"@nl, "Perjanjian Custodi"@id, "Συμφωνία επιμέλειας"@el ;
+    skos:prefLabel "Custody Agreement"@en, "Bewaringsooreenkoms"@af, "Acuerdo de custodia"@es, "Contrat de dépôt"@fr, "Acordo de custódia"@pt, "Verwahrungsvertrag"@de, "Bewaringsovereenkomst"@nl, "Perjanjian Custodi"@id, "Συμφωνία επιμέλειας"@el, "보관 계약서"@ko ;
     skos:scopeNote "Exported as a rico:DocumentaryFormType of the agreement (rico:hasDocumentaryFormType); Heratio numbers it CUS."@en ;
     skos:definition "Temporary custody pending disposition."@en .
 
 v:licence-agreement a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Licence Agreement"@en, "Lisensieooreenkoms"@af, "Acuerdo de licencia"@es, "Contrat de licence"@fr, "Acordo de licenciamento"@pt, "Lizenzvertrag"@de, "Licentieovereenkomst"@nl, "Perjanjian Lisensi"@id, "Συμφωνία άδειας"@el ;
+    skos:prefLabel "Licence Agreement"@en, "Lisensieooreenkoms"@af, "Acuerdo de licencia"@es, "Contrat de licence"@fr, "Acordo de licenciamento"@pt, "Lizenzvertrag"@de, "Licentieovereenkomst"@nl, "Perjanjian Lisensi"@id, "Συμφωνία άδειας"@el, "라이선스 계약서"@ko ;
     skos:scopeNote "Exported as a rico:DocumentaryFormType of the agreement (rico:hasDocumentaryFormType); Heratio numbers it LIC."@en ;
     skos:definition "A licence of rights without transfer of ownership."@en .
 
 v:reproduction-agreement a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Reproduction Agreement"@en, "Reproduksieooreenkoms"@af, "Acuerdo de reproducción"@es, "Contrat de reproduction"@fr, "Acordo de reprodução"@pt, "Vervielfältigungsvertrag"@de, "Reproductieovereenkomst"@nl, "Perjanjian Reproduksi"@id, "Συμφωνία αναπαραγωγής"@el ;
+    skos:prefLabel "Reproduction Agreement"@en, "Reproduksieooreenkoms"@af, "Acuerdo de reproducción"@es, "Contrat de reproduction"@fr, "Acordo de reprodução"@pt, "Vervielfältigungsvertrag"@de, "Reproductieovereenkomst"@nl, "Perjanjian Reproduksi"@id, "Συμφωνία αναπαραγωγής"@el, "복제 계약서"@ko ;
     skos:scopeNote "Exported as a rico:DocumentaryFormType of the agreement (rico:hasDocumentaryFormType); Heratio numbers it REP."@en ;
     skos:definition "Agreement for reproduction rights."@en .
 
 v:access-agreement a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Access Agreement"@en, "Toegangsooreenkoms"@af, "Acuerdo de acceso"@es, "Contrat d'accès"@fr, "Acordo de acesso"@pt, "Nutzungsvereinbarung"@de, "Raadplegingsovereenkomst"@nl, "Perjanjian Akses"@id, "Συμφωνία πρόσβασης"@el ;
+    skos:prefLabel "Access Agreement"@en, "Toegangsooreenkoms"@af, "Acuerdo de acceso"@es, "Contrat d'accès"@fr, "Acordo de acesso"@pt, "Nutzungsvereinbarung"@de, "Raadplegingsovereenkomst"@nl, "Perjanjian Akses"@id, "Συμφωνία πρόσβασης"@el, "열람 계약서"@ko ;
     skos:scopeNote "Exported as a rico:DocumentaryFormType of the agreement (rico:hasDocumentaryFormType); Heratio numbers it ACC."@en ;
     skos:definition "Special access arrangements."@en .
 
 v:mou a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Memorandum of Understanding"@en, "Memorandum van verstandhouding"@af, "Memorando de entendimiento"@es, "Mémorandum d'entente"@fr, "Memorando de entendimento"@pt, "Vereinbarung von Absichtserklärung"@de, "Overeenkomst van samenwerking"@nl, "Nota Kesepahaman"@id, "Μνημόνιο κατανόησης"@el ;
+    skos:prefLabel "Memorandum of Understanding"@en, "Memorandum van verstandhouding"@af, "Memorando de entendimiento"@es, "Mémorandum d'entente"@fr, "Memorando de entendimento"@pt, "Vereinbarung von Absichtserklärung"@de, "Overeenkomst van samenwerking"@nl, "Nota Kesepahaman"@id, "Μνημόνιο κατανόησης"@el, "양해각서"@ko ;
     skos:scopeNote "Exported as a rico:DocumentaryFormType of the agreement (rico:hasDocumentaryFormType); Heratio numbers it MOU."@en ;
     skos:definition "A non-binding agreement setting out intentions."@en .
 
 v:sla a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Service Level Agreement"@en, "Diensvlakooreenkoms"@af, "Acuerdo de nivel de servicio"@es, "Accord de niveau de service"@fr, "Acordo de nível de serviço"@pt, "Vereinbarung über Dienstleistungsniveau"@de, "Perjanjian Tingkat Layanan"@id, "Συμφωνία επιπέδου εξυπηρέτησης"@el ;
+    skos:prefLabel "Service Level Agreement"@en, "Diensvlakooreenkoms"@af, "Acuerdo de nivel de servicio"@es, "Accord de niveau de service"@fr, "Acordo de nível de serviço"@pt, "Vereinbarung über Dienstleistungsniveau"@de, "Perjanjian Tingkat Layanan"@id, "Συμφωνία επιπέδου εξυπηρέτησης"@el, "서비스 수준 계약서"@ko ;
     skos:scopeNote "Exported as a rico:DocumentaryFormType of the agreement (rico:hasDocumentaryFormType); Heratio numbers it SLA."@en ;
     skos:definition "Agreement defining service levels."@en .
 
 v:collaboration-agreement a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Collaboration Agreement"@en, "Samewerkingsooreenkoms"@af, "Acuerdo de colaboración"@es, "Contrat de collaboration"@fr, "Acordo de colaboração"@pt, "Kooperationsvereinbarung"@de, "Samenwerkingsovereenkomst"@nl, "Perjanjian Kolaborasi"@id, "Συμφωνία συνεργασίας"@el ;
+    skos:prefLabel "Collaboration Agreement"@en, "Samewerkingsooreenkoms"@af, "Acuerdo de colaboración"@es, "Contrat de collaboration"@fr, "Acordo de colaboração"@pt, "Kooperationsvereinbarung"@de, "Samenwerkingsovereenkomst"@nl, "Perjanjian Kolaborasi"@id, "Συμφωνία συνεργασίας"@el, "협력 계약서"@ko ;
     skos:scopeNote "Exported as a rico:DocumentaryFormType of the agreement (rico:hasDocumentaryFormType); Heratio numbers it COL."@en ;
     skos:definition "Partnership for joint projects, digitisation or research."@en .

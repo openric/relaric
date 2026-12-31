@@ -18,55 +18,55 @@ v: a skos:ConceptScheme ;
 v:journal-article a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Journal article"@en, "Tydskrifartikel"@af, "Artículo de revista"@es, "Article de revue"@fr, "Artigo de revista"@pt, "Zeitschriftenartikel"@de, "Tijdschriftartikel"@nl, "Artikel jurnal"@id, "Άρθρο περιοδικού"@el ;
+    skos:prefLabel "Journal article"@en, "Tydskrifartikel"@af, "Artículo de revista"@es, "Article de revue"@fr, "Artigo de revista"@pt, "Zeitschriftenartikel"@de, "Tijdschriftartikel"@nl, "Artikel jurnal"@id, "Άρθρο περιοδικού"@el, "학술 논문"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "An article in a journal."@en .
 
 v:dataset a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Dataset"@en, "Datastel"@af, "Conjunto de datos"@es, "Jeu de données"@fr, "Conjunto de dados"@pt, "Datensatz"@de, "Dataset"@nl, "Dataset"@id, "Σύνολο δεδομένων"@el ;
+    skos:prefLabel "Dataset"@en, "Datastel"@af, "Conjunto de datos"@es, "Jeu de données"@fr, "Conjunto de dados"@pt, "Datensatz"@de, "Dataset"@nl, "Dataset"@id, "Σύνολο δεδομένων"@el, "데이터셋"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A dataset."@en .
 
 v:software a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Software"@en, "Sagteware"@af, "Software"@es, "Logiciel"@fr, "Software"@pt, "Software"@de, "Software"@nl, "Perangkat lunak"@id, "Λογισμικό"@el ;
+    skos:prefLabel "Software"@en, "Sagteware"@af, "Software"@es, "Logiciel"@fr, "Software"@pt, "Software"@de, "Software"@nl, "Perangkat lunak"@id, "Λογισμικό"@el, "소프트웨어"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Software."@en .
 
 v:presentation a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Presentation"@en, "Aanbieding"@af, "Presentación"@es, "Presentation"@fr, "Apresentação"@pt, "Präsentation"@de, "Presentatie"@nl, "Presentasi"@id, "Παρουσίαση"@el ;
+    skos:prefLabel "Presentation"@en, "Aanbieding"@af, "Presentación"@es, "Presentation"@fr, "Apresentação"@pt, "Präsentation"@de, "Presentatie"@nl, "Presentasi"@id, "Παρουσίαση"@el, "발표 자료"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A presentation."@en .
 
 v:thesis a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Thesis"@en, "Tesis"@af, "Tesis"@es, "Mémoire"@fr, "Tese"@pt, "Abschlussarbeit"@de, "Scriptie"@nl, "Tesis"@id, "Διδατορική"@el ;
+    skos:prefLabel "Thesis"@en, "Tesis"@af, "Tesis"@es, "Mémoire"@fr, "Tese"@pt, "Abschlussarbeit"@de, "Scriptie"@nl, "Tesis"@id, "Διδατορική"@el, "학위 논문"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A thesis."@en .
 
 v:report a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Report"@en, "Verslag"@af, "Informe"@es, "Rapport"@fr, "Relatório"@pt, "Bericht"@de, "Rapport"@nl, "Laporan"@id, "Έκθεση"@el ;
+    skos:prefLabel "Report"@en, "Verslag"@af, "Informe"@es, "Rapport"@fr, "Relatório"@pt, "Bericht"@de, "Rapport"@nl, "Laporan"@id, "Έκθεση"@el, "보고서"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A report."@en .
 
 v:chapter a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Book chapter"@en, "Boekhoofstuk"@af, "Capítulo de libro"@es, "Chapitre d'ouvrage"@fr, "Capítulo de livro"@pt, "Buchkapitel"@de, "Hoofdstuk"@nl, "Bab buku"@id, "Κεφάλαιο βιβλίου"@el ;
+    skos:prefLabel "Book chapter"@en, "Boekhoofstuk"@af, "Capítulo de libro"@es, "Chapitre d'ouvrage"@fr, "Capítulo de livro"@pt, "Buchkapitel"@de, "Hoofdstuk"@nl, "Bab buku"@id, "Κεφάλαιο βιβλίου"@el, "단행본 챕터"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A chapter of a book."@en .
 
 v:other a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Other"@en, "Ander"@af, "Otro"@es, "Autre"@fr, "Outro"@pt, "Andere"@de, "Overige"@nl, "Lainnya"@id, "Άλλο"@el ;
+    skos:prefLabel "Other"@en, "Ander"@af, "Otro"@es, "Autre"@fr, "Outro"@pt, "Andere"@de, "Overige"@nl, "Lainnya"@id, "Άλλο"@el, "기타"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Something else."@en .

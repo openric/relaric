@@ -18,41 +18,41 @@ v: a skos:ConceptScheme ;
 v:boxes a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Boxes"@en, "Cajas"@es, "Boîtes"@fr, "Caixas"@pt, "Kisten"@de, "Kasten"@nl, "Bokse"@af, "Boxs"@id, "Κουτιά"@el ;
+    skos:prefLabel "Boxes"@en, "Cajas"@es, "Boîtes"@fr, "Caixas"@pt, "Kisten"@de, "Kasten"@nl, "Bokse"@af, "Boxs"@id, "Κουτιά"@el, "상자"@ko ;
     skos:scopeNote "A rico:UnitOfMeasurement."@en ;
     skos:definition "Counted in boxes."@en .
 
 v:files a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Files"@en, "Expedientes"@es, "Dossiers"@fr, "Unidades de instalação"@pt, "Akten"@de, "Stukken"@nl, "Lêers"@af, "Berkas"@id, "Αρχεία"@el ;
+    skos:prefLabel "Files"@en, "Expedientes"@es, "Dossiers"@fr, "Unidades de instalação"@pt, "Akten"@de, "Stukken"@nl, "Lêers"@af, "Berkas"@id, "Αρχεία"@el, "파일"@ko ;
     skos:scopeNote "A rico:UnitOfMeasurement."@en ;
     skos:definition "Counted in files."@en .
 
 v:folders a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Folders"@en, "Carpetas"@es, "Sous-dossiers"@fr, "Pastas"@pt, "Mappen"@de, "Mappen"@nl, "Vouers"@af, "Folder"@id, "Φάκελοι"@el ;
+    skos:prefLabel "Folders"@en, "Carpetas"@es, "Sous-dossiers"@fr, "Pastas"@pt, "Mappen"@de, "Mappen"@nl, "Vouers"@af, "Folder"@id, "Φάκελοι"@el, "폴더"@ko ;
     skos:scopeNote "A rico:UnitOfMeasurement."@en ;
     skos:definition "Counted in folders."@en .
 
 v:items a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Items"@en, "Unidades documentales simples"@es, "Pièces"@fr, "Unidades de instalação"@pt, "Objekte"@de, "Stukken"@nl, "Items"@af, "Item"@id, "Αντικείμενα"@el ;
+    skos:prefLabel "Items"@en, "Unidades documentales simples"@es, "Pièces"@fr, "Unidades de instalação"@pt, "Objekte"@de, "Stukken"@nl, "Items"@af, "Item"@id, "Αντικείμενα"@el, "기록물건"@ko ;
     skos:scopeNote "A rico:UnitOfMeasurement."@en ;
     skos:definition "Counted in items."@en .
 
 v:volumes a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Volumes"@en, "Volúmenes"@es, "Volumes"@fr, "Volumes"@pt, "Bände"@de, "Delen"@nl, "Volumes"@af, "Volume"@id, "Τόμοι"@el ;
+    skos:prefLabel "Volumes"@en, "Volúmenes"@es, "Volumes"@fr, "Volumes"@pt, "Bände"@de, "Delen"@nl, "Volumes"@af, "Volume"@id, "Τόμοι"@el, "권"@ko ;
     skos:scopeNote "A rico:UnitOfMeasurement."@en ;
     skos:definition "Counted in bound volumes."@en .
 
 v:linear-metres a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Linear metres"@en, "Metros lineales"@es, "Mètres linéaires"@fr, "Metros lineares"@pt, "laufende Meter"@de, "Lopende meters"@nl, "Strekkende meter"@af, "Meter linear"@id, "Μετρικά γραμμικά"@el ;
+    skos:prefLabel "Linear metres"@en, "Metros lineales"@es, "Mètres linéaires"@fr, "Metros lineares"@pt, "laufende Meter"@de, "Lopende meters"@nl, "Strekkende meter"@af, "Meter linear"@id, "Μετρικά γραμμικά"@el, "선형 미터"@ko ;
     skos:scopeNote "A rico:UnitOfMeasurement."@en ;
     skos:definition "Measured in metres of shelving."@en .

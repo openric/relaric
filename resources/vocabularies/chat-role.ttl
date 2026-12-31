@@ -18,13 +18,13 @@ v: a skos:ConceptScheme ;
 v:user a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Reader"@en, "Leser"@af, "Lector"@es, "Lecteur"@fr, "Leitor"@pt, "Benutzer"@de, "Lezer"@nl, "Pembaca"@id, "Αναγνώστης"@el ;
+    skos:prefLabel "Reader"@en, "Leser"@af, "Lector"@es, "Lecteur"@fr, "Leitor"@pt, "Benutzer"@de, "Lezer"@nl, "Pembaca"@id, "Αναγνώστης"@el, "열람자"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with a conversation with the catalogue's assistant, as Heratio's ahg-ai-chatbot keeps it."@en ;
     skos:definition "The person asking."@en .
 
 v:assistant a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Assistant"@en, "Assistent"@af, "Auxiliar"@es, "Assistant"@fr, "Assistente"@pt, "Helfer"@de, "Assistent"@nl, "Asisten"@id, "Βοηθός"@el ;
+    skos:prefLabel "Assistant"@en, "Assistent"@af, "Auxiliar"@es, "Assistant"@fr, "Assistente"@pt, "Helfer"@de, "Assistent"@nl, "Asisten"@id, "Βοηθός"@el, "보조자"@ko ;
     skos:scopeNote "Not a RiC-O term: kept with a conversation with the catalogue's assistant, as Heratio's ahg-ai-chatbot keeps it."@en ;
     skos:definition "The catalogue's assistant, answering through the AI gateway."@en .
