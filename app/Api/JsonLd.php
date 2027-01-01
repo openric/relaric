@@ -664,16 +664,16 @@ class JsonLd
         if ($models->isEmpty()) {
             return [];
         }
-        // The profile's markers (section 3): "inferred" and the model's confidence go together, as its shape requires both;
-        // a model that gave no confidence leaves them out, and its prov:wasGeneratedBy still marks the inference (section 2).
+        // The profile's markers (section 3, as corrected in its version 0.65.0): "inferred" on every relation a model asserted,
+        // the visible marker the profile's shape targets; the confidence only where the model gave one, never invented.
         $scored = $models->first(fn ($a) => $a->confidence !== null);
         $receipt = $models->first(fn ($a) => $a->inference_id !== null);
 
         return array_filter([
             'prov:wasGeneratedBy' => $models->map(fn ($a) => ['@id' => $a->iri.'#generation', '@type' => 'prov:Activity',
-                'prov:wasAssociatedWith' => ['@type' => 'prov:SoftwareAgent', 'rdfs:label' => (string) ($a->origin_label ?: 'model')],
+                'prov:wasAssociatedWith' => ['@type' => 'prov:SoftwareAgent', 'rico:name' => (string) ($a->origin_label ?: 'model'), 'rdfs:label' => (string) ($a->origin_label ?: 'model')],
                 'prov:endedAtTime' => ['@value' => $a->asserted_at?->toIso8601String(), '@type' => 'xsd:dateTime']])->all(),
-            'openricx:assertionStatus' => $scored ? 'inferred' : null,
+            'openricx:assertionStatus' => 'inferred',
             'openricx:confidence' => $scored ? ['@value' => number_format($scored->confidence, 3, '.', ''), '@type' => 'xsd:decimal'] : null,
             // The id of the model's call in the log of inferences, whose signed chain is its receipt (phase 17a).
             'openricx:inferenceReceipt' => $receipt?->inference_id,
