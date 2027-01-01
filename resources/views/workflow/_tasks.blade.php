@@ -8,20 +8,20 @@
     @if($bulk ?? false)<form method="post" action="{{ route('workflow.bulk') }}">@csrf @endif
     <table style="border-collapse: collapse; width: 100%">
         <thead><tr>@if($bulk ?? false)<th scope="col"><span class="visually-hidden">{{ __('Choose') }}</span></th>@endif
-            @foreach(['Task', 'For', 'Workflow', 'Status', 'Priority', 'Assigned to', 'Due date', 'Service level'] as $h)<th scope="col" style="text-align: left; padding-right: .8rem">{{ __($h) }}</th>@endforeach</tr></thead>
+            @foreach(['Task', 'For', 'Workflow', 'Status', 'Priority', 'Assigned to', 'Due date', 'Service level'] as $h)<th scope="col" style="text-align: start; padding-inline-end: .8rem">{{ __($h) }}</th>@endforeach</tr></thead>
         <tbody>
         @foreach($tasks as $task)
             @php($subject = $task->subject())
             <tr>
                 @if($bulk ?? false)<td><input type="checkbox" name="tasks[]" value="{{ $task->id }}" aria-label="{{ __('Choose :step', ['step' => $task->step->name]) }}" style="width: auto"></td>@endif
-                <td style="padding-right: .8rem"><a href="{{ route('workflow.tasks.show', $task) }}">{{ $task->step->name }}</a></td>
-                <td style="padding-right: .8rem">{{ $subject ? $titles->title($subject) : '' }}</td>
-                <td style="padding-right: .8rem">{{ $task->workflow->name }}</td>
-                <td style="padding-right: .8rem">{{ $task->status->label($lang) }}</td>
-                <td style="padding-right: .8rem">{{ $task->priority->label($lang) }}</td>
-                <td style="padding-right: .8rem">{{ $task->assignedTo?->name ?? __('nobody') }}</td>
-                <td style="padding-right: .8rem">@if($task->due_date){{ $task->due_date->format('Y-m-d') }}@if($task->isOverdue()) <strong>({{ __('overdue') }})</strong>@endif @endif</td>
-                <td style="padding-right: .8rem">{{ $task->isOpen() ? $sla->compute($task)['label'] : '' }}</td>
+                <td style="padding-inline-end: .8rem"><a href="{{ route('workflow.tasks.show', $task) }}">{{ $task->step->name }}</a></td>
+                <td style="padding-inline-end: .8rem">{{ $subject ? $titles->title($subject) : '' }}</td>
+                <td style="padding-inline-end: .8rem">{{ $task->workflow->name }}</td>
+                <td style="padding-inline-end: .8rem">{{ $task->status->label($lang) }}</td>
+                <td style="padding-inline-end: .8rem">{{ $task->priority->label($lang) }}</td>
+                <td style="padding-inline-end: .8rem">{{ $task->assignedTo?->name ?? __('nobody') }}</td>
+                <td style="padding-inline-end: .8rem">@if($task->due_date){{ $task->due_date->format('Y-m-d') }}@if($task->isOverdue()) <strong>({{ __('overdue') }})</strong>@endif @endif</td>
+                <td style="padding-inline-end: .8rem">{{ $task->isOpen() ? $sla->compute($task)['label'] : '' }}</td>
             </tr>
         @endforeach
         </tbody>

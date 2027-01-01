@@ -4,7 +4,7 @@
 @if($inventory['units'] === [])<p>{{ __('The lens selected no unit of description.') }}</p>@else
 <div role="region" tabindex="0" aria-label="{{ __('Inventory') }}" style="overflow-x: auto">
 <table style="min-width: 40rem; overflow-wrap: break-word">
-    <caption style="text-align: left">{{ __('Inventory') }}</caption>
+    <caption style="text-align: start">{{ __('Inventory') }}</caption>
     <thead><tr><th scope="col">{{ __('Reference code') }}</th><th scope="col">{{ __('Title') }}</th><th scope="col">{{ __('Level') }}</th><th scope="col">{{ __('Dates') }}</th><th scope="col">{{ __('Extent') }}</th><th scope="col">{{ __('Arranged in') }}</th></tr></thead>
     <tbody>
     @foreach($inventory['units'] as $unit)

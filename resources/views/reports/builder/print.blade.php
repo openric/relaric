@@ -1,6 +1,6 @@
 {{-- RelaRiC - a built report laid out for PDF (roadmap phase 8; PSIS's PdfExporter). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 <!doctype html>
-<html lang="{{ app()->getLocale() }}">
+<html lang="{{ app()->getLocale() }}" dir="{{ \App\Support\InterfaceLanguages::direction() }}">
 <head>
     <meta charset="utf-8">
     <title>{{ $document['title'] }}</title>
@@ -10,7 +10,7 @@
         h2 { font-size: 12pt; margin: 14pt 0 4pt; }
         .meta { color: #555; font-size: 8.5pt; }
         table { border-collapse: collapse; width: 100%; margin: 4pt 0; }
-        th, td { border: 0.5pt solid #999; padding: 3pt 4pt; text-align: left; vertical-align: top; }
+        th, td { border: 0.5pt solid #999; padding: 3pt 4pt; text-align: start; vertical-align: top; }
         thead th { background: #10373E; color: #fff; font-weight: bold; }
         thead { display: table-header-group; }
         tr { page-break-inside: avoid; }

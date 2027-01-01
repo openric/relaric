@@ -85,6 +85,18 @@ final class InterfaceLanguages
         return mb_strtoupper(mb_substr($name, 0, 1)).mb_substr($name, 1);
     }
 
+    /**
+     * The way the language is written, for the page's dir attribute: 'rtl' for Arabic, Hebrew, Persian or Urdu, else
+     * 'ltr'. From the CLDR data in PHP's intl (its layout of characters), so no list of languages is kept here (#86).
+     */
+    public static function direction(?string $tag = null): string
+    {
+        $tag = str_replace('-', '_', $tag ?? app()->getLocale());
+        $layout = class_exists(\ResourceBundle::class) ? \ResourceBundle::create($tag, 'ICUDATA')?->get('layout')?->get('characters') : null;
+
+        return $layout === 'right-to-left' ? 'rtl' : 'ltr';
+    }
+
     /** Languages archives describe that have no two-letter code: San and Khoe languages, historical ones and scripts. */
     private const MORE = ['naq', 'xam', 'ngh', 'grc', 'enm', 'ang', 'frm', 'fro', 'gmh', 'goh', 'non', 'dum', 'syr', 'zh-Hans', 'zh-Hant', 'pt-BR'];
 

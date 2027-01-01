@@ -13,13 +13,13 @@
         html, body { margin: 0; height: 100%; overflow: hidden; background: #10373E; color: #F2EDE6; font: 16px/1.4 Arial, Helvetica, sans-serif; }
         #xr-stage { position: absolute; inset: 0; }
         #xr-stage canvas { display: block; width: 100%; height: 100%; touch-action: none; }
-        #xr-panel { position: absolute; top: 0; left: 0; right: 0; z-index: 5; padding: .8rem 1rem; background: linear-gradient(rgba(0,0,0,.6), rgba(0,0,0,0)); }
+        #xr-panel { position: absolute; top: 0; inset-inline-start: 0; inset-inline-end: 0; z-index: 5; padding: .8rem 1rem; background: linear-gradient(rgba(0,0,0,.6), rgba(0,0,0,0)); }
         #xr-panel h1 { font-size: 1.2rem; margin: 0 0 .25rem; color: #E1B34F; }
         #xr-panel p { margin: .2rem 0; }
         .xr-controls { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin-top: .5rem; }
         .xr-btn { background: #10373E; color: #F2EDE6; border: 1px solid #E1B34F; border-radius: .4rem; padding: .5rem 1rem; font: inherit; cursor: pointer; text-decoration: none; }
         .xr-btn:focus-visible, .xr-controls input:focus-visible { outline: 3px solid #E1B34F; outline-offset: 2px; }
-        #xr-help { position: absolute; bottom: 0; left: 0; right: 0; margin: 0; padding: .6rem 1rem; font-size: .9rem; background: linear-gradient(rgba(0,0,0,0), rgba(0,0,0,.6)); }
+        #xr-help { position: absolute; bottom: 0; inset-inline-start: 0; inset-inline-end: 0; margin: 0; padding: .6rem 1rem; font-size: .9rem; background: linear-gradient(rgba(0,0,0,0), rgba(0,0,0,.6)); }
         [hidden] { display: none !important; }
     </style>
 </head>

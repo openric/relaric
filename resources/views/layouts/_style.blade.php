@@ -57,7 +57,7 @@
         .long > details > summary::-webkit-details-marker { display: none; }
         .long > details[open] .long-more, .long > details:not([open]) .long-less { display: none; }
         :focus-visible { outline: 3px solid var(--link); outline-offset: 2px; border-radius: 3px; }
-        .skip { position: absolute; left: -999px; } .skip:focus { left: 1rem; top: .5rem; z-index: 10; background: var(--bg); padding: .5rem; }
+        .skip { position: absolute; inset-inline-start: -999px; } .skip:focus { inset-inline-start: 1rem; top: .5rem; z-index: 10; background: var(--bg); padding: .5rem; }
 
         /* Header: the institution's name and logo, with "RelaRiC" as the product label. */
         /* Full-width bars, their content on the same 1180px column as openric.org's navigation. */
@@ -74,10 +74,10 @@
         .user-menu { position: relative; }
         .user-menu summary { cursor: pointer; list-style: none; color: var(--link); padding: .35rem .2rem; }
         .user-menu summary::-webkit-details-marker { display: none; }
-        .user-menu summary::after { content: ""; display: inline-block; width: .35rem; height: .35rem; margin-left: .45rem; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: rotate(45deg) translateY(-2px); opacity: .7; }
+        .user-menu summary::after { content: ""; display: inline-block; width: .35rem; height: .35rem; margin-inline-start: .45rem; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: rotate(45deg) translateY(-2px); opacity: .7; }
         .user-menu summary.here { font-weight: 600; }
         .user-menu ul { margin: 0; padding: 0; list-style: none; }
-        .user-menu > ul { max-height: calc(100vh - 6rem); overflow-y: auto; position: absolute; z-index: 60; top: calc(100% + .3rem); right: 0; min-width: 14rem; margin: 0; padding: .35rem; list-style: none; background: var(--bg); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow-lg); }
+        .user-menu > ul { max-height: calc(100vh - 6rem); overflow-y: auto; position: absolute; z-index: 60; top: calc(100% + .3rem); inset-inline-end: 0; min-width: 14rem; margin: 0; padding: .35rem; list-style: none; background: var(--bg); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow-lg); }
         .user-menu li a { display: block; padding: .45rem .7rem; border-radius: 5px; color: var(--ink); text-decoration: none; }
         .user-menu li a:hover, .user-menu li a[aria-current="page"] { background: var(--surface-2); color: var(--accent); }
         header button { margin: 0; padding: .35rem .8rem; font-size: .88rem; background: var(--bg); color: var(--ink); border-color: var(--line); box-shadow: none; }
@@ -91,7 +91,7 @@
         h3 { font-size: 1.1rem; margin: 1.5rem 0 .5rem; font-weight: 600; letter-spacing: -.01em; }
         h4 { font-size: 1rem; margin: 1.2rem 0 .4rem; font-weight: 600; }
         p, ul, ol { margin: .7rem 0; }
-        ul, ol { padding-left: 1.5rem; }
+        ul, ol { padding-inline-start: 1.5rem; }
         li { margin: .2rem 0; }
         strong { font-weight: 600; }
         small, .meta { color: var(--muted); }
@@ -99,7 +99,7 @@
         code { font-family: var(--oric-mono); font-size: .86em; background: var(--code-bg); padding: .1em .38em; border-radius: 4px; color: var(--accent-h); }
         pre { background: #0f172a; color: #e2e8f0; padding: 1rem 1.1rem; border-radius: var(--radius); overflow-x: auto; line-height: 1.55; font-size: .86rem; }
         pre code { background: none; padding: 0; color: inherit; font-size: 1em; }
-        blockquote { border-left: 3px solid var(--link); margin: 1rem 0; padding: .5rem 1.1rem; color: var(--muted-2); background: var(--surface); border-radius: 0 var(--radius) var(--radius) 0; }
+        blockquote { border-inline-start: 3px solid var(--link); margin: 1rem 0; padding: .5rem 1.1rem; color: var(--muted-2); background: var(--surface); border-radius: 0; border-start-end-radius: var(--radius); border-end-end-radius: var(--radius); }
         hr { border: none; border-top: 1px solid var(--line); margin: 2rem 0; }
         [data-theme="dark"] code { color: #bfdbfe; }
 
@@ -108,7 +108,7 @@
         /* A bar beside a count in a report; the count stays as text, so the bar is hidden from screen readers. */
         .bar { display: inline-block; height: .6rem; min-width: 1px; background: var(--link); border-radius: 2px; vertical-align: middle; }
         form.filters { display: flex; flex-wrap: wrap; gap: .6rem 1rem; align-items: end; }
-        th, td { padding: .6rem .9rem; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
+        th, td { padding: .6rem .9rem; text-align: start; vertical-align: top; border-bottom: 1px solid var(--line); }
         tr:last-child td { border-bottom: 0; }
         th { background: var(--surface); font-weight: 600; font-size: .8em; letter-spacing: .03em; text-transform: uppercase; color: var(--muted-2); }
         tbody tr:hover { background: var(--surface); }
@@ -140,10 +140,10 @@
         button[aria-pressed="false"]:hover { border-color: var(--link); color: var(--accent); }
 
         /* Messages: openric.org's callouts. */
-        [role="status"] { padding: .75rem 1rem; background: var(--ok-bg); color: var(--ok); border-left: 3px solid var(--oric-live); border-radius: 0 var(--radius) var(--radius) 0; }
+        [role="status"] { padding: .75rem 1rem; background: var(--ok-bg); color: var(--ok); border-inline-start: 3px solid var(--oric-live); border-radius: 0; border-start-end-radius: var(--radius); border-end-end-radius: var(--radius); }
         .error { color: var(--error); }
-        .notice-deprecated { border: 1px solid var(--line); border-left: 4px solid var(--accent); padding: .6rem 1rem; margin: 0 0 1rem; }
-        div.error[role="alert"], p.error[role="alert"] { padding: .75rem 1rem; background: var(--error-bg); border-left: 3px solid var(--oric-danger); border-radius: 0 var(--radius) var(--radius) 0; }
+        .notice-deprecated { border: 1px solid var(--line); border-inline-start: 4px solid var(--accent); padding: .6rem 1rem; margin: 0 0 1rem; }
+        div.error[role="alert"], p.error[role="alert"] { padding: .75rem 1rem; background: var(--error-bg); border-inline-start: 3px solid var(--oric-danger); border-radius: 0; border-start-end-radius: var(--radius); border-end-end-radius: var(--radius); }
         div.error[role="alert"] p { margin: .2rem 0; }
 
         /* A demonstration's public account, on the catalogue's home page and the sign-in page. */
@@ -165,23 +165,23 @@
         .main-nav li { position: relative; margin: 0; }
         .main-nav > ul > li > a, .main-nav summary { display: inline-flex; align-items: center; color: var(--muted-2); padding: .4rem .6rem; border-radius: 6px; cursor: pointer; list-style: none; transition: background .15s, color .15s; }
         .main-nav summary::-webkit-details-marker { display: none; }
-        .main-nav summary::after { content: ""; width: .35rem; height: .35rem; margin-left: .45rem; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: rotate(45deg) translateY(-2px); opacity: .7; }
+        .main-nav summary::after { content: ""; width: .35rem; height: .35rem; margin-inline-start: .45rem; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: rotate(45deg) translateY(-2px); opacity: .7; }
         .main-nav > ul > li > a:hover, .main-nav summary:hover, .main-nav details[open] > summary { color: var(--accent); background: var(--surface-2); text-decoration: none; }
         .main-nav summary.here, .main-nav > ul > li > a[aria-current="page"] { color: var(--accent); font-weight: 600; }
         [data-theme="dark"] :is(.main-nav summary.here, .main-nav > ul > li > a[aria-current="page"], .main-nav summary:hover, .main-nav details[open] > summary, .main-nav > ul > li > a:hover) { color: #fff; }
-        .main-nav .menu-panel { position: absolute; z-index: 60; top: calc(100% + .3rem); left: 0; min-width: 14rem; max-height: calc(100vh - 7rem); overflow-y: auto; padding: .35rem; background: var(--bg); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow-lg); }
+        .main-nav .menu-panel { position: absolute; z-index: 60; top: calc(100% + .3rem); inset-inline-start: 0; min-width: 14rem; max-height: calc(100vh - 7rem); overflow-y: auto; padding: .35rem; background: var(--bg); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow-lg); }
         /* A long menu in columns, so it ends above the foot of the window (v1.0.1); a section is kept whole in its column. */
         .main-nav .menu-panel.wide { width: min(44rem, calc(100vw - 2rem)); columns: 13rem 3; column-gap: .6rem; }
         .main-nav .menu-panel.wide .menu-section:not(:only-child), .main-nav .menu-panel li { break-inside: avoid; }
         .main-nav .menu-panel.wide a { padding: .3rem .7rem; line-height: 1.35; }
         .main-nav .menu-section + .menu-section { margin-top: .35rem; }
         .main-nav .menu-heading { margin: 0 .7rem .2rem; padding-top: .45rem; font-size: .72rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
-        .main-nav > ul > li:nth-child(n+4) .menu-panel { left: auto; right: 0; }
+        .main-nav > ul > li:nth-child(n+4) .menu-panel { inset-inline-start: auto; inset-inline-end: 0; }
         .main-nav details a { display: block; padding: .45rem .7rem; border-radius: 5px; color: var(--ink); }
         .main-nav details a:hover { background: var(--surface-2); color: var(--accent); text-decoration: none; }
         .main-nav details a[aria-current="page"] { background: var(--surface-2); font-weight: 600; color: var(--accent); }
         .main-nav details:not([open]) > .menu-panel { display: none; }
-        .main-nav .icon { width: 1.05em; height: 1.05em; margin-right: .4rem; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+        .main-nav .icon { width: 1.05em; height: 1.05em; margin-inline-end: .4rem; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; flex: none; }
 
         /* Description areas as an accordion: each a card with a bar that opens and closes; all open to start. */
         details.area { border: 1px solid var(--line); border-radius: var(--radius); margin: 1rem 0; padding: 0 1rem; background: var(--bg); overflow: hidden; }
@@ -196,7 +196,7 @@
         @media print { details.area > summary::before { display: none; } }
 
         /* The RiC-O term beside a field, as openric.org's inline code. */
-        .ric { font-weight: normal; font-size: .78rem; color: var(--muted); margin-left: .35rem; }
+        .ric { font-weight: normal; font-size: .78rem; color: var(--muted); margin-inline-start: .35rem; }
         .ric a { color: var(--muted); text-decoration: none; }
         .ric code { font-size: .95em; background: var(--surface-2); color: var(--muted-2); }
 
@@ -236,7 +236,7 @@
             table { display: block; overflow-x: auto; }
             .main-nav > ul { padding: .3rem .6rem; }
             .main-nav > ul > li:has(details[open]) { flex-basis: 100%; }
-            .main-nav .menu-panel, .main-nav .menu-panel.wide { position: static; width: auto; max-height: none; columns: auto; box-shadow: none; border: 0; border-left: 2px solid var(--line); border-radius: 0; margin: .25rem 0 .25rem .6rem; }
+            .main-nav .menu-panel, .main-nav .menu-panel.wide { position: static; width: auto; max-height: none; columns: auto; box-shadow: none; border: 0; border-inline-start: 2px solid var(--line); border-radius: 0; margin: .25rem 0 .25rem .6rem; }
             .main-nav > ul > li > a, .main-nav summary { padding: .55rem .6rem; }
             .main-nav details a { padding: .55rem .7rem; }
             /* "More" and "Translate" open below their button, full width: dropped down to the left, the list ran off the screen. */
@@ -284,12 +284,12 @@
         details.more { position: relative; display: inline-block; }
         details.more > summary { list-style: none; }
         details.more > summary::-webkit-details-marker { display: none; }
-        details.more > summary::after { content: ""; width: .35rem; height: .35rem; margin-left: .2rem; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(45deg) translateY(-2px); }
-        details.more > ul { position: absolute; z-index: 40; right: 0; top: calc(100% + .35rem); min-width: 17rem; margin: 0; padding: .35rem; list-style: none;
+        details.more > summary::after { content: ""; width: .35rem; height: .35rem; margin-inline-start: .2rem; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(45deg) translateY(-2px); }
+        details.more > ul { position: absolute; z-index: 40; inset-inline-end: 0; top: calc(100% + .35rem); min-width: 17rem; margin: 0; padding: .35rem; list-style: none;
             background: var(--bg); border: 1px solid var(--line) !important; border-radius: 10px !important; box-shadow: var(--shadow-lg); }
         details.more > ul > li { margin: 0; padding: 0 !important; border: 0 !important; background: none !important; }
         details.more > ul a, details.more > ul button { display: block; width: 100%; margin: 0; padding: .5rem .75rem; border: 0; border-radius: 6px; background: none; box-shadow: none;
-            color: var(--ink); font: inherit; font-size: .94rem; font-weight: 400; text-align: left; text-decoration: none !important; cursor: pointer; }
+            color: var(--ink); font: inherit; font-size: .94rem; font-weight: 400; text-align: start; text-decoration: none !important; cursor: pointer; }
         details.more > ul a:hover, details.more > ul button:hover { background: var(--surface-2); color: var(--accent); }
         details.more > ul .button { display: inline-flex; width: auto; padding: 0 1.05rem; background: var(--accent); color: var(--on-accent); font-weight: 600; }
         .record-boxes { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1rem; margin: 1.2rem 0; }
@@ -302,15 +302,15 @@
         nav.sections a:hover { color: var(--accent); border-bottom-color: var(--line); }
         /* The staff header in one row: the institution, the menus, a search and the account's tools; it wraps on a narrow screen. */
         .visually-hidden { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
-        header.site-header { padding-left: max(1.4rem, calc((100% - 1360px) / 2 + 1.4rem)); padding-right: max(1.4rem, calc((100% - 1360px) / 2 + 1.4rem)); }
+        header.site-header { padding-inline-start: max(1.4rem, calc((100% - 1360px) / 2 + 1.4rem)); padding-inline-end: max(1.4rem, calc((100% - 1360px) / 2 + 1.4rem)); }
         header.site-header .main-nav summary, header.site-header .main-nav > ul > li > a { padding: .4rem .45rem; font-size: .9rem; }
-        header.site-header .main-nav summary::after { margin-left: .3rem; }
+        header.site-header .main-nav summary::after { margin-inline-start: .3rem; }
         header.site-header { position: sticky; top: 0; z-index: 50; background: color-mix(in srgb, var(--bg) 92%, transparent); backdrop-filter: saturate(180%) blur(8px); -webkit-backdrop-filter: saturate(180%) blur(8px);
             justify-content: flex-start; gap: .4rem .8rem; padding-top: .55rem; padding-bottom: .55rem; }
         header.site-header .brand { display: flex; align-items: center; gap: .6rem; color: var(--ink); text-decoration: none; font-size: 1rem; }
         header.site-header .main-nav { position: static; border: 0; background: none; backdrop-filter: none; -webkit-backdrop-filter: none; }
         header.site-header .main-nav > ul { padding: 0; gap: .1rem; }
-        .header-tools { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; margin-left: auto; }
+        .header-tools { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; margin-inline-start: auto; }
         .header-search input { width: 9.5rem; max-width: 100%; height: 2.5rem; margin: 0; background: var(--surface); }
         .account-tools { display: flex; align-items: center; gap: .35rem; }
         .icon-button { display: inline-flex; align-items: center; justify-content: center; gap: .2rem; height: 2.5rem; min-width: 2.6rem; padding: 0 .55rem;
@@ -330,9 +330,9 @@
         .user-menu .menu-heading { margin: 0 .7rem .2rem; padding-top: .45rem; font-size: .72rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
         .user-menu li.sign-out { border-top: 1px solid var(--line); margin-top: .3rem; padding-top: .3rem; }
         .user-menu li.sign-out form { margin: 0; }
-        .user-menu li.sign-out button { display: block; width: 100%; margin: 0; padding: .45rem .7rem; border: 0; border-radius: 5px; background: none; box-shadow: none; color: var(--ink); font: inherit; text-align: left; }
+        .user-menu li.sign-out button { display: block; width: 100%; margin: 0; padding: .45rem .7rem; border: 0; border-radius: 5px; background: none; box-shadow: none; color: var(--ink); font: inherit; text-align: start; }
         .user-menu li.sign-out button:hover { background: var(--surface-2); color: var(--accent); }
-        @media (max-width: 40rem) { .header-tools { margin-left: 0; width: 100%; } .header-search { flex: 1 1 100%; } .header-search input { width: 100%; } }
+        @media (max-width: 40rem) { .header-tools { margin-inline-start: 0; width: 100%; } .header-search { flex: 1 1 100%; } .header-search input { width: 100%; } }
 
         /* The public catalogue's band in the institution's own colour, white on it. */
         header.public-band { background: var(--band, #0f3e75); color: #ffffff; border-bottom: 0; gap: .8rem 1.4rem; padding-top: 1rem; padding-bottom: 1rem; }
@@ -365,7 +365,7 @@
         .side-tabs a.side-tab-favourites { background: #653332; }
         .side-tabs a:hover, .side-tabs a:focus-visible { text-decoration: underline !important; }
         @media (min-width: 60rem) {
-            .side-tabs { position: fixed; left: 0; top: 50%; transform: translateY(-50%); z-index: 30; flex-direction: column; padding: 0; }
+            .side-tabs { position: fixed; inset-inline-start: 0; top: 50%; transform: translateY(-50%); z-index: 30; flex-direction: column; padding: 0; }
             .side-tabs a { writing-mode: vertical-rl; transform: rotate(180deg); border-radius: 6px 0 0 6px; padding: .8rem .28rem; line-height: 1.2; min-width: 24px; box-shadow: -2px 0 8px rgba(0, 0, 0, .15); }
         }
         .site-footer-base p { margin: 0 0 .5rem; }
@@ -384,5 +384,18 @@
         html:not(.show-ric) .ric { display: none; }
         .ric-switch { display: inline-flex; align-items: center; gap: .45rem; margin: 0; font-size: .85rem; font-weight: 500; color: var(--muted-2); cursor: pointer; }
         .ric-switch input { width: 1.1rem; height: 1.1rem; margin: 0; }
+
+        /* Right to left (#86): the rules above use logical properties (margin-inline-start, text-align: start), so they
+           turn with the page's dir. What they cannot turn: an arrow that says "then", the closed area's chevron, and
+           text that is always written left to right (IRIs, RiC terms, code, SPARQL and Turtle, addresses typed in). */
+        /* A title, name or sentence in another language (an English record title, a string not translated yet) keeps
+           its own order: each block takes its direction from its first letter, and stays aligned to the right. */
+        [dir="rtl"] :is(p, li, td, th, dd, dt, h1, h2, h3, h4, label, summary, figcaption, blockquote, strong, a) { unicode-bidi: plaintext; }
+        :where([dir="rtl"]) :where(p, li, dd, dt, h1, h2, h3, h4, label, summary, figcaption, blockquote) { text-align: right; }
+        [dir="rtl"] .arrow { display: inline-block; transform: scaleX(-1); }
+        [dir="rtl"] details.area:not([open]) > summary::before, [dir="rtl"] .tree-panel:not([open]) > summary::before,
+        [dir="rtl"] .tree-toggle[aria-expanded="false"]::before { transform: rotate(135deg); }
+        [dir="rtl"] code, [dir="rtl"] kbd, [dir="rtl"] samp, [dir="rtl"] .ric { direction: ltr; unicode-bidi: isolate; }
+        [dir="rtl"] pre, [dir="rtl"] textarea.code, [dir="rtl"] input[type="url"], [dir="rtl"] input[type="email"], [dir="rtl"] input[type="tel"] { direction: ltr; text-align: left; }
     </style>
     <script nonce="{{ \Illuminate\Support\Facades\Vite::cspNonce() }}">try { if (localStorage.getItem('openric.showRic') === '1') document.documentElement.classList.add('show-ric'); } catch (e) {}</script>

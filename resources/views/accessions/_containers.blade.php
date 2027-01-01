@@ -6,17 +6,17 @@
     <h2>{{ __('Containers') }}</h2>
     @if($containers->isNotEmpty())
         <table style="border-collapse: collapse">
-            <thead><tr>@foreach(['Name', 'Type', 'Barcode', 'Location', 'Condition', 'Items'] as $h)<th scope="col" style="text-align: left; padding-right: 1rem">{{ __($h) }}</th>@endforeach</tr></thead>
+            <thead><tr>@foreach(['Name', 'Type', 'Barcode', 'Location', 'Condition', 'Items'] as $h)<th scope="col" style="text-align: start; padding-inline-end: 1rem">{{ __($h) }}</th>@endforeach</tr></thead>
             <tbody>
             @foreach($containers as $c)
                 @php($c->loadMissing('names.nameType', 'containerType.labels', 'condition.labels', 'identifiers.identifierType'))
                 <tr>
-                    <td style="padding-right: 1rem"><a href="{{ route('containers.show', $c) }}">{{ $c->described('container-name', $lang) }}</a></td>
-                    <td style="padding-right: 1rem">{{ $c->containerType?->label($lang) }}</td>
-                    <td style="padding-right: 1rem">{{ $c->identifiers->first(fn ($i) => $i->identifierType->iri === \App\Support\Vocab::IDENTIFIER_TYPES.'barcode')?->value }}</td>
-                    <td style="padding-right: 1rem">{{ ($place = $storage->place($c)) ? $storage->path($place) : '' }}</td>
-                    <td style="padding-right: 1rem">{{ $c->condition?->label($lang) }}</td>
-                    <td style="padding-right: 1rem">{{ $c->item_count ?? $storage->contents($c)->count() }}</td>
+                    <td style="padding-inline-end: 1rem"><a href="{{ route('containers.show', $c) }}">{{ $c->described('container-name', $lang) }}</a></td>
+                    <td style="padding-inline-end: 1rem">{{ $c->containerType?->label($lang) }}</td>
+                    <td style="padding-inline-end: 1rem">{{ $c->identifiers->first(fn ($i) => $i->identifierType->iri === \App\Support\Vocab::IDENTIFIER_TYPES.'barcode')?->value }}</td>
+                    <td style="padding-inline-end: 1rem">{{ ($place = $storage->place($c)) ? $storage->path($place) : '' }}</td>
+                    <td style="padding-inline-end: 1rem">{{ $c->condition?->label($lang) }}</td>
+                    <td style="padding-inline-end: 1rem">{{ $c->item_count ?? $storage->contents($c)->count() }}</td>
                 </tr>
             @endforeach
             </tbody>

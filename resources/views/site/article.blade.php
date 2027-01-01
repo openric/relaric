@@ -36,7 +36,7 @@
                 <label for="cb">{{ __('Comment') }}</label><textarea id="cb" name="body" required minlength="2" maxlength="4000" rows="4">{{ old('body') }}</textarea>
                 @error('body')<p class="error">{{ $message }}</p>@enderror
                 {{-- Only robots fill this in. --}}
-                <div style="position: absolute; left: -9999px" aria-hidden="true"><label for="cw">Website</label><input id="cw" name="website" tabindex="-1" autocomplete="off"></div>
+                <div style="position: absolute; inset-inline-start: -9999px" aria-hidden="true"><label for="cw">Website</label><input id="cw" name="website" tabindex="-1" autocomplete="off"></div>
                 <button type="submit">{{ __('Post comment') }}</button>
             </form>
         </section>

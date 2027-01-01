@@ -9,6 +9,6 @@
     <form method="post" action="{{ route('accounts.destroy', $account) }}">
         @csrf
         <button type="submit" style="background: var(--oric-danger)">{{ __('Delete the user') }}</button>
-        <a href="{{ route('accounts.show', $account) }}" style="margin-left: 1rem">{{ __('Keep it') }}</a>
+        <a href="{{ route('accounts.show', $account) }}" style="margin-inline-start: 1rem">{{ __('Keep it') }}</a>
     </form>
 @endsection

@@ -12,7 +12,7 @@
                 <p>{{ __('Open :days from :from to :to; book up to :advance days ahead, for at most :hours hours.', ['days' => collect($room->days_open)->map(fn ($d) => \Carbon\CarbonImmutable::now()->startOfWeek()->addDays($d - 1)->translatedFormat('l'))->join(', '),
                     'from' => substr($room->opening_time, 0, 5), 'to' => substr($room->closing_time, 0, 5), 'advance' => $room->advance_booking_days, 'hours' => $room->max_booking_hours]) }}</p>
                 @if($room->operating_hours)<p style="white-space: pre-line">{{ $room->operating_hours }}</p>@endif
-                @if($room->rules)<div style="white-space: pre-line; border-left: 3px solid var(--line); padding-left: .5rem">{{ $room->rules }}</div>@endif
+                @if($room->rules)<div style="white-space: pre-line; border-inline-start: 3px solid var(--line); padding-inline-start: .5rem">{{ $room->rules }}</div>@endif
             </details>
         @endforeach
         <p><label for="b-room">{{ __('Reading room') }}</label> <select id="b-room" name="reading_room_id">@foreach($rooms as $room)<option value="{{ $room->id }}" @selected(old('reading_room_id') === $room->id)>{{ $room->name }}</option>@endforeach</select>

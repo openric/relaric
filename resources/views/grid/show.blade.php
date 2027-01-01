@@ -19,7 +19,7 @@
         <form method="get" action="{{ route('records.grid') }}">
             @foreach($keep as $k => $v)@if($k !== 'language')<input type="hidden" name="{{ $k }}" value="{{ $v }}">@endif @endforeach
             <fieldset><legend>{{ __('Columns') }}</legend>
-                @foreach($fields as $notation => $label)<label style="display: inline-block; margin-right: 1rem"><input type="checkbox" name="columns[]" value="{{ $notation }}" @checked(in_array($notation, $columns, true))> {{ $label }}</label>@endforeach
+                @foreach($fields as $notation => $label)<label style="display: inline-block; margin-inline-end: 1rem"><input type="checkbox" name="columns[]" value="{{ $notation }}" @checked(in_array($notation, $columns, true))> {{ $label }}</label>@endforeach
             </fieldset>
             <label for="grid-language">{{ __('Language') }}</label> <input id="grid-language" name="language" value="{{ $language }}" size="8">
             <button type="submit">{{ __('Show') }}</button>
@@ -86,7 +86,7 @@
     <style>
         .grid-wrap { overflow-x: auto; }
         #grid { border-collapse: collapse; width: 100%; font-size: .9rem; }
-        #grid th, #grid td { border: 1px solid var(--line); padding: .3rem .5rem; vertical-align: top; text-align: left; white-space: pre-wrap; max-width: 28rem; }
+        #grid th, #grid td { border: 1px solid var(--line); padding: .3rem .5rem; vertical-align: top; text-align: start; white-space: pre-wrap; max-width: 28rem; }
         #grid td:focus, #grid th:focus, #grid td:focus-within { outline: 3px solid var(--accent); outline-offset: -3px; }
         #grid td[aria-readonly="true"] { color: var(--muted); }
         #grid td.saving { opacity: .6; }

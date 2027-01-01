@@ -7,7 +7,7 @@
         <p class="meta"><a href="{{ route('help.category', \App\Help\SystemMaps::slug($article->category)) }}">{{ __($article->category) }}</a>@if($article->subcategory) · {{ __($article->subcategory) }}@endif · {{ trans_choice(':count word|:count words', $article->word_count, ['count' => number_format($article->word_count)]) }}</p>
         @if(count($toc) > 2)
             <nav aria-label="{{ __('Contents') }}" style="border: 1px solid var(--line); border-radius: var(--radius); padding: .6rem 1rem; margin: 1rem 0"><strong>{{ __('Contents') }}</strong>
-                <ul style="margin: .3rem 0">@foreach($toc as $t)@if($t['level'] <= 3)<li style="margin-left: {{ ($t['level'] - 2) * 1.2 }}rem"><a href="#{{ $t['anchor'] }}">{{ $t['text'] }}</a></li>@endif @endforeach</ul></nav>
+                <ul style="margin: .3rem 0">@foreach($toc as $t)@if($t['level'] <= 3)<li style="margin-inline-start: {{ ($t['level'] - 2) * 1.2 }}rem"><a href="#{{ $t['anchor'] }}">{{ $t['text'] }}</a></li>@endif @endforeach</ul></nav>
         @endif
         {!! $article->body_html !!}
         @if($related->isNotEmpty())

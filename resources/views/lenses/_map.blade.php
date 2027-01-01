@@ -22,7 +22,7 @@
 @if($where['points'] === [] && $where['bare'] === [])<p>{{ __('This result has no places. A lens has them when it follows a relation to a place, or asks for one.') }}</p>@else
 <div role="region" tabindex="0" aria-label="{{ __('Places') }}" style="overflow-x: auto">
 <table style="min-width: 40rem; overflow-wrap: break-word">
-    <caption style="text-align: left">{{ __('Places') }}</caption>
+    <caption style="text-align: start">{{ __('Places') }}</caption>
     <thead><tr><th scope="col">{{ __('Place') }}</th><th scope="col">{{ __('Coordinates') }} (WGS 84)</th><th scope="col">{{ __('What is related to it, and how') }}</th></tr></thead>
     <tbody>
     @foreach([...$where['points'], ...$where['bare']] as $p)

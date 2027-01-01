@@ -30,13 +30,13 @@
         @if($a->detailed_notes)<p style="margin: .2rem 0; white-space: pre-line"><em>{{ __('Notes') }}:</em> {{ $a->detailed_notes }}</p>@endif
         @if($a->criteria->isNotEmpty())
             <table style="border-collapse: collapse; margin: .4rem 0">
-                <thead><tr><th scope="col" style="text-align: left; padding-right: 1rem">{{ __('Criterion') }}</th><th scope="col" style="padding-right: 1rem">{{ __('Weight') }}</th><th scope="col" style="padding-right: 1rem">{{ __('Score (1 to 5)') }}</th><th scope="col"><span class="visually-hidden">{{ __('Actions') }}</span></th></tr></thead>
+                <thead><tr><th scope="col" style="text-align: start; padding-inline-end: 1rem">{{ __('Criterion') }}</th><th scope="col" style="padding-inline-end: 1rem">{{ __('Weight') }}</th><th scope="col" style="padding-inline-end: 1rem">{{ __('Score (1 to 5)') }}</th><th scope="col"><span class="visually-hidden">{{ __('Actions') }}</span></th></tr></thead>
                 <tbody>
                 @foreach($a->criteria as $c)
                     <tr>
-                        <td style="padding-right: 1rem">{{ $c->name }}@if($c->notes)<br><small>{{ $c->notes }}</small>@endif</td>
-                        <td style="padding-right: 1rem; text-align: center">{{ rtrim(rtrim((string) $c->weight, '0'), '.') }}</td>
-                        <td style="padding-right: 1rem; text-align: center">
+                        <td style="padding-inline-end: 1rem">{{ $c->name }}@if($c->notes)<br><small>{{ $c->notes }}</small>@endif</td>
+                        <td style="padding-inline-end: 1rem; text-align: center">{{ rtrim(rtrim((string) $c->weight, '0'), '.') }}</td>
+                        <td style="padding-inline-end: 1rem; text-align: center">
                             @if($canUpdate)
                                 <form method="post" action="{{ route('accessions.appraisals.criteria', [$accession, $a->id]) }}" style="display: inline-flex; gap: .3rem">
                                     @csrf<input type="hidden" name="action" value="score"><input type="hidden" name="criterion" value="{{ $c->id }}">

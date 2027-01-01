@@ -15,10 +15,10 @@
     html, body { margin: 0; height: 100%; overflow: hidden; background: #05070a; color: #f2ede6; font: 16px/1.4 system-ui, Arial, sans-serif; }
     #k-stage { position: absolute; inset: 0; }
     #k-stage canvas { display: block; width: 100%; height: 100%; touch-action: none; }
-    .k-bar { position: absolute; left: 0; right: 0; display: flex; gap: .5rem; align-items: center; padding: .6rem .9rem; z-index: 5; }
+    .k-bar { position: absolute; inset-inline-start: 0; inset-inline-end: 0; display: flex; gap: .5rem; align-items: center; padding: .6rem .9rem; z-index: 5; }
     .k-top { top: 0; background: linear-gradient(rgba(0,0,0,.65), rgba(0,0,0,0)); }
     .k-bottom { bottom: 0; justify-content: center; background: linear-gradient(rgba(0,0,0,0), rgba(0,0,0,.65)); flex-wrap: wrap; }
-    .k-title { font-weight: 600; margin-right: auto; }
+    .k-title { font-weight: 600; margin-inline-end: auto; }
     .k-btn { background: rgba(16,55,62,.9); color: #f2ede6; border: 1px solid #e1b34f; border-radius: .4rem; padding: .45rem .9rem; font: inherit; cursor: pointer; text-decoration: none; }
     .k-btn:focus-visible { outline: 3px solid #e1b34f; outline-offset: 2px; }
     #k-consent { position: absolute; inset: auto 0 15% 0; margin: 0 auto; max-width: 34rem; z-index: 6; background: rgba(16,55,62,.95);
@@ -27,7 +27,7 @@
     #k-consent p { margin: .4rem 0 .9rem; }
     #k-privacy { position: absolute; top: 3.2rem; left: 50%; transform: translateX(-50%); z-index: 6; background: rgba(101,51,50,.95);
       border-radius: .4rem; padding: .45rem .8rem; display: flex; gap: .7rem; align-items: center; max-width: 92%; }
-    #k-status { position: absolute; bottom: 4rem; left: 0; right: 0; text-align: center; z-index: 5; min-height: 1.4em; }
+    #k-status { position: absolute; bottom: 4rem; inset-inline-start: 0; inset-inline-end: 0; text-align: center; z-index: 5; min-height: 1.4em; }
     [hidden] { display: none !important; }
   </style>
 </head>

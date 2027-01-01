@@ -16,9 +16,9 @@
     @endphp
     <p>{!! $line($top, $top->described('title', \App\Support\Vocab::languages()), $top->identifier) !!}</p>
     {{-- Depth first: each unit indented by its depth below the top, the level of description saying what it is. --}}
-    <ul class="outline" style="list-style: none; padding-left: 0">
+    <ul class="outline" style="list-style: none; padding-inline-start: 0">
         @foreach($units as ['unit' => $unit, 'depth' => $depth])
-            <li style="margin-left: {{ $depth * 1.25 }}rem">{!! $line($unit, $titles[$unit->id] ?? null, $codes[$unit->id] ?? null) !!}</li>
+            <li style="margin-inline-start: {{ $depth * 1.25 }}rem">{!! $line($unit, $titles[$unit->id] ?? null, $codes[$unit->id] ?? null) !!}</li>
         @endforeach
     </ul>
     @if($page > 1 || $more)

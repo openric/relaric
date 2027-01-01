@@ -24,7 +24,7 @@
     @if($errors->any())<div class="error" role="alert">@foreach($errors->all() as $e)<p>{{ $e }}</p>@endforeach</div>@endif
     <form method="post" action="{{ route('discover.repatriation.contribute', $claim->id) }}">@csrf
         {{-- People leave this empty; robots fill it. --}}
-        <div style="position: absolute; left: -10000px" aria-hidden="true"><label for="rk-website">Website</label><input id="rk-website" name="website" tabindex="-1" autocomplete="off"></div>
+        <div style="position: absolute; inset-inline-start: -10000px" aria-hidden="true"><label for="rk-website">Website</label><input id="rk-website" name="website" tabindex="-1" autocomplete="off"></div>
         <p><label for="rk-type">{{ __('Type of knowledge') }}</label> <select id="rk-type" name="type">@foreach($types as $t)<option value="{{ $t->notation }}" @selected(old('type') === $t->notation)>{{ $t->label($lang) }}</option>@endforeach</select></p>
         <p><label for="rk-body">{{ __('What do you know?') }}</label><br><textarea id="rk-body" name="body" required rows="6" cols="70" placeholder="{{ __('Share the oral history, provenance, correction or community knowledge here...') }}">{{ old('body') }}</textarea></p>
         <p><label for="rk-source">{{ __('Source or attribution (optional)') }}</label> <input id="rk-source" name="source" maxlength="512" size="50" value="{{ old('source') }}"></p>

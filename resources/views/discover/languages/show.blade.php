@@ -21,7 +21,7 @@
     <details><summary>{{ __('Add a word to the glossary') }}</summary>
         @if($errors->any())<div class="error" role="alert">@foreach($errors->all() as $e)<p>{{ $e }}</p>@endforeach</div>@endif
         <form method="post" action="{{ route('discover.languages.glossary', $code) }}">@csrf
-            <div style="position: absolute; left: -10000px" aria-hidden="true"><label for="lg-website">Website</label><input id="lg-website" name="website" tabindex="-1" autocomplete="off"></div>
+            <div style="position: absolute; inset-inline-start: -10000px" aria-hidden="true"><label for="lg-website">Website</label><input id="lg-website" name="website" tabindex="-1" autocomplete="off"></div>
             <p><label for="lg-term">{{ __('Term') }}</label> <input id="lg-term" name="term" required maxlength="512" lang="{{ $code }}" value="{{ old('term') }}"></p>
             <p><label for="lg-meaning">{{ __('What it means') }}</label><br><textarea id="lg-meaning" name="meaning" required rows="3" cols="70">{{ old('meaning') }}</textarea></p>
             <p><label for="lg-usage">{{ __('An example of its use (optional)') }}</label><br><textarea id="lg-usage" name="usage_example" rows="2" cols="70" lang="{{ $code }}">{{ old('usage_example') }}</textarea></p>

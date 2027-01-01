@@ -1,7 +1,7 @@
 {{-- RelaRiC - the public catalogue's page layout (WS-009). Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 @php($institution ??= \App\Support\HostInstitution::for(request()) ?? abort(404))
 <!doctype html>
-<html lang="{{ app()->getLocale() }}">
+<html lang="{{ app()->getLocale() }}" dir="{{ \App\Support\InterfaceLanguages::direction() }}">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -12,7 +12,7 @@
     <link rel="apple-touch-icon" href="{{ asset('apple-touch-icon.png') }}">
     @include('layouts._style')
     <style>
-        .skip { position: absolute; left: -999px; } .skip:focus { left: 1rem; top: .5rem; background: var(--bg); padding: .5rem; }
+        .skip { position: absolute; inset-inline-start: -999px; } .skip:focus { inset-inline-start: 1rem; top: .5rem; background: var(--bg); padding: .5rem; }
         .meta { color: var(--muted); font-size: .9rem; }
         dl.values dt { font-weight: 600; margin-top: .8rem; } dl.values dd { margin: .2rem 0 0; }
         /* The catalogue's home page: openric.org's hero and plain-language lede. */
@@ -30,7 +30,7 @@
         .imageflow a:hover img, .imageflow a:focus-visible img { border-color: var(--link); }
         .catalogue-credits { text-align: justify; margin-top: 3rem; padding: 1.1rem 1.3rem; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); font-size: .92rem; color: var(--muted-2); }
         .catalogue-credits h2 { margin-top: 0; font-size: 1.05rem; border: 0; padding: 0; }
-        @media (max-width: 40rem) { .catalogue-hero { padding: 1.5rem 1.1rem; border-radius: var(--radius); } .catalogue-lede { text-align: left; } }
+        @media (max-width: 40rem) { .catalogue-hero { padding: 1.5rem 1.1rem; border-radius: var(--radius); } .catalogue-lede { text-align: start; } }
     </style>
     @hasSection('head')@yield('head')@endif
 </head>

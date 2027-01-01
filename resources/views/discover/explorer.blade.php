@@ -1,6 +1,6 @@
 {{-- RelaRiC - a record set's name-first explorer (roadmap phase 27), after the Smuts and Brenthurst explorers and Heratio's explorer page (ahg-api resources/explorer/index.html), whose data it reads: search a name, see it drawn with the units that carry it and the names printed beside it, the picture and text alongside. Double-click to drill down; right-click for the options. One quiet screen, no application frame. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 <!doctype html>
-<html lang="{{ str_replace('_', '-', app()->getLocale()) }}">
+<html lang="{{ str_replace('_', '-', app()->getLocale()) }}" dir="{{ \App\Support\InterfaceLanguages::direction() }}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -19,7 +19,7 @@ header .sub a { font-style: normal; }
 .bar { background: var(--band); display: flex; flex-wrap: wrap; gap: 8px 10px; align-items: center; padding: 10px 20px; border-bottom: 1px solid var(--rule); }
 .search { position: relative; flex: 1 1 300px; max-width: 520px; }
 .search input { width: 100%; padding: 8px 12px; font: inherit; border: 1px solid var(--rule); border-radius: 3px; background: #fff; color: var(--ink); }
-.sugg { position: absolute; z-index: 20; top: 100%; left: 0; right: 0; background: #fff; border: 1px solid var(--rule); border-top: 0; max-height: 340px; overflow: auto; display: none; }
+.sugg { position: absolute; z-index: 20; top: 100%; inset-inline-start: 0; inset-inline-end: 0; background: #fff; border: 1px solid var(--rule); border-top: 0; max-height: 340px; overflow: auto; display: none; }
 .sugg div { padding: 6px 12px; cursor: pointer; display: flex; gap: 8px; align-items: baseline; }
 .sugg div:hover, .sugg div.on { background: var(--paper); }
 .sugg small, .list small, .meta { color: var(--muted); }
@@ -32,7 +32,7 @@ header .sub a { font-style: normal; }
 main { flex: 1; display: grid; grid-template-columns: minmax(0, 1fr) 420px; min-height: 0; }
 #graph { min-height: 0; position: relative; }
 #hint { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; color: var(--muted); font-style: italic; pointer-events: none; text-align: center; padding: 40px; }
-aside { border-left: 1px solid var(--rule); background: var(--panel); overflow: auto; padding: 16px 20px 30px; }
+aside { border-inline-start: 1px solid var(--rule); background: var(--panel); overflow: auto; padding: 16px 20px 30px; }
 aside h2 { font-size: 21px; font-weight: normal; margin: 4px 0 2px; }
 aside h3 { font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); font-weight: normal; margin: 18px 0 6px; }
 .meta { font-size: 13px; }
@@ -47,18 +47,18 @@ pre.transcript { white-space: pre-wrap; font: 14px/1.5 Georgia, serif; backgroun
 #timeline svg { width: 100%; height: 100%; display: block; }
 footer { padding: 8px 20px; font-size: 12px; color: var(--muted); border-top: 1px solid var(--rule); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
 #menu { position: fixed; z-index: 50; display: none; min-width: 240px; background: #fff; border: 1px solid var(--rule); box-shadow: 0 4px 14px rgba(0,0,0,.15); padding: 4px 0; font-size: 14px; }
-#menu button, #menu a { display: block; width: 100%; text-align: left; padding: 6px 14px; border: 0; background: none; font: inherit; color: var(--ink); cursor: pointer; text-decoration: none; }
+#menu button, #menu a { display: block; width: 100%; text-align: start; padding: 6px 14px; border: 0; background: none; font: inherit; color: var(--ink); cursor: pointer; text-decoration: none; }
 #menu button:hover, #menu a:hover, #menu button:focus, #menu a:focus { background: var(--paper); outline: none; }
 #menu hr { border: 0; border-top: 1px solid var(--rule); margin: 4px 0; }
 #menu .head { padding: 4px 14px 6px; font-size: 12px; color: var(--muted); }
 #zoom { position: fixed; inset: 0; z-index: 60; background: rgba(20,18,15,.92); display: none; overflow: hidden; cursor: grab; }
 #zoom img { position: absolute; left: 50%; top: 50%; transform-origin: 0 0; max-width: none; user-select: none; }
-#zoom .tools { position: absolute; top: 10px; right: 12px; display: flex; gap: 6px; }
+#zoom .tools { position: absolute; top: 10px; inset-inline-end: 12px; display: flex; gap: 6px; }
 #zoom .tools button { font: inherit; padding: 4px 10px; border: 1px solid #888; background: #222; color: #eee; border-radius: 3px; cursor: pointer; }
 form.settings label { display: block; margin: 8px 0 2px; font-size: 13px; }
 form.settings textarea, form.settings input[type=number] { width: 100%; font: inherit; padding: 6px; border: 1px solid var(--rule); }
 .status { background: #e8f0e8; padding: 6px 10px; border: 1px solid #b9cfb9; }
-@media (max-width: 900px) { main { grid-template-columns: 1fr; grid-template-rows: 55vh auto; } aside { border-left: 0; border-top: 1px solid var(--rule); } }
+@media (max-width: 900px) { main { grid-template-columns: 1fr; grid-template-rows: 55vh auto; } aside { border-inline-start: 0; border-top: 1px solid var(--rule); } }
 </style>
 </head>
 <body>

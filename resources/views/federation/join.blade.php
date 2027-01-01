@@ -13,6 +13,6 @@
         <label for="j-url">{{ __('Your public catalogue\'s address') }}</label><input id="j-url" name="base_url" type="url" value="{{ old('base_url') }}" required placeholder="https://archives.example.org">
         <label for="j-share">{{ __('What you would share') }}</label><textarea id="j-share" name="what_they_share" rows="3">{{ old('what_they_share') }}</textarea>
         <label for="j-notes">{{ __('Anything else') }}</label><textarea id="j-notes" name="notes" rows="2">{{ old('notes') }}</textarea>
-        <div style="position: absolute; left: -10000px" aria-hidden="true"><label for="j-website">Website</label><input id="j-website" name="website" tabindex="-1" autocomplete="off"></div>
+        <div style="position: absolute; inset-inline-start: -10000px" aria-hidden="true"><label for="j-website">Website</label><input id="j-website" name="website" tabindex="-1" autocomplete="off"></div>
         <button type="submit">{{ __('Ask to join') }}</button></form>
 @endsection

@@ -48,10 +48,10 @@
         /* Collapsed: the tree folds to its heading and the record takes the width. */
         .with-tree:has(.tree-panel:not([open])) { grid-template-columns: max-content minmax(0, 1fr); }
         .with-tree:has(.tree-panel:not([open])) .tree-aside { max-height: none; }
-        .tree ul { list-style: none; margin: 0; padding-left: 1.1rem; font-size: .9rem; line-height: 1.45; }
-        .tree .tree-root { padding-left: 0; }
-        .tree li { margin: .25rem 0; position: relative; padding-left: 1.3rem; }
-        .tree li > .tree-toggle, .tree li > .tree-leaf { position: absolute; left: 0; top: .15rem; }
+        .tree ul { list-style: none; margin: 0; padding-inline-start: 1.1rem; font-size: .9rem; line-height: 1.45; }
+        .tree .tree-root { padding-inline-start: 0; }
+        .tree li { margin: .25rem 0; position: relative; padding-inline-start: 1.3rem; }
+        .tree li > .tree-toggle, .tree li > .tree-leaf { position: absolute; inset-inline-start: 0; top: .15rem; }
         .tree small { color: var(--muted); font-size: .78rem; }
         .tree a { text-decoration: none !important; }
         .tree a:hover { text-decoration: underline !important; }
@@ -61,7 +61,7 @@
         .tree-toggle[aria-expanded="true"]::before { transform: rotate(45deg); }
         .tree-toggle:hover { background: none; color: var(--accent); box-shadow: none; }
         .tree li[draggable="true"] > a:first-of-type, .tree li[draggable="true"] > strong { cursor: grab; }
-        .tree-move { font-size: .75rem; margin-left: .3rem; opacity: 0; }
+        .tree-move { font-size: .75rem; margin-inline-start: .3rem; opacity: 0; }
         .tree li:hover > .tree-move, .tree-move:focus { opacity: 1; }
         .tree .drop-under > a:first-of-type, .tree .drop-under > strong { outline: 2px dashed var(--accent); outline-offset: 2px; }
         .tree .drop-above { box-shadow: 0 -2px 0 var(--accent); }
