@@ -31,6 +31,8 @@ For a home page of your own design, make a landing page the default; see [Landin
 
 **Interface languages** are the languages people may choose for the screens of RelaRiC and the public catalogue. The main Settings page only names those offered; choose them under **Choose the interface languages**, a screen of their own (from 31 December 2026, when the list of languages had grown long). There the offered languages are listed in the order of the language menu, each with how much of the interface it covers: **Move up** and **Move down** change the order, **Remove** stops offering one, and **Add a language** offers another of those RelaRiC has a translation for. Each change is saved at once and recorded in the audit log. English is always offered and comes first; a string with no translation in a language is shown in English. Saving the main Settings form no longer touches the languages. English, Afrikaans, Dutch, French, German, Greek, Indonesian, Portuguese and Spanish are whole; all but English and Afrikaans were translated by machine, with the ICA's and AtoM's own terms and the RIC-01 course terms where they exist, and have not been read by a native speaker. The others came from the translations AtoM and Heratio already had, which cover only the words they share with RelaRiC.
 
+Several interface languages were filled in part by a model and checked automatically for English left on screen and for words in the wrong script, but not yet read by a person. Korean, Indonesian and Greek are among them. Report a wrong word to your RelaRiC administrator.
+
 Each person's own choice is kept with their account, under **Profile**, **Your language**: RelaRiC opens in it whenever they sign in, on any device.
 
 ## Currency
