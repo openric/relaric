@@ -402,4 +402,44 @@ class AdversarialFilesTest extends TestCase
         }
         $this->assertSame('', $this->hits(), 'an address was fetched through a document type');
     }
+
+    public function test_own_entities_read_no_file_fetch_no_address_and_do_not_blow_up_in_the_ead3_eac_cpf_and_eac_f_readers(): void
+    {
+        // The test above holds EAD 2002, METS and the file plan to this; the 1 January 2027 plan asked for every import
+        // reader. The same two attacks, an entity that names a file and an address, and the laughs, through EAD3, EAC-CPF
+        // and EAC-F, each with the entity in the name or title the reader keeps.
+        $address = $this->listen();
+        $external = fn ($root) => '<!DOCTYPE '.$root.' [<!ENTITY secret SYSTEM "file:///etc/passwd"><!ENTITY remote SYSTEM "'.$address.'/fetched-by-xml">'
+            .'<!ENTITY % param SYSTEM "'.$address.'/fetched-by-dtd"> %param;]>';
+        $laughs = fn ($root) => '<!DOCTYPE '.$root.' [<!ENTITY a "laughlaughlaughlaughlaughlaughlaughlaughlaughlaugh">'.implode('', array_map(fn ($n) => '<!ENTITY '.chr(98 + $n)
+            .' "'.str_repeat('&'.chr(97 + $n).';', 10).'">', range(0, 8))).']>';
+        $readers = [
+            'ead3' => ['ead', fn ($d, $t) => '<?xml version="1.0"?>'.$d.'<ead xmlns="http://ead3.archivists.org/schema/"><control><recordid>x</recordid></control>'
+                ."<archdesc level=\"fonds\"><did><unittitle>$t</unittitle></did></archdesc></ead>", fn ($c) => (new EadReader)->read($c, 'en', new Report)],
+            'eac-cpf' => ['eac-cpf', fn ($d, $t) => '<?xml version="1.0"?>'.$d.'<eac-cpf xmlns="urn:isbn:1-931666-33-4"><control><recordId>X1</recordId></control>'
+                ."<cpfDescription><identity><entityType>person</entityType><nameEntry><part>$t</part></nameEntry></identity></cpfDescription></eac-cpf>",
+                fn ($c) => (new EacCpfReader)->read($c, 'en', new Report)],
+            'eac-f' => ['eaf', fn ($d, $t) => '<?xml version="1.0"?>'.$d.'<eaf><control><recordId>F1</recordId></control><functionsDescription><identity>'
+                ."<nameEntry><part>$t</part></nameEntry></identity></functionsDescription></eaf>", fn ($c) => (new EacFReader)->read($c, 'en', new Report)],
+        ];
+
+        foreach ($readers as $kind => [$root, $make, $read]) {
+            foreach ([[$external($root), 'Bridge &secret; &remote;'], [$laughs($root), 'Bridge &j;']] as [$doctype, $title]) {
+                $started = microtime(true);
+                $memory = memory_get_usage();
+                try {
+                    $result = json_encode($read($make($doctype, $title)));
+                } catch (Throwable $e) {
+                    $result = $e->getMessage();
+                }
+                // The name read proves the entity was reached; the laughs may instead be refused, which is as good.
+                $this->assertMatchesRegularExpression('/Bridge|amplification/', (string) $result, "$kind: the file was neither read nor refused for its entities");
+                $this->assertStringNotContainsString('root:', (string) $result, "$kind: a file was read through an entity");
+                $this->assertLessThan(1000000, strlen((string) $result), "$kind: an entity was expanded past reason");
+                $this->assertLessThan(10, microtime(true) - $started, $kind);
+                $this->assertLessThan(64 * 1024 * 1024, memory_get_usage() - $memory, $kind);
+            }
+        }
+        $this->assertSame('', $this->hits(), 'an address was fetched through an entity');
+    }
 }
