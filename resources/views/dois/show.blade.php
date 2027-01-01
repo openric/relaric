@@ -17,6 +17,6 @@
     <h2>{{ __('What was asked of DataCite') }}</h2>
     <table><thead><tr><th scope="col">{{ __('When') }}</th><th scope="col">{{ __('Action') }}</th><th scope="col">{{ __('Outcome') }}</th><th scope="col">{{ __('State') }}</th><th scope="col">{{ __('By') }}</th></tr></thead>
         <tbody>@forelse($log as $l)<tr><td>{{ \Illuminate\Support\Carbon::parse($l->performed_at)->timezone(config('workspace.timezone'))->format('Y-m-d H:i') }}</td><td>{{ $l->action }}</td><td>{{ $l->succeeded ? __('Done') : (json_decode($l->details, true)['error'] ?? __('Failed')) }}</td>
-            <td>{{ $l->state_before }}@if($l->state_after) &rarr; {{ $l->state_after }}@endif</td><td>{{ $l->performed_by ?? __('the system') }}</td></tr>
+            <td>{{ $l->state_before }}@if($l->state_after) <span class="arrow">→</span> {{ $l->state_after }}@endif</td><td>{{ $l->performed_by ?? __('the system') }}</td></tr>
         @empty<tr><td colspan="5">{{ __('None.') }}</td></tr>@endforelse</tbody></table>
 @endsection

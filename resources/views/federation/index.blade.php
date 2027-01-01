@@ -14,9 +14,9 @@
     <form method="post" action="{{ route('federation.share') }}">@csrf
         <label><input type="checkbox" name="share_enabled" value="1" @checked($share->share_enabled)> {{ __('Answer federation peers with the published catalogue') }}</label>
         <fieldset><legend>{{ __('Only these levels of description (none ticked: every level)') }}</legend>
-            @foreach($levels as $l)<label style="display: inline-block; margin-right: 1rem"><input type="checkbox" name="levels[]" value="{{ $l->id }}" @checked(in_array($l->id, (array) $share->levels, true))> {{ $l->label($lang) }}</label>@endforeach</fieldset>
+            @foreach($levels as $l)<label style="display: inline-block; margin-inline-end: 1rem"><input type="checkbox" name="levels[]" value="{{ $l->id }}" @checked(in_array($l->id, (array) $share->levels, true))> {{ $l->label($lang) }}</label>@endforeach</fieldset>
         <fieldset><legend>{{ __('The institution\'s own vocabularies it offers its peers') }}</legend>
-            @forelse($vocabularies as $v)<label style="display: inline-block; margin-right: 1rem"><input type="checkbox" name="vocabularies[]" value="{{ $v->id }}" @checked(in_array($v->id, (array) $share->shared_vocabularies, true))> {{ $v->title }}</label>@empty<p class="meta">{{ __('It has no vocabulary of its own.') }}</p>@endforelse</fieldset>
+            @forelse($vocabularies as $v)<label style="display: inline-block; margin-inline-end: 1rem"><input type="checkbox" name="vocabularies[]" value="{{ $v->id }}" @checked(in_array($v->id, (array) $share->shared_vocabularies, true))> {{ $v->title }}</label>@empty<p class="meta">{{ __('It has no vocabulary of its own.') }}</p>@endforelse</fieldset>
         <label><input type="checkbox" name="require_verified" value="1" @checked($share->require_verified)> {{ __('Drop what a peer answers unless it is signed by the peer\'s pinned key') }}</label>
         <button type="submit">{{ __('Save') }}</button></form>
 

@@ -9,7 +9,7 @@
         <section style="border-top: 1px solid var(--line); padding: .3rem 0">
             <p><strong>{{ $h->statement }}</strong> <span class="meta">{{ $h->status->label($lang) }} · {{ trans_choice(':count piece of evidence|:count pieces of evidence', $h->evidence_count, ['count' => $h->evidence_count]) }} · {{ $h->user?->name }}@if($h->tags) · {{ $h->tags }}@endif</span></p>
             @foreach($h->evidence as $e)@php($d = $service->describe($e, auth()->user()))
-                <p style="margin-left: 1.5rem">{{ $e->relationship->label($lang) }} · <span class="meta">{{ $e->sourceType->label($lang) }}</span> · @if($d['url'])<a href="{{ $d['url'] }}">{{ $d['label'] }}</a>@else{{ $d['label'] }}@endif @if($e->confidence !== null) ({{ number_format($e->confidence, 2) }})@endif @if($e->note) · {{ $e->note }}@endif
+                <p style="margin-inline-start: 1.5rem">{{ $e->relationship->label($lang) }} · <span class="meta">{{ $e->sourceType->label($lang) }}</span> · @if($d['url'])<a href="{{ $d['url'] }}">{{ $d['label'] }}</a>@else{{ $d['label'] }}@endif @if($e->confidence !== null) ({{ number_format($e->confidence, 2) }})@endif @if($e->note) · {{ $e->note }}@endif
                     @if($level >= 3 || $level >= 2 && $e->added_by_id === auth()->id())<form method="post" action="{{ route('research.reasoning.hypotheses.evidence.remove', $e) }}" style="display: inline">@csrf<button type="submit">{{ __('Remove') }}</button></form>@endif</p>
             @endforeach
             @if($level >= 2)

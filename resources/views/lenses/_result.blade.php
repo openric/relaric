@@ -51,7 +51,7 @@
         @if($edges !== [])
         <div role="region" tabindex="0" aria-label="{{ __('Relations') }}" style="overflow-x: auto">
         <table style="min-width: 40rem; overflow-wrap: break-word">
-            <caption style="text-align: left">{{ __('Relations') }}</caption>
+            <caption style="text-align: start">{{ __('Relations') }}</caption>
             <thead><tr><th scope="col">{{ __('From') }}</th><th scope="col">{{ __('Relation') }}</th><th scope="col">{{ __('To') }}</th><th scope="col">{{ __('What it rests on') }}</th></tr></thead>
             <tbody>
             @foreach($edges as $edge)
@@ -71,7 +71,7 @@
         @if($rows !== [])
         <div role="region" tabindex="0" aria-label="{{ __('Entities') }}" style="overflow-x: auto">
         <table style="min-width: 40rem; overflow-wrap: break-word">
-            <caption style="text-align: left">{{ __('Entities') }}</caption>
+            <caption style="text-align: start">{{ __('Entities') }}</caption>
             <thead><tr><th scope="col">{{ __('Name') }}</th><th scope="col">{{ __('Kind') }}</th><th scope="col">{{ __('Selected or context') }}</th><th scope="col">{{ __('Steps from the start') }}</th></tr></thead>
             <tbody>
             @foreach($rows as $e)

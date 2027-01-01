@@ -12,14 +12,14 @@
         <a href="{{ route('workflow.overdue') }}">{{ __('Overdue tasks') }}</a></p>
     <section id="queues">
         <table style="border-collapse: collapse; width: 100%">
-            <thead><tr>@foreach(['Queue', 'Open tasks', 'Late', 'Service level (days)', 'Description'] as $h)<th scope="col" style="text-align: left; padding-right: 1rem">{{ __($h) }}</th>@endforeach</tr></thead>
+            <thead><tr>@foreach(['Queue', 'Open tasks', 'Late', 'Service level (days)', 'Description'] as $h)<th scope="col" style="text-align: start; padding-inline-end: 1rem">{{ __($h) }}</th>@endforeach</tr></thead>
             <tbody>
             @foreach($queues as $q)
                 <tr>
-                    <td style="padding-right: 1rem">@if($q->color)<span aria-hidden="true" style="display: inline-block; width: .7rem; height: .7rem; border-radius: 50%; background: {{ $q->color }}"></span> @endif<a href="{{ route('workflow.overdue', ['queue' => $q->id]) }}">{{ $q->name }}</a>@unless($q->is_active) ({{ __('inactive') }})@endunless</td>
-                    <td style="padding-right: 1rem">{{ $counts[$q->id]['open'] }}</td>
-                    <td style="padding-right: 1rem">{{ $counts[$q->id]['late'] }}</td>
-                    <td style="padding-right: 1rem">{{ $q->sla_days }}</td>
+                    <td style="padding-inline-end: 1rem">@if($q->color)<span aria-hidden="true" style="display: inline-block; width: .7rem; height: .7rem; border-radius: 50%; background: {{ $q->color }}"></span> @endif<a href="{{ route('workflow.overdue', ['queue' => $q->id]) }}">{{ $q->name }}</a>@unless($q->is_active) ({{ __('inactive') }})@endunless</td>
+                    <td style="padding-inline-end: 1rem">{{ $counts[$q->id]['open'] }}</td>
+                    <td style="padding-inline-end: 1rem">{{ $counts[$q->id]['late'] }}</td>
+                    <td style="padding-inline-end: 1rem">{{ $q->sla_days }}</td>
                     <td>{{ $q->description }}</td>
                 </tr>
             @endforeach

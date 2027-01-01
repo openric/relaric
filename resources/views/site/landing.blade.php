@@ -4,7 +4,7 @@
 @section('head')
     @if($page->meta_description)<meta name="description" content="{{ $page->meta_description }}">@endif
     <style>
-        .lp-block { padding-left: 0; padding-right: 0; } .lp-full { margin-left: calc(50% - 50vw); margin-right: calc(50% - 50vw); padding-left: 1rem; padding-right: 1rem; }
+        .lp-block { padding-inline-start: 0; padding-inline-end: 0; } .lp-full { margin-inline-start: calc(50% - 50vw); margin-inline-end: calc(50% - 50vw); padding-inline-start: 1rem; padding-inline-end: 1rem; }
         .lp-row { display: grid; gap: 1.5rem; } .lp-row > div > .lp-block:first-child { padding-top: 0; }
         .lp-hero { display: flex; flex-direction: column; justify-content: center; padding: 2rem; border-radius: var(--radius); background-size: cover; background-position: center; position: relative; color: #fff; overflow: hidden; }
         .lp-hero::before { content: ""; position: absolute; inset: 0; background: #000; opacity: var(--overlay, .5); } .lp-hero > * { position: relative; }

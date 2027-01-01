@@ -6,7 +6,7 @@
             <button type="button" data-mode="2d" aria-pressed="true">2D</button>
             <button type="button" data-mode="3d" aria-pressed="false">3D</button>
             <button type="button" data-mode="picture" aria-pressed="false">{{ __('Picture') }}</button>
-            <span class="graph-controls" role="group" aria-label="{{ __('Canvas') }}" style="float: right">
+            <span class="graph-controls" role="group" aria-label="{{ __('Canvas') }}" style="float: inline-end">
                 <button type="button" data-act="in" title="{{ __('Zoom in') }}" aria-label="{{ __('Zoom in') }}">+</button>
                 <button type="button" data-act="out" title="{{ __('Zoom out') }}" aria-label="{{ __('Zoom out') }}">&minus;</button>
                 <button type="button" data-act="fit" title="{{ __('Fit to screen') }}" aria-label="{{ __('Fit to screen') }}">&#x2922;</button>
@@ -19,9 +19,9 @@
             {{-- A node's menu (17 Dec 2026, after NYPL's node actions): open its page, draw its own relations into this graph, or centre the graph on it. --}}
             <div class="graph-menu" role="menu" hidden style="position: absolute; z-index: 5; min-width: 12rem; max-width: 18rem; background: var(--bg, #fff); color: var(--fg, #1b1b1b); border: 1px solid var(--line); border-radius: 4px; box-shadow: 0 4px 14px rgba(0,0,0,.3); padding: .4rem">
                 <p class="graph-menu-title" style="margin: 0 0 .3rem; font-weight: 600; font-size: .9rem; overflow-wrap: anywhere"></p>
-                <button type="button" role="menuitem" data-item="open" class="button-tertiary" style="display: block; width: 100%; text-align: left">{{ __('Open') }}</button>
-                <button type="button" role="menuitem" data-item="expand" class="button-tertiary" style="display: block; width: 100%; text-align: left">{{ __('Expand') }}</button>
-                <button type="button" role="menuitem" data-item="centre" class="button-tertiary" style="display: block; width: 100%; text-align: left">{{ __('Centre here') }}</button>
+                <button type="button" role="menuitem" data-item="open" class="button-tertiary" style="display: block; width: 100%; text-align: start">{{ __('Open') }}</button>
+                <button type="button" role="menuitem" data-item="expand" class="button-tertiary" style="display: block; width: 100%; text-align: start">{{ __('Expand') }}</button>
+                <button type="button" role="menuitem" data-item="centre" class="button-tertiary" style="display: block; width: 100%; text-align: start">{{ __('Centre here') }}</button>
                 <p class="graph-menu-none meta" style="margin: .2rem 0 0" hidden>{{ __('This entity has no page of its own.') }}</p>
             </div>
         </div>
@@ -63,7 +63,7 @@
     @php($keyNames = ['record' => __('units of description'), 'person' => __('people and families'), 'organisation' => __('organisations'), 'repository' => __('repositories'), 'place' => __('places'), 'date' => __('dates'), 'activity' => __('activities'), 'rule' => __('rules'), 'concept' => __('subjects')])
     <p class="meta">{{ __('Key:') }}
         @foreach($marks as $m)
-            <span style="white-space: nowrap; margin-right: .6rem"><svg width="14" height="14" aria-hidden="true" focusable="false" style="vertical-align: middle">{!! \App\Discovery\Shapes::svg(\App\Discovery\Shapes::KINDS[$m['kind']], 7, 7, 6, 'fill="'.e($m['colour']).'" stroke="currentColor" stroke-width=".5"') !!}</svg> {{ $keyNames[$m['kind']] }} ({{ $m['class'] }})</span>
+            <span style="white-space: nowrap; margin-inline-end: .6rem"><svg width="14" height="14" aria-hidden="true" focusable="false" style="vertical-align: middle">{!! \App\Discovery\Shapes::svg(\App\Discovery\Shapes::KINDS[$m['kind']], 7, 7, 6, 'fill="'.e($m['colour']).'" stroke="currentColor" stroke-width=".5"') !!}</svg> {{ $keyNames[$m['kind']] }} ({{ $m['class'] }})</span>
         @endforeach
         @if($graph->shared)<span style="white-space: nowrap"><svg width="22" height="10" aria-hidden="true" focusable="false" style="vertical-align: middle"><line x1="1" y1="5" x2="21" y2="5" stroke="currentColor" stroke-dasharray="4 3"></line></svg> {{ __('shares a creator, holder, place or date') }}</span>@endif</p>
     </div>

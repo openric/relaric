@@ -8,13 +8,13 @@
         <p>{{ __('No units inside it.') }}</p>
     @else
         <table style="border-collapse: collapse; width: 100%">
-            <thead><tr>@foreach(['Reference code', 'Title', 'Level', 'Dates', 'Extent'] as $h)<th style="text-align: left; border-bottom: 1px solid var(--line); padding: .3rem .5rem">{{ $h }}</th>@endforeach</tr></thead>
+            <thead><tr>@foreach(['Reference code', 'Title', 'Level', 'Dates', 'Extent'] as $h)<th style="text-align: start; border-bottom: 1px solid var(--line); padding: .3rem .5rem">{{ $h }}</th>@endforeach</tr></thead>
             <tbody>
             @foreach($rows as [$unit, $depth])
                 @php($creation = $unit->dates->first(fn ($d) => $d->property->notation === 'creation'))
                 <tr>
                     <td style="padding: .3rem .5rem; vertical-align: top">{{ $unit->referenceCode() }}</td>
-                    <td style="padding: .3rem .5rem; padding-left: {{ .5 + $depth }}rem; vertical-align: top"><a href="{{ route('records.show', $unit) }}">{{ $unit->described('title', \App\Support\Vocab::languages()) }}</a></td>
+                    <td style="padding: .3rem .5rem; padding-inline-start: {{ .5 + $depth }}rem; vertical-align: top"><a href="{{ route('records.show', $unit) }}">{{ $unit->described('title', \App\Support\Vocab::languages()) }}</a></td>
                     <td style="padding: .3rem .5rem; vertical-align: top">{{ $unit->level->label(\App\Support\Vocab::languages()) }}</td>
                     <td style="padding: .3rem .5rem; vertical-align: top">{{ $creation?->display() ?? $unit->described('dates-expressed', ['en']) }}</td>
                     <td style="padding: .3rem .5rem; vertical-align: top">{{ $unit->described('extent', ['en']) }}</td>

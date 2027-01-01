@@ -1,5 +1,5 @@
 {{-- RelaRiC - a record's custody history, its provenance chain in order (Heratio's "Provenance and chain of custody" on the description). Needs $steps (with their relations), $languages; $public (with $view) leaves out the sources, which may name accessions, and names an owner only when their authority record is published. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
-<ol style="padding-left: 1.4rem">
+<ol style="padding-inline-start: 1.4rem">
     @foreach($steps as $step)
         @php($named = ! ($public ?? false) || $step->owner === null || $view->readable($step->owner))
         <li id="step-{{ $step->id }}" style="margin: .3rem 0"><strong>{{ $named ? $step->owner_name : __('Private owner') }}</strong>@if($step->ownerType) ({{ $step->ownerType->label($languages) }})@endif:

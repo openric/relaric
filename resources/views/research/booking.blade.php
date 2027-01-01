@@ -73,7 +73,7 @@
                 <details><summary>{{ __('History') }}</summary>@foreach($m->statusChanges as $c)<p><small>{{ $c->created_at->timezone(config('workspace.timezone'))->format('Y-m-d H:i') }} · {{ $c->old_status ? __(':from to :to', ['from' => $c->old_status, 'to' => $c->new_status]) : $c->new_status }}@if($c->changedBy) · {{ $c->changedBy->name }}@endif @if($c->notes) · {{ $c->notes }}@endif</small></p>@endforeach</details>
             @endif
             @foreach($m->messages->filter(fn ($msg) => $staff || ! $msg->is_internal) as $msg)
-                <p style="margin-left: 1rem"><small>{{ $msg->created_at->timezone(config('workspace.timezone'))->format('Y-m-d H:i') }} · {{ $msg->sender?->name }}@if($msg->is_internal) · <strong>{{ __('staff only') }}</strong>@endif</small><br>@if($msg->subject)<strong>{{ $msg->subject }}</strong><br>@endif<span style="white-space: pre-line">{{ $msg->body }}</span>
+                <p style="margin-inline-start: 1rem"><small>{{ $msg->created_at->timezone(config('workspace.timezone'))->format('Y-m-d H:i') }} · {{ $msg->sender?->name }}@if($msg->is_internal) · <strong>{{ __('staff only') }}</strong>@endif</small><br>@if($msg->subject)<strong>{{ $msg->subject }}</strong><br>@endif<span style="white-space: pre-line">{{ $msg->body }}</span>
                     @if($msg->attachment)<br><a href="{{ route('research.files.show', $msg->attachment) }}">{{ $msg->attachment->original_name }}</a>@endif</p>
             @endforeach
             <details><summary>{{ __('Write about it') }}</summary>
@@ -93,7 +93,7 @@
             @if($staff && $e->status->notation === 'reserved')<form method="post" action="{{ route('reading-room.equipment-bookings.step', [$e, 'check-out']) }}" style="display: inline">@csrf<button type="submit">{{ __('Hand it over') }}</button></form>@endif
             @if($staff && $e->status->notation === 'in-use')<form method="post" action="{{ route('reading-room.equipment-bookings.step', [$e, 'return']) }}" style="display: inline">@csrf<select name="condition" aria-label="{{ __('Condition on return') }}">@foreach(\App\Models\Concept::choices(\App\Support\Vocab::BASE.'return-condition/')->get() as $c)<option value="{{ $c->notation }}" @selected($c->notation === 'good')>{{ $c->label($lang) }}</option>@endforeach</select> <input name="return_notes" aria-label="{{ __('Notes') }}" size="20"> <button type="submit">{{ __('Returned') }}</button></form>@endif
             @if($e->status->notation === 'reserved')<form method="post" action="{{ route('reading-room.equipment-bookings.step', [$e, 'cancel']) }}" style="display: inline">@csrf<button type="submit">{{ __('Cancel') }}</button></form>@endif</p>
-        @if($staff && $e->returned_at)<p style="margin-left: 1rem"><small>@include('reading-room._returned', ['e' => $e])</small></p>@endif
+        @if($staff && $e->returned_at)<p style="margin-inline-start: 1rem"><small>@include('reading-room._returned', ['e' => $e])</small></p>@endif
     @endforeach
     @php($free = $booking->room->equipment->filter(fn ($e) => $e->is_available && ! in_array($e->condition->notation, ['needs-repair', 'out-of-service'], true)))
     @if($free->isNotEmpty() && in_array($state, ['pending', 'confirmed'], true) && ! $staff)

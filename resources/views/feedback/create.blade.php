@@ -10,7 +10,7 @@
         @csrf
         <input type="hidden" name="record" value="{{ $record?->id }}">
         {{-- People leave this empty; robots fill it. --}}
-        <div style="position: absolute; left: -10000px" aria-hidden="true"><label for="fb-website">Website</label><input id="fb-website" name="website" tabindex="-1" autocomplete="off"></div>
+        <div style="position: absolute; inset-inline-start: -10000px" aria-hidden="true"><label for="fb-website">Website</label><input id="fb-website" name="website" tabindex="-1" autocomplete="off"></div>
         <p><label for="fb-type">{{ __('Type') }}</label> <select id="fb-type" name="type">@foreach($types as $t)<option value="{{ $t->notation }}" @selected(old('type', $record ? 'correction' : 'general') === $t->notation)>{{ $t->label($lang) }}</option>@endforeach</select></p>
         <p><label for="fb-subject">{{ __('Subject') }}</label><br><input id="fb-subject" name="subject" required maxlength="1024" size="60" value="{{ old('subject') }}"></p>
         <p><label for="fb-remarks">{{ __('Remarks') }}</label><br><textarea id="fb-remarks" name="remarks" required rows="6" cols="70">{{ old('remarks') }}</textarea></p>

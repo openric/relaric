@@ -16,13 +16,13 @@
         <p>{{ __('No task is overdue.') }}</p>
     @else
         <table style="border-collapse: collapse; width: 100%">
-            <thead><tr>@foreach(['Task', 'For', 'Queue', 'Assigned to', 'Due', 'Days overdue', 'Standing'] as $h)<th scope="col" style="text-align: left; padding-right: .8rem">{{ __($h) }}</th>@endforeach</tr></thead>
+            <thead><tr>@foreach(['Task', 'For', 'Queue', 'Assigned to', 'Due', 'Days overdue', 'Standing'] as $h)<th scope="col" style="text-align: start; padding-inline-end: .8rem">{{ __($h) }}</th>@endforeach</tr></thead>
             <tbody>
             @foreach($overdue as [$task, $sla])
                 @php($subject = $task->subject())
-                <tr><td style="padding-right: .8rem"><a href="{{ route('workflow.tasks.show', $task) }}">{{ $task->step->name }}</a></td><td style="padding-right: .8rem">{{ $subject ? $titles->title($subject) : '' }}</td>
-                    <td style="padding-right: .8rem">{{ $task->queue?->name }}</td><td style="padding-right: .8rem">{{ $task->assignedTo?->name ?? __('nobody') }}</td>
-                    <td style="padding-right: .8rem">{{ $sla['due_at']->toDateString() }}</td><td style="padding-right: .8rem">{{ max(0, -$sla['days_until_due']) }}</td><td>{{ $sla['label'] }}</td></tr>
+                <tr><td style="padding-inline-end: .8rem"><a href="{{ route('workflow.tasks.show', $task) }}">{{ $task->step->name }}</a></td><td style="padding-inline-end: .8rem">{{ $subject ? $titles->title($subject) : '' }}</td>
+                    <td style="padding-inline-end: .8rem">{{ $task->queue?->name }}</td><td style="padding-inline-end: .8rem">{{ $task->assignedTo?->name ?? __('nobody') }}</td>
+                    <td style="padding-inline-end: .8rem">{{ $sla['due_at']->toDateString() }}</td><td style="padding-inline-end: .8rem">{{ max(0, -$sla['days_until_due']) }}</td><td>{{ $sla['label'] }}</td></tr>
             @endforeach
             </tbody>
         </table>

@@ -10,7 +10,7 @@
     <form method="post" action="{{ route('discover.repatriation.submit', $unit->id) }}">@csrf
         <input type="hidden" name="rendered_at" value="{{ $renderedAt }}">
         {{-- People leave this empty; robots fill it. --}}
-        <div style="position: absolute; left: -10000px" aria-hidden="true"><label for="rl-website">Website</label><input id="rl-website" name="website" tabindex="-1" autocomplete="off"></div>
+        <div style="position: absolute; inset-inline-start: -10000px" aria-hidden="true"><label for="rl-website">Website</label><input id="rl-website" name="website" tabindex="-1" autocomplete="off"></div>
         <p><label for="rl-community">{{ __('Claimant community or nation') }} *</label><br><input id="rl-community" name="claimant_community" required maxlength="512" size="60" value="{{ old('claimant_community') }}"></p>
         <p><label for="rl-name">{{ __('Your name (optional)') }}</label> <input id="rl-name" name="claimant_name" maxlength="255" value="{{ old('claimant_name') }}">
             <label for="rl-email">{{ __('Contact email') }} *</label> <input id="rl-email" name="contact_email" type="email" required maxlength="255" value="{{ old('contact_email') }}"></p>

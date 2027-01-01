@@ -47,7 +47,7 @@
     @if(isset(\App\Site\LandingPages::ROWS[$type]))
         @for($col = 1; $col <= \App\Site\LandingPages::ROWS[$type]; $col++)
             @php($kids = $block->children->where('column_slot', $col)->values())
-            <div style="margin-left: 1.5rem; border-left: 3px solid var(--line); padding-left: .8rem">
+            <div style="margin-inline-start: 1.5rem; border-inline-start: 3px solid var(--line); padding-inline-start: .8rem">
                 <p class="meta">{{ __('Column :n', ['n' => $col]) }}</p>
                 @php($kidIds = $kids->pluck('id')->all())
                 @foreach($kids as $k => $child)@include('site.admin._block-editor', ['block' => $child, 'ids' => $kidIds, 'i' => $k])@endforeach

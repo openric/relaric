@@ -50,7 +50,7 @@
         @empty<tr><td colspan="6">{{ __('None yet.') }}</td></tr>@endforelse</tbody></table>
     @if($operator)
         @foreach($pathways as $p)
-            <details><summary>{{ __('Change') }}: {{ $p->source_puid }} → {{ $p->target_puid }}</summary>
+            <details><summary>{{ __('Change') }}: {{ $p->source_puid }} <span class="arrow">→</span> {{ $p->target_puid }}</summary>
                 <form method="post" action="{{ route('preservation.pathways.update', $p) }}">@csrf @include('preservation._pathway', ['p' => $p, 'x' => 'p'.$loop->index])<button type="submit">{{ __('Save') }}</button></form></details>
         @endforeach
         <details><summary>{{ __('Add a pathway') }}</summary><form method="post" action="{{ route('preservation.pathways.store') }}">@csrf @include('preservation._pathway', ['p' => null, 'x' => 'pnew'])<button type="submit">{{ __('Add') }}</button></form></details>

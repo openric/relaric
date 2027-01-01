@@ -12,14 +12,14 @@
     @if($plan->description)<p>{{ $plan->description }}</p>@endif
     <dl>
         <dt>{{ __('Status') }}</dt><dd>{{ $plan->status->label($lang) }}</dd>
-        <dt>{{ __('Pathway') }}</dt><dd>{{ $plan->source_puid }} → {{ $plan->target_puid }}, {{ $plan->pathway->tool->label($lang) }}, {{ __('quality: :q', ['q' => $plan->pathway->qualityImpact->label($lang)]) }}</dd>
+        <dt>{{ __('Pathway') }}</dt><dd>{{ $plan->source_puid }} <span class="arrow">→</span> {{ $plan->target_puid }}, {{ $plan->pathway->tool->label($lang) }}, {{ __('quality: :q', ['q' => $plan->pathway->qualityImpact->label($lang)]) }}</dd>
         <dt>{{ __('Scope') }}</dt><dd>@if($plan->record){{ \App\Relations\EntityKinds::label($plan->record) }} {{ __('and what it includes') }}@elseif($plan->repository){{ \App\Relations\EntityKinds::label($plan->repository) }}@else{{ __('Every repository') }}@endif ·
             {{ trans_choice(':count file of the format in scope now|:count files of the format in scope now', $inScope, ['count' => $inScope]) }}</dd>
         <dt>{{ __('Drawn up by') }}</dt><dd>{{ $plan->createdBy?->name }}, {{ $when($plan->created_at) }}</dd>
         @if($plan->approvedBy)<dt>{{ __('Approved by') }}</dt><dd>{{ $plan->approvedBy->name }}, {{ $when($plan->approved_at) }}</dd>@endif
         @if($plan->scheduled_start)<dt>{{ __('Starts') }}</dt><dd>{{ $when($plan->scheduled_start) }}</dd>@endif
         @if($plan->started_at)<dt>{{ __('Run') }}</dt><dd>{{ $when($plan->started_at) }}@if($plan->completed_at) {{ __('to :date', ['date' => $when($plan->completed_at)]) }}@endif</dd>@endif
-        <dt>{{ __('Files') }}</dt><dd>{{ __(':total in all: :completed migrated, :failed failed, :skipped skipped, :pending waiting', $counts) }}@if($counts['converted_bytes']) · {{ \Illuminate\Support\Number::fileSize($counts['original_bytes'], 1) }} → {{ \Illuminate\Support\Number::fileSize($counts['converted_bytes'], 1) }}@endif</dd>
+        <dt>{{ __('Files') }}</dt><dd>{{ __(':total in all: :completed migrated, :failed failed, :skipped skipped, :pending waiting', $counts) }}@if($counts['converted_bytes']) · {{ \Illuminate\Support\Number::fileSize($counts['original_bytes'], 1) }} <span class="arrow">→</span> {{ \Illuminate\Support\Number::fileSize($counts['converted_bytes'], 1) }}@endif</dd>
     </dl>
     @php($act = fn ($action, $label) => '<form method="post" action="'.route('preservation.plans.action', [$plan, $action]).'" style="display: inline">'.csrf_field().'<button type="submit">'.e($label).'</button></form>')
     <p>@if($status === 'draft'){!! $act('approve', __('Approve the plan')) !!}@endif

@@ -9,7 +9,7 @@
     <p class="no-print"><small>{{ $drafts ? __('Drafts are included.') : __('Published values only.') }} {{ __('Use your browser\'s print command; the menu is left out of the printout.') }}</small></p>
     @php($published = \App\Support\Vocab::valueState('published'))
     @foreach($units as [$unit, $depth])
-        <section style="margin-left: {{ min($depth, 6) }}rem; {{ $depth ? 'border-top: 1px solid var(--line); margin-top: 1rem' : '' }}">
+        <section style="margin-inline-start: {{ min($depth, 6) }}rem; {{ $depth ? 'border-top: 1px solid var(--line); margin-top: 1rem' : '' }}">
             @php($title = $unit->namesOfType('authorised')->filter(fn ($n) => $drafts || $n->state->iri === $published)->first()?->value)
             <h{{ $depth === 0 ? 1 : 2 }} style="{{ $depth ? 'font-size: 1.1rem' : '' }}">{{ $title ?? '[title not published]' }}</h{{ $depth === 0 ? 1 : 2 }}>
             <p><small>{{ collect([$unit->level->label(\App\Support\Vocab::languages()), $unit->referenceCode()])->filter()->join(', ') }}</small></p>

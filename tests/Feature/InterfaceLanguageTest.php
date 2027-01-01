@@ -39,7 +39,7 @@ class InterfaceLanguageTest extends TestCase
     {
         $this->get(self::SITE.'/discover')->assertOk()->assertSee('Search the catalogue')->assertHeader('Content-Language', 'en');
 
-        $this->get(self::SITE.'/discover?lang=af')->assertOk()->assertSee('<html lang="af">', false)
+        $this->get(self::SITE.'/discover?lang=af')->assertOk()->assertSee('<html lang="af" dir="ltr">', false)
             ->assertSee('Deursoek die katalogus')->assertDontSee('Search the catalogue')
             ->assertHeader('Content-Language', 'af')->assertCookie('locale', 'af');
         // Kept for the session, without the parameter.
@@ -47,6 +47,24 @@ class InterfaceLanguageTest extends TestCase
         // A language the interface does not speak is ignored.
         $this->flushSession();
         $this->get(self::SITE.'/discover?lang=xx')->assertSee('Search the catalogue')->assertHeader('Content-Language', 'en');
+    }
+
+    public function test_a_language_written_right_to_left_turns_the_page_and_keeps_code_left_to_right(): void
+    {
+        // Arabic, as CLDR gives its direction (#86); no list of right-to-left languages is kept in the code.
+        $this->assertSame('rtl', InterfaceLanguages::direction('ar'));
+        $this->assertSame('rtl', InterfaceLanguages::direction('he'));
+        $this->assertSame('ltr', InterfaceLanguages::direction('pt-BR'));
+        Institution::first()->update(['interface_languages' => ['af', 'ar']]);
+
+        $page = $this->get(self::SITE.'/discover?lang=ar')->assertOk()->assertSee('<html lang="ar" dir="rtl">', false)->assertHeader('Content-Language', 'ar');
+        $this->assertStringContainsString(json_decode((string) file_get_contents(lang_path('ar.json')), true)['Search'], $page->getContent());
+        $this->actingAs($this->editor->fresh())->get(self::SITE.'/')->assertOk()->assertSee('dir="rtl"', false);
+
+        // The shared styles turn with dir: no physical left or right margin, padding, border or alignment is left in them.
+        $styles = (string) file_get_contents(resource_path('views/layouts/_style.blade.php'));
+        $this->assertDoesNotMatchRegularExpression('/\b(margin|padding)-(left|right)\s*:|text-align:\s*(left|right)\b(?![^{]*\bdirection: ltr)/', preg_replace('/\[dir="rtl"\][^}]*}/', '', $styles));
+        $this->assertStringContainsString('[dir="rtl"] code', $styles);
     }
 
     public function test_the_browser_chooses_when_nothing_else_has(): void
@@ -120,7 +138,7 @@ class InterfaceLanguageTest extends TestCase
         // The switch names each language in itself; a string isiZulu does not have yet is shown in English.
         auth()->logout();
         $this->flushSession();
-        $page = $this->get(self::SITE.'/discover?lang=zu')->assertOk()->assertSee('<html lang="zu">', false)->assertSee('>isiZulu<', false)->assertSee('>Afrikaans<', false);
+        $page = $this->get(self::SITE.'/discover?lang=zu')->assertOk()->assertSee('<html lang="zu" dir="ltr">', false)->assertSee('>isiZulu<', false)->assertSee('>Afrikaans<', false);
         $page->assertSee(json_decode(file_get_contents(lang_path('zu.json')), true)['Search']);
         $page->assertSee('Search names, titles and reference codes');
     }

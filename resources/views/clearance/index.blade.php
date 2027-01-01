@@ -35,7 +35,7 @@
     <h2>{{ __('Classified records') }}</h2>
     <table><thead><tr><th scope="col">{{ __('Record') }}</th><th scope="col">{{ __('Level') }}</th><th scope="col">{{ __('Review') }}</th><th scope="col">{{ __('Declassify') }}</th></tr></thead>
         <tbody>@forelse($classified as $c)<tr><td><a href="{{ route('records.show', $c->record) }}">{{ $c->record->iri }}</a></td><td>{{ $c->level->name }}@unless($c->inherit_to_children) <span class="meta">({{ __('this record only') }})</span>@endunless</td>
-            <td>{{ $c->review_on?->format('Y-m-d') ?? '-' }}</td><td>{{ $c->declassify_on?->format('Y-m-d') ?? '-' }}@if($c->declassifyTo) → {{ $c->declassifyTo->name }}@endif</td></tr>
+            <td>{{ $c->review_on?->format('Y-m-d') ?? '-' }}</td><td>{{ $c->declassify_on?->format('Y-m-d') ?? '-' }}@if($c->declassifyTo) <span class="arrow">→</span> {{ $c->declassifyTo->name }}@endif</td></tr>
         @empty<tr><td colspan="4">{{ __('None.') }}</td></tr>@endforelse</tbody></table>
 
     <h2>{{ __('Levels') }}</h2>
@@ -52,5 +52,5 @@
     @endforeach
     <details><summary>{{ __('Add a compartment') }}</summary><form method="post" action="{{ route('clearance.step', 'compartment') }}">@csrf @include('clearance._compartment-fields', ['c' => null, 'x' => 'cn'])<button type="submit">{{ __('Add') }}</button></form></details>
 
-    @if($history->isNotEmpty())<h2>{{ __('History') }}</h2><ul class="meta">@foreach($history as $h)<li>{{ $h->created_at->timezone($tz)->translatedFormat('j M Y H:i') }} · {{ $h->user->name }} · {{ $h->action->label($lang) }}@if($h->previousLevel) · {{ $h->previousLevel->name }}@endif @if($h->newLevel) → {{ $h->newLevel->name }}@endif @if($h->changedBy) · {{ $h->changedBy->name }}@endif @if($h->reason) · {{ $h->reason }}@endif</li>@endforeach</ul>@endif
+    @if($history->isNotEmpty())<h2>{{ __('History') }}</h2><ul class="meta">@foreach($history as $h)<li>{{ $h->created_at->timezone($tz)->translatedFormat('j M Y H:i') }} · {{ $h->user->name }} · {{ $h->action->label($lang) }}@if($h->previousLevel) · {{ $h->previousLevel->name }}@endif @if($h->newLevel) <span class="arrow">→</span> {{ $h->newLevel->name }}@endif @if($h->changedBy) · {{ $h->changedBy->name }}@endif @if($h->reason) · {{ $h->reason }}@endif</li>@endforeach</ul>@endif
 @endsection

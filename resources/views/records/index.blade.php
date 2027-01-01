@@ -57,7 +57,7 @@
         @else
         <ul>
             @foreach($units as $unit)
-                <li style="display: flow-root">@if($file = $thumbnails[$unit->id] ?? null)<a href="{{ route('records.show', $unit) }}" tabindex="-1" aria-hidden="true"><img src="{{ route('files.show', $file) }}" alt="" loading="lazy" style="float: right; width: 7rem; height: 5.25rem; object-fit: cover; margin-left: 1rem; border-radius: 6px"></a>@endif
+                <li style="display: flow-root">@if($file = $thumbnails[$unit->id] ?? null)<a href="{{ route('records.show', $unit) }}" tabindex="-1" aria-hidden="true"><img src="{{ route('files.show', $file) }}" alt="" loading="lazy" style="float: inline-end; width: 7rem; height: 5.25rem; object-fit: cover; margin-inline-start: 1rem; border-radius: 6px"></a>@endif
                     <a href="{{ route('records.show', $unit) }}"><strong>{{ $unit->described('title', $lang) }}</strong></a>
                     @include('description._row-actions', ['entity' => $unit])
                     <span class="meta">{{ $meta($unit) }}</span>

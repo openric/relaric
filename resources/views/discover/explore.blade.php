@@ -26,12 +26,12 @@
             #sparnatural .Optional:not(.Enabled) > span, #sparnatural .NotExists:not(.Enabled) > span { color: #0f172a; }
             #sparnatural .selectViewVariableBtn, #sparnatural .unselect { min-width: 24px; min-height: 24px; justify-content: center; align-items: center; }
             #sparnatural .unselect { z-index: 2; }
-            #sparnatural .selectorHasIcon .selectVarWrapper { margin-right: 16px; }
+            #sparnatural .selectorHasIcon .selectVarWrapper { margin-inline-end: 16px; }
             /* Sparnatural draws the field not yet chosen at 60 per cent, too faint to read (WCAG 1.4.3). */
             #sparnatural .CriteriaGroup .currentWrapper span.current { opacity: 1; }
             #sparnatural [role=button]:focus-visible { outline: 2px solid #1f5fa8; outline-offset: 2px; }
             #explore-results table { width: 100%; }
-            @@media (max-width: 40rem) { #sparnatural .builder-section { padding-left: .75rem; padding-right: .75rem; } }
+            @@media (max-width: 40rem) { #sparnatural .builder-section { padding-inline-start: .75rem; padding-inline-end: .75rem; } }
         </style>
         @if($examples)
             <p class="meta" id="explore-examples" style="margin-bottom: .4rem">{{ __('Or start from a question:') }}</p>

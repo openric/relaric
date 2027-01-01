@@ -7,7 +7,7 @@
     @php($link = fn (array $change) => route('search', array_filter([...['q' => $query, 'kind' => $kind, 'match' => request()->query('match') === 'pattern' ? 'pattern' : null] + $filters, ...$change], fn ($v) => $v !== null && $v !== '')))
     <h1>{{ __('Search') }}</h1>
     <form method="get" action="{{ route('search') }}" role="search" style="display: flex; gap: .5rem; flex-wrap: wrap; max-width: 40rem">
-        <label for="search-q" style="position: absolute; left: -999px">{{ __('Search') }}</label>
+        <label for="search-q" style="position: absolute; inset-inline-start: -999px">{{ __('Search') }}</label>
         <input id="search-q" name="q" value="{{ $query }}" style="flex: 1 1 16rem" autofocus>
         @include('search._mode', ['institutionId' => auth()->user()->institution_id])
         @include('search._pattern')

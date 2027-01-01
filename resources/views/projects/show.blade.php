@@ -115,7 +115,7 @@
     @forelse($project->evidenceComments->whereNull('parent_id') as $c)
         <p><span class="meta">{{ $c->author?->name }} · {{ $c->created_at->timezone($tz)->translatedFormat('j M Y H:i') }}@if($c->collection) · {{ $c->collection->name }}@endif @if($c->is_resolved) · {{ __('resolved') }}@endif</span><br><span style="white-space: pre-wrap">{{ $c->body }}</span>
             @if($talk >= 3 || $c->author_id === $user->id)<form method="post" action="{{ route('research.projects.evidence-comments.resolve', $c) }}" style="display: inline">@csrf<button type="submit">{{ $c->is_resolved ? __('Open again') : __('Resolve') }}</button></form>@endif</p>
-        @foreach($project->evidenceComments->where('parent_id', $c->id) as $r)<p style="margin-left: 1.5rem"><span class="meta">{{ $r->author?->name }}</span> {{ $r->body }}</p>@endforeach
+        @foreach($project->evidenceComments->where('parent_id', $c->id) as $r)<p style="margin-inline-start: 1.5rem"><span class="meta">{{ $r->author?->name }}</span> {{ $r->body }}</p>@endforeach
     @empty<p>{{ __('None.') }}</p>@endforelse
     </div>
     @if($talk >= 2)

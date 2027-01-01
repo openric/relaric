@@ -4,7 +4,7 @@
 <p>{{ __('Every date as it is recorded, the earliest first. A dashed bar is a date that is not certain, or has only one end recorded.') }}</p>
 <div role="region" tabindex="0" aria-label="{{ __('Timeline') }}" style="overflow-x: auto">
 <table style="min-width: 44rem; overflow-wrap: break-word">
-    <caption style="text-align: left">{{ __('Timeline') }}@if($time['span']), {{ __('from :from to :to', ['from' => $time['span'][0], 'to' => $time['span'][1]]) }}@endif</caption>
+    <caption style="text-align: start">{{ __('Timeline') }}@if($time['span']), {{ __('from :from to :to', ['from' => $time['span'][0], 'to' => $time['span'][1]]) }}@endif</caption>
     <thead><tr><th scope="col">{{ __('Date') }}</th><th scope="col">{{ __('Which date') }}</th><th scope="col">{{ __('Of what') }}</th><th scope="col" aria-hidden="true" style="width: 35%"></th></tr></thead>
     <tbody>
     @foreach($time['rows'] as $row)

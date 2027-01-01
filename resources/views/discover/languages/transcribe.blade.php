@@ -9,7 +9,7 @@
     @if(session('status'))<p role="status">{{ session('status') }}</p>@endif
     @if($errors->any())<div class="error" role="alert">@foreach($errors->all() as $e)<p>{{ $e }}</p>@endforeach</div>@endif
     <form method="post" action="{{ route('discover.transcribe.store', $unit->id) }}">@csrf
-        <div style="position: absolute; left: -10000px" aria-hidden="true"><label for="lt-website">Website</label><input id="lt-website" name="website" tabindex="-1" autocomplete="off"></div>
+        <div style="position: absolute; inset-inline-start: -10000px" aria-hidden="true"><label for="lt-website">Website</label><input id="lt-website" name="website" tabindex="-1" autocomplete="off"></div>
         <p><label for="lt-type">{{ __('Kind of contribution') }}</label> <select id="lt-type" name="type">@foreach($types as $t)<option value="{{ $t->notation }}" @selected(old('type') === $t->notation)>{{ $t->label($lang) }}</option>@endforeach</select>
             <label for="lt-language">{{ __('Language') }}</label> <select id="lt-language" name="language">@unless(old('language', $language))<option value="">{{ __('Choose a language') }}</option>@endunless @foreach(array_replace(array_column($languages, 'label', 'code'), ...array_values(array_filter(\App\Support\InterfaceLanguages::choices()))) as $code => $label)<option value="{{ $code }}" @selected((string) $code === old('language', $language))>{{ $label }}</option>@endforeach</select></p>
         <p><label for="lt-body">{{ __('Your text') }}</label><br><textarea id="lt-body" name="body" required rows="10" cols="80">{{ old('body') }}</textarea></p>
