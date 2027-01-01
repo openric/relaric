@@ -80,6 +80,9 @@ class SharePointTransferTest extends TestCase
         parent::tearDown();
     }
 
+    /** The names Graph gives the three files; a hostile library may name them anything. */
+    private array $names = ['item-1' => 'minutes.txt', 'item-2' => 'letter.txt', 'item-3' => 'draft.txt'];
+
     private function item(string $id, string $name, array $fields = []): array
     {
         return ['id' => $id, 'name' => $name, 'size' => strlen($this->files[$id]), 'file' => ['mimeType' => 'text/plain', 'hashes' => ['quickXorHash' => QuickXorHash::string($this->files[$id])]],
@@ -107,9 +110,9 @@ class SharePointTransferTest extends TestCase
                 $url === self::GRAPH.'/sites/site-1/drives' => Http::response(['value' => [['id' => 'drive-1', 'name' => 'Documents']]]),
                 $url === self::GRAPH.'/drives/drive-1/root:/Correspondence:' => Http::response(['id' => 'folder-1', 'folder' => ['childCount' => 2]]),
                 str_starts_with($url, self::GRAPH.'/drives/drive-1/items/folder-1/children') => Http::response(['value' => [
-                    $this->item('item-1', 'minutes.txt', ['Title' => 'Registry committee minutes', 'Description' => 'Minutes of the committee that set the file plan.']),
+                    $this->item('item-1', $this->names['item-1'], ['Title' => 'Registry committee minutes', 'Description' => 'Minutes of the committee that set the file plan.']),
                     ['id' => 'folder-2', 'name' => '2019', 'folder' => ['childCount' => 2]]]]),
-                str_starts_with($url, self::GRAPH.'/drives/drive-1/items/folder-2/children') => Http::response(['value' => [$this->item('item-2', 'letter.txt'), $this->item('item-3', 'draft.txt')]]),
+                str_starts_with($url, self::GRAPH.'/drives/drive-1/items/folder-2/children') => Http::response(['value' => [$this->item('item-2', $this->names['item-2']), $this->item('item-3', $this->names['item-3'])]]),
                 default => Http::response(['error' => ['message' => 'Not faked: '.$url]], 404),
             };
         });
@@ -191,5 +194,28 @@ class SharePointTransferTest extends TestCase
         $officer = app(AccountService::class)->create($this->institution, 'Records Officer', 'officer@example.org', 'correct horse battery staple');
         app(TransferSetup::class)->saveBody($this->institution, ['code' => 'OTP', 'name' => 'Office of the Premier', 'officers' => [$officer->id], 'is_active' => 1], $this->admin, $this->body);
         $this->actingAs($officer)->get(route('transfers.sharepoint'))->assertForbidden();
+    }
+
+    public function test_a_file_name_that_climbs_out_of_the_package_is_written_inside_it(): void
+    {
+        // A library (or whoever controls the tenant) names files to climb out of the package folder, with slashes,
+        // backslashes, or nothing but dots. Each is written inside items/<line>/files under a safe name.
+        $this->names = ['item-1' => '../../../outside.txt', 'item-2' => '..\\..\\evil.txt', 'item-3' => '..'];
+        $offer = $this->offer();
+        foreach ($offer->lines as $line) {
+            app(TransferOffers::class)->decideLine($line, ['decision' => 'take'], $this->admin);
+        }
+        app(TransferOffers::class)->sendDecision($offer, $this->admin);
+        app(TransferReceipts::class)->package($offer->fresh(), $this->admin);
+
+        copy(app(TransferReceipts::class)->packageFile($offer->fresh()), $this->dir.'/built.tar.gz');
+        $names = [];
+        foreach (new \RecursiveIteratorIterator(new \PharData($this->dir.'/built.tar.gz')) as $entry) {
+            $names[] = $path = str_replace('phar://'.$this->dir.'/built.tar.gz/', '', (string) $entry->getPathname());
+            $this->assertNotContains('..', explode('/', $path), "an entry climbs out of the package: $path");
+            $this->assertStringNotContainsString('\\', $path);
+        }
+        $this->assertNotEmpty(preg_grep('#/items/[^/]+/files/outside\.txt$#', $names), implode("\n", $names));
+        $this->assertFileDoesNotExist(dirname($this->dir).'/outside.txt');
     }
 }

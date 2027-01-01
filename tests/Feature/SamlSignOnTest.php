@@ -233,4 +233,27 @@ class SamlSignOnTest extends TestCase
         // An OpenID Connect provider is untouched by any of this.
         $this->assertFalse(SignInProvider::make()->isSaml());
     }
+
+    public function test_a_comment_inside_a_name_and_a_document_type_do_not_sign_in_as_someone_else(): void
+    {
+        $editor = app(AccountService::class)->create($this->institution, 'Editor', 'thandi@riverside.ac.za', 'correct horse battery staple');
+        UserIdentity::create(['provider_id' => $this->provider->id, 'subject' => 'thandi@riverside.ac.za', 'user_id' => $editor->id]);
+
+        // The comment attack (CVE-2017-11427 and its kin): the provider signs a name the attacker holds, and a comment
+        // is put in after signing. Canonical XML drops comments, so the signature still holds; a reader that stops at
+        // the first text node would see thandi@riverside.ac.za. RelaRiC must see the whole name, or refuse.
+        $held = 'thandi@riverside.ac.za.attacker.example';
+        $attacker = ['eduPersonPrincipalName' => [$held], 'mail' => [$held], 'displayName' => ['Attacker']];
+        $this->postAnswer($this->answer($this->start(), $attacker, ['tamper' => [$held, 'thandi@riverside.ac.za<!---->.attacker.example']]));
+        $this->assertGuest();
+        $this->assertNotSame('thandi@riverside.ac.za', RegistrationRequest::query()->latest('id')->value('subject'));
+
+        // A document type in the answer, whether or not it declares an entity, is refused before the answer is read.
+        foreach (['<!DOCTYPE samlp:Response>', '<!DOCTYPE samlp:Response [<!ENTITY who "thandi@riverside.ac.za">]>',
+            '<!DOCTYPE samlp:Response [<!ENTITY who SYSTEM "file:///etc/passwd">]>'] as $doctype) {
+            $answer = base64_encode('<?xml version="1.0"?>'.$doctype.base64_decode($this->answer($this->start(), self::THANDI)));
+            $this->postAnswer($answer)->assertSessionHasErrors('email');
+            $this->assertGuest();
+        }
+    }
 }

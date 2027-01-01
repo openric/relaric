@@ -194,6 +194,12 @@ class SingleSignOn
         try {
             $auth = new SamlAuth($this->samlSettings($provider));
             $auth->processResponse($requestId);
+        } catch (AccountException $e) {
+            throw $e;
+        } catch (\Exception $e) {
+            // php-saml refuses some answers by throwing (a document type, a malformed answer), not through getErrors():
+            // a refusal like the others, not a server error (1 January 2027).
+            throw new AccountException(__('The provider\'s answer was not accepted: :why', ['why' => mb_substr($e->getMessage(), 0, 300)]));
         } finally {
             [$_POST, $_SERVER] = [$previous, $server];
         }
