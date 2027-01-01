@@ -187,7 +187,7 @@ class AiFoundationTest extends TestCase
         $this->assertSame('http://www.w3.org/ns/prov#', $json['@context']['prov'] ?? null);
         $text = json_encode($json);
         $this->assertStringContainsString('"prov:wasGeneratedBy"', $text);
-        $this->assertStringContainsString('"prov:SoftwareAgent","rdfs:label":"spacy-ner"', $text);
+        $this->assertStringContainsString('"prov:SoftwareAgent","rico:name":"spacy-ner","rdfs:label":"spacy-ner"', $text);
     }
 
     public function test_a_relation_a_model_asserted_carries_its_confidence_receipt_and_review(): void
@@ -200,7 +200,7 @@ class AiFoundationTest extends TestCase
         $scored = $relations->create($this->letter, 'subject', $clerk, [], null, ['origin' => 'model', 'label' => 'spacy-ner', 'user' => $this->editor,
             'confidence' => 0.82, 'inference' => $receipt->id]);
         $relations->review($scored->assertions()->sole(), true, $this->admin);
-        // A model that gave no confidence: its provenance still marks the inference, without the markers that need one.
+        // A model that gave no confidence: marked inferred all the same, with its provenance, and no confidence is invented.
         $unscored = $relations->create($this->letter, 'subject', $witness, [], null, ['origin' => 'model', 'label' => 'other-ner', 'user' => $this->editor]);
         $relations->review($unscored->assertions()->sole(), true, $this->admin);
         $this->assertThrows(fn () => $relations->create($this->letter, 'subject', $clerk, [], null, ['origin' => 'model', 'label' => 'x', 'confidence' => 1.5]),
@@ -214,7 +214,9 @@ class AiFoundationTest extends TestCase
         $this->assertSame(['inferred', '0.820', $receipt->id, true], [$node['openricx:assertionStatus'], $node['openricx:confidence']['@value'],
             $node['openricx:inferenceReceipt'], $node['openricx:humanConfirmed']]);
         $this->assertSame('spacy-ner', $node['prov:wasGeneratedBy'][0]['prov:wasAssociatedWith']['rdfs:label']);
-        $this->assertArrayNotHasKey('openricx:assertionStatus', $nodes[$witness->iri]);
+        $this->assertSame('spacy-ner', $node['prov:wasGeneratedBy'][0]['prov:wasAssociatedWith']['rico:name']);
+        $this->assertSame('inferred', $nodes[$witness->iri]['openricx:assertionStatus']);
+        $this->assertArrayNotHasKey('openricx:confidence', $nodes[$witness->iri]);
         $this->assertArrayHasKey('prov:wasGeneratedBy', $nodes[$witness->iri]);
     }
 

@@ -77,15 +77,17 @@ Under **AI history and evidence** on the AI page you choose what the public sees
 
 ## What the public sees
 
-In the RiC-O export, a relation that a model asserted says so: it is `prov:wasGeneratedBy` a `prov:Activity` associated with the model as a `prov:SoftwareAgent`. A relation that no model asserted carries no such statement, and by that absence is documented fact. This is the rule of the OpenRiC Inferred-Provenance profile.
+In the RiC-O export, a relation that a model asserted says so: it is `prov:wasGeneratedBy` a `prov:Activity` associated with the model as a `prov:SoftwareAgent`. A relation that no model asserted carries no such statement. Read that absence only as "not marked as made by a model" in a RelaRiC export, never as proof that the relation is true: a person's or an import's relation can be disputed too, and its standing shows that.
 
 Its relation node also carries the profile's markers:
 
-- `openricx:assertionStatus "inferred"` and `openricx:confidence`, the confidence the model gave, from 0 to 1. A model that gave no confidence leaves both out, since the profile asks for them together; its `prov:wasGeneratedBy` still marks the inference.
+- `openricx:assertionStatus "inferred"`, on every relation a model asserted.
+- `openricx:confidence`, the confidence the model gave, from 0 to 1, only where it gave one; none is invented.
+- `rico:name` of the model on its `prov:SoftwareAgent`, beside `rdfs:label`.
 - `openricx:inferenceReceipt`, the id of the model's call in this log, when RelaRiC made the call.
 - `openricx:humanConfirmed true`, once a person has accepted it.
 
-RelaRiC does not declare the profile yet, since a model that gives no confidence leaves its relation without the full set of markers.
+RelaRiC does not declare the profile yet. The published draft (version 0.43.0) still asks for a confidence on every inferred relation and draws the PROV-O chain differently; RelaRiC follows PROV-O, and will declare the profile once its correction is published.
 
 ## How it is kept
 
