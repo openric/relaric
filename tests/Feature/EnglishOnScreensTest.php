@@ -4,7 +4,8 @@
 // in four days fixed words shown in English). A published catalogue is rendered in each full language - the catalogue
 // home and its cards, a unit with its level, dates, fields and relations, an authority record and the explorer's way
 // in - and bin/english-on-screens, the same checker the Live check runs on the demonstration, names every interface
-// string still in English. Korean is partial by design (1,425 strings) and is not checked here.
+// string still in English; so is the staff Languages screen (1.14.0). Korean, Indonesian and Greek are full since 1.12.1 to
+// 1.14.0 (machine text, not yet read by a person). Each full language is also shown to fail on one seeded English string.
 // Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
@@ -63,12 +64,25 @@ class EnglishOnScreensTest extends TestCase
         $this->assertSame(0, $code, 'German "Archive" is its word for Repositories: '.$out);
     }
 
+    public function test_each_full_language_fails_on_a_seeded_english_string(): void
+    {
+        foreach (self::FULL as $language) {
+            $strings = json_decode(file_get_contents(base_path("lang/$language.json")), true);
+            $seed = collect(['Search the catalogue', 'Scope and content', 'Dates of existence', 'Conditions governing access'])
+                ->first(fn ($s) => isset($strings[$s]) && $strings[$s] !== $s);
+            $this->assertNotNull($seed, "$language translates none of the seed strings");
+            [$code, $out] = $this->check($language, ['seeded' => "<html lang=\"$language\"><body><h1>$seed</h1></body></html>"]);
+            $this->assertSame(1, $code, "$language: $out");
+            $this->assertStringContainsString("still in English: $seed", $out);
+        }
+    }
+
     public function test_no_english_on_the_catalogue_screens_of_a_full_interface_language(): void
     {
         $this->loadBundledVocabularies();
         $institution = Institution::create(['name' => 'Riverside Archives', 'base_iri' => self::SITE]);
         app(RoleService::class)->seedDefaults($institution);
-        $editor = app(AccountService::class)->create($institution, 'Editor', 'editor@example.org', 'correct horse battery staple');
+        $editor = app(AccountService::class)->create($institution, 'Thandi Mokoena', 'editor@example.org', 'correct horse battery staple');
         app(AccountService::class)->grantTemplateRole($editor, 'administrator');
         $holder = app(RepositoryService::class)->create($institution, 'Riverside Archives', 'en', 'RA');
         $fonds = app(RecordService::class)->create($institution, self::LEVEL.'fonds', 'Riverside Choral Society records', 'en', null, $holder, 'RCS');
@@ -93,6 +107,11 @@ class EnglishOnScreensTest extends TestCase
                 $response->assertOk();
                 $pages[$name] = $response->getContent();
             }
+            $this->actingAs($editor);
+            $response = $this->get(route('settings.languages').'?lang='.$language);
+            $response->assertOk();
+            $pages['languages'] = $response->getContent();
+            auth()->logout();
             [$code, $out] = $this->check($language, $pages);
             if ($code !== 0) {
                 $failures[] = trim(preg_replace('#'.preg_quote(sys_get_temp_dir(), '#').'/eos-[0-9a-f]+-#', '', $out));
