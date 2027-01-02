@@ -20,7 +20,7 @@ It is at `/discover/explore`, where the institution has the graph switched on.
 4. Add more joins to go further, such as a person who **is or was member of** an **organisation**.
 5. Press **Search**. The answer appears below as a table of names, each opening its page; where nothing answers, the page says so. Up to 100 answers are shown. The eye beside a choice shows or hides it in the answer.
 
-**Start again** clears the question. Or press one of the questions above the builder, which is answered at once; only those the published graph can answer are shown.
+**Start again** clears the question. Or press one of the questions above the builder, which is answered at once, and **Search** afterwards asks it again until you change the builder or press **Start again**; only those the published graph can answer are shown.
 
 The kinds of entity and the joins between them come from the OpenRiC shapes and RelaRiC's relation types, and only those the published graph holds are offered, brought up to date each hour. The kinds have plain names: an organisation is a `rico:CorporateBody`; a collection, series or file is a `rico:RecordSet`.
 

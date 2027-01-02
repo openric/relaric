@@ -171,7 +171,9 @@
                     results.replaceChildren();
                     status.textContent = '';
                 });
-                document.querySelectorAll('button[data-query]').forEach(function (b) { b.addEventListener('click', function () { run(b.dataset.query); }); });
+                // A question is remembered as the query, so Search runs it again instead of clearing its answers, until the builder
+                // changes or Start again is pressed (#89, 2 January 2027).
+                document.querySelectorAll('button[data-query]').forEach(function (b) { b.addEventListener('click', function () { element.dataset.query = b.dataset.query; run(b.dataset.query); }); });
             })();
         </script>
     @endif
