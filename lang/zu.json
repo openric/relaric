@@ -1360,5 +1360,12 @@
     "Give feedback": "Nikeza impendulo",
     "name": "igama",
     "title": "isihloko",
-    "Translated": "Kuguqulelwe"
+    "Translated": "Kuguqulelwe",
+    "Select": "Khetha",
+    "And": "Futhi",
+    "Reset": "Setha kabusha",
+    "No results": "Ayikho imiphumela",
+    "Clear selection": "Ukukhetha Okucacile",
+    "No results found": "Ayikho imiphumela etholakele",
+    "Threshold": "Umthamo"
 }

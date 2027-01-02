@@ -1,6 +1,6 @@
 {{-- RelaRiC - an instantiation's file shown in the viewer that suits it. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems. SPDX-License-Identifier: AGPL-3.0-or-later --}}
 {{-- Reused from Heratio (ahg-information-object-manage partials/_digital-object-viewer.blade.php and its vendor files, copied under public/vendor):
-     images in OpenSeadragon deep zoom, Mirador or a plain image (Heratio's ahg-iiif-viewer.js, unchanged; with no IIIF image server it opens the
+     images in OpenSeadragon deep zoom, Mirador or a plain image (Heratio's ahg-iiif-viewer.js, its own wording translated from the page (#90); with no IIIF image server it opens the
      image itself and Mirador builds its manifest in the browser), OBJ and STL in Heratio's three.js viewer, video and audio with Plyr and a
      wavesurfer waveform, with the instantiation's WebVTT caption tracks. PDFs: Heratio shows them in an iframe, which a sandboxed file response cannot fill, so they are drawn with Heratio's
      pdf.js here. GLB models keep model-viewer (description._model).
@@ -68,7 +68,9 @@
     @once
         <script src="{{ asset('vendor/openseadragon/6.0.2/openseadragon.min.js') }}"></script>
         <script src="{{ asset('vendor/openseadragon/6.0.2/openseadragon-filtering.js') }}"></script>
-        <script src="{{ asset('vendor/ahg-theme-b5/js/ahg-iiif-viewer.js') }}"></script>
+        @php($viewerLabels = ['Toggle magnifier' => __('Toggle magnifier'), 'Image filters' => __('Image filters'), 'Brightness' => __('Brightness'), 'Contrast' => __('Contrast'), 'Greyscale' => __('Greyscale'), 'Invert' => __('Invert'), 'Threshold' => __('Threshold'), 'off' => __('off'), 'Reset' => __('Reset')])
+        <script nonce="{{ \Illuminate\Support\Facades\Vite::cspNonce() }}">window.RelaricViewerLabels = @json($viewerLabels);</script>
+        <script src="{{ asset('vendor/ahg-theme-b5/js/ahg-iiif-viewer.js') }}?v=relaric-1"></script>
         <script nonce="{{ \Illuminate\Support\Facades\Vite::cspNonce() }}">
             // The viewer marks the chosen mode with the "active" class; say the same to screen readers.
             new MutationObserver(list => list.forEach(m => m.target.setAttribute('aria-pressed', m.target.classList.contains('active') ? 'true' : 'false')))

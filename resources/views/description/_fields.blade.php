@@ -10,7 +10,7 @@
             @php($current = $subject->valuesOf($element)->where('language', $language)->pluck('value')->join("\n"))
             @php($single = $nameType === 'authorised' || in_array($element->notation, ['dates-expressed', 'extent'], true))
             <label for="v-{{ $element->notation }}">{{ \App\Description\Elements::number($element) }} {{ $element->label(\App\Support\Vocab::languages()) }}</label> @include('description._ric', ['term' => $element])
-            <small id="h-{{ $element->notation }}">{{ $element->labels->firstWhere('language', 'en')?->definition }}</small>
+            <small id="h-{{ $element->notation }}">@if($d = $element->definitionIn(\App\Support\Vocab::languages()))<span lang="{{ $d->language }}">{{ $d->definition }}</span>@endif</small>
             @if($codeKind = \App\Description\Elements::codeKind($element->notation))
                 {{-- ISO codes, in no language: the same in every language of the form. --}}
                 @php($chosen = (array) old('values.'.$element->notation, preg_split('/\s+/', (string) $subject->valuesOf($element)->firstWhere('language', 'zxx')?->value, -1, PREG_SPLIT_NO_EMPTY)))

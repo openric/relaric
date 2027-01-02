@@ -419,5 +419,11 @@
     "Close": "Vala",
     "(untitled)": "(engenasisihloko)",
     "Choose a language": "Khetha ulimi",
-    "title": "isihloko"
+    "title": "isihloko",
+    "Select": "Khetha",
+    "And": "Begodu",
+    "Reset": "Setha kabusha",
+    "No results": "Ayikho imiphumela",
+    "Clear selection": "Sula ukukhetha",
+    "No results found": "Ayikho imiphumela efumanakele"
 }

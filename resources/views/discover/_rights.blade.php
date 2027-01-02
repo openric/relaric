@@ -20,7 +20,7 @@
             @endforeach
             @foreach($labels as $label)
                 <li><a href="{{ $label->label->iri }}" rel="noopener"><strong>{{ $label->label->label($lang) }}</strong></a>@if($label->community) · {{ __('Community') }}: {{ $view->label($label->community) }}@endif
-                    <br><small>{{ $label->label->labels->firstWhere('language', 'en')?->definition }}</small></li>
+                    <br><small>@if($d = $label->label->definitionIn(\App\Support\Vocab::languages()))<span lang="{{ $d->language }}">{{ $d->definition }}</span>@endif</small></li>
             @endforeach
         </ul>
     @endif

@@ -1310,5 +1310,12 @@
     "Give feedback": "Nyika nhlamulo",
     "name": "vito",
     "title": "nhlokomhaka",
-    "Translated": "Ku hundzuluxeriwa"
+    "Translated": "Ku hundzuluxeriwa",
+    "Select": "Hlawula",
+    "And": "Naswona",
+    "Reset": "Ku Tisa",
+    "No results": "A ku na vuyelo",
+    "Clear selection": "Ku hlawuriwa loku twisisekaka",
+    "No results found": "A ku kumekanga vuyelo",
+    "Threshold": "Mpimo"
 }

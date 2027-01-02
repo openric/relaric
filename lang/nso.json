@@ -1341,5 +1341,12 @@
     "Give feedback": "Nea dikgopolo",
     "name": "leina",
     "title": "sehlogo",
-    "Translated": "E fetolelitswe"
+    "Translated": "E fetolelitswe",
+    "Select": "Kgetha",
+    "And": "Le",
+    "Reset": "Seta botjha",
+    "No results": "Ha ho diphetho",
+    "Clear selection": "Kgetho e Phethagetšego",
+    "No results found": "Ha ho diphetho tse fumanweng",
+    "Threshold": "Tekanyo ya go ba gona"
 }

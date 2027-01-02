@@ -24,6 +24,8 @@ It is at `/discover/explore`, where the institution has the graph switched on.
 
 The kinds of entity and the joins between them come from the OpenRiC shapes and RelaRiC's relation types, and only those the published graph holds are offered, brought up to date each hour. The kinds have plain names: an organisation is a `rico:CorporateBody`; a collection, series or file is a `rico:RecordSet`.
 
+The builder's own wording (Search for resources, related to, Any, Optional, the date and number widgets) is in the interface language too: Sparnatural itself carries English and French only, and RelaRiC gives it the rest from its translations (from 2 January 2027).
+
 ## By keyboard
 
 Every choice in the builder can be reached with Tab and pressed with Enter or Space. After a choice, the focus moves on to the next list. Once the link between the two kinds is chosen, the focus goes to **Any**: press it to take every value, or Tab to the field beside it to type a name. Then the focus goes to **Search**. The eye, **Remove** and **Options** are buttons as well.

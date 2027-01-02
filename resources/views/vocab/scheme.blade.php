@@ -12,7 +12,7 @@
             <tr>
                 <td><a href="{{ $concept->iri }}"><code>{{ $concept->notation }}</code></a>@if($concept->deprecated_at) {{ __('(deprecated)') }}@endif</td>
                 <td>{{ $concept->label(\App\Support\Vocab::languages()) }}</td>
-                <td>{{ $concept->labels->firstWhere('language', 'en')?->definition }}</td>
+                <td>@if($d = $concept->definitionIn(\App\Support\Vocab::languages()))<span lang="{{ $d->language }}">{{ $d->definition }}</span>@endif</td>
             </tr>
         @endforeach
         </tbody>

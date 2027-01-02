@@ -1329,5 +1329,12 @@
     "Give feedback": "Naya dikakantsho",
     "name": "leina",
     "title": "setlhogo",
-    "Translated": "E fetolelwa"
+    "Translated": "E fetolelwa",
+    "Select": "Tlhopha",
+    "And": "Le",
+    "Reset": "Seta botjha",
+    "No results": "Ha ho diphetho",
+    "Clear selection": "Go tlhopha sentle",
+    "No results found": "Ha ho diphetho tse fumanweng",
+    "Threshold": "Tseno"
 }
