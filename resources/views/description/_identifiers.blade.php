@@ -9,7 +9,7 @@
         @continue
     @endunless
     <details>
-        <summary>{{ $summary }} @include('sources._badge', ['statement' => $identifier, 'entity' => $subject]) <small lang="en">{{ __('- edit or remove') }}</small></summary>
+        <summary>{{ $summary }} @include('sources._badge', ['statement' => $identifier, 'entity' => $subject]) <small>{{ __('- edit or remove') }}</small></summary>
         <form method="post" action="{{ route('identifiers.update', [$kind, $subject->getKey(), $identifier]) }}">
             @csrf
             @include('description._identifier-fields', ['identifier' => $identifier, 'prefix' => 'i'.$loop->index])

@@ -89,7 +89,7 @@
             @continue
         @endunless
         <details>
-            <summary>{{ $contact->heading() }}@if($contact->is_primary) {{ __('(primary)') }}@endif: {{ collect([$contact->person(), $contact->street_address, $contact->city, $contact->country_code, $contact->telephone, $contact->cellphone, $contact->email])->filter()->join(', ') }} <small lang="en">{{ __('- edit or remove') }}</small></summary>
+            <summary>{{ $contact->heading() }}@if($contact->is_primary) {{ __('(primary)') }}@endif: {{ collect([$contact->person(), $contact->street_address, $contact->city, $contact->country_code, $contact->telephone, $contact->cellphone, $contact->email])->filter()->join(', ') }} <small>{{ __('- edit or remove') }}</small></summary>
             <form method="post" action="{{ route('agents.contacts.update', [$agent, $contact]) }}">
                 @csrf
                 @include('repositories._contact-fields', ['contact' => $contact, 'prefix' => 'c'.$loop->index])

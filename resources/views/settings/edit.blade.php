@@ -41,7 +41,8 @@
             <h3>{{ __('These texts in other languages') }}</h3>
             <p><small>{{ __('A visitor who chooses one of the interface languages below sees the heading, introduction, credits and footer text written for it; where one is empty, the text above is shown.') }}</small></p>
             @foreach($otherLanguages as $tag)
-                <details @if(collect($institution->text_translations ?? [])->contains(fn ($byLanguage) => isset($byLanguage[$tag]))) open @endif>
+                {{-- Closed until opened, so many languages do not make the page long (Dr Johan Pieterse, 2 January 2027); one with an error opens. --}}
+                <details @if($errors->has("text_translations.$tag.*")) open @endif>
                     <summary lang="{{ $tag }}">{{ \App\Support\InterfaceLanguages::name($tag) }}</summary>
                     @foreach(['catalogue_heading' => __('Heading on the catalogue\'s home page'), 'catalogue_introduction' => __('Introduction on the catalogue\'s home page'), 'catalogue_credits' => __('Credits for data reused from others'), 'footer_text' => __('Text in the footer')] as $field => $label)
                         <label for="t-{{ $tag }}-{{ $field }}">{{ $label }}</label>

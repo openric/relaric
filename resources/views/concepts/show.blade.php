@@ -23,7 +23,7 @@
     @php($conditionName = fn ($id) => $id ? ($conditions->firstWhere('id', $id)?->label(\App\Support\Vocab::languages()) ?? '') : null)
     @foreach($concept->visibleLabels()->sortBy('language') as $label)
         <section lang="{{ $label->language }}">
-            <h2 style="font-size: 1.1rem">{{ $label->pref_label }} <small lang="en">({{ $label->language }})</small>@if($label->access_condition_id) <small lang="en">- {{ __('kept to the community: :condition', ['condition' => $conditionName($label->access_condition_id)]) }}</small>@endif</h2>
+            <h2 style="font-size: 1.1rem">{{ $label->pref_label }} <small lang="{{ app()->getLocale() }}">({{ $label->language }})</small>@if($label->access_condition_id) <small lang="{{ app()->getLocale() }}">- {{ __('kept to the community: :condition', ['condition' => $conditionName($label->access_condition_id)]) }}</small>@endif</h2>
             @php($alts = $concept->visibleAltLabels()->where('language', $label->language))
             @if($alts->where('is_hidden', false)->isNotEmpty())<p><span lang="en">{{ __('Use for') }}:</span> {{ $alts->where('is_hidden', false)->pluck('label')->join('; ') }}</p>@endif
             @if($canUpdate && $alts->where('is_hidden', true)->isNotEmpty())<p><span lang="en">{{ __('Hidden labels') }}:</span> {{ $alts->where('is_hidden', true)->pluck('label')->join('; ') }}</p>@endif
