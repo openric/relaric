@@ -10,6 +10,8 @@
 #
 #   bin/vocab-machine-fill es "Spanish (international)"
 #   ONLY=level-of-description bin/vocab-machine-fill es "Spanish (international)"   (one file)
+#   FIELD=definition bin/vocab-machine-fill es "Spanish (international)"   (the skos:definition lines, not the labels;
+#   listed in governance/translations/<lang>-vocabulary-definition-machine.json; 2 January 2027, relaric#90)
 #
 # Needs AI_GATEWAY_KEY in .env. Copyright (C) 2026 Johan Pieterse / Plain Sailing Information Systems
 # SPDX-License-Identifier: AGPL-3.0-or-later
@@ -24,15 +26,22 @@ src = open(os.path.join(ROOT, 'bin', 'lang-machine-fill')).read()
 fill = {'__name__': 'lang_machine_fill', '__file__': os.path.join(ROOT, 'bin', 'lang-machine-fill')}
 sys.argv = [sys.argv[0], LANG, NAME]
 exec(compile(src.split('\ndone = 0\n')[0], 'lang-machine-fill', 'exec'), fill)
+FIELD = os.environ.get('FIELD', 'prefLabel')
+if FIELD not in ('prefLabel', 'definition'):
+    sys.exit('FIELD is prefLabel or definition')
 fill['RULES'] = fill['RULES'].replace(
     'These are buttons, labels, headings, help sentences and messages on its screens',
     'These are the labels of concepts in its controlled vocabularies: names of description fields (from ISAD(G), '
     'ISAAR(CPF), ISDIAH and CAAIS), levels of description, statuses, types and roles. Use the established archival '
-    'term where there is one, keep each label short, and capitalise only its first word as in the English')
+    'term where there is one, keep each label short, and capitalise only its first word as in the English'
+    if FIELD == 'prefLabel' else
+    'These are the definitions of concepts in its controlled vocabularies: one or two sentences saying what a '
+    'description field, level, status, type or role means, shown as help under a field. Translate each as a full '
+    'sentence, using the established archival term for any field or concept it names')
 
 LIT = re.compile(r'"((?:[^"\\]|\\.)*)"@([A-Za-z]+(?:-[A-Za-z0-9]+)*)')
-LINE = re.compile(r'^(\s*skos:prefLabel\s+)(.*?)(\s*[;.]\s*)$')
-track = os.path.join(ROOT, 'governance', 'translations', LANG + '-vocabulary-machine.json')
+LINE = re.compile(r'^(\s*skos:' + FIELD + r'\s+)(.*?)(\s*[;.]\s*)$')
+track = os.path.join(ROOT, 'governance', 'translations', LANG + ('-vocabulary-machine.json' if FIELD == 'prefLabel' else '-vocabulary-definition-machine.json'))
 machine = json.load(open(track)) if os.path.exists(track) else {}
 
 
@@ -73,5 +82,5 @@ for path in sorted(glob.glob(os.path.join(ROOT, 'resources', 'vocabularies', ONL
     os.makedirs(os.path.dirname(track), exist_ok=True)
     json.dump(dict(sorted(machine.items())), open(track, 'w'), ensure_ascii=False, indent=1)
     open(track, 'a').write('\n')
-    print(f'  {os.path.basename(path)}: {len(todo)} labels; {done} filled so far, {failed} left in English', flush=True)
-print(f'{LANG}: {done} vocabulary labels filled by machine; {failed} left in English', flush=True)
+    print(f'  {os.path.basename(path)}: {len(todo)} {FIELD} lines; {done} filled so far, {failed} left in English', flush=True)
+print(f'{LANG}: {done} vocabulary {FIELD} lines filled by machine; {failed} left in English', flush=True)

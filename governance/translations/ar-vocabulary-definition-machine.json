@@ -1,0 +1,6 @@
+{
+ "file-availability.ttl#Delivered as the permissions allow.": "يتم التسليم حسبما تسمح به أذونات الوصول.",
+ "file-availability.ttl#Kept back; delivered to staff only.": "محفوظ؛ يتم التسليم للموظفين فقط.",
+ "file-availability.ttl#Not delivered to anyone.": "غير مُسلَّم لأي شخص.",
+ "file-availability.ttl#The carrier is lost or missing; its description is kept.": "الحامل مفقود أو ضائع؛ ويحتفظ بوصفه الأرشيفي."
+}
