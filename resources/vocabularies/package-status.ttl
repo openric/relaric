@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:building a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Building"@en, "Word gebou"@af, "Edificio"@es, "Bâtiment"@fr, "Edifício"@pt, "Gebäude"@de, "Bouw"@nl, "Membangun"@id, "Δομή"@el, "빌딩 중"@ko ;
+    skos:prefLabel "Building"@en, "Word gebou"@af, "Edificio"@es, "Bâtiment"@fr, "Edifício"@pt, "Gebäude"@de, "Bouw"@nl, "Membangun"@id, "Δομή"@el, "빌딩 중"@ko, "بناء"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's preservation packages, as Heratio's ahg-preservation keeps them."@en ;
     skos:definition "Being put together."@en .
 
 v:complete a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Complete"@en, "Voltooi"@af, "Completo"@es, "Complet"@fr, "Completo"@pt, "Vollständig"@de, "Volledig"@nl, "Lengkap"@id, "Ολοκληρωμένο"@el, "완료"@ko ;
+    skos:prefLabel "Complete"@en, "Voltooi"@af, "Completo"@es, "Complet"@fr, "Completo"@pt, "Vollständig"@de, "Volledig"@nl, "Lengkap"@id, "Ολοκληρωμένο"@el, "완료"@ko, "مكتمل"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's preservation packages, as Heratio's ahg-preservation keeps them."@en ;
     skos:definition "Put together and kept."@en .
 
 v:validated a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Validated"@en, "Gevalideer"@af, "Validado"@es, "Validé"@fr, "Validado"@pt, "Validiert"@de, "Gevalideerd"@nl, "Tervalidasi"@id, "Επικυρωμένο"@el, "검증됨"@ko ;
+    skos:prefLabel "Validated"@en, "Gevalideer"@af, "Validado"@es, "Validé"@fr, "Validado"@pt, "Validiert"@de, "Gevalideerd"@nl, "Tervalidasi"@id, "Επικυρωμένο"@el, "검증됨"@ko, "تم التحقق منه"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's preservation packages, as Heratio's ahg-preservation keeps them."@en ;
     skos:definition "Checked as a valid BagIt bag, every file against its manifest."@en .
 
 v:exported a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Exported"@en, "Uitgevoer"@af, "Exportado"@es, "Exporté"@fr, "Exportado"@pt, "Exportiert"@de, "Geëxporteerd"@nl, "Diekspor"@id, "Εξαγόμενο"@el, "내보냄"@ko ;
+    skos:prefLabel "Exported"@en, "Uitgevoer"@af, "Exportado"@es, "Exporté"@fr, "Exportado"@pt, "Exportiert"@de, "Geëxporteerd"@nl, "Diekspor"@id, "Εξαγόμενο"@el, "내보냄"@ko, "تم التصدير"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's preservation packages, as Heratio's ahg-preservation keeps them."@en ;
     skos:definition "Downloaded or sent on."@en .
 
 v:error a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Error"@en, "Fout"@af, "Error"@es, "Erreur"@fr, "Erro"@pt, "Fehler"@de, "Fout"@nl, "Error"@id, "Σφάλμα"@el, "오류"@ko ;
+    skos:prefLabel "Error"@en, "Fout"@af, "Error"@es, "Erreur"@fr, "Erro"@pt, "Fehler"@de, "Fout"@nl, "Error"@id, "Σφάλμα"@el, "오류"@ko, "خطأ"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's preservation packages, as Heratio's ahg-preservation keeps them."@en ;
     skos:definition "Could not be built, or did not validate; the reason is kept."@en .

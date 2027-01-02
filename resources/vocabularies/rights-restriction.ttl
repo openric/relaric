@@ -18,20 +18,20 @@ v: a skos:ConceptScheme ;
 v:allow a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Allowed"@en, "Permitido"@es, "Autorisé"@fr, "Permitido"@pt, "Zulässig"@de, "Toegestaan"@nl, "Toegelaat"@af, "Diizinkan"@id, "Επιτρέπεται"@el, "허용됨"@ko ;
+    skos:prefLabel "Allowed"@en, "Permitido"@es, "Autorisé"@fr, "Permitido"@pt, "Zulässig"@de, "Toegestaan"@nl, "Toegelaat"@af, "Diizinkan"@id, "Επιτρέπεται"@el, "허용됨"@ko, "مسموح"@ar ;
     skos:scopeNote "PREMIS restriction of a rights grant; part of the rico:Rule's description."@en ;
     skos:definition "The act is allowed."@en .
 
 v:disallow a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Not allowed"@en, "No permitido"@es, "Non autorisé"@fr, "Não permitido"@pt, "Nicht zulässig"@de, "Niet toegestaan"@nl, "Nie toegelaat nie"@af, "Tidak diizinkan"@id, "Δεν επιτρέπεται"@el, "허용되지 않음"@ko ;
+    skos:prefLabel "Not allowed"@en, "No permitido"@es, "Non autorisé"@fr, "Não permitido"@pt, "Nicht zulässig"@de, "Niet toegestaan"@nl, "Nie toegelaat nie"@af, "Tidak diizinkan"@id, "Δεν επιτρέπεται"@el, "허용되지 않음"@ko, "غير مسموح"@ar ;
     skos:scopeNote "PREMIS restriction of a rights grant; part of the rico:Rule's description."@en ;
     skos:definition "The act is not allowed."@en .
 
 v:conditional a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Allowed on conditions"@en, "Permitido con condiciones"@es, "Autorisé sous conditions"@fr, "Permitido sob condições"@pt, "Zulässig unter Bedingungen"@de, "Toegestaan onder voorwaarden"@nl, "Toegelaat op voorwaardes"@af, "Diizinkan dengan syarat"@id, "Επιτρέπεται υπό προϋποθέσεις"@el, "조건부 허용"@ko ;
+    skos:prefLabel "Allowed on conditions"@en, "Permitido con condiciones"@es, "Autorisé sous conditions"@fr, "Permitido sob condições"@pt, "Zulässig unter Bedingungen"@de, "Toegestaan onder voorwaarden"@nl, "Toegelaat op voorwaardes"@af, "Diizinkan dengan syarat"@id, "Επιτρέπεται υπό προϋποθέσεις"@el, "조건부 허용"@ko, "مسموح بشروط"@ar ;
     skos:scopeNote "PREMIS restriction of a rights grant; part of the rico:Rule's description."@en ;
     skos:definition "The act is allowed on the conditions in the note."@en .

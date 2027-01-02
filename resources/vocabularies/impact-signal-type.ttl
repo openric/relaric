@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:citation a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Citation"@en, "Aanhaling"@af, "Cita"@es, "Citation"@fr, "Citação"@pt, "Zitat"@de, "Verwijzing"@nl, "Kutipan"@id, "Παραπομπή"@el, "인용"@ko ;
+    skos:prefLabel "Citation"@en, "Aanhaling"@af, "Cita"@es, "Citation"@fr, "Citação"@pt, "Zitat"@de, "Verwijzing"@nl, "Kutipan"@id, "Παραπομπή"@el, "인용"@ko, "استشهاد"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A work cites it."@en .
 
 v:mention a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Mention"@en, "Vermelding"@af, "Mención"@es, "Mention"@fr, "Menção"@pt, "Erwähnung"@de, "Vermelding"@nl, "Penyebutan"@id, "Αναφορά"@el, "언급"@ko ;
+    skos:prefLabel "Mention"@en, "Vermelding"@af, "Mención"@es, "Mention"@fr, "Menção"@pt, "Erwähnung"@de, "Vermelding"@nl, "Penyebutan"@id, "Αναφορά"@el, "언급"@ko, "إشارة"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "It is mentioned, as in news, a blog or social media."@en .
 
 v:dataset-reuse a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Dataset reuse"@en, "Hergebruik van datastel"@af, "Reutilización de datos"@es, "Réutilisation du jeu de données"@fr, "Reutilização de dados"@pt, "Wiederverwendung des Datensatzes"@de, "Hergebruik van dataset"@nl, "Penggunaan kembali dataset"@id, "Επαναχρήση συνόλου δεδομένων"@el, "데이터셋 재사용"@ko ;
+    skos:prefLabel "Dataset reuse"@en, "Hergebruik van datastel"@af, "Reutilización de datos"@es, "Réutilisation du jeu de données"@fr, "Reutilização de dados"@pt, "Wiederverwendung des Datensatzes"@de, "Hergebruik van dataset"@nl, "Penggunaan kembali dataset"@id, "Επαναχρήση συνόλου δεδομένων"@el, "데이터셋 재사용"@ko, "إعادة استخدام مجموعة البيانات"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Its data is reused."@en .
 
 v:policy a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Policy citation"@en, "Beleidsitering"@af, "Cita de política"@es, "Citation de la politique"@fr, "Citação de política"@pt, "Richtlinienzitat"@de, "Beleidsverwijzing"@nl, "Kutipan kebijakan"@id, "Παραπομπή πολιτικής"@el, "정책 인용"@ko ;
+    skos:prefLabel "Policy citation"@en, "Beleidsitering"@af, "Cita de política"@es, "Citation de la politique"@fr, "Citação de política"@pt, "Richtlinienzitat"@de, "Beleidsverwijzing"@nl, "Kutipan kebijakan"@id, "Παραπομπή πολιτικής"@el, "정책 인용"@ko, "استشهاد بالسياسة"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A policy document cites it."@en .
 
 v:other a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Other"@en, "Ander"@af, "Otro"@es, "Autre"@fr, "Outro"@pt, "Andere"@de, "Overige"@nl, "Lainnya"@id, "Άλλο"@el, "기타"@ko ;
+    skos:prefLabel "Other"@en, "Ander"@af, "Otro"@es, "Autre"@fr, "Outro"@pt, "Andere"@de, "Overige"@nl, "Lainnya"@id, "Άλλο"@el, "기타"@ko, "أخرى"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Some other sign."@en .

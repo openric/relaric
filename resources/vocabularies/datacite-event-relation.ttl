@@ -18,41 +18,41 @@ v: a skos:ConceptScheme ;
 v:unique-dataset-investigations-regular a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Unique views"@en, "Unieke besigtigings"@af, "Visualizaciones únicas"@es, "Vues uniques"@fr, "Visualizações únicas"@pt, "Eindeutige Aufrufe"@de, "Unieke weergaven"@nl, "Tampilan unik"@id, "Μοναδικές προβολές"@el, "고유 뷰"@ko ;
+    skos:prefLabel "Unique views"@en, "Unieke besigtigings"@af, "Visualizaciones únicas"@es, "Vues uniques"@fr, "Visualizações únicas"@pt, "Eindeutige Aufrufe"@de, "Unieke weergaven"@nl, "Tampilan unik"@id, "Μοναδικές προβολές"@el, "고유 뷰"@ko, "مشاهدات فريدة"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the DOIs the institution registers at DataCite for its units of description, as Heratio's ahg-doi-manage keeps them."@en ;
     skos:definition "Viewed, counted once a visitor and day (COUNTER)."@en .
 
 v:total-dataset-investigations-regular a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Total views"@en, "Totale besigtigings"@af, "Total de visualizaciones"@es, "Nombre total de vues"@fr, "Total de visualizações"@pt, "Gesamtzahl der Aufrufe"@de, "Totale weergaven"@nl, "Total tampilan"@id, "Συνολικές προβολές"@el, "총 뷰"@ko ;
+    skos:prefLabel "Total views"@en, "Totale besigtigings"@af, "Total de visualizaciones"@es, "Nombre total de vues"@fr, "Total de visualizações"@pt, "Gesamtzahl der Aufrufe"@de, "Totale weergaven"@nl, "Total tampilan"@id, "Συνολικές προβολές"@el, "총 뷰"@ko, "إجمالي المشاهدات"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the DOIs the institution registers at DataCite for its units of description, as Heratio's ahg-doi-manage keeps them."@en ;
     skos:definition "Viewed, counted each time (COUNTER)."@en .
 
 v:unique-dataset-requests-regular a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Unique downloads"@en, "Unieke aflaaie"@af, "Descargas únicas"@es, "Téléchargements uniques"@fr, "Downloads únicos"@pt, "Eindeutige Downloads"@de, "Unieke downloads"@nl, "Unduhan unik"@id, "Μοναδικές λήψεις"@el, "고유 다운로드"@ko ;
+    skos:prefLabel "Unique downloads"@en, "Unieke aflaaie"@af, "Descargas únicas"@es, "Téléchargements uniques"@fr, "Downloads únicos"@pt, "Eindeutige Downloads"@de, "Unieke downloads"@nl, "Unduhan unik"@id, "Μοναδικές λήψεις"@el, "고유 다운로드"@ko, "تنزيلات فريدة"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the DOIs the institution registers at DataCite for its units of description, as Heratio's ahg-doi-manage keeps them."@en ;
     skos:definition "A file downloaded, counted once a visitor and day (COUNTER)."@en .
 
 v:total-dataset-requests-regular a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Total downloads"@en, "Totale aflaaie"@af, "Total de descargas"@es, "Nombre total de téléchargements"@fr, "Total de downloads"@pt, "Gesamtzahl der Downloads"@de, "Totale downloads"@nl, "Total unduhan"@id, "Συνολικές λήψεις"@el, "총 다운로드"@ko ;
+    skos:prefLabel "Total downloads"@en, "Totale aflaaie"@af, "Total de descargas"@es, "Nombre total de téléchargements"@fr, "Total de downloads"@pt, "Gesamtzahl der Downloads"@de, "Totale downloads"@nl, "Total unduhan"@id, "Συνολικές λήψεις"@el, "총 다운로드"@ko, "إجمالي التنزيلات"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the DOIs the institution registers at DataCite for its units of description, as Heratio's ahg-doi-manage keeps them."@en ;
     skos:definition "A file downloaded, counted each time (COUNTER)."@en .
 
 v:references a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "References"@en, "Verwys na"@af, "Referencias"@es, "Références"@fr, "Referências"@pt, "Verweise"@de, "Referenties"@nl, "Referensi"@id, "Παραπομπές"@el, "참조"@ko ;
+    skos:prefLabel "References"@en, "Verwys na"@af, "Referencias"@es, "Références"@fr, "Referências"@pt, "Verweise"@de, "Referenties"@nl, "Referensi"@id, "Παραπομπές"@el, "참조"@ko, "المراجع"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the DOIs the institution registers at DataCite for its units of description, as Heratio's ahg-doi-manage keeps them."@en ;
     skos:definition "It references the object."@en .
 
 v:is-referenced-by a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Is referenced by"@en, "Word na verwys deur"@af, "Es referenciado por"@es, "Est référencé par"@fr, "É referenciado por"@pt, "Wird referenziert von"@de, "Wordt gerefereerd door"@nl, "Direferensikan oleh"@id, "Παραπέμπεται από"@el, "피참조"@ko ;
+    skos:prefLabel "Is referenced by"@en, "Word na verwys deur"@af, "Es referenciado por"@es, "Est référencé par"@fr, "É referenciado por"@pt, "Wird referenziert von"@de, "Wordt gerefereerd door"@nl, "Direferensikan oleh"@id, "Παραπέμπεται από"@el, "피참조"@ko, "مُحال إليه"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the DOIs the institution registers at DataCite for its units of description, as Heratio's ahg-doi-manage keeps them."@en ;
     skos:definition "The object references it, such as a citation."@en .

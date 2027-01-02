@@ -18,17 +18,17 @@ v: a skos:ConceptScheme ;
 v:internal-use-only a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Internal use only"@en, "Slegs vir interne gebruik"@af, "Uso interno únicamente"@es, "Usage interne uniquement"@fr, "Uso interno apenas"@pt, "Nur für internen Gebrauch"@de, "Alleen intern gebruik"@nl, "Hanya untuk penggunaan internal"@id, "Μόνο εσωτερική χρήση"@el, "내부 사용 전용"@ko ;
+    skos:prefLabel "Internal use only"@en, "Slegs vir interne gebruik"@af, "Uso interno únicamente"@es, "Usage interne uniquement"@fr, "Uso interno apenas"@pt, "Nur für internen Gebrauch"@de, "Alleen intern gebruik"@nl, "Hanya untuk penggunaan internal"@id, "Μόνο εσωτερική χρήση"@el, "내부 사용 전용"@ko, "للاستخدام الداخلي فقط"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the accession, as AtoM and Heratio keep it; given in the CAAIS export."@en .
 
 v:not-public a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Not public"@en, "Nie openbaar nie"@af, "No público"@es, "Non public"@fr, "Não público"@pt, "Nicht öffentlich"@de, "Niet openbaar"@nl, "Tidak publik"@id, "Μη δημόσιο"@el, "비공개"@ko ;
+    skos:prefLabel "Not public"@en, "Nie openbaar nie"@af, "No público"@es, "Non public"@fr, "Não público"@pt, "Nicht öffentlich"@de, "Niet openbaar"@nl, "Tidak publik"@id, "Μη δημόσιο"@el, "비공개"@ko, "غير عام"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the accession, as AtoM and Heratio keep it; given in the CAAIS export."@en .
 
 v:anonymous a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Anonymous"@en, "Anoniem"@af, "Anónimo"@es, "Anonyme"@fr, "Anónimo"@pt, "Anonym"@de, "Anoniem"@nl, "Anonim"@id, "Ανώνυμο"@el, "익명"@ko ;
+    skos:prefLabel "Anonymous"@en, "Anoniem"@af, "Anónimo"@es, "Anonyme"@fr, "Anónimo"@pt, "Anonym"@de, "Anoniem"@nl, "Anonim"@id, "Ανώνυμο"@el, "익명"@ko, "مجهول"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the accession, as AtoM and Heratio keep it; given in the CAAIS export."@en .

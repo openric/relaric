@@ -18,62 +18,62 @@ v: a skos:ConceptScheme ;
 v:title-page a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Title page"@en, "Titelblad"@af, "Página de título"@es, "Page de titre"@fr, "Página de título"@pt, "Titelseite"@de, "Titelpagina"@nl, "Halaman judul"@id, "Σελίδα τίτλου"@el, "표지 페이지"@ko ;
+    skos:prefLabel "Title page"@en, "Titelblad"@af, "Página de título"@es, "Page de titre"@fr, "Página de título"@pt, "Titelseite"@de, "Titelpagina"@nl, "Halaman judul"@id, "Σελίδα τίτλου"@el, "표지 페이지"@ko, "صفحة العنوان"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "The title page."@en .
 
 v:toc a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Table of contents"@en, "Inhoudsopgawe"@af, "Tabla de contenido"@es, "Table des matières"@fr, "Índice"@pt, "Inhaltsverzeichnis"@de, "Inhoudsopgave"@nl, "Daftar isi"@id, "Πίνακας περιεχομένων"@el, "목차"@ko ;
+    skos:prefLabel "Table of contents"@en, "Inhoudsopgawe"@af, "Tabla de contenido"@es, "Table des matières"@fr, "Índice"@pt, "Inhaltsverzeichnis"@de, "Inhoudsopgave"@nl, "Daftar isi"@id, "Πίνακας περιεχομένων"@el, "목차"@ko, "جدول المحتويات"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "The table of contents."@en .
 
 v:heading a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Heading"@en, "Opskrif"@af, "Encabezamiento"@es, "Titre de rubrique"@fr, "Cabeçalho"@pt, "Überschrift"@de, "Kop"@nl, "Judul bagian"@id, "Κεφαλίδα"@el, "제목"@ko ;
+    skos:prefLabel "Heading"@en, "Opskrif"@af, "Encabezamiento"@es, "Titre de rubrique"@fr, "Cabeçalho"@pt, "Überschrift"@de, "Kop"@nl, "Judul bagian"@id, "Κεφαλίδα"@el, "제목"@ko, "عنوان رئيسي"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A heading."@en .
 
 v:text a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Text"@en, "Teks"@af, "Texto"@es, "Texte"@fr, "Texto"@pt, "Text"@de, "Tekst"@nl, "Teks"@id, "Κείμενο"@el, "텍스트"@ko ;
+    skos:prefLabel "Text"@en, "Teks"@af, "Texto"@es, "Texte"@fr, "Texto"@pt, "Text"@de, "Tekst"@nl, "Teks"@id, "Κείμενο"@el, "텍스트"@ko, "نص"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Text."@en .
 
 v:bibliography a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Bibliography"@en, "Bibliografie"@af, "Bibliografía"@es, "Bibliographie"@fr, "Bibliografia"@pt, "Literaturverzeichnis"@de, "Bibliografie"@nl, "Bibliografi"@id, "Βιβλιογραφία"@el, "참고문헌"@ko ;
+    skos:prefLabel "Bibliography"@en, "Bibliografie"@af, "Bibliografía"@es, "Bibliographie"@fr, "Bibliografia"@pt, "Literaturverzeichnis"@de, "Bibliografie"@nl, "Bibliografi"@id, "Βιβλιογραφία"@el, "참고문헌"@ko, "ببليوغرافيا"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "One of the project's bibliographies."@en .
 
 v:collection-list a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Collection list"@en, "Versamelingslys"@af, "Lista de colecciones"@es, "Liste des collections"@fr, "Lista de coleções"@pt, "Sammlungsverzeichnis"@de, "Collectielijst"@nl, "Daftar koleksi"@id, "Κατάλογος συλλογών"@el, "수집 목록"@ko ;
+    skos:prefLabel "Collection list"@en, "Versamelingslys"@af, "Lista de colecciones"@es, "Liste des collections"@fr, "Lista de coleções"@pt, "Sammlungsverzeichnis"@de, "Collectielijst"@nl, "Daftar koleksi"@id, "Κατάλογος συλλογών"@el, "수집 목록"@ko, "قائمة المجموعات"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "The items of one of the project's collections."@en .
 
 v:annotation-list a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Annotation list"@en, "Annotasielys"@af, "Lista de anotaciones"@es, "Liste des annotations"@fr, "Lista de anotações"@pt, "Anmerkungsliste"@de, "Annotatielijst"@nl, "Daftar anotasi"@id, "Κατάλογος σχολίων"@el, "주석 목록"@ko ;
+    skos:prefLabel "Annotation list"@en, "Annotasielys"@af, "Lista de anotaciones"@es, "Liste des annotations"@fr, "Lista de anotações"@pt, "Anmerkungsliste"@de, "Annotatielijst"@nl, "Daftar anotasi"@id, "Κατάλογος σχολίων"@el, "주석 목록"@ko, "قائمة الحواشي"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "The project's annotations."@en .
 
 v:timeline a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Timeline"@en, "Tydlyn"@af, "Cronología"@es, "Chronologie"@fr, "Cronologia"@pt, "Zeitleiste"@de, "Tijdlijn"@nl, "Linimasa"@id, "Χρονολόγιο"@el, "연표"@ko ;
+    skos:prefLabel "Timeline"@en, "Tydlyn"@af, "Cronología"@es, "Chronologie"@fr, "Cronologia"@pt, "Zeitleiste"@de, "Tijdlijn"@nl, "Linimasa"@id, "Χρονολόγιο"@el, "연표"@ko, "الخط الزمني"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "The project's timeline."@en .
 
 v:custom a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Custom"@en, "Eie"@af, "Personalizado"@es, "Personnalisé"@fr, "Personalizado"@pt, "Benutzerdefiniert"@de, "Aangepast"@nl, "Khusus"@id, "Προσαρμοσμένο"@el, "사용자 정의"@ko ;
+    skos:prefLabel "Custom"@en, "Eie"@af, "Personalizado"@es, "Personnalisé"@fr, "Personalizado"@pt, "Benutzerdefiniert"@de, "Aangepast"@nl, "Khusus"@id, "Προσαρμοσμένο"@el, "사용자 정의"@ko, "مخصص"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Anything else."@en .

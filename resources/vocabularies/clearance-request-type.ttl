@@ -18,13 +18,13 @@ v: a skos:ConceptScheme ;
 v:view a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "View"@en, "Aansig"@af, "Ver"@es, "Affichage"@fr, "Ver"@pt, "Ansicht"@de, "Weergeven"@nl, "Lihat"@id, "Προβολή"@el, "보기"@ko ;
+    skos:prefLabel "View"@en, "Aansig"@af, "Ver"@es, "Affichage"@fr, "Ver"@pt, "Ansicht"@de, "Weergeven"@nl, "Lihat"@id, "Προβολή"@el, "보기"@ko, "معاينة"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's security clearance, as Heratio's ahg-security-clearance keeps it."@en ;
     skos:definition "Read the record and see its files."@en .
 
 v:download a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Download"@en, "Aflaai"@af, "Descargas"@es, "Télécharger"@fr, "Download"@pt, "Herunterladen"@de, "Downloaden"@nl, "Unduh"@id, "Λήψη"@el, "다운로드"@ko ;
+    skos:prefLabel "Download"@en, "Aflaai"@af, "Descargas"@es, "Télécharger"@fr, "Download"@pt, "Herunterladen"@de, "Downloaden"@nl, "Unduh"@id, "Λήψη"@el, "다운로드"@ko, "تنزيل"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's security clearance, as Heratio's ahg-security-clearance keeps it."@en ;
     skos:definition "Download its files too."@en .

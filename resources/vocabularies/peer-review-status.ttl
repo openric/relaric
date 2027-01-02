@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:pending a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Requested"@en, "Aangevra"@af, "Solicitado"@es, "Demandé"@fr, "Solicitado"@pt, "Angefordert"@de, "Aangevraagd"@nl, "Diminta"@id, "Αιτήθηκε"@el, "요청됨"@ko ;
+    skos:prefLabel "Requested"@en, "Aangevra"@af, "Solicitado"@es, "Demandé"@fr, "Solicitado"@pt, "Angefordert"@de, "Aangevraagd"@nl, "Diminta"@id, "Αιτήθηκε"@el, "요청됨"@ko, "مطلوب"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Asked for."@en .
 
 v:in-progress a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "In progress"@en, "Aan die gang"@af, "En curso"@es, "En cours"@fr, "Em curso"@pt, "In Bearbeitung"@de, "Bezig"@nl, "Sedang diproses"@id, "Σε εξέλιξη"@el, "진행 중"@ko ;
+    skos:prefLabel "In progress"@en, "Aan die gang"@af, "En curso"@es, "En cours"@fr, "Em curso"@pt, "In Bearbeitung"@de, "Bezig"@nl, "Sedang diproses"@id, "Σε εξέλιξη"@el, "진행 중"@ko, "قيد التنفيذ"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Being written."@en .
 
 v:completed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Completed"@en, "Voltooi"@af, "Completado"@es, "Terminé"@fr, "Concluído"@pt, "Abgeschlossen"@de, "Voltooid"@nl, "Selesai"@id, "Ολοκληρώθηκε"@el, "완료됨"@ko ;
+    skos:prefLabel "Completed"@en, "Voltooi"@af, "Completado"@es, "Terminé"@fr, "Concluído"@pt, "Abgeschlossen"@de, "Voltooid"@nl, "Selesai"@id, "Ολοκληρώθηκε"@el, "완료됨"@ko, "مكتمل"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Given."@en .
 
 v:declined a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Declined"@en, "Geweier"@af, "Rechazado"@es, "Refusé"@fr, "Recusado"@pt, "Abgelehnt"@de, "Geweigerd"@nl, "Ditolak"@id, "Απορρίφθηκε"@el, "거부됨"@ko ;
+    skos:prefLabel "Declined"@en, "Geweier"@af, "Rechazado"@es, "Refusé"@fr, "Recusado"@pt, "Abgelehnt"@de, "Geweigerd"@nl, "Ditolak"@id, "Απορρίφθηκε"@el, "거부됨"@ko, "مرفوض"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "The reviewer declined."@en .

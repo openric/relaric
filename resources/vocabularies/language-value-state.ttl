@@ -18,23 +18,23 @@ v: a skos:ConceptScheme ;
 v:draft a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Draft"@en, "Borrador"@es, "Ébauche"@fr, "Preliminar"@pt, "Entwurf"@de, "Concept"@nl, "Konsep"@af, "Draf"@id, "Πρόχειρο"@el, "초안"@ko ;
+    skos:prefLabel "Draft"@en, "Borrador"@es, "Ébauche"@fr, "Preliminar"@pt, "Entwurf"@de, "Concept"@nl, "Konsep"@af, "Draf"@id, "Πρόχειρο"@el, "초안"@ko, "مسودة"@ar ;
     skos:definition "Entered and not yet reviewed. Never shown publicly."@en .
 
 v:reviewed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Reviewed"@en, "Revisado"@es, "Examiné"@fr, "Revisto"@pt, "Überprüft"@de, "Beoordeeld"@nl, "Nagegaan"@af, "Ditinjau"@id, "Αξιολογημένο"@el, "검토됨"@ko ;
+    skos:prefLabel "Reviewed"@en, "Revisado"@es, "Examiné"@fr, "Revisto"@pt, "Überprüft"@de, "Beoordeeld"@nl, "Nagegaan"@af, "Ditinjau"@id, "Αξιολογημένο"@el, "검토됨"@ko, "مُراجَع"@ar ;
     skos:definition "Approved by a reviewer and not yet published. Never shown publicly."@en .
 
 v:published a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Published"@en, "Publicado"@es, "Publié"@fr, "Publicado"@pt, "Veröffentlicht"@de, "Gepubliceerd"@nl, "Gepubliseer"@af, "Diterbitkan"@id, "Δημοσιευμένο"@el, "게시됨"@ko ;
+    skos:prefLabel "Published"@en, "Publicado"@es, "Publié"@fr, "Publicado"@pt, "Veröffentlicht"@de, "Gepubliceerd"@nl, "Gepubliseer"@af, "Diterbitkan"@id, "Δημοσιευμένο"@el, "게시됨"@ko, "منشور"@ar ;
     skos:definition "Shown in public discovery, the API and exports."@en .
 
 v:withdrawn a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Withdrawn"@en, "Retirado"@es, "Retiré"@fr, "Retirado"@pt, "Zurückgezogen"@de, "Ingetrokken"@nl, "Onttrek"@af, "Ditarik"@id, "Αποσυρμένο"@el, "철회됨"@ko ;
+    skos:prefLabel "Withdrawn"@en, "Retirado"@es, "Retiré"@fr, "Retirado"@pt, "Zurückgezogen"@de, "Ingetrokken"@nl, "Onttrek"@af, "Ditarik"@id, "Αποσυρμένο"@el, "철회됨"@ko, "مسحوب"@ar ;
     skos:definition "Taken out of public view after being published. Kept, never deleted."@en .

@@ -18,41 +18,41 @@ v: a skos:ConceptScheme ;
 v:processing a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Unlawful processing"@en, "Onregmatige verwerking"@af, "Tratamiento ilícito"@es, "Traitement illicite"@fr, "Tratamento ilícito"@pt, "Rechtswidrige Verarbeitung"@de, "Onrechtmatige verwerking"@nl, "Pemrosesan ilegal"@id, "Παράνομη επεξεργασία"@el, "불법 처리"@ko ;
+    skos:prefLabel "Unlawful processing"@en, "Onregmatige verwerking"@af, "Tratamiento ilícito"@es, "Traitement illicite"@fr, "Tratamento ilícito"@pt, "Rechtswidrige Verarbeitung"@de, "Onrechtmatige verwerking"@nl, "Pemrosesan ilegal"@id, "Παράνομη επεξεργασία"@el, "불법 처리"@ko, "معالجة غير مشروعة"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "Personal information processed without a lawful basis."@en .
 
 v:access a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Access refused"@en, "Toegang geweier"@af, "Acceso denegado"@es, "Accès refusé"@fr, "Acesso recusado"@pt, "Zugriff verweigert"@de, "Weigering van toegang"@nl, "Akses ditolak"@id, "Άρνηση πρόσβασης"@el, "열람 거부"@ko ;
+    skos:prefLabel "Access refused"@en, "Toegang geweier"@af, "Acceso denegado"@es, "Accès refusé"@fr, "Acesso recusado"@pt, "Zugriff verweigert"@de, "Weigering van toegang"@nl, "Akses ditolak"@id, "Άρνηση πρόσβασης"@el, "열람 거부"@ko, "رفض الوصول"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "A request for access was refused or not answered."@en .
 
 v:correction a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Correction refused"@en, "Regstelling geweier"@af, "Rectificación denegada"@es, "Correction refusée"@fr, "Correção recusada"@pt, "Berichtigung verweigert"@de, "Weigering van correctie"@nl, "Koreksi ditolak"@id, "Άρνηση διόρθωσης"@el, "정정 거부"@ko ;
+    skos:prefLabel "Correction refused"@en, "Regstelling geweier"@af, "Rectificación denegada"@es, "Correction refusée"@fr, "Correção recusada"@pt, "Berichtigung verweigert"@de, "Weigering van correctie"@nl, "Koreksi ditolak"@id, "Άρνηση διόρθωσης"@el, "정정 거부"@ko, "رفض التصحيح"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "A correction was refused or not made."@en .
 
 v:disclosure a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Disclosure"@en, "Openbaarmaking"@af, "Divulgación"@es, "Divulgation"@fr, "Divulgação"@pt, "Offenlegung"@de, "Openbaarmaking"@nl, "Pengungkapan"@id, "Αποκάλυψη"@el, "공개"@ko ;
+    skos:prefLabel "Disclosure"@en, "Openbaarmaking"@af, "Divulgación"@es, "Divulgation"@fr, "Divulgação"@pt, "Offenlegung"@de, "Openbaarmaking"@nl, "Pengungkapan"@id, "Αποκάλυψη"@el, "공개"@ko, "إفصاح"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "Personal information was disclosed."@en .
 
 v:marketing a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Direct marketing"@en, "Direkte bemarking"@af, "Marketing directo"@es, "Marketing direct"@fr, "Marketing direto"@pt, "Direktwerbung"@de, "Directe marketing"@nl, "Pemasaran langsung"@id, "Άμεση μάρκετινγκ"@el, "직접 마케팅"@ko ;
+    skos:prefLabel "Direct marketing"@en, "Direkte bemarking"@af, "Marketing directo"@es, "Marketing direct"@fr, "Marketing direto"@pt, "Direktwerbung"@de, "Directe marketing"@nl, "Pemasaran langsung"@id, "Άμεση μάρκετινγκ"@el, "직접 마케팅"@ko, "تسويق مباشر"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "Direct marketing without consent (POPIA s.69)."@en .
 
 v:other a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Other"@en, "Ander"@af, "Otro"@es, "Autre"@fr, "Outro"@pt, "Sonstige"@de, "Overig"@nl, "Lainnya"@id, "Άλλα"@el, "기타"@ko ;
+    skos:prefLabel "Other"@en, "Ander"@af, "Otro"@es, "Autre"@fr, "Outro"@pt, "Sonstige"@de, "Overig"@nl, "Lainnya"@id, "Άλλα"@el, "기타"@ko, "أخرى"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "Something else."@en .

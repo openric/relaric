@@ -18,62 +18,62 @@ v: a skos:ConceptScheme ;
 v:pending-approval a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Pending approval"@en, "Wag op goedkeuring"@af, "Pendiente de aprobación"@es, "En attente d'approbation"@fr, "Pendente de aprovação"@pt, "Ausstehende Genehmigung"@de, "In afwachting van goedkeuring"@nl, "Menunggu persetujuan"@id, "Σε αναμονή έγκρισης"@el, "승인 대기 중"@ko ;
+    skos:prefLabel "Pending approval"@en, "Wag op goedkeuring"@af, "Pendiente de aprobación"@es, "En attente d'approbation"@fr, "Pendente de aprovação"@pt, "Ausstehende Genehmigung"@de, "In afwachting van goedkeuring"@nl, "Menunggu persetujuan"@id, "Σε αναμονή έγκρισης"@el, "승인 대기 중"@ko, "في انتظار الموافقة"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's vendors and the work they do on its records, as Heratio's ahg-vendor keeps it."@en ;
     skos:definition "Requested, not yet approved."@en .
 
 v:approved a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Approved"@en, "Goedgekeur"@af, "Aprobado"@es, "Approuvé"@fr, "Aprovado"@pt, "Genehmigt"@de, "Goedgekeurd"@nl, "Disetujui"@id, "Εγκεκριμένο"@el, "승인됨"@ko ;
+    skos:prefLabel "Approved"@en, "Goedgekeur"@af, "Aprobado"@es, "Approuvé"@fr, "Aprovado"@pt, "Genehmigt"@de, "Goedgekeurd"@nl, "Disetujui"@id, "Εγκεκριμένο"@el, "승인됨"@ko, "تمت الموافقة"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's vendors and the work they do on its records, as Heratio's ahg-vendor keeps it."@en ;
     skos:definition "Approved, not yet sent."@en .
 
 v:dispatched a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Dispatched"@en, "Versend"@af, "Enviado"@es, "Expédié"@fr, "Expedido"@pt, "Versendet"@de, "Verzonden"@nl, "Dikirim"@id, "Απεσταλμένο"@el, "발송됨"@ko ;
+    skos:prefLabel "Dispatched"@en, "Versend"@af, "Enviado"@es, "Expédié"@fr, "Expedido"@pt, "Versendet"@de, "Verzonden"@nl, "Dikirim"@id, "Απεσταλμένο"@el, "발송됨"@ko, "تم الإرسال"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's vendors and the work they do on its records, as Heratio's ahg-vendor keeps it."@en ;
     skos:definition "Sent to the vendor."@en .
 
 v:received-by-vendor a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Received by vendor"@en, "Deur verskaffer ontvang"@af, "Recibido por el proveedor"@es, "Reçu par le prestataire"@fr, "Recebido pelo fornecedor"@pt, "Vom Anbieter erhalten"@de, "Ontvangen door leverancier"@nl, "Diterima oleh penyedia"@id, "Παραλήφθηκε από προμηθευτή"@el, "공급업체 수령"@ko ;
+    skos:prefLabel "Received by vendor"@en, "Deur verskaffer ontvang"@af, "Recibido por el proveedor"@es, "Reçu par le prestataire"@fr, "Recebido pelo fornecedor"@pt, "Vom Anbieter erhalten"@de, "Ontvangen door leverancier"@nl, "Diterima oleh penyedia"@id, "Παραλήφθηκε από προμηθευτή"@el, "공급업체 수령"@ko, "تم الاستلام من قبل المورد"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's vendors and the work they do on its records, as Heratio's ahg-vendor keeps it."@en ;
     skos:definition "The vendor has it."@en .
 
 v:in-progress a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "In progress"@en, "Aan die gang"@af, "En curso"@es, "En cours"@fr, "Em curso"@pt, "In Bearbeitung"@de, "Bezig"@nl, "Sedang berlangsung"@id, "Σε εξέλιξη"@el, "진행 중"@ko ;
+    skos:prefLabel "In progress"@en, "Aan die gang"@af, "En curso"@es, "En cours"@fr, "Em curso"@pt, "In Bearbeitung"@de, "Bezig"@nl, "Sedang berlangsung"@id, "Σε εξέλιξη"@el, "진행 중"@ko, "قيد التنفيذ"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's vendors and the work they do on its records, as Heratio's ahg-vendor keeps it."@en ;
     skos:definition "The work is being done."@en .
 
 v:completed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Completed"@en, "Voltooi"@af, "Completado"@es, "Terminé"@fr, "Concluído"@pt, "Abgeschlossen"@de, "Voltooid"@nl, "Selesai"@id, "Ολοκληρωμένο"@el, "완료됨"@ko ;
+    skos:prefLabel "Completed"@en, "Voltooi"@af, "Completado"@es, "Terminé"@fr, "Concluído"@pt, "Abgeschlossen"@de, "Voltooid"@nl, "Selesai"@id, "Ολοκληρωμένο"@el, "완료됨"@ko, "مكتمل"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's vendors and the work they do on its records, as Heratio's ahg-vendor keeps it."@en ;
     skos:definition "The work is done."@en .
 
 v:ready-for-collection a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Ready for collection"@en, "Gereed vir afhaal"@af, "Listo para recogida"@es, "Prêt pour enlèvement"@fr, "Pronto para recolha"@pt, "Abholbereit"@de, "Gereed voor ophalen"@nl, "Siap diambil"@id, "Έτοιμο για παραλαβή"@el, "수거 준비 완료"@ko ;
+    skos:prefLabel "Ready for collection"@en, "Gereed vir afhaal"@af, "Listo para recogida"@es, "Prêt pour enlèvement"@fr, "Pronto para recolha"@pt, "Abholbereit"@de, "Gereed voor ophalen"@nl, "Siap diambil"@id, "Έτοιμο για παραλαβή"@el, "수거 준비 완료"@ko, "جاهز للاستلام"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's vendors and the work they do on its records, as Heratio's ahg-vendor keeps it."@en ;
     skos:definition "Waiting to be collected or sent back."@en .
 
 v:returned a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Returned"@en, "Teruggestuur"@af, "Devuelto"@es, "Retourné"@fr, "Devolvido"@pt, "Zurückgesendet"@de, "Teruggestuurd"@nl, "Dikembalikan"@id, "Επιστράφει"@el, "반환됨"@ko ;
+    skos:prefLabel "Returned"@en, "Teruggestuur"@af, "Devuelto"@es, "Retourné"@fr, "Devolvido"@pt, "Zurückgesendet"@de, "Teruggestuurd"@nl, "Dikembalikan"@id, "Επιστράφει"@el, "반환됨"@ko, "تمت الإعادة"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's vendors and the work they do on its records, as Heratio's ahg-vendor keeps it."@en ;
     skos:definition "Back with the institution."@en .
 
 v:cancelled a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Cancelled"@en, "Gekanselleer"@af, "Cancelado"@es, "Annulé"@fr, "Cancelado"@pt, "Abgebrochen"@de, "Geannuleerd"@nl, "Dibatalkan"@id, "Ακυρώθηκε"@el, "취소됨"@ko ;
+    skos:prefLabel "Cancelled"@en, "Gekanselleer"@af, "Cancelado"@es, "Annulé"@fr, "Cancelado"@pt, "Abgebrochen"@de, "Geannuleerd"@nl, "Dibatalkan"@id, "Ακυρώθηκε"@el, "취소됨"@ko, "ملغى"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's vendors and the work they do on its records, as Heratio's ahg-vendor keeps it."@en ;
     skos:definition "Not going ahead."@en .

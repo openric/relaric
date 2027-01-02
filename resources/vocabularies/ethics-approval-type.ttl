@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:human-subjects a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Human subjects"@en, "Menslike deelnemers"@af, "Sujetos humanos"@es, "Sujets humains"@fr, "Sujeitos humanos"@pt, "Humanpersonen"@de, "Menselijke onderwerpen"@nl, "Subjek manusia"@id, "Ανθρώπινα υποκείμενα"@el, "인간 대상"@ko ;
+    skos:prefLabel "Human subjects"@en, "Menslike deelnemers"@af, "Sujetos humanos"@es, "Sujets humains"@fr, "Sujeitos humanos"@pt, "Humanpersonen"@de, "Menselijke onderwerpen"@nl, "Subjek manusia"@id, "Ανθρώπινα υποκείμενα"@el, "인간 대상"@ko, "مواضيع بشرية"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Research with people."@en .
 
 v:animal a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Animal"@en, "Diere"@af, "Animal"@es, "Animal"@fr, "Animal"@pt, "Tier"@de, "Dier"@nl, "Hewan"@id, "Ζώο"@el, "동물"@ko ;
+    skos:prefLabel "Animal"@en, "Diere"@af, "Animal"@es, "Animal"@fr, "Animal"@pt, "Tier"@de, "Dier"@nl, "Hewan"@id, "Ζώο"@el, "동물"@ko, "حيوان"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Research with animals."@en .
 
 v:data-protection a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Data protection"@en, "Databeskerming"@af, "Protección de datos"@es, "Protection des données"@fr, "Proteção de dados"@pt, "Datenschutz"@de, "Gegevensbescherming"@nl, "Perlindungan data"@id, "Προστασία δεδομένων"@el, "데이터 보호"@ko ;
+    skos:prefLabel "Data protection"@en, "Databeskerming"@af, "Protección de datos"@es, "Protection des données"@fr, "Proteção de dados"@pt, "Datenschutz"@de, "Gegevensbescherming"@nl, "Perlindungan data"@id, "Προστασία δεδομένων"@el, "데이터 보호"@ko, "حماية البيانات"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Personal information."@en .
 
 v:biosafety a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Biosafety"@en, "Bioveiligheid"@af, "Bioseguridad"@es, "Sécurité biologique"@fr, "Biossegurança"@pt, "Biosicherheit"@de, "Biosafety"@nl, "Biosafety"@id, "Βιοασφάλεια"@el, "생물 안전"@ko ;
+    skos:prefLabel "Biosafety"@en, "Bioveiligheid"@af, "Bioseguridad"@es, "Sécurité biologique"@fr, "Biossegurança"@pt, "Biosicherheit"@de, "Biosafety"@nl, "Biosafety"@id, "Βιοασφάλεια"@el, "생물 안전"@ko, "السلامة الحيوية"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Biological materials."@en .
 
 v:other a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Other"@en, "Ander"@af, "Otro"@es, "Autre"@fr, "Outro"@pt, "Andere"@de, "Overige"@nl, "Lainnya"@id, "Άλλο"@el, "기타"@ko ;
+    skos:prefLabel "Other"@en, "Ander"@af, "Otro"@es, "Autre"@fr, "Outro"@pt, "Andere"@de, "Overige"@nl, "Lainnya"@id, "Άλλο"@el, "기타"@ko, "أخرى"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Something else."@en .

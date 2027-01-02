@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:excellent a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Excellent"@en, "Uitstekend"@af, "Excelente"@es, "Excellent"@fr, "Excelente"@pt, "Sehr gut"@de, "Uitstekend"@nl, "Sangat baik"@id, "Εξαιρετική"@el, "우수함"@ko ;
+    skos:prefLabel "Excellent"@en, "Uitstekend"@af, "Excelente"@es, "Excellent"@fr, "Excelente"@pt, "Sehr gut"@de, "Uitstekend"@nl, "Sangat baik"@id, "Εξαιρετική"@el, "우수함"@ko, "ممتاز"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the container, as PSIS's accession containers keep it."@en ;
     skos:definition "As new."@en .
 
 v:good a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Good"@en, "Goed"@af, "Bueno"@es, "Bon"@fr, "Bom"@pt, "Gut"@de, "Goed"@nl, "Baik"@id, "Καλή"@el, "양호함"@ko ;
+    skos:prefLabel "Good"@en, "Goed"@af, "Bueno"@es, "Bon"@fr, "Bom"@pt, "Gut"@de, "Goed"@nl, "Baik"@id, "Καλή"@el, "양호함"@ko, "جيد"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the container, as PSIS's accession containers keep it."@en ;
     skos:definition "Sound, with slight wear."@en .
 
 v:fair a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Fair"@en, "Redelik"@af, "Aceptable"@es, "Passable"@fr, "Razoável"@pt, "Mäßig"@de, "Redelijk"@nl, "Cukup"@id, "Μέτρια"@el, "보통"@ko ;
+    skos:prefLabel "Fair"@en, "Redelik"@af, "Aceptable"@es, "Passable"@fr, "Razoável"@pt, "Mäßig"@de, "Redelijk"@nl, "Cukup"@id, "Μέτρια"@el, "보통"@ko, "مقبول"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the container, as PSIS's accession containers keep it."@en ;
     skos:definition "Worn, but it holds."@en .
 
 v:poor a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Poor"@en, "Swak"@af, "Deficiente"@es, "Mauvais"@fr, "Fraco"@pt, "Schlecht"@de, "Slecht"@nl, "Buruk"@id, "Κακή"@el, "미흡함"@ko ;
+    skos:prefLabel "Poor"@en, "Swak"@af, "Deficiente"@es, "Mauvais"@fr, "Fraco"@pt, "Schlecht"@de, "Slecht"@nl, "Buruk"@id, "Κακή"@el, "미흡함"@ko, "ضعيف"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the container, as PSIS's accession containers keep it."@en ;
     skos:definition "Damaged; it needs attention."@en .
 
 v:critical a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Critical"@en, "Kritiek"@af, "Crítico"@es, "Critique"@fr, "Crítico"@pt, "Kritisch"@de, "Kritiek"@nl, "Kritis"@id, "Κρίσιμη"@el, "위험"@ko ;
+    skos:prefLabel "Critical"@en, "Kritiek"@af, "Crítico"@es, "Critique"@fr, "Crítico"@pt, "Kritisch"@de, "Kritiek"@nl, "Kritis"@id, "Κρίσιμη"@el, "위험"@ko, "حرج"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the container, as PSIS's accession containers keep it."@en ;
     skos:definition "At risk; it needs attention at once."@en .

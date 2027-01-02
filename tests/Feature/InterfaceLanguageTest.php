@@ -49,6 +49,16 @@ class InterfaceLanguageTest extends TestCase
         $this->get(self::SITE.'/discover?lang=xx')->assertSee('Search the catalogue')->assertHeader('Content-Language', 'en');
     }
 
+    public function test_arabic_plurals_show_the_singular_for_one_and_the_plural_for_more(): void
+    {
+        // Laravel picks Arabic's plural by six cases, so a plain "singular|plural" was read back to front: one result in
+        // the plural, two in the singular (2 January 2027). bin/lang-refresh writes them with explicit conditions.
+        $this->assertStringContainsString('نتيجة', trans_choice(':count result|:count results', 1, [], 'ar'));
+        $this->assertStringContainsString('نتائج', trans_choice(':count result|:count results', 2, [], 'ar'));
+        $plain = array_filter(json_decode(file_get_contents(lang_path('ar.json')), true), fn ($v) => substr_count($v, '|') === 1 && ! preg_match('/^\s*[{\[]/', $v));
+        $this->assertSame([], array_keys($plain), 'Arabic plurals without conditions: run bin/lang-refresh');
+    }
+
     public function test_a_language_written_right_to_left_turns_the_page_and_keeps_code_left_to_right(): void
     {
         // Arabic, as CLDR gives its direction (#86); no list of right-to-left languages is kept in the code.

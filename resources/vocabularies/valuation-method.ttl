@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:cost a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Cost"@en, "Koste"@af, "Coste"@es, "Coût"@fr, "Custo"@pt, "Kosten"@de, "Kosten"@nl, "Biaya"@id, "Κόστος"@el, "비용"@ko ;
+    skos:prefLabel "Cost"@en, "Koste"@af, "Coste"@es, "Coût"@fr, "Custo"@pt, "Kosten"@de, "Kosten"@nl, "Biaya"@id, "Κόστος"@el, "비용"@ko, "التكلفة"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the accession's appraisal and valuation, as PSIS and Heratio keep it."@en ;
     skos:definition "What it cost."@en .
 
 v:market a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Market"@en, "Mark"@af, "Mercado"@es, "Marché"@fr, "Mercado"@pt, "Marktwert"@de, "Marktwaarde"@nl, "Pasar"@id, "Αγορά"@el, "시장가"@ko ;
+    skos:prefLabel "Market"@en, "Mark"@af, "Mercado"@es, "Marché"@fr, "Mercado"@pt, "Marktwert"@de, "Marktwaarde"@nl, "Pasar"@id, "Αγορά"@el, "시장가"@ko, "السوق"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the accession's appraisal and valuation, as PSIS and Heratio keep it."@en ;
     skos:definition "What it would fetch in the market."@en .
 
 v:income a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Income"@en, "Inkomste"@af, "Ingresos"@es, "Revenu"@fr, "Rendimento"@pt, "Einkommen"@de, "Opbrengst"@nl, "Pendapatan"@id, "Έσοδα"@el, "수입"@ko ;
+    skos:prefLabel "Income"@en, "Inkomste"@af, "Ingresos"@es, "Revenu"@fr, "Rendimento"@pt, "Einkommen"@de, "Opbrengst"@nl, "Pendapatan"@id, "Έσοδα"@el, "수입"@ko, "الدخل"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the accession's appraisal and valuation, as PSIS and Heratio keep it."@en ;
     skos:definition "What it earns."@en .
 
 v:replacement a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Replacement"@en, "Vervanging"@af, "Reposición"@es, "Valeur de remplacement"@fr, "Substituição"@pt, "Wiederbeschaffungswert"@de, "Vervangingswaarde"@nl, "Penggantian"@id, "Αντικατάσταση"@el, "교체 가치"@ko ;
+    skos:prefLabel "Replacement"@en, "Vervanging"@af, "Reposición"@es, "Valeur de remplacement"@fr, "Substituição"@pt, "Wiederbeschaffungswert"@de, "Vervangingswaarde"@nl, "Penggantian"@id, "Αντικατάσταση"@el, "교체 가치"@ko, "الاستبدال"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the accession's appraisal and valuation, as PSIS and Heratio keep it."@en ;
     skos:definition "What it would cost to replace."@en .
 
 v:nominal a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Nominal"@en, "Nominaal"@af, "Nominal"@es, "Valeur faciale"@fr, "Nominal"@pt, "Nominal"@de, "Nominale waarde"@nl, "Nominal"@id, "Ονομαστικός"@el, "명목가"@ko ;
+    skos:prefLabel "Nominal"@en, "Nominaal"@af, "Nominal"@es, "Valeur faciale"@fr, "Nominal"@pt, "Nominal"@de, "Nominale waarde"@nl, "Nominal"@id, "Ονομαστικός"@el, "명목가"@ko, "الاسمي"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the accession's appraisal and valuation, as PSIS and Heratio keep it."@en ;
     skos:definition "A nominal value, such as R1 for a heritage asset that cannot be valued."@en .

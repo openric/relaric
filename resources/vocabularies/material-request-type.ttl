@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:reading-room a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Reading room"@en, "Leeskamer"@af, "Sala de lectura"@es, "Salle de consultation"@fr, "Sala de leitura"@pt, "Lesesaal"@de, "Leeszaal"@nl, "Ruang baca"@id, "Αίθουσα μελέτης"@el, "열람실"@ko ;
+    skos:prefLabel "Reading room"@en, "Leeskamer"@af, "Sala de lectura"@es, "Salle de consultation"@fr, "Sala de leitura"@pt, "Lesesaal"@de, "Leeszaal"@nl, "Ruang baca"@id, "Αίθουσα μελέτης"@el, "열람실"@ko, "قاعة القراءة"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "To consult in the reading room."@en .
 
 v:reproduction a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Reproduction"@en, "Reproduksie"@af, "Reproducción"@es, "Reproduction"@fr, "Reprodução"@pt, "Reproduktion"@de, "Reproductie"@nl, "Reproduksi"@id, "Αναπαραγωγή"@el, "복제"@ko ;
+    skos:prefLabel "Reproduction"@en, "Reproduksie"@af, "Reproducción"@es, "Reproduction"@fr, "Reprodução"@pt, "Reproduktion"@de, "Reproductie"@nl, "Reproduksi"@id, "Αναπαραγωγή"@el, "복제"@ko, "نسخ"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "To have a copy made."@en .
 
 v:loan a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Loan"@en, "Uitleen"@af, "Préstamo"@es, "Prêt"@fr, "Empréstimo"@pt, "Ausleihe"@de, "Uitleen"@nl, "Peminjaman"@id, "Δανεισμός"@el, "대여"@ko ;
+    skos:prefLabel "Loan"@en, "Uitleen"@af, "Préstamo"@es, "Prêt"@fr, "Empréstimo"@pt, "Ausleihe"@de, "Uitleen"@nl, "Peminjaman"@id, "Δανεισμός"@el, "대여"@ko, "إعارة"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "To lend out."@en .
 
 v:remote-access a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Remote access"@en, "Afstandtoegang"@af, "Acceso remoto"@es, "Accès à distance"@fr, "Acesso remoto"@pt, "Fernzugriff"@de, "Op afstand raadplegen"@nl, "Akses jarak jauh"@id, "Απομακρυσμένη πρόσβαση"@el, "원격 접근"@ko ;
+    skos:prefLabel "Remote access"@en, "Afstandtoegang"@af, "Acceso remoto"@es, "Accès à distance"@fr, "Acesso remoto"@pt, "Fernzugriff"@de, "Op afstand raadplegen"@nl, "Akses jarak jauh"@id, "Απομακρυσμένη πρόσβαση"@el, "원격 접근"@ko, "وصول عن بُعد"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "To consult from elsewhere."@en .

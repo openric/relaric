@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:reserved a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Reserved"@en, "Bespreek"@af, "Reservado"@es, "Réservé"@fr, "Reservado"@pt, "Reserviert"@de, "Gereserveerd"@nl, "Dicadangkan"@id, "Κρατημένο"@el, "예약됨"@ko ;
+    skos:prefLabel "Reserved"@en, "Bespreek"@af, "Reservado"@es, "Réservé"@fr, "Reservado"@pt, "Reserviert"@de, "Gereserveerd"@nl, "Dicadangkan"@id, "Κρατημένο"@el, "예약됨"@ko, "محجوز"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Booked."@en .
 
 v:in-use a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "In use"@en, "In gebruik"@af, "En uso"@es, "En cours d'utilisation"@fr, "Em uso"@pt, "In Gebrauch"@de, "In gebruik"@nl, "Sedang digunakan"@id, "Σε χρήση"@el, "사용 중"@ko ;
+    skos:prefLabel "In use"@en, "In gebruik"@af, "En uso"@es, "En cours d'utilisation"@fr, "Em uso"@pt, "In Gebrauch"@de, "In gebruik"@nl, "Sedang digunakan"@id, "Σε χρήση"@el, "사용 중"@ko, "قيد الاستخدام"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "With the researcher."@en .
 
 v:returned a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Returned"@en, "Teruggestuur"@af, "Devuelto"@es, "Retourné"@fr, "Devolvido"@pt, "Zurückgegeben"@de, "Teruggedragen"@nl, "Dikembalikan"@id, "Επιστράφηκε"@el, "반환됨"@ko ;
+    skos:prefLabel "Returned"@en, "Teruggestuur"@af, "Devuelto"@es, "Retourné"@fr, "Devolvido"@pt, "Zurückgegeben"@de, "Teruggedragen"@nl, "Dikembalikan"@id, "Επιστράφηκε"@el, "반환됨"@ko, "تمت الإرجاع"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Returned."@en .
 
 v:cancelled a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Cancelled"@en, "Gekanselleer"@af, "Cancelado"@es, "Annulé"@fr, "Cancelado"@pt, "Storniert"@de, "Geannuleerd"@nl, "Dibatalkan"@id, "Ακυρώθηκε"@el, "취소됨"@ko ;
+    skos:prefLabel "Cancelled"@en, "Gekanselleer"@af, "Cancelado"@es, "Annulé"@fr, "Cancelado"@pt, "Storniert"@de, "Geannuleerd"@nl, "Dibatalkan"@id, "Ακυρώθηκε"@el, "취소됨"@ko, "ملغى"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Cancelled."@en .
 
 v:no-show a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "No show"@en, "Nie opgedaag nie"@af, "No presentado"@es, "No-show"@fr, "Não compareceu"@pt, "Nicht erschienen"@de, "Niet verschenen"@nl, "Tidak hadir"@id, "Απουσία"@el, "노쇼"@ko ;
+    skos:prefLabel "No show"@en, "Nie opgedaag nie"@af, "No presentado"@es, "No-show"@fr, "Não compareceu"@pt, "Nicht erschienen"@de, "Niet verschenen"@nl, "Tidak hadir"@id, "Απουσία"@el, "노쇼"@ko, "لم يحضر"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Not collected."@en .

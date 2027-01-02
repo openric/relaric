@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:id-document a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Identity document"@en, "Identiteitsdokument"@af, "Documento de identidad"@es, "Pièce d'identité"@fr, "Documento de identidade"@pt, "Ausweisdokument"@de, "Identiteitsdocument"@nl, "Dokumen identitas"@id, "Έγγραφο ταυτότητας"@el, "신분 증명서"@ko ;
+    skos:prefLabel "Identity document"@en, "Identiteitsdokument"@af, "Documento de identidad"@es, "Pièce d'identité"@fr, "Documento de identidade"@pt, "Ausweisdokument"@de, "Identiteitsdocument"@nl, "Dokumen identitas"@id, "Έγγραφο ταυτότητας"@el, "신분 증명서"@ko, "وثيقة الهوية"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "An identity document was seen."@en .
 
 v:institutional-letter a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Letter from an institution"@en, "Brief van 'n instelling"@af, "Carta de una institución"@es, "Courrier d'une institution"@fr, "Carta de uma instituição"@pt, "Brief einer Institution"@de, "Brief van een instelling"@nl, "Surat dari lembaga"@id, "Επιστολή από ίδρυμα"@el, "기관 서신"@ko ;
+    skos:prefLabel "Letter from an institution"@en, "Brief van 'n instelling"@af, "Carta de una institución"@es, "Courrier d'une institution"@fr, "Carta de uma instituição"@pt, "Brief einer Institution"@de, "Brief van een instelling"@nl, "Surat dari lembaga"@id, "Επιστολή από ίδρυμα"@el, "기관 서신"@ko, "رسالة من مؤسسة"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A letter from the researcher's institution."@en .
 
 v:institutional-email a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Institutional email"@en, "Instellings-e-pos"@af, "Correo electrónico institucional"@es, "Courriel institutionnel"@fr, "Email institucional"@pt, "E-Mail einer Institution"@de, "Institutionele e-mail"@nl, "Email lembaga"@id, "Email ιδρύματος"@el, "기관 이메일"@ko ;
+    skos:prefLabel "Institutional email"@en, "Instellings-e-pos"@af, "Correo electrónico institucional"@es, "Courriel institutionnel"@fr, "Email institucional"@pt, "E-Mail einer Institution"@de, "Institutionele e-mail"@nl, "Email lembaga"@id, "Email ιδρύματος"@el, "기관 이메일"@ko, "بريد إلكتروني مؤسسي"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "An email address at the researcher's institution was confirmed."@en .
 
 v:orcid a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "ORCID"@en, "ORCID"@af, "ORCID"@es, "ORCID"@fr, "ORCID"@pt, "ORCID"@de, "ORCID"@nl, "ORCID"@id, "ORCID"@el, "ORCID"@ko ;
+    skos:prefLabel "ORCID"@en, "ORCID"@af, "ORCID"@es, "ORCID"@fr, "ORCID"@pt, "ORCID"@de, "ORCID"@nl, "ORCID"@id, "ORCID"@el, "ORCID"@ko, "ORCID"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "An ORCID iD was confirmed."@en .

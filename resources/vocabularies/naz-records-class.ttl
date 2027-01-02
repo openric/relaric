@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:vital a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Vital"@en, "Lewensbelangrik"@af, "Vital"@es, "Vital"@fr, "Vital"@pt, "Lebenswichtig"@de, "Levensbelangrijk"@nl, "Vital"@id, "Ζωτικής σημασίας"@el, "필수"@ko ;
+    skos:prefLabel "Vital"@en, "Lewensbelangrik"@af, "Vital"@es, "Vital"@fr, "Vital"@pt, "Lebenswichtig"@de, "Levensbelangrijk"@nl, "Vital"@id, "Ζωτικής σημασίας"@el, "필수"@ko, "حيوي"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the records of the National Archives of Zimbabwe Act [Chapter 25:06], as Heratio's ahg-naz keeps it."@en ;
     skos:definition "Needed to go on working."@en .
 
 v:important a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Important"@en, "Belangrik"@af, "Importante"@es, "Important"@fr, "Importante"@pt, "Wichtig"@de, "Important"@nl, "Penting"@id, "Σημαντικό"@el, "중요"@ko ;
+    skos:prefLabel "Important"@en, "Belangrik"@af, "Importante"@es, "Important"@fr, "Importante"@pt, "Wichtig"@de, "Important"@nl, "Penting"@id, "Σημαντικό"@el, "중요"@ko, "مهم"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the records of the National Archives of Zimbabwe Act [Chapter 25:06], as Heratio's ahg-naz keeps it."@en ;
     skos:definition "Costly to replace."@en .
 
 v:useful a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Useful"@en, "Nuttig"@af, "Útil"@es, "Utile"@fr, "Útil"@pt, "Nützlich"@de, "Nuttig"@nl, "Berguna"@id, "Χρήσιμο"@el, "유용"@ko ;
+    skos:prefLabel "Useful"@en, "Nuttig"@af, "Útil"@es, "Utile"@fr, "Útil"@pt, "Nützlich"@de, "Nuttig"@nl, "Berguna"@id, "Χρήσιμο"@el, "유용"@ko, "مفيد"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the records of the National Archives of Zimbabwe Act [Chapter 25:06], as Heratio's ahg-naz keeps it."@en ;
     skos:definition "Of use."@en .
 
 v:non-essential a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Non-essential"@en, "Nie noodsaaklik nie"@af, "No esencial"@es, "Non essentiel"@fr, "Não essencial"@pt, "Nicht wesentlich"@de, "Niet essentieel"@nl, "Tidak esensial"@id, "Μη ουσιώδες"@el, "비필수"@ko ;
+    skos:prefLabel "Non-essential"@en, "Nie noodsaaklik nie"@af, "No esencial"@es, "Non essentiel"@fr, "Não essencial"@pt, "Nicht wesentlich"@de, "Niet essentieel"@nl, "Tidak esensial"@id, "Μη ουσιώδες"@el, "비필수"@ko, "غير ضروري"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the records of the National Archives of Zimbabwe Act [Chapter 25:06], as Heratio's ahg-naz keeps it."@en ;
     skos:definition "Of little lasting use."@en .
