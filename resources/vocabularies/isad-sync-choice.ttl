@@ -19,34 +19,34 @@ v: a skos:ConceptScheme ;
 v:update a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Update from Archivematica"@en, "Werk by uit Archivematica"@af, "Actualizar desde Archivematica"@es, "Mettre à jour depuis Archivematica"@fr, "Atualizar a partir do Archivematica"@pt, "Aus Archivematica aktualisieren"@de, "Bijwerken vanuit Archivematica"@nl, "Perbarui dari Archivematica"@id ;
+    skos:prefLabel "Update from Archivematica"@en, "Werk by uit Archivematica"@af, "Actualizar desde Archivematica"@es, "Mettre à jour depuis Archivematica"@fr, "Atualizar a partir do Archivematica"@pt, "Aus Archivematica aktualisieren"@de, "Bijwerken vanuit Archivematica"@nl, "Perbarui dari Archivematica"@id, "تحديث من Archivematica"@ar ;
     skos:scopeNote "Not a RiC-O term: a setting of the sync from Archivematica."@en ;
     skos:definition "A value that differs is replaced by the one in the METS."@en .
 
 v:keep a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Keep RelaRiC's value"@en, "Hou RelaRiC se waarde"@af, "Conservar el valor de RelaRiC"@es, "Conserver la valeur de RelaRiC"@fr, "Manter o valor do RelaRiC"@pt, "Wert in RelaRiC behalten"@de, "Waarde in RelaRiC behouden"@nl, "Pertahankan nilai RelaRiC"@id ;
+    skos:prefLabel "Keep RelaRiC's value"@en, "Hou RelaRiC se waarde"@af, "Conservar el valor de RelaRiC"@es, "Conserver la valeur de RelaRiC"@fr, "Manter o valor do RelaRiC"@pt, "Wert in RelaRiC behalten"@de, "Waarde in RelaRiC behouden"@nl, "Pertahankan nilai RelaRiC"@id, "الإبقاء على قيمة RelaRiC"@ar ;
     skos:scopeNote "Not a RiC-O term: a setting of the sync from Archivematica."@en ;
     skos:definition "What RelaRiC holds stays as it is."@en .
 
 v:fill a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Fill"@en, "Vul in"@af, "Rellenar"@es, "Remplir"@fr, "Preencher"@pt, "Ausfüllen"@de, "Invullen"@nl, "Isi"@id ;
+    skos:prefLabel "Fill"@en, "Vul in"@af, "Rellenar"@es, "Remplir"@fr, "Preencher"@pt, "Ausfüllen"@de, "Invullen"@nl, "Isi"@id, "تعبئة"@ar ;
     skos:scopeNote "Not a RiC-O term: a setting of the sync from Archivematica."@en ;
     skos:definition "A field empty in RelaRiC takes the value in the METS."@en .
 
 v:skip a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Do not fill"@en, "Moenie invul nie"@af, "No rellenar"@es, "Ne pas remplir"@fr, "Não preencher"@pt, "Nicht ausfüllen"@de, "Niet invullen"@nl, "Jangan isi"@id ;
+    skos:prefLabel "Do not fill"@en, "Moenie invul nie"@af, "No rellenar"@es, "Ne pas remplir"@fr, "Não preencher"@pt, "Nicht ausfüllen"@de, "Niet invullen"@nl, "Jangan isi"@id, "عدم التعبئة"@ar ;
     skos:scopeNote "Not a RiC-O term: a setting of the sync from Archivematica."@en ;
     skos:definition "A field empty in RelaRiC stays empty."@en .
 
 v:clear a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Clear in RelaRiC"@en, "Maak skoon in RelaRiC"@af, "Vaciar en RelaRiC"@es, "Vider dans RelaRiC"@fr, "Limpar no RelaRiC"@pt, "In RelaRiC leeren"@de, "In RelaRiC leegmaken"@nl, "Kosongkan di RelaRiC"@id ;
+    skos:prefLabel "Clear in RelaRiC"@en, "Maak skoon in RelaRiC"@af, "Vaciar en RelaRiC"@es, "Vider dans RelaRiC"@fr, "Limpar no RelaRiC"@pt, "In RelaRiC leeren"@de, "In RelaRiC leegmaken"@nl, "Kosongkan di RelaRiC"@id, "مسح في RelaRiC"@ar ;
     skos:scopeNote "Not a RiC-O term: a setting of the sync from Archivematica."@en ;
     skos:definition "A value emptied in Archivematica is removed in RelaRiC too."@en .

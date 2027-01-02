@@ -21,7 +21,7 @@ v:merits a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:notation "merits" ;
-    skos:prefLabel "Decided on the merits"@en, "Op meriete beslis"@af, "Decidido sobre el fondo"@es, "Décidé sur le fond"@fr, "Decidido quanto ao mérito"@pt, "In der Sache entschieden"@de, "Ten gronde beslist"@nl ;
+    skos:prefLabel "Decided on the merits"@en, "Op meriete beslis"@af, "Decidido sobre el fondo"@es, "Décidé sur le fond"@fr, "Decidido quanto ao mérito"@pt, "In der Sache entschieden"@de, "Ten gronde beslist"@nl, "البتّ في الموضوع"@ar ;
     skos:narrower v:approved, v:approved_in_part, v:refused, v:referred_to_human ;
     skos:scopeNote "Not a RiC-O term: kept with the decision record, as Heratio's ahg-decision-records keeps it; the notation is the code a decision system posts."@en ;
     skos:definition "The request was decided on what it asked for."@en .
@@ -30,7 +30,7 @@ v:failure a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:notation "failure" ;
-    skos:prefLabel "System failure"@en, "Stelselfout"@af, "Fallo del sistema"@es, "Défaillance du système"@fr, "Falha do sistema"@pt, "Systemfehler"@de, "Systeemfout"@nl ;
+    skos:prefLabel "System failure"@en, "Stelselfout"@af, "Fallo del sistema"@es, "Défaillance du système"@fr, "Falha do sistema"@pt, "Systemfehler"@de, "Systeemfout"@nl, "فشل النظام"@ar ;
     skos:narrower v:system_failure ;
     skos:scopeNote "Not a RiC-O term: kept with the decision record, as Heratio's ahg-decision-records keeps it; the notation is the code a decision system posts."@en ;
     skos:definition "The system failed and fell back to an outcome it did not decide on the merits."@en .
@@ -39,7 +39,7 @@ v:no_decision a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:notation "no_decision" ;
-    skos:prefLabel "No decision"@en, "Geen besluit"@af, "Sin decisión"@es, "Pas de décision"@fr, "Sem decisão"@pt, "Keine Entscheidung"@de, "Geen beslissing"@nl ;
+    skos:prefLabel "No decision"@en, "Geen besluit"@af, "Sin decisión"@es, "Pas de décision"@fr, "Sem decisão"@pt, "Keine Entscheidung"@de, "Geen beslissing"@nl, "لا قرار"@ar ;
     skos:narrower v:not_decided, v:withdrawn ;
     skos:scopeNote "Not a RiC-O term: kept with the decision record, as Heratio's ahg-decision-records keeps it; the notation is the code a decision system posts."@en ;
     skos:definition "The request was never decided."@en .
@@ -48,7 +48,7 @@ v:approved a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:merits ;
     skos:notation "approved" ;
-    skos:prefLabel "Approved"@en, "Goedgekeur"@af, "Aprobado"@es, "Approuvé"@fr, "Aprovado"@pt, "Genehmigt"@de, "Goedgekeurd"@nl ;
+    skos:prefLabel "Approved"@en, "Goedgekeur"@af, "Aprobado"@es, "Approuvé"@fr, "Aprovado"@pt, "Genehmigt"@de, "Goedgekeurd"@nl, "موافقة عليه"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the decision record, as Heratio's ahg-decision-records keeps it; the notation is the code a decision system posts."@en ;
     skos:definition "The request was granted."@en .
 
@@ -56,7 +56,7 @@ v:approved_in_part a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:merits ;
     skos:notation "approved_in_part" ;
-    skos:prefLabel "Approved in part"@en, "Gedeeltelik goedgekeur"@af, "Aprobado en parte"@es, "Approuvé en partie"@fr, "Aprovado em parte"@pt, "Teilweise genehmigt"@de, "Gedeeltelijk goedgekeurd"@nl ;
+    skos:prefLabel "Approved in part"@en, "Gedeeltelik goedgekeur"@af, "Aprobado en parte"@es, "Approuvé en partie"@fr, "Aprovado em parte"@pt, "Teilweise genehmigt"@de, "Gedeeltelijk goedgekeurd"@nl, "موافقة عليه جزئيًا"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the decision record, as Heratio's ahg-decision-records keeps it; the notation is the code a decision system posts."@en ;
     skos:definition "Part of the request was granted."@en .
 
@@ -64,7 +64,7 @@ v:refused a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:merits ;
     skos:notation "refused" ;
-    skos:prefLabel "Refused on the merits"@en, "Op meriete geweier"@af, "Denegado sobre el fondo"@es, "Refusé sur le fond"@fr, "Recusado quanto ao mérito"@pt, "In der Sache abgelehnt"@de, "Ten gronde geweigerd"@nl ;
+    skos:prefLabel "Refused on the merits"@en, "Op meriete geweier"@af, "Denegado sobre el fondo"@es, "Refusé sur le fond"@fr, "Recusado quanto ao mérito"@pt, "In der Sache abgelehnt"@de, "Ten gronde geweigerd"@nl, "الرفض في الموضوع"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the decision record, as Heratio's ahg-decision-records keeps it; the notation is the code a decision system posts."@en ;
     skos:definition "The request was refused on what it asked for."@en .
 
@@ -72,7 +72,7 @@ v:referred_to_human a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:merits ;
     skos:notation "referred_to_human" ;
-    skos:prefLabel "Referred for a human decision"@en, "Na 'n mens verwys vir 'n besluit"@af, "Remitido para una decisión humana"@es, "Renvoyé à une décision humaine"@fr, "Encaminhado para decisão humana"@pt, "Zur menschlichen Entscheidung weitergeleitet"@de, "Doorverwezen voor een menselijke beslissing"@nl ;
+    skos:prefLabel "Referred for a human decision"@en, "Na 'n mens verwys vir 'n besluit"@af, "Remitido para una decisión humana"@es, "Renvoyé à une décision humaine"@fr, "Encaminhado para decisão humana"@pt, "Zur menschlichen Entscheidung weitergeleitet"@de, "Doorverwezen voor een menselijke beslissing"@nl, "إحالة لقرار بشري"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the decision record, as Heratio's ahg-decision-records keeps it; the notation is the code a decision system posts."@en ;
     skos:definition "The system did not decide and passed the request to a person."@en .
 
@@ -80,7 +80,7 @@ v:system_failure a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:failure ;
     skos:notation "system_failure" ;
-    skos:prefLabel "System failure (fell back to a default outcome)"@en, "Stelselfout (het op 'n verstekuitkoms teruggeval)"@af, "Fallo del sistema (resultado por defecto)"@es, "Défaillance du système (résultat par défaut)"@fr, "Falha do sistema (resultado por omissão)"@pt, "Systemfehler (Standardergebnis)"@de, "Systeemfout (standaarduitkomst)"@nl ;
+    skos:prefLabel "System failure (fell back to a default outcome)"@en, "Stelselfout (het op 'n verstekuitkoms teruggeval)"@af, "Fallo del sistema (resultado por defecto)"@es, "Défaillance du système (résultat par défaut)"@fr, "Falha do sistema (resultado por omissão)"@pt, "Systemfehler (Standardergebnis)"@de, "Systeemfout (standaarduitkomst)"@nl, "فشل النظام (العودة إلى نتيجة افتراضية)"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the decision record, as Heratio's ahg-decision-records keeps it; the notation is the code a decision system posts."@en ;
     skos:definition "The system failed and gave a default outcome, such as declined, without deciding on the merits."@en .
 
@@ -88,7 +88,7 @@ v:not_decided a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:no_decision ;
     skos:notation "not_decided" ;
-    skos:prefLabel "Not decided (lapsed, timed out or abandoned)"@en, "Nie beslis nie (verval, uitgetel of laat vaar)"@af, "No decidido (caducado, agotado o abandonado)"@es, "Non décidé (expiré, délai dépassé ou abandonné)"@fr, "Não decidido (caducado, expirado ou abandonado)"@pt, "Nicht entschieden (verfallen, abgelaufen oder aufgegeben)"@de, "Niet beslist (vervallen, verlopen of opgegeven)"@nl ;
+    skos:prefLabel "Not decided (lapsed, timed out or abandoned)"@en, "Nie beslis nie (verval, uitgetel of laat vaar)"@af, "No decidido (caducado, agotado o abandonado)"@es, "Non décidé (expiré, délai dépassé ou abandonné)"@fr, "Não decidido (caducado, expirado ou abandonado)"@pt, "Nicht entschieden (verfallen, abgelaufen oder aufgegeben)"@de, "Niet beslist (vervallen, verlopen of opgegeven)"@nl, "لم يُبتّ فيه (انقضى أو انتهت مهلته أو أُهمل)"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the decision record, as Heratio's ahg-decision-records keeps it; the notation is the code a decision system posts."@en ;
     skos:definition "No decision was made: the request lapsed, timed out or was abandoned."@en .
 
@@ -96,6 +96,6 @@ v:withdrawn a skos:Concept ;
     skos:inScheme v: ;
     skos:broader v:no_decision ;
     skos:notation "withdrawn" ;
-    skos:prefLabel "Withdrawn by the requester"@en, "Deur die aansoeker teruggetrek"@af, "Retirado por el solicitante"@es, "Retiré par le demandeur"@fr, "Retirado pelo requerente"@pt, "Vom Antragsteller zurückgezogen"@de, "Ingetrokken door de aanvrager"@nl ;
+    skos:prefLabel "Withdrawn by the requester"@en, "Deur die aansoeker teruggetrek"@af, "Retirado por el solicitante"@es, "Retiré par le demandeur"@fr, "Retirado pelo requerente"@pt, "Vom Antragsteller zurückgezogen"@de, "Ingetrokken door de aanvrager"@nl, "سحبه مقدّم الطلب"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the decision record, as Heratio's ahg-decision-records keeps it; the notation is the code a decision system posts."@en ;
     skos:definition "The person withdrew the request before it was decided."@en .

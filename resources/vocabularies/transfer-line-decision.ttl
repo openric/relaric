@@ -18,20 +18,20 @@ v: a skos:ConceptScheme ;
 v:take a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Take on"@en, "Neem oor"@af, "Aceptar"@es, "Prendre en charge"@fr, "Aceitar"@pt, "Übernehmen"@de, "Overnemen"@nl ;
+    skos:prefLabel "Take on"@en, "Neem oor"@af, "Aceptar"@es, "Prendre en charge"@fr, "Aceitar"@pt, "Übernehmen"@de, "Overnemen"@nl, "قبول"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the transfer offer and its selection, as Heratio's ahg-transfer keeps it; the notation is the code used in the manifest and decision exchange format."@en ;
     skos:definition "The archive will take the item."@en .
 
 v:decline a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Do not take on"@en, "Moenie oorneem nie"@af, "No aceptar"@es, "Ne pas prendre en charge"@fr, "Não aceitar"@pt, "Nicht übernehmen"@de, "Niet overnemen"@nl ;
+    skos:prefLabel "Do not take on"@en, "Moenie oorneem nie"@af, "No aceptar"@es, "Ne pas prendre en charge"@fr, "Não aceitar"@pt, "Nicht übernehmen"@de, "Niet overnemen"@nl, "عدم قبول"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the transfer offer and its selection, as Heratio's ahg-transfer keeps it; the notation is the code used in the manifest and decision exchange format."@en ;
     skos:definition "The archive will not take the item; a reason is required and the item goes back to the department's disposal process."@en .
 
 v:query a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Query"@en, "Navraag"@af, "Consulta"@es, "Question"@fr, "Consulta"@pt, "Rückfrage"@de, "Vraag"@nl ;
+    skos:prefLabel "Query"@en, "Navraag"@af, "Consulta"@es, "Question"@fr, "Consulta"@pt, "Rückfrage"@de, "Vraag"@nl, "استعلام"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the transfer offer and its selection, as Heratio's ahg-transfer keeps it; the notation is the code used in the manifest and decision exchange format."@en ;
     skos:definition "The archive asks the department about the item before deciding."@en .

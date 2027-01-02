@@ -18,13 +18,13 @@ v: a skos:ConceptScheme ;
 v:oidc a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "OpenID Connect"@en, "OpenID Connect"@af, "OpenID Connect"@es, "OpenID Connect"@fr, "OpenID Connect"@pt, "OpenID Connect"@de, "OpenID Connect"@nl ;
+    skos:prefLabel "OpenID Connect"@en, "OpenID Connect"@af, "OpenID Connect"@es, "OpenID Connect"@fr, "OpenID Connect"@pt, "OpenID Connect"@de, "OpenID Connect"@nl, "OpenID Connect"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's sign-in settings."@en ;
     skos:definition "Microsoft Entra ID, Google Workspace, Keycloak and other OpenID Connect providers, by the authorisation code flow with PKCE."@en .
 
 v:saml a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "SAML 2.0"@en, "SAML 2.0"@af, "SAML 2.0"@es, "SAML 2.0"@fr, "SAML 2.0"@pt, "SAML 2.0"@de, "SAML 2.0"@nl ;
+    skos:prefLabel "SAML 2.0"@en, "SAML 2.0"@af, "SAML 2.0"@es, "SAML 2.0"@fr, "SAML 2.0"@pt, "SAML 2.0"@de, "SAML 2.0"@nl, "SAML 2.0"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's sign-in settings."@en ;
     skos:definition "A SAML 2.0 identity provider, such as the SAFIRE federation hub or a Shibboleth identity provider, by the web browser single sign-on profile."@en .

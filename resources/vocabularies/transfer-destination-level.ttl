@@ -18,20 +18,20 @@ v: a skos:ConceptScheme ;
 v:national a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "National archive"@en, "Nasionale argief"@af, "Archivo nacional"@es, "Archives nationales"@fr, "Arquivo nacional"@pt, "Nationalarchiv"@de, "Nationaal archief"@nl ;
+    skos:prefLabel "National archive"@en, "Nasionale argief"@af, "Archivo nacional"@es, "Archives nationales"@fr, "Arquivo nacional"@pt, "Nationalarchiv"@de, "Nationaal archief"@nl, "أرشيف وطني"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the transfer offer and its selection, as Heratio's ahg-transfer keeps it; the notation is the code used in the manifest and decision exchange format."@en ;
     skos:definition "A national archives service."@en .
 
 v:provincial a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Provincial or state archive"@en, "Provinsiale of staatsargief"@af, "Archivo provincial o estatal"@es, "Archives provinciales ou d'État"@fr, "Arquivo provincial ou estadual"@pt, "Provinz- oder Staatsarchiv"@de, "Provinciaal of staatsarchief"@nl ;
+    skos:prefLabel "Provincial or state archive"@en, "Provinsiale of staatsargief"@af, "Archivo provincial o estatal"@es, "Archives provinciales ou d'État"@fr, "Arquivo provincial ou estadual"@pt, "Provinz- oder Staatsarchiv"@de, "Provinciaal of staatsarchief"@nl, "أرشيف إقليمي أو ولاي"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the transfer offer and its selection, as Heratio's ahg-transfer keeps it; the notation is the code used in the manifest and decision exchange format."@en ;
     skos:definition "A provincial or state archives service."@en .
 
 v:other a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Other archive"@en, "Ander argief"@af, "Otro archivo"@es, "Autre service d'archives"@fr, "Outro arquivo"@pt, "Anderes Archiv"@de, "Ander archief"@nl ;
+    skos:prefLabel "Other archive"@en, "Ander argief"@af, "Otro archivo"@es, "Autre service d'archives"@fr, "Outro arquivo"@pt, "Anderes Archiv"@de, "Ander archief"@nl, "أرشيف آخر"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the transfer offer and its selection, as Heratio's ahg-transfer keeps it; the notation is the code used in the manifest and decision exchange format."@en ;
     skos:definition "Any other archive that receives transfers."@en .

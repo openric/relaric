@@ -102,13 +102,13 @@ v:note a skos:Concept ;
 v:referred a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Referred"@en, "Verwys"@af ;
+    skos:prefLabel "Referred"@en, "Verwys"@af, "مُحال"@ar ;
     skos:scopeNote "Not a RiC-O term: an event of the accession's intake (relaric#58)."@en ;
     skos:definition "It was referred to another repository."@en .
 
 v:withdrawn a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Withdrawn"@en, "Teruggetrek"@af ;
+    skos:prefLabel "Withdrawn"@en, "Teruggetrek"@af, "مسحوب"@ar ;
     skos:scopeNote "Not a RiC-O term: an event of the accession's intake (relaric#58)."@en ;
     skos:definition "The offer was withdrawn."@en .

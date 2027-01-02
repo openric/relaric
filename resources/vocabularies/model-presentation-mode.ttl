@@ -19,7 +19,7 @@ v:standard a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:notation "standard" ;
-    skos:prefLabel "Standard viewer"@en, "Gewone kyker"@af, "Visor estándar"@es, "Visionneuse standard"@fr, "Visualizador padrão"@pt, "Standardansicht"@de, "Standaardviewer"@nl ;
+    skos:prefLabel "Standard viewer"@en, "Gewone kyker"@af, "Visor estándar"@es, "Visionneuse standard"@fr, "Visualizador padrão"@pt, "Standardansicht"@de, "Standaardviewer"@nl, "عارض قياسي"@ar ;
     skos:scopeNote "Not a RiC-O term: how the viewer presents a 3D model, as Heratio's ahg-3d-model does (heratio#1856)."@en ;
     skos:definition "The model in its frame, as it has always been shown."@en .
 
@@ -27,7 +27,7 @@ v:float a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:notation "float" ;
-    skos:prefLabel "Floating above the page"@en, "Swewend bo die bladsy"@af, "Flotando sobre la página"@es, "Flottant au-dessus de la page"@fr, "A flutuar sobre a página"@pt, "Über der Seite schwebend"@de, "Zwevend boven de pagina"@nl ;
+    skos:prefLabel "Floating above the page"@en, "Swewend bo die bladsy"@af, "Flotando sobre la página"@es, "Flottant au-dessus de la page"@fr, "A flutuar sobre a página"@pt, "Über der Seite schwebend"@de, "Zwevend boven de pagina"@nl, "عائم فوق الصفحة"@ar ;
     skos:scopeNote "Not a RiC-O term: how the viewer presents a 3D model, as Heratio's ahg-3d-model does (heratio#1856)."@en ;
     skos:definition "No frame or background: the model rises and falls slowly and turns, with a shadow on the floor below it."@en .
 
@@ -35,6 +35,6 @@ v:scroll_in a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:notation "scroll_in" ;
-    skos:prefLabel "Scroll-in (comes forward as the reader scrolls)"@en, "Rol in (kom vorentoe soos die leser rol)"@af, "Al desplazarse (avanza mientras el lector se desplaza)"@es, "Au défilement (s'avance pendant que le lecteur fait défiler)"@fr, "Ao percorrer (avança enquanto o leitor percorre a página)"@pt, "Beim Scrollen (kommt beim Scrollen nach vorn)"@de, "Bij scrollen (komt naar voren terwijl de lezer scrolt)"@nl ;
+    skos:prefLabel "Scroll-in (comes forward as the reader scrolls)"@en, "Rol in (kom vorentoe soos die leser rol)"@af, "Al desplazarse (avanza mientras el lector se desplaza)"@es, "Au défilement (s'avance pendant que le lecteur fait défiler)"@fr, "Ao percorrer (avança enquanto o leitor percorre a página)"@pt, "Beim Scrollen (kommt beim Scrollen nach vorn)"@de, "Bij scrollen (komt naar voren terwijl de lezer scrolt)"@nl, "تمرير داخل الصفحة (يتقدّم مع تمرير القارئ)"@ar ;
     skos:scopeNote "Not a RiC-O term: how the viewer presents a 3D model, as Heratio's ahg-3d-model does (heratio#1856)."@en ;
     skos:definition "The model grows and comes forward as the reader scrolls to it, then settles."@en .

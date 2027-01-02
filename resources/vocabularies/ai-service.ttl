@@ -88,27 +88,27 @@ v:chatbot a skos:Concept ;
 v:reparative a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Suggesting revised wording"@en, "Stel hersiene bewoording voor"@af, "Sugerencia de redacción revisada"@es, "Suggestion de formulation révisée"@fr, "Sugestão de redação revista"@pt, "Vorschlag einer überarbeiteten Formulierung"@de, "Voorstel voor herziene formulering"@nl ;
+    skos:prefLabel "Suggesting revised wording"@en, "Stel hersiene bewoording voor"@af, "Sugerencia de redacción revisada"@es, "Suggestion de formulation révisée"@fr, "Sugestão de redação revista"@pt, "Vorschlag einer überarbeiteten Formulierung"@de, "Voorstel voor herziene formulering"@nl, "اقتراح صياغة منقحة"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with each call a model answered, in RelaRiC's chained and signed log of inferences, as Heratio's ahg-provenance-ai keeps them."@en ;
     skos:definition "A revision of wording a reparative description scan found, suggested only when a reviewer asks, and never applied without the reviewer (roadmap 2, #72)."@en .
 
 v:depth a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Estimating depth"@en, "Skatting van diepte"@af, "Estimación de profundidad"@es, "Estimation de la profondeur"@fr, "Estimativa de profundidade"@pt, "Schätzen der Tiefe"@de, "Schatten van diepte"@nl ;
+    skos:prefLabel "Estimating depth"@en, "Skatting van diepte"@af, "Estimación de profundidad"@es, "Estimation de la profondeur"@fr, "Estimativa de profundidade"@pt, "Schätzen der Tiefe"@de, "Schatten van diepte"@nl, "تقدير العمق"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with each call a model answered, in RelaRiC's chained and signed log of inferences, as Heratio's ahg-provenance-ai keeps them."@en ;
     skos:definition "A depth map computed from a photograph by a monocular depth model, for the depth pop-out view; a visual effect, never part of the original (openric/relaric#67, heratio#1857)."@en .
 
 v:tts a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Reading aloud"@en, "Voorlees"@af, "Lectura en voz alta"@es, "Lecture à voix haute"@fr, "Leitura em voz alta"@pt, "Vorlesen"@de, "Voorlezen"@nl ;
+    skos:prefLabel "Reading aloud"@en, "Voorlees"@af, "Lectura en voz alta"@es, "Lecture à voix haute"@fr, "Leitura em voz alta"@pt, "Vorlesen"@de, "Voorlezen"@nl, "قراءة بصوت عالٍ"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with each call a model answered, in RelaRiC's chained and signed log of inferences, as Heratio's ahg-provenance-ai keeps them."@en ;
     skos:definition "Speech synthesised by a neural voice from text the reader may see, for the Listen player; a machine voice, never a recording of a person (openric/relaric#62, heratio#1853)."@en .
 
 v:sparql a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Writing SPARQL queries"@en, "Skryf van SPARQL-navrae"@af, "Redacción de consultas SPARQL"@es, "Rédaction de requêtes SPARQL"@fr, "Escrita de consultas SPARQL"@pt, "Schreiben von SPARQL-Abfragen"@de, "Schrijven van SPARQL-query's"@nl ;
+    skos:prefLabel "Writing SPARQL queries"@en, "Skryf van SPARQL-navrae"@af, "Redacción de consultas SPARQL"@es, "Rédaction de requêtes SPARQL"@fr, "Escrita de consultas SPARQL"@pt, "Schreiben von SPARQL-Abfragen"@de, "Schrijven van SPARQL-query's"@nl, "كتابة استعلامات SPARQL"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with each call a model answered, in RelaRiC's chained and signed log of inferences, as Heratio's ahg-provenance-ai keeps them."@en ;
     skos:definition "A question in words written as a SPARQL query over the published RiC-O, which the person reads, may correct, and runs only if they choose; queries they corrected are kept for the institution as examples (openric/relaric#85)."@en .

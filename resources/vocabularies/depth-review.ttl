@@ -19,7 +19,7 @@ v:pending a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:notation "pending" ;
-    skos:prefLabel "Waiting for review"@en, "Wag op hersiening"@af, "Pendiente de revisión"@es, "En attente de relecture"@fr, "A aguardar revisão"@pt, "Wartet auf Prüfung"@de, "Wacht op beoordeling"@nl ;
+    skos:prefLabel "Waiting for review"@en, "Wag op hersiening"@af, "Pendiente de revisión"@es, "En attente de relecture"@fr, "A aguardar revisão"@pt, "Wartet auf Prüfung"@de, "Wacht op beoordeling"@nl, "في انتظار المراجعة"@ar ;
     skos:scopeNote "Not a RiC-O term: the state of a computed depth map of an image, as Heratio's ahg-depth has it (heratio#1857)."@en ;
     skos:definition "Made but not yet looked at; shown only where the institution does not ask for review."@en .
 
@@ -27,7 +27,7 @@ v:accepted a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:notation "accepted" ;
-    skos:prefLabel "Accepted"@en, "Aanvaar"@af, "Aceptada"@es, "Acceptée"@fr, "Aceite"@pt, "Angenommen"@de, "Geaccepteerd"@nl ;
+    skos:prefLabel "Accepted"@en, "Aanvaar"@af, "Aceptada"@es, "Acceptée"@fr, "Aceite"@pt, "Angenommen"@de, "Geaccepteerd"@nl, "مقبول"@ar ;
     skos:scopeNote "Not a RiC-O term: the state of a computed depth map of an image, as Heratio's ahg-depth has it (heratio#1857)."@en ;
     skos:definition "An archivist looked at the effect and allows it to be shown."@en .
 
@@ -35,6 +35,6 @@ v:switched-off a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:notation "switched-off" ;
-    skos:prefLabel "Switched off"@en, "Afgeskakel"@af, "Desactivada"@es, "Désactivée"@fr, "Desativada"@pt, "Ausgeschaltet"@de, "Uitgeschakeld"@nl ;
+    skos:prefLabel "Switched off"@en, "Afgeskakel"@af, "Desactivada"@es, "Désactivée"@fr, "Desativada"@pt, "Ausgeschaltet"@de, "Uitgeschakeld"@nl, "معطّل"@ar ;
     skos:scopeNote "Not a RiC-O term: the state of a computed depth map of an image, as Heratio's ahg-depth has it (heratio#1857)."@en ;
     skos:definition "An archivist switched the effect off for this image; no Depth view is offered."@en .

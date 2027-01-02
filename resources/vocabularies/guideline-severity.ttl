@@ -19,7 +19,7 @@ v:high a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:notation "high" ;
-    skos:prefLabel "High"@en, "Hoog"@af, "Alta"@es, "Élevée"@fr, "Alta"@pt, "Hoch"@de, "Hoog"@nl ;
+    skos:prefLabel "High"@en, "Hoog"@af, "Alta"@es, "Élevée"@fr, "Alta"@pt, "Hoch"@de, "Hoog"@nl, "مرتفع"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's guideline packs."@en ;
     skos:definition "A term that dehumanises or demeans; reviewers may blur it on screen until clicked."@en .
 
@@ -27,7 +27,7 @@ v:medium a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:notation "medium" ;
-    skos:prefLabel "Medium"@en, "Medium"@af, "Media"@es, "Moyenne"@fr, "Média"@pt, "Mittel"@de, "Gemiddeld"@nl ;
+    skos:prefLabel "Medium"@en, "Medium"@af, "Media"@es, "Moyenne"@fr, "Média"@pt, "Mittel"@de, "Gemiddeld"@nl, "متوسط"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's guideline packs."@en ;
     skos:definition "A term that is outdated or frames people or cultures unfairly."@en .
 
@@ -35,6 +35,6 @@ v:low a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:notation "low" ;
-    skos:prefLabel "Low"@en, "Laag"@af, "Baja"@es, "Faible"@fr, "Baixa"@pt, "Niedrig"@de, "Laag"@nl ;
+    skos:prefLabel "Low"@en, "Laag"@af, "Baja"@es, "Faible"@fr, "Baixa"@pt, "Niedrig"@de, "Laag"@nl, "منخفض"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's guideline packs."@en ;
     skos:definition "A term worth a second look, often fine in context."@en .

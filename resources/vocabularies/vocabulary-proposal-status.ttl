@@ -18,20 +18,20 @@ v: a skos:ConceptScheme ;
 v:pending a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Waiting for review"@en, "Wag op hersiening"@af, "Pendiente de revisión"@es, "En attente d'examen"@fr, "Aguardando revisão"@pt, "Wartet auf Prüfung"@de, "Wacht op beoordeling"@nl ;
+    skos:prefLabel "Waiting for review"@en, "Wag op hersiening"@af, "Pendiente de revisión"@es, "En attente d'examen"@fr, "Aguardando revisão"@pt, "Wartet auf Prüfung"@de, "Wacht op beoordeling"@nl, "في انتظار المراجعة"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with a community vocabulary (openric/relaric#63, after Heratio's ahg-term-taxonomy community vocabularies, heratio#1854); the notation is the code RelaRiC keeps."@en ;
     skos:definition "Proposed; not part of the vocabulary yet."@en .
 
 v:approved a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Approved"@en, "Goedgekeur"@af, "Aprobada"@es, "Approuvée"@fr, "Aprovada"@pt, "Genehmigt"@de, "Goedgekeurd"@nl ;
+    skos:prefLabel "Approved"@en, "Goedgekeur"@af, "Aprobada"@es, "Approuvée"@fr, "Aprovada"@pt, "Genehmigt"@de, "Goedgekeurd"@nl, "موافق عليه"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with a community vocabulary (openric/relaric#63, after Heratio's ahg-term-taxonomy community vocabularies, heratio#1854); the notation is the code RelaRiC keeps."@en ;
     skos:definition "Accepted and added to the vocabulary."@en .
 
 v:rejected a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Rejected"@en, "Afgekeur"@af, "Rechazada"@es, "Refusée"@fr, "Rejeitada"@pt, "Abgelehnt"@de, "Afgewezen"@nl ;
+    skos:prefLabel "Rejected"@en, "Afgekeur"@af, "Rechazada"@es, "Refusée"@fr, "Rejeitada"@pt, "Abgelehnt"@de, "Afgewezen"@nl, "مرفوض"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with a community vocabulary (openric/relaric#63, after Heratio's ahg-term-taxonomy community vocabularies, heratio#1854); the notation is the code RelaRiC keeps."@en ;
     skos:definition "Not added; the decision and its reason are kept."@en .

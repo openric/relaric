@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:term a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "New term"@en, "Nuwe term"@af, "Término nuevo"@es, "Nouveau terme"@fr, "Termo novo"@pt, "Neuer Begriff"@de, "Nieuwe term"@nl ;
+    skos:prefLabel "New term"@en, "Nuwe term"@af, "Término nuevo"@es, "Nouveau terme"@fr, "Termo novo"@pt, "Neuer Begriff"@de, "Nieuwe term"@nl, "مصطلح جديد"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with a community vocabulary (openric/relaric#63, after Heratio's ahg-term-taxonomy community vocabularies, heratio#1854); the notation is the code RelaRiC keeps."@en ;
     skos:definition "A new concept with its preferred label."@en .
 
 v:label a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Label"@en, "Etiket"@af, "Etiqueta"@es, "Libellé"@fr, "Rótulo"@pt, "Bezeichnung"@de, "Label"@nl ;
+    skos:prefLabel "Label"@en, "Etiket"@af, "Etiqueta"@es, "Libellé"@fr, "Rótulo"@pt, "Bezeichnung"@de, "Label"@nl, "ملصق تعريفي"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with a community vocabulary (openric/relaric#63, after Heratio's ahg-term-taxonomy community vocabularies, heratio#1854); the notation is the code RelaRiC keeps."@en ;
     skos:definition "A further label of a concept, in any language."@en .
 
 v:note a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Note"@en, "Nota"@af, "Nota"@es, "Note"@fr, "Nota"@pt, "Anmerkung"@de, "Notitie"@nl ;
+    skos:prefLabel "Note"@en, "Nota"@af, "Nota"@es, "Note"@fr, "Nota"@pt, "Anmerkung"@de, "Notitie"@nl, "ملاحظة"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with a community vocabulary (openric/relaric#63, after Heratio's ahg-term-taxonomy community vocabularies, heratio#1854); the notation is the code RelaRiC keeps."@en ;
     skos:definition "A scope note of a concept in one language."@en .
 
 v:mapping a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Mapping"@en, "Koppeling"@af, "Correspondencia"@es, "Alignement"@fr, "Mapeamento"@pt, "Zuordnung"@de, "Koppeling"@nl ;
+    skos:prefLabel "Mapping"@en, "Koppeling"@af, "Correspondencia"@es, "Alignement"@fr, "Mapeamento"@pt, "Zuordnung"@de, "Koppeling"@nl, "خريطة"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with a community vocabulary (openric/relaric#63, after Heratio's ahg-term-taxonomy community vocabularies, heratio#1854); the notation is the code RelaRiC keeps."@en ;
     skos:definition "A SKOS mapping from a concept to a standard heading or another vocabulary."@en .

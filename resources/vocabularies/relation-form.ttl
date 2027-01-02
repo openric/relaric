@@ -19,7 +19,7 @@ v:described a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:notation "described" ;
-    skos:prefLabel "Described relation"@en, "Beskryfde verhouding"@af, "Relación descrita"@es, "Relation décrite"@fr, "Relação descrita"@pt, "Beschriebene Beziehung"@de, "Beschreven relatie"@nl ;
+    skos:prefLabel "Described relation"@en, "Beskryfde verhouding"@af, "Relación descrita"@es, "Relation décrite"@fr, "Relação descrita"@pt, "Beschriebene Beziehung"@de, "Beschreven relatie"@nl, "علاقة موصوفة"@ar ;
     skos:scopeNote "Written as an instance of the rico:Relation subclass its relation type names, with rico:relationHasSource and rico:relationHasTarget, its dates, certainty, source, description, evidence and the agent's role; the direct property is written beside it when the relation is accepted and certain."@en ;
     skos:definition "The relation is an entity of its own, which can carry its dates, certainty, source, description, evidence and the agent's role."@en .
 
@@ -27,6 +27,6 @@ v:direct a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:notation "direct" ;
-    skos:prefLabel "Direct property"@en, "Direkte eienskap"@af, "Propiedad directa"@es, "Propriété directe"@fr, "Propriedade direta"@pt, "Direkte Eigenschaft"@de, "Directe eigenschap"@nl ;
+    skos:prefLabel "Direct property"@en, "Direkte eienskap"@af, "Propiedad directa"@es, "Propriété directe"@fr, "Propriedade direta"@pt, "Direkte Eigenschaft"@de, "Directe eigenschap"@nl, "خاصية مباشرة"@ar ;
     skos:scopeNote "Written as the RiC-O shortcut property its relation type names (such as rico:hasCreator), from the source to the target, and never as a rico:Relation node."@en ;
     skos:definition "The relation is a plain link from one entity to the other, with nothing said about it."@en .

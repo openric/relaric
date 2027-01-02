@@ -19,7 +19,7 @@ v:scale_forward a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:notation "scale_forward" ;
-    skos:prefLabel "Grow and come forward"@en, "Groei en kom vorentoe"@af, "Crecer y avanzar"@es, "Grandir et s'avancer"@fr, "Crescer e avançar"@pt, "Wachsen und nach vorn kommen"@de, "Groeien en naar voren komen"@nl ;
+    skos:prefLabel "Grow and come forward"@en, "Groei en kom vorentoe"@af, "Crecer y avanzar"@es, "Grandir et s'avancer"@fr, "Crescer e avançar"@pt, "Wachsen und nach vorn kommen"@de, "Groeien en naar voren komen"@nl, "نمو وتقدّم"@ar ;
     skos:scopeNote "Not a RiC-O term: how the viewer presents a 3D model, as Heratio's ahg-3d-model does (heratio#1856)."@en ;
     skos:definition "The model grows from smaller and comes forward."@en .
 
@@ -27,6 +27,6 @@ v:rise_forward a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
     skos:notation "rise_forward" ;
-    skos:prefLabel "Rise from below and come forward"@en, "Styg van onder en kom vorentoe"@af, "Subir desde abajo y avanzar"@es, "Monter du bas et s'avancer"@fr, "Subir de baixo e avançar"@pt, "Von unten aufsteigen und nach vorn kommen"@de, "Van onderen opstijgen en naar voren komen"@nl ;
+    skos:prefLabel "Rise from below and come forward"@en, "Styg van onder en kom vorentoe"@af, "Subir desde abajo y avanzar"@es, "Monter du bas et s'avancer"@fr, "Subir de baixo e avançar"@pt, "Von unten aufsteigen und nach vorn kommen"@de, "Van onderen opstijgen en naar voren komen"@nl, "نهوض من الأسفل وتقدّم"@ar ;
     skos:scopeNote "Not a RiC-O term: how the viewer presents a 3D model, as Heratio's ahg-3d-model does (heratio#1856)."@en ;
     skos:definition "The model rises from below the frame and comes forward."@en .

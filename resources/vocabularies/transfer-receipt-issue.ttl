@@ -18,20 +18,20 @@ v: a skos:ConceptScheme ;
 v:missing a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Selected but not received"@en, "Gekies maar nie ontvang nie"@af, "Seleccionado pero no recibido"@es, "Sélectionné mais non reçu"@fr, "Selecionado mas não recebido"@pt, "Ausgewählt, aber nicht eingegangen"@de, "Geselecteerd maar niet ontvangen"@nl ;
+    skos:prefLabel "Selected but not received"@en, "Gekies maar nie ontvang nie"@af, "Seleccionado pero no recibido"@es, "Sélectionné mais non reçu"@fr, "Selecionado mas não recebido"@pt, "Ausgewählt, aber nicht eingegangen"@de, "Geselecteerd maar niet ontvangen"@nl, "محدد لكن لم يُستلم"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the transfer offer and its selection, as Heratio's ahg-transfer keeps it; the notation is the code used in the manifest and decision exchange format."@en ;
     skos:definition "A line taken on is not in the package."@en .
 
 v:unexpected a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Received but not selected"@en, "Ontvang maar nie gekies nie"@af, "Recibido pero no seleccionado"@es, "Reçu mais non sélectionné"@fr, "Recebido mas não selecionado"@pt, "Eingegangen, aber nicht ausgewählt"@de, "Ontvangen maar niet geselecteerd"@nl ;
+    skos:prefLabel "Received but not selected"@en, "Ontvang maar nie gekies nie"@af, "Recibido pero no seleccionado"@es, "Reçu mais non sélectionné"@fr, "Recebido mas não selecionado"@pt, "Eingegangen, aber nicht ausgewählt"@de, "Ontvangen maar niet geselecteerd"@nl, "مُستلم لكن لم يُحدد"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the transfer offer and its selection, as Heratio's ahg-transfer keeps it; the notation is the code used in the manifest and decision exchange format."@en ;
     skos:definition "The package holds an item no line taken on names."@en .
 
 v:checksum a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Checksum failed"@en, "Kontrolesom het misluk"@af, "Suma de comprobación fallida"@es, "Somme de contrôle en échec"@fr, "Soma de verificação falhou"@pt, "Prüfsumme fehlgeschlagen"@de, "Controlegetal mislukt"@nl ;
+    skos:prefLabel "Checksum failed"@en, "Kontrolesom het misluk"@af, "Suma de comprobación fallida"@es, "Somme de contrôle en échec"@fr, "Soma de verificação falhou"@pt, "Prüfsumme fehlgeschlagen"@de, "Controlegetal mislukt"@nl, "فشل التحقق من التجزئة"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the transfer offer and its selection, as Heratio's ahg-transfer keeps it; the notation is the code used in the manifest and decision exchange format."@en ;
     skos:definition "The item arrived but its SHA-256 is not the one packaged."@en .
