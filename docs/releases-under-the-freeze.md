@@ -52,7 +52,7 @@ This page lists each RelaRiC release since 1.5.0 with its kind and, for a featur
 
 : RelaRiC releases from 1.5.0, their kind and approval
 
-The demonstration runs 1.15.2. This was read on 2 January 2027 from the read API's own version, and the conformance probe was run against it ([report](conformance/2027-01-02-v1.15.2.md)). From 1.10.18 to 1.14.0 every release was deployed; the scheduled Live check compares the running version with the latest release each time it runs, so this sentence is only as current as its date.
+The demonstration runs 1.15.3. This was read on 2 January 2027 from the read API's own version, and the conformance probe was run against it ([report](conformance/2027-01-02-v1.15.3.md)). From 1.10.18 to 1.14.0 every release was deployed; the scheduled Live check compares the running version with the latest release each time it runs, so this sentence is only as current as its date.
 
 **Reading a red Live check.** Each failing step names its cause. A 503 means the site is in maintenance mode: a deploy is running or stopped at a failed check, and the deploy log says which (29 December 2026, run 52422782724: the 1.10.17 deploy). "Still in English" lines name the page, the language and the words: the screen of a full interface language shows English (30 December 2026, run 52856359099: Indonesian field names on record and agent pages, released in 1.12.1 and fixed in 1.12.2 the next morning). A version line means the demonstration runs an older release than the latest; the redeploy is for whoever runs the host.
 
