@@ -65,7 +65,9 @@ class CrudTest extends TestCase
             ->assertSee(route('records.edit', [$this->fonds, 'language' => 'en']), false)->assertSee(route('deletion.confirm', ['records', $this->fonds->id]), false);
         $this->actingAs($this->administrator)->get('/repositories')->assertSee(route('deletion.confirm', ['repositories', $this->holder->id]), false);
         $this->actingAs($this->administrator)->get("/records/{$this->fonds->id}")->assertSee('Edit description')->assertSee(route('deletion.confirm', ['records', $this->file->id]), false)
-            ->assertSee('edit or remove');
+            ->assertSee('edit or remove')
+            // Only the name is marked with its language; its type and state are in the interface's (#86).
+            ->assertSee('<span lang="en">Riverside Parish Council records</span> (en, ', false)->assertDontSee('<small lang="en">', false);
         // A contributor edits but does not delete descriptions.
         $this->actingAs($this->contributor)->get('/records')->assertSee(route('records.edit', [$this->fonds, 'language' => 'en']), false)
             ->assertDontSee(route('deletion.confirm', ['records', $this->fonds->id]), false);

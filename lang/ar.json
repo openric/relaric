@@ -2470,7 +2470,7 @@
     "Add a policy": "أضف سياسة",
     "What a description must have before it is published. A blocker refuses publishing; a warning lets it go ahead with a warning. Someone who manages workflows may publish anyway, which the audit log records.": "ما يجب أن يتضمنه الوصف قبل نشره. الحاجز يمنع النشر؛ أما التحذير فيسمح بالمضي قدمًا مع تحذير. قد يقوم شخص يدير سير العمل بالنشر على أي حال، ويسجل سجل التدقيق ذلك.",
     "A description is published only once a workflow for it is approved": "لا يُنشر الوصف إلا بعد الموافقة على سير العمل الخاص به",
-    "off": "الغاء",
+    "off": "متوقف",
     "Add a rule": "أضف قاعدة",
     "Not published: :reasons.": "غير منشور: :reasons.",
     "Warnings: :warnings.": "التحذيرات: :warnings.",
