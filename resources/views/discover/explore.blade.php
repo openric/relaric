@@ -48,7 +48,31 @@
         <p id="explore-status" aria-live="polite" class="meta"></p>
         <div id="explore-results"></div>
         <p class="meta">{!! __('Sparnatural writes the SPARQL query; the same query can be sent to :url.', ['url' => '<code>'.e(route('sparql')).'</code>']) !!}</p>
-        <script src="{{ asset('vendor/sparnatural/14.0.0/sparnatural.js') }}"></script>
+        @if(! in_array(app()->getLocale(), ['en', 'fr'], true))
+        {{-- Sparnatural carries its own wording in English and French only; in any other language it takes these (#90, 2 January 2027; the patch is in vendor/sparnatural/14.0.0/PATCHES.md). --}}
+        @php
+            $sparnaturalLabels = [
+            'Where' => __('Where'), 'Find' => __('Find'), 'Select' => __('Select'), 'And' => __('And'), 'That' => __('where...'), 'Search' => __('Search'),
+            'Submit.tooltip' => __('Launch the search'), 'Reset.tooltip' => __('Reset the search'), 'Reset' => __('Reset'),
+            'TimeWidgetDateFrom' => __('from'), 'TimeWidgetDateTo' => __('to'), 'LabelDateFrom' => __('from'), 'LabelDateTo' => __('to'),
+            'DisplayValueDateFrom' => __('From'), 'DisplayValueDateTo' => __('Until'), 'LangCodeTimeDate' => str_replace('_', '-', app()->getLocale()),
+            'TimeWidgetDateHelp' => e(__('Give the start and end dates, or only one of them, such as from 01/05/1900 to 15/05/1900.')).'<br/>'.e(__('To search for a single year, give the same year as start and end.')),
+            'TimeWidgetYearHelp' => e(__('Give the start and end years, or only one of them, such as from 1900 to 1920.')).'<br/>'.e(__('To search for a single year, give the same year as start and end.')),
+            'ButtonAdd' => __('Add'), 'ListWidgetSelectValue' => __('Select a value...'), 'ListWidgetNoItem' => __('No value found.'), 'NoResults' => __('No results'),
+            'StartClassTemporaryLabel' => __('Search for resources'), 'ObjectPropertyTemporaryLabel' => __('related to'),
+            'labelOptionOptional' => __('Optional'), 'labelOptionNotExists' => __('Not exists'), 'labelOrderSort' => __('Sort'), 'SelectAllValues' => __('Any'),
+            'Or' => __('or'), 'Range' => __('between'), 'SwitchVariablesNames' => __('Show column names'), 'true' => __('True'), 'false' => __('False'),
+            'exists' => __('Exists'), 'notExists' => __('Does not exist'), 'TreeWidgetNoData' => __('No data could be found.'), 'TreeWidgetDelete' => __('Clear selection'),
+            'TreeWidgetSelect' => __('Select'), 'MapWidgetOpenMap' => __('Open map'), 'MapWidgetCloseMap' => __('Close map'), 'MapWidgetValidate' => __('Use this search area'),
+            'AutocompleteSpinner_3Chars' => __('Type at least 3 characters'), 'AutocompleteSpinner_Searching' => __('Searching...'), 'AutocompleteSpinner_NoResults' => __('No results found'),
+            'NumberLabelBetween' => __('between'), 'NumberLabelAnd' => __('and'), 'NumberLabelHigherThan' => __('greater than'), 'NumberLabelLowerThan' => __('lower than'),
+            'AggrLabelNone' => __('No aggregation'), 'AggrLabelCount' => __('count'), 'AggrLabelGroupConcat' => __('concatenate'), 'AggrLabelMax' => __('max'), 'AggrLabelMin' => __('min'),
+            'AggrLabelSample' => __('sample'), 'AggrLabelSum' => __('sum'), 'AggrLabelAvg' => __('average'), 'AggrLabelSeeMore' => __('View more'), 'AggrLabelSeeLess' => __('View less'),
+            ];
+        @endphp
+        <script nonce="{{ \Illuminate\Support\Facades\Vite::cspNonce() }}">window.RelaricSparnaturalLabels = @json($sparnaturalLabels)</script>
+        @endif
+        <script src="{{ asset('vendor/sparnatural/14.0.0/sparnatural.js') }}?v=relaric-1"></script>
         <script nonce="{{ \Illuminate\Support\Facades\Vite::cspNonce() }}">
             // Each query Sparnatural builds is sent to the endpoint and its answer shown as a table of names that link.
             (function () {

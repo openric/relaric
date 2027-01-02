@@ -14,6 +14,13 @@
  *   - show_rotation        toolbar rotation button visibility (future)
  *   - enable_annotations   Mirador annotation panel visibility
  */
+// RelaRiC: the viewer's own wording in the interface language, from window.RelaricViewerLabels that the page sets with
+// its translated strings; English where a string is not given (#90, 2 January 2027).
+function relaricViewerLabel(s) {
+    var m = window.RelaricViewerLabels;
+    return (m && m[s]) || s;
+}
+
 function initIiifViewer(viewerId, imageUrl, title, initialMode, viewerObjects) {
     var cfg = (window.AHG_IIIF && typeof window.AHG_IIIF === 'object') ? window.AHG_IIIF : {};
     // Master kill-switch. When the operator disables IIIF, fall back to a
@@ -206,8 +213,8 @@ function initIiifViewer(viewerId, imageUrl, title, initialMode, viewerObjects) {
         var btn = document.createElement('button');
         btn.type = 'button';
         btn.id = 'btn-loupe-' + vid;
-        btn.title = 'Toggle magnifier';
-        btn.setAttribute('aria-label', 'Toggle magnifier');
+        btn.title = relaricViewerLabel('Toggle magnifier');
+        btn.setAttribute('aria-label', relaricViewerLabel('Toggle magnifier'));
         btn.className = 'osd-loupe-toggle';
         btn.innerHTML = '<i class="bi bi-search"></i>';
         // Style the button to match the existing filter toggle (top-right
@@ -242,26 +249,26 @@ function initIiifViewer(viewerId, imageUrl, title, initialMode, viewerObjects) {
         bar.id = 'osd-filters-' + vid;
         bar.className = 'osd-filter-toolbar';
         bar.innerHTML =
-            '<button type="button" class="osd-filter-toggle" title="Image filters" aria-label="Image filters">' +
+            '<button type="button" class="osd-filter-toggle" title="' + relaricViewerLabel('Image filters') + '" aria-label="' + relaricViewerLabel('Image filters') + '">' +
                 '<i class="fas fa-sliders-h"></i>' +
             '</button>' +
             '<div class="osd-filter-panel" hidden>' +
-                '<label>Brightness <span class="osd-filter-val" data-for="brightness">0</span>' +
+                '<label>' + relaricViewerLabel('Brightness') + ' <span class="osd-filter-val" data-for="brightness">0</span>' +
                     '<input type="range" data-filter="brightness" min="-100" max="100" value="0" step="1">' +
                 '</label>' +
-                '<label>Contrast <span class="osd-filter-val" data-for="contrast">0</span>' +
+                '<label>' + relaricViewerLabel('Contrast') + ' <span class="osd-filter-val" data-for="contrast">0</span>' +
                     '<input type="range" data-filter="contrast" min="-50" max="50" value="0" step="1">' +
                 '</label>' +
                 '<label class="osd-filter-check">' +
-                    '<input type="checkbox" data-filter="greyscale"> Greyscale' +
+                    '<input type="checkbox" data-filter="greyscale"> ' + relaricViewerLabel('Greyscale') +
                 '</label>' +
                 '<label class="osd-filter-check">' +
-                    '<input type="checkbox" data-filter="invert"> Invert' +
+                    '<input type="checkbox" data-filter="invert"> ' + relaricViewerLabel('Invert') +
                 '</label>' +
-                '<label>Threshold <span class="osd-filter-val" data-for="threshold">off</span>' +
+                '<label>' + relaricViewerLabel('Threshold') + ' <span class="osd-filter-val" data-for="threshold">' + relaricViewerLabel('off') + '</span>' +
                     '<input type="range" data-filter="threshold" min="0" max="255" value="0" step="1">' +
                 '</label>' +
-                '<button type="button" class="osd-filter-reset">Reset</button>' +
+                '<button type="button" class="osd-filter-reset">' + relaricViewerLabel('Reset') + '</button>' +
             '</div>';
         osdEl.appendChild(bar);
 
@@ -290,7 +297,7 @@ function initIiifViewer(viewerId, imageUrl, title, initialMode, viewerObjects) {
 
             bar.querySelector('[data-for=brightness]').textContent = brightness;
             bar.querySelector('[data-for=contrast]').textContent = contrastRaw;
-            bar.querySelector('[data-for=threshold]').textContent = threshold > 0 ? threshold : 'off';
+            bar.querySelector('[data-for=threshold]').textContent = threshold > 0 ? threshold : relaricViewerLabel('off');
 
             var processors = [];
             if (greyscale) processors.push(OpenSeadragon.Filters.GREYSCALE());

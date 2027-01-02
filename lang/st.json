@@ -1372,5 +1372,12 @@
     "Language code": "Khoutu ea puo",
     "Dismissed": "Ho lahloa",
     "Imported": "Ho tlisoa",
-    "Translated": "E fetotsoe puong e 'ngoe"
+    "Translated": "E fetotsoe puong e 'ngoe",
+    "Select": "Kgetha",
+    "And": "Le",
+    "Reset": "Seta botjha",
+    "No results": "Ha ho diphetho",
+    "Clear selection": "Khetho e hlakileng",
+    "No results found": "Ha ho diphetho tse fumanweng",
+    "Threshold": "Tekanyo ea ho qetela"
 }

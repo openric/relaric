@@ -1371,5 +1371,12 @@
     "Language code": "Khoutu ya puo",
     "Dismissed": "Go Latlhelwa",
     "Imported": "Go Tsentshediwa Kwa Nageng",
-    "Translated": "E fetolelwa"
+    "Translated": "E fetolelwa",
+    "Select": "Tlhopha",
+    "And": "Le",
+    "Reset": "Seta botjha",
+    "No results": "Ha ho diphetho",
+    "Clear selection": "Go tlhopha sentle",
+    "No results found": "Ha ho diphetho tse fumanweng",
+    "Threshold": "Tseno"
 }

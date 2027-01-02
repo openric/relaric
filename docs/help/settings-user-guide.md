@@ -33,6 +33,8 @@ For a home page of your own design, make a landing page the default; see [Landin
 
 **Arabic** (from 1 January 2027) is shown right to left: the menus, fields and areas open from the right, while code, web addresses and RiC terms stay left to right. All but eight of its interface strings are translated: a fifth by people (AtoM's and Heratio's Arabic) and the rest by machine, which an Arabic-speaking archivist has not yet read. An English title or any string not yet translated keeps its own word order.
 
+In every language the image viewer's adjust panel (brightness, contrast, greyscale, invert, threshold) and the graph explorer's builder follow the interface language. Definitions from the bundled vocabularies, such as the help under a field or the meaning of an availability, are written in English only so far: on a screen in another language they are shown in English and marked as English, so a screen reader reads them as English.
+
 Several interface languages were filled in part by a model and checked automatically for English left on screen and for words in the wrong script, but not yet read by a person. Korean, Indonesian and Greek are among them. Report a wrong word to your RelaRiC administrator.
 
 Each person's own choice is kept with their account, under **Profile**, **Your language**: RelaRiC opens in it whenever they sign in, on any device.

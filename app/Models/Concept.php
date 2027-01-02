@@ -167,6 +167,23 @@ class Concept extends Model
     }
 
     /**
+     * Its definition in the first of these languages that has one, as the label row, so the page can mark its language:
+     * the bundled vocabularies define in English only, and an English definition on a screen in another language is read
+     * out as English when it says so (#90, 2 January 2027).
+     */
+    public function definitionIn(array $languages): ?ConceptLabel
+    {
+        $labels = $this->labels->filter(fn (ConceptLabel $label) => filled($label->definition))->keyBy('language');
+        foreach ($languages as $language) {
+            if (isset($labels[$language])) {
+                return $labels[$language];
+            }
+        }
+
+        return null;
+    }
+
+    /**
      * The RiC-O (or OpenRiC extension) term what this concept stands for is kept or exported as,
      * such as rico:scopeAndContent, from the scope note of a Workspace vocabulary: the term after
      * "exported as" or "kept as", else the first term named. Null when the note names none.

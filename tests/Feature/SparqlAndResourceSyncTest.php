@@ -242,6 +242,11 @@ class SparqlAndResourceSyncTest extends TestCase
         // Sparnatural matches language tags in lower case; given pt-BR it showed the class names (28 December 2026).
         Institution::query()->update(['interface_languages' => json_encode(['en', 'pt-BR'])]);
         $this->get('/discover/explore?lang=pt-BR')->assertOk()->assertSee('lang="pt-br"', false)->assertDontSee('lang="pt-BR" distinct', false);
+        // Sparnatural carries its own wording in English and French only; in another language the page gives it the
+        // translated wording, through the one line RelaRiC changes in its build (#90).
+        $this->get('/discover/explore?lang=pt-BR')->assertSee('window.RelaricSparnaturalLabels', false)->assertSee('"StartClassTemporaryLabel":', false);
+        $this->get('/discover/explore?lang=en')->assertDontSee('window.RelaricSparnaturalLabels', false);
+        $this->assertStringContainsString('window.RelaricSparnaturalLabels;t?', (string) file_get_contents(public_path('vendor/sparnatural/14.0.0/sparnatural.js')));
         $this->get(route('discover.home'))->assertSee(route('discover.explore'), false);
         config(['workspace.sparql.url' => '']);
         $this->post('/sparql', ['query' => 'ASK { ?s ?p ?o }'])->assertStatus(503);

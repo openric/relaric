@@ -1401,5 +1401,12 @@
     "Language code": "Ikhowudi yolwimi",
     "Dismissed": "Ukugxothwa",
     "Imported": "Ukungeniswa",
-    "Translated": "Uguqulelwe"
+    "Translated": "Uguqulelwe",
+    "Select": "Khetha",
+    "And": "Kunye",
+    "Reset": "Setha kabusha",
+    "No results": "Akukho iziphumo",
+    "Clear selection": "Ukukhetha ngokucacileyo",
+    "No results found": "Akukho iziphumo etholakele",
+    "Threshold": "Umda"
 }

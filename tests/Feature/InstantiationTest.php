@@ -208,6 +208,12 @@ class InstantiationTest extends TestCase
             'pdfjs/3.11.174/pdf.worker.min.js', 'plyr/plyr.svg', 'wavesurfer/wavesurfer.min.js', 'three/0.160.0/three.module.js', 'three/0.160.0/addons/loaders/STLLoader.js', 'viewers/README.md'] as $vendored) {
             $this->assertFileExists(public_path("vendor/$vendored"));
         }
+        // The viewer's own wording comes from the page in the interface language, and a definition the vocabulary gives
+        // in English only is marked as English (#90).
+        $this->institution->update(['interface_languages' => ['en', 'af']]);
+        $this->actingAs($this->editor)->get("/records/{$this->item->id}?lang=af")->assertSee('window.RelaricViewerLabels', false)->assertSee('"Brightness":"Helderheid"', false);
+        $this->actingAs($this->editor)->get('/instantiations/'.Instantiation::query()->latest('created_at')->value('id').'?lang=af')
+            ->assertSee('<span lang="en">Delivered as the permissions allow.</span>', false);
     }
 
     public function test_the_copies_command_makes_copies_a_master_kept_without_them_has_and_only_once(): void

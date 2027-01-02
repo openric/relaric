@@ -1404,5 +1404,12 @@
     "Language code": "Ikhodi yolimi",
     "Dismissed": "Ukuqedwa",
     "Imported": "Izimpahla ezithunyelwe",
-    "Translated": "Kuguqulelwe"
+    "Translated": "Kuguqulelwe",
+    "Select": "Khetha",
+    "And": "Futhi",
+    "Reset": "Setha kabusha",
+    "No results": "Ayikho imiphumela",
+    "Clear selection": "Ukukhetha Okucacile",
+    "No results found": "Ayikho imiphumela etholakele",
+    "Threshold": "Umthamo"
 }

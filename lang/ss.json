@@ -1391,5 +1391,12 @@
     "Language code": "Ikhodi yelulwimi",
     "Dismissed": "Kucoshwa",
     "Imported": "Kuhanjiswa",
-    "Translated": "Lugcwele"
+    "Translated": "Lugcwele",
+    "Select": "Khetsa",
+    "And": "Futhi",
+    "Reset": "Setha kabusha",
+    "No results": "Ayikho imiphumela",
+    "Clear selection": "Kukhetsa lokucacile",
+    "No results found": "Ayikho imiphumela etfolakele",
+    "Threshold": "Umkhawulo"
 }
