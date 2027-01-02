@@ -18,20 +18,20 @@ v: a skos:ConceptScheme ;
 v:retraction a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Retraction"@en, "Terugtrekking"@af, "Retractación"@es, "Rétractation"@fr, "Retratação"@pt, "Widerruf"@de, "Intrekking"@nl, "Penarikan kembali"@id, "Απόσυρση"@el, "철회"@ko ;
+    skos:prefLabel "Retraction"@en, "Terugtrekking"@af, "Retractación"@es, "Rétractation"@fr, "Retratação"@pt, "Widerruf"@de, "Intrekking"@nl, "Penarikan kembali"@id, "Απόσυρση"@el, "철회"@ko, "تراجع"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "The work is retracted."@en .
 
 v:update a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Update"@en, "Bywerking"@af, "Actualización"@es, "Mise à jour"@fr, "Atualização"@pt, "Aktualisierung"@de, "Update"@nl, "Perbarui"@id, "Ενημέρωση"@el, "갱신"@ko ;
+    skos:prefLabel "Update"@en, "Bywerking"@af, "Actualización"@es, "Mise à jour"@fr, "Atualização"@pt, "Aktualisierung"@de, "Update"@nl, "Perbarui"@id, "Ενημέρωση"@el, "갱신"@ko, "تحديث"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A correction, erratum or new version."@en .
 
 v:new-related a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "New related work"@en, "Nuwe verwante werk"@af, "Nuevo trabajo relacionado"@es, "Nouvelle œuvre associée"@fr, "Nova obra relacionada"@pt, "Neues verwandtes Werk"@de, "Nieuw gerelateerd werk"@nl, "Karya terkait baru"@id, "Νέα συσχετιζόμενη εργασία"@el, "새 관련 작업"@ko ;
+    skos:prefLabel "New related work"@en, "Nuwe verwante werk"@af, "Nuevo trabajo relacionado"@es, "Nouvelle œuvre associée"@fr, "Nova obra relacionada"@pt, "Neues verwandtes Werk"@de, "Nieuw gerelateerd werk"@nl, "Karya terkait baru"@id, "Νέα συσχετιζόμενη εργασία"@el, "새 관련 작업"@ko, "عمل ذو صلة جديد"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A new work related to it."@en .

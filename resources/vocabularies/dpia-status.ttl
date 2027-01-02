@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:draft a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Draft"@en, "Konsep"@af, "Borrador"@es, "Ébauche"@fr, "Preliminar"@pt, "Entwurf"@de, "Concept"@nl, "Draf"@id, "Πρόχειρο"@el, "초안"@ko ;
+    skos:prefLabel "Draft"@en, "Konsep"@af, "Borrador"@es, "Ébauche"@fr, "Preliminar"@pt, "Entwurf"@de, "Concept"@nl, "Draf"@id, "Πρόχειρο"@el, "초안"@ko, "مسودة"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "Being written."@en .
 
 v:in-review a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "In review"@en, "In hersiening"@af, "En revisión"@es, "En cours de révision"@fr, "Em revisão"@pt, "In Prüfung"@de, "In beoordeling"@nl, "Dalam peninjauan"@id, "Υπό αξιολόγηση"@el, "검토 중"@ko ;
+    skos:prefLabel "In review"@en, "In hersiening"@af, "En revisión"@es, "En cours de révision"@fr, "Em revisão"@pt, "In Prüfung"@de, "In beoordeling"@nl, "Dalam peninjauan"@id, "Υπό αξιολόγηση"@el, "검토 중"@ko, "قيد المراجعة"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "With the Information Officer."@en .
 
 v:signed-off a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Signed off"@en, "Afgeteken"@af, "Aprobado"@es, "Approuvé"@fr, "Aprovado"@pt, "Abgenommen"@de, "Goedgekeurd"@nl, "Disetujui"@id, "Εγκρίθηκε"@el, "승인 완료"@ko ;
+    skos:prefLabel "Signed off"@en, "Afgeteken"@af, "Aprobado"@es, "Approuvé"@fr, "Aprovado"@pt, "Abgenommen"@de, "Goedgekeurd"@nl, "Disetujui"@id, "Εγκρίθηκε"@el, "승인 완료"@ko, "معتمد"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "Signed off; the processing may go ahead under its measures."@en .
 
 v:archived a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Archived"@en, "Geargiveer"@af, "Archivado"@es, "Archivé"@fr, "Arquivado"@pt, "Archiviert"@de, "Gearchiveerd"@nl, "Diarsipkan"@id, "Αρχειοθετήθηκε"@el, "보관됨"@ko ;
+    skos:prefLabel "Archived"@en, "Geargiveer"@af, "Archivado"@es, "Archivé"@fr, "Arquivado"@pt, "Archiviert"@de, "Gearchiveerd"@nl, "Diarsipkan"@id, "Αρχειοθετήθηκε"@el, "보관됨"@ko, "مؤرشف"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's privacy registers, as Heratio's ahg-privacy keeps it."@en ;
     skos:definition "No longer current."@en .

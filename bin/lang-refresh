@@ -30,6 +30,20 @@ def keeps_placeholders(src, tgt):
     return all(p in tgt for p in PH.findall(src))
 
 
+# Languages whose plural rule in Laravel is not the two-form one. Laravel picks Arabic's form by six cases (0, 1, 2,
+# 3-10, 11-99, the rest), so a plain "singular|plural" showed the plural for one and the singular for two or more
+# (2 January 2027). Such a string is written with explicit conditions instead, which Laravel reads before its rule.
+# A language with the same trouble, added later, belongs here.
+MANY_FORMS = {'ar'}
+
+
+def explicit_plural(lang, value):
+    if lang not in MANY_FORMS or not isinstance(value, str) or value.count('|') != 1 or re.match(r'\s*[{\[]', value):
+        return value
+    one, other = value.split('|')
+    return '{1} ' + one.strip() + '|[0,*] ' + other.strip()
+
+
 def psis(lang):
     """Every translated XLIFF unit of PSIS for the language, the core's before the plugins'."""
     lang = lang.replace('-', '_')  # AtoM names a regional language pt_BR, not pt-BR (read under the wrong name until 31 December 2026)
@@ -78,6 +92,8 @@ for path in sorted(glob.glob(f'{ROOT}/lang/*.json')):
     old = json.loads(raw)
     track_path = f'{ROOT}/governance/translations/{lang}-machine.json'
     machine = json.load(open(track_path, encoding='utf-8')) if os.path.exists(track_path) else {}
+    machine = {k: explicit_plural(lang, v) for k, v in machine.items()}
+    old_plural = {k: explicit_plural(lang, v) for k, v in old.items()}
     p, h = psis(lang), heratio(lang)
     new, count = {}, [0, 0, 0]
     # The ICA's own names for RiC's terms, where it publishes them in the language, stand before AtoM's.
@@ -87,7 +103,7 @@ for path in sorted(glob.glob(f'{ROOT}/lang/*.json')):
     for k in english:
         if k in ica:
             new[k] = ica[k]; count[2] += 1
-        elif k in machine and old.get(k) == machine[k] and (k not in p or (lang, k) in WRONG):
+        elif k in machine and old_plural.get(k) == machine[k] and (k not in p or (lang, k) in WRONG):
             # Made with the archive's glossary, and read over; much of Heratio's own was made by machine without one.
             new[k] = old[k]; count[2] += 1
         elif k in p and keeps_placeholders(k, p[k]) and (lang, k) not in WRONG:
@@ -96,6 +112,7 @@ for path in sorted(glob.glob(f'{ROOT}/lang/*.json')):
             new[k] = DASH.sub('-', h[k]); count[1] += 1
         elif k in old and not MARKUP.search(old[k]):
             new[k] = old[k]; count[2] += 1
+    new = {k: explicit_plural(lang, v) for k, v in new.items()}
     # A machine string a person has since translated, or one no longer in the English, leaves the machine list.
     still = {k: v for k, v in machine.items() if new.get(k) == v}
     print(f'{lang:8} {len(old):6} {len(new):6} {count[0]:5} {count[1]:8} {count[2]:5} {len(still):8}')

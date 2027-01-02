@@ -18,71 +18,71 @@ v: a skos:ConceptScheme ;
 v:collection a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Collection"@en, "Versameling"@af, "Colección"@es, "Collection"@fr, "Coleção"@pt, "Sammlung"@de, "Collectie"@nl, "Koleksi"@id, "Συλλογή"@el, "모음"@ko ;
+    skos:prefLabel "Collection"@en, "Versameling"@af, "Colección"@es, "Collection"@fr, "Coleção"@pt, "Sammlung"@de, "Collectie"@nl, "Koleksi"@id, "Συλλογή"@el, "모음"@ko, "مجموعة"@ar ;
     skos:scopeNote "Exported as dc:type, by its label; not exported in RiC, which keeps no such list."@en .
 
 v:dataset a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Dataset"@en, "Datastel"@af, "Conjunto de datos"@es, "Jeu de données"@fr, "Conjunto de dados"@pt, "Datensatz"@de, "Dataset"@nl, "Dataset"@id, "Σύνολο δεδομένων"@el, "데이터셋"@ko ;
+    skos:prefLabel "Dataset"@en, "Datastel"@af, "Conjunto de datos"@es, "Jeu de données"@fr, "Conjunto de dados"@pt, "Datensatz"@de, "Dataset"@nl, "Dataset"@id, "Σύνολο δεδομένων"@el, "데이터셋"@ko, "مجموعة بيانات"@ar ;
     skos:scopeNote "Exported as dc:type, by its label; not exported in RiC, which keeps no such list."@en .
 
 v:event a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Event"@en, "Gebeurtenis"@af, "Evento"@es, "Événement"@fr, "Evento"@pt, "Ereignis"@de, "Gebeurtenis"@nl, "Peristiwa"@id, "Συμβάν"@el, "이벤트"@ko ;
+    skos:prefLabel "Event"@en, "Gebeurtenis"@af, "Evento"@es, "Événement"@fr, "Evento"@pt, "Ereignis"@de, "Gebeurtenis"@nl, "Peristiwa"@id, "Συμβάν"@el, "이벤트"@ko, "حدث"@ar ;
     skos:scopeNote "Exported as dc:type, by its label; not exported in RiC, which keeps no such list."@en .
 
 v:image a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Image"@en, "Beeld"@af, "Imagen"@es, "Image"@fr, "Imagem"@pt, "Bild"@de, "Beeld"@nl, "Gambar"@id, "Εικόνα"@el, "이미지"@ko ;
+    skos:prefLabel "Image"@en, "Beeld"@af, "Imagen"@es, "Image"@fr, "Imagem"@pt, "Bild"@de, "Beeld"@nl, "Gambar"@id, "Εικόνα"@el, "이미지"@ko, "صورة"@ar ;
     skos:scopeNote "Exported as dc:type, by its label; not exported in RiC, which keeps no such list."@en .
 
 v:interactive-resource a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Interactive resource"@en, "Interaktiewe hulpbron"@af, "Recurso interactivo"@es, "Ressource interactive"@fr, "Recurso interativo"@pt, "Interaktive Ressource"@de, "Interactieve bron"@nl, "Sumber daya interaktif"@id, "Διαδραστικός πόρος"@el, "인터랙티브 리소스"@ko ;
+    skos:prefLabel "Interactive resource"@en, "Interaktiewe hulpbron"@af, "Recurso interactivo"@es, "Ressource interactive"@fr, "Recurso interativo"@pt, "Interaktive Ressource"@de, "Interactieve bron"@nl, "Sumber daya interaktif"@id, "Διαδραστικός πόρος"@el, "인터랙티브 리소스"@ko, "مورد تفاعلي"@ar ;
     skos:scopeNote "Exported as dc:type, by its label; not exported in RiC, which keeps no such list."@en .
 
 v:moving-image a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Moving image"@en, "Bewegende beeld"@af, "Imagen en movimiento"@es, "Image animée"@fr, "Imagem em movimento"@pt, "Standbild"@de, "Beeld en geluid"@nl, "Gambar bergerak"@id, "Κινούμενη εικόνα"@el, "움직이는 영상"@ko ;
+    skos:prefLabel "Moving image"@en, "Bewegende beeld"@af, "Imagen en movimiento"@es, "Image animée"@fr, "Imagem em movimento"@pt, "Standbild"@de, "Beeld en geluid"@nl, "Gambar bergerak"@id, "Κινούμενη εικόνα"@el, "움직이는 영상"@ko, "صورة متحركة"@ar ;
     skos:scopeNote "Exported as dc:type, by its label; not exported in RiC, which keeps no such list."@en .
 
 v:physical-object a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Physical object"@en, "Fisiese voorwerp"@af, "Objeto físico"@es, "Objet physique"@fr, "Objeto físico"@pt, "Physisches Objekt"@de, "Fysiek object"@nl, "Objek fisik"@id, "Υλικό αντικείμενο"@el, "실물"@ko ;
+    skos:prefLabel "Physical object"@en, "Fisiese voorwerp"@af, "Objeto físico"@es, "Objet physique"@fr, "Objeto físico"@pt, "Physisches Objekt"@de, "Fysiek object"@nl, "Objek fisik"@id, "Υλικό αντικείμενο"@el, "실물"@ko, "جسم مادي"@ar ;
     skos:scopeNote "Exported as dc:type, by its label; not exported in RiC, which keeps no such list."@en .
 
 v:service a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Service"@en, "Diens"@af, "Servicio"@es, "Service"@fr, "Serviço"@pt, "Dienst"@de, "Dienst"@nl, "Layanan"@id, "Υπηρεσία"@el, "서비스"@ko ;
+    skos:prefLabel "Service"@en, "Diens"@af, "Servicio"@es, "Service"@fr, "Serviço"@pt, "Dienst"@de, "Dienst"@nl, "Layanan"@id, "Υπηρεσία"@el, "서비스"@ko, "خدمة"@ar ;
     skos:scopeNote "Exported as dc:type, by its label; not exported in RiC, which keeps no such list."@en .
 
 v:software a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Software"@en, "Sagteware"@af, "Software"@es, "Logiciel"@fr, "Software"@pt, "Software"@de, "Software"@nl, "Perangkat lunak"@id, "Λογισμικό"@el, "소프트웨어"@ko ;
+    skos:prefLabel "Software"@en, "Sagteware"@af, "Software"@es, "Logiciel"@fr, "Software"@pt, "Software"@de, "Software"@nl, "Perangkat lunak"@id, "Λογισμικό"@el, "소프트웨어"@ko, "برمجيات"@ar ;
     skos:scopeNote "Exported as dc:type, by its label; not exported in RiC, which keeps no such list."@en .
 
 v:sound a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Sound"@en, "Klank"@af, "Sonido"@es, "Son"@fr, "Som"@pt, "Ton"@de, "Geluid"@nl, "Suara"@id, "Ήχος"@el, "소리"@ko ;
+    skos:prefLabel "Sound"@en, "Klank"@af, "Sonido"@es, "Son"@fr, "Som"@pt, "Ton"@de, "Geluid"@nl, "Suara"@id, "Ήχος"@el, "소리"@ko, "صوت"@ar ;
     skos:scopeNote "Exported as dc:type, by its label; not exported in RiC, which keeps no such list."@en .
 
 v:still-image a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Still image"@en, "Stilbeeld"@af, "Imagen fija"@es, "Image fixe"@fr, "Imagem fixa"@pt, "Standbild"@de, "Statisch beeld"@nl, "Gambar diam"@id, "Στατική εικόνα"@el, "정지 이미지"@ko ;
+    skos:prefLabel "Still image"@en, "Stilbeeld"@af, "Imagen fija"@es, "Image fixe"@fr, "Imagem fixa"@pt, "Standbild"@de, "Statisch beeld"@nl, "Gambar diam"@id, "Στατική εικόνα"@el, "정지 이미지"@ko, "صورة ثابتة"@ar ;
     skos:scopeNote "Exported as dc:type, by its label; not exported in RiC, which keeps no such list."@en .
 
 v:text a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Text"@en, "Teks"@af, "Texto"@es, "Texte"@fr, "Texto"@pt, "Text"@de, "Tekst"@nl, "Teks"@id, "Κείμενο"@el, "텍스트"@ko ;
+    skos:prefLabel "Text"@en, "Teks"@af, "Texto"@es, "Texte"@fr, "Texto"@pt, "Text"@de, "Tekst"@nl, "Teks"@id, "Κείμενο"@el, "텍스트"@ko, "نص"@ar ;
     skos:scopeNote "Exported as dc:type, by its label; not exported in RiC, which keeps no such list."@en .

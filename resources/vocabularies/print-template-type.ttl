@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:call-slip a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Call slip"@en, "Aanvraagstrokie"@af, "Hojilla de solicitud"@es, "Fiche de communication"@fr, "Ficha de consulta"@pt, "Ausleihzettel"@de, "Oproepbon"@nl, "Lembar panggilan"@id, "Αίτημα πρόσβασης"@el, "수취 증명서"@ko ;
+    skos:prefLabel "Call slip"@en, "Aanvraagstrokie"@af, "Hojilla de solicitud"@es, "Fiche de communication"@fr, "Ficha de consulta"@pt, "Ausleihzettel"@de, "Oproepbon"@nl, "Lembar panggilan"@id, "Αίτημα πρόσβασης"@el, "수취 증명서"@ko, "قسيمة نداء"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A request for material, to fetch it."@en .
 
 v:paging-slip a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Paging slip"@en, "Haalstrokie"@af, "Hojilla de aviso"@es, "Fiche de prêt"@fr, "Ficha de requisição"@pt, "Bestellzettel"@de, "Ophaalbon"@nl, "Lembar pemanggilan"@id, "Αίτημα αναζήτησης"@el, "호출 증명서"@ko ;
+    skos:prefLabel "Paging slip"@en, "Haalstrokie"@af, "Hojilla de aviso"@es, "Fiche de prêt"@fr, "Ficha de requisição"@pt, "Bestellzettel"@de, "Ophaalbon"@nl, "Lembar pemanggilan"@id, "Αίτημα αναζήτησης"@el, "호출 증명서"@ko, "قسيمة استدعاء"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A slip that goes with the material."@en .
 
 v:receipt a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Receipt"@en, "Ontvangsbewys"@af, "Recibo"@es, "Reçu"@fr, "Recibo"@pt, "Empfangsbestätigung"@de, "Ontvangstbewijs"@nl, "Tanda terima"@id, "Απόδειξη παραλαβής"@el, "영수증"@ko ;
+    skos:prefLabel "Receipt"@en, "Ontvangsbewys"@af, "Recibo"@es, "Reçu"@fr, "Recibo"@pt, "Empfangsbestätigung"@de, "Ontvangstbewijs"@nl, "Tanda terima"@id, "Απόδειξη παραλαβής"@el, "영수증"@ko, "إيصال"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A receipt."@en .
 
 v:badge a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Badge"@en, "Kenteken"@af, "Credencial"@es, "Badge"@fr, "Crachá"@pt, "Ausweis"@de, "Pasje"@nl, "Lencana"@id, "Διαβατήριο"@el, "증표"@ko ;
+    skos:prefLabel "Badge"@en, "Kenteken"@af, "Credencial"@es, "Badge"@fr, "Crachá"@pt, "Ausweis"@de, "Pasje"@nl, "Lencana"@id, "Διαβατήριο"@el, "증표"@ko, "شارة"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A reader's badge."@en .
 
 v:label a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Label"@en, "Etiket"@af, "Etiqueta"@es, "Étiquette"@fr, "Etiqueta"@pt, "Etikett"@de, "Label"@nl, "Label"@id, "Ετικέτα"@el, "레이블"@ko ;
+    skos:prefLabel "Label"@en, "Etiket"@af, "Etiqueta"@es, "Étiquette"@fr, "Etiqueta"@pt, "Etikett"@de, "Label"@nl, "Label"@id, "Ετικέτα"@el, "레이블"@ko, "ملصق تعريفي"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A label."@en .

@@ -20,13 +20,13 @@ v: a skos:ConceptScheme ;
 v:read a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Read"@en, "Leer"@es, "Lecture"@fr, "Consultar"@pt, "Lesen"@de, "Lezen"@nl, "Gelees"@af, "Baca"@id, "Ανάγνωση"@el, "읽기"@ko ;
+    skos:prefLabel "Read"@en, "Leer"@es, "Lecture"@fr, "Consultar"@pt, "Lesen"@de, "Lezen"@nl, "Gelees"@af, "Baca"@id, "Ανάγνωση"@el, "읽기"@ko, "قراءة"@ar ;
     skos:scopeNote "Heratio API scope read."@en ;
     skos:definition "Read the published catalogue, as the public may."@en .
 
 v:write a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Propose changes"@en, "Proponer cambios"@es, "Proposer des modifications"@fr, "Propor alterações"@pt, "Änderungen vorschlagen"@de, "Wijzigingen voorstellen"@nl, "Stel voorstelle voor"@af, "Usulkan perubahan"@id, "Πρόταση αλλαγών"@el, "변경 제안"@ko ;
+    skos:prefLabel "Propose changes"@en, "Proponer cambios"@es, "Proposer des modifications"@fr, "Propor alterações"@pt, "Änderungen vorschlagen"@de, "Wijzigingen voorstellen"@nl, "Stel voorstelle voor"@af, "Usulkan perubahan"@id, "Πρόταση αλλαγών"@el, "변경 제안"@ko, "اقترح تغييرات"@ar ;
     skos:scopeNote "Heratio API scope write."@en ;
     skos:definition "Propose names, places, dates, relations, values and transcriptions for an archivist to review. Nothing is written to a record without that review."@en .

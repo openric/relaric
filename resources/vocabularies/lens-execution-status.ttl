@@ -18,41 +18,41 @@ v: a skos:ConceptScheme ;
 v:queued a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Waiting"@en, "Wag"@af, "En espera"@es, "En attente"@fr, "Em espera"@pt, "Wartend"@de, "Wachtend"@nl, "Menunggu"@id, "Αναμονή"@el, "대기 중"@ko ;
+    skos:prefLabel "Waiting"@en, "Wag"@af, "En espera"@es, "En attente"@fr, "Em espera"@pt, "Wartend"@de, "Wachtend"@nl, "Menunggu"@id, "Αναμονή"@el, "대기 중"@ko, "قيد الانتظار"@ar ;
     skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of RelaRiC (ADR 0026)."@en ;
     skos:definition "Waiting for a worker."@en .
 
 v:running a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Running"@en, "Besig"@af, "En curso"@es, "En cours"@fr, "Em execução"@pt, "Laufend"@de, "Bezig"@nl, "Berjalan"@id, "Σε εκτέλεση"@el, "실행 중"@ko ;
+    skos:prefLabel "Running"@en, "Besig"@af, "En curso"@es, "En cours"@fr, "Em execução"@pt, "Laufend"@de, "Bezig"@nl, "Berjalan"@id, "Σε εκτέλεση"@el, "실행 중"@ko, "قيد التشغيل"@ar ;
     skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of RelaRiC (ADR 0026)."@en ;
     skos:definition "Following the relations."@en .
 
 v:succeeded a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Complete"@en, "Voltooi"@af, "Completo"@es, "Complet"@fr, "Completo"@pt, "Vollständig"@de, "Volledig"@nl, "Selesai"@id, "Ολοκληρώθηκε"@el, "완료"@ko ;
+    skos:prefLabel "Complete"@en, "Voltooi"@af, "Completo"@es, "Complet"@fr, "Completo"@pt, "Vollständig"@de, "Volledig"@nl, "Selesai"@id, "Ολοκληρώθηκε"@el, "완료"@ko, "مكتمل"@ar ;
     skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of RelaRiC (ADR 0026)."@en ;
     skos:definition "Complete within what the reader may read."@en .
 
 v:partial a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Partial"@en, "Gedeeltelik"@af, "Parcial"@es, "Partiel"@fr, "Parcial"@pt, "Teilweise"@de, "Gedeeltelijk"@nl, "Sebagian"@id, "Μερικό"@el, "부분 완료"@ko ;
+    skos:prefLabel "Partial"@en, "Gedeeltelik"@af, "Parcial"@es, "Partiel"@fr, "Parcial"@pt, "Teilweise"@de, "Gedeeltelijk"@nl, "Sebagian"@id, "Μερικό"@el, "부분 완료"@ko, "جزئي"@ar ;
     skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of RelaRiC (ADR 0026)."@en ;
     skos:definition "A limit was reached before everything was followed."@en .
 
 v:failed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Failed"@en, "Gedruip"@af, "Fallido"@es, "Échec"@fr, "Falhado"@pt, "Fehlgeschlagen"@de, "Mislukt"@nl, "Gagal"@id, "Απέτυχε"@el, "실패"@ko ;
+    skos:prefLabel "Failed"@en, "Gedruip"@af, "Fallido"@es, "Échec"@fr, "Falhado"@pt, "Fehlgeschlagen"@de, "Mislukt"@nl, "Gagal"@id, "Απέτυχε"@el, "실패"@ko, "فشل"@ar ;
     skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of RelaRiC (ADR 0026)."@en ;
     skos:definition "No result could be made."@en .
 
 v:cancelled a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Cancelled"@en, "Gekanselleer"@af, "Cancelado"@es, "Annulé"@fr, "Cancelado"@pt, "Abgebrochen"@de, "Geannuleerd"@nl, "Dibatalkan"@id, "Ακυρώθηκε"@el, "취소됨"@ko ;
+    skos:prefLabel "Cancelled"@en, "Gekanselleer"@af, "Cancelado"@es, "Annulé"@fr, "Cancelado"@pt, "Abgebrochen"@de, "Geannuleerd"@nl, "Dibatalkan"@id, "Ακυρώθηκε"@el, "취소됨"@ko, "ملغى"@ar ;
     skos:scopeNote "Not a RiC-O term: a contextual lens is an application object of RelaRiC (ADR 0026)."@en ;
     skos:definition "Stopped before it ran."@en .

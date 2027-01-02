@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:storage a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "In storage"@en, "In bewaring"@af, "En depósito"@es, "En magasin"@fr, "Em depósito"@pt, "Im Depot"@de, "In bewaring"@nl, "Dalam penyimpanan"@id, "Σε αποθήκευση"@el, "보관 중"@ko ;
+    skos:prefLabel "In storage"@en, "In bewaring"@af, "En depósito"@es, "En magasin"@fr, "Em depósito"@pt, "Im Depot"@de, "In bewaring"@nl, "Dalam penyimpanan"@id, "Σε αποθήκευση"@el, "보관 중"@ko, "في التخزين"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "In its place in storage."@en .
 
 v:transit a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "In transit"@en, "Onderweg"@af, "En tránsito"@es, "En transit"@fr, "Em trânsito"@pt, "In Überführung"@de, "In transport"@nl, "Dalam transit"@id, "Σε μεταφορά"@el, "운송 중"@ko ;
+    skos:prefLabel "In transit"@en, "Onderweg"@af, "En tránsito"@es, "En transit"@fr, "Em trânsito"@pt, "In Überführung"@de, "In transport"@nl, "Dalam transit"@id, "Σε μεταφορά"@el, "운송 중"@ko, "قيد النقل"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "On its way to or from the reading room."@en .
 
 v:reading-room a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "In the reading room"@en, "In die leeskamer"@af, "En la sala de lectura"@es, "En salle de lecture"@fr, "Na sala de leitura"@pt, "Im Studiensaal"@de, "In de studiezaal"@nl, "Di ruang baca"@id, "Στην αίθουσα μελέτης"@el, "열람실 이용 중"@ko ;
+    skos:prefLabel "In the reading room"@en, "In die leeskamer"@af, "En la sala de lectura"@es, "En salle de lecture"@fr, "Na sala de leitura"@pt, "Im Studiensaal"@de, "In de studiezaal"@nl, "Di ruang baca"@id, "Στην αίθουσα μελέτης"@el, "열람실 이용 중"@ko, "في قاعة القراءة"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "In the reading room."@en .
 
 v:returned a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Returned"@en, "Teruggestuur"@af, "Devuelto"@es, "Retourné"@fr, "Devolvido"@pt, "Zurückgegeben"@de, "Teruggegeven"@nl, "Dikembalikan"@id, "Επιστράφηκε"@el, "반환됨"@ko ;
+    skos:prefLabel "Returned"@en, "Teruggestuur"@af, "Devuelto"@es, "Retourné"@fr, "Devolvido"@pt, "Zurückgegeben"@de, "Teruggegeven"@nl, "Dikembalikan"@id, "Επιστράφηκε"@el, "반환됨"@ko, "تمت الإعادة"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Back in storage."@en .

@@ -18,41 +18,41 @@ v: a skos:ConceptScheme ;
 v:use a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Use"@en, "Gebruik"@af, "Usar"@es, "Utilisation"@fr, "Utilizar"@pt, "Verwenden"@de, "Gebruik"@nl, "Gunakan"@id, "Χρήση"@el, "사용"@ko ;
+    skos:prefLabel "Use"@en, "Gebruik"@af, "Usar"@es, "Utilisation"@fr, "Utilizar"@pt, "Verwenden"@de, "Gebruik"@nl, "Gunakan"@id, "Χρήση"@el, "사용"@ko, "استخدم"@ar ;
     skos:scopeNote "Not a RiC-O term: an ODRL 2.2 term (https://www.w3.org/TR/odrl-model/), as Heratio's ahg-research uses it for research rights policies."@en ;
     skos:definition "Open and view."@en .
 
 v:reproduce a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Reproduce"@en, "Reproduseer"@af, "Reproducir"@es, "Reproduction"@fr, "Reproduzir"@pt, "Vervielfältigen"@de, "Reproduceer"@nl, "Reproduksi"@id, "Αναπαραγωγή"@el, "복제"@ko ;
+    skos:prefLabel "Reproduce"@en, "Reproduseer"@af, "Reproducir"@es, "Reproduction"@fr, "Reproduzir"@pt, "Vervielfältigen"@de, "Reproduceer"@nl, "Reproduksi"@id, "Αναπαραγωγή"@el, "복제"@ko, "إعادة إنتاج"@ar ;
     skos:scopeNote "Not a RiC-O term: an ODRL 2.2 term (https://www.w3.org/TR/odrl-model/), as Heratio's ahg-research uses it for research rights policies."@en ;
     skos:definition "Print or copy."@en .
 
 v:distribute a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Distribute"@en, "Versprei"@af, "Distribuir"@es, "Distribution"@fr, "Distribuir"@pt, "Distribuieren"@de, "Distribueer"@nl, "Distribusikan"@id, "Διανομή"@el, "배포"@ko ;
+    skos:prefLabel "Distribute"@en, "Versprei"@af, "Distribuir"@es, "Distribution"@fr, "Distribuir"@pt, "Distribuieren"@de, "Distribueer"@nl, "Distribusikan"@id, "Διανομή"@el, "배포"@ko, "توزيع"@ar ;
     skos:scopeNote "Not a RiC-O term: an ODRL 2.2 term (https://www.w3.org/TR/odrl-model/), as Heratio's ahg-research uses it for research rights policies."@en ;
     skos:definition "Pass on to others."@en .
 
 v:modify a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Modify"@en, "Wysig"@af, "Modificar"@es, "Modification"@fr, "Modificar"@pt, "Verändern"@de, "Wijzig"@nl, "Ubah"@id, "Τροποποίηση"@el, "변경"@ko ;
+    skos:prefLabel "Modify"@en, "Wysig"@af, "Modificar"@es, "Modification"@fr, "Modificar"@pt, "Verändern"@de, "Wijzig"@nl, "Ubah"@id, "Τροποποίηση"@el, "변경"@ko, "تعديل"@ar ;
     skos:scopeNote "Not a RiC-O term: an ODRL 2.2 term (https://www.w3.org/TR/odrl-model/), as Heratio's ahg-research uses it for research rights policies."@en ;
     skos:definition "Change."@en .
 
 v:archive a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Archive"@en, "Argief"@af, "Archivar"@es, "Archivage"@fr, "Arquivar"@pt, "Archivieren"@de, "Archief"@nl, "Arsipkan"@id, "Αρχειοθέτηση"@el, "보관"@ko ;
+    skos:prefLabel "Archive"@en, "Argief"@af, "Archivar"@es, "Archivage"@fr, "Arquivar"@pt, "Archivieren"@de, "Archief"@nl, "Arsipkan"@id, "Αρχειοθέτηση"@el, "보관"@ko, "أرشفة"@ar ;
     skos:scopeNote "Not a RiC-O term: an ODRL 2.2 term (https://www.w3.org/TR/odrl-model/), as Heratio's ahg-research uses it for research rights policies."@en ;
     skos:definition "Keep a copy."@en .
 
 v:display a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Display"@en, "Vertoning"@af, "Mostrar"@es, "Affichage"@fr, "Exibir"@pt, "Anzeigen"@de, "Geef weer"@nl, "Tampilkan"@id, "Εμφάνιση"@el, "표시"@ko ;
+    skos:prefLabel "Display"@en, "Vertoning"@af, "Mostrar"@es, "Affichage"@fr, "Exibir"@pt, "Anzeigen"@de, "Geef weer"@nl, "Tampilkan"@id, "Εμφάνιση"@el, "표시"@ko, "عرض"@ar ;
     skos:scopeNote "Not a RiC-O term: an ODRL 2.2 term (https://www.w3.org/TR/odrl-model/), as Heratio's ahg-research uses it for research rights policies."@en ;
     skos:definition "Show to others."@en .

@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:not-started a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Not started"@en, "Nie begin nie"@af, "Sin comenzar"@es, "Non commencé"@fr, "Não iniciado"@pt, "Nicht begonnen"@de, "Niet gestart"@nl, "Belum dimulai"@id, "Δεν έχει ξεκινήσει"@el, "시작 전"@ko ;
+    skos:prefLabel "Not started"@en, "Nie begin nie"@af, "Sin comenzar"@es, "Non commencé"@fr, "Não iniciado"@pt, "Nicht begonnen"@de, "Niet gestart"@nl, "Belum dimulai"@id, "Δεν έχει ξεκινήσει"@el, "시작 전"@ko, "لم يبدأ"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the record's provenance overview, as Heratio keeps it."@en ;
     skos:definition "Not begun."@en .
 
 v:in-progress a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "In progress"@en, "Aan die gang"@af, "En curso"@es, "En cours"@fr, "Em progresso"@pt, "In Bearbeitung"@de, "Bezig"@nl, "Sedang berlangsung"@id, "Σε εξέλιξη"@el, "진행 중"@ko ;
+    skos:prefLabel "In progress"@en, "Aan die gang"@af, "En curso"@es, "En cours"@fr, "Em progresso"@pt, "In Bearbeitung"@de, "Bezig"@nl, "Sedang berlangsung"@id, "Σε εξέλιξη"@el, "진행 중"@ko, "قيد التنفيذ"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the record's provenance overview, as Heratio keeps it."@en ;
     skos:definition "Under way."@en .
 
 v:complete a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Complete"@en, "Voltooi"@af, "Completo"@es, "Complet"@fr, "Completo"@pt, "Vollständig"@de, "Voltooid"@nl, "Selesai"@id, "Ολοκληρώθηκε"@el, "완료"@ko ;
+    skos:prefLabel "Complete"@en, "Voltooi"@af, "Completo"@es, "Complet"@fr, "Completo"@pt, "Vollständig"@de, "Voltooid"@nl, "Selesai"@id, "Ολοκληρώθηκε"@el, "완료"@ko, "مكتمل"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the record's provenance overview, as Heratio keeps it."@en ;
     skos:definition "Done."@en .
 
 v:blocked a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Blocked"@en, "Gestuit"@af, "Bloqueado"@es, "Bloqué"@fr, "Bloqueado"@pt, "Blockiert"@de, "Geblokkeerd"@nl, "Terblokir"@id, "Μπλοκαρισμένο"@el, "차단됨"@ko ;
+    skos:prefLabel "Blocked"@en, "Gestuit"@af, "Bloqueado"@es, "Bloqué"@fr, "Bloqueado"@pt, "Blockiert"@de, "Geblokkeerd"@nl, "Terblokir"@id, "Μπλοκαρισμένο"@el, "차단됨"@ko, "محجوب"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the record's provenance overview, as Heratio keeps it."@en ;
     skos:definition "Cannot go on."@en .

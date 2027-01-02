@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:image a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Image"@en, "Beeld"@af, "Imagen"@es, "Image"@fr, "Imagem"@pt, "Bild"@de, "Beeld"@nl, "Gambar"@id, "Εικόνα"@el, "이미지"@ko ;
+    skos:prefLabel "Image"@en, "Beeld"@af, "Imagen"@es, "Image"@fr, "Imagem"@pt, "Bild"@de, "Beeld"@nl, "Gambar"@id, "Εικόνα"@el, "이미지"@ko, "صورة"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A picture."@en .
 
 v:video a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Video"@en, "Video"@af, "Vídeo"@es, "Vidéo"@fr, "Vídeo"@pt, "Video"@de, "Video"@nl, "Video"@id, "Βίντεο"@el, "비디오"@ko ;
+    skos:prefLabel "Video"@en, "Video"@af, "Vídeo"@es, "Vidéo"@fr, "Vídeo"@pt, "Video"@de, "Video"@nl, "Video"@id, "Βίντεο"@el, "비디오"@ko, "فيديو"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A video."@en .
 
 v:audio a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Audio"@en, "Klank"@af, "Audio"@es, "Audio"@fr, "Áudio"@pt, "Audio"@de, "Audio"@nl, "Audio"@id, "Ηχητικό"@el, "오디오"@ko ;
+    skos:prefLabel "Audio"@en, "Klank"@af, "Audio"@es, "Audio"@fr, "Áudio"@pt, "Audio"@de, "Audio"@nl, "Audio"@id, "Ηχητικό"@el, "오디오"@ko, "صوت"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A recording of sound."@en .
 
 v:embed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Embedded page"@en, "Ingebedde blad"@af, "Página incrustada"@es, "Page intégrée"@fr, "Página incorporada"@pt, "Eingebettete Seite"@de, "Ingesloten pagina"@nl, "Halaman sematan"@id, "Ενσωματωμένη σελίδα"@el, "임베디드 페이지"@ko ;
+    skos:prefLabel "Embedded page"@en, "Ingebedde blad"@af, "Página incrustada"@es, "Page intégrée"@fr, "Página incorporada"@pt, "Eingebettete Seite"@de, "Ingesloten pagina"@nl, "Halaman sematan"@id, "Ενσωματωμένη σελίδα"@el, "임베디드 페이지"@ko, "صفحة مضمّنة"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A page shown within the lecture."@en .

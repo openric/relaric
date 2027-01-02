@@ -18,27 +18,27 @@ v: a skos:ConceptScheme ;
 v:started a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Started"@en, "Begin"@af, "Iniciado"@es, "Démarré"@fr, "Iniciado"@pt, "Begonnen"@de, "Gestart"@nl, "Dimulai"@id, "Ξεκίνησε"@el, "시작됨"@ko ;
+    skos:prefLabel "Started"@en, "Begin"@af, "Iniciado"@es, "Démarré"@fr, "Iniciado"@pt, "Begonnen"@de, "Gestart"@nl, "Dimulai"@id, "Ξεκίνησε"@el, "시작됨"@ko, "بدأ"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's preservation planning, as Heratio's ahg-preservation keeps it."@en ;
     skos:definition "Running."@en .
 
 v:completed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Completed"@en, "Voltooi"@af, "Completado"@es, "Terminé"@fr, "Concluído"@pt, "Abgeschlossen"@de, "Voltooid"@nl, "Selesai"@id, "Ολοκληρώθηκε"@el, "완료됨"@ko ;
+    skos:prefLabel "Completed"@en, "Voltooi"@af, "Completado"@es, "Terminé"@fr, "Concluído"@pt, "Abgeschlossen"@de, "Voltooid"@nl, "Selesai"@id, "Ολοκληρώθηκε"@el, "완료됨"@ko, "مكتمل"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's preservation planning, as Heratio's ahg-preservation keeps it."@en ;
     skos:definition "Done, and the copy matches."@en .
 
 v:partial a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Partial"@en, "Gedeeltelik"@af, "Parcial"@es, "Partiel"@fr, "Parcial"@pt, "Teilweise"@de, "Gedeeltelijk"@nl, "Sebagian"@id, "Μερικό"@el, "부분 완료"@ko ;
+    skos:prefLabel "Partial"@en, "Gedeeltelik"@af, "Parcial"@es, "Partiel"@fr, "Parcial"@pt, "Teilweise"@de, "Gedeeltelijk"@nl, "Sebagian"@id, "Μερικό"@el, "부분 완료"@ko, "جزئي"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's preservation planning, as Heratio's ahg-preservation keeps it."@en ;
     skos:definition "Done, with some files that differ or could not be copied."@en .
 
 v:failed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Failed"@en, "Gedruip"@af, "Fallido"@es, "Échoué"@fr, "Falhado"@pt, "Fehlgeschlagen"@de, "Mislukt"@nl, "Gagal"@id, "Απέτυχε"@el, "실패"@ko ;
+    skos:prefLabel "Failed"@en, "Gedruip"@af, "Fallido"@es, "Échoué"@fr, "Falhado"@pt, "Fehlgeschlagen"@de, "Mislukt"@nl, "Gagal"@id, "Απέτυχε"@el, "실패"@ko, "فشل"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's preservation planning, as Heratio's ahg-preservation keeps it."@en ;
     skos:definition "Could not run; the reason is kept."@en .

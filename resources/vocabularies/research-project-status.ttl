@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:planning a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Planning"@en, "Beplanning"@af, "Planificación"@es, "Planification"@fr, "Planeamento"@pt, "Planung"@de, "Planning"@nl, "Perencanaan"@id, "Σχεδιασμός"@el, "계획"@ko ;
+    skos:prefLabel "Planning"@en, "Beplanning"@af, "Planificación"@es, "Planification"@fr, "Planeamento"@pt, "Planung"@de, "Planning"@nl, "Perencanaan"@id, "Σχεδιασμός"@el, "계획"@ko, "تخطيط"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Being planned."@en .
 
 v:active a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Active"@en, "Aktief"@af, "Activo"@es, "Actif"@fr, "Ativo"@pt, "Aktiv"@de, "Dynamisch"@nl, "Aktif"@id, "Ενεργό"@el, "활성"@ko ;
+    skos:prefLabel "Active"@en, "Aktief"@af, "Activo"@es, "Actif"@fr, "Ativo"@pt, "Aktiv"@de, "Dynamisch"@nl, "Aktif"@id, "Ενεργό"@el, "활성"@ko, "نشط"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Under way."@en .
 
 v:on-hold a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "On hold"@en, "Uitgestel"@af, "En espera"@es, "En attente"@fr, "Suspenso"@pt, "Zurückgestellt"@de, "In de wacht"@nl, "Ditahan"@id, "Σε αναμονή"@el, "보류"@ko ;
+    skos:prefLabel "On hold"@en, "Uitgestel"@af, "En espera"@es, "En attente"@fr, "Suspenso"@pt, "Zurückgestellt"@de, "In de wacht"@nl, "Ditahan"@id, "Σε αναμονή"@el, "보류"@ko, "معلّق"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Paused."@en .
 
 v:completed a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Completed"@en, "Voltooi"@af, "Completado"@es, "Terminé"@fr, "Concluído"@pt, "Abgeschlossen"@de, "Voltooid"@nl, "Selesai"@id, "Ολοκληρωμένο"@el, "완료됨"@ko ;
+    skos:prefLabel "Completed"@en, "Voltooi"@af, "Completado"@es, "Terminé"@fr, "Concluído"@pt, "Abgeschlossen"@de, "Voltooid"@nl, "Selesai"@id, "Ολοκληρωμένο"@el, "완료됨"@ko, "مكتمل"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Done."@en .
 
 v:archived a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Archived"@en, "Geargiveer"@af, "Archivado"@es, "Archivé"@fr, "Arquivado"@pt, "Archiviert"@de, "Gearchiveerd"@nl, "Diarsipkan"@id, "Αρχειοθετημένο"@el, "보관됨"@ko ;
+    skos:prefLabel "Archived"@en, "Geargiveer"@af, "Archivado"@es, "Archivé"@fr, "Arquivado"@pt, "Archiviert"@de, "Gearchiveerd"@nl, "Diarsipkan"@id, "Αρχειοθετημένο"@el, "보관됨"@ko, "مؤرشف"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Kept, no longer worked on."@en .

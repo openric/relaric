@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:excellent a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Excellent"@en, "Uitstekend"@af, "Excelente"@es, "Excellent"@fr, "Excelente"@pt, "Sehr gut"@de, "Uitstekend"@nl, "Sangat baik"@id, "Εξαιρετική"@el, "우수함"@ko ;
+    skos:prefLabel "Excellent"@en, "Uitstekend"@af, "Excelente"@es, "Excellent"@fr, "Excelente"@pt, "Sehr gut"@de, "Uitstekend"@nl, "Sangat baik"@id, "Εξαιρετική"@el, "우수함"@ko, "ممتاز"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "As new."@en .
 
 v:good a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Good"@en, "Goed"@af, "Bueno"@es, "Bon"@fr, "Bom"@pt, "Gut"@de, "Goed"@nl, "Baik"@id, "Καλή"@el, "양호함"@ko ;
+    skos:prefLabel "Good"@en, "Goed"@af, "Bueno"@es, "Bon"@fr, "Bom"@pt, "Gut"@de, "Goed"@nl, "Baik"@id, "Καλή"@el, "양호함"@ko, "جيد"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Works well."@en .
 
 v:fair a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Fair"@en, "Redelik"@af, "Aceptable"@es, "Passable"@fr, "Razoável"@pt, "Mäßig"@de, "Redelijk"@nl, "Cukup"@id, "Μέτρια"@el, "보통"@ko ;
+    skos:prefLabel "Fair"@en, "Redelik"@af, "Aceptable"@es, "Passable"@fr, "Razoável"@pt, "Mäßig"@de, "Redelijk"@nl, "Cukup"@id, "Μέτρια"@el, "보통"@ko, "مقبول"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Works, with wear."@en .
 
 v:needs-repair a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Needs repair"@en, "Moet herstel word"@af, "Necesita reparación"@es, "À réparer"@fr, "Necessita reparação"@pt, "Reparaturbedürftig"@de, "Herstel nodig"@nl, "Perlu perbaikan"@id, "Χρειάζεται επισκευή"@el, "수선 필요"@ko ;
+    skos:prefLabel "Needs repair"@en, "Moet herstel word"@af, "Necesita reparación"@es, "À réparer"@fr, "Necessita reparação"@pt, "Reparaturbedürftig"@de, "Herstel nodig"@nl, "Perlu perbaikan"@id, "Χρειάζεται επισκευή"@el, "수선 필요"@ko, "يحتاج إصلاح"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Works badly; to be repaired."@en .
 
 v:out-of-service a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Out of service"@en, "Buite werking"@af, "Fuera de servicio"@es, "Hors service"@fr, "Fora de serviço"@pt, "Außer Betrieb"@de, "Buiten gebruik"@nl, "Tidak dapat digunakan"@id, "Εκτός λειτουργίας"@el, "사용 불가"@ko ;
+    skos:prefLabel "Out of service"@en, "Buite werking"@af, "Fuera de servicio"@es, "Hors service"@fr, "Fora de serviço"@pt, "Außer Betrieb"@de, "Buiten gebruik"@nl, "Tidak dapat digunakan"@id, "Εκτός λειτουργίας"@el, "사용 불가"@ko, "خارج الخدمة"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's reading room, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Cannot be used."@en .

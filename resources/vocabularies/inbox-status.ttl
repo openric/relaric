@@ -18,20 +18,20 @@ v: a skos:ConceptScheme ;
 v:inbox a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "In the inbox"@en, "In die inkassie"@af, "En la bandeja de entrada"@es, "Dans la boîte de réception"@fr, "Na caixa de entrada"@pt, "Im Posteingang"@de, "In de inbox"@nl, "Dalam kotak masuk"@id, "Στα εισερχόμενα"@el, "받은 편지함 안에"@ko ;
+    skos:prefLabel "In the inbox"@en, "In die inkassie"@af, "En la bandeja de entrada"@es, "Dans la boîte de réception"@fr, "Na caixa de entrada"@pt, "Im Posteingang"@de, "In de inbox"@nl, "Dalam kotak masuk"@id, "Στα εισερχόμενα"@el, "받은 편지함 안에"@ko, "في صندوق الوارد"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Not yet sorted."@en .
 
 v:triaged a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Sorted"@en, "Gesorteer"@af, "Ordenado"@es, "Trié"@fr, "Ordenado"@pt, "Sortiert"@de, "Gesorteerd"@nl, "Dipilah"@id, "Ταξινομημένο"@el, "분류됨"@ko ;
+    skos:prefLabel "Sorted"@en, "Gesorteer"@af, "Ordenado"@es, "Trié"@fr, "Ordenado"@pt, "Sortiert"@de, "Gesorteerd"@nl, "Dipilah"@id, "Ταξινομημένο"@el, "분류됨"@ko, "مفروز"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Sorted, perhaps into a project."@en .
 
 v:archived a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Archived"@en, "Geargiveer"@af, "Archivado"@es, "Archivé"@fr, "Arquivado"@pt, "Archiviert"@de, "Gearchiveerd"@nl, "Diarsipkan"@id, "Αρχειοθετημένο"@el, "보관됨"@ko ;
+    skos:prefLabel "Archived"@en, "Geargiveer"@af, "Archivado"@es, "Archivé"@fr, "Arquivado"@pt, "Archiviert"@de, "Gearchiveerd"@nl, "Diarsipkan"@id, "Αρχειοθετημένο"@el, "보관됨"@ko, "مؤرشف"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Put away."@en .

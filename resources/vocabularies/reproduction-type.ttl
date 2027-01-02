@@ -18,41 +18,41 @@ v: a skos:ConceptScheme ;
 v:photocopy a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Photocopy"@en, "Fotostaat"@af, "Fotocopia"@es, "Photocopie"@fr, "Fotocópia"@pt, "Fotokopie"@de, "Fotokopie"@nl, "Fotokopi"@id, "Φωτοαντίγραφο"@el, "photocopy"@ko ;
+    skos:prefLabel "Photocopy"@en, "Fotostaat"@af, "Fotocopia"@es, "Photocopie"@fr, "Fotocópia"@pt, "Fotokopie"@de, "Fotokopie"@nl, "Fotokopi"@id, "Φωτοαντίγραφο"@el, "photocopy"@ko, "نسخة مصوّرة"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A paper copy, priced by the page."@en .
 
 v:scan a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Scan"@en, "Skandering"@af, "Escaneo"@es, "Numérisation"@fr, "Digitalização"@pt, "Scan"@de, "Scan"@nl, "Pindai"@id, "Σάρωση"@el, "스캔"@ko ;
+    skos:prefLabel "Scan"@en, "Skandering"@af, "Escaneo"@es, "Numérisation"@fr, "Digitalização"@pt, "Scan"@de, "Scan"@nl, "Pindai"@id, "Σάρωση"@el, "스캔"@ko, "مسح ضوئي"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A scanned image, priced by the page."@en .
 
 v:photograph a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Photograph"@en, "Foto"@af, "Fotografía"@es, "Photographie"@fr, "Fotografia"@pt, "Fotografie"@de, "Foto"@nl, "Foto"@id, "Φωτογραφία"@el, "사진"@ko ;
+    skos:prefLabel "Photograph"@en, "Foto"@af, "Fotografía"@es, "Photographie"@fr, "Fotografia"@pt, "Fotografie"@de, "Foto"@nl, "Foto"@id, "Φωτογραφία"@el, "사진"@ko, "صورة فوتوغرافية"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A photograph, priced by the image."@en .
 
 v:digital-copy a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Digital copy"@en, "Digitale afskrif"@af, "Copia digital"@es, "Copie numérique"@fr, "Cópia digital"@pt, "Digitale Kopie"@de, "Digitale kopie"@nl, "Salinan digital"@id, "Ψηφιακό αντίγραφο"@el, "디지털 복사본"@ko ;
+    skos:prefLabel "Digital copy"@en, "Digitale afskrif"@af, "Copia digital"@es, "Copie numérique"@fr, "Cópia digital"@pt, "Digitale Kopie"@de, "Digitale kopie"@nl, "Salinan digital"@id, "Ψηφιακό αντίγραφο"@el, "디지털 복사본"@ko, "نسخة رقمية"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A copy of a digital file, priced by the file."@en .
 
 v:transcription a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Transcription"@en, "Transkripsie"@af, "Transcripción"@es, "Transcription"@fr, "Transcrição"@pt, "Transkription"@de, "Transcriptie"@nl, "Transkripsi"@id, "Απογραφή"@el, "전사본"@ko ;
+    skos:prefLabel "Transcription"@en, "Transkripsie"@af, "Transcripción"@es, "Transcription"@fr, "Transcrição"@pt, "Transkription"@de, "Transcriptie"@nl, "Transkripsi"@id, "Απογραφή"@el, "전사본"@ko, "نسخ حرفي"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A typed transcription, priced by the page."@en .
 
 v:certification a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Certification"@en, "Sertifisering"@af, "Certificación"@es, "Certification"@fr, "Certidão"@pt, "Beglaubigung"@de, "Certificering"@nl, "Sertifikasi"@id, "Πιστοποίηση"@el, "인증서"@ko ;
+    skos:prefLabel "Certification"@en, "Sertifisering"@af, "Certificación"@es, "Certification"@fr, "Certidão"@pt, "Beglaubigung"@de, "Certificering"@nl, "Sertifikasi"@id, "Πιστοποίηση"@el, "인증서"@ko, "تصديق"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "A certified copy, priced by the document."@en .

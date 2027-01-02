@@ -18,34 +18,34 @@ v: a skos:ConceptScheme ;
 v:draft a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Draft"@en, "Konsep"@af, "Borrador"@es, "Ébauche"@fr, "Preliminar"@pt, "Entwurf"@de, "Concept"@nl, "Draf"@id, "Πρόχειρο"@el, "초안"@ko ;
+    skos:prefLabel "Draft"@en, "Konsep"@af, "Borrador"@es, "Ébauche"@fr, "Preliminar"@pt, "Entwurf"@de, "Concept"@nl, "Draf"@id, "Πρόχειρο"@el, "초안"@ko, "مسودة"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Being prepared."@en .
 
 v:scheduled a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Scheduled"@en, "Geskeduleer"@af, "Programado"@es, "Planifié"@fr, "Agendado"@pt, "Geplant"@de, "Gepland"@nl, "Terjadwal"@id, "Προγραμματισμένο"@el, "예약됨"@ko ;
+    skos:prefLabel "Scheduled"@en, "Geskeduleer"@af, "Programado"@es, "Planifié"@fr, "Agendado"@pt, "Geplant"@de, "Gepland"@nl, "Terjadwal"@id, "Προγραμματισμένο"@el, "예약됨"@ko, "مجدول"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Set for a date."@en .
 
 v:delivered a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Delivered"@en, "Gelewer"@af, "Entregado"@es, "Livré"@fr, "Entregue"@pt, "Übergeben"@de, "Opgeleverd"@nl, "Terkirim"@id, "Παραδοθέν"@el, "전달됨"@ko ;
+    skos:prefLabel "Delivered"@en, "Gelewer"@af, "Entregado"@es, "Livré"@fr, "Entregue"@pt, "Übergeben"@de, "Opgeleverd"@nl, "Terkirim"@id, "Παραδοθέν"@el, "전달됨"@ko, "تم التسليم"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Given."@en .
 
 v:published a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Published"@en, "Gepubliseer"@af, "Publicado"@es, "Publié"@fr, "Publicado"@pt, "Veröffentlicht"@de, "Gepubliceerd"@nl, "Diterbitkan"@id, "Δημοσιευμένο"@el, "게시됨"@ko ;
+    skos:prefLabel "Published"@en, "Gepubliseer"@af, "Publicado"@es, "Publié"@fr, "Publicado"@pt, "Veröffentlicht"@de, "Gepubliceerd"@nl, "Diterbitkan"@id, "Δημοσιευμένο"@el, "게시됨"@ko, "منشور"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Open to every signed-in reader."@en .
 
 v:archived a skos:Concept ;
     skos:inScheme v: ;
     skos:topConceptOf v: ;
-    skos:prefLabel "Archived"@en, "Geargiveer"@af, "Archivado"@es, "Archivé"@fr, "Arquivado"@pt, "Archiviert"@de, "Gearchiveerd"@nl, "Diarsipkan"@id, "Αρχειοθετημένο"@el, "보관됨"@ko ;
+    skos:prefLabel "Archived"@en, "Geargiveer"@af, "Archivado"@es, "Archivé"@fr, "Arquivado"@pt, "Archiviert"@de, "Gearchiveerd"@nl, "Diarsipkan"@id, "Αρχειοθετημένο"@el, "보관됨"@ko, "مؤرشف"@ar ;
     skos:scopeNote "Not a RiC-O term: kept with the institution's research services, as Heratio's ahg-research keeps it."@en ;
     skos:definition "Kept, no longer offered."@en .
