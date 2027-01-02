@@ -20,5 +20,5 @@
     @if($r->handling_instructions)<dt>{{ __('Handling') }}</dt><dd>{{ $r->handling_instructions }}</dd>@endif
 </dl></div>
     @endif
-@endforeach@include('layouts._actions')
+@endforeach @include('layouts._actions')
 </body></html>

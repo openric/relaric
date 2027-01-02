@@ -3,6 +3,6 @@
 <section id="at-risk">
     <h2>{{ __('Heritage at risk') }} @include('description._ric', ['term' => null])</h2>
     @if($atRisk)<p>{{ $atRisk->risk->label(\App\Support\Vocab::languages()) }} · {{ $atRisk->urgency->label(\App\Support\Vocab::languages()) }} · {{ $atRisk->captureStatus->label(\App\Support\Vocab::languages()) }}</p>
-        @if($atRisk->reason)<p style="white-space: pre-line">{{ $atRisk->reason }}</p>@endif@else<p>{{ __('Not flagged.') }}</p>@endif
+        @if($atRisk->reason)<p style="white-space: pre-line">{{ $atRisk->reason }}</p>@endif @else<p>{{ __('Not flagged.') }}</p>@endif
     <p><a href="{{ route('heritage.flag', ['record' => $record->id]) }}">{{ $atRisk ? __('Edit flag') : __('Flag for capture') }}</a></p>
 </section>
