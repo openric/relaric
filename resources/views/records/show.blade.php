@@ -208,8 +208,8 @@
             <a href="{{ route('records.show', $child) }}">{{ $child->described('title', ['en']) }}</a> ({{ $child->level->label(\App\Support\Vocab::languages()) }})
             @include('description._row-actions', ['entity' => $child])
             @if(auth()->user()->may('update', 'description', $child))
-            <form method="post" action="{{ route('records.reorder', $child) }}" style="display: inline">@csrf<input type="hidden" name="direction" value="up"><button type="submit" aria-label="Move {{ $child->described('title', ['en']) }} up">{{ __('Up') }}</button></form>
-            <form method="post" action="{{ route('records.reorder', $child) }}" style="display: inline">@csrf<input type="hidden" name="direction" value="down"><button type="submit" aria-label="Move {{ $child->described('title', ['en']) }} down">{{ __('Down') }}</button></form>
+            <form method="post" action="{{ route('records.reorder', $child) }}" style="display: inline">@csrf<input type="hidden" name="direction" value="up"><button type="submit" aria-label="{{ __('Move :name up', ['name' => $child->described('title', ['en'])]) }}">{{ __('Up') }}</button></form>
+            <form method="post" action="{{ route('records.reorder', $child) }}" style="display: inline">@csrf<input type="hidden" name="direction" value="down"><button type="submit" aria-label="{{ __('Move :name down', ['name' => $child->described('title', ['en'])]) }}">{{ __('Down') }}</button></form>
             @endif
         </div>
     @empty
