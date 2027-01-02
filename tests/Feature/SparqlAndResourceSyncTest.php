@@ -237,6 +237,8 @@ class SparqlAndResourceSyncTest extends TestCase
 
         $this->get('/discover/explore')->assertOk()->assertSee('<spar-natural', false)->assertSee(route('sparnatural.config'), false);
         $this->get('/discover/explore')->assertSee('element.expandSparql(event.detail.queryString)', false);
+        // #89: a ready-made question is kept as the query, so Search after it runs it again rather than clearing its answers.
+        $this->get('/discover/explore')->assertSee('element.dataset.query = b.dataset.query; run(b.dataset.query);', false);
         // Sparnatural matches language tags in lower case; given pt-BR it showed the class names (28 December 2026).
         Institution::query()->update(['interface_languages' => json_encode(['en', 'pt-BR'])]);
         $this->get('/discover/explore?lang=pt-BR')->assertOk()->assertSee('lang="pt-br"', false)->assertDontSee('lang="pt-BR" distinct', false);
