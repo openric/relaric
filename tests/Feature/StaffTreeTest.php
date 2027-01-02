@@ -111,6 +111,11 @@ class StaffTreeTest extends TestCase
 
         $this->actingAs($this->archivist)->get(route('records.tree', $this->fonds))->assertOk()
             ->assertSee('Minute book 12</a> <small>Item, 12</small>', false)->assertDontSee('Minute book 3</a>', false);
+        // Their names are translated, so the visible Up or Down is in the name a screen reader or voice control uses
+        // (an accessibility scan of the Arabic screens, 2 January 2027, found them in English).
+        $this->institution->update(['interface_languages' => ['ar']]);
+        $this->actingAs($this->archivist)->get(route('records.show', [$this->fonds, 'lang' => 'ar']))->assertOk()
+            ->assertSee('aria-label="تحريك Minute book', false)->assertDontSee('aria-label="Move Minute book', false);
     }
 
     public function test_the_hierarchy_is_depth_first_and_a_refused_unit_hides_what_is_inside_it(): void
