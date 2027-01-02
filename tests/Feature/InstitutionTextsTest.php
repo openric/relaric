@@ -45,8 +45,11 @@ class InstitutionTextsTest extends TestCase
             'text_translations' => ['es' => ['catalogue_introduction' => 'Gestión de archivos, construida en torno al contexto.', 'catalogue_heading' => '', 'footer_text' => ''],
                 'xx' => ['footer_text' => 'not an offered language']]])->assertSessionHasNoErrors();
         $this->assertSame(['catalogue_introduction' => ['es' => 'Gestión de archivos, construida en torno al contexto.']], $this->institution->fresh()->text_translations);
-        $this->actingAs($this->admin)->get('/settings')->assertOk()->assertSee('These texts in other languages')
+        $settings = $this->actingAs($this->admin)->get('/settings')->assertOk()->assertSee('These texts in other languages')
             ->assertSee('name="text_translations[es][catalogue_introduction]"', false)->assertSee('Gestión de archivos, construida en torno al contexto.');
+        // Each language stays closed until opened, even with its texts written, so many languages keep the page short.
+        $this->assertDoesNotMatchRegularExpression('~<details\s+open\s*>\s*<summary lang="es">~', (string) $settings->getContent());
+        $this->assertMatchesRegularExpression('~<details\s*>\s*<summary lang="es">~', (string) $settings->getContent());
         auth()->logout();
 
         $this->get(self::SITE.'/discover?lang=es')->assertOk()->assertSee('Gestión de archivos, construida en torno al contexto.')
